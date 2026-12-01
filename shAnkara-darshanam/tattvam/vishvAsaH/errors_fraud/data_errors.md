@@ -28,7 +28,7 @@ bhAgavata purANa is vedAntic, the crypto bhAShyas are "vedAntic". It borrows the
 अभेद-व्यापिनो वायोस्  
 तथा ऽस्य परमात्मनः ॥ ३२ ॥
 
-तत्र विशिष्टाद्वैतम् एवोक्तम् इत्य् [अन्यत्र](/purANam_vaiShNavam/viShNu-purANam/goraxapura-pAThaH/hindy-anuvAdaH/02/14) । 
+तत्र विशिष्टाद्वैतम् एवोक्तम् इत्य् [अन्यत्र](/purANam_vaiShNavam/viShNu-purANam/sarva-prastutiH/02/14) । 
 
 ## pAncharAtra
 (Logical errors considered separately.)
