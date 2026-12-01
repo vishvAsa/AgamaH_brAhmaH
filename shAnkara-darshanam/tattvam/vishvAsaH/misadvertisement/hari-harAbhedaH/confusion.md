@@ -236,7 +236,7 @@ Yes - One reality is spoken of in multiple ways (because it consists of multiple
 > "हे ब्रह्मन् ! त्वं यद् एकं जगदीश्वराख्यं तत्त्वं ध्यायसि तद्वयं तद् एव तत्त्वं सद्वारकम् अद्वारकं च त्रिमूर्ति-रूपेणावस्थितम् इत्य् अर्थः । " 
 
 इत्यादि व्याख्याति वीरराघवः।  
-[TW](/purANam_vaiShNavam/bhAgavatam/goraxapura-pAThaH/hindy-anuvAdaH/04/01) । 
+[TW](/purANam_vaiShNavam/bhAgavatam/sarva-prastutiH/04/01) । 
 
 तत्रैव विस्तरेण विष्णुपुराणाद्य्-उक्तयो ऽपि व्याख्याताः - 
 
