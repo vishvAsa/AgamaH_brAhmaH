@@ -68,118 +68,6 @@ The question now arises, how are these aggregates formed? Is there an intelligen
 **समुदाय उभयहेतुकेऽपि तदप्राप्तिः ।**
 </details>
 
-<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
-
-वैशेषिकं निरस्य वैनाशिकं निरस्यति -  
-**समुदाय इति ।**
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-वैशेषिकं निरस्य वैनाशिकं निरस्यति -  
-**समुदाय इति ।**
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-समुदायावुभौ युक्ताव् अयुक्तौ वाऽणुहेतुकः ॥  
-एको ऽपरः स्कन्ध-हेतुर् इत्य् एवं युज्यते द्वयम् ॥ ७ ॥  
-स्थिर-चेतन-राहित्यात् स्वयं वा ऽचेतनत्वतः ॥  
-न स्कन्धानामणूनां वा समुदायो ऽत्र युज्यते ॥ ८ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-समुदायावुभौ युक्तावयुक्तौ वाऽणुहेतुकः ॥  
-एकोऽपरः स्कन्धहेतुरित्येवं युज्यते द्वयम् ॥ ७ ॥  
-स्थिरचेतनराहित्यात्स्वयं वाऽचेतनत्वतः ॥  
-न स्कन्धानामणूनां वा समुदायोऽत्र युज्यते ॥ ८ ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
---वैयासिक-न्यायमाला
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-समुदायङ्गळ् इरण्डुम् पॊरुत्तमुळ्ळवैगळा? अल्लदु पॊरुत्त मऱ्ऱवैगळा? ऒऩ्ऱु अणुक्कळैक् कारणमागयुडैयदु; मऱ्ऱॊऩ्ऱु स्कन्दङ्गळैक् कारण मागयुडैयदु ऎऩ्ऱु इव्विदम् इरण्डुम् पॊरुत्तमे।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-स्तिरमाऩसेदऩऩ् इल्लाददिऩालुम्, ताऩ् असेद ऩमाग इरुप्पदिऩालुम् स्कन्दङ्गळुडैय समुदायमो, अणुक्कळुडैय समुदायमो इङ्गु पॊरुन्दादु।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-वैशेषिकराद्धान्तो दुर्युक्ति-योगाद् वेद-विरोधाच् छिष्टापरिग्रहाच् च नापेक्षितव्य इत्य् उक्तम्।  
-सो ऽर्धवैनाशिक इति वैनाशिकत्व-साम्यात् सर्व-वैनाशिकराद्धान्तो नतराम् अपेक्षितव्य इतीदम् इदानीम् उपपादयामः।  
-स च बहु-प्रकारः, प्रतिपत्ति-भेदाद् विनेय-भेदाद् वा। तत्रैते त्रयो वादिनो भवन्ति —  
-केचित् सर्वास्तित्व-वादिनः; केचिद् विज्ञानास्तित्व-मात्र-वादिनः;  
-अन्ये पुनः सर्व-शून्यत्ववादिन इति।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Thibaut</summary>
-
-The reasons on account of which the doctrine of the Vaiśeshikas cannot be accepted have been stated above. That doctrine may be called semi-destructive (or semi-nihilistic[^fn_2_2_p401_1]). That the more thorough doctrine which teaches universal non-permanency is even less worthy of being taken into consideration, we now proceed to show.
-
-That doctrine is presented in a variety of forms, due either to the difference of the views (maintained by Buddha at different times), or else to the difference of capacity on the part of the disciples (of Buddha). Three principal opinions may, however, be distinguished; the opinion of those who maintain the reality of everything (Realists, sarvāstitvavādin) ; the opinion of those who maintain that thought only is real (Idealists, vijñānavādin) ; and the opinion of those who maintain that everything is void (unreal; Nihilists, śūnyavādin[^fn_2_2_p401_2]). —
-
-[^fn_2_2_p401_1]: Because according to their opinion difference of size constitutes difference of substance, so that the continuous change of size in animal bodies, for instance, involves the continual perishing of old and the continual origination of new substances.
-
-[^fn_2_2_p401_2]: The following notes on Bauddha doctrines are taken exclusively from the commentaries on the Śaṅkarabhāṣya, and no attempt has been made to contrast or reconcile the Brahminical accounts of Bauddha psychology with the teaching of genuine Bauddha books. Cp. on the chief sects of the Buddhistic philosophers the Bauddha chapter of the SarvadanuraasazBgraha.— -The Nihilists are the Mādhyamikas ; the Idealists are the Yogācāras ; the Sautrantikas and the Vaibhāṣikas together constitute the class of the Realists. — I subjoin the account given of those sects in the Brahmavidyābharaṇa. — Buddhasya hi mādhyamika-yogācāra-sautrāntika-vaibhāṣikasaṁjñakāś catvāraḥ śiṣyāḥ. Tatra buddhena prathamazrc yan prati sarvaṁ sunyam ity upadiṣṭaṁ te mādhyamikās te hi guruṇā yathoktaṁ tathaiva jraddhaya gnhitavanta iti krz'tva nāpakr̥ṣṭāḥ punaj ca taduktasyarthasya buddhyanusāreṇākṣepasyākr̥tatvān notkr̥ṣṭabuddhaya iti mādhyamikāḥ. Anyais tu .nshyair guruṇā sarvaśūnyatva upadiṣṭe jñānātiriktasya sarvasya śūnyatvam astu nameti guruktir yoga iti bauddaiḥ paribhāṣitopetā tad upari ca jñānasya tu .ranyatvaw na saṁbhavati tathatve jagadāndhyaprasaṅgāt sunyasiddher apy asawbhavai ceti buddhamate ācāratvena paribhāṣita ākṣepo 'pi kr̥ta iti yogācārāḥ, vijñānamātrāstitvavādinaḥ. Tadanantaram anyaiḥ śiṣyaiḥ pratītisiddhasya kathaṁ śūnyatvaṁ vaktuṁ śakyam ato jñānavad bāhyārtho 'pi satya ity ukte tarhi tathaiva so 'stu, paraṁ tu so 'numeyo na tu pratyakṣa ity ukte tathāṅgīkr̥tyaiva śiṣyamatim anusr̥tya kiyatparyantaṁ sūtraṁ bhaviṣyatīti taiḥ pr̥ṣṭam atas te sautrāntikāḥ. Anye punar yady ayaṁ ghaṭa iti pratitibalad bāhyo 'rtha upeyate tarhi tasyd eva pratiter aparokshatvat sa kathazrc parokṣo 'to bāhyo 'rtho na pratyaksha iti bMsM viruddhety akshipann atas te vaibhāṣikāḥ.
-</details>
-
-<details><summary>मूलम्</summary>
-
-वैशेषिकराद्धान्तो दुर्युक्तियोगाद्वेदविरोधाच्छिष्टापरिग्रहाच्च नापेक्षितव्य इत्युक्तम्। सोऽर्धवैनाशिक इति वैनाशिकत्वसाम्यात्सर्ववैनाशिकराद्धान्तो नतरामपेक्षितव्य इतीदमिदानीमुपपादयामः। स च बहुप्रकारः, प्रतिपत्तिभेदाद्विनेयभेदाद्वा। तत्रैते त्रयो वादिनो भवन्ति — केचित्सर्वास्तित्ववादिनः; केचिद्विज्ञानास्तित्वमात्रवादिनः; अन्ये पुनः सर्वशून्यत्ववादिन इति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-(पादि वैनासिगऩाऩ नैयायिगऩिऩ् सित्तान् दत्तै कण्डित्तुविट्टु इन्द अदिगरणत्तिल् मुऴु वैनासिगऩाऩ पौत्तरुडैय मदम् कण्डिक्कप् पडुगिऱदु। आगासम् मुदलाऩ सिल वस्तुक्कळै नित्यमाग ऒप्पुक्कॊण्डु सरीरम् मुदलियवऱ्ऱिल् अळवु माऱुम्बॊऴुदु वस्तुवे नासमडैवदागच् चॊल्वदाल् नैयायिगऩ् अर्त्तवैनासिगऩ् ऎल्लाप् पॊरुळुम् क्षणिगम् ऎऩ्ऱु सॊल्लुम् पौत्तऩ् मुऴुवैनासिगऩ्। इरुवरुमे केवलयुक्तियैये पिरमाणमागक् कॊण्डवर्गळ् पौत्तर्गळिल् मूऩ्ऱु पिरिविऩर् उण्डु। उळ्ळुम्, वॆळियिलुम् उळ्ळ ऎल्लाप् पॊरुळ्गळैयुम् क्षणिगमाग ऒप्पुक्कॊळ्बवर् सौत्रान्दिगऩुम् वैबाषिगऩुम् ऒरुवर् अबरोक्षमायुम् मऱ्ऱवर् परोक्षमायुम् ऒप्पुक्कॊळ्वदाल् इरु पिरिवु एऱ्पट्टु विट्टदु। ऎल्लाम् विज्ञाऩम् ताऩ् ऎऩ्ऱु सॊल्बवर् योगासारऩ् ऎल्लाम् सूऩ्यम् ऎऩ्ऱु सॊल्बवर् मात्यमिगऩ्। इम्मूवरुक्कुम् पुत्तर् ऒरुवरे कुरु। अन्दन्द अदिगारिगळिऩ् मऩप्पोक्कैयणुसरित्तु पुत्तरे मूऩ्ऱु विदमाग उबदेसित्तिरुक्कलाम्। अल्लदु पुत्तर् ऒरे विदमाग उबदेसित्तुम् शिष्यर्गळ् पुत्तिदारदम्यत्ताल् मूऩ्ऱुविदमाग पुरिन्दुगॊण्डिरुक् कलाम्। इम्मूऩ्ऱिल् पिरत्यक्षमागवो परोक्षमागवो वॆळिप्पॊरुळ्गळै ऒप्पुक्कॊळ्गिऱ सौत्रान्दिग वैबाषिगर्गळिऩ् मदम् इन्द अदिगरणत्तिलुम्, विज्ञान वादियाऩ योगासारऩिऩ् मदम् अडुत्त अदिगर णत्तिलुम् कण्डिक्कप्पडुगिऱदु। मात्यमिगऩुडैय सूऩ्य वादत्तै यारुमे एऱ्ऱुक्कॊळ्ळमाट्टार्गळादलाल् अदै कण्डिक्क मुयऱ्सि ऎडुत्तुक् कॊळ्ळविल्लै।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-पौत्तर्गळ् उलगत्तै इरण्डु समुदायमागच् चॊल्गिऱार्गळ्। वॆळियिलुळ्ळदु पूद पौदिग समुदायम् उळ्ळेयुळ्ळदु, सित्त सैत्त समुदायम् ऎऩ्ऱु। वॆळिक् कूट्टत्तिऱ्कु नाऩ्गु विद परमाणुक्कळ् कारणम् इवैगळ् सेर्न्दुदाऩ् वॆळि पिरबञ्जम् उळ्ळेयुळ्ळ सित्त सैत्त सङ्गादत्तिऱ्कु ऐन्दु स्कन्दङ्गळ् कारणम् इवैगळ् ऎल्लाम् क्षणिगम् परमाणुक्कळिऩ् सङ्गादम् वॆळि पिरबञ्जम्। स्कन्दङ्गळिऩ् सङ्गादम् उळ् पिरबञ्जम् ऎऩ्बदु सौत्रान्दिग वैबाषिगर्गळिऩ् सित्तान्दम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-असेदऩ वस्तुक्कळ् जडमाऩदाल् ताऩागवे सेरादु स्तिरमाऩ सेदऩऩै अवर्गळ् ऒप्पुक्कॊळ्ळ विल्लै। आगवे सङ्गादम् एऱ्पड इडमिल्लाददाल् अवर्गळ् सॊल्लुवदु पॊरुन्दादु)।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-वैसेषिगऩिऩ् सित्तान्दमाऩदु तुर्युक्तियुडऩ् कूडिऩदायिरुप्पदालुम्, वेदत्तिऱ्कु विरोदमायिरुप् पदालुम्, सिष्टर्गळाल् अङ्गीगरिक्कप्पडाददिऩालुम्, अबेक्षिक्कत् तगुन्ददिल्लैयॆऩ्ऱु सॊल्लप्पट्टदु। अवऩ् (आगासम् मुदलिय सिल पदार्त्तङ्गळुक्कु नित्यत् तऩ्मैयुम् मऱ्ऱवैगळुक्कु नासमुम् उण्डॆऩ्ऱु सॊल्वदाल्) पादि वैनासिगऩ् (नासमुण्डॆऩ्बवऩ्) ऎऩ्ऱु वैनासिगऩ् ऎऩ्ऱ समाऩत्तऩ्मैयैक् कॊण्डु, इप्पॊऴुदु ऎल्लामे नासमडैवदु ऎऩ्ऱु सॊल्गिऱवऩुडैय (पौत्तऩुडैय) सित्तान्दमाऩदु इऩ्ऩमुम् अबेक्षिक्कत्तक्कदिल्लै ऎऩ्ऱ इदै ऎडुत्तुच् चॊल्गिऱोम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अन्द सित्तान्दत्तै अऱिन्दुगॊण्डदिलुळ्ळ वेऱ्ऱुमैयालो शिष्यर्गळुक्कुळ् वेऱुबाट्टिऩालो अदु पलविदमाय् इरुक्किऱदु। अदिल् इन्द वादम् सॆय्गिऱवर्गळ् मूऩ्ऱुबेर् इरुक्किऱार्गळ्। सिलर् ऎल्लावऱ्ऱिऱ्कुमे "इरुक्कुम्" तऩ्मैयुण्डॆऩ्ऱु सॊल्गिऱवर्गळ्। सिलर् विज्ञानम् (अऱिवु) ऎऩ्बदऱ्कु मात्तिरम् "इरुक्कुम्" तऩ्मैयै सॊल्लुगिऱवर्गळ् वेऱु सिलरो ऎल्लावऱ्ऱिऱ्कुमे सूऩ्यत् तऩ्मैयै सॊल्गिऱवर्गळ्।
-</details>
-
-<details><summary>वाचस्पति-मिश्रः - भामती</summary>
-
-अवान्तरसङ्गतिमाह  
-**वैशेषिकराद्धान्त इति ।**  
-वैशेषिकाः खल्वर्धवैनाशिकाः । ते हि परमाण्वाकाशादिक्कालात्ममनसां च सामान्यविशेषसमवायानां च गुणानां च केषाञ्चिन्नित्यत्वमभ्युपेत्य शेषाणां निरन्वयविनाशमुपयन्ति, तेन तेऽर्धवैनाशिकाः । तेन तदुपन्यासो वैनाशिकत्वसाम्येन सर्ववैनाशिकान् स्मारयतीति तदनन्तरं वैनाशिकमतनिराकरणमिति । अर्धवैनाशिकानां स्थिरभाववादिनां समुदायारम्भ उपपद्येतापि, क्षणिकभाववादिनां त्वसौ दूरापेत इत्युपपादयिष्यामः । तेन नतरामित्युक्तम् । तदिदं दूषणाय वैनाशिकमतमुपन्यसितुं तत्प्रकारभेदानाह
-
-**स च बहुप्रकार इति ।**  
-वादिवैचित्र्यात्खलु, केचित्सर्वास्तित्वमेव राद्धान्तं प्रतिपद्यन्ते केचिज्झानमात्रास्तित्वम् । केचित्सर्वशून्यताम् । अथ त्वत्रभवतां सर्वज्ञानां तत्त्वप्रतिपत्तिभेदो न सम्भवति, तत्त्वस्यैकरूप्यादित्येतदपरितोषेणाह
-
-**विनेयभेदाद्वा ।**  
-हीनमध्यमोत्कृष्टधियो हि शिष्या भवन्ति । तत्र ये हीनमतयस्ते सर्वास्तित्ववादेन तदाशयानुरोधाच्छून्यतायामवतार्यन्ते । ये तु मध्यमास्ते ज्ञानमात्रास्तित्वेन शून्यतायामवतार्यन्ते । ये तु प्रकृष्टमतयस्तेभ्यः साक्षादेव शून्यतातत्त्वं प्रतिपाद्यते । यथोक्तं बोधिचित्तविवरणे -“देशना लोकनाथानां सत्त्वाशयवशानुगाः । भिद्यन्ते बहुधा लोक उपायैर्बहुभिः पुनः ॥ १ ॥ गम्भीरोत्तानभेदेन क्वचिच्चोभयलक्षणा । भिन्नापि देशनाभिन्ना शून्यताद्वयलक्षणा” ॥ २ ॥ इति । यद्यपि वैभाषिकसौत्रान्तिकयोरवान्तरमतभेदोऽस्ति, तथापि सर्वास्तितायामस्ति सम्प्रतिपत्तिरित्येकीकृत्योपन्यासः । तथा च त्रित्वमुपपन्नमिति । पृथिवी स्वरस्वभावा, आपः स्नेहस्वभावाः, अग्निरुष्णस्वभावः, वायुरीरणस्वभावः । ईरणं प्रेरणम् । भूतभौतिकानुक्त्वा चित्तचैत्तिकानाह
-</details>
-
 <details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
 
 **समुदाय उभयहेतुकेऽपि** तदप्राप्तिः ॥१८॥ अभिमतफलदानैस्त्वत्कृतैर्विश्वलोके वितृषि गजमुख त्वद्गण्डभेदेन दानम् । गलदलिकुलजुष्टं त्वद्वपुष्येव जीर्यद् ध्वनयति जनतायां नार्तिरस्तीति नूनम् ॥  
@@ -311,6 +199,118 @@ That doctrine is presented in a variety of forms, due either to the difference o
 संघातस्य कार्यहेतुत्वे हि कार्योत्पत्त्यर्थमपेक्षितस्य सिद्धये संहन्त्रा भाव्यम् । न तु स कार्यहेतुः किंतु प्रत्येकसमर्थानाम् आर्थसमाजमात्रमित्यर्थः ।  
 अन्ये च बीजक्षणाः सन्तीति ।  
 भक्षणाद्युपयुक्ता इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
+
+वैशेषिकं निरस्य वैनाशिकं निरस्यति -  
+**समुदाय इति ।**
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+वैशेषिकं निरस्य वैनाशिकं निरस्यति -  
+**समुदाय इति ।**
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+समुदायावुभौ युक्ताव् अयुक्तौ वाऽणुहेतुकः ॥  
+एको ऽपरः स्कन्ध-हेतुर् इत्य् एवं युज्यते द्वयम् ॥ ७ ॥  
+स्थिर-चेतन-राहित्यात् स्वयं वा ऽचेतनत्वतः ॥  
+न स्कन्धानामणूनां वा समुदायो ऽत्र युज्यते ॥ ८ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+समुदायावुभौ युक्तावयुक्तौ वाऽणुहेतुकः ॥  
+एकोऽपरः स्कन्धहेतुरित्येवं युज्यते द्वयम् ॥ ७ ॥  
+स्थिरचेतनराहित्यात्स्वयं वाऽचेतनत्वतः ॥  
+न स्कन्धानामणूनां वा समुदायोऽत्र युज्यते ॥ ८ ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+--वैयासिक-न्यायमाला
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+समुदायङ्गळ् इरण्डुम् पॊरुत्तमुळ्ळवैगळा? अल्लदु पॊरुत्त मऱ्ऱवैगळा? ऒऩ्ऱु अणुक्कळैक् कारणमागयुडैयदु; मऱ्ऱॊऩ्ऱु स्कन्दङ्गळैक् कारण मागयुडैयदु ऎऩ्ऱु इव्विदम् इरण्डुम् पॊरुत्तमे।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+स्तिरमाऩसेदऩऩ् इल्लाददिऩालुम्, ताऩ् असेद ऩमाग इरुप्पदिऩालुम् स्कन्दङ्गळुडैय समुदायमो, अणुक्कळुडैय समुदायमो इङ्गु पॊरुन्दादु।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वैशेषिकराद्धान्तो दुर्युक्ति-योगाद् वेद-विरोधाच् छिष्टापरिग्रहाच् च नापेक्षितव्य इत्य् उक्तम्।  
+सो ऽर्धवैनाशिक इति वैनाशिकत्व-साम्यात् सर्व-वैनाशिकराद्धान्तो नतराम् अपेक्षितव्य इतीदम् इदानीम् उपपादयामः।  
+स च बहु-प्रकारः, प्रतिपत्ति-भेदाद् विनेय-भेदाद् वा। तत्रैते त्रयो वादिनो भवन्ति —  
+केचित् सर्वास्तित्व-वादिनः; केचिद् विज्ञानास्तित्व-मात्र-वादिनः;  
+अन्ये पुनः सर्व-शून्यत्ववादिन इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Thibaut</summary>
+
+The reasons on account of which the doctrine of the Vaiśeshikas cannot be accepted have been stated above. That doctrine may be called semi-destructive (or semi-nihilistic[^fn_2_2_p401_1]). That the more thorough doctrine which teaches universal non-permanency is even less worthy of being taken into consideration, we now proceed to show.
+
+That doctrine is presented in a variety of forms, due either to the difference of the views (maintained by Buddha at different times), or else to the difference of capacity on the part of the disciples (of Buddha). Three principal opinions may, however, be distinguished; the opinion of those who maintain the reality of everything (Realists, sarvāstitvavādin) ; the opinion of those who maintain that thought only is real (Idealists, vijñānavādin) ; and the opinion of those who maintain that everything is void (unreal; Nihilists, śūnyavādin[^fn_2_2_p401_2]). —
+
+[^fn_2_2_p401_1]: Because according to their opinion difference of size constitutes difference of substance, so that the continuous change of size in animal bodies, for instance, involves the continual perishing of old and the continual origination of new substances.
+
+[^fn_2_2_p401_2]: The following notes on Bauddha doctrines are taken exclusively from the commentaries on the Śaṅkarabhāṣya, and no attempt has been made to contrast or reconcile the Brahminical accounts of Bauddha psychology with the teaching of genuine Bauddha books. Cp. on the chief sects of the Buddhistic philosophers the Bauddha chapter of the SarvadanuraasazBgraha.— -The Nihilists are the Mādhyamikas ; the Idealists are the Yogācāras ; the Sautrantikas and the Vaibhāṣikas together constitute the class of the Realists. — I subjoin the account given of those sects in the Brahmavidyābharaṇa. — Buddhasya hi mādhyamika-yogācāra-sautrāntika-vaibhāṣikasaṁjñakāś catvāraḥ śiṣyāḥ. Tatra buddhena prathamazrc yan prati sarvaṁ sunyam ity upadiṣṭaṁ te mādhyamikās te hi guruṇā yathoktaṁ tathaiva jraddhaya gnhitavanta iti krz'tva nāpakr̥ṣṭāḥ punaj ca taduktasyarthasya buddhyanusāreṇākṣepasyākr̥tatvān notkr̥ṣṭabuddhaya iti mādhyamikāḥ. Anyais tu .nshyair guruṇā sarvaśūnyatva upadiṣṭe jñānātiriktasya sarvasya śūnyatvam astu nameti guruktir yoga iti bauddaiḥ paribhāṣitopetā tad upari ca jñānasya tu .ranyatvaw na saṁbhavati tathatve jagadāndhyaprasaṅgāt sunyasiddher apy asawbhavai ceti buddhamate ācāratvena paribhāṣita ākṣepo 'pi kr̥ta iti yogācārāḥ, vijñānamātrāstitvavādinaḥ. Tadanantaram anyaiḥ śiṣyaiḥ pratītisiddhasya kathaṁ śūnyatvaṁ vaktuṁ śakyam ato jñānavad bāhyārtho 'pi satya ity ukte tarhi tathaiva so 'stu, paraṁ tu so 'numeyo na tu pratyakṣa ity ukte tathāṅgīkr̥tyaiva śiṣyamatim anusr̥tya kiyatparyantaṁ sūtraṁ bhaviṣyatīti taiḥ pr̥ṣṭam atas te sautrāntikāḥ. Anye punar yady ayaṁ ghaṭa iti pratitibalad bāhyo 'rtha upeyate tarhi tasyd eva pratiter aparokshatvat sa kathazrc parokṣo 'to bāhyo 'rtho na pratyaksha iti bMsM viruddhety akshipann atas te vaibhāṣikāḥ.
+</details>
+
+<details><summary>मूलम्</summary>
+
+वैशेषिकराद्धान्तो दुर्युक्तियोगाद्वेदविरोधाच्छिष्टापरिग्रहाच्च नापेक्षितव्य इत्युक्तम्। सोऽर्धवैनाशिक इति वैनाशिकत्वसाम्यात्सर्ववैनाशिकराद्धान्तो नतरामपेक्षितव्य इतीदमिदानीमुपपादयामः। स च बहुप्रकारः, प्रतिपत्तिभेदाद्विनेयभेदाद्वा। तत्रैते त्रयो वादिनो भवन्ति — केचित्सर्वास्तित्ववादिनः; केचिद्विज्ञानास्तित्वमात्रवादिनः; अन्ये पुनः सर्वशून्यत्ववादिन इति ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+(पादि वैनासिगऩाऩ नैयायिगऩिऩ् सित्तान् दत्तै कण्डित्तुविट्टु इन्द अदिगरणत्तिल् मुऴु वैनासिगऩाऩ पौत्तरुडैय मदम् कण्डिक्कप् पडुगिऱदु। आगासम् मुदलाऩ सिल वस्तुक्कळै नित्यमाग ऒप्पुक्कॊण्डु सरीरम् मुदलियवऱ्ऱिल् अळवु माऱुम्बॊऴुदु वस्तुवे नासमडैवदागच् चॊल्वदाल् नैयायिगऩ् अर्त्तवैनासिगऩ् ऎल्लाप् पॊरुळुम् क्षणिगम् ऎऩ्ऱु सॊल्लुम् पौत्तऩ् मुऴुवैनासिगऩ्। इरुवरुमे केवलयुक्तियैये पिरमाणमागक् कॊण्डवर्गळ् पौत्तर्गळिल् मूऩ्ऱु पिरिविऩर् उण्डु। उळ्ळुम्, वॆळियिलुम् उळ्ळ ऎल्लाप् पॊरुळ्गळैयुम् क्षणिगमाग ऒप्पुक्कॊळ्बवर् सौत्रान्दिगऩुम् वैबाषिगऩुम् ऒरुवर् अबरोक्षमायुम् मऱ्ऱवर् परोक्षमायुम् ऒप्पुक्कॊळ्वदाल् इरु पिरिवु एऱ्पट्टु विट्टदु। ऎल्लाम् विज्ञाऩम् ताऩ् ऎऩ्ऱु सॊल्बवर् योगासारऩ् ऎल्लाम् सूऩ्यम् ऎऩ्ऱु सॊल्बवर् मात्यमिगऩ्। इम्मूवरुक्कुम् पुत्तर् ऒरुवरे कुरु। अन्दन्द अदिगारिगळिऩ् मऩप्पोक्कैयणुसरित्तु पुत्तरे मूऩ्ऱु विदमाग उबदेसित्तिरुक्कलाम्। अल्लदु पुत्तर् ऒरे विदमाग उबदेसित्तुम् शिष्यर्गळ् पुत्तिदारदम्यत्ताल् मूऩ्ऱुविदमाग पुरिन्दुगॊण्डिरुक् कलाम्। इम्मूऩ्ऱिल् पिरत्यक्षमागवो परोक्षमागवो वॆळिप्पॊरुळ्गळै ऒप्पुक्कॊळ्गिऱ सौत्रान्दिग वैबाषिगर्गळिऩ् मदम् इन्द अदिगरणत्तिलुम्, विज्ञान वादियाऩ योगासारऩिऩ् मदम् अडुत्त अदिगर णत्तिलुम् कण्डिक्कप्पडुगिऱदु। मात्यमिगऩुडैय सूऩ्य वादत्तै यारुमे एऱ्ऱुक्कॊळ्ळमाट्टार्गळादलाल् अदै कण्डिक्क मुयऱ्सि ऎडुत्तुक् कॊळ्ळविल्लै।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+पौत्तर्गळ् उलगत्तै इरण्डु समुदायमागच् चॊल्गिऱार्गळ्। वॆळियिलुळ्ळदु पूद पौदिग समुदायम् उळ्ळेयुळ्ळदु, सित्त सैत्त समुदायम् ऎऩ्ऱु। वॆळिक् कूट्टत्तिऱ्कु नाऩ्गु विद परमाणुक्कळ् कारणम् इवैगळ् सेर्न्दुदाऩ् वॆळि पिरबञ्जम् उळ्ळेयुळ्ळ सित्त सैत्त सङ्गादत्तिऱ्कु ऐन्दु स्कन्दङ्गळ् कारणम् इवैगळ् ऎल्लाम् क्षणिगम् परमाणुक्कळिऩ् सङ्गादम् वॆळि पिरबञ्जम्। स्कन्दङ्गळिऩ् सङ्गादम् उळ् पिरबञ्जम् ऎऩ्बदु सौत्रान्दिग वैबाषिगर्गळिऩ् सित्तान्दम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+असेदऩ वस्तुक्कळ् जडमाऩदाल् ताऩागवे सेरादु स्तिरमाऩ सेदऩऩै अवर्गळ् ऒप्पुक्कॊळ्ळ विल्लै। आगवे सङ्गादम् एऱ्पड इडमिल्लाददाल् अवर्गळ् सॊल्लुवदु पॊरुन्दादु)।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+वैसेषिगऩिऩ् सित्तान्दमाऩदु तुर्युक्तियुडऩ् कूडिऩदायिरुप्पदालुम्, वेदत्तिऱ्कु विरोदमायिरुप् पदालुम्, सिष्टर्गळाल् अङ्गीगरिक्कप्पडाददिऩालुम्, अबेक्षिक्कत् तगुन्ददिल्लैयॆऩ्ऱु सॊल्लप्पट्टदु। अवऩ् (आगासम् मुदलिय सिल पदार्त्तङ्गळुक्कु नित्यत् तऩ्मैयुम् मऱ्ऱवैगळुक्कु नासमुम् उण्डॆऩ्ऱु सॊल्वदाल्) पादि वैनासिगऩ् (नासमुण्डॆऩ्बवऩ्) ऎऩ्ऱु वैनासिगऩ् ऎऩ्ऱ समाऩत्तऩ्मैयैक् कॊण्डु, इप्पॊऴुदु ऎल्लामे नासमडैवदु ऎऩ्ऱु सॊल्गिऱवऩुडैय (पौत्तऩुडैय) सित्तान्दमाऩदु इऩ्ऩमुम् अबेक्षिक्कत्तक्कदिल्लै ऎऩ्ऱ इदै ऎडुत्तुच् चॊल्गिऱोम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अन्द सित्तान्दत्तै अऱिन्दुगॊण्डदिलुळ्ळ वेऱ्ऱुमैयालो शिष्यर्गळुक्कुळ् वेऱुबाट्टिऩालो अदु पलविदमाय् इरुक्किऱदु। अदिल् इन्द वादम् सॆय्गिऱवर्गळ् मूऩ्ऱुबेर् इरुक्किऱार्गळ्। सिलर् ऎल्लावऱ्ऱिऱ्कुमे "इरुक्कुम्" तऩ्मैयुण्डॆऩ्ऱु सॊल्गिऱवर्गळ्। सिलर् विज्ञानम् (अऱिवु) ऎऩ्बदऱ्कु मात्तिरम् "इरुक्कुम्" तऩ्मैयै सॊल्लुगिऱवर्गळ् वेऱु सिलरो ऎल्लावऱ्ऱिऱ्कुमे सूऩ्यत् तऩ्मैयै सॊल्गिऱवर्गळ्।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
+
+अवान्तरसङ्गतिमाह  
+**वैशेषिकराद्धान्त इति ।**  
+वैशेषिकाः खल्वर्धवैनाशिकाः । ते हि परमाण्वाकाशादिक्कालात्ममनसां च सामान्यविशेषसमवायानां च गुणानां च केषाञ्चिन्नित्यत्वमभ्युपेत्य शेषाणां निरन्वयविनाशमुपयन्ति, तेन तेऽर्धवैनाशिकाः । तेन तदुपन्यासो वैनाशिकत्वसाम्येन सर्ववैनाशिकान् स्मारयतीति तदनन्तरं वैनाशिकमतनिराकरणमिति । अर्धवैनाशिकानां स्थिरभाववादिनां समुदायारम्भ उपपद्येतापि, क्षणिकभाववादिनां त्वसौ दूरापेत इत्युपपादयिष्यामः । तेन नतरामित्युक्तम् । तदिदं दूषणाय वैनाशिकमतमुपन्यसितुं तत्प्रकारभेदानाह
+
+**स च बहुप्रकार इति ।**  
+वादिवैचित्र्यात्खलु, केचित्सर्वास्तित्वमेव राद्धान्तं प्रतिपद्यन्ते केचिज्झानमात्रास्तित्वम् । केचित्सर्वशून्यताम् । अथ त्वत्रभवतां सर्वज्ञानां तत्त्वप्रतिपत्तिभेदो न सम्भवति, तत्त्वस्यैकरूप्यादित्येतदपरितोषेणाह
+
+**विनेयभेदाद्वा ।**  
+हीनमध्यमोत्कृष्टधियो हि शिष्या भवन्ति । तत्र ये हीनमतयस्ते सर्वास्तित्ववादेन तदाशयानुरोधाच्छून्यतायामवतार्यन्ते । ये तु मध्यमास्ते ज्ञानमात्रास्तित्वेन शून्यतायामवतार्यन्ते । ये तु प्रकृष्टमतयस्तेभ्यः साक्षादेव शून्यतातत्त्वं प्रतिपाद्यते । यथोक्तं बोधिचित्तविवरणे -“देशना लोकनाथानां सत्त्वाशयवशानुगाः । भिद्यन्ते बहुधा लोक उपायैर्बहुभिः पुनः ॥ १ ॥ गम्भीरोत्तानभेदेन क्वचिच्चोभयलक्षणा । भिन्नापि देशनाभिन्ना शून्यताद्वयलक्षणा” ॥ २ ॥ इति । यद्यपि वैभाषिकसौत्रान्तिकयोरवान्तरमतभेदोऽस्ति, तथापि सर्वास्तितायामस्ति सम्प्रतिपत्तिरित्येकीकृत्योपन्यासः । तथा च त्रित्वमुपपन्नमिति । पृथिवी स्वरस्वभावा, आपः स्नेहस्वभावाः, अग्निरुष्णस्वभावः, वायुरीरणस्वभावः । ईरणं प्रेरणम् । भूतभौतिकानुक्त्वा चित्तचैत्तिकानाह
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>

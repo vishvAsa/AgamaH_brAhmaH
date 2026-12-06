@@ -437,7 +437,7 @@ A doubt then arises whether the eater be Agni or the individual soul or the high
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किं तावत्-प्राप्तम् ? अग्निर् अत्तेति।
+किं तावत् प्राप्तम् ? अग्निर् अत्तेति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

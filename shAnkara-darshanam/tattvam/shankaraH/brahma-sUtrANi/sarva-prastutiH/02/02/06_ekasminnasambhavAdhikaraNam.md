@@ -93,78 +93,6 @@ After the refutation of the Bauddhas the Jaina doctrine is taken up for discussi
 **नैकस्मिन्नसम्भवात् ।**
 </details>
 
-<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
-
-**नैकस्मिन्नसम्भवात् ।**
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-एवं मुक्तकच्छमते निरस्ते मुक्ताम्बराणां बुद्धिस्थत्वात्तन्मतं निरस्यति -  
-**नैकस्मिन्निति ।**
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-निरस्तः सुगत-समयः। विवसन-समय इदानीं निरस्यते। सप्त चैषां पदार्थाः सम्मताः —  
-जीवाजीवास्रव-संवर-निर्जर-बन्ध-मोक्षा नाम।  
-संक्षेपतस् तु द्वावेव पदार्थौ जीवाजीवाख्यौ, यथायोगं तयोर् एवेतरान्तर्भावात् — इति मन्यन्ते।  
-तयोर् इमम् अपरं प्रपञ्चमाचक्षते, पञ्चास्तिकाया नाम —  
-जीवास्तिकायः पुद्गलास्तिकायो धर्मास्तिकायो ऽधर्मास्तिकाय आकाशास्तिकायश् चेति।  
-सर्वेषामप्येषाम् अवान्तर-भेदान् बहु-विधान्स्वसमय-परिकल्पितान् वर्णयन्ति।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Thibaut</summary>
-
-Having disposed of the Bauddha doctrine we now turn to the system of the Gymnosophists (Jainas).
-
-The Jainas acknowledge seven categories (tattvas), viz. soul (jīva), non-soul (ajīva), the issuing outward (āsrava), restraint (saṁvara), destruction (nirjara), bondage (bandha), and release (moksha) [^fn_416]. Shortly it may be said that they acknowledge two categories, viz. soul and non-soul, since the five other categories may be subsumed under these two.
-
-They also set forth a set of categories different from the two mentioned. They teach that there are five so-called astikāyas ('existing bodies,' i.e. categories), viz. the categories of soul (jīva), body (pudgala), merit (dharma), demerit (adharma), and space (ākāśa). All these categories they again subdivide in various fanciful ways [^fn_417].
-
-[^fn_416]: 428:1 Soul and non-soul are the enjoying souls and the objects of their enjoyment; āsrava is the forward movement of the senses towards their objects; saṁvara is the restraint of the activity of the senses; nirjara is self-mortification by which sin is destroyed; the works constitute bondage; and release is the ascending of the soul, after bondage has ceased, to the highest regions. For the details, see Professor Cowell's translation of the Ārhata chapter of the Sarvadarśaṇasaṁgraha.
-
-[^fn_417]: 429:1 Cp. translation of Sarvadarśaṇasaṁgraha, p. 59.
-</details>
-
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-The view of Buddha has been disproved. Now is being invalidated the view of the naked ones (Jainas). The categories approved by them are seven—called (1) the soul (experiencer), (2) non-soul (the experienced objects), (3) impulsion (of sense-organs towards objects), (4) control (of senses and organs), (5) austerities (which completely demolish merit and demerit through experience of happiness and sorrow), (6) bondage (action), (7) liberation (a continuous upward movement). In brief, there are only two categories—soul and non-soul, for the others get included, as best they can, in these two only. This is how they think. They speak of these two in another way thus: There are five categories called asti-kāyas—the category of soul, the category of body (combination of atoms), the category of merit, the category of demerit, and the category of space (want of hindrance). They describe many subsidiary divisions of each one of these according to the assumptions of their own doctrine. And in all cases they apply this logic of what they call the logic with seven facets: (1) somehow (may be it) exists, (2) somehow (may be it) does not exist, (3) somehow exists and does not exist, (4) somehow indescribable, (5) somehow exists and is indescribable, (6) somehow does not exist and is indescribable, (7) somehow exists, does not exist, and is indescribable. Thus they apply this logic with seven facets (sapta-bhaṅgi-naya) to unity and permanence as well.footnote{Unity and permanence somehow may exist, may not exist, may both exist and not exist, and so on. When the intention is to speak of a thing as successively existing and non-existing, they use the third mood. But when the intention is to speak of existence and non-existence simultaneously, the two states being inexpressible at the same time, they call it indescribable.}
-</details>
-
-<details><summary>मूलम्</summary>
-
-निरस्तः सुगतसमयः। विवसनसमय इदानीं निरस्यते। सप्त चैषां पदार्थाः सम्मताः — जीवाजीवास्रवसंवरनिर्जरबन्धमोक्षा नाम। संक्षेपतस्तु द्वावेव पदार्थौ जीवाजीवाख्यौ, यथायोगं तयोरेवेतरान्तर्भावात् — इति मन्यन्ते। तयोरिममपरं प्रपञ्चमाचक्षते, पञ्चास्तिकाया नाम — जीवास्तिकायः पुद्गलास्तिकायो धर्मास्तिकायोऽधर्मास्तिकाय आकाशास्तिकायश्चेति। सर्वेषामप्येषामवान्तरभेदान्बहुविधान्स्वसमयपरिकल्पितान्वर्णयन्ति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-(कच्चमिल्लाद पौत्तर्गळिऩ् मदत्तै निरागरित् तुविट्टु वस्तिरमे इल्लाद जैऩर्गळिऩ् मदम् निरागरिक्कप्पडुगिऱदु। इवर्गळ् जीवऩ् अजीवम् (जडम्) ऎऩ्ऱु इरण्डु पदार्त्तङ्गळै ऒप्पुक्कॊळ्गिऱार्गळ्। इवैगळैये आऱुविदमागवुम्, मेलुम् पऱ्पल विदमागवुम् वर्णिक्किऱार्गळ्। ऎन्दप् पदार्त्तमुम् ऒरे तऩ्मैयुळ्ळदाग इल्लै। ऎल्लाम् कॊञ्जम् इरुक्किऱदु। कॊञ्जम् इल्लै मुदलाऩ एऴु तऩ्मैगळ् उळ्ळदु ऎऩ्ऱु सॊल्वदाल् इवर्गळुक्कु अनैगान्द वादिगळ् ऎऩ्ऱु पॆयर्। इवर्गळुडैय प्रक्रियैक्कु सप्त पङ्गीन्यायम् ऎऩ्ऱु पॆयर्। जीवऩुक्कु अवयवङ् गळुण्डु सरीरत्तिऩ्। परिमाणमुळ्ळवऩ्। तण्णीरुक् कडियिल् उळ्ळ सुरैक्कायैप्पोल इन्द उलगत्तै विट्टु मेले किळम्बि ऎप्पॊऴुदुम् उयरे पोय्क् कॊण्डिरुप्पदु मोक्षम्। इदुदाऩ् जैऩमदम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इदु सरियल्ल। ऒरे पॊरुळिल् ऒऩ्ऱुक्कॊऩ्ऱु विरुत्तमाऩ एऴु तऩ्मैगळ् इरुक्क मुडियादु। जीवऩुक्कु अवयवमिरुन्दाल् नासम् एऱ्पडुम्। यार् मोक्षत्तै अडैवार्? आगैयाल् जैऩमदम् युक्तिक्कुम् अऩुबवत्तिऱ्कुम् पॊरुन्दादु)।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-सुगत् समयम् निरागरिक्कप्पट्टुविट्टदु। इप्पॊऴुदु विवसऩर्गळुडैय (वस्तिरमिल्लाद जैऩर्गळुडैय) समयम् निरागरिक्कप्पडुगिऱदु।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इवर्गळ् ऒप्पुक्कॊळ्ळुम् पदार्त्तङ्गळ् एऴु: १। जीवऩ् (सेदऩऩ्), २। अजीवम् (जडम्), ३। आस्रवम् (इन्दिरियङ्गळिऩ् पिरविरुत्ति), ४। संवरम् (इदै यडक्कुम् यमम् नियमम् मुदलियदु), ५। निर्जरम् (तोषत्तैप् पोक्कक्कूडियदु), ६। पन्दम् (पन्दत्तिऱ्कुक् कारणमाऩ कर्मा), ७। मोक्षम् (पन्दत्तिलिरुन्दु विडुदलै), सुरुक्किऩालो, जीवऩ् अजीवम् ऎऩ्ऱु पदार्त्तङ्गळ् इरण्डेदाऩ्, अवैगळुक्कुळ्ळेये उसिदम् पोल मऱ्ऱवैगळ् उळ्ळडङ्गक् कूडियदाल्, ऎऩ्ऱु ऎण्णुगिऱार्गळ्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अव्विरण्डिऱ्कुम् वेऱु विदमाऩ इन्द विरिवैयुम् सॊल्गिऱार्गळ्। "अस्तिगायङ्गळ्" (पदार्त् तङ्गळ्) ऐन्दु: १। जीव अस्तिगायम्, २। पुत्कल (परमाणुक् कळिऩ् कूट्टम् आगिय) अस्तिगायम्, ३। तर्म अस्तिगायम्, ४। अदर्म अस्तिगायम्, ५। आगास अस्तिगायम् ऎऩ्ऱु इवै ऎल्लावऱ्ऱिऱ्कुमे पलविद उळ्बिरिवुगळै अवर्गळ् मदत्तिल् कल्बित्तु वर्णिक्किऱार्गळ्।
-</details>
-
 <details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
 
 नैकस्मिन्नसंभवात् ॥३३॥ एकरूपब्रह्मसमन्वयविरोध्यनेकान्तवादभङ्गस्य बुद्धिसन्निधानलक्षणां संगतिमाह –  
@@ -255,6 +183,78 @@ The view of Buddha has been disproved. Now is being invalidated the view of the 
 नन्वस्ति स्यादिति ।  
 अस्तीति वर्तमानत्वं बोध्यते स्यादिति कालत्रयाऽनवमर्शिविधेयत्वम् । तयोः परस्परविरुद्धयोः कथमेकस्मिन्नर्थे पर्यवसानं युगपद्बोध्यत्वमित्यर्थः ॥३३॥३४॥३५॥३६॥  
 इति षष्ठमेकस्मिन्नसंभवाधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
+
+**नैकस्मिन्नसम्भवात् ।**
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+एवं मुक्तकच्छमते निरस्ते मुक्ताम्बराणां बुद्धिस्थत्वात्तन्मतं निरस्यति -  
+**नैकस्मिन्निति ।**
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+निरस्तः सुगत-समयः। विवसन-समय इदानीं निरस्यते। सप्त चैषां पदार्थाः सम्मताः —  
+जीवाजीवास्रव-संवर-निर्जर-बन्ध-मोक्षा नाम।  
+संक्षेपतस् तु द्वावेव पदार्थौ जीवाजीवाख्यौ, यथायोगं तयोर् एवेतरान्तर्भावात् — इति मन्यन्ते।  
+तयोर् इमम् अपरं प्रपञ्चमाचक्षते, पञ्चास्तिकाया नाम —  
+जीवास्तिकायः पुद्गलास्तिकायो धर्मास्तिकायो ऽधर्मास्तिकाय आकाशास्तिकायश् चेति।  
+सर्वेषामप्येषाम् अवान्तर-भेदान् बहु-विधान्स्वसमय-परिकल्पितान् वर्णयन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Thibaut</summary>
+
+Having disposed of the Bauddha doctrine we now turn to the system of the Gymnosophists (Jainas).
+
+The Jainas acknowledge seven categories (tattvas), viz. soul (jīva), non-soul (ajīva), the issuing outward (āsrava), restraint (saṁvara), destruction (nirjara), bondage (bandha), and release (moksha) [^fn_416]. Shortly it may be said that they acknowledge two categories, viz. soul and non-soul, since the five other categories may be subsumed under these two.
+
+They also set forth a set of categories different from the two mentioned. They teach that there are five so-called astikāyas ('existing bodies,' i.e. categories), viz. the categories of soul (jīva), body (pudgala), merit (dharma), demerit (adharma), and space (ākāśa). All these categories they again subdivide in various fanciful ways [^fn_417].
+
+[^fn_416]: 428:1 Soul and non-soul are the enjoying souls and the objects of their enjoyment; āsrava is the forward movement of the senses towards their objects; saṁvara is the restraint of the activity of the senses; nirjara is self-mortification by which sin is destroyed; the works constitute bondage; and release is the ascending of the soul, after bondage has ceased, to the highest regions. For the details, see Professor Cowell's translation of the Ārhata chapter of the Sarvadarśaṇasaṁgraha.
+
+[^fn_417]: 429:1 Cp. translation of Sarvadarśaṇasaṁgraha, p. 59.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The view of Buddha has been disproved. Now is being invalidated the view of the naked ones (Jainas). The categories approved by them are seven—called (1) the soul (experiencer), (2) non-soul (the experienced objects), (3) impulsion (of sense-organs towards objects), (4) control (of senses and organs), (5) austerities (which completely demolish merit and demerit through experience of happiness and sorrow), (6) bondage (action), (7) liberation (a continuous upward movement). In brief, there are only two categories—soul and non-soul, for the others get included, as best they can, in these two only. This is how they think. They speak of these two in another way thus: There are five categories called asti-kāyas—the category of soul, the category of body (combination of atoms), the category of merit, the category of demerit, and the category of space (want of hindrance). They describe many subsidiary divisions of each one of these according to the assumptions of their own doctrine. And in all cases they apply this logic of what they call the logic with seven facets: (1) somehow (may be it) exists, (2) somehow (may be it) does not exist, (3) somehow exists and does not exist, (4) somehow indescribable, (5) somehow exists and is indescribable, (6) somehow does not exist and is indescribable, (7) somehow exists, does not exist, and is indescribable. Thus they apply this logic with seven facets (sapta-bhaṅgi-naya) to unity and permanence as well.footnote{Unity and permanence somehow may exist, may not exist, may both exist and not exist, and so on. When the intention is to speak of a thing as successively existing and non-existing, they use the third mood. But when the intention is to speak of existence and non-existence simultaneously, the two states being inexpressible at the same time, they call it indescribable.}
+</details>
+
+<details><summary>मूलम्</summary>
+
+निरस्तः सुगतसमयः। विवसनसमय इदानीं निरस्यते। सप्त चैषां पदार्थाः सम्मताः — जीवाजीवास्रवसंवरनिर्जरबन्धमोक्षा नाम। संक्षेपतस्तु द्वावेव पदार्थौ जीवाजीवाख्यौ, यथायोगं तयोरेवेतरान्तर्भावात् — इति मन्यन्ते। तयोरिममपरं प्रपञ्चमाचक्षते, पञ्चास्तिकाया नाम — जीवास्तिकायः पुद्गलास्तिकायो धर्मास्तिकायोऽधर्मास्तिकाय आकाशास्तिकायश्चेति। सर्वेषामप्येषामवान्तरभेदान्बहुविधान्स्वसमयपरिकल्पितान्वर्णयन्ति ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+(कच्चमिल्लाद पौत्तर्गळिऩ् मदत्तै निरागरित् तुविट्टु वस्तिरमे इल्लाद जैऩर्गळिऩ् मदम् निरागरिक्कप्पडुगिऱदु। इवर्गळ् जीवऩ् अजीवम् (जडम्) ऎऩ्ऱु इरण्डु पदार्त्तङ्गळै ऒप्पुक्कॊळ्गिऱार्गळ्। इवैगळैये आऱुविदमागवुम्, मेलुम् पऱ्पल विदमागवुम् वर्णिक्किऱार्गळ्। ऎन्दप् पदार्त्तमुम् ऒरे तऩ्मैयुळ्ळदाग इल्लै। ऎल्लाम् कॊञ्जम् इरुक्किऱदु। कॊञ्जम् इल्लै मुदलाऩ एऴु तऩ्मैगळ् उळ्ळदु ऎऩ्ऱु सॊल्वदाल् इवर्गळुक्कु अनैगान्द वादिगळ् ऎऩ्ऱु पॆयर्। इवर्गळुडैय प्रक्रियैक्कु सप्त पङ्गीन्यायम् ऎऩ्ऱु पॆयर्। जीवऩुक्कु अवयवङ् गळुण्डु सरीरत्तिऩ्। परिमाणमुळ्ळवऩ्। तण्णीरुक् कडियिल् उळ्ळ सुरैक्कायैप्पोल इन्द उलगत्तै विट्टु मेले किळम्बि ऎप्पॊऴुदुम् उयरे पोय्क् कॊण्डिरुप्पदु मोक्षम्। इदुदाऩ् जैऩमदम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इदु सरियल्ल। ऒरे पॊरुळिल् ऒऩ्ऱुक्कॊऩ्ऱु विरुत्तमाऩ एऴु तऩ्मैगळ् इरुक्क मुडियादु। जीवऩुक्कु अवयवमिरुन्दाल् नासम् एऱ्पडुम्। यार् मोक्षत्तै अडैवार्? आगैयाल् जैऩमदम् युक्तिक्कुम् अऩुबवत्तिऱ्कुम् पॊरुन्दादु)।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+सुगत् समयम् निरागरिक्कप्पट्टुविट्टदु। इप्पॊऴुदु विवसऩर्गळुडैय (वस्तिरमिल्लाद जैऩर्गळुडैय) समयम् निरागरिक्कप्पडुगिऱदु।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इवर्गळ् ऒप्पुक्कॊळ्ळुम् पदार्त्तङ्गळ् एऴु: १। जीवऩ् (सेदऩऩ्), २। अजीवम् (जडम्), ३। आस्रवम् (इन्दिरियङ्गळिऩ् पिरविरुत्ति), ४। संवरम् (इदै यडक्कुम् यमम् नियमम् मुदलियदु), ५। निर्जरम् (तोषत्तैप् पोक्कक्कूडियदु), ६। पन्दम् (पन्दत्तिऱ्कुक् कारणमाऩ कर्मा), ७। मोक्षम् (पन्दत्तिलिरुन्दु विडुदलै), सुरुक्किऩालो, जीवऩ् अजीवम् ऎऩ्ऱु पदार्त्तङ्गळ् इरण्डेदाऩ्, अवैगळुक्कुळ्ळेये उसिदम् पोल मऱ्ऱवैगळ् उळ्ळडङ्गक् कूडियदाल्, ऎऩ्ऱु ऎण्णुगिऱार्गळ्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अव्विरण्डिऱ्कुम् वेऱु विदमाऩ इन्द विरिवैयुम् सॊल्गिऱार्गळ्। "अस्तिगायङ्गळ्" (पदार्त् तङ्गळ्) ऐन्दु: १। जीव अस्तिगायम्, २। पुत्कल (परमाणुक् कळिऩ् कूट्टम् आगिय) अस्तिगायम्, ३। तर्म अस्तिगायम्, ४। अदर्म अस्तिगायम्, ५। आगास अस्तिगायम् ऎऩ्ऱु इवै ऎल्लावऱ्ऱिऱ्कुमे पलविद उळ्बिरिवुगळै अवर्गळ् मदत्तिल् कल्बित्तु वर्णिक्किऱार्गळ्।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -426,34 +426,6 @@ With regard to this we say: This assumption is not justifiable. Why?
 
 **य एते सप्त पदार्था इति ।**  
 शेषमतिरोहितार्थम् ॥ ३३ ॥
-</details>
-
-<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
-
-नास्थिर इति ॥३४॥  
-आगमापाय्यवयवानामनात्मत्वं भाष्योक्तं तदा युज्यते , यदि नित्य आत्मेति पराभ्युपगमः ; इतरथा इष्टप्रसङ्गादारब्धावयविन एवात्मत्वेनावयवानामनात्मत्वादित्यभिप्रेत्याह –
-
-**आत्मन इति ।**  
-आत्मानिरूपणमपि भाष्ये प्रसज्यमानमिष्टमित्याशङ्क्याह –  
-अनिरूपणेनेति ।  
-सिग् वस्त्रं विगतं येभ्यस्ते विसिचः ॥३५॥  
-देहान्तराप्रवेशान्मोक्षावस्थं परिमाणमन्त्यं , तस्य नित्यत्वादाद्यमध्यमयोर्नित्यत्वानुमाने परिमाणत्रयप्रसङ्गात्कथम् एकरूपपरिमाणात्मकाविशेषापादनमित्याशङ्क्याह –  
-एवं हीति ।  
-नाद्यमध्यमपरिमाणयोर्नित्यत्वमापाद्यते , किं त्वाद्यमध्यमयोः कालयोरन्त्यपरिमाणस्यानुवृत्तिरित्यर्थः । यदि प्रागप्यासीत्तर्ह्यभूत्वा न भवतीत्यर्थः ।  
-नन्वन्त्यपरिमाणस्य कालत्रयेऽनुवृत्तावपि देहभेदप्राप्तिकालेष्वात्मनः परिमाणान्तराणि किं न स्युरत आह –  
-न चेति ।  
-परिमाणभेदे द्रव्यभेदप्रसङ्गादित्यर्थः । भाष्यकारेणात्मगताद्यमध्यमपरिमाणे नित्ये , आत्मपरिमाणत्वादन्त्यपरिमाणवत्ततश्चैकपरिमाणतेत्येकं व्याख्यानं कृतम् । अपरं च मोक्षकालगतात्मपरिमाणस्यावस्थितत्वान्नियतत्वात्पूर्वयोरप्याद्यमध्यमकालयोरवस्थितपरिमाण एव जीवः स्यादिति। तत्र द्वितीयव्याख्या त्वेन विशदिता ।  
-आद्यव्याख्यामुभयपरिमाणनित्यत्वस्यान्त्यपरिमाणदृष्टान्तेनापाद्यत्वादुभयनित्यत्वादिति सिद्धवत्सूत्रे हेतुनिर्देशायोगमाशङ्क्याह –  
-अत्र चोभयोरिति ।  
-अत्र चेति सूत्रे इत्यर्थः ।  
-नन्वादिमध्यमान्तिमपरिमाणानां नित्यत्वे आपतिते परिमाणत्रयवत्त्वमात्मनः स्यात् , कुत एकपरिमाणताऽऽपाद्यते ? अत आह –  
-एकशरीरेति ।  
-त्रयाणां परिमाणानां सर्वशरीरेषु समत्वात्सर्वशरीरेष्वेकरूपपरिमाणताऽऽत्मनः स्यादिति। दीप्यं व्याख्येयमित्यर्थः ।  
-द्वितीयव्याख्यायां - सर्वदा परिमाणैक्यस्यैवापाद्यत्वात्सूत्रगतोभयशब्देन न परिमाणद्वयमभिधीयते , किंत्वाद्यमध्यमकालौ ; ततश्चाद्यमध्यमकालयोरुभयोः परिमाणनित्यत्वादित्येवं रूपे हेतुं योजयति भाष्यकार इत्याह –  
-द्वितीये त्विति ।  
-अस्यां व्याख्यायामविशेषशब्देन न परिमाणत्रयस्य सर्वशरीरेषु तुल्यत्वमापाद्यते , किंतु यदैकशरीरे परिमाणतामात्रं सर्वशरीरेष्वापाद्यते तदाऽणुर्महान्वाऽत्मा सर्वदेहेषु स्यादित्येवंरूपमित्याह –  
-एकशरीरेति ॥  
-इति षष्ठमेकस्मिन्नसंभवाधिकरणम् ॥
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -1007,6 +979,12 @@ It may be held that the soul has infinite parts; these parts get condensed in a 
 **अपि च शरीरमात्रेति ॥ ३४ ॥**
 </details>
 
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+नास्थिर इति ॥३४॥  
+आगमापाय्यवयवानामनात्मत्वं भाष्योक्तं तदा युज्यते , यदि नित्य आत्मेति पराभ्युपगमः ; इतरथा इष्टप्रसङ्गादारब्धावयविन एवात्मत्वेनावयवानामनात्मत्वादित्यभिप्रेत्याह –
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 यथा दीपावयवानां घटे सङ्कोचो गेहे विकासस्तथा जीवावयवानामिति देहमानत्वनियमं शङ्कते -  
@@ -1375,6 +1353,31 @@ Or the explanation will be this: Under the previous aphorism the doubt raised wa
 
 **अथवेति ।**  
 पूर्वसूत्रप्रसञ्जितायां जीवानित्यतायां बौद्धवत्सन्ताननित्यतामाशङ्क्येदं सूत्रम् “न च पर्यायादप्यविरोधो विकारादिभ्यः”(ब्र. सू. २ । २ । ३५) । न च पर्यायात्परिमाणानवस्थानेऽपि सन्तानाभ्युपगमेनात्मनो नित्यत्वादविरोधो बन्धमोक्षयोः । कुतः । परिणामादिभ्यो दोषेभ्यः । सन्तानस्य वस्तुत्वे परिणामस्ततश्चर्मवदनित्यत्वादिदोषप्रसङ्गः । अवस्तुत्वे चादिग्रहणसूचितो नैरात्म्यापत्तिदोषप्रसङ्ग इति । विसिचो विवसनाः ॥ ३५ ॥
+</details>
+
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**आत्मन इति ।**  
+आत्मानिरूपणमपि भाष्ये प्रसज्यमानमिष्टमित्याशङ्क्याह –  
+अनिरूपणेनेति ।  
+सिग् वस्त्रं विगतं येभ्यस्ते विसिचः ॥३५॥  
+देहान्तराप्रवेशान्मोक्षावस्थं परिमाणमन्त्यं , तस्य नित्यत्वादाद्यमध्यमयोर्नित्यत्वानुमाने परिमाणत्रयप्रसङ्गात्कथम् एकरूपपरिमाणात्मकाविशेषापादनमित्याशङ्क्याह –  
+एवं हीति ।  
+नाद्यमध्यमपरिमाणयोर्नित्यत्वमापाद्यते , किं त्वाद्यमध्यमयोः कालयोरन्त्यपरिमाणस्यानुवृत्तिरित्यर्थः । यदि प्रागप्यासीत्तर्ह्यभूत्वा न भवतीत्यर्थः ।  
+नन्वन्त्यपरिमाणस्य कालत्रयेऽनुवृत्तावपि देहभेदप्राप्तिकालेष्वात्मनः परिमाणान्तराणि किं न स्युरत आह –  
+न चेति ।  
+परिमाणभेदे द्रव्यभेदप्रसङ्गादित्यर्थः । भाष्यकारेणात्मगताद्यमध्यमपरिमाणे नित्ये , आत्मपरिमाणत्वादन्त्यपरिमाणवत्ततश्चैकपरिमाणतेत्येकं व्याख्यानं कृतम् । अपरं च मोक्षकालगतात्मपरिमाणस्यावस्थितत्वान्नियतत्वात्पूर्वयोरप्याद्यमध्यमकालयोरवस्थितपरिमाण एव जीवः स्यादिति। तत्र द्वितीयव्याख्या त्वेन विशदिता ।  
+आद्यव्याख्यामुभयपरिमाणनित्यत्वस्यान्त्यपरिमाणदृष्टान्तेनापाद्यत्वादुभयनित्यत्वादिति सिद्धवत्सूत्रे हेतुनिर्देशायोगमाशङ्क्याह –  
+अत्र चोभयोरिति ।  
+अत्र चेति सूत्रे इत्यर्थः ।  
+नन्वादिमध्यमान्तिमपरिमाणानां नित्यत्वे आपतिते परिमाणत्रयवत्त्वमात्मनः स्यात् , कुत एकपरिमाणताऽऽपाद्यते ? अत आह –  
+एकशरीरेति ।  
+त्रयाणां परिमाणानां सर्वशरीरेषु समत्वात्सर्वशरीरेष्वेकरूपपरिमाणताऽऽत्मनः स्यादिति। दीप्यं व्याख्येयमित्यर्थः ।  
+द्वितीयव्याख्यायां - सर्वदा परिमाणैक्यस्यैवापाद्यत्वात्सूत्रगतोभयशब्देन न परिमाणद्वयमभिधीयते , किंत्वाद्यमध्यमकालौ ; ततश्चाद्यमध्यमकालयोरुभयोः परिमाणनित्यत्वादित्येवं रूपे हेतुं योजयति भाष्यकार इत्याह –  
+द्वितीये त्विति ।  
+अस्यां व्याख्यायामविशेषशब्देन न परिमाणत्रयस्य सर्वशरीरेषु तुल्यत्वमापाद्यते , किंतु यदैकशरीरे परिमाणतामात्रं सर्वशरीरेष्वापाद्यते तदाऽणुर्महान्वाऽत्मा सर्वदेहेषु स्यादित्येवंरूपमित्याह –  
+एकशरीरेति ॥  
+इति षष्ठमेकस्मिन्नसंभवाधिकरणम् ॥
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
