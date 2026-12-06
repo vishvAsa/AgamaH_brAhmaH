@@ -18,23 +18,6 @@ REVERENCE TO THE HIGHEST SELF!
 1. Thus the vital airs.
 </details>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-Introduction: In the third section was resolved the conflict among the Vedic texts about (the creation of) space, etc. In the fourth section is now being resolved the conflict about prāṇas (organs).footnote{The creation, nature, and number of prāṇas will be decided. The word prāṇa has several meanings, of which three will be considered in this section—organs, vital force in each individual, and Prāṇa in its cosmic aspect.} Now then, in such contexts dealing with creation as, "That created fire" (Ch. VI. ii. 3), "From that Self that is such emerged space" (Tai. II. i. 1), and others, the origin of the prāṇas (organs) is not mentioned. Again in some contexts, their origin itself is denied, as in, "This was but non-existence in the beginning" (Tai. II. vii). (This is not nihilism;) for in, "With regard to that they asked, 'What is it that was non-existent?' The ṛṣis themselves were non-existent in the beginning. With regard to that they asked, 'Who were the ṛṣis?' The prāṇas were the ṛṣis" (Ś. B. VI. i. 1.1), we hear of the existence of the prāṇas even before creation started. In other places, however, the origin of the organs as well is stated, as in, "As from a blazing fire tiny sparks fly in all directions, so from this Self emanate all the prāṇas (organs)" (Bṛ. II. i. 20). "From Him originates Prāṇa (vital force) as well as the mind, all the senses, (space, air, fire, water, and earth that supports everything)" (Mu. II. i. 3), "From Him emerge the seven prāṇas (sense-organs)" (Mu. II. i. 8), "He created Prāṇa, from Prāṇa He created faith, space, air, fire, water, earth, organs, mind, food" (Pr. VI. 4), and other places. Since a textual conflict is obvious in those places, and since it is not possible to discover any reason for adopting either of the two alternatives, the result is bound to be a non-comprehension of the meaning; or since the existence of the organs before creation is mentioned by the texts, the conclusion may be that the texts speaking of the origin of the organs are to be taken in a secondary sense. Hence the answer is given in the aphorism:
-
-Opponent: How again does the word "similarly" fit in here, since nothing is presented by way of an illustration, (this being only the beginning of a section)? The topic dealt with at the end of the section just preceding was the refutation of the theory that the souls are all-pervasive and many. That, however, cannot serve the purpose of an illustration, since there is no similarity. Something can serve as an illustration when it has similarity, as for instance, "Balavarman is like a lion". It may be argued (by some one) thus: "The word 'similarly' is meant for showing the similarity with unseen potential results (occurring at the end of the last section); the meaning being that the organs originating in the vicinity of all the all-pervasive souls cannot be allocated to any particular soul, just as much as the unseen potential results originating in the vicinity of all the all-pervasive souls cannot be assigned to any one of them". But since that position has been already dealt with by saying that the bodies cannot be assigned to the souls individually, (the souls being all omnipresent), a fresh consideration will mean a mere repetition. Moreover, the organs cannot be compared with the souls, for that would be going against the accepted point of view, inasmuch as it was stated that the souls are not produced, whereas the intention here is to speak of the creation of the organs. Hence the word 'similarly' seems to be inappropriate.
-
-Vedāntin: No, for a relation (of 'similarity') can be established even with the illustration presented in the illustrative (scriptural) sentences themselves. The illustration in the present case is contained in the texts speaking of the origin of the organs, as for instance, "From this Self emanate all the organs, all worlds, all gods, and all beings" (Bṛ. II. i. 20), and similar others. The meaning in those texts is that the organs originate from the supreme Brahman just like the worlds etc. So also in the text, "From Him originates Prāṇa, as well as the mind, all the organs, space, air, fire, water, and the earth that supports everything" (Mu. II. i. 3), as also in similar others, it is to be understood that the organs originate like space etc. Or it may be like this. Just as Jaimini relies on a connection with a remote example in such places as in the aphorism, "When one vomits after drinking in the course of a Vedic sacrifice, the remedy is to be undertaken in the same way as when a fault arises from giving away a defective horse in a sacrifice" (Jai. III. iv. 32), (so also Vyāsa can do likewise). Just as it is understood that space etc., spoken of in the previous and other sections are the products of Brahman, so also the organs are the products of the supreme Brahman. This is how it is to be construed.
-
-Opponent: What again is the reason for accepting the organs as products?
-
-Vedāntin: The very fact that the Upaniṣads mention this.
-
-Opponent: Was it not pointed out that in some places the origin of the organs is not spoken of?
-
-Vedāntin: That conclusion is wrong, since origin is spoken of in other places; for any omission in mentioning something somewhere cannot rule out the mention made elsewhere. Hence it is well affirmed that since there are Vedic mentions of origin, the organs originate even as space etc. do.
-</details>
-
 <details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
 
 Likewise the organs (are produced from Brahman).
@@ -78,10 +61,19 @@ This Sutra refutes that view and says that the organs etc. are produced just lik
 इह प्रकरणे अग्निसआधनशर्करादेः स्तुत्यर्थम् ‘स शर्करामसृजत’ इत्यादिना सृष्टिरुच्यते ; तत्र चित्यात्मकत्वेन उपास्यहिरण्यगर्भस्य कारणत्वासिद्ध्यर्थं तत्प्राणानामवान्तरप्रलये सद्भाव उक्तः । सर्वशब्दोऽपि अग्निसआधनमात्रपरः, प्रश्नोऽपि तत्कारणमात्रविषय इत्यविरोधः ॥
 </details>
 
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
 
-भूत-भोक्तृ-विषय-श्रुति-विरोधं पूर्व-पादे परिहृत्य भौतिकेन्द्रियादि-श्रुति-विरोधं परिहर्तुं पादान्तरम् अवतारयन् पूर्वाधिकरणे कर्तृ-स्वरूपं विचार्य तद् उपकरणानाम् इन्द्रियाणाम् उत्पत्ति साधयति -  
-तथेति ।
+अत्र च ऽएतस्माज्जायते प्राणःऽ (मु. २-१-३) इत्यादीन्द्रियोत्पत्तिश्रुतेः ऽऋषयो वाव तेऽग्रेऽसदासीद्ऽ इत्याद्या प्रागुत्पत्तेरिन्द्रियसद्भावश्रुत्या विरोधोऽस्ति न वेति सन्देहे विरोधोऽस्तीति पूर्वः पक्षः । सिद्धान्तस्तु तथा प्राणाः ऽएतस्माज्जायतऽ इत्युदाहृतवाक्यवत् प्राणा इन्द्रियाणि जायन्ते उत्पत्तिश्रुतेरविशेषादित्यर्थः ।
+ननु सृष्टेः प्रागिन्द्रियसद्भावश्रवणाद् उत्पत्तिश्रुतिर्गौणीति चेत्, तत्राह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+यथा पूर्वपादाद्याधिकरणे वियदुत्पद्यत इत्युक्तं तथा प्राणा इन्द्रियरूपा वायुरूपाणामग्रे वाच्यत्वात् । अप्युत्पद्यत उक्तश्रुतेरिति शेषः।
+अस्तु सा गौणी तत्राऽऽह-
+३] इत्यादौ खादिपूर्वं प्राणोत्पत्तेर्मुख्यवृत्त्या प्रतिपादनात् । चकारादसद्वेत्यादिश्रुतेरवान्तरप्रलयविषयत्वमग्निश्चयनारूपकर्मसाधनशर्करादेः स्तुत्यर्थं तत्सृष्टेः प्रकृतत्वात्तदर्थं चित्यात्मकत्वेनोपास्यहिरण्यगर्भात्मकप्राणप्राक्सत्त्वप्रतिपादनात्तस्य चावान्तरप्रलयेऽपि संभवात्प्राणस्य प्राक्सत्त्वरूपलिङ्गस्य श्रुत्या बाधाच्च ।
+३] इत्यत्र च वायुप्राणयोर्भेदनिर्देशाद्विरोधं प्रतिवदन्मिलितानामिन्द्रियाणां वृत्त्यतिरिक्तो न मुख्यः प्राण इति सांख्यं प्रसङ्गात्प्रत्याह—
+३ ] इति पृथङ्निर्देशालिङ्गं मनस इव प्राणस्यापि नातीन्द्रियत्वसाधकम् । ऽइन्द्रियमिन्द्रलिङ्गम्ऽ [ पाणिनि सू० ५ ।
 </details>
 </details>
 
@@ -95,49 +87,12 @@ This Sutra refutes that view and says that the organs etc. are produced just lik
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
-
-On account of the impossibility (of explaining the origination in a) secondary sense.
-
-गौणी Secondary sense असम्भवात् being impossible.
-
-Since there are texts like the one quoted from the Sat. Br. which speak of the existence of the organs before creation, why not explain the texts which describe their creation in a secondary sense? This Sūtra refutes it, for a secondary sense would lead to the abandonment of the general assertion, “By the knowledge of one, everything else is known.” Therefore they are produced from Brahman. The reference to the existence of the Prāṇas (organs) before creation in Sat. Br. is concerning Hiraṇyagarbha, which is not resolved in the partial dissolution of the world, though all other effects are resolved. Even Hiraṇyagarbha is resolved, however, in complete dissolution (Mahāpralaya).
-</details>
-
 <details><summary>मूलम्</summary>
 
 किमिन्द्रयाण्यनादीनि सृज्यन्ते वा परात्मना ॥  
 सृष्टेः प्रागृषिनाम्नैषां सद्भावोक्तेरनादिता ॥ १ ॥  
 एकबुद्ध्या सर्वबुद्धेर्भौतिकत्वाज्जनिश्रुतेः ॥  
 उत्पद्यन्तेऽथ सद्भावः प्रागवान्तरसृष्टितः ॥ २ ॥
-</details>
-
-<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
-
-अत्र च ऽएतस्माज्जायते प्राणःऽ (मु. २-१-३) इत्यादीन्द्रियोत्पत्तिश्रुतेः ऽऋषयो वाव तेऽग्रेऽसदासीद्ऽ इत्याद्या प्रागुत्पत्तेरिन्द्रियसद्भावश्रुत्या विरोधोऽस्ति न वेति सन्देहे विरोधोऽस्तीति पूर्वः पक्षः । सिद्धान्तस्तु तथा प्राणाः ऽएतस्माज्जायतऽ इत्युदाहृतवाक्यवत् प्राणा इन्द्रियाणि जायन्ते उत्पत्तिश्रुतेरविशेषादित्यर्थः ।
-ननु सृष्टेः प्रागिन्द्रियसद्भावश्रवणाद् उत्पत्तिश्रुतिर्गौणीति चेत्, तत्राह—
-
-गौण्या उत्पत्तिश्रुतेरसम्भवो गौण्यसम्भवस्तस्माद्, अन्यथा एकविज्ञानप्रतिज्ञा हयेतेत्यर्थः । सद्भावश्रुतिस्तु हिरण्यगर्भात्मकावान्तरप्रकृतिविषयेति न तयोरुत्पत्तिश्रुतिविरोध इति भावः ।
-इन्द्रियोत्पत्तिर्मुख्येत्यत्र हेत्वन्तरमाह—
-</details>
-
-<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
-
-यथा पूर्वपादाद्याधिकरणे वियदुत्पद्यत इत्युक्तं तथा प्राणा इन्द्रियरूपा वायुरूपाणामग्रे वाच्यत्वात् । अप्युत्पद्यत उक्तश्रुतेरिति शेषः।
-अस्तु सा गौणी तत्राऽऽह-
-३] इत्यादौ खादिपूर्वं प्राणोत्पत्तेर्मुख्यवृत्त्या प्रतिपादनात् । चकारादसद्वेत्यादिश्रुतेरवान्तरप्रलयविषयत्वमग्निश्चयनारूपकर्मसाधनशर्करादेः स्तुत्यर्थं तत्सृष्टेः प्रकृतत्वात्तदर्थं चित्यात्मकत्वेनोपास्यहिरण्यगर्भात्मकप्राणप्राक्सत्त्वप्रतिपादनात्तस्य चावान्तरप्रलयेऽपि संभवात्प्राणस्य प्राक्सत्त्वरूपलिङ्गस्य श्रुत्या बाधाच्च ।
-३] इत्यत्र च वायुप्राणयोर्भेदनिर्देशाद्विरोधं प्रतिवदन्मिलितानामिन्द्रियाणां वृत्त्यतिरिक्तो न मुख्यः प्राण इति सांख्यं प्रसङ्गात्प्रत्याह—
-३ ] इति पृथङ्निर्देशालिङ्गं मनस इव प्राणस्यापि नातीन्द्रियत्वसाधकम् । ऽइन्द्रियमिन्द्रलिङ्गम्ऽ [ पाणिनि सू० ५ ।
-
-तत्र गौण्या वृत्तेरसंभवात्प्रागुक्तेभ्यः प्रतिज्ञाहा न्यायादिभ्यः ।
-व्युच्चरतेरुत्पत्तौ गौणत्वमावश्यकं तत्राऽऽह-
-३] इति श्रुतिं प्रत्यपि बाधकत्वम् । अत एव दुर्बलैरपि बाध्यन्ते पुरुषैः पार्थिवाश्रितैः’ इत्युक्तमित्यधिकमाशङ्कयातिदिशति—
-९३ ] इत्यात्मलिङ्गमात्रस्य प्राणादेरिन्द्रियत्वबोधक पाणिनिस्मृतेरिति प्रत्याह-
-
-ऽएतस्माज्जायते प्राणो मनः सर्वेन्द्रियाणि च खम्ऽ [मु० २।
-७] इत्यादिना प्राणसंवादादौ प्राणपर्यायात्पृथगेवेन्द्रियाणां श्रुतेर्न प्राणवृत्तिरिन्द्रियम् ।
-२ ] इत्यत्र जीवस्य व्याकरणे स्वतन्त्रकर्तृत्वलाभात् । चारेण परसैन्यं पश्यतीत्यत्र राजादेरिवेशस्य हेतुकर्तृत्वमात्रप्रतीतेः । न च संनिधेः क्त्वान्तेनैव जीवस्यान्वय इति वाच्यम् । आकाङ्क्षायाः प्रधानीभूतव्याकरणक्रियातन्त्रायाः प्रकरणेभूतायाः स्थानरूपात्संनिधेर्बलवत्त्वात् । ऽ आकाशो वै नाम नामरूपयोर्निर्वहिता ऽ ( छा०८ ।
-३ ] इत्यत्र द्युपर्जन्यभूपुंयोषित्स्वाग्निषु श्रद्धासोमवृष्ट्यन्नरेतोरूपास्वाहुतिषु पञ्चम्यां रेतोरूपायामाहुतावापोऽग्निहोत्रादिसाधनद्रव्यसूक्ष्मभागाः पुरुषवचसो देहशब्दिता भवन्तीत्यर्थः । तादृशद्रव्याणां हि सूक्ष्मतया परिणतानां श्रद्धासाधनकतया श्रद्धाशब्दितानां होतृमृतजीवावच्छिन्नानां द्युलोकगतानां चन्द्ररूपेण परिणतानां जलरूपेण स्थितिः पर्जन्ये वृष्टिरूपेण भुव्यन्नरूपेण पुंसि रेतोरूपेण योषिति तथा च पञ्चम्यामेवाऽऽहुतौ पुरुषवचस्त्ववोक्त्याऽन्याहुतिषु तद्व्यतिरेकेणापां जीवं संवेष्ट्य सत्त्वलाभ इति वाच्यम् । पञ्चम्यामाहुतावापो भवन्ति ताः पुरुषवचसश्च भवन्तीत्यर्थात्पूर्वमपां सत्त्वाभावात् । न चैवं वाक्यं भिद्येतेति वाच्यम् । त्वन्मतेऽप्यपोऽनूद्य पञ्चमाहुतिसंबन्धस्य पुरुषवचस्त्वस्य च विधाने तदावश्यकत्वादिति प्रत्याह-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -187,18 +142,6 @@ In the third pāda it has been shown that a conflict of Vedic passages as to eth
 वियदादिविषयः श्रुतिविप्रतिषेधस्तृतीयेन पादेन परिहृतः। चतुर्थेन इदानीं प्राणविषयः परिह्रियते। तत्र तावत् — ‘तत्तेजोऽसृजत’ (छा. उ. ६। २। ३) इति, ‘तस्माद्वा एतस्मादात्मन आकाशः सम्भूतः’ (तै. उ. २। १। १) इति च एवमादिषु उत्पत्तिप्रकरणेषु प्राणानामुत्पत्तिर्न आम्नायते। क्वचिच्चानुत्पत्तिरेव एषामाम्नायते, ‘असद्वा इदमग्र आसीत्’ (तै. उ. २। ७। १)। तदाहुः किं तदसदासीदित्यृषयो वाव तेऽग्रेऽसदासीत्। तदाहुः के ते ऋषय इति। प्राणा वाव ऋषयः’ — इत्यत्र प्रागुत्पत्तेः प्राणानां सद्भावश्रवणात् ।
 </details>
 
-<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
-
-पूर्वोत्तरपादयोः पौर्वापर्यनियामकं सम्बन्धं वक्तुं द्वयोः पादयोरर्थं संगृह्णाति —वियदादिविषयेत्यादि । भूतोत्पत्त्यादिविषयश्रुतिविरोधे परिहृते भूतकार्याणामिन्द्रियादीनामुत्पत्त्यादिगोचरश्रुतिविरोधः परिह्रियत इति अर्थयोः कार्यकारणभावः पौर्वापर्ये नियामक इति भावः । प्रलयेऽपि प्राणस्थितिप्रतिपादकानां प्राणोत्पत्तिप्रतिपादकानां च वचनानां विरोधादप्रामाण्यमिति पूर्वपक्षे ऽऋषयो वाव तेऽग्रे सदासीऽ दिति प्रलयेऽपि प्राणस्थितिप्रतिपादिकायाः श्रुतेः अन्यथानैतुमशक्यत्वात् प्राणानामुत्पत्तिप्रतिपादिका श्रुतिः जीवोत्पत्त्यादिप्रतिपादकश्रुतिवत् गौणी व्याख्येया । न च ऋषिशब्दानुसारेण प्राणशब्दः ऽसर्वाणि हवा इमानि भूतानि प्राणमेवाभिसंविशन्तीऽ त्यत्रेव ब्रह्मप्रतिपादकः । ऋषिशब्दस्य प्रकृष्टज्ञानशालिचेतनवाचकत्वादिति वाच्यम् । ब्रह्मण एकत्वेन बहुवचनान्तयोः ऋषिप्राणपदयोः ब्रह्मपरत्वासम्भवात् एकमृषिपदमनुसृत्य द्वयोर्बहुवचनश्रुत्योः प्राणपदस्य च जघन्यवृत्त्याश्रयणानौचित्यात् । अतस्तस्यास्त ऋषयस्सप्त तीर इत्यत्रेव ऋषिपदमेव प्राणेषु मुख्यं भविष्यतीति एकदेशिमतमाह—अथवेति । पुनरुक्तं भवेदिति । अपि चैवंसतीदं सूत्रं पूर्वशेष एव स्यादिति नास्य पादान्तरान्तर्गतस्स्यादिति द्रष्टव्यम् । जीवस्य ह्यनुत्पत्तिराख्यातेति । जीवस्योपमानतया तथाशब्देन परामर्शे हि यथा जीवो नोत्पद्यते, एवं प्राणा अपि नोत्पद्यन्त इत्यर्थो वर्णनीयः । तथासति नेदं पूर्वपक्षसूत्रमिति वक्तुं शक्यम् । उत्तरसूत्रे तुशब्दाद्यदर्शनात् । सिद्धान्तसूत्रत्वे तु अर्थविरोधः । श्रुतिस्वारस्येन प्राणानामुत्पत्तेरेव सिद्धान्ताभिमतत्वात् ।
-</details>
-
-<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
-
-वियदादिविषयः श्रुतिविप्रतिषेधस्तृतीयेन पादेन परिहृतः; चतुर्थेन
-
-प्रकटार्थविवरणम् तथा प्राणः ॥ पूर्वोत्तरपादयोः सङ्गतिमाह—वियदादिविषय इति ॥ तमेव विप्रतिषे२० धमाह—तत्र तावदित्यादिना ॥ ननु क्वचिदुत्पत्तिर्नाम्नायते क्वचिदाम्नायते इत्येवंरूपो विप्रतिषेधो वियदधिकरणन्यायेनैव निरस्त इत्याशङ्क्य ततो विशेषमाह—क्वचिच्चानुत्पत्तिरेवेति ॥ आपाततः पूर्वपक्षमाह—तत्र श्रुतेर्विप्रतिषेधादित्यादिना ॥ साक्षात्पूर्वपक्षमाह—अथ वेति । यथा पूर्वस्मि-
-</details>
-
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 (इरण्डावदाऩ अविरोदात्यायत्तिल् मूऩ्ऱावदु पादत्तिल् आगासम् मुदलाऩ पूदङ्गळैप् पऱ्ऱियुम् पोक्तावाऩ जीवऩैप्पऱ्ऱियुम् सुरुदिगळिल् काणप् पडुम् विरोदत्तिऱ्कुप् परिहारम् सॊऩ्ऩार्। इन्द नाऩ्गावदु पादत्तिल् लिङ्ग सरीरत्तिलुळ्ळ करणङ्गळाऩ इन्दिरियङ्गळ् पिराणऩ् मुदलाऩवैगळैप् पऱ्ऱि सुरुदिगळिल् काणप्पडुम् विरोदत्तिऱ्कु परिहारम् सॊल्गिऱार्।
@@ -222,6 +165,45 @@ In the third pāda it has been shown that a conflict of Vedic passages as to eth
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 अङ्गु “अदु तेजसै स्रुष्टित्तदु” (सान्। VI।२-३) ऎऩ्ऱुम्, “अन्द इन्द आत्माविलिरुन्दु आगासम् उण्डायिऱ्ऱु” (तैत्तिरीय। II।१-१) ऎऩ्ऱुम्, इदु मुदलाऩ उत्पत्तियैच् चॊल्लुम् पिरगरणङ्गळिल् पिराणऩ् कळुक्कु उत्पत्ति सॊल्लप्पडविल्लै। सिलविडङ्गळिल् इवैगळुक्कु उत्पत्तियिल्लै ऎऩ्ऱे सॊल्लप् पट्टिरुक्किऱदु। “इदु मुऩ्ऩाल् असत्तागवे इरुन्ददु” (तैत्तिरीय। II।७),"अप्पॊऴुदु सॊऩ्ऩार्गळ्- असत्ताग इरुन्ददु ऎऩ्ऱ अदु ऎदु ऎऩ्ऱु। अन्द रिषिगळ् ताऩ् मुऩ्ऩाल् असत्तागवे इरुन्ददु। अप्पॊऴुदु सॊऩ्ऩार्गळ्-अन्द रिषिगळ् यार् ऎऩ्ऱु। पिराणऩ्गळ् ताऩ् रिषिगळ्” ऎऩ्ऱविडत्तिल् उत्पत्तिक्कु मुऩ्ऩाल् पिराणऩ्गळुक्कु इरुप्पु सॊल्लियिरुप्पदाल्।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+भूतभोक्तृविषयश्रुतिविरोधं पूर्वपादे परिहृत्य भौतिकेन्द्रियादिश्रुतिविरोधं परिहर्तुं पादान्तरमवतारयन्पूर्वाधिकरणे कर्तृस्वरूपं विचार्य तदुपकरणानामिन्द्रियाणामुत्पत्ति साधयति -  
+**तथेति ।**
+
+पूर्वोत्तरपादसङ्गतिमाह -  
+**वियदादीति ।**
+
+**प्राणविषयः ।**  
+प्राणोत्पत्तिसङ्ख्यातत्त्वादिविषय इत्यर्थः ।
+
+सति विरोधे तत्परिहाराय प्रयतितव्यमिति मत्वा प्रथमं प्राणोत्पत्तिविषयं विरोधमुदाहरति -  
+**तत्रेति ।**
+
+क्वचिदुत्पत्त्यश्रवणमाकाशस्येवोत्पत्त्यभावासाधकत्वात्किमित्युद्भावितमित्याशङ्क्यानुत्पत्तिवाक्यसहायत्वेनेत्याह -  
+**क्वचिच्चेति ।**
+
+शून्यवादमाशङ्क्याह -  
+**तदिति ।**
+
+प्रसिद्धानामृषीणां प्रसङ्गं प्रत्याह -  
+**तदित्यादिना ।**
+
+कथमत्र प्राणानामनुत्पत्त्याम्नानं, तद्वाचकपदाभावात्तत्राह -  
+**प्रागिति ।**
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वोत्तरपादयोः पौर्वापर्यनियामकं सम्बन्धं वक्तुं द्वयोः पादयोरर्थं संगृह्णाति —वियदादिविषयेत्यादि । भूतोत्पत्त्यादिविषयश्रुतिविरोधे परिहृते भूतकार्याणामिन्द्रियादीनामुत्पत्त्यादिगोचरश्रुतिविरोधः परिह्रियत इति अर्थयोः कार्यकारणभावः पौर्वापर्ये नियामक इति भावः । प्रलयेऽपि प्राणस्थितिप्रतिपादकानां प्राणोत्पत्तिप्रतिपादकानां च वचनानां विरोधादप्रामाण्यमिति पूर्वपक्षे ऽऋषयो वाव तेऽग्रे सदासीऽ दिति प्रलयेऽपि प्राणस्थितिप्रतिपादिकायाः श्रुतेः अन्यथानैतुमशक्यत्वात् प्राणानामुत्पत्तिप्रतिपादिका श्रुतिः जीवोत्पत्त्यादिप्रतिपादकश्रुतिवत् गौणी व्याख्येया । न च ऋषिशब्दानुसारेण प्राणशब्दः ऽसर्वाणि हवा इमानि भूतानि प्राणमेवाभिसंविशन्तीऽ त्यत्रेव ब्रह्मप्रतिपादकः । ऋषिशब्दस्य प्रकृष्टज्ञानशालिचेतनवाचकत्वादिति वाच्यम् । ब्रह्मण एकत्वेन बहुवचनान्तयोः ऋषिप्राणपदयोः ब्रह्मपरत्वासम्भवात् एकमृषिपदमनुसृत्य द्वयोर्बहुवचनश्रुत्योः प्राणपदस्य च जघन्यवृत्त्याश्रयणानौचित्यात् । अतस्तस्यास्त ऋषयस्सप्त तीर इत्यत्रेव ऋषिपदमेव प्राणेषु मुख्यं भविष्यतीति एकदेशिमतमाह—अथवेति । पुनरुक्तं भवेदिति । अपि चैवंसतीदं सूत्रं पूर्वशेष एव स्यादिति नास्य पादान्तरान्तर्गतस्स्यादिति द्रष्टव्यम् । जीवस्य ह्यनुत्पत्तिराख्यातेति । जीवस्योपमानतया तथाशब्देन परामर्शे हि यथा जीवो नोत्पद्यते, एवं प्राणा अपि नोत्पद्यन्त इत्यर्थो वर्णनीयः । तथासति नेदं पूर्वपक्षसूत्रमिति वक्तुं शक्यम् । उत्तरसूत्रे तुशब्दाद्यदर्शनात् । सिद्धान्तसूत्रत्वे तु अर्थविरोधः । श्रुतिस्वारस्येन प्राणानामुत्पत्तेरेव सिद्धान्ताभिमतत्वात् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+वियदादिविषयः श्रुतिविप्रतिषेधस्तृतीयेन पादेन परिहृतः; चतुर्थेन
+
+प्रकटार्थविवरणम् तथा प्राणः ॥ पूर्वोत्तरपादयोः सङ्गतिमाह—वियदादिविषय इति ॥ तमेव विप्रतिषे२० धमाह—तत्र तावदित्यादिना ॥ ननु क्वचिदुत्पत्तिर्नाम्नायते क्वचिदाम्नायते इत्येवंरूपो विप्रतिषेधो वियदधिकरणन्यायेनैव निरस्त इत्याशङ्क्य ततो विशेषमाह—क्वचिच्चानुत्पत्तिरेवेति ॥ आपाततः पूर्वपक्षमाह—तत्र श्रुतेर्विप्रतिषेधादित्यादिना ॥ साक्षात्पूर्वपक्षमाह—अथ वेति । यथा पूर्वस्मि-
 </details>
 </details>
 
@@ -253,7 +235,7 @@ In other passages again we read of the origin of the vital airs also, so e.g. 'A
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-It was argued that since the texts mention the existence of the prāṇas (organs) before creation, therefore, any text that speaks of the origin of the organs, must be taken in a secondary sense. That position is refuted in:
+Introduction: In the third section was resolved the conflict among the Vedic texts about (the creation of) space, etc. In the fourth section is now being resolved the conflict about prāṇas (organs).footnote{The creation, nature, and number of prāṇas will be decided. The word prāṇa has several meanings, of which three will be considered in this section—organs, vital force in each individual, and Prāṇa in its cosmic aspect.} Now then, in such contexts dealing with creation as, "That created fire" (Ch. VI. ii. 3), "From that Self that is such emerged space" (Tai. II. i. 1), and others, the origin of the prāṇas (organs) is not mentioned. Again in some contexts, their origin itself is denied, as in, "This was but non-existence in the beginning" (Tai. II. vii). (This is not nihilism;) for in, "With regard to that they asked, 'What is it that was non-existent?' The ṛṣis themselves were non-existent in the beginning. With regard to that they asked, 'Who were the ṛṣis?' The prāṇas were the ṛṣis" (Ś. B. VI. i. 1.1), we hear of the existence of the prāṇas even before creation started. In other places, however, the origin of the organs as well is stated, as in, "As from a blazing fire tiny sparks fly in all directions, so from this Self emanate all the prāṇas (organs)" (Bṛ. II. i. 20). "From Him originates Prāṇa (vital force) as well as the mind, all the senses, (space, air, fire, water, and earth that supports everything)" (Mu. II. i. 3), "From Him emerge the seven prāṇas (sense-organs)" (Mu. II. i. 8), "He created Prāṇa, from Prāṇa He created faith, space, air, fire, water, earth, organs, mind, food" (Pr. VI. 4), and other places. Since a textual conflict is obvious in those places, and since it is not possible to discover any reason for adopting either of the two alternatives, the result is bound to be a non-comprehension of the meaning; or since the existence of the organs before creation is mentioned by the texts, the conclusion may be that the texts speaking of the origin of the organs are to be taken in a secondary sense. Hence the answer is given in the aphorism:
 </details>
 
 <details><summary>मूलम्</summary>
@@ -269,6 +251,32 @@ It was argued that since the texts mention the existence of the prāṇas (organ
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 अङ्गङ्गु सुरुदिगळिल् वित्तियासमिरुप्पदालुम्, एदेऩुम् ऒऩ्ऱै तीर्माऩम् सॆय्वदऱ्कुक् कारणम् काट्टाददिऩालुम् अऱियामै एऱ्पडुगिऱदु। अल्लदु, उत्पत्तिक्कु मुऩ्ऩाल् इरुप्पदागच् चॊल्वदाल् पिराणऩ्गळुडैय उत्पत्तियैच् चॊल्लुम् सुरुदि कौणम् ऎऩ्ऱु एऱ्पडुगिऱदु।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+विप्रतिपत्त्यर्थमुत्पत्तिवाक्यं दर्शयति –  
+**अन्यत्रेति ।**
+
+विप्रतिपत्त्यर्थमुत्पत्तिवाक्यं दर्शयति -  
+**अन्यत्रेति ।**
+
+विप्रतिपत्तेरेकादशेन्द्रियाणामुत्पत्तिरस्ति न वेति संशीतावनध्यवसायेन पूर्वपक्षयति -  
+**तत्रेति ।**  
+नच वियदधिकरणन्यायेन निर्णयः, प्राणानां प्रलये सत्त्वश्रुतेर्वियदमृतत्वादिश्रुतिवदवान्तरप्रलयाभिप्रायेण नयनप्रकाराज्ञानादिति भावः ।
+
+श्रुतीनाममानत्वे शङ्किते गौणवाद्याह -  
+**अथवेति ।**  
+प्रलये प्राणव्यवहाराभावादुत्पत्तिकाले तद्भावात्तद्विषयतया जन्मश्रुतिरन्यथासिद्धा । प्राणानां प्रागवस्थानश्रवणं तु तेषां जन्माभावे लिङ्गम् , अनन्यथासिद्धतया बलीयस्त्वात्तज्जन्माभावसाधकमिति भावः ।
+
+अत्र च प्राणोत्पत्त्यनुत्पत्तिश्रुतीनां मिथोविरोधनिषेधेन मूलकारणे ब्रह्मणि समन्वयसाधनात्पादादिसङ्गतयः । पूर्वपक्षे तासां विरोधादप्रामाण्यात्तत्र समन्वयासिद्धिः । सिद्धान्ते त्वविरोधेन तत्सिद्धिः । पूर्वपक्षमनुभाष्य सिद्धान्तयति -  
+**अत इति ।**
+
+सौत्रं तथाशब्दमाक्षिपति -  
+**कथमिति ।**
+
+आनुलोम्यमाञ्जस्यम् । कथं प्रकृतोपमानाभावः, तत्र किं परदूषणं प्राणानामुपमानमाहोस्विददृष्टमथवा जीवः । नाद्य इत्याह -  
+**सर्वेति ।**
 </details>
 </details>
 
@@ -293,9 +301,24 @@ In reply to this the author of the Sūtras says, 'thus the prāṇas.'
 What then, it will be asked, is the fitness of the word 'thus,' as there is no point of comparison with the matter under discussion? The matter under discussion at the conclusion of the preceding pāda was the refutation of those who maintain a plurality of omnipresent Selfs, and with this no comparison can be instituted because there is no similarity. For a comparison is possible only where there is similarity; as when we say, e.g. 'as a lion so is Balavarman.' Possibly it might be said that the comparison is meant to intimate similarity with the adr̥shṭa; the meaning being that as the adr̥shṭa is not limited because it is produced in proximity to all Selfs, so the prāṇas also are not limited with regard to all the different Selfs. But, on that explanation, the Sūtra would be an idle repetition, as it has already been explained that that absence of limitation is due to the non-limitation of bodies.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: How again does the word "similarly" fit in here, since nothing is presented by way of an illustration, (this being only the beginning of a section)? The topic dealt with at the end of the section just preceding was the refutation of the theory that the souls are all-pervasive and many. That, however, cannot serve the purpose of an illustration, since there is no similarity. Something can serve as an illustration when it has similarity, as for instance, "Balavarman is like a lion". It may be argued (by some one) thus: "The word 'similarly' is meant for showing the similarity with unseen potential results (occurring at the end of the last section); the meaning being that the organs originating in the vicinity of all the all-pervasive souls cannot be allocated to any particular soul, just as much as the unseen potential results originating in the vicinity of all the all-pervasive souls cannot be assigned to any one of them". But since that position has been already dealt with by saying that the bodies cannot be assigned to the souls individually, (the souls being all omnipresent), a fresh consideration will mean a mere repetition. Moreover, the organs cannot be compared with the souls, for that would be going against the accepted point of view, inasmuch as it was stated that the souls are not produced, whereas the intention here is to speak of the creation of the organs. Hence the word 'similarly' seems to be inappropriate.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत उत्तरमिदम् पठति — तथा प्राणा इति। कथं पुनरत्र तथा इत्यक्षरानुलोम्यम् , प्रकृतोपमानाभावात् — सर्वगतात्मबहुत्ववादिदूषणम् अतीतानन्तरपादान्ते प्रकृतम्। तत्तावन्नोपमानं सम्भवति, सादृश्याभावात्। सादृश्ये हि सति उपमानं स्यात् — यथा सिंहस्तथा बलवर्मेति। अदृष्टसाम्यप्रतिपादनार्थमिति यद्युच्येत — यथा अदृष्टस्य सर्वात्मसन्निधावुत्पद्यमानस्यानियतत्वम् , एवं प्राणानामपि सर्वात्मनः प्रत्यनियतत्वमिति — तदपि देहानियमेनैवोक्तत्वात्पुनरुक्तं भवेत् ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अदऱ्काग “अप्पडिये पिराणऩ्गळ्” ऎऩ्ऱ इन्द पदिलै सॊल्गिऱार् पिरगिरुदमाग उबमाऩम् इल्लाद तिऩाल् इङ्गु “अप्पडिये" ऎऩ्ऱ अक्षरक् कोर्वै ऎप्पडि वन्ददु? अडुत्तुच्चॆऩ्ऱ पादत्तिऩ् कडैसियिल् पिरगिरुदमायुळ्ळदु ऎङ्गुमुळ्ळ आत्मावुक्कु पऩ्मै सॊल्लुबवऩै तूषित्तल्; अदु उबमाऩमाग सम्बविक्कादु। सादिरुच्यम् इल्लाददिऩाल्; सादिरुच्यम् इरुन्दाल् अल्लवा उबमाऩमाग आगुम्। ऎप्पडि सिम्हमो अप्पडि पलवर्मा ऎऩ्ऱु।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अदिरुष्टत्तुडऩ् समाऩत्तऩ्मैयै पिरदिबा तिप्पदऱ्काग ऎऩ्ऱाल्, ऎप्पडि ऎल्ला आत्माक्कळुडैय सऩ्ऩिदियिल् उत्पत्तियागिऱ अदिरुष्टत्तिऱ्कु नियदमायिरुक्कुम् तऩ्मै इल्लैयो, अप्पडिये पिराणऩ्गळुक्कुम् ऎल्ला आत्माक्कळैयुम् उत्तेसित्तु नियदमिल्लामलिरुक्कुम् तऩ्मै ऎऩ्ऱु सॊल्लप् पडुमेयाऩाल् अदुवुम् तेहत्तिल् नियमम् इल्लाद तिऩालेये सॊल्लप्पट्टुविट्टबडियाल् मऱुबडियुम् सॊऩ्ऩदाग आगुम्।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -315,41 +338,20 @@ What then, it will be asked, is the fitness of the word 'thus,' as there is no p
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**कथम् इति ।**  
-सौत्रं तथा-शब्दम् आक्षिपति -  
-कथम् इति ।
+परपक्षदूषणस्य प्राणानां च सादृश्याभावेऽपि किमित्युपमानोपमेयभावो न स्यात् , तत्राह -  
+**सादृश्ये हीति ।**
 
-**सर्वेति ।**  
-आनुलोम्यम् आञ्जस्यम् ।  
-कथं प्रकृतोपमानाभावः, तत्र किं पर-दूषणं प्राणानाम् उपमानम् आहोस्विद् अदृष्टम् अथवा जीवः ।  
-नाद्य इत्य् आह -  
-सर्वेति ।
+कल्पान्तरमाह -  
+**अदृष्टेति ।**
 
-**सादृश्ये हीति ।**  
-पर-पक्ष-दूषणस्य प्राणानां च सादृश्याभावे ऽपि किम् इत्य् उपमानोपमेय-भावो न स्यात् , तत्राह -  
-सादृश्ये हीति ।
+तेन साम्यप्रतिपादनमेव प्रकटयति -  
+**यथेति ।**
 
-**अदृष्टेति ।**  
-कल्पान्तरम् आह -  
-अदृष्टेति ।
+पुनरुक्त्या दूषयति -  
+**तदपीति ।**
 
-**यथेति ।**  
-तेन साम्य-प्रतिपादनम् एव प्रकटयति -  
-यथेति ।
-
-**तद् अपीति ।**  
-पुनर्-उक्त्या दूषयति -  
-तद् अपीति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अदऱ्काग “अप्पडिये पिराणऩ्गळ्” ऎऩ्ऱ इन्द पदिलै सॊल्गिऱार् पिरगिरुदमाग उबमाऩम् इल्लाद तिऩाल् इङ्गु “अप्पडिये" ऎऩ्ऱ अक्षरक् कोर्वै ऎप्पडि वन्ददु? अडुत्तुच्चॆऩ्ऱ पादत्तिऩ् कडैसियिल् पिरगिरुदमायुळ्ळदु ऎङ्गुमुळ्ळ आत्मावुक्कु पऩ्मै सॊल्लुबवऩै तूषित्तल्; अदु उबमाऩमाग सम्बविक्कादु। सादिरुच्यम् इल्लाददिऩाल्; सादिरुच्यम् इरुन्दाल् अल्लवा उबमाऩमाग आगुम्। ऎप्पडि सिम्हमो अप्पडि पलवर्मा ऎऩ्ऱु।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अदिरुष्टत्तुडऩ् समाऩत्तऩ्मैयै पिरदिबा तिप्पदऱ्काग ऎऩ्ऱाल्, ऎप्पडि ऎल्ला आत्माक्कळुडैय सऩ्ऩिदियिल् उत्पत्तियागिऱ अदिरुष्टत्तिऱ्कु नियदमायिरुक्कुम् तऩ्मै इल्लैयो, अप्पडिये पिराणऩ्गळुक्कुम् ऎल्ला आत्माक्कळैयुम् उत्तेसित्तु नियदमिल्लामलिरुक्कुम् तऩ्मै ऎऩ्ऱु सॊल्लप् पडुमेयाऩाल् अदुवुम् तेहत्तिल् नियमम् इल्लाद तिऩालेये सॊल्लप्पट्टुविट्टबडियाल् मऱुबडियुम् सॊऩ्ऩदाग आगुम्।
+तृतीयं प्रत्यह -  
+**नचेति ।**
 </details>
 </details>
 
@@ -381,9 +383,26 @@ Nor can the prāṇas be compared with the individual soul, because that would b
 Not so, we reply. A connexion may be established by means of a comparison based on the exemplifying passages. Under that category fall those passages which state the origin of the prāṇas, as e.g. 'From that Self come forth all prāṇas, all worlds, all gods, all beings' (Br̥. Up. II, 1, 20); which passage means that as the worlds and so on are produced from the highest Brahman so the prāṇas also. Such passages also as (Mu. Up. II, 1, 3) 'From him are born prāṇa, mind and all organs of sense, ether, air, light, water, and the earth the support of all,' are to be considered as intimating that the origin of the prāṇas is analogous to that of the ether, &c.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: No, for a relation (of 'similarity') can be established even with the illustration presented in the illustrative (scriptural) sentences themselves. The illustration in the present case is contained in the texts speaking of the origin of the organs, as for instance, "From this Self emanate all the organs, all worlds, all gods, and all beings" (Bṛ. II. i. 20), and similar others. The meaning in those texts is that the organs originate from the supreme Brahman just like the worlds etc. So also in the text, "From Him originates Prāṇa, as well as the mind, all the organs, space, air, fire, water, and the earth that supports everything" (Mu. II. i. 3), as also in similar others, it is to be understood that the organs originate like space etc. Or it may be like this. Just as Jaimini relies on a connection with a remote example in such places as in the aphorism, "When one vomits after drinking in the course of a Vedic sacrifice, the remedy is to be undertaken in the same way as when a fault arises from giving away a defective horse in a sacrifice" (Jai. III. iv. 32), (so also Vyāsa can do likewise). Just as it is understood that space etc., spoken of in the previous and other sections are the products of Brahman, so also the organs are the products of the supreme Brahman. This is how it is to be construed.
+
+Opponent: What again is the reason for accepting the organs as products?
+</details>
+
 <details><summary>मूलम्</summary>
 
 न च जीवेन प्राणा उपमीयेरन् , सिद्धान्तविरोधात् — जीवस्य हि अनुत्पत्तिराख्याता, प्राणानां तु उत्पत्तिराचिख्यासिता। तस्मात्तथा इत्यसम्बद्धमिव प्रतिभाति — न। उदाहरणोपात्तेनाप्युपमानेन सम्बन्धोपपत्तेः। अत्र प्राणोत्पत्तिवादिवाक्यजातमुदाहरणम् — ‘अस्मादात्मनः सर्वे प्राणाः सर्वे लोकाः सर्वे देवाः सर्वाणि भूतानि व्युच्चरन्ति’ (बृ. उ. २। १। २०) इत्येवंजातीयकम्। तत्र यथा लोकादयः परस्माद्ब्रह्मण उत्पद्यन्ते, तथा प्राणा अपीत्यर्थः। तथा — ‘एतस्माज्जायते प्राणो मनः सर्वेन्द्रियाणि च। खं वायुर्ज्योतिरापः पृथिवी विश्वस्य धारिणी’ (मु. उ. २। १। ३) इत्येवमादिष्वपि खादिवत्प्राणानामुत्पत्तिरिति द्रष्टव्यम् ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+जीवऩुडऩ् पिराणऩ्गळै उबमाऩिक्कक्कूडादु, सित्तान्दत्तिऱ्कु विरोदमावदाल्, जीवऩुक्कु उत्पत्ति यिल्लै ऎऩ्ऱल्लवा सॊल्लप्पट्टिरुक्किऱदु; पिराणऩ् कळुक्को उत्पत्तियै सॊल्ल उत्तेसम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+आगैयाल् ‘अप्पडिये' ऎऩ्बदु सम्बन्दमऱ्ऱदु पोल तोऩ्ऱुगिऱदु। अप्पडियल्ल, उदाहरण वाक्यत्तिल् सॊल्लप्पट्ट उबमाऩत्तिऩालुम् सम्बन्दम् पॊरुन्दुमाऩदिऩाल्। इङ्गे पिराणऩ् कळुडैय उत्पत्तियैच् चॊल्लुम् वाक्किय समूहम् “इन्द आत्माविलिरुन्दु ऎल्ला पिराणऩ्गळुम्, ऎल्ला लोगङ्गळुम्, ऎल्ला तेवर्गळुम्, ऎल्ला पिराणिगळुम्, वॆळिक्किळम्बुगिऱार्गळ्" (पिरुहत्। II।१-२०) ऎऩ्बदु पोलुळ्ळदु उदाहरणम् अङ्गे ऎप्पडि लोगम् मुदला ऩवैगळ् परबिरह्मत्तिलिरुन्दु उण्डागिऩ्ऱऩवो, अप्पडिये पिराणऩ्गळुम् ऎऩ्ऱु अर्त्तम्। अव्विदमे "इदिलिरुन्दु पिराणऩ् उण्डागिऱदु, मऩसुम् ऎल्ला इन्दिरियङ्गळुम्, आगासम्, वायु, तेजस्, जलम् ऎल्ला वऱ्ऱैयुम् ताङ्गुगिऱ पिरुदिवि” (मुण्डग। II।१-३) ऎऩ्बदु मुदलाऩविडङ्गळिलुम् आगासम् मुदलियदैप्पोलबिराणऩ्गळुक्कुम् उत्पत्ति ऎऩ्ऱु अऱिय वेण्डुम्।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -397,48 +416,28 @@ Not so, we reply. A connexion may be established by means of a comparison based 
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**नचेति ।**  
-तृतीयं प्रत्यह -  
-नचेति ।
+सिद्धान्तविरोधं स्फोरयति -  
+**जीवस्येति ।**
 
-**जीवस्येति ।**  
-सिद्धान्त-विरोधं स्फोरयति -  
-जीवस्येति ।
+आक्षेपमुपसंहरति -  
+**तस्मादिति ।**
 
-**तस्माद् इति ।**  
-आक्षेपम् उपसंहरति -  
-तस्माद् इति ।
-
-**नेति ।**  
 सूत्राक्षराक्षेपं परिहरति -  
-नेति ।
+**नेति ।**
 
-**अत्रेति ।**  
-किं तद् उदाहरणं, तद् आह -  
-अत्रेति ।
+किं तदुदाहरणं, तदाह -  
+**अत्रेति ।**
 
-**तत्रेति ।**  
-कथं तद्-उपात्तेनोपमानं, तद् आह -  
-तत्रेति ।
+कथं तदुपात्तेनोपमानं, तदाह -  
+**तत्रेति ।**
 
-**तथेति ।**  
-उक्त-न्यायमाथर्वणादि-वाक्येष्व् अपि योजयति -  
-तथेति ।
+उक्तन्यायमाथर्वणादिवाक्येष्वपि योजयति -  
+**तथेति ।**
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 प्रकटार्थविवरणम् न्पादे जीवानां कचिदुत्पत्तिश्रवणेऽप्यजत्वश्रुतिविरोधाद्गौणी जन्मश्रुतिर्व्याख्याता, तथात्रापि मुख्यप्राणातिरिक्तानां प्राणानां सृष्टेः प्राक् सद्भावश्रवणाद्देहोत्पत्त्या जन्मश्रुतिर्गौणीति भावः । सूत्रमवतार्य रचनामाक्षिपति— कथं पुनरतेति ॥ आनुलोम्यमञ्जस्यमित्यर्थः । समाधत्ते—नोदाहरणोपात्ते- २५ नापीति ॥ सन्निहितमेवोपमानमित्यङ्गीकृत्यैकवाक्योपात्तत्वेन सान्निध्यमुक्तम् । इदानीं नायं नियमः, जैमिनिना व्यवहितस्याप्युपमानस्याश्रितत्वादित्याह—अथ वेति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-जीवऩुडऩ् पिराणऩ्गळै उबमाऩिक्कक्कूडादु, सित्तान्दत्तिऱ्कु विरोदमावदाल्, जीवऩुक्कु उत्पत्ति यिल्लै ऎऩ्ऱल्लवा सॊल्लप्पट्टिरुक्किऱदु; पिराणऩ् कळुक्को उत्पत्तियै सॊल्ल उत्तेसम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-आगैयाल् ‘अप्पडिये' ऎऩ्बदु सम्बन्दमऱ्ऱदु पोल तोऩ्ऱुगिऱदु। अप्पडियल्ल, उदाहरण वाक्यत्तिल् सॊल्लप्पट्ट उबमाऩत्तिऩालुम् सम्बन्दम् पॊरुन्दुमाऩदिऩाल्। इङ्गे पिराणऩ् कळुडैय उत्पत्तियैच् चॊल्लुम् वाक्किय समूहम् “इन्द आत्माविलिरुन्दु ऎल्ला पिराणऩ्गळुम्, ऎल्ला लोगङ्गळुम्, ऎल्ला तेवर्गळुम्, ऎल्ला पिराणिगळुम्, वॆळिक्किळम्बुगिऱार्गळ्" (पिरुहत्। II।१-२०) ऎऩ्बदु पोलुळ्ळदु उदाहरणम् अङ्गे ऎप्पडि लोगम् मुदला ऩवैगळ् परबिरह्मत्तिलिरुन्दु उण्डागिऩ्ऱऩवो, अप्पडिये पिराणऩ्गळुम् ऎऩ्ऱु अर्त्तम्। अव्विदमे "इदिलिरुन्दु पिराणऩ् उण्डागिऱदु, मऩसुम् ऎल्ला इन्दिरियङ्गळुम्, आगासम्, वायु, तेजस्, जलम् ऎल्ला वऱ्ऱैयुम् ताङ्गुगिऱ पिरुदिवि” (मुण्डग। II।१-३) ऎऩ्बदु मुदलाऩविडङ्गळिलुम् आगासम् मुदलियदैप्पोलबिराणऩ्गळुक्कुम् उत्पत्ति ऎऩ्ऱु अऱिय वेण्डुम्।
 </details>
 </details>
 
@@ -466,9 +465,28 @@ But it has been shown above that in some places the origin of the prāṇas is n
 That is of no weight, we reply, as it is mentioned in other places. For the circumstance of a thing not being stated in some places has no power to invalidate what is stated about it in other places. Hence, on account of equality of scriptural statement, it is proper to maintain that the prāṇas also are produced in the same way as ether and so on.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: The very fact that the Upaniṣads mention this.
+
+Opponent: Was it not pointed out that in some places the origin of the organs is not spoken of?
+
+Vedāntin: That conclusion is wrong, since origin is spoken of in other places; for any omission in mentioning something somewhere cannot rule out the mention made elsewhere. Hence it is well affirmed that since there are Vedic mentions of origin, the organs originate even as space etc. do.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथवा ‘पानव्यापच्च तद्वत्’ (जै. सू. ३। ४। १५) इत्येवमादिषु व्यवहितोपमानसम्बन्धस्याप्याश्रितत्वात् — यथा अतीतानन्तरपादादावुक्ता वियदादयः परस्य ब्रह्मणो विकाराः समधिगताः, तथा प्राणा अपि परस्य ब्रह्मणो विकारा इति योजयितव्यम्। कः पुनः प्राणानां विकारत्वे हेतुः ? श्रुतत्वमेव। ननु केषुचित्प्रदेशेषु न प्राणानामुत्पत्तिः श्रूयत इत्युक्तम् — तदयुक्तम् , प्रदेशान्तरेषु श्रवणात्। न हि क्वचिदश्रवणमन्यत्र श्रुतं निवारयितुमुत्सहते। तस्माच्छ्रुतत्वाविशेषादाकाशादिवत्प्राणा अप्युत्पद्यन्त इति सूक्तम् ॥ १ ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अल्लदु "(सोम पाऩम् सॆय्युम्बॊऴुदु वान्दि ऎडुत्तालुम् अदैप्पोल”, (जैमिऩि। III।४-१५) ऎऩ्बदु मुदलियविडङ्गळिल् तळ्ळियिरुक्कुम् उबमाऩ सम्बन्दम्गूड आसिरयिक्कप्पट्टिरुप्पदाल् मुऩ् अडुत्त पादत्तिऩ् आरम्बत्तिल् सॊल्लप्पट्ट आगासम् मुदलाऩवै ऎप्पडि परबिरह्मत्तिऩ् विगारङ्गळ् (कार्यङ्गळ्) ऎऩ्ऱु अऱियप्पट्टऩवो, अप्पडिये पिराणऩ्गळुम् परबिरह्मत्तिऩ् विगारङ्गळ् ऎऩ्ऱु सेर्त्तुक् कॊळ्ळ वेण्डुम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+पिराणऩ्गळुक्कु विगारत्तऩ्मै उण्डॆऩ्बदिल् कारणम् ऎऩ्ऩ? सुरुदियिल् सॊल्लप्पट्टिरुप्पदे ताऩ्। सिलविडङ्गळिल् पिराणऩ्गळुक्कु उत्पत्ति सॊल्लप् पडविल्लै ऎऩ्ऱु सॊल्लप्पट्टदे ऎऩ्ऱाल्, अदु सरि यल्ल, वेऱु इडङ्गळिल् सॊल्लप्पट्टिरुप्पदाल्। ऒरु इडत्तिल् सॊल्लप्पडामलिरुप्पदु वेऱु इडत्तिल् सॊल्लप्पट्टिरुप्पदैत् तडुक्क वल्लमैयऱ्ऱदु। आगै याल् सॊल्लप्पट्टिरुक्कुम् तऩ्मैयिल् वित्तियासम् इल्लाददिऩाल् आगासम् मुदलियदैप्पोल पिराणऩ्गळुम् उण्डागिऩ्ऱऩ ऎऩ्ऱु सरियाग सॊल्लप्पट्टदु।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -510,84 +528,27 @@ That is of no weight, we reply, as it is mentioned in other places. For the circ
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
+संनिहितमेवोपमानमित्यङ्गीकृत्यैकवाक्योपात्तत्वेन सांनिध्यमुक्तम् । इदानीं नायं नियमः, व्यवहितोपमानस्यापि मीमांसकैरिष्टत्वादित्याह -  
 **अथवेति ।**  
-संनिहितम् एवोपमानम् इत्य् अङ्गीकृत्यैक-वाक्योपात्तत्वेन सांनिध्यम् उक्तम् ।  
-इदानीं नायं नियमः, व्यवहितोपमानस्यापि मीमांसकैर् इष्टत्वाद् इत्याह -  
-अथवेति ।  
-अस्ति तावद् अश्वदान-निमित्तेष्टिः
+अस्ति तावदश्वदाननिमित्तेष्टिः ‘वरुणो वा एतं गृह्णाति योऽश्वं प्रतिगृह्णाति यावतोऽश्वान्प्रतिगृह्णीयात्तावतो वारुणांश्चतुष्कपालान्निर्वपेत्’ इत्याम्नाता । सा किं लौकिकेऽश्वदाने वैदिकेऽश्वदाने वेति सन्देहे ‘दोषात्त्विष्टिर्लौकिके स्याच्छास्त्राद्धि वैदिके न दोषः स्यात्’ इति पूर्वपक्षसूत्रम् । अस्यार्थः - अश्वदाने लौकिके दोषनिर्घातार्था प्रकृतेष्टिरेष्टव्या, तत्रैव ‘न केसरिणो ददाति’ इति निषेधातिक्रमकृतस्य दोषस्य सम्भवात् । वैदिकेऽश्वदाने सामान्यनिषेधानवकाशान्न तत्कृतो दोषः स्यात् । पौण्डरीकेऽश्वसहस्रं दक्षिणेत्यादिविशेषशास्त्राद्वैदिकाश्वदानस्य निर्दोषत्वसिद्धेरिति । राद्धान्तसूत्रम् - ‘अर्थवादोऽनुपपातात्तस्माद्यज्ञे प्रतीयते’ इति । तस्यार्थः - लौकिकेऽश्वदाने सति जलोदररूपवरुणग्रहदोषो नोपपतति मानाभावात् । न चेदमेव वाक्यमत्र मानम् , अश्वदाने जलोदराख्यो दोषस्तन्निर्घातार्था चेष्टिरित्यर्थभेदे वाक्यभेदात् । नच वरुणशब्दो वृणोतीति निषेधातिक्रमकृतदोषानुवादीति कुतो वाक्यभेद, तथा सति प्रसिद्धित्यागप्रसङ्गात्तत्त्यागेच वैदिकेऽपि दाने तुरगत्यागजं क्लेशमात्रमुक्तव्युत्पत्त्या वरुणशब्दवाच्यं स्यात् । तस्माद्यावद्वरुणगृहीतस्य वरुणोन्मोचने श्रेयस्तावदस्यामिष्टावित्यर्थवादोऽयम् । तथाच यज्ञसंबन्धिन्यश्वदाने प्रतीयते वारुणीष्टिरिति स्थिते चैवं प्रतिग्रहीतुर्दातुर्वा सेष्टिरिति सन्देहे पूर्वपक्षितम् - ‘अचोदितं च कर्म भेदात्’ इति । तस्यार्थः - दातुरचोदितमिष्टिकर्म यः प्रतिगृह्णाति स निर्वपेदिति प्रतिग्रहीत्रा तस्य भेदाद्विशेषणादिति । ‘सा लिङ्गादार्त्विजे स्यात् ‘ इति सिद्धान्तसूत्रम् । ऋत्विजामयमित्यार्त्विजो यजमानस्तस्मिन्कर्तरि सा वारुणीष्टिःस्यात् , ‘प्रजापतिर्वरुणायाश्वमनयत्’ इत्युपक्रमे दातुः सङ्कीर्तनाल्लिङ्गात् । नच दातरि प्रतिगृह्णातीति विरुद्धं, सम्प्रदानप्रेरणादिना तस्यापि प्रतिग्रहकर्तृत्वादित्यर्थः । एवं दातुरिष्टिरिति व्यवस्थाप्योक्तम् ‘पानव्यापच्च तद्वत्’ इति । ‘सौमेन्द्रं चरुं निर्वपेच्छ्यामाकं सोमवामी’ इत्यत्र लौकिकसोमपानवमने वा वैदिकसोमपानवमने वा सौमेन्द्रश्चरुरिति सन्देहे सति प्रतिग्रहेष्ट्याद्यधिकरणपूर्वपक्षवल्लौकिके धातुसाम्यार्थं सोमस्य पाने यदि व्यापद्वमनं भवति तदा तस्मिल्लौकिके वमने यागो विधीयते । ‘इन्द्रियेण वीर्येण व्यृध्यते यः सोमं वमति’ इति दोषाद्वमननिमित्तेन्द्रियशोषस्य च दर्शनान्न वरुणग्रहणवदप्राप्तिः । वैदिेके तु सोमपाने शेषप्रतिपत्तेर्जातत्वाद्वमनेऽपि न दोष इति पूर्वपक्षयित्वा राद्धान्तितम् - ‘दोषात्तु वैदिके स्यादर्थाद्धि लौकिके न दोषः स्यात् ‘ इति । वैदिके हि सोमपानवमने सौमेन्द्रश्चरुः स्यात् । ‘मा मे वाङ्नाभिमतिगाः’ इति मन्त्रलिङ्गाद्वमने कर्मवैगुण्याद्दोषावगमात् । लौकिके तु सोमपानवमने न कश्चिद्दोषः स्यात्तस्य धातुसाम्यार्थत्वात्तज्जन्येन्द्रियशोषस्य धातुसाम्यकरत्वेन गुणत्वात् । श्रूयते चेन्द्रियेणेत्यादिना वैदिकस्य पानस्य व्यापदि दोषः, स च वमनेन सोमसंस्कारे विनष्टे सत्युपपद्यते, तस्माद्वैदिके वमने याग इत्यर्थः । ‘तत्सर्वत्राविशेषात्’ ‘स्वामिनो वा तदर्थत्वात् ‘ इत्येवंविधानि पूर्वोत्तरपक्षसूत्राण्यादिशब्देन गृह्यन्ते । तेषु व्यवहितोपमानसम्बन्धस्याभियुक्तैरिष्टत्वादत्रापि व्यवहितोपमानसम्बन्धः सम्भवतीति भाष्यार्थः ।
 
-> ‘वरुणो वा एतं गृह्णाति योऽश्वं प्रतिगृह्णाति यावतो ऽश्वान् प्रतिगृह्णीयात् तावतो वारुणांश् चतुष्क-पालान्निर्वपेत्’
+व्यवहितोपमानसम्बन्धितया तथाशब्दार्थमुक्त्वा सूत्रं योजयति -  
+**यथेति ।**
 
-इत्य् आम्नाता ।  
-सा किं लौकिके ऽश्वदाने वैदिके ऽश्वदाने वेति सन्देहे
+प्रतिज्ञामात्रस्य सूत्रे दृष्टेरिष्टं हेतुं प्रश्नपूर्वकमाह -  
+**कः पुनरिति ।**
 
-> ‘दोषात् त्व् इष्टिर् लौकिके स्याच् छास्त्राद् धि वैदिके न दोषः स्यात्’
+पूर्ववादी पूर्वोक्तं स्मारयति -  
+**नन्विति ।**
 
-इति पूर्व-पक्ष-सूत्रम् ।  
-अस्यार्थः - अश्वदाने लौकिके दोष-निर्घातार्था प्रकृतेष्टिर् एष्टव्या, तत्रैव ‘न केसरिणो ददाति’ इति निषेधातिक्रम-कृतस्य दोषस्य सम्भवात् ।  
-वैदिके ऽश्वदाने सामान्य-निषेधानवकाशान्न तत्-कृतो दोषः स्यात् ।  
-पौण्डरीके ऽश्वसहस्रं दक्षिणेत्यादि-विशेष-शास्त्राद्वैदिकाश्वदानस्य निर्दोषत्व-सिद्धेर् इति ।  
-राद्धान्त-सूत्रम् -
+‘अश्रवणं श्रवणानुसारेण नेयम्’ इति गुणोपसंहारन्यायेन दूषयति -  
+**तदिति ।**
 
-> ‘अर्थ-वादो ऽनुपपातात् तस्माद् यज्ञे प्रतीयते’
+कुतस्तेनैव न्यायेन श्रवणमश्रवणानुरोधेन न नीयते, वियदधिकरणविरोधादित्याह -  
+**नहीति ।**
 
-इति ।  
-तस्यार्थः - लौकिके ऽश्वदाने सति जलोदर-रूप-वरुण-ग्रह-दोषो नोपपतति मानाभावात् ।  
-न चेदम् एव वाक्यम् अत्र मानम् , अश्वदाने जलोदराख्यो दोषस् तन्-निर्घातार्था चेष्टिर् इत्य् अर्थ-भेदे वाक्य-भेदात् ।  
-न च वरुण-शब्दो वृणोतीति निषेधातिक्रम-कृत-दोषानुवादीति कुतो वाक्य-भेद, तथा सति प्रसिद्धि-त्याग-प्रसङ्गात् तत्-त्यागे च वैदिके ऽपि दाने तुरगत्यागजं क्लेश-मात्रम् उक्त-व्युत्पत्त्या वरुण-शब्द-वाच्यं स्यात् ।  
-तस्माद् यावद्-वरुण-गृहीतस्य वरुणोन्मोचने श्रेयस्तावदस्यामिष्टावित्यर्थ-वादो ऽयम् ।  
-तथाच यज्ञ-संबन्धिन्यश्वदाने प्रतीयते वारुणीष्टिरिति स्थिते चैवं प्रतिग्रहीतुर् दातुर् वा सेष्टिर् इति सन्देहे पूर्व-पक्षितम् - ‘अचोदितं च कर्म भेदात्’ इति ।  
-तस्यार्थः - दातुर् अचोदितम् इष्टि-कर्म यः प्रतिगृह्णाति स निर्वपेद् इति प्रतिग्रहीत्रा तस्य भेदाद् विशेषणाद् इति ।
-
-> ‘सा लिङ्गाद् आर्त्विजे स्यात् ‘ इति सिद्धान्त-सूत्रम् ।  
-> ऋत्विजाम् अयम् इत्य् आर्त्विजो यजमानस् तस्मिन् कर्तरि सा वारुणीष्टिः स्यात् , ‘प्रजापतिर् वरुणायाश्वम् अनयत्’
-
-इत्य् उपक्रमे दातुः सङ्कीर्तनाल् लिङ्गात् ।  
-न च दातरि प्रतिगृह्णातीति विरुद्धं, सम्प्रदान-प्रेरणादिना तस्यापि प्रतिग्रह-कर्तृत्वादित्यर्थः ।  
-एवं दातुर् इष्टिर् इति व्यवस्थाप्योक्तम् ‘पान-व्यापच् च तद्वत्’ इति ।
-
-> ‘सौमेन्द्रं चरुं निर्वपेच् छ्यामाकं सोम-वामी’
-
-इत्य् अत्र लौकिक-सोम-पानवमने वा वैदिक-सोम-पानवमने वा सौमेन्द्रश् चरुर् इति सन्देहे सति प्रतिग्रहेष्ट्याद्य्-अधिकरण-पूर्व-पक्ष-वल्लौकिके धातु-साम्यार्थं सोमस्य पाने यदि व्यापद्वमनं भवति तदा तस्मिल्लौकिके वमने यागो विधीयते ।
-
-> ‘इन्द्रियेण वीर्येण व्यृध्यते यः सोमं वमति’
-
-इति दोषाद् वमन-निमित्तेन्द्रिय-शोषस्य च दर्शनान्न वरुण-ग्रहणवद् अप्राप्तिः ।  
-वैदिेके तु सोम-पाने शेष-प्रतिपत्तेर् जातत्वाद् वमने ऽपि न दोष इति पूर्व-पक्षयित्वा राद्धान्तितम् -
-
-> ‘दोषात् तु वैदिके स्याद् अर्थाद् धि लौकिके न दोषः स्यात् ‘ इति ।  
-> वैदिके हि सोम-पानवमने सौमेन्द्रश् चरुः स्यात् ।  
-> ‘मा मे वाङ्नाभिमतिगाः’
-
-इति मन्त्र-लिङ्गाद् वमने कर्म-वैगुण्याद् दोषावगमात् ।  
-लौकिके तु सोम-पानवमने न कश्चिद् दोषः स्यात् तस्य धातु-साम्यार्थत्वात्तज्-जन्येन्द्रिय-शोषस्य धातु-साम्य-करत्वेन गुणत्वात् ।  
-श्रूयते चेन्द्रियेणेत्यादिना वैदिकस्य पानस्य व्यापदि दोषः, स च वमनेन सोम-संस्कारे विनष्टे सत्य् उपपद्यते, तस्माद् वैदिके वमने याग इत्य् अर्थः ।  
-‘तत् सर्वत्राविशेषात्’ ‘स्वामिनो वा तद् अर्थत्वात्’ इत्य् एवं-विधानि पूर्वोत्तर-पक्ष-सूत्राण्यादि-शब्देन गृह्यन्ते ।  
-तेषु व्यवहितोपमान-सम्बन्धस्याभियुक्तैर् इष्टत्वाद् अत्रापि व्यवहितोपमान-सम्बन्धः सम्भवतीति भाष्यार्थः ।
-
-**यथेति ।**  
-व्यवहितोपमान-सम्बन्धितया तथा-शब्दार्थम् उक्त्वा सूत्रं योजयति -  
-यथेति ।
-
-**कः पुनर् इति ।**  
-प्रतिज्ञा-मात्रस्य सूत्रे दृष्टेर् इष्टं हेतुं प्रश्न-पूर्वकम् आह -  
-कः पुनर् इति ।
-
-**नन्व् इति ।**  
-पूर्व-वादी पूर्वोक्तं स्मारयति -  
-नन्व् इति ।
-
-**तद् इति ।**  
-‘अश्रवणं श्रवणानुसारेण नेयम्’ इति गुणोपसंहार-न्यायेन दूषयति -  
-तद् इति ।
-
-**नहीति ।**  
-कुतस् तेनैव न्यायेन श्रवणम् अश्रवणानुरोधेन न नीयते, वियद्-अधिकरण-विरोधाद् इत्याह -  
-नहीति ।
-
-**तस्माद् इति ॥ १ ॥**  
-श्रुत्य्-अनुरोधेनाश्रुतेर् नेतव्यत्वे फलितम् आह -  
-तस्माद् इति ॥ १ ॥
+श्रुत्यनुरोधेनाश्रुतेर्नेतव्यत्वे फलितमाह -  
+**तस्मादिति ॥ १ ॥**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -607,16 +568,6 @@ That is of no weight, we reply, as it is mentioned in other places. For the circ
 
 व्यापच्च तद्वत्" इत्येवमादिषु व्यवहितोपमानसंबन्धस्याप्याश्रितत्वात्— यथातीतानन्तरपादादावुक्ता वियदादयः परस्य ब्रह्मणो विकाराः समधिगताः, तथा प्राणा अपि परस्य ब्रह्मणो विकारा इति योजयितव्यम् । कः पुनः प्रणानां विकारत्वे हेतुः ? श्रुतत्वमेव; ननु केषुचित्प्रदेशेषु न प्राणानामुत्पत्तिः श्रूयत इत्युक्तम्—तदयुक्तम्, प्रदेशान्तरेषु श्रवणात्; न हि कचिदश्रवणमन्यत्र श्रुतं निवारयितुमुत्सहते; तस्माच्छ्रुतत्वाविशेषादाकाशादिवत्प्राणा अप्युत्पद्यन्त इति सूक्तम् ॥
 </details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अल्लदु "(सोम पाऩम् सॆय्युम्बॊऴुदु वान्दि ऎडुत्तालुम् अदैप्पोल”, (जैमिऩि। III।४-१५) ऎऩ्बदु मुदलियविडङ्गळिल् तळ्ळियिरुक्कुम् उबमाऩ सम्बन्दम्गूड आसिरयिक्कप्पट्टिरुप्पदाल् मुऩ् अडुत्त पादत्तिऩ् आरम्बत्तिल् सॊल्लप्पट्ट आगासम् मुदलाऩवै ऎप्पडि परबिरह्मत्तिऩ् विगारङ्गळ् (कार्यङ्गळ्) ऎऩ्ऱु अऱियप्पट्टऩवो, अप्पडिये पिराणऩ्गळुम् परबिरह्मत्तिऩ् विगारङ्गळ् ऎऩ्ऱु सेर्त्तुक् कॊळ्ळ वेण्डुम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-पिराणऩ्गळुक्कु विगारत्तऩ्मै उण्डॆऩ्बदिल् कारणम् ऎऩ्ऩ? सुरुदियिल् सॊल्लप्पट्टिरुप्पदे ताऩ्। सिलविडङ्गळिल् पिराणऩ्गळुक्कु उत्पत्ति सॊल्लप् पडविल्लै ऎऩ्ऱु सॊल्लप्पट्टदे ऎऩ्ऱाल्, अदु सरि यल्ल, वेऱु इडङ्गळिल् सॊल्लप्पट्टिरुप्पदाल्। ऒरु इडत्तिल् सॊल्लप्पडामलिरुप्पदु वेऱु इडत्तिल् सॊल्लप्पट्टिरुप्पदैत् तडुक्क वल्लमैयऱ्ऱदु। आगै याल् सॊल्लप्पट्टिरुक्कुम् तऩ्मैयिल् वित्तियासम् इल्लाददिऩाल् आगासम् मुदलियदैप्पोल पिराणऩ्गळुम् उण्डागिऩ्ऱऩ ऎऩ्ऱु सरियाग सॊल्लप्पट्टदु।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -631,15 +582,37 @@ That is of no weight, we reply, as it is mentioned in other places. For the circ
 2. On account of the impossibility of a secondary (origin of the prāṇas).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+On account of the impossibility (of explaining the origination in a) secondary sense.
+
+गौणी Secondary sense असम्भवात् being impossible.
+
+Since there are texts like the one quoted from the Sat. Br. which speak of the existence of the organs before creation, why not explain the texts which describe their creation in a secondary sense? This Sūtra refutes it, for a secondary sense would lead to the abandonment of the general assertion, “By the knowledge of one, everything else is known.” Therefore they are produced from Brahman. The reference to the existence of the Prāṇas (organs) before creation in Sat. Br. is concerning Hiraṇyagarbha, which is not resolved in the partial dissolution of the world, though all other effects are resolved. Even Hiraṇyagarbha is resolved, however, in complete dissolution (Mahāpralaya).
+</details>
+
 <details><summary>मूलम्</summary>
 
 गौण्यसम्भवात् ॥ २ ॥
 </details>
 
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
 
-विरोध-वादिनं प्रतिबोध्य गौण-वादिनं प्रत्याह -  
-गौणीति ।
+गौण्या उत्पत्तिश्रुतेरसम्भवो गौण्यसम्भवस्तस्माद्, अन्यथा एकविज्ञानप्रतिज्ञा हयेतेत्यर्थः । सद्भावश्रुतिस्तु हिरण्यगर्भात्मकावान्तरप्रकृतिविषयेति न तयोरुत्पत्तिश्रुतिविरोध इति भावः ।
+इन्द्रियोत्पत्तिर्मुख्येत्यत्र हेत्वन्तरमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+तत्र गौण्या वृत्तेरसंभवात्प्रागुक्तेभ्यः प्रतिज्ञाहा न्यायादिभ्यः ।
+व्युच्चरतेरुत्पत्तौ गौणत्वमावश्यकं तत्राऽऽह-
+३] इति श्रुतिं प्रत्यपि बाधकत्वम् । अत एव दुर्बलैरपि बाध्यन्ते पुरुषैः पार्थिवाश्रितैः’ इत्युक्तमित्यधिकमाशङ्कयातिदिशति—
+९३ ] इत्यात्मलिङ्गमात्रस्य प्राणादेरिन्द्रियत्वबोधक पाणिनिस्मृतेरिति प्रत्याह-
+
+ऽएतस्माज्जायते प्राणो मनः सर्वेन्द्रियाणि च खम्ऽ [मु० २।
+७] इत्यादिना प्राणसंवादादौ प्राणपर्यायात्पृथगेवेन्द्रियाणां श्रुतेर्न प्राणवृत्तिरिन्द्रियम् ।
+२ ] इत्यत्र जीवस्य व्याकरणे स्वतन्त्रकर्तृत्वलाभात् । चारेण परसैन्यं पश्यतीत्यत्र राजादेरिवेशस्य हेतुकर्तृत्वमात्रप्रतीतेः । न च संनिधेः क्त्वान्तेनैव जीवस्यान्वय इति वाच्यम् । आकाङ्क्षायाः प्रधानीभूतव्याकरणक्रियातन्त्रायाः प्रकरणेभूतायाः स्थानरूपात्संनिधेर्बलवत्त्वात् । ऽ आकाशो वै नाम नामरूपयोर्निर्वहिता ऽ ( छा०८ ।
+३ ] इत्यत्र द्युपर्जन्यभूपुंयोषित्स्वाग्निषु श्रद्धासोमवृष्ट्यन्नरेतोरूपास्वाहुतिषु पञ्चम्यां रेतोरूपायामाहुतावापोऽग्निहोत्रादिसाधनद्रव्यसूक्ष्मभागाः पुरुषवचसो देहशब्दिता भवन्तीत्यर्थः । तादृशद्रव्याणां हि सूक्ष्मतया परिणतानां श्रद्धासाधनकतया श्रद्धाशब्दितानां होतृमृतजीवावच्छिन्नानां द्युलोकगतानां चन्द्ररूपेण परिणतानां जलरूपेण स्थितिः पर्जन्ये वृष्टिरूपेण भुव्यन्नरूपेण पुंसि रेतोरूपेण योषिति तथा च पञ्चम्यामेवाऽऽहुतौ पुरुषवचस्त्ववोक्त्याऽन्याहुतिषु तद्व्यतिरेकेणापां जीवं संवेष्ट्य सत्त्वलाभ इति वाच्यम् । पञ्चम्यामाहुतावापो भवन्ति ताः पुरुषवचसश्च भवन्तीत्यर्थात्पूर्वमपां सत्त्वाभावात् । न चैवं वाक्यं भिद्येतेति वाच्यम् । त्वन्मतेऽप्यपोऽनूद्य पञ्चमाहुतिसंबन्धस्य पुरुषवचस्त्वस्य च विधाने तदावश्यकत्वादिति प्रत्याह-
 </details>
 </details>
 
@@ -666,6 +639,8 @@ Against the objection that the origin of the prāṇas must be understood in a s
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+It was argued that since the texts mention the existence of the prāṇas (organs) before creation, therefore, any text that speaks of the origin of the organs, must be taken in a secondary sense. That position is refuted in:
+
 The compound in gauṇyasambhavāt is formed by dropping the sixth case-ending after gauṇī (meaning thereby: "Because of the impossibility of the secondary use"). The text speaking of the origin of the organs cannot have a secondary sense, for that would lead to an abandonment of the general assertion. The assertion of the knowledge of all through a knowledge of one is contained in, "O adorable sir, (which is that thing) which having been known all this becomes known?" (Mu. I. i. 3); and for propounding that assertion it is stated: "From Him originates Prāṇa etc." (Mu. II. i. 3). If the whole of this creation starting from Prāṇa be a product of Brahman, then only can that assertion become justified in accordance with the reasoning that a product cannot exist apart from its material cause. But if the creation of all this, starting from Prāṇa, be only in a secondary sense, then the assertion will be falsified.footnote{If Brahman be the material cause in a figurative sense, all things will not be known even when Brahman is known.} And it is in keeping with this, that the assertion made (earlier) is concluded thus: "Puruṣa alone is all this—(comprising) the karma and knowledge. He who knows this supremely immortal Brahman, (as existing in the heart, destroys here the knot of ignorance)" (Mu. II. i. 10), and "This world is nothing but Brahman, the highest" (Mu. II. ii. 11). So also such Upaniṣadic texts as, "By the realization of the Self, my dear, through hearing, reflection, and meditation, all this is known" (Bṛ. II. iv. 5), are to be understood as making the same declaration.
 </details>
 
@@ -674,33 +649,32 @@ The compound in gauṇyasambhavāt is formed by dropping the sixth case-ending a
 यत्पुनरुक्तं प्रागुत्पत्तेः सद्भावश्रवणाद्गौणी प्राणानामुत्पत्तिश्रुतिरिति, तत्प्रत्याह — गौण्यसम्भवादिति। गौण्या असम्भवो गौण्यसम्भवः — न हि प्राणानामुत्पत्तिश्रुतिर्गौणी सम्भवति, प्रतिज्ञाहानिप्रसङ्गात् — ‘कस्मिन्नु भगवो विज्ञाते सर्वमिदं विज्ञातं भवति’ (मु. उ. १। १। ३) इति हि एकविज्ञानेन सर्वविज्ञानं प्रतिज्ञाय तत्साधनायेदमाम्नायते ‘एतस्माज्जायते प्राणः’ (मु. उ. २। १। ३) इत्यादि। सा च प्रतिज्ञा प्राणादेः समस्तस्य जगतो ब्रह्मविकारत्वे सति प्रकृतिव्यतिरेकेण विकाराभावात्सिध्यति। गौण्यां तु प्राणानामुत्पत्तिश्रुतौ प्रतिज्ञा इयं हीयेत ।
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+उत्पत्तिक्कु मुऩ्ऩाल् इरुप्पु सॊल्लियिरुप् पदाल्, पिराणऩ्गळुडैय उत्पत्तियैच् चॊल्लुम् सुरुदि कौणम् ऎऩ्ऱु ऎदु सॊल्लप्पट्टदो अदऱ्कु पदिल् सॊल्गिऱार्। “कौणम् ऎऩ्बदु सम्बविक् काददिऩाल्” ऎऩ्ऱु कौणियिऩ् असम्बवम् कौण्य सम्बवम्। पिराणऩ्गळुडैय उत्पत्तियैच् चॊल्लुम् सुरुदि कौणियाग इरुक्क मुडियादु। पिरदिक्ञैक्कु हाऩि एऱ्पडुमाऩदिऩाल्, "हे पगवऩ् ऎदै अऱिन्दाल् इदु ऎल्लाम् अऱियप्पट्टदाग आगुम्” (मुण्डगम् १-१-३) ऎऩ्ऱु ऒऩ्ऱिऩ् अऱिविऩाल् ऎल्ला वऱ्ऱिऩ् अऱिवै पिरदिक्ञै सॆय्दु, अदै सादिप्प तऱ्काग “इदिलिरुन्दु पिराणऩ् उण्डागिऱदु” (मुण्डग। II।१-३) ऎऩ्बदु मुदलियदु सॊल्लप्पडुगिऱदु। पिराणऩ् मुदलाऩ जगत् मुऴुवदऱ्कुम् पिरह्मत्तिऩ् विगारत् तऩ्मै इरुक्कुमेयाऩाल्, पिरगिरुदिक्कु (कारणत्तिऱ्कु) वेऱाग विगारम् (कारियम्) इल्लैयॆऩ्बदिऩाल्, अन्द पिरदिक्ञै सित्तिक्कुम्। पिराणऩ्गळुडैय उत्पत्ति सुरुदि कौणमायिरुन्दालो इन्द पिरदिक्ञै कॆट्टुविडुम्।
+</details>
+
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**यद् इत्य् आदिना ।**  
-सूत्र-व्यावर्त्यम् अनूद्य तद् उत्तरत्वेनावतार्य विभजते -  
-यद् इत्य् आदिना ।
+विरोधवादिनं प्रतिबोध्य गौणवादिनं प्रत्याह -  
+**गौणीति ।**
 
-**कस्मिन्निति ।**  
-काऽसौ प्रतिज्ञा, कथं वा प्राणानाम् उत्पत्तेर् गौणत्वे तद्धानिः, तत्राह -  
-कस्मिन्निति ।
+सूत्रव्यावर्त्यमनूद्य तदुत्तरत्वेनावतार्य विभजते -  
+**यदित्यादिना ।**
 
-**सा चेति ।**  
-कथमेतस्माद् इत्यादिना प्रतिज्ञा समर्थ्यते, तत्राह -  
-सा चेति ।
+काऽसौ प्रतिज्ञा, कथं वा प्राणानामुत्पत्तेर्गौणत्वे तद्धानिः, तत्राह -  
+**कस्मिन्निति ।**
 
-**गौण्यां त्विति ।**  
-विपक्षे दोषम् आह -  
-गौण्यां त्विति ।
+कथमेतस्मादित्यादिना प्रतिज्ञा समर्थ्यते, तत्राह -  
+**सा चेति ।**
+
+विपक्षे दोषमाह -  
+**गौण्यां त्विति ।**
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 यत्पुनरुक्तं प्रागुत्पत्तेः सद्भावश्रवणाद्गौणी प्राणानामुत्पत्तिश्रुतिरिति, तत्प्रत्याह—गौण्यसंभवादिति; गौण्या असंभवो गौण्यसंभवः; न हि प्राणानामुत्पत्तिश्रुतिर्गौणी संभवति, प्रतिज्ञाहानिप्रसङ्गात्— "कस्मिन्नु भगवो विज्ञाते सर्वमिदं विज्ञातं भवति" इति हि एकविज्ञानेन सर्वविज्ञानं प्रतिज्ञाय तत्साधनायेदमाम्नायते—"एतस्माज्जायते प्राणः" इत्यादि; सा च प्रतिज्ञा प्राणादेः समस्तस्य जगतो ब्रह्मविकारत्वे सति प्रकृतिव्यतिरेकेण विकाराभावात्सिद्ध्यति; गौण्यां तु प्राणाना-
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-उत्पत्तिक्कु मुऩ्ऩाल् इरुप्पु सॊल्लियिरुप् पदाल्, पिराणऩ्गळुडैय उत्पत्तियैच् चॊल्लुम् सुरुदि कौणम् ऎऩ्ऱु ऎदु सॊल्लप्पट्टदो अदऱ्कु पदिल् सॊल्गिऱार्। “कौणम् ऎऩ्बदु सम्बविक् काददिऩाल्” ऎऩ्ऱु कौणियिऩ् असम्बवम् कौण्य सम्बवम्। पिराणऩ्गळुडैय उत्पत्तियैच् चॊल्लुम् सुरुदि कौणियाग इरुक्क मुडियादु। पिरदिक्ञैक्कु हाऩि एऱ्पडुमाऩदिऩाल्, "हे पगवऩ् ऎदै अऱिन्दाल् इदु ऎल्लाम् अऱियप्पट्टदाग आगुम्” (मुण्डगम् १-१-३) ऎऩ्ऱु ऒऩ्ऱिऩ् अऱिविऩाल् ऎल्ला वऱ्ऱिऩ् अऱिवै पिरदिक्ञै सॆय्दु, अदै सादिप्प तऱ्काग “इदिलिरुन्दु पिराणऩ् उण्डागिऱदु” (मुण्डग। II।१-३) ऎऩ्बदु मुदलियदु सॊल्लप्पडुगिऱदु। पिराणऩ् मुदलाऩ जगत् मुऴुवदऱ्कुम् पिरह्मत्तिऩ् विगारत् तऩ्मै इरुक्कुमेयाऩाल्, पिरगिरुदिक्कु (कारणत्तिऱ्कु) वेऱाग विगारम् (कारियम्) इल्लैयॆऩ्बदिऩाल्, अन्द पिरदिक्ञै सित्तिक्कुम्। पिराणऩ्गळुडैय उत्पत्ति सुरुदि कौणमायिरुन्दालो इन्द पिरदिक्ञै कॆट्टुविडुम्।
 </details>
 </details>
 
@@ -751,6 +725,16 @@ Opponent: Why then does a Vedic text speak of the existence of the prāṇas (or
 तथा च प्रतिज्ञातार्थमुपसंहरति — ‘पुरुष एवेदं विश्वं कर्म तपो ब्रह्म परामृतम्’ (मु. उ. २। १। १०) इति, ‘ब्रह्मैवेदं विश्वमिदं वरिष्ठम्’ (मु. उ. २। २। १२) इति च। तथा ‘आत्मनो वा अरे दर्शनेन श्रवणेन मत्या विज्ञानेनेदँ सर्वं विदितम्’ इत्येवंजातीयकासु श्रुतिषु एषैव प्रतिज्ञा योजयितव्या। कथं पुनः प्रागुत्पत्तेः प्राणानां सद्भावश्रवणम् ? नैतन्मूलप्रकृतिविषयम् , ‘अप्राणो ह्यमनाः शुभ्रो ह्यक्षरात्परतः परः’ (मु. उ. २। १। २) इति मूलप्रकृतेः प्राणादिसमस्तविशेषरहितत्वावधारणात्। अवान्तरप्रकृतिविषयं त्वेतत् स्वविकारापेक्षं प्रागुत्पत्तेः प्राणानां सद्भावावधारणमिति द्रष्टव्यम् , व्याकृतविषयाणामपि भूयसीनामवस्थानां श्रुतिस्मृत्योः प्रकृतिविकारभावप्रसिद्धेः ।
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अप्पडिये पिरदिक्ञै सॆय्यप्पट्ट विषयत्तै "पुरुषऩे इदु ऎल्लाम्, कर्मा, तबस्, ऎल्लाम् मेलाऩ अमिरुदमाऩ" प्रह्मम् (मुण्डग। I।१-१०) ऎऩ्ऱुम् “पिरह्मम् ताऩ् इदु ऎल्लाम् इदु उत्तममाऩदु” (मुण्डग। II।२-११) ऎऩ्ऱुम् मुडिक्किऱदु। अप्पडिये “अये, आत्मावै काण्बदिऩाल्, केट्पदिऩाल्, निऩैप्पदिऩाल्, अऱिवदिऩाल् इदु ऎल्लाम् अऱियप् पट्टु विट्टदु” ऎऩ्बदु पोलुळ्ळ सुरुदिगळिलुम् इदे पिरदिक्ञैदाऩ् सेर्क्कप्पडवेण्डुम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अप्पडियाऩाल् उत्पत्तिक्कु मुऩ्ऩाल् पिराणऩ् कळिऩ् इरुप्पु सॊल्लप्पट्टिरुप्पदु ऎप्पडि? इदु मूल पिरगिरुदि विषयमिल्लै। "पिरणऩऱ्ऱदु, मऩस् अऱ्ऱदु, सुत्तमायुळ्ळदु, परमाऩ अक्षरत्तिऱ्कुम् मेलाऩदु” (मुण्डग। II।१-२) ऎऩ्ऱु मूल पिरगिरुदिक्कु पिराणऩ् मुदलाऩ ऎल्लाविद विसेषमुमऱ्ऱदऩ्मै उऱुदियाय् सॊल्लप्पट्टिरुप्पदाल्। उत्पत्तिक्कु मुऩ्ऩाल् पिराणऩ् कळुडैय इरुप्पै उऱुदियाय् सॊऩ्ऩदु मत्तियिलुळ्ळ पिरगिरुदि विषयमे, तऩ्ऩुडैय विगारङ्गळै अबेक्षित्तु सॊल्लप्पट्टदु ऎऩ्ऱु अऱिन्दु कॊळ्ळ वेण्डुम्। उण्डायिरुक्कुम् विषयङ्गळुक्कु इरुक्कुम् पल निलैगळुक्कुळ्ळेयुम्, सुरुदि स्मिरुदिगळिल् पिरगिरुदि विगारत्तऩ्मैक्कु पिरसित्ति यिरुप्पदाल्।
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तथा च प्रतिज्ञातार्थम् इति ।**  
@@ -783,38 +767,29 @@ Opponent: Why then does a Vedic text speak of the existence of the prāṇas (or
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**तथाचेति ।**  
-प्रतिज्ञा ऽपि गौणीति न तदर्थं प्राणोत्पत्तिर् मुख्या वाच्येत्याशङ्क्योपक्रमोपसंहारा-लोचनया विवक्षिताद्वितीयत्वानुरोधेन प्रतिज्ञाया गौणत्वा-योगान् मुख्यैव प्राणोत्पत्तिर् इत्याह -  
-तथाचेति ।
+प्रतिज्ञाऽपि गौणीति न तदर्थं प्राणोत्पत्तिर्मुख्या वाच्येत्याशङ्क्योपक्रमोपसंहारालोचनया विवक्षिताद्वितीयत्वानुरोधेन प्रतिज्ञाया गौणत्वायोगान्मुख्यैव प्राणोत्पत्तिरित्याह -  
+**तथाचेति ।**
 
-**तथेति ।**  
-प्रतिज्ञाया मुख्यत्व-सिद्धये भूयःसु प्रदेशेषु दृष्टत्वं हेत्वन्तरम् आह -  
-तथेति ।
+प्रतिज्ञाया मुख्यत्वसिद्धये भूयःसु प्रदेशेषु दृष्टत्वं हेत्वन्तरमाह -  
+**तथेति ।**
 
-**कथम् इति ।**  
-प्राणानाम् उत्पत्तिश् चेत् प्राग्-अवस्थायां सत्त्व-श्रुतिर् विरुध्येतेति शङ्कते -  
-कथम् इति ।
+प्राणानामुत्पत्तिश्चेत्प्रागवस्थायां सत्त्वश्रुतिर्विरुध्येतेति शङ्कते -  
+**कथमिति ।**
 
-**नैतदिति ।**  
-नैतद्-वाक्यं ब्रह्मणो मूल-कारणस्य प्राण-सद्-भावार्थं, तस्य श्रुत्या सर्व-विशेष-राहित्य-सिद्धेर् इत्य् आह -  
-नैतदिति ।
+नैतद्वाक्यं ब्रह्मणो मूलकारणस्य प्राणसद्भावार्थं, तस्य श्रुत्या सर्वविशेषराहित्यसिद्धेरित्याह -  
+**नैतदिति ।**
 
+किंविषयं तर्हि वाक्यं, तत्राह -  
 **अवान्तरेति ।**  
-किं-विषयं तर्हि वाक्यं, तत्राह -  
-अवान्तरेति ।  
-हिरण्य-गर्भो ऽवान्तरप्रकृतिस्तत्-प्राणास्तित्व-विषयम् एतद् वाक्यम् इति योजना ।
+हिरण्यगर्भोऽवान्तरप्रकृतिस्तत्प्राणास्तित्वविषयमेतद्वाक्यमिति योजना ।
 
-**स्व-विकारेति ।**  
-हिरण्य-गर्भस्यापि विकारत्वात् कथं विकारासत्त्वोक्ति-पूर्वकं प्राण-सत्त्वावधारणं, तत्राह -  
-स्व-विकारेति ।  
-अवान्तर-लये हिरण्य-गर्भ-कार्य–समुदायासत्त्वापेक्षया तदीय-प्राण-सत्त्वावधारणमित्यर्थः ।  
-‘एतस्माज्जायते प्राणः’ इत्यादाव् इन्द्रियाणां श्रुत्यैव जन्मोक्तम् ।  
-‘तद् आहुः’ इत्यादौ तु प्राग्-उत्पत्तेस्तेषाम् अवस्थानं जन्माभावे लिङ्गं, तत्र लिङ्गस्य श्रुत्या बाधायामन्यतरस्यात्यन्त-बाध-कल्पनात् ‘वरं प्रबलानुरोधेन दुर्बलस्य विषय-व्यवस्था-कल्पनम्’ इति न्यायेन वियदादिभिः सहेन्द्रियाणामुत्पत्त्य्-आम्नानान् महा-प्रलये तद् उत्पत्तिर् अवान्तर-प्रलये त्वनुत्पत्तिर् इति श्रुति-लिङ्गयोर् विषय-व्यवस्थेति भावः ।
+हिरण्यगर्भस्यापि विकारत्वात्कथं विकारासत्त्वोक्तिपूर्वकं प्राणसत्त्वावधारणं, तत्राह -  
+**स्वविकारेति ।**  
+अवान्तरलये हिरण्यगर्भकार्यसमुदायासत्त्वापेक्षया तदीयप्राणसत्त्वावधारणमित्यर्थः । ‘एतस्माज्जायते प्राणः’ इत्यादाविन्द्रियाणां श्रुत्यैव जन्मोक्तम् । ‘तदाहुः’ इत्यादौ तु प्रागुत्पत्तेस्तेषामवस्थानं जन्माभावे लिङ्गं, तत्र लिङ्गस्य श्रुत्या बाधायामन्यतरस्यात्यन्तबाधकल्पनात् ‘वरं प्रबलानुरोधेन दुर्बलस्य विषयव्यवस्थाकल्पनम्’ इति न्यायेन वियदादिभिः सहेन्द्रियाणामुत्पत्त्याम्नानान्महाप्रलये तदुत्पत्तिरवान्तरप्रलये त्वनुत्पत्तिरिति श्रुतिलिङ्गयोर्विषयव्यवस्थेति भावः ।
 
+ब्रह्मण एव सर्वप्रकृतित्वान्नावान्तरप्रकृतौ मानमित्याशङ्क्याह -  
 **व्याकृतेति ।**  
-ब्रह्मण एव सर्व-प्रकृतित्वान्नावान्तर-प्रकृतौ मानम् इत्य् आशङ्क्याह -  
-व्याकृतेति ।  
-‘हिरण्य-गर्भः समवर्तताग्रे', ‘आदि-कर्ता स भूतानाम्’ इत्यादि-श्रुति-स्मृत्योः कार्यावच्छिन्नानाम् अपि मूल-कारणावस्था-विशेषाणां हिरण्य-गर्भादीनां प्रकृति-विकार-भावेन प्रसिद्धेर् अवान्तर-प्रकृतिर् अस्तीत्य् अर्थः ।
+‘हिरण्यगर्भः समवर्तताग्रे', ‘आदिकर्ता स भूतानाम्’ इत्यादिश्रुतिस्मृत्योः कार्यावच्छिन्नानामपि मूलकारणावस्थाविशेषाणां हिरण्यगर्भादीनां प्रकृतिविकारभावेन प्रसिद्धेरवान्तरप्रकृतिरस्तीत्यर्थः ।
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -827,16 +802,6 @@ Opponent: Why then does a Vedic text speak of the existence of the prāṇas (or
 प्रकटार्थविवरणम्
 
 ननु सा प्रतिज्ञापि गौणी, न तत्सिद्ध्यर्थे प्राणानामुत्पत्तिः मुख्या वक्तव्येत्याशङ्कयाह—तथा च प्रतिज्ञातार्थमिति ॥ उपक्रमोपसंहारपर्यालोचनया प्रतिपिपादयिषिताद्वितीयत्वप्रतिज्ञानुरोधेन प्राणानामुत्पत्तिर्मुख्यैव [त्तिर्वेत्युक्तवा] इदानीं सद्भावश्रवणस्य गतिं प्रश्नपूर्वकमाह—कथं पुनरित्यादिना ॥ एतद्वचनं मूलप्रकृतेः ब्रह्मणः प्राणसद्भावविषयं न भवति; किंविषयं तर्हीत्यत आह— अवान्तरप्रकृतिः हिरण्यगर्भः; तत्प्राणास्तित्वविषयं तद्वाक्यमित्यर्थः। ननु हिरण्यगर्भस्यापि विकारांतःपातित्वात् कथं विकारासत्त्वाभिधानपूर्वकं प्राणसद्भावावधारणं घटत इत्याशङ्कयाह - स्वविकासपेक्षमिति ॥ अवान्तरप्रलये हिरण्यगर्भविकारजातसत्त्वापेक्षया तदीयप्राणसद्भावावधारणं द्रष्टव्यमित्यर्थः । ननु ब्रह्मण एव सकलजगतप्रकृतित्वात् नास्त्यवान्तरप्रकृतौ मानमित्याशङ्कयाह-व्याकृतविषयाणामपीति ॥। "हिरण्यगर्भः समवर्तताग्रे भूतस्य जातः पतिरेक आसीत्”, “आदिकर्ता स भूतानाम्” इत्यादिश्रुतिस्मृत्योः कार्यावच्छिन्नानामपि मूलकारणस्यैवावस्थाविशेषाणां प्रकृतिविकारभावेन
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अप्पडिये पिरदिक्ञै सॆय्यप्पट्ट विषयत्तै "पुरुषऩे इदु ऎल्लाम्, कर्मा, तबस्, ऎल्लाम् मेलाऩ अमिरुदमाऩ" प्रह्मम् (मुण्डग। I।१-१०) ऎऩ्ऱुम् “पिरह्मम् ताऩ् इदु ऎल्लाम् इदु उत्तममाऩदु” (मुण्डग। II।२-११) ऎऩ्ऱुम् मुडिक्किऱदु। अप्पडिये “अये, आत्मावै काण्बदिऩाल्, केट्पदिऩाल्, निऩैप्पदिऩाल्, अऱिवदिऩाल् इदु ऎल्लाम् अऱियप् पट्टु विट्टदु” ऎऩ्बदु पोलुळ्ळ सुरुदिगळिलुम् इदे पिरदिक्ञैदाऩ् सेर्क्कप्पडवेण्डुम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अप्पडियाऩाल् उत्पत्तिक्कु मुऩ्ऩाल् पिराणऩ् कळिऩ् इरुप्पु सॊल्लप्पट्टिरुप्पदु ऎप्पडि? इदु मूल पिरगिरुदि विषयमिल्लै। "पिरणऩऱ्ऱदु, मऩस् अऱ्ऱदु, सुत्तमायुळ्ळदु, परमाऩ अक्षरत्तिऱ्कुम् मेलाऩदु” (मुण्डग। II।१-२) ऎऩ्ऱु मूल पिरगिरुदिक्कु पिराणऩ् मुदलाऩ ऎल्लाविद विसेषमुमऱ्ऱदऩ्मै उऱुदियाय् सॊल्लप्पट्टिरुप्पदाल्। उत्पत्तिक्कु मुऩ्ऩाल् पिराणऩ् कळुडैय इरुप्पै उऱुदियाय् सॊऩ्ऩदु मत्तियिलुळ्ळ पिरगिरुदि विषयमे, तऩ्ऩुडैय विगारङ्गळै अबेक्षित्तु सॊल्लप्पट्टदु ऎऩ्ऱु अऱिन्दु कॊळ्ळ वेण्डुम्। उण्डायिरुक्कुम् विषयङ्गळुक्कु इरुक्कुम् पल निलैगळुक्कुळ्ळेयुम्, सुरुदि स्मिरुदिगळिल् पिरगिरुदि विगारत्तऩ्मैक्कु पिरसित्ति यिरुप्पदाल्।
 </details>
 </details>
 
@@ -865,6 +830,11 @@ Vedāntin: That sentence does not speak of the ultimate material cause (Brahman 
 <details><summary>मूलम्</summary>
 
 वियदधिकरणे हि ‘गौण्यसम्भवात्’ इति पूर्वपक्षसूत्रत्वात् — गौणी जन्मश्रुतिः, असम्भवात् — इति व्याख्यातम्। प्रतिज्ञाहान्या च तत्र सिद्धान्तोऽभिहितः। इह तु सिद्धान्तसूत्रत्वात् — गौण्या जन्मश्रुतेरसम्भवात् — इति व्याख्यातम्। तदनुरोधेन तु इहापि — गौणी जन्मश्रुतिः, असम्भवात् — इति व्याचक्षाणैः प्रतिज्ञाहानिरुपेक्षिता स्यात् ॥ २ ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+वियत्-अदिगरणत्तिल् (II। ३-१) "कौण्यसम् पवात्” ऎऩ्बदु पूर्वबक्ष सूत्तिरमायिरुन्ददाल् जऩ्म सुरुदि कौणम् सम्बविक्काददिऩाल् ऎऩ्ऱु वियाक्या ऩम् सॆय्यप्पट्टदु; पिरदिक्ञैक्कु हाऩि वरुमॆऩ्ऱु अङ्गे सित्तान्दम् सॊल्लप्पट्टदु। इङ्गेयो सित्तान्द सूत्तिरमायिरुप्पदाल् जऩ्म सुरुदिक्कु कौणी सम्बविक्काददिऩाल् ऎऩ्ऱु वियाक्याऩम् सॆय्यप्पट्टदु। अदै यऩुसरित्तु इङ्गेयुम्गूड जऩ्म सुरुदि कौणम् सम्बविक्काददिऩाल् ऎऩ्ऱु वियाक् याऩम् सॆय्गिऱवर्गळाल् पिरदिक्ञैक्कु हाऩियेऱ् पडुम् ऎऩ्बदु उबेक्षिक्कप्पट्टदाग आगुम्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -938,23 +908,16 @@ Vedāntin: That sentence does not speak of the ultimate material cause (Brahman 
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**वियद् इति ।**  
-तद् एवं प्राण-सत्त्व-श्रुतेर् अवान्तर-प्रलय-विषयत्वान् महा-प्रलयानन्तरं प्राणोत्पत्ति-श्रुतेर् न गौणतेति स्वाभिप्रायेण सूत्रं व्याख्याय वियद्-अधिकरणवद् इहापि किं न व्याख्यातम् इत्य् आशङ्क्य विशेषम् आह -  
-वियद् इति ।
+तदेवं प्राणसत्त्वश्रुतेरवान्तरप्रलयविषयत्वान्महाप्रलयानन्तरं प्राणोत्पत्तिश्रुतेर्न गौणतेति स्वाभिप्रायेण सूत्रं व्याख्याय वियदधिकरणवदिहापि किं न व्याख्यातमित्याशङ्क्य विशेषमाह -  
+**वियदिति ।**
 
-**तद् इति ॥ २ ॥**  
-एकस्य सूत्रस्यैकार्थत्व-योगे किम्-अर्थ-द्वयोक्त्येत्याशङ्क्याह -  
-तद् इति ॥ २ ॥
+एकस्य सूत्रस्यैकार्थत्वयोगे किमर्थद्वयोक्त्येत्याशङ्क्याह -  
+**तदिति ॥ २ ॥**
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 प्रकटार्थविवरणम् प्रसिद्धेरवान्तरप्रकृतिरेव नास्तीति न शक्यते वक्तुमित्यर्थः । तस्मात्प्राणानां सद्भावश्रुतेः महाप्रलयविषयत्वाभावात् महाप्रलयान्तरमुत्पत्तिश्रुतेर्न गौणत्वमिति स्थितम् । एवं तावत्स्वाभिप्रायेण सूत्रं व्याख्याय, यत् कैश्चिद्वियदधिकरणानुसारेणेहापि व्याख्यातम्, दू[तद्दू]षयितुं विशेषमाह-वियदधिकरणे हीत्यादिना ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-वियत्-अदिगरणत्तिल् (II। ३-१) "कौण्यसम् पवात्” ऎऩ्बदु पूर्वबक्ष सूत्तिरमायिरुन्ददाल् जऩ्म सुरुदि कौणम् सम्बविक्काददिऩाल् ऎऩ्ऱु वियाक्या ऩम् सॆय्यप्पट्टदु; पिरदिक्ञैक्कु हाऩि वरुमॆऩ्ऱु अङ्गे सित्तान्दम् सॊल्लप्पट्टदु। इङ्गेयो सित्तान्द सूत्तिरमायिरुप्पदाल् जऩ्म सुरुदिक्कु कौणी सम्बविक्काददिऩाल् ऎऩ्ऱु वियाक्याऩम् सॆय्यप्पट्टदु। अदै यऩुसरित्तु इङ्गेयुम्गूड जऩ्म सुरुदि कौणम् सम्बविक्काददिऩाल् ऎऩ्ऱु वियाक् याऩम् सॆय्गिऱवर्गळाल् पिरदिक्ञैक्कु हाऩियेऱ् पडुम् ऎऩ्बदु उबेक्षिक्कप्पट्टदाग आगुम्।
 </details>
 </details>
 
@@ -997,9 +960,9 @@ The text referred to is : "From that (Self) are produced the vital force, mind a
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-प्राणानां मुख्यं जन्मेत्यत्र हेत्वन्तरम् आह -  
-तत्-प्राग् इति ।  
-तस्य जायत इति जन्म-वाचिपदस्याकाशादिषु मुख्यस्य पाठापेक्षया प्राचीनेषु प्राणेषु श्रुतत्वाच् च प्राणानां मुख्यं जन्मेति योजना ।
+प्राणानां मुख्यं जन्मेत्यत्र हेत्वन्तरमाह -  
+**तत्प्रागिति ।**  
+तस्य जायत इति जन्मवाचिपदस्याकाशादिषु मुख्यस्य पाठापेक्षया प्राचीनेषु प्राणेषु श्रुतत्वाच्च प्राणानां मुख्यं जन्मेति योजना ।
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
@@ -1033,6 +996,11 @@ For this further reason the Vedic text about the origin of the prāṇas is to b
 इतश्च आकाशादीनामिव प्राणानामपि मुख्यैव जन्मश्रुतिः — यत् ‘जायते’ इत्येकं जन्मवाचिपदं प्राणेषु प्राक्श्रुतं सत् उत्तरेष्वप्याकाशादिष्वनुवर्तते ‘एतस्माज्जायते प्राणः’ (मु. उ. २। १। ३) इत्यत्र आकाशादिषु मुख्यं जन्मेति प्रतिष्ठापितम्। तत्सामान्यात्प्राणेष्वपि मुख्यमेव जन्म भवितुमर्हति। न हि एकस्मिन्प्रकरणे एकस्मिंश्च वाक्ये एकः शब्दः सकृदुच्चरितो बहुभिः सम्बध्यमानः क्वचिन्मुख्यः क्वचिद्गौण इत्यध्यवसातुं शक्यम् , वैरूप्यप्रसङ्गात् ।
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इदिऩालुम् आगासम् मुदलियवैगळैप्पोल पिराणऩ्गळुक्कुम् उळ्ळ जऩ्म सुरुदि मुक्कियमा युळ्ळदे ऎदिऩालॆऩ्ऱाल् पिऱप्पैच् चॊल्लुम् वार्त्तैयागिऱ उण्डागिऱदु ऎऩ्ऱ ऒरे पदम् पिराणऩ्गळ् विषयमाग मुदलिल् सॊल्लप्पट्टदा यिरुन्दु कॊण्डु पिऩ्ऩाल् उळ्ळ आगासम् मुदलाऩवैगळिलुम् तॊडर्न्दु वरुगिऱदु। “इदिलिरुन्दु पिराणऩ् उण्डागिऱदु" (मुण्डग।II।१-३) ऎऩ्ऱ विडत्तिल् आगासम् मुदलाऩवै विषयत्तिल् उण्डावदु मुक्यमायुळ्ळदु ऎऩ्ऱु उऱुदिप्पडुत्तप् पट्टिरुक्किऱदु; अदऱ्कु समाऩमायिरुप्पदाल् पिराणऩ् कळिलुम् उण्डावदु मुक्यमागवे इरुप्पदुदाऩ् न्यायम्। ऒरे पिरगरणत्तिल् ऒरे वाक्कियत्तिल् ऒरे सप्तम् ऒरु तडवै सॊल्लप्पट्टिरुप्पदु पलवऱ्ऱुडऩ् सम्बन्दिक्कुम्बोदु सिलविडङ्गळिल् मुक्कियम् सिल विडङ्गळिल् कौणम् ऎऩ्ऱु तीर्माऩिक्कमुडियादल्लवा, वित्तियासम् एऱ्पडुमाऩदाल्?
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 तस्य जायत इति पदस्याकाशादिषु मुख्यस्य पाठापेक्षया प्राचीनेषु प्राणेषु श्रुतेर् मुख्यं जन्मेति सूत्र-योजना -  
@@ -1042,46 +1010,41 @@ For this further reason the Vedic text about the origin of the prāṇas is to b
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**इतश् चेति ।**  
-चकारार्थम् आह -  
-इतश् चेति ।
+चकारार्थमाह -  
+**इतश्चेति ।**
 
-**यद् इति ।**  
-तद् एव स्पष्टयन्न् अवशिष्टं व्याचष्टे -  
-यद् इति ।
+तदेव स्पष्टयन्नवशिष्टं व्याचष्टे -  
+**यदिति ।**
 
-**आकाशादिष्विति ।**  
-तथापि कथं प्राणेषु मुख्या जन्म-श्रुतिः, तत्राह -  
-आकाशादिष्विति ।
+तथापि कथं प्राणेषु मुख्या जन्मश्रुतिः, तत्राह -  
+**आकाशादिष्विति ।**
 
-**तत्-सामान्यात् ।**  
-तैराकाशादिभिः सह जायमानत्वेन तुल्यत्वाद् इत्य् अर्थः ।
+**तत्सामान्यात् ।**  
+तैराकाशादिभिः सह जायमानत्वेन तुल्यत्वादित्यर्थः ।
 
-**नहीति ।**  
-एकस्यापि शब्दस्य विषय-भेदादग्न्यादि-शब्दवद् गौणत्व-मुख्यत्वे स्याताम् इत्य् आशङ्क्याह -  
-नहीति ।
+एकस्यापि शब्दस्य विषयभेदादग्न्यादिशब्दवद्गौणत्वमुख्यत्वे स्यातामित्याशङ्क्याह -  
+**नहीति ।**
 
-**एकस्मिन्निति ।**  
-एकस्मिन्नपि प्रकरणे ‘अन्नं ब्रह्म', ‘आनन्दो ब्रह्म’ इत्यादौ ब्रह्म-शब्दस्यानेकार्थत्ववद् इहापि स्याद् इत्याशङ्क्याह -  
-एकस्मिन्निति ।
+एकस्मिन्नपि प्रकरणे ‘अन्नं ब्रह्म', ‘आनन्दो ब्रह्म’ इत्यादौ ब्रह्मशब्दस्यानेकार्थत्ववदिहापि स्यादित्याशङ्क्याह -  
+**एकस्मिन्निति ।**
 
-**एकइति ।**  
-तथापि तपसा ब्रह्मेत्यादि-वद् अनेकार्थत्वम् आशङ्क्योक्तम् -  
-एकइति ।
+तथापि तपसा ब्रह्मेत्यादिवदनेकार्थत्वमाशङ्क्योक्तम् -  
+**एकइति ।**
 
-**सकृद् इति ।**  
-ब्रह्म-शब्दस्यापि तुल्यम् एकत्वम् इत्य् आशङ्क्याह -  
-सकृद् इति ।
+ब्रह्मशब्दस्यापि तुल्यमेकत्वमित्याशङ्क्याह -  
+**सकृदिति ।**
+
+एतस्मादित्यादावुक्तन्यायं वाक्यान्तरेऽप्यतिदिशति -  
+**तथेति ।**
+
+तस्य जन्मवाचिनः शब्दस्य पूर्वश्रवणात्तस्य चोत्तरेषु मुख्यत्वात्तत्सामान्यात्प्राणेष्वपि मुख्यतेत्युक्तम् । इदानीं मुख्यजन्मवाचिनः शब्दात्प्राक्प्राणादीनां श्रुतेस्तद्योगिनामितरेषामिव तेषामपि तत्साहचर्यान्मुख्यं जन्मेति व्याख्यान्तरमाह -  
+**यत्रेति ।**  
+न्यायः सह पठितेषु जन्मनो मुख्यत्वाविशेषस्तत्रोदाहरणम् - यथेति ॥ ३ ॥
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 आकाशादिषु मुख्यजन्मवाचकस्य जायत इति पदस्य तदितरेषु पूर्वे श्रुतत्वाच्च प्राणानां मुख्यजन्मेति योजना । एकस्मिन्वाक्ये प्रयुक्तस्यैकस्य शब्दस्य
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इदिऩालुम् आगासम् मुदलियवैगळैप्पोल पिराणऩ्गळुक्कुम् उळ्ळ जऩ्म सुरुदि मुक्कियमा युळ्ळदे ऎदिऩालॆऩ्ऱाल् पिऱप्पैच् चॊल्लुम् वार्त्तैयागिऱ उण्डागिऱदु ऎऩ्ऱ ऒरे पदम् पिराणऩ्गळ् विषयमाग मुदलिल् सॊल्लप्पट्टदा यिरुन्दु कॊण्डु पिऩ्ऩाल् उळ्ळ आगासम् मुदलाऩवैगळिलुम् तॊडर्न्दु वरुगिऱदु। “इदिलिरुन्दु पिराणऩ् उण्डागिऱदु" (मुण्डग।II।१-३) ऎऩ्ऱ विडत्तिल् आगासम् मुदलाऩवै विषयत्तिल् उण्डावदु मुक्यमायुळ्ळदु ऎऩ्ऱु उऱुदिप्पडुत्तप् पट्टिरुक्किऱदु; अदऱ्कु समाऩमायिरुप्पदाल् पिराणऩ् कळिलुम् उण्डावदु मुक्यमागवे इरुप्पदुदाऩ् न्यायम्। ऒरे पिरगरणत्तिल् ऒरे वाक्कियत्तिल् ऒरे सप्तम् ऒरु तडवै सॊल्लप्पट्टिरुप्पदु पलवऱ्ऱुडऩ् सम्बन्दिक्कुम्बोदु सिलविडङ्गळिल् मुक्कियम् सिल विडङ्गळिल् कौणम् ऎऩ्ऱु तीर्माऩिक्कमुडियादल्लवा, वित्तियासम् एऱ्पडुमाऩदाल्?
 </details>
 </details>
 
@@ -1112,30 +1075,6 @@ The same reasoning holds good in those cases where the word expressing originati
 तथा ‘स प्राणमसृजत प्राणाच्छ्रद्धाम्’ (प्र. उ. ६। ४) इत्यत्रापि प्राणेषु श्रुतः सृजतिः परेष्वप्युत्पत्तिमत्सु श्रद्धादिष्वनुषज्यते। यत्रापि पश्चाच्छ्रुत उत्पत्तिवचनः शब्दः पूर्वैः सम्बध्यते, तत्राप्येष एव न्यायः — यथा ‘सर्वाणि भूतानि व्युच्चरन्ति’ इत्ययमन्ते पठितो व्युच्चरन्तिशब्दः पूर्वैरपि प्राणादिभिः सम्बध्यते ॥ ३ ॥
 </details>
 
-<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
-
-एकस्मिन् वाक्ये एकस्य शब्दस्य क्वचिन् मुख्यत्वं क्वचिद् गौणत्वम् इति वैरूप्यं न युक्तम् इति न्यायम् अन्यत्राप्य् अतिदिशति -  
-यत्रापि पश्चाच् छ्रुत इति ॥३॥
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**तथेति ।**  
-एतस्माद् इत्यादावुक्त-न्यायं वाक्यान्तरे ऽप्य् अतिदिशति -  
-तथेति ।
-
-**यत्रेति ।**  
-तस्य जन्म-वाचिनः शब्दस्य पूर्व-श्रवणात् तस्य चोत्तरेषु मुख्यत्वात् तत्-सामान्यात् प्राणेष्व् अपि मुख्यतेत्य् उक्तम् ।  
-इदानीं मुख्य-जन्म-वाचिनः शब्दात् प्राक्-प्राणादीनां श्रुतेस् तद् योगिनाम् इतरेषाम् इव तेषामपि तत्-साहचर्यान् मुख्यं जन्मेति व्याख्यान्तरम् आह -  
-यत्रेति ।  
-न्यायः सह पठितेषु जन्मनो मुख्यत्वाविशेषस् तत्रोदाहरणम् - यथेति ॥ ३ ॥
-</details>
-
-<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
-
-यथा सर्वाणि भूतानि व्युच्चरन्तीत्ययमिति । ‘सर्व एत आत्मानो व्युच्चरन्ती’त्यत्रात्मनि सम्बन्धे तु गौणत्वं ‘नात्माश्रुते’रिति न्यायप्राप्तं निवारयितुं न शक्यमिति द्रष्टव्यम् ।
-</details>
-
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 अप्पडिये “अवर् पिराणऩै स्रुष्टित्तार्, पिराणऩिलिरुन्दु सिरत्तैयै” (पिरच्ऩ। VI।४) ऎऩ्ऱ विडत्तिलुम् पिराणऩ् विषयमाय् सॊल्लप्पट्टिरुक्किऱ स्रुष्टि उत्पत्तियोडु कूडिऩ मेलुळ्ळ। सिरत्तै मुदलियवैगळिलुम् सेरुगिऱदु।
@@ -1144,6 +1083,17 @@ The same reasoning holds good in those cases where the word expressing originati
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 ऎङ्गे पिऩ्ऩाल् सॊल्लप्पट्ट उत्पत्तियैच् चॊल्लुम् सप्तम् मुऩ्ऩुळ्ळवैगळुडऩ् सम्बन्दप् पडुगिऱदो, अङ्गेयुम्गूड इदे न्यायम्दाऩ्। “ऎल्ला पिराणिगळुम् वॆळिवरुगिऩ्ऱऩ" ऎऩ्ऱु कडैसियिल् सॊल्लप्पट्टिरुक्कुम् इन्द वॆळिवरुगिऩ्ऱऩ ऎऩ्ऱ सप्तम् मुऩ्बुळ्ळ पिराणऩ् मुदलाऩवैगळुडऩ् सम्बन्दिक्किऱदु।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
+
+एकस्मिन् वाक्ये एकस्य शब्दस्य क्वचिन् मुख्यत्वं क्वचिद् गौणत्वम् इति वैरूप्यं न युक्तम् इति न्यायम् अन्यत्राप्य् अतिदिशति -  
+यत्रापि पश्चाच् छ्रुत इति ॥३॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+यथा सर्वाणि भूतानि व्युच्चरन्तीत्ययमिति । ‘सर्व एत आत्मानो व्युच्चरन्ती’त्यत्रात्मनि सम्बन्धे तु गौणत्वं ‘नात्माश्रुते’रिति न्यायप्राप्तं निवारयितुं न शक्यमिति द्रष्टव्यम् ।
 </details>
 </details>
 
@@ -1157,6 +1107,15 @@ The same reasoning holds good in those cases where the word expressing originati
 <details><summary>Thibaut</summary>
 
 4. Because speech is preceded by that (viz. fire and the other elements).
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+On account of the pre-existence of that (viz. the elements) (before) the organ of speech (etc.).
+
+वाचः Of the organ of speech (etc.) तत्पूर्वकत्वात् being preceded by them (the elements).
+
+"For truly, my boy, mind consists of earth, the vital force of water, the vocal organ of fire" (Chh. 6. 5. 4). This text clearly shows that the organs etc. are products of the elements, which in their turn spring from Brahman. Hence they too are products of Brahman. Being products of the elements, they are not separately mentioned in texts dealing with the origin of things.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1181,11 +1140,9 @@ The same reasoning holds good in those cases where the word expressing originati
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-छान्दोग्ये प्राणानाम् उत्पत्त्य्-अश्रवणमङ्गीकृत्यान्यत्रोत्पत्ति-श्रवणाद् उत्पत्तिः साधिता ।  
-सम्प्रति तत्रापि तद् उत्पत्त्य्-अश्रवणमसिद्धमित्याह -  
-तत्-पूर्वकत्वाद् इति ।  
-तच्छब्देन तेजो-बन्नान्युच्यन्ते ।  
-प्राणेन मनसा च सहिताया वाचस्तेजो-बन्नकार्यत्वादस्ति तद् उत्पत्ति-श्रुतिर् इत्यर्थः ।
+छान्दोग्ये प्राणानामुत्पत्त्यश्रवणमङ्गीकृत्यान्यत्रोत्पत्तिश्रवणादुत्पत्तिः साधिता । सम्प्रति तत्रापि तदुत्पत्त्यश्रवणमसिद्धमित्याह -  
+**तत्पूर्वकत्वादिति ।**  
+तच्छब्देन तेजोबन्नान्युच्यन्ते । प्राणेन मनसा च सहिताया वाचस्तेजोबन्नकार्यत्वादस्ति तदुत्पत्तिश्रुतिरित्यर्थः ।
 </details>
 </details>
 
@@ -1208,9 +1165,19 @@ The same reasoning holds good in those cases where the word expressing originati
 Although in the chapter, 'That sent forth fire,' &c., the origin of the prāṇas is not mentioned, the origin of the three elements, fire, water, and earth only being stated, nevertheless, the fact of the text declaring that speech, prāṇa, and mind presuppose fire, water, and earth--which in their turn have Brahman for their causal substance--proves that they--and, by parity of reasoning, all prāṇas--have sprung from Brahman. That speech, prāṇa, and mind presuppose fire, water, and earth is told in the same chapter, 'For truly, my child, mind consists of earth, breath of water, speech of fire' (Cḥ. Up. VI, 5, 4). If their consisting of earth and so on is taken literally, it follows at once that they have sprung from Brahman.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Although the origin of the prāṇas is not mentioned in the context, "That created fire" etc. (Ch. VI. ii. 3), the origin of the three elements—fire, water, and earth—alone being heard of, still from the mention of the fact that (the organ of) speech, the vital force (Prāṇa), and the mind emanate from fire, water, and earth (respectively), which have Brahman as their material cause, it follows that all the organs must have originated from Brahman, for the latter too are on a par with the former, (all being equally prāṇas—organs). To explain this: In this very context (of the Chāndogya), speech, the vital force, and the mind are mentioned as proceeding (respectively) out of fire, water, and earth in the text, "For the mind is formed out of food (earth), O amiable one, the vital force is formed out of water, and speech is formed out of fire" (Ch. VI. v. 4). Now if their birth from earth etc. be spoken of in the primary sense in that text, it goes without saying that they must have originated from Brahman. Even though a secondary sense be assumed, still from the fact that their origin is mentioned in the course of (describing) the process of the manifestation of names and forms by Brahman, and from the fact that the start is made with the text, "That by knowing which the unheard becomes heard" (Ch. VI. i. 3) and the conclusion is made with the text, "All this has that (Brahman) as its self" (Ch. VI. viii. 7), and from the fact that this is a well-known fact in the other Upaniṣads, it becomes evident that when the mind etc. are spoken of as having originated from food etc., the motive is to elaborate the fact that they are produced from Brahman Itself. From this also it follows that the prāṇas originated from Brahman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यद्यपि ‘तत्तेजोऽसृजत’ (छा. उ. ६। २। ३) इत्येतस्मिन्प्रकरणे प्राणानामुत्पत्तिर्न पठ्यते, तेजोबन्नानामेव त्रयाणां भूतानामुत्पत्तिश्रवणात्। तथापि ब्रह्मप्रकृतिकतेजोबन्नपूर्वकत्वाभिधानाद्वाक्प्राणमनसाम् , तत्सामान्याच्च सर्वेषामेव प्राणानां ब्रह्मप्रभवत्वं सिद्धं भवति। तथा हि — अस्मिन्नेव प्रकरणे तेजोबन्नपूर्वकत्वं वाक्प्राणमनसामाम्नायते — ‘अन्नमयँ हि सोम्य मन आपोमयः प्राणस्तेजोमयी वाक्’ (छा. उ. ६। ५। ४) इति। तत्र यदि तावन्मुख्यमेवैषामन्नादिमयत्वम् , ततो वर्तत एव ब्रह्मप्रभवत्वम् ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+"अदु तेजसै स्रुष्टित्तदु” (सान्। VI।२-३) ऎऩ्ऱ इन्द पिरगरणत्तिल् पिराणऩ्गळुक्कु उत्पत्ति सॊल्लप्पडविल्लैयाऩालुम्, तेजस्, अप्पु, अऩ्ऩम् इन्द मूऩ्ऱु पूदङ्गळुक्के उत्पत्ति सॊल्लि यिरुप्पदाल् अप्पडियिरुन्दुम् वाक्कु पिराणऩ् मऩस् इवैगळुक्कु पिरह्मत्तैक् कारणमायुळ्ळ तेजस् अप्पु अऩ्ऩम् इवैगळैक् कारणमाग सॊल्वदाल्, अवैगळुक्कु समाऩमायिरुप्पदाल् ऎल्ला पिराणऩ् कळुक्कुमे पिरह्मत्तिलिरुन्दु उण्डायिरुक्कुम् तऩ्मै सित्तमागिऱदु। अप्पडिये इन्दप् पिरगरणत्तिलेये "हे सोम्य, मऩस् अऩ्ऩमयम्, पिराणऩ् आबोमयऩ्, वाक्कु तेजोमयम्" (सान्। VI।५-४) ऎऩ्ऱु वाक्कु पिराणऩ् मऩस् इवैगळुक्कु तेजस्, अप्पु, अऩ्ऩम् इवैगळ् कारणमायिरुप्पदु सॊल्लप् पडुगिऱदु। अङ्गे इवैगळुक्कु अऩ्ऩमयत्तऩ्मै मुदलियदु मुक्यमागवे इरुन्ददेयाऩाल् पिरह्मत् तिलिरुन्दु उण्डागुम् तऩ्मै इरुक्कवे यिरुक्किऱदु।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -1228,28 +1195,21 @@ Although in the chapter, 'That sent forth fire,' &c., the origin of the prāṇa
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**यद्य् अपीति ।**  
-तेजः-प्रभृतीनां सृष्टि-प्रकरणे प्राणानाम् उत्पत्तिर् न श्रुता तेषामेव सृष्टेः शिष्टत्वाद् इत्य् आशङ्काम् अनुवदति -  
-यद्य् अपीति ।
+तेजःप्रभृतीनां सृष्टिप्रकरणे प्राणानामुत्पत्तिर्न श्रुता तेषामेव सृष्टेः शिष्टत्वादित्याशङ्कामनुवदति -  
+**यद्यपीति ।**
 
-**तथापीति ।**  
-सूत्र-व्याख्यानेनोत्तरम् आह -  
-तथापीति ।
+सूत्रव्याख्यानेनोत्तरमाह -  
+**तथापीति ।**
 
-**तद् इति ।**  
-वागादीनां त्रयाणां प्रणाड्या ब्रह्मजन्मत्वे ऽपि कुतो हस्तादीनां तथेत्य् आशङ्क्याह -  
-तद् इति ।
+वागादीनां त्रयाणां प्रणाड्या ब्रह्मजन्मत्वेऽपि कुतो हस्तादीनां तथेत्याशङ्क्याह -  
+**तदिति ।**
 
-**तथाहीति ।**  
-तैर्वागादिभिः सामान्यंं हस्तादीनां प्राणत्वम् ।  
-उक्तम् एव प्रपञ्चयति -  
-तथाहीति ।
+तैर्वागादिभिः सामान्यंं हस्तादीनां प्राणत्वम् । उक्तमेव प्रपञ्चयति -  
+**तथाहीति ।**
 
+तथापि कथमेषां ब्रह्मजत्वं किमेषामन्नादिमयत्वं मुख्यं गौणं वा । प्रथमं प्रत्याह -  
 **तत्रेति ।**  
-तथापि कथम् एषां ब्रह्म-जत्वं किम् एषाम् अन्नादि-मयत्वं मुख्यं गौणं वा ।  
-प्रथमं प्रत्याह -  
-तत्रेति ।  
-तेजआदीनां तज्-जत्वाद् इति शेषः ।
+तेजआदीनां तज्जत्वादिति शेषः ।
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -1265,11 +1225,6 @@ Although in the chapter, 'That sent forth fire,' &c., the origin of the prāṇa
 प्रकटार्थविवरणम् अन्नाद्युपयोगात्प्रागंपि सिद्धत्वादित्यर्थः । यद्यपीदानीं उपयुज्यमानान्नादिमयत्वं नास्ति, तथापि भौतिकानामेव परंपरया ब्रह्मकार्यत्वं न विरुध्यत इत्याह-तथापीति ॥ सप्त गतेर्विशेषितत्वाच्च ॥ अवान्तरसङ्गतिमाह - उत्पत्तिविषय इति ॥ सबीजं संशयमाह - श्रुतिविप्रतिपत्तेश्चात्र ॥ विशयः संशयः । सप्त प्राणाः चक्षुर्घाणरसनवाक्श्रोत्रमनस्त्वगिति । एवं हस्ताधिका अष्टौ ग्रहाः प्राणाः ग्रहत्वेन बन्धनेन गुणेन विशिष्टा निर्दिश्यन्त इत्यर्थः । शीर्षणि भवाः शीर्षण्याः । द्वाववाञ्चौ पायूपस्थौ पञ्च ज्ञानेन्द्रियाणि पञ्च कर्मेन्द्रियाणि इति दशमे पुरुषामयाः प्राणाः । [आत्मा]
 
 प्रकटार्थविवरणम्
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-"अदु तेजसै स्रुष्टित्तदु” (सान्। VI।२-३) ऎऩ्ऱ इन्द पिरगरणत्तिल् पिराणऩ्गळुक्कु उत्पत्ति सॊल्लप्पडविल्लैयाऩालुम्, तेजस्, अप्पु, अऩ्ऩम् इन्द मूऩ्ऱु पूदङ्गळुक्के उत्पत्ति सॊल्लि यिरुप्पदाल् अप्पडियिरुन्दुम् वाक्कु पिराणऩ् मऩस् इवैगळुक्कु पिरह्मत्तैक् कारणमायुळ्ळ तेजस् अप्पु अऩ्ऩम् इवैगळैक् कारणमाग सॊल्वदाल्, अवैगळुक्कु समाऩमायिरुप्पदाल् ऎल्ला पिराणऩ् कळुक्कुमे पिरह्मत्तिलिरुन्दु उण्डायिरुक्कुम् तऩ्मै सित्तमागिऱदु। अप्पडिये इन्दप् पिरगरणत्तिलेये "हे सोम्य, मऩस् अऩ्ऩमयम्, पिराणऩ् आबोमयऩ्, वाक्कु तेजोमयम्" (सान्। VI।५-४) ऎऩ्ऱु वाक्कु पिराणऩ् मऩस् इवैगळुक्कु तेजस्, अप्पु, अऩ्ऩम् इवैगळ् कारणमायिरुप्पदु सॊल्लप् पडुगिऱदु। अङ्गे इवैगळुक्कु अऩ्ऩमयत्तऩ्मै मुदलियदु मुक्यमागवे इरुन्ददेयाऩाल् पिरह्मत् तिलिरुन्दु उण्डागुम् तऩ्मै इरुक्कवे यिरुक्किऱदु।
 </details>
 </details>
 
@@ -1294,18 +1249,6 @@ It is therefore an established conclusion that the prāṇas also are effects of
 अथ भाक्तम् , तथापि ब्रह्मकर्तृकायां नामरूपव्याक्रियायां श्रवणात् , ‘येनाश्रुतँ श्रुतं भवति’ (छा. उ. ६। १। ३) इति चोपक्रमात् ‘ऐतदात्म्यमिदँ सर्वम्’ (छा. उ. ६। ८। ७) इति चोपसंहारात् , श्रुत्यन्तरप्रसिद्धेश्च ब्रह्मकार्यत्वप्रपञ्चनार्थमेव मनआदीनामन्नादिमयत्ववचनमिति गम्यते। तस्मादपि प्राणानां ब्रह्मविकारत्वसिद्धिः ॥ ४ ॥
 </details>
 
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**अथेत्यादिना ।**  
-द्वितीयम् अनूद्य तत्रापि ब्रह्म-जत्वम् अत्याज्यम् इत्य् आह -  
-अथेत्यादिना ।
-
-**तस्माद् इति ॥ ४ ॥**  
-‘स प्राणम् असृजत’ इत्यादि श्रुत्य्-अन्तरम् ।  
-प्राणोत्पत्ति-श्रुतेर् मुख्यार्थत्वे ऽपि विरोधाभावाद् अश्रुतेश् चासिद्धत्वान् मूल-कारणे ब्रह्मणि समन्वय-सिद्धिरित्युपसंहरति -  
-तस्माद् इति ॥ ४ ॥
-</details>
-
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 अल्लदु कौणमायिरुन्दाल् अप्पडियुम् पिरह्मत्तै कर्त्तावागवुडैय नामरूब वियागर णत्तिल् सॊल्लियिरुप्पदालुम् "ऎदिऩाल् केट्कप् पडाददु केट्कप्पट्टदाग आगिऱदो”(सान्।VI।१-३) ऎऩ्ऱु आरम्बित्तिरुप्पदिऩालुम्, "इदु ऎल्लाम् इदैये आत्मावागवुडैयदु" (सान्। VI-८-७) ऎऩ्ऱु मुडित्तिरुप् पदिऩालुम् वेऱु सुरुदिगळिल् पिरसित्ति इरुप्पदालुम्, मऩस् मुदलाऩवैगळुक्कु अऩ्ऩमयत् तऩ्मै मुदलियदैच् चॊऩ्ऩदु पिरह्मत्तिऩ् कार्यमॆऩ्बदै विळक्कुवदऱ्कागवे ऎऩ्ऱु तॆरिगिऱदु।
@@ -1314,5 +1257,14 @@ It is therefore an established conclusion that the prāṇas also are effects of
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 आगैयिऩालुम् पिराणऩ्गळुक्कु पिरह्मत्तिऩ् विगारमायिरुक्कुम् तऩ्मै सित्तिक्किऱदु।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+द्वितीयमनूद्य तत्रापि ब्रह्मजत्वमत्याज्यमित्याह -  
+**अथेत्यादिना ।**
+
+‘स प्राणमसृजत’ इत्यादि श्रुत्यन्तरम् । प्राणोत्पत्तिश्रुतेर्मुख्यार्थत्वेऽपि विरोधाभावादश्रुतेश्चासिद्धत्वान्मूलकारणे ब्रह्मणि समन्वयसिद्धिरित्युपसंहरति -  
+**तस्मादिति ॥ ४ ॥**
 </details>
 </details>

@@ -15,21 +15,6 @@ title = "१२ वैषम्यनैर्घृण्याधिकरण�
 34. Inequality (of dispensation) and cruelty (the Lord can)not (be reproached with), on account of his regarding (merit and demerit); for so (Scripture) declares.
 </details>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-On the maxim of driving a pole deeperfootnote{In soft earth a pole is first forced in and then pulled out to force it down still deeper. This process is repeated many times till the pole reaches firm ground and is held fast in position.}, the view that God is the cause of the origin etc. of the universe is being challenged again, in order to make the proposition all the more well established.
-
-Opponent: God cannot reasonably be the cause of the world. Why? For that would lead to the possibility of partiality and cruelty. For it can be reasonably concluded that God has passion and hatred like some ignoble persons, for He creates an unjust world by making some, e.g. gods and others, experience happiness, some, e.g. animals etc., experience extreme misery and some, e.g. human beings, experience moderate happiness and sorrow. Hence there will be a nullification of God’s nature of extreme purity, (unchangeability), etc., that are declared in the Vedas and Smṛtis. And owing to infliction of misery and destruction on all creatures, God will be open to the charge of pitilessness and extreme cruelty, abhorred even by a villain. Thus on account of the possibility of partiality and cruelty, God is not an agent. Vedāntin: To this we say, “No partiality or cruelty can be charged against God.” How can this be so? “Because of His taking other factors into consideration.” Had God created this erratic world by Himself, irrespective of other factors, He would be open to these charges of partiality and cruelty. But in His isolation (from these) He has no creatorship, for God makes this unequal creation by taking the help of other factors.
-
-What factors does He take into consideration?
-
-We say that these are merit and demerit. No fault attaches to God, since this unequal creation is brought about in conformity with the virtues and vices of the creatures that are about to be born. Rather, God is to be compared to rain. Just as rainfall is a common cause for the growth of paddy, barley, etc., the special reasons for the differences of paddy, barley, etc., being the individual potentiality of the respective seeds, similarly God is the common cause for the birth of gods, men, and others, while the individual fruits of works associated with the individual creatures are the uncommon causes for the creation of the differences among the gods, men, and others. Thus God is not open to the defects of partiality and cruelty, since He takes other factors into consideration.
-
-How, again, is it known that God creates this world of high, low, and medium conditions in accordance with other factors?
-
-"For so the Vedas show" in, "It is He indeed who makes him perform virtuous deeds whom He would raise high above these worlds; and it is He indeed who makes him perform vicious deeds whom He would cast below these worlds" (Kau. III. 8), "It becomes virtuous through good acts, and vicious through evil acts" (Bṛ. III. ii. 13, IV. iv. 5). The Smṛti also shows that God's dispensation of favour and disfavour is contingent on the specific merit of the work done by each creature, e.g. "In whatever way men worship Me, in the same way do I fulfil their desires" (Gītā, IV. 11), and other texts of a similar import.
-</details>
-
 <details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
 
 Partiality and cruelty cannot (be attributed to Brahman) on account of Its taking into consideration (other reasons in that matter), because (the scripture) declares (it to be) so.
@@ -42,6 +27,17 @@ Some are created poor, some rich; hence the Lord is partial to some. He is cruel
 <details><summary>मूलम्</summary>
 
 वैषम्यनैर्घृण्ये न सापेक्षत्वात्तथाहि दर्शयति ॥ ३४ ॥
+</details>
+
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+
+**१२. वैषम्यनैर्घृण्याधिकरण (सू. ३४-३६) — (ईश्वरनल्लि वैषम्यनैर्घृण्यगळिल्ल)**
+
+३४. (ईश्वरनिगॆ) वैषम्यनैर्घृण्यगळिल्ल ; एकॆंदरॆ सापेक्ष नागिरुत्तानॆ. हागॆंदल्लवॆ, (श्रुति) तिळिसुत्तदॆ ?
+
+**अधिकरणद सार — १२. वैषम्यनैर्घृण्याधिकरण पूर्वपक्ष : ईश्वरनु जगत्कारणनॆंब वादवु तर्कविरुद्ध. एकॆंदरॆ जीवरिगॆ सुखदुःखतारतम्यवन्नु सृजिसिरुवदरिंद ईश्वरनिगॆ वैषम्यवुंटॆंदागुत्तदॆ. दुःखवन्नु जीवरिगॆ कॊडुवदरिंदलू प्रलयदल्लि ऎल्लरन्नू संहरिसुवदरिंदलू नैर्घृण्यवुंटॆंदागुत्तदॆ.**
+
+सिद्धांत : ईश्वरनिगॆ वैषम्यर्घण्यगळिल्ल ; एकॆंदरॆ जीवर कर्मगळन्नु अपेक्षिसि अवक्कॆ तक्कंतॆ फलवन्नु कॊडुत्तानॆ. कर्मानुगुणवागिये फलवन्नु कॊडुत्तानॆंबुदक्कॆ श्रुतिप्रमाणविदॆ. सृष्टिगॆ पूर्वदल्लि कर्मविल्लवल्ल ! - ऎंदु शंकिसबारदु ; एकॆंदरॆ संसारवु अनादियॆंबुदु श्रुतियुक्तिगळिंद सिद्धवागुत्तद. आद्दरिंद हिंदिन कल्पद कर्मवु इद्दे इरुत्तदॆ. अदक्कॆ तक्कंत फलवन्नु कॊडुव ईश्वरनिगॆ याव वैषम्यनैर्घृण्यगळू इरुवदिल्ल. आद्दरिंद हीगू कर्मविरोधविल्ल.
 </details>
 
 <details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
@@ -134,19 +130,8 @@ Some are created poor, some rich; hence the Lord is partial to some. He is cruel
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-पूर्व-सूत्रे मायामय्या लीलया ब्रह्मणः स्रष्टृत्वम् आदिष्टम् । सम्प्रति सैव सापेक्षस्य न सम्भवत्य् अनीश्वरत्व-प्रसङ्गात् , निरपेक्षत्वे रागादिमत्त्वापत्तेर् इत्याक्षिप्य समाधत्ते -  
-वैषम्येति ।
-</details>
-
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
-
-**೧೨. ವೈಷಮ್ಯನೈರ್ಘೃಣ್ಯಾಧಿಕರಣ (ಸೂ. ೩೪-೩೬) — (ಈಶ್ವರನಲ್ಲಿ ವೈಷಮ್ಯನೈರ್ಘೃಣ್ಯಗಳಿಲ್ಲ)**
-
-೩೪. (ಈಶ್ವರನಿಗೆ) ವೈಷಮ್ಯನೈರ್ಘೃಣ್ಯಗಳಿಲ್ಲ ; ಏಕೆಂದರೆ ಸಾಪೇಕ್ಷ ನಾಗಿರುತ್ತಾನೆ. ಹಾಗೆಂದಲ್ಲವೆ, (ಶ್ರುತಿ) ತಿಳಿಸುತ್ತದೆ ?
-
-**ಅಧಿಕರಣದ ಸಾರ — ೧೨. ವೈಷಮ್ಯನೈರ್ಘೃಣ್ಯಾಧಿಕರಣ ಪೂರ್ವಪಕ್ಷ : ಈಶ್ವರನು ಜಗತ್ಕಾರಣನೆಂಬ ವಾದವು ತರ್ಕವಿರುದ್ಧ. ಏಕೆಂದರೆ ಜೀವರಿಗೆ ಸುಖದುಃಖತಾರತಮ್ಯವನ್ನು ಸೃಜಿಸಿರುವದರಿಂದ ಈಶ್ವರನಿಗೆ ವೈಷಮ್ಯವುಂಟೆಂದಾಗುತ್ತದೆ. ದುಃಖವನ್ನು ಜೀವರಿಗೆ ಕೊಡುವದರಿಂದಲೂ ಪ್ರಲಯದಲ್ಲಿ ಎಲ್ಲರನ್ನೂ ಸಂಹರಿಸುವದರಿಂದಲೂ ನೈರ್ಘೃಣ್ಯವುಂಟೆಂದಾಗುತ್ತದೆ.**
-
-ಸಿದ್ಧಾಂತ : ಈಶ್ವರನಿಗೆ ವೈಷಮ್ಯರ್ಘಣ್ಯಗಳಿಲ್ಲ ; ಏಕೆಂದರೆ ಜೀವರ ಕರ್ಮಗಳನ್ನು ಅಪೇಕ್ಷಿಸಿ ಅವಕ್ಕೆ ತಕ್ಕಂತೆ ಫಲವನ್ನು ಕೊಡುತ್ತಾನೆ. ಕರ್ಮಾನುಗುಣವಾಗಿಯೇ ಫಲವನ್ನು ಕೊಡುತ್ತಾನೆಂಬುದಕ್ಕೆ ಶ್ರುತಿಪ್ರಮಾಣವಿದೆ. ಸೃಷ್ಟಿಗೆ ಪೂರ್ವದಲ್ಲಿ ಕರ್ಮವಿಲ್ಲವಲ್ಲ ! - ಎಂದು ಶಂಕಿಸಬಾರದು ; ಏಕೆಂದರೆ ಸಂಸಾರವು ಅನಾದಿಯೆಂಬುದು ಶ್ರುತಿಯುಕ್ತಿಗಳಿಂದ ಸಿದ್ಧವಾಗುತ್ತದ. ಆದ್ದರಿಂದ ಹಿಂದಿನ ಕಲ್ಪದ ಕರ್ಮವು ಇದ್ದೇ ಇರುತ್ತದೆ. ಅದಕ್ಕೆ ತಕ್ಕಂತ ಫಲವನ್ನು ಕೊಡುವ ಈಶ್ವರನಿಗೆ ಯಾವ ವೈಷಮ್ಯನೈರ್ಘೃಣ್ಯಗಳೂ ಇರುವದಿಲ್ಲ. ಆದ್ದರಿಂದ ಹೀಗೂ ಕರ್ಮವಿರೋಧವಿಲ್ಲ.
+पूर्वसूत्रे मायामय्या लीलया ब्रह्मणः स्रष्टृत्वमादिष्टम् । सम्प्रति सैव सापेक्षस्य न सम्भवत्यनीश्वरत्वप्रसङ्गात् , निरपेक्षत्वे रागादिमत्त्वापत्तेरित्याक्षिप्य समाधत्ते -  
+**वैषम्येति ।**
 </details>
 </details>
 
@@ -159,15 +144,6 @@ Some are created poor, some rich; hence the Lord is partial to some. He is cruel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
-
-If it be said (that Brahman without extraneous aids) cannot (be the cause of the world) because (an agent) is seen to collect materials (for any construction), (we say) no, since (it is) like milk (turning into curds).
-
-उपसंहार-दर्शनात् Because collection of accessories is seen न not इति चेत् if it be said न no क्षीरवत् like milk हि since.
-
-A fresh objection is raised against Brahman being the cause of the world. There is nothing extraneous to Brahman to help in the work of creation, for there is nothing besides Brahman. Brahman is one without a second and so free from all differentiations internal or external. It is ordinarily seen that one who creates something, the potter, for example, uses extraneous aids like the wheel, clay, etc. But Brahman, being one without a second, has not these accessories and so is not the Creator. The Sutra refutes this objection by showing that such a thing is possible even as milk turns into curds without the help of any extraneous thing. If it be urged that even in this case heat or some such thing starts curdling, we say it only accelerates the process, but the curdling takes place through the inherent capacity of the milk. One cannot turn water into curds by the application of heat! But Brahman being infinite, no such aid is necessary for It to produce this world. That It is of infinite power is testified by such Srutis as the following: “There is no effect and no instrument known of Him, no one is seen like unto Him or better. His high power is revealed as manifold and inherent, acting as force and knowledge.” (Svet. 6. 8).
-</details>
 
 <details><summary>मूलम्</summary>
 
@@ -206,16 +182,23 @@ A fresh objection is raised against Brahman being the cause of the world. There 
 In order to strengthen the tenet which we are at present defending, we follow the procedure of him who shakes a pole planted in the ground (in order to test whether it is firmly planted), and raise another objection against the doctrine of the Lord being the cause of the world.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+On the maxim of driving a pole deeperfootnote{In soft earth a pole is first forced in and then pulled out to force it down still deeper. This process is repeated many times till the pole reaches firm ground and is held fast in position.}, the view that God is the cause of the origin etc. of the universe is being challenged again, in order to make the proposition all the more well established.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पुनश्च जगज्जन्मादिहेतुत्वमीश्वरस्याक्षिप्यते, स्थूणानिखननन्यायेन प्रतिज्ञातस्यार्थस्य दृढीकरणाय ।
 </details>
 
-<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
 
-स किं यो विषम-कारी स दोषवान् इति न्यायेन विरुध्यते न वेति सन्देहे पूर्वत्र लीलया यत् स्रष्टृत्वमुक्तं तद् एव कर्मादि-सापेक्षस्य न युक्तम् अनीश्वरत्वापत्तेः, निरपेक्षत्वे रागादि-दोषापत्तेर् इत्याक्षेप-सङ्गत्या पूर्व-पक्षयति -  
-पुनश् चेत्यादिना ।  
-ब्रह्मैव जगत्-कारणम् इति जन्मादि-सूत्रे प्रतिज्ञातो ऽर्थः । पृथग्-जनः पामरः, 'निरवद्यं निरञ्जनम्' इति श्रुतिः, 'न मे द्वेष्यो ऽस्ति न प्रियः' इति स्मृतिः । स्वच्छत्वादीत्यादि-पदेन कूट-स्थत्वाग्रहः, स्वच्छत्वादिश्चासावीश्वर-स्वभावश् चेति विग्रहः ।
+**पूर्वपक्ष : ईश्वरनिगॆ वैषम्यादिदोष**
+
+प्रतिज्ञॆ माडिद अर्थवन्नु गूटक्कॆ कूलिरिदंतॆ गट्टिगॊळिसुवदक्कागि ईश्वरनु जगत्तिन जन्मादिगळिगॆ कारणनॆंबुदन्नु मत्तू आक्षेपिस लागुत्तदॆ.
+
+ईश्वरनु जगत्तिगॆ कारणनॆंबुदु हॊंदुवदिल्ल ; एकॆंदरॆ (अवनिगॆ) वैषम्यनैर्घृण्यगळु बंदॊदगुववु. देवतॆगळे मुंताद कॆलवरन्नु अत्यंतसुखभाजनरन्नागि माडुत्तानॆ, पशुगळे मुंताद कॆलवरन्नु अत्यंतदुःखभाजनरन्नागि माडुत्तानॆ ; मनुष्यरे मुंताद कॆलवरन्नु नडुतरद भोगवुळ्ळवरन्नागि माडिरुत्तानॆ - ऎंदिंतु बेरॆबेरॆ तरद सृष्टियन्नु निर्मिसिरुव ईश्वरनिगॆ सामान्यजनरंतॆ रागद्वेषगळिवॆ यंदागुवदरिंद श्रुतिस्मृतिगळिंद स्वच्चनॆंदु निश्चितवागिरुव ईश्वर स्वभाववे नाशवागबेकागुवदु. हीगॆये (प्रजॆगळिगॆ) दुःख संबंधवन्नु उंटुमाडुवदरिंदलू ऎल्ला प्रजॆगळन्नू संहार माडुवदरिंदलू दुष्टजनरुकूड असह्यपडुवंथ निर्घणत्ववु, अतिक्रूरत्ववु, बंदॊदगुवदु. आद्दरिंद (हीगॆ) वैषम्यनैर्घण्यगळु बंदॊदगुवदरिंद ईश्वरनु (जगत्तिगॆ) कारणनल्ल.
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -228,13 +211,21 @@ In order to strengthen the tenet which we are at present defending, we follow th
 ईसुवरऩुक्कुळ्ळ जगत्तिऩ् जऩ्मम् मुदलाऩदिऩ् कारणत्तऩ्मै मऱुबडियुम् आक्षेबिक्कप्पडुगिऱदु। तूणै असैत्तु ऊऩ्ऱुम् नियायप्पडि पिरदिक्ञै सॆय्दिरुक्कुम् विषयत्तै उऱुदिप्पडुत्तुवदऱ्काग।
 </details>
 
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
-**ಪೂರ್ವಪಕ್ಷ : ಈಶ್ವರನಿಗೆ ವೈಷಮ್ಯಾದಿದೋಷ**
+स किं यो विषम-कारी स दोषवान् इति न्यायेन विरुध्यते न वेति सन्देहे पूर्वत्र लीलया यत् स्रष्टृत्वमुक्तं तद् एव कर्मादि-सापेक्षस्य न युक्तम् अनीश्वरत्वापत्तेः, निरपेक्षत्वे रागादि-दोषापत्तेर् इत्याक्षेप-सङ्गत्या पूर्व-पक्षयति -  
+पुनश् चेत्यादिना ।  
+ब्रह्मैव जगत्-कारणम् इति जन्मादि-सूत्रे प्रतिज्ञातो ऽर्थः । पृथग्-जनः पामरः, 'निरवद्यं निरञ्जनम्' इति श्रुतिः, 'न मे द्वेष्यो ऽस्ति न प्रियः' इति स्मृतिः । स्वच्छत्वादीत्यादि-पदेन कूट-स्थत्वाग्रहः, स्वच्छत्वादिश्चासावीश्वर-स्वभावश् चेति विग्रहः ।
+</details>
 
-ಪ್ರತಿಜ್ಞೆ ಮಾಡಿದ ಅರ್ಥವನ್ನು ಗೂಟಕ್ಕೆ ಕೂಲಿರಿದಂತೆ ಗಟ್ಟಿಗೊಳಿಸುವದಕ್ಕಾಗಿ ಈಶ್ವರನು ಜಗತ್ತಿನ ಜನ್ಮಾದಿಗಳಿಗೆ ಕಾರಣನೆಂಬುದನ್ನು ಮತ್ತೂ ಆಕ್ಷೇಪಿಸ ಲಾಗುತ್ತದೆ.
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-ಈಶ್ವರನು ಜಗತ್ತಿಗೆ ಕಾರಣನೆಂಬುದು ಹೊಂದುವದಿಲ್ಲ ; ಏಕೆಂದರೆ (ಅವನಿಗೆ) ವೈಷಮ್ಯನೈರ್ಘೃಣ್ಯಗಳು ಬಂದೊದಗುವವು. ದೇವತೆಗಳೇ ಮುಂತಾದ ಕೆಲವರನ್ನು ಅತ್ಯಂತಸುಖಭಾಜನರನ್ನಾಗಿ ಮಾಡುತ್ತಾನೆ, ಪಶುಗಳೇ ಮುಂತಾದ ಕೆಲವರನ್ನು ಅತ್ಯಂತದುಃಖಭಾಜನರನ್ನಾಗಿ ಮಾಡುತ್ತಾನೆ ; ಮನುಷ್ಯರೇ ಮುಂತಾದ ಕೆಲವರನ್ನು ನಡುತರದ ಭೋಗವುಳ್ಳವರನ್ನಾಗಿ ಮಾಡಿರುತ್ತಾನೆ - ಎಂದಿಂತು ಬೇರೆಬೇರೆ ತರದ ಸೃಷ್ಟಿಯನ್ನು ನಿರ್ಮಿಸಿರುವ ಈಶ್ವರನಿಗೆ ಸಾಮಾನ್ಯಜನರಂತೆ ರಾಗದ್ವೇಷಗಳಿವೆ ಯಂದಾಗುವದರಿಂದ ಶ್ರುತಿಸ್ಮೃತಿಗಳಿಂದ ಸ್ವಚ್ಚನೆಂದು ನಿಶ್ಚಿತವಾಗಿರುವ ಈಶ್ವರ ಸ್ವಭಾವವೇ ನಾಶವಾಗಬೇಕಾಗುವದು. ಹೀಗೆಯೇ (ಪ್ರಜೆಗಳಿಗೆ) ದುಃಖ ಸಂಬಂಧವನ್ನು ಉಂಟುಮಾಡುವದರಿಂದಲೂ ಎಲ್ಲಾ ಪ್ರಜೆಗಳನ್ನೂ ಸಂಹಾರ ಮಾಡುವದರಿಂದಲೂ ದುಷ್ಟಜನರುಕೂಡ ಅಸಹ್ಯಪಡುವಂಥ ನಿರ್ಘಣತ್ವವು, ಅತಿಕ್ರೂರತ್ವವು, ಬಂದೊದಗುವದು. ಆದ್ದರಿಂದ (ಹೀಗೆ) ವೈಷಮ್ಯನೈರ್ಘಣ್ಯಗಳು ಬಂದೊದಗುವದರಿಂದ ಈಶ್ವರನು (ಜಗತ್ತಿಗೆ) ಕಾರಣನಲ್ಲ.
+निरवद्याद्ब्रह्मणो जगत्सर्वं वदन्समन्वयो विषयः । स किं यो विषमसृष्टिकारी स सावद्यो ब्रह्म च विषमं सृजतीति न्यायेन विरुध्यते न वेति यथापूर्वं सन्देहे पूर्वपक्षमाह -  
+**पुनश्चेति ।**
+
+पुनराक्षेपस्य फलमाह -  
+**स्थूणेति ।**  
+जगतो ब्रह्मैव कारणमिति प्रतिज्ञातोऽर्थस्तद्दृढीकरणमाक्षेपद्वारेणाधिकरणकृत्यमित्यर्थः । पादादिसङ्गतिफले पूर्ववदुन्नेये ।
 </details>
 </details>
 
@@ -261,9 +252,9 @@ The Lord, it is said, cannot be the cause of the world, because, on that hypothe
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Opponent: The assertion made that conscious Brahman alone, without a second, is the cause of the universe cannot stand scrutiny.
+Opponent: God cannot reasonably be the cause of the world. Why? For that would lead to the possibility of partiality and cruelty. For it can be reasonably concluded that God has passion and hatred like some ignoble persons, for He creates an unjust world by making some, e.g. gods and others, experience happiness, some, e.g. animals etc., experience extreme misery and some, e.g. human beings, experience moderate happiness and sorrow. Hence there will be a nullification of God’s nature of extreme purity, (unchangeability), etc., that are declared in the Vedas and Smṛtis. And owing to infliction of misery and destruction on all creatures, God will be open to the charge of pitilessness and extreme cruelty, abhorred even by a villain. Thus on account of the possibility of partiality and cruelty, God is not an agent. Vedāntin: To this we say, “No partiality or cruelty can be charged against God.” How can this be so? “Because of His taking other factors into consideration.” Had God created this erratic world by Himself, irrespective of other factors, He would be open to these charges of partiality and cruelty. But in His isolation (from these) He has no creatorship, for God makes this unequal creation by taking the help of other factors.
 
-Why?
+What factors does He take into consideration?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -274,6 +265,28 @@ Why?
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 पूर्वबक्षम्: ईसुवरऩ् जगत्तिऱ्कु कारणम् ऎऩ्बदु पॊरुन्दादु, एऩ्? वै षम्यम् (समाऩमा यिल्लामै) नैर्क्रुण्यम् (तयैयिल्लामै) इवै एऱ्पडुमाऩ तिऩाल् तेवर् मुदलाऩ सिलरै वॆगु सुगमुळ्ळवरागच् चॆय्गिऱार्। पसु मुदलाऩ सिलरै मिगवुम् तुक्कमुळ्ळ वरागच् चॆय्गिऱार्, मऩुष्यर् मुदलाऩ सिलरै नडुत्तर पोगमुळ्ळवरागच् चॆय्गिऱार्, ऎऩ्ऱु इव्विदमाग सममागयिल्लाद स्रुष्टियै सॆय्युम् ईसुवरऩुक्कु, सामाऩ्य जऩङ्गळैप्पोल, रागमुम्, तुवे षमुम् इरुप्पदाय् एऱ्पडुवदाल्। सुरुदि स्मिरुदिगळाल् तीर्माऩम् सॆय्यप्पट्टिरुक्किऱ मिगवुम् निर्मलमाग (तोष मऱ्ऱवराग) इरुक्कुम् तऩ्मै मुदलाऩ ईसुवरऩुडैय स्वबावत्तिऱ्कु कॆडुदल् एऱ्पडुम्। अप्पडिये तुक्कत्तैच् चेर्त्तु विडुवदिऩालुम् ऎल्ला पिरजै कळैयुम् उबसम्हारम् (नासम्) सॆय्व तिऩालुम्, तुष्टजऩङ्गळाल् कूड वॆऱुक्कप्पडुगिऱ तयैयिल् लामै, मिगवुम् क्रूरमायिरुक्कुम् तऩ्मै एऱ्पडुम्। आगैयाल् सममायिल्लामै, तयैयिल्लामै इवै एऱ्पडुमाऩदिऩाल् ईसुवरऩ् कारणम् अल्ल, ऎऩ्ऱु।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+आक्षेपं विवृण्वन् ‘वैषम्यनैर्घृण्ये न’ इति सूत्रावयवं पूर्वपक्षे योजयन्नञर्थमाह -  
+**नेश्वर इति ।**
+
+प्रश्नपूर्वकं हेतुं गृहीत्वा प्रथमं वैषम्यप्रसङ्गं प्रकृटयति -  
+**कुत इत्यादिना ।**
+
+देवादीनामेवं वैषम्येऽपि कथमीश्वरस्य वैषम्यमित्याशङ्क्याह -  
+**इत्येवमिति ।**
+
+वैषम्येऽपि किं स्यादित्याशङ्क्योक्तम् -  
+**श्रुतीति ।**  
+‘निष्कलं निष्क्रियम्’ इत्याद्या श्रुतिः । ‘न मे द्वेष्योऽस्ति न प्रियः', ‘बलं बलवतां चाहं कामरागविवर्जितम्’ इत्याद्या च स्मृतिः । स्वच्छत्वादीत्यादिशब्देन निष्क्रियत्वनिष्कलत्वादि गृह्यते ।
+
+वैषम्यप्रसङ्गं प्रदर्श्य नैर्घृण्यप्रसङ्गं दर्शयति -  
+**तथेति ।**
+
+ब्रह्म परेषामर्थानर्थहेतुकार्यस्य न कारणं, चेतनत्वे सत्यनवद्यत्वात् , विशिष्टपुरुषवदित्यभिप्रेत्योपसंहरति -  
+**तस्मादिति ।**
 </details>
 </details>
 
@@ -307,14 +320,30 @@ The Lord, we reply, cannot be reproached with inequality of dispensation and cru
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-"Since one is noticed to collect materials." In common experience it is seen that potters and others who make pots, cloth, etc. engage themselves in those works after they have provided themselves with the requisite causal means by collecting such materials as clay, rod, wheel, string, and so on. And you maintain that Brahman is without any help. But how can there be any creatorship for Brahman unless It has procured an assemblage of other accessories? Therefore Brahman is not the cause of the universe.
-
-Vedāntin: That fault does not arise, since on the analogy of milk it can be reasonably maintained that this can happen on account of the peculiar nature of the thing itself. As in the world, milk or water gets transformed into curds or ice by itself without depending on any extraneous accessory, so it can be here as well.
+We say that these are merit and demerit. No fault attaches to God, since this unequal creation is brought about in conformity with the virtues and vices of the creatures that are about to be born. Rather, God is to be compared to rain. Just as rainfall is a common cause for the growth of paddy, barley, etc., the special reasons for the differences of paddy, barley, etc., being the individual potentiality of the respective seeds, similarly God is the common cause for the birth of gods, men, and others, while the individual fruits of works associated with the individual creatures are the uncommon causes for the creation of the differences among the gods, men, and others. Thus God is not open to the defects of partiality and cruelty, since He takes other factors into consideration.
 </details>
 
 <details><summary>मूलम्</summary>
 
 कारणमित्येवं प्राप्ते ब्रूमः — वैषम्यनैर्घृण्ये नेश्वरस्य प्रसज्येते। कस्मात् ? सापेक्षत्वात्। यदि हि निरपेक्षः केवल ईश्वरो विषमां सृष्टिं निर्मिमीते, स्यातामेतौ दोषौ — वैषम्यं नैर्घृण्यं च। न तु निरपेक्षस्य निर्मातृत्वमस्ति। सापेक्षो हीश्वरो विषमां सृष्टिं निर्मिमीते। किमपेक्षत इति चेत् — धर्माधर्मावपेक्षत इति वदामः। अतः सृज्यमानप्राणिधर्माधर्मापेक्षा विषमा सृष्टिरिति नायमीश्वरस्यापराधः। ईश्वरस्तु पर्जन्यवद्द्रष्टव्यः — यथा हि पर्जन्यो व्रीहियवादिसृष्टौ साधारणं कारणं भवति, व्रीहियवादिवैषम्ये तु तत्तद्बीजगतान्येवासाधारणानि सामर्थ्यानि कारणानि भवन्ति, एवमीश्वरो देवमनुष्यादिसृष्टौ साधारणं कारणं भवति, देवमनुष्यादिवैषम्ये तु तत्तज्जीवगतान्येवासाधारणानि कर्माणि कारणानि भवन्ति। एवमीश्वरः सापेक्षत्वान्न वैषम्यनैर्घृण्याभ्यां दुष्यति ।
+</details>
+
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+
+**सिद्धांत : ईश्वरनु कर्मसापेक्षनागि सृजिसुत्तानॆ**
+
+हीगॆंब (पूर्वपक्षवु) बंदॊदगलागि हेळुत्तेवॆ. ईश्वरनिगॆ वैषम्यनैर्घण्यगळु प्रसक्तवागुवदिल्ल. एकॆ ? ऎंदरॆ सापेक्ष नागिरुवदरिंद. (इदर विवर) : ईश्वरनु मत्तेतर अपेक्षॆयू इल्लदॆ तानॊब्बने विषमवाद सृष्टियन्नु निर्मिसुवनॆंदरॆ वैषम्य, नैर्मल्य - ऎंदोषगळु उंटागबहुदु. आदरॆ मत्तेनन्नू बयसद (ईश्वरनिगॆ) स्पष्टत्ववुंटागुवदिल्ल. एकॆंदरॆ ईश्वरनु सापेक्षनागिये विषमसृष्टियन्नु निर्मिसुत्तानॆ. एनन्नु अपेक्षिसुत्तानॆ ? ऎंदर धर्माधर्मगळन्नु अपेक्षिसुत्तानॆ ऎन्नुत्तेवॆ. आदकारण हॆच्चु कडिम यागिरुव सृष्टियु सृजिसबेकागिरुव प्राणिगळ धर्माधर्मगळ अपेक्षॆयिंद (आदद्दागिरुवदरिंद इदु ईश्वरन तप्पल्ल. ईश्वर नादरो मळॆयंतॆ ऎंदु तिळियबेकु. हेगॆ मळॆयु बत्त, जवॆगोधि - मुंतादवुगळ सृष्टिगॆ साधारणकारणवागिरुत्तदॆयो, बत्त, जवॆगोधि - मुंतादवुगळ तारतम्यक्कॆ मात्र आया बीजगळल्लिरुव असाधारण शक्तिगळे कारणवागिरुववो , हागॆये ईश्वरनु देवतॆगळु, मनुष्यरु - मुंतादवर सृष्टिगॆ साधारण कारणनु. देवतॆगळु मनुष्यरु - मुंताद तारतम्यक्कॊ ऎंदरॆ आया जीवरुगळल्लिरुव असाधारण शक्तिगळे कारणवागिरुत्तवॆ. हीगॆ ईश्वरनु सापेक्षनागिरुवदरिंद वैषम्य नैर्घण्यगळिंद (अवनल्लि) दोषवुंटागुवदिल्ल.
+
+(प्रश्न) :- ईश्वरनु (कर्म) सापेक्षनागि कीळु, नडुतर, मेल्करद्दु ऎंब (विभागद) संसारवन्नु निर्मिसुत्तानॆंदु हेगॆ गॊत्तागुत्तदॆ ?
+
+(परिहार) :- हागॆंदे “यावनन्नु ई लोकगळिंद मेलक्केरिस लिच्चिसुवनो अवनिंद इवने ऒळ्ळॆय कर्मवन्नु माडिसुत्तानॆ ; यावनन्नु कॆळक्किळिसलिच्चिसुत्तानो अवनिंद इवने कॆट्ट कर्मवन्नु माडिसुत्तानॆ' (कौ. ३-८) ऎंदु श्रुति हेळुत्तदॆ. “पुण्यकर्मदिंद पुण्यवे आगुत्तदॆ, पाप(कर्म)दिंद पापवागुत्तदॆ'' (बृ. ३-२-१३) ऎंदू (हेळुत्तदॆ).' “यारु नन्नन्नु हेगॆ भजिसुत्तारो अवरिगॆ हागॆये फलवन्नु कॊडुवनु” (गी, ४-५१) ऎंबी जातिय स्मृतियू जीवर आया कर्मवन्नु अपेक्षिसिये ईश्वरनु अनुग्रहमाडुत्तानॆ, मत्तु निग्रहवन्नु माडुत्तानॆ ऎंदु तिळिसुत्तदॆ.
+
+1. ईश्वरनु कर्मक्कॆ साधारणकारणनादरू असाधारणकारणगळिंद जीवरु आया कर्मवन्नु माडि आया कर्मक्कॆ ईश्वरनु कॊडुव फलवन्नु जीवरु अनुभविसुत्तारॆ ऎंदु श्रुतिगळ अर्थ. ईश्वरनु माडिसुत्तानॆंबदर: अभिप्राय वन्नु २-३-२र भाष्यदल्लि विवरिसिदॆ.
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+सित्तान्दम्: इव्विदम् वरुम्बोदु सॊल्गिऱोम्। ईसुवरऩुक्कु सममायिल्लामै, तयैयिल्लामै इवै एऱ्पडादु। ऎदिऩाल्? साबेक्षमायिरुप्पदाल्। ईसुवरऩ् वॆऱुम् निरबेक्षऩायिरुन्दु कॊण्डु विषममाऩ स्रुष्टियै सॆय्गिऱार्। ऎऩ्ऱलल्लवा सममायिल्लामै तयैयिल्लामै ऎऩ्ऱ इन्द इरण्डु तोषङ्गळुम् एऱ्पडुम्? निरबेक्षऩायिरुप्पवरुक्कु स्रुष्टि सॆय्युम् तऩ्मैये किडैयादु। ईसुवरऩ् साबेक्षरायिरुन्दु कॊण्डुदाऩ् विषममाऩ स्रुष्टियै सॆय्गिऱार्। ऎदै अबेक्षिक्किऱार्? ऎऩ्ऱाल्, तर्मादर्मङ्गळै अबेक्षिक् किऱार् ऎऩ्ऱु सॊल्गिऱोम्। आगैयाल्, स्रुष्टिक्कप् पडुम् पिराणिगळुडैय तर्मादर्मङ्गळै अबेक्षित् तदाग विषममाऩ स्रुष्टि ऎऩ्बदिऩाल् इदु ईसुवरऩुडैय कुऱ्ऱमागादु। ईसुवरऩो मऴैबोल अऱियवेण्डियवर्, नॆल् यवम् मुदलाऩवैगळै स्रुष्टि सॆय्वदिल् ऎप्पडि मऴै पॊदुवाऩ कारणमा यिरुक्किऱदो, नॆल् यवम् मुदलाऩ वैगळिलुळ्ळ वित्तियास विषयत्तिल् अन्दन्द विदैगळिलुळ्ळ सिऱप्पाऩ (अदिल् मट्टुमुळ्ळ) सामर्त्तियङ्गळे कारण मायिरुक्किऩ्ऱऩवो, इव्विदमे, ईसुवरऩ् तेवर् मऩुष्यर् मुदलाऩवर्गळिऩ् स्रुष्टि विषयत्तिल् पॊदुवाऩ कारणमाग इरुक्किऱार्। तेवर् मऩुष्यर् मुदलाऩवर् कळुक्कुळ् इरुक्कुम् वित्तियास विषयत् तिलो, अन्दन्द जीवर्गळैच् चेर्न्द पॊदुवल्लाद कर्माक्कळे कारणङ्गळाग इरुक्किऩ्ऱऩ। इव्विदम् ईसुवरऩ् साबेक्षऩायिरुप्पदाल् सममिल्लामै तयैयिल्लामै ऎऩ्बवैगळाल् तोषमडैवदिल्लै।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -332,119 +361,49 @@ Vedāntin: That fault does not arise, since on the analogy of milk it can be rea
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**पुनश् चेति ।**  
-निरवद्याद् ब्रह्मणो जगत् सर्वं वदन्समन्वयो विषयः । स किं यो विषम-सृष्टिकारी स सावद्यो ब्रह्म च विषमं सृजतीति न्यायेन विरुध्यते न वेति यथापूर्वं सन्देहे पूर्वपक्षम् आह -  
-पुनश् चेति ।
+पूर्वपक्षमनूद्य सिद्धान्तमवतार्य प्रतिजानीते -  
+**एवं प्राप्त इति ।**
 
-**स्थूणेति ।**  
-पुनराक्षेपस्य फलम् आह -  
-स्थूणेति ।  
-जगतो ब्रह्मैव कारणम् इति प्रतिज्ञातोऽर्थस्तद्-दृढीकरणम् आक्षेप-द्वारेणाधिकरण-कृत्यमित्यर्थः । पादादि-सङ्गति-फले पूर्व-वदुन्नेये ।
+प्रश्नपूर्वकं हेतुमादत्ते -  
+**कस्मादिति ।**
 
-**नेश्वर इति ।**  
-आक्षेपं विवृण्वन् ‘वैषम्य-नैर्घृण्ये न’ इति सूत्रावयवं पूर्व-पक्षे योजयन्नञर्थम् आह -  
-नेश्वर इति ।
+व्यतिरेकद्वारा विभजते -  
+**यदि हीति ।**
 
-**कुत इत्य्-आदिना ।**  
-प्रश्न-पूर्वकं हेतुं गृहीत्वा प्रथमं वैषम्य-प्रसङ्गं प्रकृटयति -  
-कुत इत्य्-आदिना ।
+नैरपेक्ष्यमेव व्याचष्टे -  
+**केवल इति ।**
 
-**इत्य्-एवम् इति ।**  
-देवादीनाम् एवं वैषम्ये ऽपि कथमीश्वरस्य वैषम्यम् इत्याशङ्क्याह -  
-इत्य्-एवम् इति ।
+उक्तमेवार्थमन्वयमुखेनान्वाचष्टे -  
+**सापेक्षो हीति ।**
 
-**श्रुतीति ।**  
-वैषम्ये ऽपि किं स्याद् इत्याशङ्क्योक्तम् -  
-श्रुतीति ।  
-‘निष्कलं निष्क्रियम्’ इत्य्-आद्या श्रुतिः । ‘न मे द्वेष्यो ऽस्ति न प्रियः', ‘बलं बलवतां चाहं कामराग-विवर्जितम्’ इत्य्-आद्या च स्मृतिः । स्वच्छत्वादीत्यादि-शब्देन निष्क्रियत्व-निष्कलत्वादि गृह्यते ।
+सापेक्षत्वे सत्यनीश्वरत्वापत्तिरिति विवक्षन्नाक्षिपति -  
+**किमिति ।**
 
-**तथेति ।**  
-वैषम्य-प्रसङ्गं प्रदर्श्य नैर्घृण्य-प्रसङ्गं दर्शयति -  
-तथेति ।
+सेवादिभेदापेक्षया राजादीनां फलदानेऽपि नानीश्वरता दृष्टेति मन्वानः समाधत्ते -  
+**धर्मेति ।**
 
-**तस्माद् इति ।**  
-ब्रह्म परेषाम् अर्थानर्थ-हेतुकार्यस्य न कारणं, चेतनत्वे सत्य् अनवद्यत्वात् , विशिष्ट-पुरुषवद् इत्यभिप्रेत्योपसंहरति -  
-तस्माद् इति ।
+सापेक्षत्वे फलं वदन्नुक्तमेव व्यनक्ति -  
+**अत इति ।**
 
-**एवं प्राप्त इति ।**  
-पूर्व-पक्षम् अनूद्य सिद्धान्तम् अवतार्य प्रतिजानीते -  
-एवं प्राप्त इति ।
+विषमा सृष्टिर्धर्मादिनिमित्ता चेत्कृतमीश्वरेणेत्याशङ्क्याह -  
+**ईश्वरस्त्विति ।**
 
-**कस्माद् इति ।**  
-प्रश्न-पूर्वकं हेतुमादत्ते -  
-कस्माद् इति ।
-
-**यदि हीति ।**  
-व्यतिरेक-द्वारा विभजते -  
-यदि हीति ।
-
-**केवल इति ।**  
-नैरपेक्ष्यम् एव व्याचष्टे -  
-केवल इति ।
-
-**सापेक्षो हीति ।**  
-उक्तम् एवार्थमन्वयमुखेनान्वाचष्टे -  
-सापेक्षो हीति ।
-
-**किमिति ।**  
-सापेक्षत्वे सत्य् अनीश्वरत्वापत्तिर् इति विवक्षन्नाक्षिपति -  
-किमिति ।
-
-**धर्मेति ।**  
-सेवादि-भेदापेक्षया राजादीनां फल-दाने ऽपि नानीश्वरता दृष्टेति मन्वानः समाधत्ते -  
-धर्मेति ।
-
-**अत इति ।**  
-सापेक्षत्वे फलं वदन्नुक्तम् एव व्यनक्ति -  
-अत इति ।
-
-**ईश्वरस्त्व् इति ।**  
-विषमा सृष्टिर् धर्मादि-निमित्ता चेत्कृतमीश्वरेणेत्याशङ्क्याह -  
-ईश्वरस्त्व् इति ।
-
-**यथा हीति ।**  
 दृष्टान्तं विवृणोति -  
-यथा हीति ।
+**यथा हीति ।**
 
-**व्रीहीति ।**  
-व्रीहियवादि-वैषम्यं तर्हि किं कृतमित्याशङ्क्याह -  
-व्रीहीति ।
+व्रीहियवादिवैषम्यं तर्हि किं कृतमित्याशङ्क्याह -  
+**व्रीहीति ।**
 
-**एवम् इति ।**  
-चेतनत्वे सत्य् अनवद्यत्वाद् इति हेतुं व्यभिचारयन्दार्ष्टान्तिकम् आह -  
-एवम् इति ।  
-सेवादि-भेदापेक्षया परेषाम् अर्थान् अर्थौ कुर्वति राजादावनैकान्तिको हेतुर् इति भावः ।
+चेतनत्वे सत्यनवद्यत्वादिति हेतुं व्यभिचारयन्दार्ष्टान्तिकमाह -  
+**एवमिति ।**  
+सेवादिभेदापेक्षया परेषामर्थानर्थौ कुर्वति राजादावनैकान्तिको हेतुरिति भावः ।
 
-**एवम् इति ।**  
 सापेक्षत्वफलमुपसंहरति -  
-एवम् इति ।  
-तथा चागमावधारित-स्वच्छत्वादीश्वर-स्वभावस्य नैव भङ्गो ऽस्तीति भावः ।
+**एवमिति ।**  
+तथा चागमावधारितस्वच्छत्वादीश्वरस्वभावस्य नैव भङ्गोऽस्तीति भावः ।
 
-**कथम् इति ।**  
-सापेक्षस्येश्वरस्य विषम-सृष्टि-हेतुत्वे मानं पृच्छति -  
-कथम् इति ।
-
-**तथा हीति ।**  
-सूत्रावयवेनोत्तरम् आह -  
-तथा हीति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-सित्तान्दम्: इव्विदम् वरुम्बोदु सॊल्गिऱोम्। ईसुवरऩुक्कु सममायिल्लामै, तयैयिल्लामै इवै एऱ्पडादु। ऎदिऩाल्? साबेक्षमायिरुप्पदाल्। ईसुवरऩ् वॆऱुम् निरबेक्षऩायिरुन्दु कॊण्डु विषममाऩ स्रुष्टियै सॆय्गिऱार्। ऎऩ्ऱलल्लवा सममायिल्लामै तयैयिल्लामै ऎऩ्ऱ इन्द इरण्डु तोषङ्गळुम् एऱ्पडुम्? निरबेक्षऩायिरुप्पवरुक्कु स्रुष्टि सॆय्युम् तऩ्मैये किडैयादु। ईसुवरऩ् साबेक्षरायिरुन्दु कॊण्डुदाऩ् विषममाऩ स्रुष्टियै सॆय्गिऱार्। ऎदै अबेक्षिक्किऱार्? ऎऩ्ऱाल्, तर्मादर्मङ्गळै अबेक्षिक् किऱार् ऎऩ्ऱु सॊल्गिऱोम्। आगैयाल्, स्रुष्टिक्कप् पडुम् पिराणिगळुडैय तर्मादर्मङ्गळै अबेक्षित् तदाग विषममाऩ स्रुष्टि ऎऩ्बदिऩाल् इदु ईसुवरऩुडैय कुऱ्ऱमागादु। ईसुवरऩो मऴैबोल अऱियवेण्डियवर्, नॆल् यवम् मुदलाऩवैगळै स्रुष्टि सॆय्वदिल् ऎप्पडि मऴै पॊदुवाऩ कारणमा यिरुक्किऱदो, नॆल् यवम् मुदलाऩ वैगळिलुळ्ळ वित्तियास विषयत्तिल् अन्दन्द विदैगळिलुळ्ळ सिऱप्पाऩ (अदिल् मट्टुमुळ्ळ) सामर्त्तियङ्गळे कारण मायिरुक्किऩ्ऱऩवो, इव्विदमे, ईसुवरऩ् तेवर् मऩुष्यर् मुदलाऩवर्गळिऩ् स्रुष्टि विषयत्तिल् पॊदुवाऩ कारणमाग इरुक्किऱार्। तेवर् मऩुष्यर् मुदलाऩवर् कळुक्कुळ् इरुक्कुम् वित्तियास विषयत् तिलो, अन्दन्द जीवर्गळैच् चेर्न्द पॊदुवल्लाद कर्माक्कळे कारणङ्गळाग इरुक्किऩ्ऱऩ। इव्विदम् ईसुवरऩ् साबेक्षऩायिरुप्पदाल् सममिल्लामै तयैयिल्लामै ऎऩ्बवैगळाल् तोषमडैवदिल्लै।
-</details>
-
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
-
-**ಸಿದ್ಧಾಂತ : ಈಶ್ವರನು ಕರ್ಮಸಾಪೇಕ್ಷನಾಗಿ ಸೃಜಿಸುತ್ತಾನೆ**
-
-ಹೀಗೆಂಬ (ಪೂರ್ವಪಕ್ಷವು) ಬಂದೊದಗಲಾಗಿ ಹೇಳುತ್ತೇವೆ. ಈಶ್ವರನಿಗೆ ವೈಷಮ್ಯನೈರ್ಘಣ್ಯಗಳು ಪ್ರಸಕ್ತವಾಗುವದಿಲ್ಲ. ಏಕೆ ? ಎಂದರೆ ಸಾಪೇಕ್ಷ ನಾಗಿರುವದರಿಂದ. (ಇದರ ವಿವರ) : ಈಶ್ವರನು ಮತ್ತೇತರ ಅಪೇಕ್ಷೆಯೂ ಇಲ್ಲದೆ ತಾನೊಬ್ಬನೇ ವಿಷಮವಾದ ಸೃಷ್ಟಿಯನ್ನು ನಿರ್ಮಿಸುವನೆಂದರೆ ವೈಷಮ್ಯ, ನೈರ್ಮಲ್ಯ - ಎಂದೋಷಗಳು ಉಂಟಾಗಬಹುದು. ಆದರೆ ಮತ್ತೇನನ್ನೂ ಬಯಸದ (ಈಶ್ವರನಿಗೆ) ಸ್ಪಷ್ಟತ್ವವುಂಟಾಗುವದಿಲ್ಲ. ಏಕೆಂದರೆ ಈಶ್ವರನು ಸಾಪೇಕ್ಷನಾಗಿಯೇ ವಿಷಮಸೃಷ್ಟಿಯನ್ನು ನಿರ್ಮಿಸುತ್ತಾನೆ. ಏನನ್ನು ಅಪೇಕ್ಷಿಸುತ್ತಾನೆ ? ಎಂದರ ಧರ್ಮಾಧರ್ಮಗಳನ್ನು ಅಪೇಕ್ಷಿಸುತ್ತಾನೆ ಎನ್ನುತ್ತೇವೆ. ಆದಕಾರಣ ಹೆಚ್ಚು ಕಡಿಮ ಯಾಗಿರುವ ಸೃಷ್ಟಿಯು ಸೃಜಿಸಬೇಕಾಗಿರುವ ಪ್ರಾಣಿಗಳ ಧರ್ಮಾಧರ್ಮಗಳ ಅಪೇಕ್ಷೆಯಿಂದ (ಆದದ್ದಾಗಿರುವದರಿಂದ ಇದು ಈಶ್ವರನ ತಪ್ಪಲ್ಲ. ಈಶ್ವರ ನಾದರೋ ಮಳೆಯಂತೆ ಎಂದು ತಿಳಿಯಬೇಕು. ಹೇಗೆ ಮಳೆಯು ಬತ್ತ, ಜವೆಗೋಧಿ - ಮುಂತಾದವುಗಳ ಸೃಷ್ಟಿಗೆ ಸಾಧಾರಣಕಾರಣವಾಗಿರುತ್ತದೆಯೋ, ಬತ್ತ, ಜವೆಗೋಧಿ - ಮುಂತಾದವುಗಳ ತಾರತಮ್ಯಕ್ಕೆ ಮಾತ್ರ ಆಯಾ ಬೀಜಗಳಲ್ಲಿರುವ ಅಸಾಧಾರಣ ಶಕ್ತಿಗಳೇ ಕಾರಣವಾಗಿರುವವೋ , ಹಾಗೆಯೇ ಈಶ್ವರನು ದೇವತೆಗಳು, ಮನುಷ್ಯರು - ಮುಂತಾದವರ ಸೃಷ್ಟಿಗೆ ಸಾಧಾರಣ ಕಾರಣನು. ದೇವತೆಗಳು ಮನುಷ್ಯರು - ಮುಂತಾದ ತಾರತಮ್ಯಕ್ಕೊ ಎಂದರೆ ಆಯಾ ಜೀವರುಗಳಲ್ಲಿರುವ ಅಸಾಧಾರಣ ಶಕ್ತಿಗಳೇ ಕಾರಣವಾಗಿರುತ್ತವೆ. ಹೀಗೆ ಈಶ್ವರನು ಸಾಪೇಕ್ಷನಾಗಿರುವದರಿಂದ ವೈಷಮ್ಯ ನೈರ್ಘಣ್ಯಗಳಿಂದ (ಅವನಲ್ಲಿ) ದೋಷವುಂಟಾಗುವದಿಲ್ಲ.
-
-(ಪ್ರಶ್ನ) :- ಈಶ್ವರನು (ಕರ್ಮ) ಸಾಪೇಕ್ಷನಾಗಿ ಕೀಳು, ನಡುತರ, ಮೇಲ್ಕರದ್ದು ಎಂಬ (ವಿಭಾಗದ) ಸಂಸಾರವನ್ನು ನಿರ್ಮಿಸುತ್ತಾನೆಂದು ಹೇಗೆ ಗೊತ್ತಾಗುತ್ತದೆ ?
-
-(ಪರಿಹಾರ) :- ಹಾಗೆಂದೇ “ಯಾವನನ್ನು ಈ ಲೋಕಗಳಿಂದ ಮೇಲಕ್ಕೇರಿಸ ಲಿಚ್ಚಿಸುವನೋ ಅವನಿಂದ ಇವನೇ ಒಳ್ಳೆಯ ಕರ್ಮವನ್ನು ಮಾಡಿಸುತ್ತಾನೆ ; ಯಾವನನ್ನು ಕೆಳಕ್ಕಿಳಿಸಲಿಚ್ಚಿಸುತ್ತಾನೋ ಅವನಿಂದ ಇವನೇ ಕೆಟ್ಟ ಕರ್ಮವನ್ನು ಮಾಡಿಸುತ್ತಾನೆ' (ಕೌ. ೩-೮) ಎಂದು ಶ್ರುತಿ ಹೇಳುತ್ತದೆ. “ಪುಣ್ಯಕರ್ಮದಿಂದ ಪುಣ್ಯವೇ ಆಗುತ್ತದೆ, ಪಾಪ(ಕರ್ಮ)ದಿಂದ ಪಾಪವಾಗುತ್ತದೆ'' (ಬೃ. ೩-೨-೧೩) ಎಂದೂ (ಹೇಳುತ್ತದೆ).' “ಯಾರು ನನ್ನನ್ನು ಹೇಗೆ ಭಜಿಸುತ್ತಾರೋ ಅವರಿಗೆ ಹಾಗೆಯೇ ಫಲವನ್ನು ಕೊಡುವನು” (ಗೀ, ೪-೫೧) ಎಂಬೀ ಜಾತಿಯ ಸ್ಮೃತಿಯೂ ಜೀವರ ಆಯಾ ಕರ್ಮವನ್ನು ಅಪೇಕ್ಷಿಸಿಯೇ ಈಶ್ವರನು ಅನುಗ್ರಹಮಾಡುತ್ತಾನೆ, ಮತ್ತು ನಿಗ್ರಹವನ್ನು ಮಾಡುತ್ತಾನೆ ಎಂದು ತಿಳಿಸುತ್ತದೆ.
-
-1. ಈಶ್ವರನು ಕರ್ಮಕ್ಕೆ ಸಾಧಾರಣಕಾರಣನಾದರೂ ಅಸಾಧಾರಣಕಾರಣಗಳಿಂದ ಜೀವರು ಆಯಾ ಕರ್ಮವನ್ನು ಮಾಡಿ ಆಯಾ ಕರ್ಮಕ್ಕೆ ಈಶ್ವರನು ಕೊಡುವ ಫಲವನ್ನು ಜೀವರು ಅನುಭವಿಸುತ್ತಾರೆ ಎಂದು ಶ್ರುತಿಗಳ ಅರ್ಥ. ಈಶ್ವರನು ಮಾಡಿಸುತ್ತಾನೆಂಬದರ: ಅಭಿಪ್ರಾಯ ವನ್ನು ೨-೩-೨ರ ಭಾಷ್ಯದಲ್ಲಿ ವಿವರಿಸಿದೆ.
+सापेक्षस्येश्वरस्य विषमसृष्टिहेतुत्वे मानं पृच्छति -  
+**कथमिति ।**
 </details>
 </details>
 
@@ -478,9 +437,9 @@ And if we are asked how we come to know that the Lord, in creating this world wi
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Opponent: Even when milk etc. turn into curds etc. they have to depend on external factors like heat etc. So how can it be said, "For it is possible on the analogy of milk"?
+How, again, is it known that God creates this world of high, low, and medium conditions in accordance with other factors?
 
-Vedāntin: That creates no difficulty, for whichever may be the transformation and whatever its extent, it is milk itself that undergoes that modification, while heat etc. merely accelerate the process. If it had not any intrinsic capacity to turn into curds, then it could not have been forcibly transformed into curds even by heat etc.; for neither air nor space can be forced by heat etc. to become curds. An accession of paraphernalia only perfects the capacity of milk. Brahman, however, is possessed of the fullest power, and It has not to depend on anything else for imparting an excellence (to that power). In support of this is the Upaniṣadic text: "He has no work and no instrument; none is seen either as equal or superior to Him. His supreme power is heard of as of various kinds. And His knowledge, power, and action are natural" (Śv. VI. 8). Hence even though Brahman is one, it is possible for It, by virtue of the possession of diverse powers, to be transformed variously on the analogy of milk etc.
+"For so the Vedas show" in, "It is He indeed who makes him perform virtuous deeds whom He would raise high above these worlds; and it is He indeed who makes him perform vicious deeds whom He would cast below these worlds" (Kau. III. 8), "It becomes virtuous through good acts, and vicious through evil acts" (Bṛ. III. ii. 13, IV. iv. 5). The Smṛti also shows that God's dispensation of favour and disfavour is contingent on the specific merit of the work done by each creature, e.g. "In whatever way men worship Me, in the same way do I fulfil their desires" (Gītā, IV. 11), and other texts of a similar import.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -488,16 +447,19 @@ Vedāntin: That creates no difficulty, for whichever may be the transformation a
 कथं पुनरवगम्यते सापेक्ष ईश्वरो नीचमध्यमोत्तमं संसारं निर्मिमीत इति ? तथा हि दर्शयति श्रुतिः — ‘एष ह्येव साधु कर्म कारयति तं यमेभ्यो लोकेभ्य उन्निनीषत एष उ एवासाधु कर्म कारयति तं यमधो निनीषते’ (कौ. उ. ३। ८) इति, ‘पुण्यो वै पुण्येन कर्मणा भवति पापः पापेन’ (बृ. उ. ३। २। १३) इति च। स्मृतिरपि प्राणिकर्मविशेषापेक्षमेवेश्वरस्यानुग्रहीतृत्वं निग्रहीतृत्वं च दर्शयति — ‘ये यथा मां प्रपद्यन्ते तांस्तथैव भजाम्यहम्’ (भ. गी. ४। ११) इत्येवंजातीयका ॥ ३४ ॥
 </details>
 
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-स्मृतिर् अपि श्रौतम् अर्थम् अनुगृह्णातीत्याह -  
-स्मृतिर् अपीति ।  
-न च साध्वसाधुनी कर्मणी कारयित्वा स्वर्गं नरकं वा प्राणिनो नयन्नीश्वरो वैषम्यादिना कथं न दुष्यतीति वाच्यम् , तज्-जातीय-पूर्व-कर्माभ्यासात् तत्र प्रवृत्तानाम् एवेश्वरस्य प्रवर्तकत्वात् , माया-विवच् च तस्य मायामय-सृष्टि-हेतोर् वैषम्यादि-प्रसङ्गाभावाद् इति भावः ॥ ३४ ॥
-</details>
-
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 ईसुवरऩ् साबेक्षराग इरुन्दु कॊण्डु ताऩ् कीऴ् नडुत्तरम् मेलायुळ्ळ संसारत्तै एऱ्पडुत्तु किऱारॆऩ्ऱु ऎप्पडि अऱियप्पडुगिऱदु? अव्विदमे सुरुदि काट्टुगिऱदु। “ऎवऩै इन्द उलगङ्गळिलिरुन्दु मेले कॊण्डु पोग विरुम्बुगिऱारो, अवऩै इवरे नल्ल कर्मावै सॆय्युम्बडि सॆय्गिऱार्; ऎवऩै कीऴे कॊण्डु पोग विरुम्बुगिऱारो, अवऩैयो इवरै कॆट्ट कर्मावै सॆय्युम्बडि सॆय्गिऱार्” (कौषीदगि पिराह्मणम् III-८) ऎऩ्ऱुम्: “पुण्यमाऩ कर्माविऩाल् पुण्यऩाग आगिऱाऩ्; पाबत्तिऩाल् पाबऩाग” (पिरुहत् III २-१३) ऎऩ्ऱुम्। पिराणिगळिऩ् कर्माक्कळिलुळ्ळ विसेषत्तै अबक्षेक्षित् तुत्ताऩ् ईसुवरऩुक्कु अऩुक्रहिक्कुम् तऩ्मैयुम् निक्रहिक्कुम् तऩ्मैयुम् ऎऩ्ऱु स्मिरुदियुम् काट्टुगिऱदु। “ऎवर्गळ् ऎप्पडि ऎऩ्ऩै पजिक्किऱार् कळो अवर्गळै अप्पडिये नाऩ् पजिक्किऱेऩ्” (कीदै IV-११) ऎऩ्बदु पोलुळ्ळदु। (३४)
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+सूत्रावयवेनोत्तरमाह -  
+**तथा हीति ।**
+
+स्मृतिरपि श्रौतमर्थमनुगृह्णातीत्याह -  
+**स्मृतिरपीति ।**  
+न च साध्वसाधुनी कर्मणी कारयित्वा स्वर्गं नरकं वा प्राणिनो नयन्नीश्वरो वैषम्यादिना कथं न दुष्यतीति वाच्यम् , तज्जातीयपूर्वकर्माभ्यासात्तत्र प्रवृत्तानामेवेश्वरस्य प्रवर्तकत्वात् , मायाविवच्च तस्य मायामयसृष्टिहेतोर्वैषम्यादिप्रसङ्गाभावादिति भावः ॥ ३४ ॥
 </details>
 </details>
 
@@ -527,6 +489,11 @@ Since before the first creation the individual soul cannot possibly have had a p
 न कर्माविभागादिति चेन्नानादित्वात् ॥ ३५ ॥
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+
+३५. अविभागविरुवदरिंद कर्मविल्ल ऎंदरॆ हागल्ल ; एकॆंदरॆ अनादियागिरुत्तदॆ.
+</details>
+
 <details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
 
 ऽसदेव सोम्येदमग्र आसीदेकमेवऽ (छा. ६-२-१) इत्यादिना सृष्टेः प्रागविभागावधारणात्र तदानीं कर्मास्ति । ततः कर्मापेक्षया विषमा सृष्टिरित्यसङ्गतमिति चेद्, न, अनादित्वात् संसारस्य बीजाङ्कुरवद्धेतुहेतुमद्भावोपपत्तेरित्यर्थः ।
@@ -550,27 +517,6 @@ Since before the first creation the individual soul cannot possibly have had a p
 
 प्रथम-सर्गस्य वैषम्य-हेतु-कर्माभावाद् एक-रूपत्वं स्यात् , तथा तथा तद् उत्तर-कल्पानाम् अपीत्याक्षिप्य समाधत्ते सूत्र-कारः -  
 न कर्मेति ।
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**सदेवेति ।**  
-दूषयति –  
-सदेवेति ।
-
-**सृष्टीति ।**  
-द्वितीयं निरस्यति –  
-सृष्टीति ।  
-पराचीनं हि कर्म प्रथम-सृष्टेश् चरमसृष्टेर् वा हेतुर् इति विकल्प्याद्ये
-
-**न कर्मेति ।**  
-सापेक्षत्वमाक्षिप्य समाधत्ते -  
-न कर्मेति ।
-</details>
-
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
-
-೩೫. ಅವಿಭಾಗವಿರುವದರಿಂದ ಕರ್ಮವಿಲ್ಲ ಎಂದರೆ ಹಾಗಲ್ಲ ; ಏಕೆಂದರೆ ಅನಾದಿಯಾಗಿರುತ್ತದೆ.
 </details>
 </details>
 
@@ -614,33 +560,18 @@ Vedāntin: That is no defect, since the transmigratory state has no beginning. T
 ‘सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम्’ (छा. उ. ६। २। १) इति प्राक्सृष्टेरविभागावधारणान्नास्ति कर्म, यदपेक्ष्य विषमा सृष्टिः स्यात्। सृष्ट्युत्तरकालं हि शरीरादिविभागापेक्षं कर्म, कर्मापेक्षश्च शरीरादिविभागः — इतीतरेतराश्रयत्वं प्रसज्येत। अतो विभागादूर्ध्वं कर्मापेक्ष ईश्वरः प्रवर्ततां नाम। प्राग्विभागाद्वैचित्र्यनिमित्तस्य कर्मणोऽभावात्तुल्यैवाद्या सृष्टिः प्राप्नोतीति चेत् , नैष दोषः। अनादित्वात्संसारस्य; भवेदेष दोषः, यद्यादिमान् संसारः स्यात्। अनादौ तु संसारे बीजाङ्कुरवद्धेतुहेतुमद्भावेन कर्मणः सर्गवैषम्यस्य च प्रवृत्तिर्न विरुध्यते ॥ ३५ ॥
 </details>
 
-<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
 
-प्रथम-सृष्टेः पश्चाद्भावि-कर्म-कृतं वैषम्यमित्याशङ्क्यान्योन्याश्रयम् आह -  
-सृष्ट्य्-उत्तरेति ।  
-आद्या सृष्टिर् इत्य् उपलक्षणम् । आदावेकरूपत्वे मध्ये विषम् अकर्मोत्पत्तौ हेत्वभावेनोत्तर-सृष्टीनाम् अपि तुल्यत्वस्य दुर्वारत्वाद् इति द्रष्टव्यम् । परिहारः सुगमः ॥३५॥
-</details>
+**संसारवु अनादियाद्दरिंद हिंदिन कर्मवु — इद्दे इरुत्तदॆ**
 
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+(आक्षेप) :- “इदु मॊदलु तनगॆरडनॆयदिल्लद सत्तोंदे आगित्तु" (छां. ६-२-१) ऎंदु सृष्टियागुव मुंचॆ अविभागवन्नु ऒत्तिहेळुवद रिंद (आग) कर्मवे इरुवदिल्ल ; इद्दरल्लवॆ, अदर अपेक्षॆयिंद बेरॆबेरॆय तरद सृष्टियागबहुदागुवदु ? एकॆंदरॆ सृष्टियाद मेलिन कालदल्लिये, शरीरादिविभागगळन्नु अपेक्षिसि कर्म, कर्मवन्नु अपेक्षिसिये शरीरादिविभाग - ऎंदु अन्नोन्याश्रयवु प्रसक्तवागुत्तदॆ. आद्दरिंद (ई) विभागवुंटादमेलॆ' कर्मापक्षनागि ईश्वरनु (फलवन्नु कॊडुवदक्कॆ) तॊडगिदरॆ तॊडगलि ! विभागवागुवदक्कॆ मॊदलु वैचित्र्यक्कॆ कारणवाद कर्मवे इल्लद्दरिंद मॊदलनॆय सृष्टियु समानवे (आगिरुत्तदॆ) ऎंदागुवदल्ल !
 
-**अत इति ।**  
-चोद्यं व्याकुर्वन् प्राचीनं पराचीनं वा कर्मापेक्षमाणम् इति विकल्प्याद्यं परस्पराश्रयत्वम् उक्त्वा द्वितीयं प्रत्याह -  
-अत इति ।  
-देवादि-वैचित्र्याद् ऊर्ध्वं कर्म-वैचित्र्ये सति तद् अपेक्षयेश्वरस्य प्राणिषु सुखादि-वैचित्र्य-निर्मातृत्वे ऽपि प्राथमिक-विचित्र-सृष्टि-हेत्वभावात्तदैकरूप्यं स्याद् इत्यर्थः ।
+. (समाधान) :- इदु दोषवल्ल. एकॆंदरॆ संसारवु अनादियागिरुत्तदॆ. (इदर विवर) : संसारवु आदियुळ्ळद्दु ऎंदादरॆ ई दोषवुंटागुत्तित्तु. आदरॆ संसारवु अनादियागिरुवल्लि बीजांकुरगळंतॆ ऒंदक्कॊंदु हेतुवू फलवू आगिरुवदरिंद कर्मवू सृष्टि वैषम्यवू आगुत्तिरुवदु विरुद्धवागिरुवदिल्ल.
 
-**नैष दोष इति ।**  
-सूत्रावयवं व्याकुर्वंन्नुत्तरम् आह -  
-नैष दोष इति ।
-
-**भवेद् इत्यादिना ।**  
-तद् एव स्फोरयति -  
-भवेद् इत्यादिना ।  
-सृष्टेर् ऐकरूप्यं संसारस्य सादित्वेन नाना-हेत्व्-अभावाद् भवति । तस्य त्वनादित्वे पूर्व-पूर्व-कर्म-वैचित्र्य-वशाद् उत्तरोत्तर-विचित्र-सृष्टि-सिद्धिर् इत्यर्थः ॥ ३५ ॥
-</details>
-
-<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
-
-सृष्टेः प्रागविभागात् ऽसदेव सोम्येऽति वाक्यपर्यालोचनयैकत्वावगमात् नास्ति कर्म । तथा चाद्या सृष्टिः कथं विषमा स्यादिति शङ्काभागं व्याचष्टे—सदेवेति । यद्यपि नानया श्रुत्या सूक्ष्मावस्थं कर्मादि स्वरूपतो व्याववर्त्यते, तथाप्यापाततः प्रतीतार्थमादाय शङ्का । पूर्वकल्पकृतानां कर्मणां प्रलये सूक्ष्मावस्थानां विद्यमानत्वात् तदनुसारेण सृष्ट्यारम्भेऽपि वैषम्यमुपपद्यत इति परिहाराभिप्रायः ।
+1. सृष्टियाद बळिक कर्मवागबेकु, आ कर्मक्कॆ मॊदलु शरीरविरबेकु. आदरॆ सृष्टिय आदियल्लि मॊदलु शरीरवु इन्नू उंटागदिरुवाग कर्मवु हेगागबेकु ? कर्मविल्लद शरीरवुंटागुवदादरू हेगॆ ?
+2. ऒंदु सृष्टियु आगि शरीरेंद्रियगळंब विभागवाद मेलॆ.
+3. मॊदलनॆय सृष्टियल्लि वैचित्र्यविरुवदक्कॆ कारणवागि अदर हिंदॆ याव कर्मवू इरुवदिल्ल. आद्दरिंद आ सृष्टियल्लि ऎल्लवू एकरूपवागिरबेकागुवदु. आद्दरिंद मुंदिन सृष्टियल्लियू हागॆये इरबेकागुवदु ऎंदु अभिप्राय.
+4. ई सृष्टिय हिंदॆ अनेक सृष्टिगळागिरुत्तवॆ, इन्नुमुंदॆयू आगुववु. आद्दरिंद ई सृष्टियल्लि उंटागुव शरीरगळिगॆ हिंदिन कर्मवु कारण : मुंदिन शरीरगळिगॆ ईगिन कर्मवु कारण ; आ मुंदॆ बरुव शरीरगळिगॆ आगिन कर्मवु कारण ऎन्नबहुदु - ऎंदु भाव.७९२
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -653,18 +584,40 @@ Vedāntin: That is no defect, since the transmigratory state has no beginning. T
 इदु तोषमिल्लै, संसारम् आदियिल्ला तदाल्, संसारम् आदियुळ्ळदाग इरुन्ददेयाऩाल्, इन्द तोषम् एऱ्पडुम्। संसारम् आदियिल्लामलिरुक्कै यिलो, विदै मुळैबोल, कारणम् कारणत्तै युडैयदु (कारियम्) ऎऩ्ऱ तऩ्मैयिऩाल् कर्मावुम् स्रुष्टियिल् वै षम्यमुम् एऱ्पडुवदु विरोदम् इल्लै।
 </details>
 
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
-**ಸಂಸಾರವು ಅನಾದಿಯಾದ್ದರಿಂದ ಹಿಂದಿನ ಕರ್ಮವು — ಇದ್ದೇ ಇರುತ್ತದೆ**
+प्रथम-सृष्टेः पश्चाद्भावि-कर्म-कृतं वैषम्यमित्याशङ्क्यान्योन्याश्रयम् आह -  
+सृष्ट्य्-उत्तरेति ।  
+आद्या सृष्टिर् इत्य् उपलक्षणम् । आदावेकरूपत्वे मध्ये विषम् अकर्मोत्पत्तौ हेत्वभावेनोत्तर-सृष्टीनाम् अपि तुल्यत्वस्य दुर्वारत्वाद् इति द्रष्टव्यम् । परिहारः सुगमः ॥३५॥
+</details>
 
-(ಆಕ್ಷೇಪ) :- “ಇದು ಮೊದಲು ತನಗೆರಡನೆಯದಿಲ್ಲದ ಸತ್ತೋಂದೇ ಆಗಿತ್ತು" (ಛಾಂ. ೬-೨-೧) ಎಂದು ಸೃಷ್ಟಿಯಾಗುವ ಮುಂಚೆ ಅವಿಭಾಗವನ್ನು ಒತ್ತಿಹೇಳುವದ ರಿಂದ (ಆಗ) ಕರ್ಮವೇ ಇರುವದಿಲ್ಲ ; ಇದ್ದರಲ್ಲವೆ, ಅದರ ಅಪೇಕ್ಷೆಯಿಂದ ಬೇರೆಬೇರೆಯ ತರದ ಸೃಷ್ಟಿಯಾಗಬಹುದಾಗುವದು ? ಏಕೆಂದರೆ ಸೃಷ್ಟಿಯಾದ ಮೇಲಿನ ಕಾಲದಲ್ಲಿಯೇ, ಶರೀರಾದಿವಿಭಾಗಗಳನ್ನು ಅಪೇಕ್ಷಿಸಿ ಕರ್ಮ, ಕರ್ಮವನ್ನು ಅಪೇಕ್ಷಿಸಿಯೇ ಶರೀರಾದಿವಿಭಾಗ - ಎಂದು ಅನ್ನೋನ್ಯಾಶ್ರಯವು ಪ್ರಸಕ್ತವಾಗುತ್ತದೆ. ಆದ್ದರಿಂದ (ಈ) ವಿಭಾಗವುಂಟಾದಮೇಲೆ' ಕರ್ಮಾಪಕ್ಷನಾಗಿ ಈಶ್ವರನು (ಫಲವನ್ನು ಕೊಡುವದಕ್ಕೆ) ತೊಡಗಿದರೆ ತೊಡಗಲಿ ! ವಿಭಾಗವಾಗುವದಕ್ಕೆ ಮೊದಲು ವೈಚಿತ್ರ್ಯಕ್ಕೆ ಕಾರಣವಾದ ಕರ್ಮವೇ ಇಲ್ಲದ್ದರಿಂದ ಮೊದಲನೆಯ ಸೃಷ್ಟಿಯು ಸಮಾನವೇ (ಆಗಿರುತ್ತದೆ) ಎಂದಾಗುವದಲ್ಲ !
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-. (ಸಮಾಧಾನ) :- ಇದು ದೋಷವಲ್ಲ. ಏಕೆಂದರೆ ಸಂಸಾರವು ಅನಾದಿಯಾಗಿರುತ್ತದೆ. (ಇದರ ವಿವರ) : ಸಂಸಾರವು ಆದಿಯುಳ್ಳದ್ದು ಎಂದಾದರೆ ಈ ದೋಷವುಂಟಾಗುತ್ತಿತ್ತು. ಆದರೆ ಸಂಸಾರವು ಅನಾದಿಯಾಗಿರುವಲ್ಲಿ ಬೀಜಾಂಕುರಗಳಂತೆ ಒಂದಕ್ಕೊಂದು ಹೇತುವೂ ಫಲವೂ ಆಗಿರುವದರಿಂದ ಕರ್ಮವೂ ಸೃಷ್ಟಿ ವೈಷಮ್ಯವೂ ಆಗುತ್ತಿರುವದು ವಿರುದ್ಧವಾಗಿರುವದಿಲ್ಲ.
+दूषयति –  
+**सदेवेति ।**
 
-1. ಸೃಷ್ಟಿಯಾದ ಬಳಿಕ ಕರ್ಮವಾಗಬೇಕು, ಆ ಕರ್ಮಕ್ಕೆ ಮೊದಲು ಶರೀರವಿರಬೇಕು. ಆದರೆ ಸೃಷ್ಟಿಯ ಆದಿಯಲ್ಲಿ ಮೊದಲು ಶರೀರವು ಇನ್ನೂ ಉಂಟಾಗದಿರುವಾಗ ಕರ್ಮವು ಹೇಗಾಗಬೇಕು ? ಕರ್ಮವಿಲ್ಲದ ಶರೀರವುಂಟಾಗುವದಾದರೂ ಹೇಗೆ ?
-2. ಒಂದು ಸೃಷ್ಟಿಯು ಆಗಿ ಶರೀರೇಂದ್ರಿಯಗಳಂಬ ವಿಭಾಗವಾದ ಮೇಲೆ.
-3. ಮೊದಲನೆಯ ಸೃಷ್ಟಿಯಲ್ಲಿ ವೈಚಿತ್ರ್ಯವಿರುವದಕ್ಕೆ ಕಾರಣವಾಗಿ ಅದರ ಹಿಂದೆ ಯಾವ ಕರ್ಮವೂ ಇರುವದಿಲ್ಲ. ಆದ್ದರಿಂದ ಆ ಸೃಷ್ಟಿಯಲ್ಲಿ ಎಲ್ಲವೂ ಏಕರೂಪವಾಗಿರಬೇಕಾಗುವದು. ಆದ್ದರಿಂದ ಮುಂದಿನ ಸೃಷ್ಟಿಯಲ್ಲಿಯೂ ಹಾಗೆಯೇ ಇರಬೇಕಾಗುವದು ಎಂದು ಅಭಿಪ್ರಾಯ.
-4. ಈ ಸೃಷ್ಟಿಯ ಹಿಂದೆ ಅನೇಕ ಸೃಷ್ಟಿಗಳಾಗಿರುತ್ತವೆ, ಇನ್ನುಮುಂದೆಯೂ ಆಗುವವು. ಆದ್ದರಿಂದ ಈ ಸೃಷ್ಟಿಯಲ್ಲಿ ಉಂಟಾಗುವ ಶರೀರಗಳಿಗೆ ಹಿಂದಿನ ಕರ್ಮವು ಕಾರಣ : ಮುಂದಿನ ಶರೀರಗಳಿಗೆ ಈಗಿನ ಕರ್ಮವು ಕಾರಣ ; ಆ ಮುಂದೆ ಬರುವ ಶರೀರಗಳಿಗೆ ಆಗಿನ ಕರ್ಮವು ಕಾರಣ ಎನ್ನಬಹುದು - ಎಂದು ಭಾವ.೭೯೨
+द्वितीयं निरस्यति –  
+**सृष्टीति ।**  
+पराचीनं हि कर्म प्रथमसृष्टेश्चरमसृष्टेर्वा हेतुरिति विकल्प्याद्ये
+
+सापेक्षत्वमाक्षिप्य समाधत्ते -  
+**न कर्मेति ।**
+
+चोद्यं व्याकुर्वन्प्राचीनं पराचीनं वा कर्मापेक्षमाणमिति विकल्प्याद्यं परस्पराश्रयत्वमुक्त्वा द्वितीयं प्रत्याह -  
+**अत इति ।**  
+देवादिवैचित्र्यादूर्ध्वं कर्मवैचित्र्ये सति तदपेक्षयेश्वरस्य प्राणिषु सुखादिवैचित्र्यनिर्मातृत्वेऽपि प्राथमिकविचित्रसृष्टिहेत्वभावात्तदैकरूप्यं स्यादित्यर्थः ।
+
+सूत्रावयवं व्याकुर्वंन्नुत्तरमाह -  
+**नैष दोष इति ।**
+
+तदेव स्फोरयति -  
+**भवेदित्यादिना ।**  
+सृष्टेरैकरूप्यं संसारस्य सादित्वेन नानाहेत्वभावाद्भवति । तस्य त्वनादित्वे पूर्वपूर्वकर्मवैचित्र्यवशादुत्तरोत्तरविचित्रसृष्टिसिद्धिरित्यर्थः ॥ ३५ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+सृष्टेः प्रागविभागात् ऽसदेव सोम्येऽति वाक्यपर्यालोचनयैकत्वावगमात् नास्ति कर्म । तथा चाद्या सृष्टिः कथं विषमा स्यादिति शङ्काभागं व्याचष्टे—सदेवेति । यद्यपि नानया श्रुत्या सूक्ष्मावस्थं कर्मादि स्वरूपतो व्याववर्त्यते, तथाप्यापाततः प्रतीतार्थमादाय शङ्का । पूर्वकल्पकृतानां कर्मणां प्रलये सूक्ष्मावस्थानां विद्यमानत्वात् तदनुसारेण सृष्ट्यारम्भेऽपि वैषम्यमुपपद्यत इति परिहाराभिप्रायः ।
 </details>
 </details>
 
@@ -692,28 +645,28 @@ How, again, is it known that this transmigratory state has no beginning?
 कथं पुनरवगम्यते — अनादिरेष संसार इति ? अत उत्तरं पठति —
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+
+**संसारवु अनादि ऎंबुदक्कॆ युक्ति**
+
+(प्रश्नॆ) :- ई संसारवु अनादि ऎंबुदु हेगॆ गॊत्तागुत्तदॆ ?
+
+(उत्तर) :- इदक्कॆ (सूत्रकाररु) उत्तरवन्नु हेळुत्तारॆ. (उपपद्यते चाप्पुपलभ्यते च 1) संसारवु अनादि ऎंबुदु युक्तवू आगिरुत्तदॆ. हेगॆंदरॆ संसारवु आदियुळ्ळद्दागिद्दरॆ याव कारणवू इल्लद हुट्टबहुदाद्दरिंद मुक्तरादवरू मत्तॆ हुट्टबहुदंदागु वदु, माडदॆ इरुव (कर्मद फलवु) बरुव प्रसक्तियू उंटु. एकॆंदरॆ (आग) सुखदुःखादिगळ वैचित्र्यक्कॆ याव निमित्तवू इल्ल (वंदागुत्तदॆ). (ईश्वरनु) ई वैषम्यक्कॆ कारणनल्ल ऎंदु (हिंदये) हेळिद्दागिदॆ. बरिय अविद्यॆयू (ई) वैषम्यक्कॆ कारणवल्ल ; एकॆंदरॆ (अदु) ऒंदे
+
+रूपवागिरुत्तदॆ. रागादिकेशगळ वासनॆयिंद आक्षिप्तवाद कर्मद अपेक्षॆयुळ्ळद्दागि अविद्यॆयु वैषम्यक्कॆ कारणवागबहुदु. (आग) कर्म विल्लदॆ शरीरवुंटागुवहागिल्ल, शरीरविल्लद कर्मवू उंटागुव हागिल्ल ऎंदु अन्योन्याश्रयत्ववु प्रसक्तवागुवदु. आदरॆ (संसारवु) अनादि ऎंब पक्षदल्लि बीजांकुर न्यायदंतॆ हॊंदुवदरिंद ई याव दोषवू उंटागुवदिल्ल.
+
+संसारानादित्ववु श्रुतिस्मृतिगळल्लि कंडिदॆ
+
+1. गी, भा. ८-१९र अवतरणिकॆयन्नु नोडि (भा. भा. ८०८)
+1. अविद्यॆयिंद रागद्वेषगळु, रागद्वेषगळिंद कर्मगळु, अवुगळु वैषम्यक्कॆ हेतु - ऎंदु अविद्यॆयु परंपरॆयिंद कारणवागबहुदु ऎंदर्थ.ब्र. १-४-१७ र अवतरणिकॆयन्नु नोडि.
+2. इदन्नु हिंदिन सूत्रद भाष्यदल्लिये तिळिसिदॆ.
+3. एकंदर संसारवु अनादियागिरुवदरिंद कारणविल्लद हुट्टुव दंब दोषविल्ल ; मुक्तरिगॆ अविद्यॆयु नाशवागिरुवदरिंद पुनरावृत्तियिल्ल. कर्मगळ परंपरयु इद्दे इरुवदरिंद अकृताभ्यागमदोषविल्ल : सुखदुःख वैचित्र्यक्कॆ कारणविल्लवॆंबुदू इल्ल. हिंदुहिंदिन शरीरवु मुंदु मुंदिन शरीरवन्नु कॊडुव कर्मक्कॆ आश्रयवागिरुवदरिंद अन्योन्याश्रयादि दोषविल्ल. अनादित्ववु व्यावहारिकवागिरुवदरिंद विद्यॆयिंद संसारबंधवु
+नाशवागलू बहुदागिदॆ - ऎंदर्थ.
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 इदऱ्कु संसारम् आदियऱ्ऱदु ऎऩ्ऱु ऎप्पडित् तॆरिगिऱदु? ऎऩ्बदऱ्काग पदिल् सॊल्गिऱार्:-
-</details>
-
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
-
-**ಸಂಸಾರವು ಅನಾದಿ ಎಂಬುದಕ್ಕೆ ಯುಕ್ತಿ**
-
-(ಪ್ರಶ್ನೆ) :- ಈ ಸಂಸಾರವು ಅನಾದಿ ಎಂಬುದು ಹೇಗೆ ಗೊತ್ತಾಗುತ್ತದೆ ?
-
-(ಉತ್ತರ) :- ಇದಕ್ಕೆ (ಸೂತ್ರಕಾರರು) ಉತ್ತರವನ್ನು ಹೇಳುತ್ತಾರೆ. (ಉಪಪದ್ಯತೇ ಚಾಪ್ಪುಪಲಭ್ಯತೇ ಚ 1) ಸಂಸಾರವು ಅನಾದಿ ಎಂಬುದು ಯುಕ್ತವೂ ಆಗಿರುತ್ತದೆ. ಹೇಗೆಂದರೆ ಸಂಸಾರವು ಆದಿಯುಳ್ಳದ್ದಾಗಿದ್ದರೆ ಯಾವ ಕಾರಣವೂ ಇಲ್ಲದ ಹುಟ್ಟಬಹುದಾದ್ದರಿಂದ ಮುಕ್ತರಾದವರೂ ಮತ್ತೆ ಹುಟ್ಟಬಹುದಂದಾಗು ವದು, ಮಾಡದೆ ಇರುವ (ಕರ್ಮದ ಫಲವು) ಬರುವ ಪ್ರಸಕ್ತಿಯೂ ಉಂಟು. ಏಕೆಂದರೆ (ಆಗ) ಸುಖದುಃಖಾದಿಗಳ ವೈಚಿತ್ರ್ಯಕ್ಕೆ ಯಾವ ನಿಮಿತ್ತವೂ ಇಲ್ಲ (ವಂದಾಗುತ್ತದೆ). (ಈಶ್ವರನು) ಈ ವೈಷಮ್ಯಕ್ಕೆ ಕಾರಣನಲ್ಲ ಎಂದು (ಹಿಂದಯೇ) ಹೇಳಿದ್ದಾಗಿದೆ. ಬರಿಯ ಅವಿದ್ಯೆಯೂ (ಈ) ವೈಷಮ್ಯಕ್ಕೆ ಕಾರಣವಲ್ಲ ; ಏಕೆಂದರೆ (ಅದು) ಒಂದೇ
-
-ರೂಪವಾಗಿರುತ್ತದೆ. ರಾಗಾದಿಕೇಶಗಳ ವಾಸನೆಯಿಂದ ಆಕ್ಷಿಪ್ತವಾದ ಕರ್ಮದ ಅಪೇಕ್ಷೆಯುಳ್ಳದ್ದಾಗಿ ಅವಿದ್ಯೆಯು ವೈಷಮ್ಯಕ್ಕೆ ಕಾರಣವಾಗಬಹುದು. (ಆಗ) ಕರ್ಮ ವಿಲ್ಲದೆ ಶರೀರವುಂಟಾಗುವಹಾಗಿಲ್ಲ, ಶರೀರವಿಲ್ಲದ ಕರ್ಮವೂ ಉಂಟಾಗುವ ಹಾಗಿಲ್ಲ ಎಂದು ಅನ್ಯೋನ್ಯಾಶ್ರಯತ್ವವು ಪ್ರಸಕ್ತವಾಗುವದು. ಆದರೆ (ಸಂಸಾರವು) ಅನಾದಿ ಎಂಬ ಪಕ್ಷದಲ್ಲಿ ಬೀಜಾಂಕುರ ನ್ಯಾಯದಂತೆ ಹೊಂದುವದರಿಂದ ಈ ಯಾವ ದೋಷವೂ ಉಂಟಾಗುವದಿಲ್ಲ.
-
-ಸಂಸಾರಾನಾದಿತ್ವವು ಶ್ರುತಿಸ್ಮೃತಿಗಳಲ್ಲಿ ಕಂಡಿದೆ
-
-1. ಗೀ, ಭಾ. ೮-೧೯ರ ಅವತರಣಿಕೆಯನ್ನು ನೋಡಿ (ಭಾ. ಭಾ. ೮೦೮)
-1. ಅವಿದ್ಯೆಯಿಂದ ರಾಗದ್ವೇಷಗಳು, ರಾಗದ್ವೇಷಗಳಿಂದ ಕರ್ಮಗಳು, ಅವುಗಳು ವೈಷಮ್ಯಕ್ಕೆ ಹೇತು - ಎಂದು ಅವಿದ್ಯೆಯು ಪರಂಪರೆಯಿಂದ ಕಾರಣವಾಗಬಹುದು ಎಂದರ್ಥ.ಬ್ರ. ೧-೪-೧೭ ರ ಅವತರಣಿಕೆಯನ್ನು ನೋಡಿ.
-2. ಇದನ್ನು ಹಿಂದಿನ ಸೂತ್ರದ ಭಾಷ್ಯದಲ್ಲಿಯೇ ತಿಳಿಸಿದೆ.
-3. ಏಕಂದರ ಸಂಸಾರವು ಅನಾದಿಯಾಗಿರುವದರಿಂದ ಕಾರಣವಿಲ್ಲದ ಹುಟ್ಟುವ ದಂಬ ದೋಷವಿಲ್ಲ ; ಮುಕ್ತರಿಗೆ ಅವಿದ್ಯೆಯು ನಾಶವಾಗಿರುವದರಿಂದ ಪುನರಾವೃತ್ತಿಯಿಲ್ಲ. ಕರ್ಮಗಳ ಪರಂಪರಯು ಇದ್ದೇ ಇರುವದರಿಂದ ಅಕೃತಾಭ್ಯಾಗಮದೋಷವಿಲ್ಲ : ಸುಖದುಃಖ ವೈಚಿತ್ರ್ಯಕ್ಕೆ ಕಾರಣವಿಲ್ಲವೆಂಬುದೂ ಇಲ್ಲ. ಹಿಂದುಹಿಂದಿನ ಶರೀರವು ಮುಂದು ಮುಂದಿನ ಶರೀರವನ್ನು ಕೊಡುವ ಕರ್ಮಕ್ಕೆ ಆಶ್ರಯವಾಗಿರುವದರಿಂದ ಅನ್ಯೋನ್ಯಾಶ್ರಯಾದಿ ದೋಷವಿಲ್ಲ. ಅನಾದಿತ್ವವು ವ್ಯಾವಹಾರಿಕವಾಗಿರುವದರಿಂದ ವಿದ್ಯೆಯಿಂದ ಸಂಸಾರಬಂಧವು
-ನಾಶವಾಗಲೂ ಬಹುದಾಗಿದೆ - ಎಂದರ್ಥ.
 </details>
 </details>
 
@@ -750,6 +703,11 @@ So partiality and cruelty cannot be imputed to the Lord.
 उपपद्यते चाप्युपलभ्यते च ॥ ३६ ॥
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+
+३६. युक्तवागियू इरुत्तदॆ, कंडूबरुत्तिदॆ.
+</details>
+
 <details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
 
 संसारस्यानादित्वमुपपद्यते च । अन्यथाकस्मादेव सृष्ट्यङ्गीकारे मुक्तस्यापि पुनर्जन्मप्रसङ्गात् पूर्वसृष्टिसादृश्यानुपपत्तेश्च । उपलभ्यते च संसारस्यानादित्वं ऽधाता यथापूर्वमकल्पयत्ऽ (ऋ. सं. १०-१९०-३) ऽन रूपमस्येह तथोपलभ्यते नान्तो न चादिर्न च सम्प्रतिष्ठाऽ (गी. १५-३) इति श्रुतिस्मृत्योरित्यर्थः ।
@@ -762,12 +720,6 @@ So partiality and cruelty cannot be imputed to the Lord.
 १९०।३] इत्यादि श्रुतौ ‘न रूपमस्येह तथोपलभ्यते नान्तो न चाऽऽदिः [म० गी० १५।३] इत्यादिसमृतौ च । सुखदुःखादिवैचित्र्यान्यथानुपपत्तिरपि तत्र मानम् । ईश्वरस्य वैषम्यादि स्वीकृतमपि न प्रत्यवायाद्यापादकमनहंकारत्वादेव । ‘यस्य नाहंकृतो भावो बुद्धिर्यस्य न लिप्यते । हत्वाऽपि स इमाꣳल्लोकान्न हन्ति न निबध्यते ॥’ [म० गी० १८। १७] इति स्मृतेः । ईश्वरस्थ कारणत्वं च श्रौतत्वान्न पर्य̍नुयोज्यमित्यादि चकारयोरर्थः ।
 (१२)
 तथाऽपि निर्गुणत्वात्कथं ब्रह्मोपादानं तत्राऽऽह—
-
-निर्गुणेऽपि सर्वेषां धर्मानामध्यस्तानामुत्पत्त्युपपत्तेः । समवायस्थानीयतादात्म्यसंबन्धेन जन्यं सत्प्रत्येव द्रव्यत्वेन कारणत्वाङ्गीकारात् । अविद्याया अपि द्रव्यत्वे बाधकाभावात् । तत्साधारणजात्यन्तरस्य चावच्छेदकत्वकल्पनात् । आध्यासिकेन विषयतारूपसंबन्धेन कार्योत्पत्त्यधिकरणे ब्रह्मणि न गुणत्वापेक्षा । न चैवं ब्रह्मण उपादानत्वं पारिभाषिकं स्यादेवेति वाच्यम् । आध्यासिकविषयतासंबन्धो हि समवायस्थानीयसंबन्धवत्तादात्म्यमेव । तथा च तादात्म्यसंबन्धावच्छिन्नकार्यतानिरूपिततादात्म्यसंबन्धावच्छिन्नकारणत्वरूपमुपादानत्वमविद्यायामिव ब्रह्मण्यक्षतम् । न च ब्रह्मसत्तायां कार्यस्य समवायस्थानीयतादात्म्यसंबन्धानङ्गीकारे घटः सन्निति सामानाधिकरण्येन धीर्न स्या-
-दिति वाच्यम् । आध्यासिकतादात्म्यसंबन्धस्यैव तन्नियामकत्वादिति भावः ।
-( १३ ) इति द्वितीयाध्यायस्य प्रथमः पादः ।
-अथ द्वितीयाध्यायस्य द्वितीयः पादः ॥
-वेदान्तवाक्ययोजनासहायतया प्रधानादिसाधकास्तर्काः प्रथमे प्रत्युक्ता द्वितीये तु स्वातन्त्र्येण तत्साधकांस्तान्प्रतिवक्ति । तत्र शब्दादिविषयमात्रं सुखदुःखमोहात्मकम् । य एव विषय एकस्य सुखतया भासते स एवान्यस्य दुःखतयाऽन्यस्य मोहतया । एवं च तदुपादानपरम्पराऽपि सुखाद्यात्मिका तथाविधयावदुपादेयत्वादित्यनुमाने प्रधानं सुखदुःखमोहात्मकं सत्त्वरजस्तमोरूपं जगदुपादानं न ब्रह्मेति प्रत्याह—
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -806,13 +758,11 @@ So partiality and cruelty cannot be imputed to the Lord.
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
+सिद्धवदुक्तस्य संसारानादित्वस्य समर्थनार्थमुत्तरसूत्रमुत्थापयति -  
+**कथमिति ।**
+
 सूत्रं व्याकरोति -  
-उपपद्यते चेति ।
-</details>
-
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
-
-೩೬. ಯುಕ್ತವಾಗಿಯೂ ಇರುತ್ತದೆ, ಕಂಡೂಬರುತ್ತಿದೆ.
+**उपपद्यते चेति ।**
 </details>
 </details>
 
@@ -848,6 +798,11 @@ And it is logical for the transmigratory existence to have no beginning; for had
 उपपद्यते च संसारस्यानादित्वम् — आदिमत्त्वे हि संसारस्याकस्मादुद्भूतेर्मुक्तानामपि पुनः संसारोद्भूतिप्रसङ्गः, अकृताभ्यागमप्रसङ्गश्च, सुखदुःखादिवैषम्यस्य निर्निमित्तत्वात्; न चेश्वरो वैषम्यहेतुरित्युक्तम्। न चाविद्या केवला वैषम्यस्य कारणम् , एकरूपत्वात्। रागादिक्लेशवासनाक्षिप्तकर्मापेक्षा त्वविद्या वैषम्यकरी स्यात्। न च कर्म अन्तरेण शरीरं सम्भवति, न च शरीरमन्तरेण कर्म सम्भवति — इतीतरेतराश्रयत्वप्रसङ्गः। अनादित्वे तु बीजाङ्कुरन्यायेनोपपत्तेर्न कश्चिद्दोषो भवति ।
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+संसारत्तिऩुडैय अऩादित्तऩ्मै पॊरुन्दु किऱदु। संसारम् आदियुडैयदायिरुन्दाल्, कारणमिल् लामल् उण्डावदाल्, मुक्तर्गळुक्कुगूड मऱुबडियुम् संसारम् उण्डावदु एऱ्पडुम्; सॆय्याददु वरुगिऱदु ऎऩ्ऱुम् एऱ्पडुम् सुगम्, तुक्कम् मुदलिय वित्तियासत्तिऱ्कु निमित्तमिल्लाददिऩाल्, ईसुवरऩो वित्तियासत्तिऱ्कुक् कारणमिल्लै ऎऩ्ऱु सॊल्लप्पट्टदु। वॆऱुम् अवित् तैयुम् वित्तियासत्तिऱ्कु कारणमागादु, ऒरे स्वरूब मायिरुप्पदाल्, आसै मुदलिय किलेसङ्गळुडैय वासऩैयाल् एऱ्पडुम् कर्मावै अबेक्षित्तुत्ताऩ् अवित्यै वित्तियासत्तै उण्डु पण्णुवदाग एऱ्पडुम्। कर्माविल्लामलो सरीरम् सम्बविक्कादु ; सरीरम् इल्लामल् कर्मा सम्बविक्कादु; ऎऩ्ऱु ऒऩ्ऱुक्कॊऩ्ऱु आसिरयमाग इरुक्कुम् तऩ्मैयेऱ्पडुम्। अऩादिया यिरुन्दालो विदै मुळै ऎऩ्ऱ नियायप्पडि पॊरुत्तमाय् उळ्ळदाल् ऎव्विद तोषमुम् एऱ्पडादु।
+</details>
+
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **न चाविद्या केवलेति लयाभिप्रायम् ।**  
@@ -875,55 +830,42 @@ And it is logical for the transmigratory existence to have no beginning; for had
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**आदिमत्त्व इति ।**  
-उपपत्तिम् एव मोक्ष-काण्ड-प्रमाण्यानुपपत्ति-लक्षणां विवृणोति -  
-आदिमत्त्व इति ।
+उपपत्तिमेव मोक्षकाण्डप्रमाण्यानुपपत्तिलक्षणां विवृणोति -  
+**आदिमत्त्व इति ।**
 
+अन्यथा कर्मकाण्डप्रामाण्यानुपपत्तेश्च संसारस्थानादित्वमादेयमित्याह -  
 **अकृतेति ।**  
-अन्यथा कर्म-काण्ड-प्रामाण्यानुपपत्तेश् च संसार-स्थानादित्वमादेयमित्याह -  
-अकृतेति ।  
-अननुष्ठिते कर्मणि फल-प्राप्तौ विधि-निषेध-शास्त्रानर्थक्यम् इति भावः ।
+अननुष्ठिते कर्मणि फलप्राप्तौ विधिनिषेधशास्त्रानर्थक्यमिति भावः ।
 
-**नचेति ।**  
-सुखादि-वैषम्यस्य कर्म-निमित्तत्वाभावे ऽपि निमित्तान्तरं भविष्यतीति चेत् तत् किम् ईश्वरः किंवाऽविद्या अथवा शरीरम् इति विकल्प्याद्यं दूषयति -  
-नचेति ।
+सुखादिवैषम्यस्य कर्मनिमित्तत्वाभावेऽपि निमित्तान्तरं भविष्यतीति चेत्तत्किमीश्वरः किंवाऽविद्या अथवा शरीरमिति विकल्प्याद्यं दूषयति -  
+**नचेति ।**
 
 **उक्तम् ।**  
-‘ईश्वरस् तु पर्जन्यवत्’ इत्यादाविति शेषः ।
+‘ईश्वरस्तु पर्जन्यवत्’ इत्यादाविति शेषः ।
 
+द्वितीयेऽपि केवलाविद्या वैषम्यहेतुरुत रागाद्यपेक्षेति विकल्प्याद्यं प्रत्याह -  
 **नचाविद्येति ।**  
-द्वितीये ऽपि केवलाविद्या वैषम्य-हेतुर् उत रागाद्य्-अपेक्षेति विकल्प्याद्यं प्रत्याह -  
-नचाविद्येति ।  
-स्वापादावदर्शनाद् इति भावः ।
+स्वापादावदर्शनादिति भावः ।
 
+कल्पान्तरे संसारस्थानादित्वं दुर्वारमिति मत्वाह -  
 **रागादीति ।**  
-कल्पान्तरे संसार-स्थानादित्वं दुर्वारम् इति मत्वाह -  
-रागादीति ।  
-राग-द्वेष-मोहा रागादयः । ते च पुरुषं दुःखादिभिः क्लिश्यन्तीति क्लेशास् तेषां वासनाः कर्म-प्रवृत्त्य्-अनुगुणास्ताभिराक्षिप्तं धर्मादि-लक्षणं कर्म तद् अपेक्षा ऽविद्या स्वाश्रये सुखादि-वैषम्यं करोति । अविद्या खल्व् अनादिर् अनिर्वाच्या चिन्-मात्रे प्रतीचि वर्तमाना तत्र भ्रान्तिमुपनयति, सा च शोभनाशोभनाध्यास-रूपा राग-द्वेष-द्वारा पुण्यापुण्ये निर्वर्तयति, ते च विचित्रे सुख-दुःखे सञ्चिनुत इत्य् अनाद्य्-अविद्यायाः परम्परया वैषम्य-हेतुत्वे संसारस्यानादित्वम् आवश्यकम् , उक्त-विभ्रम् आदेर् एव संसारत्वात् तस्य च प्रवाह-रूपेणानादित्वाद् इति भावः ।
+रागद्वेषमोहा रागादयः । ते च पुरुषं दुःखादिभिः क्लिश्यन्तीति क्लेशास्तेषां वासनाः कर्मप्रवृत्त्यनुगुणास्ताभिराक्षिप्तं धर्मादिलक्षणं कर्म तदपेक्षाऽविद्या स्वाश्रये सुखादिवैषम्यं करोति । अविद्या खल्वनादिरनिर्वाच्या चिन्मात्रे प्रतीचि वर्तमाना तत्र भ्रान्तिमुपनयति, सा च शोभनाशोभनाध्यासरूपा रागद्वेषद्वारा पुण्यापुण्ये निर्वर्तयति, ते च विचित्रे सुखदुःखे सञ्चिनुत इत्यनाद्यविद्यायाः परम्परया वैषम्यहेतुत्वे संसारस्यानादित्वमावश्यकम् , उक्तविभ्रमादेरेव संसारत्वात्तस्य च प्रवाहरूपेणानादित्वादिति भावः ।
 
-**नचति ।**  
 तृतीयं निरस्यति -  
-नचति ।
+**नचति ।**
 
-**न च शरीरम् इति ।**  
-अस्तु तर्हि कर्म-निबन्धनं शरीरं वैषम्य-कारणं, तत्राह -  
-न च शरीरम् इति ।
+अस्तु तर्हि कर्मनिबन्धनं शरीरं वैषम्यकारणं, तत्राह -  
+**नच शरीरमिति ।**
 
-**अनादित्वे त्विति ।**  
 कथं तर्हि परस्पराश्रयत्वं परिहर्तुं पार्यते, तत्राह -  
-अनादित्वे त्विति ।  
-उपपत्तेः हेतु-फल-भावस्येति शेषः ।
+**अनादित्वे त्विति ।**  
+उपपत्तेः हेतुफलभावस्येति शेषः ।
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 मुक्तानामपीति । येन हि संसारस्यानादित्वं नोपेयते, तन्मते आद्यस र्गो निर्निमित्त एवास्थेयः । तथा चानन्तरसर्गस्यापि निर्निमित्तत्वसम्भवात् मुक्तानामविद्यादिसंसारनिमित्ताभावेऽपि संसारप्रसङ्गः कथं वारयितुं शक्य इति भावः । अकृताभ्यागमः अकृतयोरेव पुण्यपापयोस्सतोः सुखदुःखाभ्यागमः । निर्निमित्तत्वादिति । सर्गारम्भ इति शेषः । न चाविद्येति । मूलाविद्येत्यर्थः । रागादीति । रागद्वेषमोहाः । पुरुषं क्लिश्नन्तीति क्लेशाः । तेषां या वासना सूक्ष्मावस्था, तया आक्षिप्तं सहकृतं कर्म तदपेक्षेत्यर्थः । न च कर्मान्तरेणेति । कर्मपदं द्वितीयान्तम् । न च धारयिष्यतीति । यथा ऽपुरोडाशकपालेन तुषानुपवपतीऽत्यत्र तुषोपवापकाले कपालानां पुरोडाशसम्बन्धस्य वर्तमानस्याभावेऽपि मविष्यत्पुरोडाशश्रपणाधारत्वमादाय पुरोडाशकपालत्वव्यपदेशः । एवमिहापि भविष्यत्प्राणाधारत्वमादाय सृष्ट्यारम्भकाले जीवत्वव्यपदेशो भविष्यतीत्यर्थः । अनागताद्धि सम्बन्धादिति । यत्र हि भूतमविष्यतोः सम्बन्धयोर्रसंभवः, तत्र भूतसम्बन्धेनैव व्यपदेशः । लोके हि अतीतधनोऽपि धनीति व्यपदेशभाक् भवति । न तु भविष्यद्धनोऽपि । अत एव ऽग्निहोत्रहवण्या हवींषि निर्वपतीऽत्यत्र यया हुतमग्निहोत्रं, सैवाग्निहोत्रहवणीति गृह्यते, न तु यया होष्यति । पवमानेष्टिषु तु हुताग्निहोत्राया अभावात् लोप एवाग्निहोत्रहवण्या इति स्वीक्रियते । पुरोडाशकपालस्थले तु भूतस्यालाभात् अगंत्या भविष्यता निर्देश आश्रितः । अभिनिष्पन्नत्वादिति । अतीतस्थले प्रवृत्तिनिमित्तशालितया निर्णीतत्वेन तत्संस्कारसम्भवात् लोके व्यवहारः शीघ्रं प्रवर्तत इति अवर्तमान सम्बन्धस्थले भूतसम्बन्धस्यैव व्यवहारप्रयोजकत्वं स्वारसिकमिति भावः ।
 ॥ इति वैषम्यनैर्घृण्याधिकरणम् ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-संसारत्तिऩुडैय अऩादित्तऩ्मै पॊरुन्दु किऱदु। संसारम् आदियुडैयदायिरुन्दाल्, कारणमिल् लामल् उण्डावदाल्, मुक्तर्गळुक्कुगूड मऱुबडियुम् संसारम् उण्डावदु एऱ्पडुम्; सॆय्याददु वरुगिऱदु ऎऩ्ऱुम् एऱ्पडुम् सुगम्, तुक्कम् मुदलिय वित्तियासत्तिऱ्कु निमित्तमिल्लाददिऩाल्, ईसुवरऩो वित्तियासत्तिऱ्कुक् कारणमिल्लै ऎऩ्ऱु सॊल्लप्पट्टदु। वॆऱुम् अवित् तैयुम् वित्तियासत्तिऱ्कु कारणमागादु, ऒरे स्वरूब मायिरुप्पदाल्, आसै मुदलिय किलेसङ्गळुडैय वासऩैयाल् एऱ्पडुम् कर्मावै अबेक्षित्तुत्ताऩ् अवित्यै वित्तियासत्तै उण्डु पण्णुवदाग एऱ्पडुम्। कर्माविल्लामलो सरीरम् सम्बविक्कादु ; सरीरम् इल्लामल् कर्मा सम्बविक्कादु; ऎऩ्ऱु ऒऩ्ऱुक्कॊऩ्ऱु आसिरयमाग इरुक्कुम् तऩ्मैयेऱ्पडुम्। अऩादिया यिरुन्दालो विदै मुळै ऎऩ्ऱ नियायप्पडि पॊरुत्तमाय् उळ्ळदाल् ऎव्विद तोषमुम् एऱ्पडादु।
 </details>
 </details>
 
@@ -963,6 +905,23 @@ And we realize the beginninglessness of creation from the Vedas and the Smṛtis
 उपलभ्यते च संसारस्यानादित्वं श्रुतिस्मृत्योः। श्रुतौ तावत् — ‘अनेन जीवेनात्मना’ (छा. उ. ६। ३। २) इति सर्गप्रमुखे शारीरमात्मानं जीवशब्देन प्राणधारणनिमित्तेनाभिलपन्ननादिः संसार इति दर्शयति। आदिमत्त्वे तु प्रागधारितप्राणः सन् कथं प्राणधारणनिमित्तेन जीवशब्देन सर्गप्रमुखेऽभिलप्येत ? न च धारयिष्यतीत्यतोऽभिलप्येत — अनागताद्धि सम्बन्धादतीतः सम्बन्धो बलवान्भवति, अभिनिष्पन्नत्वात् । ‘सूर्याचन्द्रमसौ धाता यथापूर्वमकल्पयत्’ (ऋ. सं. १०। १९०। ३) इति च मन्त्रवर्णः पूर्वकल्पसद्भावं दर्शयति। स्मृतावप्यनादित्वं संसारस्योपलभ्यते — ‘न रूपमस्येह तथोपलभ्यते नान्तो न चादिर्न च सम्प्रतिष्ठा’ (भ. गी. १५। ३) इति। पुराणे चातीतानामनागतानां च कल्पानां न परिमाणमस्तीति स्थापितम् ॥ ३६ ॥
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+
+संसारवु अनादि ऎंबुदु श्रुतिस्मृतिगळल्लि कंडूबरुत्तिदॆ. मॊदलनॆयदागि श्रुतियल्लि ''ई जीवनॆंब आत्मनिंद' (छां. ६-३-२) ऎंदु सृष्टिय प्रारंभदल्लि शारीरात्मनन्नु प्राणधारणवॆंब निमित्तवुळ्ळ जीवशब्ददिंद हेळिरुवदरिंद संसारवु अनादियॆंदु हेळिदंतागिदॆ. आदियुळ्ळद्दॆंब (पक्ष)दल्लियादरॆ मॊदले प्राण(विरुवदन्नु) निश्चयिसिल्लवाद्दरिंद प्राणधारणवॆंब निमित्तवुळ्ळ जीवशब्ददिंद सृष्टिय प्रारंभदल्लि हेगॆतानॆ हेळबहुदु ? मुंदॆ (प्राणवन्नु) धरिसुवनॆंब कारणदिंद हेळबहुदु ऎंबुदु सरियल्ल ; एकॆंदरॆ मुंदॆ आगुव संबंधक्किंतलू आगिहोगिरुव संबंधवु बलवत्तरवागिरुत्तदॆ ; एकॆंदरॆ (अतीतसंबंधवु) सिद्धवागिरुत्तदॆ. “धातृवु सूर्य चंद्ररन्नु मॊदलिनंतॆये कल्पिसिदनु” (ऋ. सं. १०-१९०-३) ऎंब मंत्रवर्णवू हिंदिन कल्पवु उंटॆंबुदन्नु तिळिसुत्तदॆ. स्मृतियल्लियू “इदक्कॆ इल्लि हागिरुव रूपवू काणबरुवदिल्ल ; अंतवादरू इल्ल, आदियू इल्ल, (ईग्गॆ) स्थितियू (काणबरु)वदिल्ल'' (गी. १५-३) ऎंदु संसारवु अनादियु (ऎंदु हेळिरुवदु) कंडुबरुत्तदॆ. पुराण दल्लियू आगिहोगिरुव मत्तु मुंदॆ बरुव कल्पगळिगॆ परिमितियिल्ल वंदे स्थापिसिरुत्तदॆ.
+
+1. जीव् ऎंब धातुविगॆ प्राणवन्नु धरिसुवदु ऎंबुदु अर्थवु.
+2. एकॆंदरॆ सृष्टिय आरंभदल्लि प्राणविल्लदिद्दरू हिंदिन कल्पदल्लि आत्मनु प्राणवन्नु धरिसिद्धनु.
+3. हॊसदागि आगबेकादद्दक्किंत आगलॆ आगिरुवदु हॆच्चिन संबंधवु.
+4. ई सृष्टिये मॊदलनॆयदल्लवॆंदु ई मंत्रवु हेळुवदरिंद अनादित्ववु एर्पडुत्तदॆ.
+5. आद्यंतगळु काणुवदिल्ल ऎंदद्दरिंद अनाद्यनंतवॆंदायितु. व्यवहार दृष्टियिंद अनंतवादरू ज्ञानदिंद बाधितवागबहुदॆंबुदन्नु इल्लि नॆनपिडबेकु.
+6. आद्दरिंद शब्द प्रमाणदिंदलू युक्तियिंदलू संसारक्कॆ अनादित्ववु
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+संसारत्तिऩ् अऩादित्तऩ्मै सुरुदि स्मिरुदिगळिलुम् काणप्पडुगिऱदु। सुरुदियिल् "इन्द जीवऩागिऱ आत्मावाग" (सान् VI-३-२) ऎऩ्ऱु स्रुष्टि आरम्बत्तिल् सारीरऩाऩ आत्मावै, पिराणऩै तरिक्किऱदॆऩ्ऱदै निमित्तमायुळ्ळ जीवऩ् ऎऩ्ऱ सप्तत्तिऩाल् सॊल्लुगिऱदाय् संसारम् अऩादि ऎऩ्ऱु काट्टुगिऱदु। आदियुळ्ळदाग इरुक्कुमे याऩालो, मुऩ्ऩाल् पिराणऩै तरिक्काददाय्क् कॊण्डु पिराणऩै तरिक्किऱदॆऩ्बदै निमित्तमायुडैय जीवऩ् ऎऩ्ऱ सप्तत्तिऩाल् स्रुष्टि आरम्बत्तिल् ऎप्पडि सॊल्लमुडियुम्? पिऩ्ऩाल् तरिक्कप्पोगिऱदॆऩ्बदिऩाल् अव्वाऱु सॊल्लप्पड मुडियादु। वरप्पोगिऱ सम्बन्दत्तै विड एऱ्पट्टिरुक्किऱ सम्बन्दम् पलमुळ्ळदल्लवा! एऱ्कऩवे एऱ्पट्टिरुप्पदाल्, "सूर्यऩैयुम्, सन्दिरऩैयुम् मुऩ्बोलवे ईसुवरऩ् एऱ्पडुत्तिऩार्” (रिक् संसिदै X - १९० - ३) ऎऩ्ऱु मन्दिर वर्णमुम् मुन्दिऩ कल्बत्तिऩ् इरुप्पैक् काट्टुगिऱदु। स्मिरुदियिलुम् कूड संसारत्तिऩ् अऩादित्तऩ्मै काणप्पडुगिऱदु। "इदऱ्कु इङ्गे रूबम् तॆरिवदिल्लै, मुडिवुमिल्लै, आदियुमिल्लै, निलैयुमिल्लै” (कीदै XV - ३) ऎऩ्ऱु। पुराणत्तिलुम् सॆऩ्ऱदुम् वरप् पोवदुमाऩ कल्बङ्गळुक्कु अळवु इल्लैयॆऩ्ऱु स्ताबिक्कप्पट्टिरुक्किऱदु।
+</details>
+
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 तद् एवम् अनादित्वे सिद्धे “सद् एव सोम्येदम् अग्र आसीद् एकम् एवाद्वितीयम्”(छा. उ. ६ । २ । १) इति प्राक्-सृष्टेर् अविभागावधारणं समुदाचरद्-रूप-रागादि-निषेध-परं न पुनर् एतान् प्रसुप्तान् अप्य् अपाकरोतीति सर्वम् अवदातम् ॥ ३६ ॥
@@ -977,55 +936,27 @@ And we realize the beginninglessness of creation from the Vedas and the Smṛtis
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**कथम् इति ।**  
-सिद्धवद् उक्तस्य संसारानादित्वस्य समर्थनार्थम् उत्तर-सूत्रम् उत्थापयति -  
-कथम् इति ।
+संसारस्यानादित्वसाधनमुपपत्तिरनुग्राह्यमानाभावे न तदुपपादयितुमलमित्याशङ्क्य सूत्रावयवं व्याकरोति -  
+**उपलभ्यते चेति ।**
 
-**उपलभ्यते चेति ।**  
-संसारस्यानादित्व-साधनम् उपपत्तिर् अनुग्राह्यमानाभावे न तद् उपपादयितुम् अलम् इत्य् आशङ्क्य सूत्रावयवं व्याकरोति -  
-उपलभ्यते चेति ।
+संसारोऽनादिरित्येवंवादिन्यौ श्रुतिस्मृती नैव दृश्येते, तत्कथमिदमीदृशमित्याशङ्क्य श्रौतं लिङ्गं संसारस्यानादित्वसाधकमादर्शयति -  
+**श्रुतौ तावदिति ।**
 
-**श्रुतौ तावद् इति ।**  
-संसारो ऽनादिर् इत्य्-एवंवादिन्यौ श्रुतिस्मृती नैव दृश्येते, तत्-कथम् इदम् ईदृशमित्याशङ्क्य श्रौतं लिङ्गं संसारस्यानादित्व-साधकमादर्शयति -  
-श्रुतौ तावद् इति ।
-
+शारीरस्यात्मनः सर्गप्रमुखे प्राणधारणनिमित्तेन जीवशब्देन परदेवतायाः परामृश्यमानत्वेऽपि कुतः संसारस्यानादित्वमित्याशङ्क्याह -  
 **आदिमत्त्वे त्विति ।**  
-शारीरस्यात्मनः सर्ग-प्रमुखे प्राण-धारण-निमित्तेन जीव-शब्देन पर-देवतायाः परामृश्यमानत्वेऽपि कुतः संसारस्यानादित्वमित्याशङ्क्याह -  
-आदिमत्त्वे त्विति ।  
-प्राग्-अनवधारित-प्रणः । सन्नात्मा शारीर इति शेषः ।
+प्रागनवधारितप्रणः । सन्नात्मा शारीर इति शेषः ।
 
-**नचेति ।**  
-ननु भाविनीं वृत्तिमाश्रित्यात्मनि जीव-शब्दो ‘गृहस्थः सदृशीं भार्याम्’ इतिवद् भविष्यति, नेत्य् आह -  
-नचेति ।
+ननु भाविनीं वृत्तिमाश्रित्यात्मनि जीवशब्दो ‘गृहस्थः सदृशीं भार्याम्’ इतिवद्भविष्यति, नेत्याह -  
+**नचेति ।**
 
-**सूर्येति ।**  
-संसारस्यानादित्वे श्रौतं लिङ्गान्तरम् आह -  
-सूर्येति ।
+संसारस्यानादित्वे श्रौतं लिङ्गान्तरमाह -  
+**सूर्येति ।**
 
-**स्मृताव् इति ।**  
-श्रुतौ स्मृतौ चोपलभ्यते संसारस्यानादित्वम् इति प्रतिज्ञाय श्रौतमुपलम्भमुपदर्श्य स्मार्तमुपलम्भम् उपदर्शयति -  
-स्मृताव् इति ।  
-अस्य संसार-वृक्षस्य परिकल्पितस्य रूपं पारमार्थिकम् अधिष्ठानं परं ब्रह्म तत्तथा घटादिवत्प्राकृतैर् व्यवहार-भूमौ नोपलभ्यते । न चान्तोऽवसानम् अन्तरेण ब्रह्म-विद्याम् अस्य दृश्यते । आदिश्चासत्त्वाद् एवास्य नावसीयते । सम्प्रतिष्ठा मध्यं चास्य न प्रतिभाति । अनिर्वाच्यत्वादित्यर्थः ।
+श्रुतौ स्मृतौ चोपलभ्यते संसारस्यानादित्वमिति प्रतिज्ञाय श्रौतमुपलम्भमुपदर्श्य स्मार्तमुपलम्भमुपदर्शयति -  
+**स्मृताविति ।**  
+अस्य संसारवृक्षस्य परिकल्पितस्य रूपं पारमार्थिकमधिष्ठानं परं ब्रह्म तत्तथा घटादिवत्प्राकृतैर्व्यवहारभूमौ नोपलभ्यते । न चान्तोऽवसानमन्तरेण ब्रह्मविद्यामस्य दृश्यते । आदिश्चासत्त्वादेवास्य नावसीयते । सम्प्रतिष्ठा मध्यं चास्य न प्रतिभाति । अनिर्वाच्यत्वादित्यर्थः ।
 
-**पुराणे चेति ॥ ३६ ॥**  
-श्रुति-स्मृति-सिद्धे ऽर्थे पौराणिकीं संमतिमाह -  
-पुराणे चेति ॥ ३६ ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-संसारत्तिऩ् अऩादित्तऩ्मै सुरुदि स्मिरुदिगळिलुम् काणप्पडुगिऱदु। सुरुदियिल् "इन्द जीवऩागिऱ आत्मावाग" (सान् VI-३-२) ऎऩ्ऱु स्रुष्टि आरम्बत्तिल् सारीरऩाऩ आत्मावै, पिराणऩै तरिक्किऱदॆऩ्ऱदै निमित्तमायुळ्ळ जीवऩ् ऎऩ्ऱ सप्तत्तिऩाल् सॊल्लुगिऱदाय् संसारम् अऩादि ऎऩ्ऱु काट्टुगिऱदु। आदियुळ्ळदाग इरुक्कुमे याऩालो, मुऩ्ऩाल् पिराणऩै तरिक्काददाय्क् कॊण्डु पिराणऩै तरिक्किऱदॆऩ्बदै निमित्तमायुडैय जीवऩ् ऎऩ्ऱ सप्तत्तिऩाल् स्रुष्टि आरम्बत्तिल् ऎप्पडि सॊल्लमुडियुम्? पिऩ्ऩाल् तरिक्कप्पोगिऱदॆऩ्बदिऩाल् अव्वाऱु सॊल्लप्पड मुडियादु। वरप्पोगिऱ सम्बन्दत्तै विड एऱ्पट्टिरुक्किऱ सम्बन्दम् पलमुळ्ळदल्लवा! एऱ्कऩवे एऱ्पट्टिरुप्पदाल्, "सूर्यऩैयुम्, सन्दिरऩैयुम् मुऩ्बोलवे ईसुवरऩ् एऱ्पडुत्तिऩार्” (रिक् संसिदै X - १९० - ३) ऎऩ्ऱु मन्दिर वर्णमुम् मुन्दिऩ कल्बत्तिऩ् इरुप्पैक् काट्टुगिऱदु। स्मिरुदियिलुम् कूड संसारत्तिऩ् अऩादित्तऩ्मै काणप्पडुगिऱदु। "इदऱ्कु इङ्गे रूबम् तॆरिवदिल्लै, मुडिवुमिल्लै, आदियुमिल्लै, निलैयुमिल्लै” (कीदै XV - ३) ऎऩ्ऱु। पुराणत्तिलुम् सॆऩ्ऱदुम् वरप् पोवदुमाऩ कल्बङ्गळुक्कु अळवु इल्लैयॆऩ्ऱु स्ताबिक्कप्पट्टिरुक्किऱदु।
-</details>
-
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
-
-ಸಂಸಾರವು ಅನಾದಿ ಎಂಬುದು ಶ್ರುತಿಸ್ಮೃತಿಗಳಲ್ಲಿ ಕಂಡೂಬರುತ್ತಿದೆ. ಮೊದಲನೆಯದಾಗಿ ಶ್ರುತಿಯಲ್ಲಿ ''ಈ ಜೀವನೆಂಬ ಆತ್ಮನಿಂದ' (ಛಾಂ. ೬-೩-೨) ಎಂದು ಸೃಷ್ಟಿಯ ಪ್ರಾರಂಭದಲ್ಲಿ ಶಾರೀರಾತ್ಮನನ್ನು ಪ್ರಾಣಧಾರಣವೆಂಬ ನಿಮಿತ್ತವುಳ್ಳ ಜೀವಶಬ್ದದಿಂದ ಹೇಳಿರುವದರಿಂದ ಸಂಸಾರವು ಅನಾದಿಯೆಂದು ಹೇಳಿದಂತಾಗಿದೆ. ಆದಿಯುಳ್ಳದ್ದೆಂಬ (ಪಕ್ಷ)ದಲ್ಲಿಯಾದರೆ ಮೊದಲೇ ಪ್ರಾಣ(ವಿರುವದನ್ನು) ನಿಶ್ಚಯಿಸಿಲ್ಲವಾದ್ದರಿಂದ ಪ್ರಾಣಧಾರಣವೆಂಬ ನಿಮಿತ್ತವುಳ್ಳ ಜೀವಶಬ್ದದಿಂದ ಸೃಷ್ಟಿಯ ಪ್ರಾರಂಭದಲ್ಲಿ ಹೇಗೆತಾನೆ ಹೇಳಬಹುದು ? ಮುಂದೆ (ಪ್ರಾಣವನ್ನು) ಧರಿಸುವನೆಂಬ ಕಾರಣದಿಂದ ಹೇಳಬಹುದು ಎಂಬುದು ಸರಿಯಲ್ಲ ; ಏಕೆಂದರೆ ಮುಂದೆ ಆಗುವ ಸಂಬಂಧಕ್ಕಿಂತಲೂ ಆಗಿಹೋಗಿರುವ ಸಂಬಂಧವು ಬಲವತ್ತರವಾಗಿರುತ್ತದೆ ; ಏಕೆಂದರೆ (ಅತೀತಸಂಬಂಧವು) ಸಿದ್ಧವಾಗಿರುತ್ತದೆ. “ಧಾತೃವು ಸೂರ್ಯ ಚಂದ್ರರನ್ನು ಮೊದಲಿನಂತೆಯೇ ಕಲ್ಪಿಸಿದನು” (ಋ. ಸಂ. ೧೦-೧೯೦-೩) ಎಂಬ ಮಂತ್ರವರ್ಣವೂ ಹಿಂದಿನ ಕಲ್ಪವು ಉಂಟೆಂಬುದನ್ನು ತಿಳಿಸುತ್ತದೆ. ಸ್ಮೃತಿಯಲ್ಲಿಯೂ “ಇದಕ್ಕೆ ಇಲ್ಲಿ ಹಾಗಿರುವ ರೂಪವೂ ಕಾಣಬರುವದಿಲ್ಲ ; ಅಂತವಾದರೂ ಇಲ್ಲ, ಆದಿಯೂ ಇಲ್ಲ, (ಈಗ್ಗೆ) ಸ್ಥಿತಿಯೂ (ಕಾಣಬರು)ವದಿಲ್ಲ'' (ಗೀ. ೧೫-೩) ಎಂದು ಸಂಸಾರವು ಅನಾದಿಯು (ಎಂದು ಹೇಳಿರುವದು) ಕಂಡುಬರುತ್ತದೆ. ಪುರಾಣ ದಲ್ಲಿಯೂ ಆಗಿಹೋಗಿರುವ ಮತ್ತು ಮುಂದೆ ಬರುವ ಕಲ್ಪಗಳಿಗೆ ಪರಿಮಿತಿಯಿಲ್ಲ ವಂದೇ ಸ್ಥಾಪಿಸಿರುತ್ತದೆ.
-
-1. ಜೀವ್ ಎಂಬ ಧಾತುವಿಗೆ ಪ್ರಾಣವನ್ನು ಧರಿಸುವದು ಎಂಬುದು ಅರ್ಥವು.
-2. ಏಕೆಂದರೆ ಸೃಷ್ಟಿಯ ಆರಂಭದಲ್ಲಿ ಪ್ರಾಣವಿಲ್ಲದಿದ್ದರೂ ಹಿಂದಿನ ಕಲ್ಪದಲ್ಲಿ ಆತ್ಮನು ಪ್ರಾಣವನ್ನು ಧರಿಸಿದ್ಧನು.
-3. ಹೊಸದಾಗಿ ಆಗಬೇಕಾದದ್ದಕ್ಕಿಂತ ಆಗಲೆ ಆಗಿರುವದು ಹೆಚ್ಚಿನ ಸಂಬಂಧವು.
-4. ಈ ಸೃಷ್ಟಿಯೇ ಮೊದಲನೆಯದಲ್ಲವೆಂದು ಈ ಮಂತ್ರವು ಹೇಳುವದರಿಂದ ಅನಾದಿತ್ವವು ಏರ್ಪಡುತ್ತದೆ.
-5. ಆದ್ಯಂತಗಳು ಕಾಣುವದಿಲ್ಲ ಎಂದದ್ದರಿಂದ ಅನಾದ್ಯನಂತವೆಂದಾಯಿತು. ವ್ಯವಹಾರ ದೃಷ್ಟಿಯಿಂದ ಅನಂತವಾದರೂ ಜ್ಞಾನದಿಂದ ಬಾಧಿತವಾಗಬಹುದೆಂಬುದನ್ನು ಇಲ್ಲಿ ನೆನಪಿಡಬೇಕು.
-6. ಆದ್ದರಿಂದ ಶಬ್ದ ಪ್ರಮಾಣದಿಂದಲೂ ಯುಕ್ತಿಯಿಂದಲೂ ಸಂಸಾರಕ್ಕೆ ಅನಾದಿತ್ವವು
+श्रुतिस्मृतिसिद्धेऽर्थे पौराणिकीं संमतिमाह -  
+**पुराणे चेति ॥ ३६ ॥**
 </details>
 </details>

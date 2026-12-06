@@ -15,19 +15,6 @@ title = "१० चराचरव्यपाश्रयाधिकरणम�
 16. But the designation (as being born and dying) abides in the (bodies of beings) moving and non-moving; it is secondary (metaphorical) if applied to the soul, as the existence (of those terms) depends on the existence of that (i.e. the body).
 </details>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-Somebody may have the misconception that even the individual soul has origination and dissolution, since there are such references in the human world as, "Devadatta is born, Devadatta is dead", and because purificatory rites like those following on birth are enjoined. Vedāntin: We remove that misconception. In order that the scriptural mention of the association of the individual person with the results of his work may stand justified, the individual soul can have no origin or dissolution. Were the individual soul destroyed along with the body, the injunctions and prohibitions, meant for the acquisition of desirable results and avoidance of undesirable results in another body, would become useless. The Upaniṣad also declares, "It is this body that dies when it is left by the soul, but the soul does not die" (Ch. VI. xi. 3).
-
-Opponent: Did we not point out that the terms birth and death are used about the soul in common talk?
-
-Vedāntin: True it was pointed out, but this reference to the birth and death of the soul is only in a secondary sense.
-
-Opponent: In relation to what, again, are the terms birth and death used in the primary sense, in contrast with which this can be secondary?
-
-Vedāntin: The reply is that "the primary use of the two words is concerned with both the moving and the stationary"—the words birth and death have reference to the bodies of the moving and motionless entities. The entities—both moving and non-moving are born and they die. So while the words birth and death have those in view in the primary senses, they are used figuratively with regard to the individual souls inhabiting them, for "the application of the terms birth and death is contingent on the presence of the bodies" (which are the limiting adjuncts of the souls). The words birth and death are used when there are manifestation and disappearance of the body, but not otherwise. For no one notices the soul to be born or to be dead unless it be in association with the body. The text, "That man (individual soul), when he is born or attains a body, is connected with evils (i.e. the body and organs); and when he dies or leaves the body, (he discards these evils)" (Bṛ. IV. iii. 8), shows that the words birth and death are used from the point of view of the association with or dissociation from the body. And the rule pertaining to the performance of rites connected with birth etc. is also to be understood as related to the emergence of the body, for there can be no emergence of the soul. In the next aphorism will be discussed whether or not the soul originates like space etc. from the supreme Self. But in the present aphorism it is explained that the terms origin and dissolution (birth and death) in the (popular) gross sense apply to the body, but they do not apply to the individual soul.
-</details>
-
 <details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
 
 But the mention of that (viz. birth and death of the individual soul) is apt only with reference to (the bodies) of moving and stationary beings. (With reference to the soul, however,) it is secondary, on account of (those terms) depending on the existence of that (i.e. body).
@@ -58,6 +45,13 @@ A doubt may arise that the individual soul, too, has birth and death, because pe
 
 एवं तावत्तत्पदवाच्यस्य कारणत्वनिर्णयाय भूतोत्पत्तिश्रुतिविरोधोऽपास्तः ; इदानीमापादपरिसमाप्तेः त्वंपदार्थशुद्ध्यै जीवोत्पत्तिविषयश्रुतिकलहो वारयिष्यते । अत्र जीवजन्मानिधननिमित्तवैश्वानरीयेष्टिश्राद्धादिविधिशास्त्रस्य, न जीवो जायते म्रियते-इत्यादिशास्त्रस्य च विरोधादप्रामाण्येन पूर्वः पक्षः । यदीन्द्रियोत्पत्तिर्न भूतोत्पत्तिक्रममन्यथयति, तर्हि जीवोत्पत्तिस्तमन्यथयेत् इति शङ्कायाम् , सैव नास्ति, कुतः कलहः ? इति प्रतिपादनादवान्तरसंगतिः ; नास्त्यत्रैकदेशिमतम् , वैदिकानां सर्वेषां मते जीवस्य नित्यत्वात् ; तत्र— जातश्चैत्र इति ह्युक्त्वा देहजन्म न कथ्यते । तन्नाम्ने न हि देहाय श्राद्धादिकरणं मतम् ॥ जातश्चैत्रो मृतश्चैत्र इति लोके मुख्य एव जीवो व्यवह्रियते ; तज्जन्मनिमित्तं च जातकर्मादिकरणम् ; देहमात्राभिधाने उदरान्तर्मृतदेहनिर्याणेऽपि वैश्वानरीयेष्ट्यादिकरणप्रसङ्गात् इति । अत्रोच्यते—
 यद्यपि वैश्वानरीयेष्टिफलं पूतत्वादि पुत्रेणैवेह भोक्तुं शक्यम्, तथापि मृतेन श्राद्धजनिता तृप्तिर्न देहेन विनाशिना भोक्तुं शक्या ; नापि यागफलं स्वर्गादि ; अतो देहनाशेऽपि अविनाशिनात्मना भवितव्यम् । तस्माज्जातश्चैत्र इत्यत्र जीवसंयुक्तदेहजन्म लक्ष्यते ; तन्निमित्तमेव जातकमीदि गर्भबीजगतदोषनिवृत्त्यर्थं विधीयते ; न जीवजन्मनिमित्तमिति ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र ऽन जीवो म्रियतेऽ (छा. ६-११-३) इति जीवनित्यत्वशास्त्रस्य जीवोत्पत्तिनाशनिमित्तकजातेष्टयादिशास्त्रेण विरोधोऽस्ति न वेति सन्देहे देवदत्तो जातो मृतश्चेति लौकिकव्यपदेशानुगृहीतजातकर्मादिशास्त्रेण विरोधोऽस्तीति पूर्वः पक्षः। सिद्धान्तस्तु योऽयं लौकिकस्तव्यपदेशस्तयोर्जन्ममरणयोर्व्यपदेशः स चराचरव्यपाश्रयः स्थावरजङ्गमदेहविषयो मुख्यः जीवे तु भाक्तः गौणः स्यात्, कुतः, जन्म-
+सरणन्यपदेशस्य तद्भावभावित्वाद् देहोत्पत्तिनाशान्वयव्यतिरेकानुविधायित्वादित्यर्थः । देहप्रादुर्भावापेक्षयैव जातकर्मादिविधानमिति न तेन शास्त्रेण जीवनित्यत्वशास्त्रस्य विरोध इति भावः ।
+इत्यर्थ देहोत्पत्तिनाशयोः सतोर्जीवस्य जन्मनाशौ मा भूताम् । कल्पाद्यन्तयोर्जीवस्य जन्ममरणे किं न स्यातामिति प्रत्युदाहरणसङ्गत्येदमाह—
 </details>
 
 <details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
@@ -113,13 +107,9 @@ A doubt may arise that the individual soul, too, has birth and death, because pe
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-पूर्वाधिकरणेषु तत्-पदार्थ-कारणत्व-सिद्ध्यै भूतोत्पत्ति-श्रुति-विरोधो निरस्तः ।  
-संप्रत्यापाद-समाप्तेस्त्वम्-पदार्थ-शुद्ध्यै जीव-विषय-श्रुति-विरोधो निरस्यते ।  
-तत्र करणोत्पत्तिश्चेन्न भूतोत्पत्ति-क्रमम् अन्यथयति तर्हि जीवोत्पत्तिस् तद् अन्यथयेद् इत्य् आशङ्क्य सैव नास्तीत्याह -  
-चराचरेति ।  
-इह जीव-जनिमृति-निमित्त-वैश्वानरीयेष्ट्यादि-शास्त्राणां तन्-नित्यत्व-शास्त्राणां चाविरोध-द्वारा नित्य-सिद्ध-प्रत्यग् ब्रह्मणि समन्वय-दृढीकरणात् पादादि-सङ्गतयः ।  
-पूर्व-पक्षे शास्त्र-द्वयविरोधात्तादृग्ब्रह्म-समन्वयासिद्धिः ।  
-सिद्धान्ते तदविरोधात् तत्-सिद्धिः ।
+पूर्वाधिकरणेषु तत्पदार्थकारणत्वसिद्ध्यै भूतोत्पत्तिश्रुतिविरोधो निरस्तः । संप्रत्यापादसमाप्तेस्त्वम्पदार्थशुद्ध्यै जीवविषयश्रुतिविरोधो निरस्यते । तत्र करणोत्पत्तिश्चेन्न भूतोत्पत्तिक्रममन्यथयति तर्हि जीवोत्पत्तिस्तदन्यथयेदित्याशङ्क्य सैव नास्तीत्याह -  
+**चराचरेति ।**  
+इह जीवजनिमृतिनिमित्तवैश्वानरीयेष्ट्यादिशास्त्राणां तन्नित्यत्वशास्त्राणां चाविरोधद्वारा नित्यसिद्धप्रत्यग्ब्रह्मणि समन्वयदृढीकरणात्पादादिसङ्गतयः । पूर्वपक्षे शास्त्रद्वयविरोधात्तादृग्ब्रह्मसमन्वयासिद्धिः । सिद्धान्ते तदविरोधात्तत्सिद्धिः ।
 </details>
 </details>
 
@@ -139,13 +129,6 @@ A doubt may arise that the individual soul, too, has birth and death, because pe
 जातो मे पुत्र इत्युक्तेर्जातकर्मादितस्तथा ॥ १९ ॥  
 \>मुख्ये ते वपुषो भाक्ते जीवस्यैते अपेक्ष्य हि ॥  
 जातकर्म च लोकोक्तिर्जीवापेतेतिशास्त्रतः ॥ २० ॥
-</details>
-
-<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
-
-अत्र ऽन जीवो म्रियतेऽ (छा. ६-११-३) इति जीवनित्यत्वशास्त्रस्य जीवोत्पत्तिनाशनिमित्तकजातेष्टयादिशास्त्रेण विरोधोऽस्ति न वेति सन्देहे देवदत्तो जातो मृतश्चेति लौकिकव्यपदेशानुगृहीतजातकर्मादिशास्त्रेण विरोधोऽस्तीति पूर्वः पक्षः। सिद्धान्तस्तु योऽयं लौकिकस्तव्यपदेशस्तयोर्जन्ममरणयोर्व्यपदेशः स चराचरव्यपाश्रयः स्थावरजङ्गमदेहविषयो मुख्यः जीवे तु भाक्तः गौणः स्यात्, कुतः, जन्म-
-सरणन्यपदेशस्य तद्भावभावित्वाद् देहोत्पत्तिनाशान्वयव्यतिरेकानुविधायित्वादित्यर्थः । देहप्रादुर्भावापेक्षयैव जातकर्मादिविधानमिति न तेन शास्त्रेण जीवनित्यत्वशास्त्रस्य विरोध इति भावः ।
-इत्यर्थ देहोत्पत्तिनाशयोः सतोर्जीवस्य जन्मनाशौ मा भूताम् । कल्पाद्यन्तयोर्जीवस्य जन्ममरणे किं न स्यातामिति प्रत्युदाहरणसङ्गत्येदमाह—
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -187,58 +170,14 @@ On account of certain popular modes of expression such as 'Devadatta is born,' '
 The individual soul has no beginning and is not subject to dissolution, since thus only it can be connected with the results of actions, as the Śāstra teaches. If the individual soul perished after the body, there would be no sense in the religious injunctions and prohibitions referring to the enjoyment and avoidance of pleasant and unpleasant things in another body (another birth). And scripture says, 'This body indeed dies when the living soul has left it, the living soul does not die' (Cḥ. Up. VI, ii, 3).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Somebody may have the misconception that even the individual soul has origination and dissolution, since there are such references in the human world as, "Devadatta is born, Devadatta is dead", and because purificatory rites like those following on birth are enjoined. Vedāntin: We remove that misconception. In order that the scriptural mention of the association of the individual person with the results of his work may stand justified, the individual soul can have no origin or dissolution. Were the individual soul destroyed along with the body, the injunctions and prohibitions, meant for the acquisition of desirable results and avoidance of undesirable results in another body, would become useless. The Upaniṣad also declares, "It is this body that dies when it is left by the soul, but the soul does not die" (Ch. VI. xi. 3).
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्तो जीवस्याप्युत्पत्तिप्रलयौ, जातो देवदत्तो मृतो देवदत्त इत्येवंजातीयकाल्लौकिकव्यपदेशात् जातकर्मादिसंस्कारविधानाच्च — इति स्यात्कस्यचिद्भ्रान्तिः। तामपनुदामः। न जीवस्योत्पत्तिप्रलयौ स्तः, शास्त्रफलसम्बन्धोपपत्तेः। शरीरानुविनाशिनि हि जीवे शरीरान्तरगतेष्टानिष्टप्राप्तिपरिहारार्थौ विधिप्रतिषेधावनर्थकौ स्याताम्। श्रूयते च — ‘जीवापेतं वाव किलेदं म्रियते न जीवो म्रियते’ (छा. उ. ६। ११। ३) इति ।
-</details>
-
-<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
-
-एवं तावत् तत्-पद-वाच्य-कारण-निर्णयाय भूत-श्रुतीनां विरोधो निरस्तः इदानीमा पादमाप्तेस्त्वम्-पदार्थ-शुद्ध्यै जीव-श्रुतीनां विरोधो निरस्यते ।  
-इह जीवो 'न जायते म्रियते' इत्यादि-श्रुतेर् जातेष्टिश्राद्ध-शास्त्रेण विरोधो ऽस्ति न वेति सन्देहे विरोधो ऽस्तीति प्राप्ते लौकिक-जन्मादि-व्यपदेश-सहायाज्जातेष्ट्यादि-शास्त्रेण जीवाजत्वादि-श्रुतिर्बाध्यत इति पूर्व-पक्षयति -  
-स्त इति ।  
-तथा च करणोत्पत्ति-क्रमेण भूत-क्रमस्य बाधाभावे ऽपि जीवोत्पत्ति-क्रमेण बाधः स्याद् इति प्रत्युदाहरण-सङ्गतिः ।  
-पूर्व-पक्षे जीवब्रह्मैक्यासिद्धिः, सिद्धान्ते तत्-सिद्धिर् इति भेदः ।  
-चेतन-जन्माद्युद्देशेन चेतनस्य तस्य जन्मान्तरीय-फल-साधनं जात-कर्मादि-संस्कारो विधीयते ।
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**स्त इति ।**  
-जीवो विषयः, तस्य किं देहोत्पाद-नाशयोरनौपाधिकमुत्पत्त्यादि न वेति श्रुति-विप्रतिपत्तेः सन्देहे पूर्वपक्षम् आह -  
-स्त इति ।
-
-**जातेति ।**  
-देह-गामित्वाद् अयं व्यपदेशो न जीव-जन्मादि साधयेद् इत्य् आशङ्क्य चेतनोद्देशेन जात-कर्मादि-विधानाद् अयम् अपि व्यपदेशो न देह-मात्रगामीत्याह -  
-जातेति ।
-
-**इति स्याद् इति ।**  
-न चोपाध्यपरामर्शाद् औपाधिकौ तस्य जन्म-नाशौ, नापि देहस्य संस्कार-विधिः, पुरुष-विषयत्वेन प्रसिद्धत्वात् , अतो जीवस्यान् औपाधिकोत्पत्ति-नाश-सिद्धेर् अजामृत-प्रत्यग्-ब्रह्म-समन्वया-सिद्धिर् इत्य् आह -  
-इति स्याद् इति ।
-
-**तामिति ।**  
-उत्सूत्रं सिद्धान्तम् आह -  
-तामिति ।
-
-**शरीरेति ।**  
-उपपत्तिम् एव दर्शयति -  
-शरीरेति ।  
-उद्देश्योपादेययोर् मिथो विरोधे सत्य् उपादेय-जन्मान्तर-फल-साधन-विधि-विरोधिनोरुद्देश्यच् चेतन-जन्म-मरणयोर्देहोपाधित्वेनोपचरितत्वाज् जन्मान्तर-साधन-कर्म-सम्बन्ध-योग्यो जन्म-मृति-रहितः सन्नात्मा सिध्यतीत्यर्थः ।
-
-**श्रूयते चेति ।**  
-आत्मनो जन्माद्य्-अभाव एव शास्त्रीय-स्वर्गादि-सम्बन्ध-सिद्धिस् तद् अन्यथानुपपत्त्या नित्यत्वं तस्येत्युक्तम् ।  
-इदानीं श्रुति-सिद्धं चैतदित्याह -  
-श्रूयते चेति ।  
-जीवेनापेतं त्यक्तम् ।  
-वाव किलेत्यवधारणार्थौ निपातौ ।  
-जीवो न म्रियत एवेत्यर्थः ।
-</details>
-
-<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
-
-स्तो जीवस्याप्युत्पत्तिप्रलयौ, जातो देवदत्तो मृतो देवदत्त इत्येवंजातीयकाल्लौकिकव्यपदेशाज्जातकर्मादिसंस्कारविधानाच्च—इति स्यात् कस्यचिद्भ्रान्तिः; तामपनुदामः । न जीवस्योत्पत्तिप्रलयौ स्तः शास्त्रप्रकटार्थविवरणम् णम् ; इह तु विद्यत एवार्थविरोधः, करणानां भौतिकत्वेन भूतोत्पत्तिं विनोत्पत्त्यसंभवात् ; अतो यथा "अग्निहोत्रं जुहोति" "यवागूं पचति" इत्यर्थात् पूर्वं पाकः, पश्चाद्धोमः, तथात्रापीत्यर्थः । इतश्च न भूतोत्पत्तिक्रमस्य भङ्ग इत्याहतथान्यत्रापीति ॥
-
-चराचरव्यपाश्रयस्तु स्यात्तद्व्यपदेशो भाक्तस्तद्भावभावित्वात् ॥ एवं तावद्भूतोत्पत्तिक्रमस्याविप्रतिषेधोपपादनेन जगज्जन्मादिकारणतत्पदार्थसमर्पकसमन्वयस्य विरोधं परिहृत्येदानों वाक्यार्थान्वयित्वंपदार्थसमर्पकस्याविरोधं दर्शयितुमुपक्रमते । तत्रापि प्रथममम्भोमृतजीवसमर्पकस्य लौकिकजन्ममरणप्रत्ययविरोधो नास्तीति दर्शयितुं पूर्वपक्षमाह-स्तो जीवस्यापीति ॥ जीवजन्मनिमित्तं हि जातकमादिसंस्कारविधानम् ; तदभावे निमित्ताभावात्तदपि न स्यात्, अस्ति च, इत्याह-जातकमीदीति ॥ उत्सूत्रमेव तावत्सिद्धान्तमाह-न जीवस्येति ॥ जीवस्य जन्ममरणाभाव एव शास्त्रीय-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -259,6 +198,49 @@ The individual soul has no beginning and is not subject to dissolution, since th
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 तेवदत्तऩ् पिऱन्दाऩ्, तेवदत्तऩ् इऱन्दाऩ् ऎऩ्बदु पोलुळ्ळ उलगत्तिलुळ्ळ व्यबदेसत्तिऩालुम्, जादगर्मा मुदलाऩ संस्कारङ्गळ् विदिक्कप्पट्टिरुप् पदालुम्, जीवऩुक्कुम् उत्पत्तियुम्, पिरळयमुम् उण्डु ऎऩ्ऱु यारुक्कावदु पिरान्दि एऱ्पडलाम्। अदै विलक्कु किऱोम्। जीवऩुक्कु उत्पत्तियुम् पिरळयमुम् किडैयादु, सास्तिरत्तिल् सॊल्लिय पलऩुडैय सम्बन्दम् पॊरुन्द वेण्डियिरुप्पदाल्, सरीरत्तिऩ् कूडवे जीवऩुम् नासम् अडैवदायिरुन्दाल्, वेऱु सरीरत्तिलुळ्ळ वेण्डियदै अडैदल्, वेण्डाददैत् तडुत्तल् ऎऩ्बदै पिरयोजऩमायुडैय विदियुम् निषेदमुम् अर्त्तमऱ्ऱदाग आगिविडुम्। “जीवऩ् विलगिऩ इदु (सरीरम्) ताऩ् सागिऱदु, जीवऩ् सावदिल्लै" (सान्। VI।११-३) ऎऩ्ऱु सॊल्लप्पडुगिऱदु।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
+
+एवं तावत् तत्-पद-वाच्य-कारण-निर्णयाय भूत-श्रुतीनां विरोधो निरस्तः इदानीमा पादमाप्तेस्त्वम्-पदार्थ-शुद्ध्यै जीव-श्रुतीनां विरोधो निरस्यते ।  
+इह जीवो 'न जायते म्रियते' इत्यादि-श्रुतेर् जातेष्टिश्राद्ध-शास्त्रेण विरोधो ऽस्ति न वेति सन्देहे विरोधो ऽस्तीति प्राप्ते लौकिक-जन्मादि-व्यपदेश-सहायाज्जातेष्ट्यादि-शास्त्रेण जीवाजत्वादि-श्रुतिर्बाध्यत इति पूर्व-पक्षयति -  
+स्त इति ।  
+तथा च करणोत्पत्ति-क्रमेण भूत-क्रमस्य बाधाभावे ऽपि जीवोत्पत्ति-क्रमेण बाधः स्याद् इति प्रत्युदाहरण-सङ्गतिः ।  
+पूर्व-पक्षे जीवब्रह्मैक्यासिद्धिः, सिद्धान्ते तत्-सिद्धिर् इति भेदः ।  
+चेतन-जन्माद्युद्देशेन चेतनस्य तस्य जन्मान्तरीय-फल-साधनं जात-कर्मादि-संस्कारो विधीयते ।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+जीवो विषयः, तस्य किं देहोत्पादनाशयोरनौपाधिकमुत्पत्त्यादि न वेति श्रुतिविप्रतिपत्तेः सन्देहे पूर्वपक्षमाह -  
+**स्त इति ।**
+
+देहगामित्वादयं व्यपदेशो न जीवजन्मादि साधयेदित्याशङ्क्य चेतनोद्देशेन जातकर्मादिविधानादयमपि व्यपदेशो न देहमात्रगामीत्याह -  
+**जातेति ।**
+
+न चोपाध्यपरामर्शादौपाधिकौ तस्य जन्मनाशौ, नापि देहस्य संस्कारविधिः, पुरुषविषयत्वेन प्रसिद्धत्वात् , अतो जीवस्यानौपाधिकोत्पत्तिनाशसिद्धेरजामृतप्रत्यग्ब्रह्मसमन्वयासिद्धिरित्याह -  
+**इति स्यादिति ।**
+
+उत्सूत्रं सिद्धान्तमाह -  
+**तामिति ।**
+
+उपपत्तिमेव दर्शयति -  
+**शरीरेति ।**  
+उद्देश्योपादेययोर्मिथो विरोधे सत्युपादेयजन्मान्तरफलसाधनविधिविरोधिनोरुद्देश्यच्चेतनजन्ममरणयोर्देहोपाधित्वेनोपचरितत्वाज्जन्मान्तरसाधनकर्मसम्बन्धयोग्यो जन्ममृतिरहितः सन्नात्मा सिध्यतीत्यर्थः ।
+
+आत्मनो जन्माद्यभाव एव शास्त्रीयस्वर्गादिसम्बन्धसिद्धिस्तदन्यथानुपपत्त्या नित्यत्वं तस्येत्युक्तम् । इदानीं श्रुतिसिद्धं चैतदित्याह -  
+**श्रूयते चेति ।**  
+जीवेनापेतं त्यक्तम् । वाव किलेत्यवधारणार्थौ निपातौ । जीवो न म्रियत एवेत्यर्थः ।
+
+पूर्वपक्षबीजमनुभाषते -  
+**नन्विति ।**
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+स्तो जीवस्याप्युत्पत्तिप्रलयौ, जातो देवदत्तो मृतो देवदत्त इत्येवंजातीयकाल्लौकिकव्यपदेशाज्जातकर्मादिसंस्कारविधानाच्च—इति स्यात् कस्यचिद्भ्रान्तिः; तामपनुदामः । न जीवस्योत्पत्तिप्रलयौ स्तः शास्त्रप्रकटार्थविवरणम् णम् ; इह तु विद्यत एवार्थविरोधः, करणानां भौतिकत्वेन भूतोत्पत्तिं विनोत्पत्त्यसंभवात् ; अतो यथा "अग्निहोत्रं जुहोति" "यवागूं पचति" इत्यर्थात् पूर्वं पाकः, पश्चाद्धोमः, तथात्रापीत्यर्थः । इतश्च न भूतोत्पत्तिक्रमस्य भङ्ग इत्याहतथान्यत्रापीति ॥
+
+चराचरव्यपाश्रयस्तु स्यात्तद्व्यपदेशो भाक्तस्तद्भावभावित्वात् ॥ एवं तावद्भूतोत्पत्तिक्रमस्याविप्रतिषेधोपपादनेन जगज्जन्मादिकारणतत्पदार्थसमर्पकसमन्वयस्य विरोधं परिहृत्येदानों वाक्यार्थान्वयित्वंपदार्थसमर्पकस्याविरोधं दर्शयितुमुपक्रमते । तत्रापि प्रथममम्भोमृतजीवसमर्पकस्य लौकिकजन्ममरणप्रत्ययविरोधो नास्तीति दर्शयितुं पूर्वपक्षमाह-स्तो जीवस्यापीति ॥ जीवजन्मनिमित्तं हि जातकमादिसंस्कारविधानम् ; तदभावे निमित्ताभावात्तदपि न स्यात्, अस्ति च, इत्याह-जातकमीदीति ॥ उत्सूत्रमेव तावत्सिद्धान्तमाह-न जीवस्येति ॥ जीवस्य जन्ममरणाभाव एव शास्त्रीय-
 </details>
 </details>
 
@@ -293,9 +275,25 @@ What then is that thing to which those words apply in their primary sense, and w
 They apply, we answer, to whatever moves and whatever does not move. The words 'birth' and 'death' have reference to the bodies of moving and non-moving beings; for such beings are born (produced) and die. To them the terms 'birth' and 'death' apply in their primary sense; while they are used metaphorically only with reference to the soul dwelling in them. For their existence (i.e. their being used) depends on the existence of the body; i.e. the words 'birth' and 'death' are used where there take place the manifestation and disappearance of bodies, not where they are absent. For nobody ever observes a soul being born or dying, apart from its connexion with a body. That the words 'birth' and 'death' have reference to the conjunction with--and separation from--a body merely, is also shown by the following passage: 'On being born that person assuming his body, &c.; when he passes out (of the body) and dies,' &c. (Br̥. Up. IV, 3, 8).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Did we not point out that the terms birth and death are used about the soul in common talk?
+
+Vedāntin: True it was pointed out, but this reference to the birth and death of the soul is only in a secondary sense.
+
+Opponent: In relation to what, again, are the terms birth and death used in the primary sense, in contrast with which this can be secondary?
+
+Vedāntin: The reply is that "the primary use of the two words is concerned with both the moving and the stationary"—the words birth and death have reference to the bodies of the moving and motionless entities. The entities—both moving and non-moving are born and they die. So while the words birth and death have those in view in the primary senses, they are used figuratively with regard to the individual souls inhabiting them, for "the application of the terms birth and death is contingent on the presence of the bodies" (which are the limiting adjuncts of the souls). The words birth and death are used when there are manifestation and disappearance of the body, but not otherwise. For no one notices the soul to be born or to be dead unless it be in association with the body. The text, "That man (individual soul), when he is born or attains a body, is connected with evils (i.e. the body and organs); and when he dies or leaves the body, (he discards these evils)" (Bṛ. IV. iii. 8), shows that the words birth and death are used from the point of view of the association with or dissociation from the body. And the rule pertaining to the performance of rites connected with birth etc. is also to be understood as related to the emergence of the body, for there can be no emergence of the soul. In the next aphorism will be discussed whether or not the soul originates like space etc. from the supreme Self. But in the present aphorism it is explained that the terms origin and dissolution (birth and death) in the (popular) gross sense apply to the body, but they do not apply to the individual soul.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु लौकिको जन्ममरणव्यपदेशो जीवस्य दर्शितः। सत्यं दर्शितः। भाक्तस्त्वेष जीवस्य जन्ममरणव्यपदेशः। किमाश्रयः पुनरयं मुख्यः, यदपेक्षया भाक्त इति ? उच्यते — चराचरव्यपाश्रयः। स्थावरजङ्गमशरीरविषयौ जन्ममरणशब्दौ। स्थावरजङ्गमानि हि भूतानि जायन्ते च म्रियन्ते च। अतस्तद्विषयौ जन्ममरणशब्दौ मुख्यौ सन्तौ तत्स्थे जीवात्मन्युपचर्येते, तद्भावभावित्वात् — शरीरप्रादुर्भावतिरोभावयोर्हि सतोर्जन्ममरणशब्दौ भवतः, नासतोः। न हि शरीरसम्बन्धादन्यत्र जीवो जातो मृतो वा केनचिल्लक्ष्यते । ‘स वा अयं पुरुषो जायमानः शरीरमभिसम्पद्यमानः स उत्क्रामन् म्रियमाणः’ (बृ. उ. ४। ३। ८) इति च शरीरसंयोगवियोगनिमित्तावेव जन्ममरणशब्दौ दर्शयति ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+जीवऩुक्कु उलगत्तिलुळ्ळ पिऱप्पु, इऱप्पु ऎऩ्ऱ वियबदेसम् काट्टप्पट्टदे ऎऩ्ऱाल्, वास्तवम् काट्टप्पट्टदु। आऩाल् जीवऩुक्कुळ्ळ इन्द पिऱप्पु, इऱप्पु ऎऩ्ऱ व्यबदेसम् कौणम् ऎदै अबेक्षित्तु इदु कौणमागिऱदो अन्द मुक्यमाऩ वियबदेसम् ऎदै आच्रयित्तदु? सॊल्गिऱोम्। सरासरत्तै आसिरयित्तदु पिऱप्पु, इऱप्पु ऎऩ्ऱ सप्तङ्गळ् स्तावर मायुम् जङ्गममायुमुळ्ळ सरीरत्तै विषयमायुळ्ळवै। स्तावरजङ्गममायुळ्ळ पूदङ्गळ् अल्लवा पिऱक्किऩ्ऱऩ, इऱक्किऩ्ऱऩ? अदिऩाल् अवैगळै विषयमायुळ्ळ पिऱप्पु, इऱप्पु ऎऩ्ऱ सप्तङ्गळ् मुक्कियमाय् इरुप्पवैगळ् अवैगळिल् इरुक्किऱ जीवात्माविडम् उबसारमाग सॊल्लप्पडुगिऩ्ऱऩ। अवैयिरुक्कुम्बोदु इरुप्पदिऩाल् सरीरत्तिऱ्कु तोऱ्ऱमुम् मऱैवुम् इरुक्कुम् पे लवा पिऱप्पु, इऱप्पु ऎऩ्ऱ सप्तङ्गळ् एऱ्पडु किऩ्ऱऩ। इल्लाद पोदु इल्लै सरीर सम्बन्दत्तै विट्टु वेऱु वगैयिल् जीवऩ् पिऱन्दाऩ् ऎऩ्ऱो इऱन्दाऩ् ऎऩ्ऱो यारालुम् काणप्पडुवदिल्लैये? अन्द इन्द पुरुषऩ् सरीरत्तै अडैगिऱवऩ् पिऱप्पवऩागिऱाऩ्; वॆळिक्किळम्बुम् अवऩ् इऱप्पवऩ् आगिऱाऩ्" (पिरुहत्। IV। ३-८) ऎऩ्बदुम् सरीरत्तिऩ् सेर्क्कैयैयुम्, पिरिवैयुम् निमित्तमायुळ्ळदागवे पिऱप्पु, इऱप्पु ऎऩ्ऱ सप्तङ्गळै काट्टुगिऩ्ऱऩ।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -327,53 +325,38 @@ They apply, we answer, to whatever moves and whatever does not move. The words '
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**नन्व् इति ।**  
-पूर्व-पक्ष-बीजम् अनुभाषते -  
-नन्व् इति ।
+तदुत्तरत्वेन सूत्रं पातयितुं योजनिकामाह -  
+**सत्यमिति ।**
 
-**सत्यम् इति ।**  
-तद् उत्तरत्वेन सूत्रं पातयितुं योजनिकाम् आह -  
-सत्यम् इति ।
-
-**किमिति ।**  
 भाक्तो व्यपदेशो मुख्यापेक्षीति मत्वा पृच्छति -  
-किमिति ।
+**किमिति ।**
 
-**उच्यत इति ।**  
-तत्र सूत्रम् अवतार्य व्याकरोति -  
-उच्यत इति ।
+तत्र सूत्रमवतार्य व्याकरोति -  
+**उच्यत इति ।**
 
-**स्थावरेति ।**  
-तयोस् तद् विषयत्वेन मुख्यत्वे हेतुम् आह -  
-स्थावरेति ।
+तयोस्तद्विषयत्वेन मुख्यत्वे हेतुमाह -  
+**स्थावरेति ।**
 
-**तद् इति ।**  
-उपचारे कारणम् आह -  
-तद् इति ।
+उपचारे कारणमाह -  
+**तदिति ।**
 
-**तद् इति ।**  
-देह-गामित्वेन जन्मादि-शब्दस्य मुख्यत्वे सौत्रं हेतुम् आदाय व्याचष्टे -  
-तद् इति ।
+देहगामित्वेन जन्मादिशब्दस्य मुख्यत्वे सौत्रं हेतुमादाय व्याचष्टे -  
+**तदिति ।**
 
-**नहीति ।**  
-देह-योगम् अनपेक्ष्य साक्षाद् एव जीव-गतौ जन्म-नाश-शब्दौ किं न स्यातां, तत्राह -  
-नहीति ।
+देहयोगमनपेक्ष्य साक्षादेव जीवगतौ जन्मनाशशब्दौ किं न स्यातां, तत्राह -  
+**नहीति ।**
 
-**स वा इति ।**  
-न केवलम् अन्वय-व्यतिरेकाभ्यामयमर्थो ऽवगम्यते किन्तु श्रूत्यापीत्याह -  
-स वा इति ।
+न केवलमन्वयव्यतिरेकाभ्यामयमर्थोऽवगम्यते किन्तु श्रूत्यापीत्याह -  
+**स वा इति ।**
 
-**शरीरम् इति ।**  
 कथं नित्यस्य जायमानत्वं, तत्राह -  
-शरीरम् इति ।
+**शरीरमिति ।**
 
-**उत्क्रामन्निति ।**  
 कथं म्रियमाणत्वं, तत्राह -  
-उत्क्रामन्निति ।
+**उत्क्रामन्निति ।**
 
-**शरीरेति ।**  
-श्रुतेस्तात्पर्यम् आह -  
-शरीरेति ।
+श्रुतेस्तात्पर्यमाह -  
+**शरीरेति ।**
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
@@ -381,11 +364,6 @@ They apply, we answer, to whatever moves and whatever does not move. The words '
 प्रकटार्थविवरणम्
 
 स्वर्गादिफलसंबन्धोपपत्तिः, तदन्यथानुपपत्त्या न जीवस्य जन्ममरणे स्त इत्यर्थः। न केवलमनुपपत्तिलभ्यमेवामरणं किन्तु श्रुतिसिद्धमपीत्याह—श्रूयते चेति ॥ जीवेनापेतं परित्यक्तम्; वाव किल इत्यवधारणार्थी निपातौ; जीवो न म्रियत एवेत्यर्थः । पूर्वपक्षबीजमुद्भाव्य तन्निराकरणे सूत्रं योजयति—ननु लौकिक इत्यादिना ॥ न केवलमन्वयव्यतिरेकसिद्ध एवायमर्थः, किन्तु श्रुतिसिद्धोऽपीत्याह—स वा अयं पुरुष इति ॥ शरीरं स्वकर्मोपार्जितं भोगायतनमभिसंपद्यमानो जायमान उच्यते । भोगारम्भकादृष्टक्षये चोत्क्रामन् म्रियमाण उच्यते, न तु जन्मविनाशाभिप्रायेणेत्यर्थः । यच्चोक्तं जातकर्मादिविधानं तदपि न जीवजन्मापेक्षम्, किन्तु देहजन्मापेक्षमेवेत्याह—जातकर्मादीति ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-जीवऩुक्कु उलगत्तिलुळ्ळ पिऱप्पु, इऱप्पु ऎऩ्ऱ वियबदेसम् काट्टप्पट्टदे ऎऩ्ऱाल्, वास्तवम् काट्टप्पट्टदु। आऩाल् जीवऩुक्कुळ्ळ इन्द पिऱप्पु, इऱप्पु ऎऩ्ऱ व्यबदेसम् कौणम् ऎदै अबेक्षित्तु इदु कौणमागिऱदो अन्द मुक्यमाऩ वियबदेसम् ऎदै आच्रयित्तदु? सॊल्गिऱोम्। सरासरत्तै आसिरयित्तदु पिऱप्पु, इऱप्पु ऎऩ्ऱ सप्तङ्गळ् स्तावर मायुम् जङ्गममायुमुळ्ळ सरीरत्तै विषयमायुळ्ळवै। स्तावरजङ्गममायुळ्ळ पूदङ्गळ् अल्लवा पिऱक्किऩ्ऱऩ, इऱक्किऩ्ऱऩ? अदिऩाल् अवैगळै विषयमायुळ्ळ पिऱप्पु, इऱप्पु ऎऩ्ऱ सप्तङ्गळ् मुक्कियमाय् इरुप्पवैगळ् अवैगळिल् इरुक्किऱ जीवात्माविडम् उबसारमाग सॊल्लप्पडुगिऩ्ऱऩ। अवैयिरुक्कुम्बोदु इरुप्पदिऩाल् सरीरत्तिऱ्कु तोऱ्ऱमुम् मऱैवुम् इरुक्कुम् पे लवा पिऱप्पु, इऱप्पु ऎऩ्ऱ सप्तङ्गळ् एऱ्पडु किऩ्ऱऩ। इल्लाद पोदु इल्लै सरीर सम्बन्दत्तै विट्टु वेऱु वगैयिल् जीवऩ् पिऱन्दाऩ् ऎऩ्ऱो इऱन्दाऩ् ऎऩ्ऱो यारालुम् काणप्पडुवदिल्लैये? अन्द इन्द पुरुषऩ् सरीरत्तै अडैगिऱवऩ् पिऱप्पवऩागिऱाऩ्; वॆळिक्किळम्बुम् अवऩ् इऱप्पवऩ् आगिऱाऩ्" (पिरुहत्। IV। ३-८) ऎऩ्बदुम् सरीरत्तिऩ् सेर्क्कैयैयुम्, पिरिवैयुम् निमित्तमायुळ्ळदागवे पिऱप्पु, इऱप्पु ऎऩ्ऱ सप्तङ्गळै काट्टुगिऩ्ऱऩ।
 </details>
 </details>
 
@@ -411,18 +389,6 @@ Whether the individual soul is produced from the highest Self like ether, &c. or
 जातकर्मादिविधानमपि देहप्रादुर्भावापेक्षमेव द्रष्टव्यम् , अभावाज्जीवप्रादुर्भावस्य। जीवस्य परस्मादात्मन उत्पत्तिर्वियदादीनामिवास्ति नास्ति वेत्येतदुत्तरेण सूत्रेण वक्ष्यति। देहाश्रयौ तावज्जीवस्य स्थूलावुत्पत्तिप्रलयौ न स्तः इत्येतदनेन सूत्रेणावोचत् ॥ १६ ॥
 </details>
 
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**जातेति ।**  
-यत् तु जात-कर्मादि-विधानाज्जीवस्यान् औपाधिकौ जन्मनाशाविति तत्राह -  
-जातेति ।
-
-**जीवस्येति ।**  
-पूर्वोत्तराधिकरणयोर् एकार्थतया पौनरुक्त्यमाशङ्क्यार्थ-भेदम् आह -  
-जीवस्येति ।  
-तद् एवम् आत्मनो देहोत्पत्त्य्-आदाव् अनौपाधिकोत्पत्त्याद्य्-अभावाज् जातेष्ट्यादि-शास्त्राणाम् औपाधिक तद् विषयत्वाद् आत्म-नित्यत्व-शास्त्राणां मुख्यार्थत्वाद् अनाद्यनन्त-प्रत्यग्-ब्रह्म-समन्वय-सिद्धिर् इति भावः ॥ १६ ॥
-</details>
-
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 जादगर्मा मुदलाऩदै विदिप्पदुम् उण्डावदै अबेक्षित्तुत्ताऩ् ऎऩ्ऱु अऱियवेण्डुम्, जीवऩुक्कु उण्डावदु किडैयाददिऩाल्,
@@ -431,5 +397,15 @@ Whether the individual soul is produced from the highest Self like ether, &c. or
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 आगासम् मुदलियवैगळैप् पोल जीवऩुक्कु परमात्माविऩिडमिरुन्दु उत्पत्ति उण्डा, इल्लैया ऎऩ्बदै इदु मेल् सूत्तिरत्तिऩाल् सॊल्लप् पोगिऱार्। तेहत्तै आसिरयित्तुळ्ळ स्तूलमाऩ उत्पत्तियुम्, पिरळयमुम् जीवऩुक्कु किडैयादु ऎऩ्बदै इन्द सूत्रत्तिऩाल् सॊऩ्ऩार्।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+यत्तु जातकर्मादिविधानाज्जीवस्यानौपाधिकौ जन्मनाशाविति तत्राह -  
+**जातेति ।**
+
+पूर्वोत्तराधिकरणयोरेकार्थतया पौनरुक्त्यमाशङ्क्यार्थभेदमाह -  
+**जीवस्येति ।**  
+तदेवमात्मनो देहोत्पत्त्यादावनौपाधिकोत्पत्त्याद्यभावाज्जातेष्ट्यादिशास्त्राणामौपाधिकतद्विषयत्वादात्मनित्यत्वशास्त्राणां मुख्यार्थत्वादनाद्यनन्तप्रत्यग्ब्रह्मसमन्वयसिद्धिरिति भावः ॥ १६ ॥
 </details>
 </details>

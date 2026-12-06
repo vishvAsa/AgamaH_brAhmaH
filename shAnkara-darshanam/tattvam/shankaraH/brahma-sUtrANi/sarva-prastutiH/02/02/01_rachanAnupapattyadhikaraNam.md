@@ -17,23 +17,6 @@ REVERENCE TO THE HIGHEST SELF!
 1. That which is inferred (by the Sānkhyas, viz. the pradhāna) cannot be the cause (of the world), on account of the orderly arrangement (of the world) being impossible (on that hypothesis).
 </details>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-Although this scripture is begun with the purpose of establishing the fact that the texts of the Upaniṣads have such a thing (viz Brahman) alone in view, but it is not begun for proving or disproving any conclusion with the help of mere reasoning, as is done in the books of logic, still for anyone explaining the texts of the Upaniṣads, it becomes incumbent to repudiate the philosophies of the Sāṁkhyas and others which run counter to the right knowledge. This is why the succeeding (i.e. the present) section begins. And because the determination of the correct meaning of the Upaniṣads is meant for right knowledge, his own point of view has been first established (by Vyāsa) in the course of determining that meaning; for that is preferable to the rejection of opposite views.
-
-Opponent: It is proper to establish one's own point of view for the sake of determining what the right knowledge is, it being a means for the attainment of liberation by people aspiring for release; what need is there of demolishing others' points of view, which amounts to being inimical to others?
-
-Vedāntin: Well, it is just as you say. But there are some people of dull intellect who on noticing that the great scriptures of the Sāṁkhyas and others are accepted by the honoured ones and that they proceed under the plea of bestowing the right knowledge, may conclude that these too are to be accepted as a means to right knowledge. Besides, they may have faith in these, since there is a possibility of weight of reasoning and since they are spoken by omniscient people. Hence this effort is being made to expose their hollowness.
-
-Opponent: Have not the views of the Sāṁkhyas and others been thrown overboard even earlier with the help of the aphorisms: "Because of the attribution of seeing, the one not taught in the Upaniṣads is not the cause" (I. i. 5), "There can be no reliance on inference owing to the mention of desire" (I. i. 18), "Hereby are explained all other theories" (I. iv. 28)? What need is there of doing it all over again?
-
-That is being answered (by the Vedāntin). Even the Sāṁkhyas and others cite the Upaniṣadic texts for reinforcing their own points of view, and they explain these in conformity with their own theories. What was done before was just to prove that their interpretations are mere fallacies and not the correct explanations. But here follows a refutation of their reasonings independently of the texts. This is the difference.
-
-With regard to this the Sāṁkhyas argue thus: As it is seen in this world that the modifications like pots, plates, etc. which remain transfused with earth as their common substance, originate from the material cause earth, so all the different products, external or corporeal, which remain transfused with happiness, misery, and delusion, must spring from a material cause constituted by happiness, misery, and delusion. Now the material cause constituted by happiness, sorrow, and delusion is the same as Pradhāna, which is constituted by the three guṇas (sattva, rajas, and tamas—intelligence, activity, and inertia), which is insentient like earth, and which engages in activity by undergoing diverse transformation under a natural impulsion for serving a sentient soul (by providing experience or liberation). So also they arrive at that very Pradhāna on such grounds of inference as limitation, (origination from the potency of the cause, evolution from cause, merger into cause, unity as source of diversity).footnote{The inferences take such forms: "Diverse things like earth has an unmanifested cause, they being limited like a pot." "Mahat and others}
-
-Vedāntin: With regard to this we say that if this has to be decided on the strength of analogy alone, then it is not seen in this world that any independent insentient thing that is not guided by some sentient being can produce modifications to serve some special purpose of a man; for what is noticed in the world is that houses, palaces, beds, seats, recreation grounds, etc., are made by the intelligent engineers and others at the proper time and in a way suitable for ensuring or avoiding comfort or discomfort. So how can the insentient Pradhāna create this universe, which cannot even be mentally conceived of by the intelligent (i.e. skilful) and most far-famed architects, which is seen in the external context to consist of the earth etc. that are fit places for experiencing the results of various works, and in the context of the individual person, of the body and other things having different castes etc., in which the limbs are arranged according to a regular design, and which are seen as the seats for experiencing various fruits of actions? For this is not noticed in the case of a lump of earth or stone. Even in the cases of earth etc. it is noticed that special creations take place under the control of potters and others. On that analogy, the possibility arises of Pradhāna also being under the control of some conscious entity. There can be no hard and fast rule that the primal cause is to be traced through the attribute (of insentiency) that inheres in the very nature of the material causes like earth, but that it is not to be traced through the qualities inherent in the external factors like the potter. And from this latter point of view nothing is contradicted, rather the Vedas stand vindicated, since the Vedas present a conscious entity as the cause. Accordingly, by reason of the impossibility of design as well, the insentient Pradhāna should not be inferred to be the cause of the universe. By the word "and" (in the aphorism) is adduced the additional argument that the ground of inference (i.e. the middle term) is absent from the major term (universe) on account of the hollowness of the argument about the inherence of the qualities of happiness etc. in the universe (that was advanced by the Sāṁkhyas). For the external and corporeal modifications cannot logically remain transfused with happiness, misery, and delusion as their very substance, for happiness etc. are perceived to be internal (i.e. mental), whereas sound etc. are not perceived to be of that kind (they being external), and the latter are perceived as the cause of the former. Moreover, even when the sound etc. continue to be the same, happiness etc. (connected with them) are felt to be different in accordance with the mental attitudes towards them. Similarly if somebody infers that "since limited products like roots, sprouts, etc. are born out of a combination of many materials, therefore all external and corporeal modifications too must have been similarly formed out of the combination of many materials; for they too are limited", then one will be faced with the predicament of sattva, rajas, and tamas also springing out of a combination of many materials, they too being equally limited. On the contrary, as a causal relation is in evidence even in the case of beds, seats, etc., that are (seen to be) manufactured (by sentient beings) after deliberation, therefore after noticing a causal relationship in the cases of external things and personal modifications one cannot jump to the conclusion that these must also have been created by some insentient entity.footnote{The Sāṁkhya's argument was that Pradhāna is that principle where the series of division between the cause and effect terminates. But the Vedāntin holds that the series can as well end in either Brahman or Māyā. The series does not end in an insentient principle that has no}
-</details>
-
 <details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
 
 And that which is inferred (viz. the Pradhâna of the Sânkhyas can) not (be the First Cause) because (in that case it is) not possible (to account for the) design (found in the creation).
@@ -83,9 +66,9 @@ The inert Pradhâna does not possess the intelligence that is required for creat
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-ब्रह्मणि कारणत्वानुगुणेषु सर्व-ज्ञत्वादिषूक्तेषु प्रधाने ऽपि तद् उपपत्तिमाशङ्क्योक्तम् -  
-रचनानुपपत्तेश् चेति ।  
-पूर्व-पादेन समन्वये वादिभिर् उत्प्रेक्षिता विलक्षणत्वादयो दोषा निरस्ताः । सम्प्रति पर-पक्षाणां भ्रान्ति-मूलत्वं वक्तुं पादान्तरमारभ्यते ।
+ब्रह्मणि कारणत्वानुगुणेषु सर्वज्ञत्वादिषूक्तेषु प्रधानेऽपि तदुपपत्तिमाशङ्क्योक्तम् -  
+**रचनानुपपत्तेश्चेति ।**  
+पूर्वपादेन समन्वये वादिभिरुत्प्रेक्षिता विलक्षणत्वादयो दोषा निरस्ताः । सम्प्रति परपक्षाणां भ्रान्तिमूलत्वं वक्तुं पादान्तरमारभ्यते ।
 </details>
 </details>
 
@@ -99,35 +82,12 @@ The inert Pradhâna does not possess the intelligence that is required for creat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
-
-And on account of (the impossibility of such) a tendency (to create).
-
-प्रवृत्तेः Of a tendency च and.
-
-Even granting that such a creation is possible for the Pradhâna, still there are other objections.
-
-Inert Pradhâna cannot again be credited with the desire or tendency to create. Clay by itself is never seen to create a pot without the agency of an intelligent being. So the inert Pradhâna cannot be the cause, for in that case the activity necessary for the production of the world would be impossible. There must be some ruling intelligence for that purpose.
-</details>
-
 <details><summary>मूलम्</summary>
 
 प्रधानं जगतो हेतुर्न वा सर्वे घटादयः ॥  
 अन्विताः सुखदुःखाद्यैर्यतो हेतुरतो भवेत् ॥ १ ॥  
 न हेतुर्योग्यरचनाप्रवृत्त्यादेरसम्भवात् ॥  
 सुखाद्या आन्तरा बाह्मा घटाद्यास्तु कुतोऽन्वयः ॥ २ ॥
-</details>
-
-<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
-
-अत्र पूर्वपक्षे सांख्ययुक्तिविरोधात् समन्वयासिद्धिः सिद्धान्ते तद्विरोधात् तत्सिद्धिरिति फलभेदः । प्रधानमचेतनं जगदुपादानमिति साङ्ख्यसिद्धान्तोऽत्र विषयः । स किं प्रमाणमूलो भ्रान्तिमूलो वेति सन्देहे जगत् सुखदुःखमोहात्मकवस्तूपादानकं तदन्वितत्वान्मृदन्वितघटवदित्यनुमानेन यत्सुखाद्यात्मकं सिद्धं तदेव त्रिगुणात्मकं प्रधानम् । अतः प्रामाणिकः सांख्यसिद्धान्त इति पूर्वः पक्षः । नोक्तानुमानसिद्धं प्रधानं जगदुपादानं, कुतः, रचनानुपपत्तेः अचेतनात् स्रष्टृज्ञानशून्यात् प्रधानादनेकविधविचित्रजगद्रचनानुपपत्तेरित्यर्थः । लोके विचित्रप्रासादादिरचनाया बुद्धिकुशलशिल्प्यादिकार्यत्वदर्शनादिति भावः । सूत्रे चशब्देन हेतोः स्वरूपासिद्धिं समुच्चिनोति । सुखादीनामान्तरत्वप्रतिपत्तेस्तदन्वितत्वं जगतोऽसिद्धम् । तस्मान्न प्रामाणिकः सांख्यसिद्धान्त इति ।
-</details>
-
-<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
-
-प्रवृत्तिर्गुणानां साम्यावस्थातः प्रच्युतिस्तस्या अनुपपत्तेरिति चकारादनुषज्यते । चेतनाधिष्ठानमन्तरेणाचेतनस्य व्यापारादर्शनादिति भावः ।
-१५ ] इत्यादिसूत्रस्य च नासंगतिर्न चोक्तदोष इति दिक् । यदि तु पञ्चीकरणादिकं यथाश्रुत्यर्थरूपं गृह्यते तदा ऽस एतमेव सीमानं विदार्यऽ [ ऐ० ३।१२ ] इत्यादेः श्रुतेरपि यथाश्रुतार्थग्रहणापत्तिः ।
-१४ ] इत्यादिदूषणमुक्तमस्तु परमाणुभिः क्षणिकैः संघातवादो वैनाशिकानाम् । न च चेतनाधिष्ठानानुपपत्त्या संघातो᳙ऽपि कथमिति वाच्यम् । क्षणिकानां मध्ये येभ्यः कार्योपधानं तेषामनतिप्रसक्तत्वेन चेतनाधिष्ठानानुपयोगाद्विरिदर्यामकङ्कुराद्युत्पत्त्या व्यभिचाराच्च । सन्मात्रं च क्षणिकमर्थक्रियाकारित्वाद्यन्नैवं तन्नैवं यथा खपुष्पम् । तथा च परमाणूनां चतुर्विधानां खरस्नेहोष्णत्वेरणस्वभावानां पृथिव्यादिबाह्यरूपेण पञ्चस्कन्धानां चाध्यात्मरूपेण संघातो᳙ जायते । सविषयाणीन्द्रियाणि रूपस्कन्धः । अहमितीदमिति च निर्विकल्पकं विज्ञा-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -162,6 +122,11 @@ Inert Pradhâna cannot again be credited with the desire or tendency to create. 
 Although it is the object of this system to define the true meaning of the Vedānta-texts and not, like the science of Logic, to establish or refute some tenet by mere ratiocination, still it is incumbent on thorough students of the Vedānta to refute the Sānkhya and other systems which are obstacles in the way of perfect knowledge. For this purpose a new chapter is begun. (Nor must it be said that the refutation of the other systems ought to have preceded the establishment of the Vedānta position; for) as the determination of the sense of the Vedānta-passages directly subserves perfect knowledge, we have at first, by means of such a determination, established our own position, since this is a task more important than the refutation of the views entertained by others.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Although this scripture is begun with the purpose of establishing the fact that the texts of the Upaniṣads have such a thing (viz Brahman) alone in view, but it is not begun for proving or disproving any conclusion with the help of mere reasoning, as is done in the books of logic, still for anyone explaining the texts of the Upaniṣads, it becomes incumbent to repudiate the philosophies of the Sāṁkhyas and others which run counter to the right knowledge. This is why the succeeding (i.e. the present) section begins. And because the determination of the correct meaning of the Upaniṣads is meant for right knowledge, his own point of view has been first established (by Vyāsa) in the course of determining that meaning; for that is preferable to the rejection of opposite views.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यद्यपीदं वेदान्तवाक्यानामैदंपर्यं निरूपयितुं शास्त्रं प्रवृत्तम् , न तर्कशास्त्रवत्केवलाभिर्युक्तिभिः कञ्चित्सिद्धान्तं साधयितुं दूषयितुं वा प्रवृत्तम् , तथापि वेदान्तवाक्यानि व्याचक्षाणैः सम्यग्दर्शनप्रतिपक्षभूतानि साङ्ख्यादिदर्शनानि निराकरणीयानीति तदर्थः परः पादः प्रवर्तते। वेदान्तार्थनिर्णयस्य च सम्यग्दर्शनार्थत्वात्तन्निर्णयेन स्वपक्षस्थापनं प्रथमं कृतम् — तद्ध्यभ्यर्हितं परपक्षप्रत्याख्यानादिति ।
@@ -186,6 +151,18 @@ Although it is the object of this system to define the true meaning of the Vedā
 
 इन्द सास्तिरम् उबनिषत् वाक्कियङ्गळुक्कु इदुदाऩ् तात्पर्यमॆऩ्ऱु निरूबणम् सॆय्वदऱ्कागवे एऱ्पट्टिरुन्द पोदिलुम्, तर्क्क सास्तिरत्तैप्पोल वॆऱुम् युक्तिगळैक् कॊण्डु एदेऩुमॊरु सित्तान्दत्तै सादिक्कवो, तूषिक्कवो एऱ्पडाद पोदिलुम्, अप्पडियुम् उबनिषत् वाक्कियङ्गळुक्कु वियाक्याऩम् सॆय्गिऱवर्गळाल् सम्यक् तर्सऩत्तिऱ्कु (उण्मैयाऩ ञाऩत्तिऱ्कु) ऎदिरिडैयायिरुक्कुम् साङ्गियम् मुदलाऩ तर्सऩङ्गळै निरागरिक्क वेण्डियदुण्डु ऎऩ्बदिऩाल् अदऱ्काग अडुत्त पादम् पिरविरुत्तिक्किऱदु। उबनिषत्तुक्कळिऩ् तात्पर्यत्तै निर्णयम् सॆय्वदु सम्यक्तर्सऩत्तिऱ्कागवे- याऩदिऩाल्, अदै निर्णयम् सॆय्वदिऩ् मूलमाय् तऩ् पक्षत्तै स्ताबित्तुक् कॊळ्वदु मुदलिल् सॆय्यप्पट्टदु, मऱ्ऱवर् पक्षङ्गळै मऱुप्पदैविड इदु मुक्कियमल्लवा!
 </details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+ननु तर्कशास्त्रवदस्य शास्त्रस्य तर्कप्रधानत्वाभावाद्वेदान्तवाक्यप्रधानत्वात्तेषां ब्रह्मणि तात्पर्यमेवात्र निरूपणीयम् , तदपेक्षितन्यायजातस्य समन्वयाध्याये सिद्धत्वात् , परपक्षबाधकतर्कोक्तिस्तु नेहोपयुज्यते, तत्किमनेन पादेन, तत्राह -  
+**यद्यपीति ।**
+
+परपक्षप्रतिक्षेपमन्तरेण स्वपक्षावधारणायोगात्तन्निराकरणमपि प्रकृतोपयोगीति पादारम्भं समर्थयते -  
+**तथापीति ।**
+
+स्वपक्षं निर्धारयितुं परपक्षो निराचिकीर्षितश्चेत्तदेव तर्हि प्रथमं किमिति न कृतमित्याशङ्क्याह -  
+**वेदान्तेति ।**
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -202,9 +179,24 @@ Although it is the object of this system to define the true meaning of the Vedā
 Here an opponent might come forward and say that we are indeed entitled to establish our own position, so as to define perfect knowledge which is the means of release to those desirous of it, but that no use is apparent of a refutation of other opinions, a proceeding productive of nothing but hate and anger.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: It is proper to establish one's own point of view for the sake of determining what the right knowledge is, it being a means for the attainment of liberation by people aspiring for release; what need is there of demolishing others' points of view, which amounts to being inimical to others?
+</details>
+
 <details><summary>मूलम्</summary>
 
 > ननु मुमुक्षूणां मोक्षसाधनत्वेन सम्यग्दर्शननिरूपणाय स्वपक्षस्थापनमेव केवलं कर्तुं युक्तम्। किं परपक्षनिराकरणेन परविद्वेषकरेण ?
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+परपक्षप्रतिषेधस्यापि तदर्थत्वमवशिष्टमित्याशङ्क्य करणस्येतिकर्तव्यतारूपादन्तरङ्गत्वाद्वाक्यनिरूपणस्यैव प्राथम्यमित्याह -  
+**तद्धीति ।**  
+सम्यग्धीदार्ढ्याय स्वपक्षस्थापनानन्तरं परपक्षनिरसनमुचितमिति निगमयितुमितिशब्दः ।
+
+वीतरागाणां मोक्षमाणानामपेक्षितमोक्षहेतुतया तत्त्वज्ञानमात्रमुपयुक्तं, परपक्षाधिक्षेपस्तु वीतरागताविरोधित्वादयुक्त इति शङ्कते -  
+**नन्विति ।**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -231,6 +223,11 @@ Here an opponent might come forward and say that we are indeed entitled to estab
 There is a use, we reply. For there is some danger of men of inferior intelligence looking upon the Sānkhya and similar systems as requisite for perfect knowledge, because those systems have a weighty appearance, have been adopted by authoritative persons, and profess to lead to perfect knowledge. Such people might therefore think that those systems with their abstruse arguments were propounded by omniscient sages, and might on that account have faith in them. For this reason we must endeavour to demonstrate their intrinsic worthlessness.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: Well, it is just as you say. But there are some people of dull intellect who on noticing that the great scriptures of the Sāṁkhyas and others are accepted by the honoured ones and that they proceed under the plea of bestowing the right knowledge, may conclude that these too are to be accepted as a means to right knowledge. Besides, they may have faith in these, since there is a possibility of weight of reasoning and since they are spoken by omniscient people. Hence this effort is being made to expose their hollowness.
+</details>
+
 <details><summary>मूलम्</summary>
 
 बाढमेवम्। तथापि महाजनपरिगृहीतानि महान्ति साङ्ख्यादितन्त्राणि सम्यग्दर्शनापदेशेन प्रवृत्तान्युपलभ्य भवेत्केषाञ्चिन्मन्दमतीनाम् — एतान्यपि सम्यग्दर्शनायोपादेयानि — इत्यपेक्षा, तथा युक्तिगाढत्वसम्भवेन सर्वज्ञभाषितत्वाच्च श्रद्धा च तेषु — इत्यतस्तदसारतोपपादनाय प्रयत्यते ।
@@ -239,6 +236,16 @@ There is a use, we reply. For there is some danger of men of inferior intelligen
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 मोक्षत्तैयडैय विरुम्बुगिऱवर्गळुक्कु मोक्षत्तिऱ्कु सादऩम् ऎऩ्ऱ मुऱैयिल् सम्यक् तर्सऩत्तै निरूबणम् सॆय्वदऱ्काग तऩ् पक्षत्तै स्ताबिप्पदु ऎऩ्बदै मात्तिरम् सॆय्वदु ताऩे न्यायम्? मऱ्ऱवर्गळुक्कु तुवेषत्तै उण्डु पण्णक्कूडिय मऱ्ऱवर्गळिऩ् पक्षङ्गळै निरागरणम् सॆय्वदु ऎदऱ्काग? इदु वास्तवम्, अप्पडियिरुन्द पोदिलुम्, पॆरियोर्गळाल् अङ्गीगरिक्कप्पट्टुळ्ळ पॆरिदायुळ्ळ साङ्गियम् मुदलाऩ तन्दिरङ्गळुम् सम्यक् तर्सऩम् ऎऩ्ऱ पॆयरुडऩ् पिरविरुत्तित्तिरुप्पदैप् पार्त्तु मन्दबुत्तियुळ्ळ सिलरुक्कु इवैगळुम् कूड सम्यक् तर्समऩडैवदऱ्काग ऎडुत्तुक्कॊळ्ळ वेण्डियदु ताऩ् ऎऩ्ऱु अबेक्षै एऱ्पडक्कूडुम्। अप्पडिये आऴ्न्द युक्तिगळुडऩ् कूडियदाय् इरुक्कुमाऩ तिऩालुम् सर्वक्ञर्गळाल् सॊल्लप्पट्टिरुप्पदिऩालुम् अवैगळिल् सिरत्तैयुम् एऱ्पडक्कूडुम् ऎऩ्ऱ इन्दक् कारणत्तिऩाल् अवै सारमऱ्ऱदॆऩ्ऱु ऎडुत्तुक् काट्टुवदऱ्काग पिरयत्तिऩम् सॆय्यप्पडुगिऱदु।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+मुमुक्षूणां मोक्षौपयिकत्वेन सम्यग्धीरेवोपयुक्तेत्युक्तमङ्गीकरोति -  
+**बाढमिति ।**
+
+किमिति तर्हि परपक्षनिराकरणं परविद्वेषकरणमभ्युपगतम् , तत्राह -  
+**तथापीति ।**  
+साङ्ख्यादिदर्शनानां महाजनपरिगृहीतत्वात्प्रधानादिकारणपरतया महत्त्वात्तत्त्वज्ञानापदेशेन प्रवृत्तत्वात्तदीयानुमानानां सर्वज्ञप्रणीततया तुल्यबलत्वेन वेदान्तैरबाधाद्वस्तुनि विकल्पानुपपत्तेस्तदनिरासे तेष्वपि सम्यग्धीहेतुत्वभ्रमः स्यात् । अतः सम्यग्धीदार्ढ्याय तन्निराकरणं कर्तव्यमिति तर्कपादारम्भः सम्भवतीत्यर्थः ।
 </details>
 </details>
 
@@ -261,6 +268,13 @@ But, it might be said, the Sānkhya and similar systems have already been impugn
 The task--we reply--which we are now about to undertake differs from what we have already accomplished. As the Sānkhyas and other philosophers also quote, in order to establish their own positions, the Vedānta-passages and interpret them in such a manner as to make them agree with their own systems, we have hitherto endeavoured to show that their interpretations are altogether fallacious. Now, however, we are going to refute their arguments in an independent manner, without any reference to the Vedānta-texts.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Have not the views of the Sāṁkhyas and others been thrown overboard even earlier with the help of the aphorisms: "Because of the attribution of seeing, the one not taught in the Upaniṣads is not the cause" (I. i. 5), "There can be no reliance on inference owing to the mention of desire" (I. i. 18), "Hereby are explained all other theories" (I. iv. 28)? What need is there of doing it all over again?
+
+That is being answered (by the Vedāntin). Even the Sāṁkhyas and others cite the Upaniṣadic texts for reinforcing their own points of view, and they explain these in conformity with their own theories. What was done before was just to prove that their interpretations are mere fallacies and not the correct explanations. But here follows a refutation of their reasonings independently of the texts. This is the difference.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु ‘ईक्षतेर्नाशब्दम्’ (ब्र. सू. १। १। ५) ‘कामाच्च नानुमानापेक्षा’ (ब्र. सू. १। १। १८) ‘एतेन सर्वे व्याख्याता व्याख्याताः’ (ब्र. सू. १। ४। २८) इति च पूर्वत्रापि साङ्ख्यादिपक्षप्रतिक्षेपः कृतः; किं पुनः कृतकरणेनेति। तदुच्यते — साङ्ख्यादयः स्वपक्षस्थापनाय वेदान्तवाक्यान्यप्युदाहृत्य स्वपक्षानुगुण्येनैव योजयन्तो व्याचक्षते, तेषां यद्व्याख्यानं तद्व्याख्यानाभासम् , न सम्यग्व्याख्यानम् — इत्येतावत्पूर्वं कृतम्; इह तु वाक्यनिरपेक्षः स्वतन्त्रस्तद्युक्तिप्रतिषेधः क्रियत इत्येष विशेषः ॥
@@ -269,6 +283,25 @@ The task--we reply--which we are now about to undertake differs from what we hav
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 "पार्प्पदिऩाल् सप्तमऱ्ऱदु इल्लै” (सूत्रम् १-१-५), “आसैप्पडुवदिऩालुम् अऩुमाऩत्तिऱ्कु अबेक्षैयिल्लै” (सूत्रम् १-१-१८), “इदऩाल् ऎल्लाम् विळक्कप्पट्टुविट्टऩ विळक्कप्पट्टुविट्टऩ” (सूत्रम् १-४-२८) ऎऩ्ऱु मुऩ्ऩालेये साङ्गियम् मुदलाऩ पक्षङ्गळिऩ् मऱुप्पु सॆय्यप्पट्टुविट्टदे, मऱुबडियुम् सॆय्ददैये सॆय्वदिल् ऎऩ्ऩ पिरयोजऩम्? ऎऩ्ऱु। अदु सॊल्लप्पडुगिऱदु; साङ्गियर् मुदलाऩवर्गळ् तङ्गळ् पक्षङ्गळै स्ताबित्तुक् कॊळ्वदऱ्काग उबनिषत् वाक्कियङ्गळैयुम् ऎडुत्तुच् चॊल्लि तङ्गळ् पक्षङ्गळुक्कु ऒत्तुवरुम्बडियागवे सेर्त्तु वियाक्याऩम् सॆय्गिऱार्गळ्। अवर्गळुडैय वियाक्याऩम् ऎदुवो अदु वियाक्याऩम् मादिरि तोऱ्ऱमे तविर, सरियाऩ वियाक्याऩम् अल्ल ऎऩ्बदु मात्तिरम् मुऩ्ऩाल् सॆय्यप्पट्टदु। इङ्गेयो, वाक्कियत्तै अबेक्षिक्कामल् स्वदन्दिरमागवे अवर्गळुडैय युक्तिगळुक्कु मऱुप्पु सॆय्यप्पडुगिऱदु ऎऩ्ऱ इदु विसे षम्।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+पुनरुक्तिं शङ्कते -  
+**नन्विति ।**
+
+प्रधानपक्षनिराकरणं सूत्रकारस्य विवक्षितमित्यत्राभ्यासलिङ्गमाह -  
+**कामाच्चेति ।**
+
+तथापि परमाण्वादिवादव्युदासार्थं पादारम्भो भविष्यतीत्याशङ्क्याह -  
+**एतेनेति ।**
+
+पूर्वं प्रधानादीनां श्रुतिमत्त्वं निरस्तमिदानीं युक्तिमत्त्वं निरस्यते तेषामिति विशेषं वदन्नुत्तरमाह -  
+**तदुच्यत इति ।**  
+स्वपक्षे परैरुद्भावितदोषनिरासानन्तरं स्वतन्त्राणां परकीययुक्तीनां स्वतन्त्राभिरेव युक्तिभिः स्वपक्षं स्थापयितुं निरसनं कार्यमिति पादान्तरमर्थवदिति पादसङ्गतिरुक्ता । साङ्ख्ययुक्तिनिरासस्य समन्वये तद्विरोधनिरसनद्वारा तद्दार्ढ्यार्थत्वादस्याधिकरणस्य पादादिसङ्गतयः ।
+
+अत्र पूर्वपक्षे साङ्ख्ययुक्तिविरोधादसिद्धिः समन्वयस्य फलति, सिद्धान्ते तु तदविरोधात्तत्सिद्धिः । तत्र प्रधानमचेतनं जगदुपादानमिति साङ्ख्यराद्धान्तो विषयः । स किं प्रमाणमूलो भ्रान्तिमूलो वेति विप्रतिपत्तेः सन्देहे पूर्वपक्षमाह -  
+**तत्रेति ।**
 </details>
 </details>
 
@@ -298,9 +331,19 @@ The existence of the pradhāna is to be inferred from other circumstances also, 
 [^fn_320]: 364:3 The arguments here referred to are enumerated in the Sā. Kā. 15; Sā. Sūtras I, 129 ff.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+With regard to this the Sāṁkhyas argue thus: As it is seen in this world that the modifications like pots, plates, etc. which remain transfused with earth as their common substance, originate from the material cause earth, so all the different products, external or corporeal, which remain transfused with happiness, misery, and delusion, must spring from a material cause constituted by happiness, misery, and delusion. Now the material cause constituted by happiness, sorrow, and delusion is the same as Pradhāna, which is constituted by the three guṇas (sattva, rajas, and tamas—intelligence, activity, and inertia), which is insentient like earth, and which engages in activity by undergoing diverse transformation under a natural impulsion for serving a sentient soul (by providing experience or liberation). So also they arrive at that very Pradhāna on such grounds of inference as limitation, (origination from the potency of the cause, evolution from cause, merger into cause, unity as source of diversity).footnote{The inferences take such forms: "Diverse things like earth has an unmanifested cause, they being limited like a pot." "Mahat and others}
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्र साङ्ख्या मन्यन्ते — यथा घटशरावादयो भेदा मृदात्मकतयान्वीयमाना मृदात्मकसामान्यपूर्वका लोके दृष्टाः, तथा सर्व एव बाह्याध्यात्मिका भेदाः सुखदुःखमोहात्मकतयान्वीयमानाः सुखदुःखमोहात्मकसामान्यपूर्वका भवितुमर्हन्ति। यत्तत्सुखदुःखमोहात्मकं सामान्यं तत्त्रिगुणं प्रधानं मृद्वदचेतनं चेतनस्य पुरुषस्यार्थं साधयितुं स्वभावेनैव विचित्रेण विकारात्मना प्रवर्तत इति। तथा परिमाणादिभिरपि लिङ्गैस्तदेव प्रधानमनुमिमते ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अवर्गळिल् साङ्गियर् ऎण्णुगिऱार्गळ्। कुडम् सरावम् मुदलिय वॆव्वेऱाऩ कारियङ्गळ् मण् स्वरूबत्तुडऩे सेर्न्दिरुप्पवैगळ् मण् स्वरूबमा युळ्ळ सामाऩ्यत्तै (पॊदुवायुळ्ळदै) मुऩ्ऩिट्टे ऎप्पडि उलगत्तिल् काणप्पडुगिऩ्ऱऩवो, अप्पडिये वॆळियिलुळ्ळदु आत्यात्मिगमायुळ्ळदु ऎऩ्ऱ ऎल्ला वॆव्वेऱाऩ कारियङ्गळुम् सुगम्, तुक्कम्, मोहम् ऎऩ्ऱ स्वरूबत्तुडऩेये सेर्न्दिरुप्पवैगळ् सुगम्, तुक्कम्, मोहम् ऎऩ्ऱदै स्वरूबमायुळ्ळ सामाऩ्यत्तै मुऩ्ऩिट्टे इरुप्पदुदाऩ् न्यायम्। अन्द सुग, तुक्कमोह स्वरूबमायुळ्ळ सामाऩ्यम् ऎदुवो, अदु मूऩ्ऱु कुणङ्गळैयुडैय पिरदाऩम्, मण् पोल असेदऩ मायिरुप्पदु, सेदऩऩाऩ पुरुषऩुक्कु पिरयोजऩत्तै सादिप्पदऱ्काग स्वबावत् तिऩालेये विगारस्वरूबमाग विसित्तिरमायुळ्ळ माऱुगिऱदु। अप्पडिये माऱुदल् मुदलाऩ लिङ्गङ्गळैक् कॊण्डुम्, अन्द पिरदाऩत्तैये अऩुमाऩिक्किऱार्गळ्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -461,46 +504,34 @@ The existence of the pradhāna is to be inferred from other circumstances also, 
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**तत्रेति ।**  
-अत्र पूर्वपक्षे साङ्ख्य-युक्ति-विरोधाद् असिद्धिः समन्वयस्य फलति, सिद्धान्ते तु तद् अविरोधात् तत्-सिद्धिः । तत्र प्रधानम् अचेतनं जगद्-उपादानम् इति साङ्ख्यराद्धान्तो विषयः । स किं प्रमाण-मूलो भ्रान्ति-मूलो वेति विप्रतिपत्तेः सन्देहे पूर्वपक्षम् आह -  
-तत्रेति ।
-
+साङ्ख्यीयमनुमानं वक्तुं व्याप्तिमाह -  
 **यथेति ।**  
-साङ्ख्यीयम् अनुमानं वक्तुं व्याप्तिम् आह -  
-यथेति ।  
-ये यत् स्वभावान्वितास्ते तत्-स्वभाववस्तु-प्रकृतिकाः, यथा घटादयो मृत्-स्वभावान्वितास् तत्-प्रकृतिका इत्यर्थः ।
+ये यत्स्वभावान्वितास्ते तत्स्वभाववस्तुप्रकृतिकाः, यथा घटादयो मृत्स्वभावान्वितास्तत्प्रकृतिका इत्यर्थः ।
 
+पक्षधर्मतां हेतोर्दर्शयन्ननुमानमाह -  
 **तथेति ।**  
-पक्ष-धर्मतां हेतोर्दर्शयन्ननुमानम् आह -  
-तथेति ।  
-सर्वं कार्यं सुख-दुःख-मोहात्मकवस्तु-प्रकृतिकं, तत्स्वभावान्वितत्वात् , घटादिवदित्यर्थः ।
+सर्वं कार्यं सुखदुःखमोहात्मकवस्तुप्रकृतिकं, तत्स्वभावान्वितत्वात् , घटादिवदित्यर्थः ।
 
-**यत् तद् इति ।**  
-ननु सर्वस्य कार्यस्योपादानं सुख-दुःख-मोहात्मकं किञ्चिद् भविष्यति तथापि कथं प्रधान-सिद्धिः, तत्राह -  
-यत् तद् इति ।
+ननु सर्वस्य कार्यस्योपादानं सुखदुःखमोहात्मकं किञ्चिद्भविष्यति तथापि कथं प्रधानसिद्धिः, तत्राह -  
+**यत्तदिति ।**
 
-**तत्-त्रि-गुणम् इति ।**  
-सुख-दुःख-मोहात्मतैव सत्त्व-रजस्-तमो-रूपतेति मन्वानो विशिनष्टि -  
-तत्-त्रि-गुणम् इति ।
+सुखदुःखमोहात्मतैव सत्त्वरजस्तमोरूपतेति मन्वानो विशिनष्टि -  
+**तत्त्रिगुणमिति ।**
 
-**मृद्वदिति ।**  
-कार्यम् अचेतनं दृष्ट्वा तत्-कारणम् अपि तादृगेवानुमेयमित्याह -  
-मृद्वदिति ।
+कार्यमचेतनं दृष्ट्वा तत्कारणमपि तादृगेवानुमेयमित्याह -  
+**मृद्वदिति ।**
 
-**चेतनस्येति ।**  
 किमर्थं तत्परिणमते, तत्राह -  
-चेतनस्येति ।  
-अर्थ-शब्दो भोगापवर्गार्थः ।
+**चेतनस्येति ।**  
+अर्थशब्दो भोगापवर्गार्थः ।
 
+अचेतनस्य प्रयोजनपरिज्ञानाभावादप्रवृत्तिः ‘प्रयोजनमनुद्दिश्य न मन्दोऽपि प्रवर्तते’ इति न्यायादित्याशङ्क्याह -  
 **स्वभावेनेति ।**  
-अचेतनस्य प्रयोजन-परिज्ञानाभावादप्रवृत्तिः ‘प्रयोजनम् अनुद्दिश्य न मन्दो ऽपि प्रवर्तते’ इति न्यायादित्याशङ्क्याह -  
-स्वभावेनेति ।  
-विचित्रो विविधो महद्-अहङ्कारादि-विकारस् तद् रूपेणेति यावत् ।‘भेदानां परिमाणात् समन्वयाच् छक्तितः प्रवृत्तेश् च । कारण-कार्य-विभागादविभागाद् वैश्वरूप्यस्य’ इत्य् अव्यक्त-सिद्धिहेतुषु परोक्तेषु समन्वयाख्यं हेतुमुपसंहर्तुम् इति-शब्दः ।
+विचित्रो विविधो महदहङ्कारादिविकारस्तद्रूपेणेति यावत् ।‘भेदानां परिमाणात्समन्वयाच्छक्तितः प्रवृत्तेश्च । कारणकार्यविभागादविभागाद्वैश्वरूप्यस्य’ इत्यव्यक्तसिद्धिहेतुषु परोक्तेषु समन्वयाख्यं हेतुमुपसंहर्तुमितिशब्दः ।
 
+हेत्वन्तराण्यवतारयति -  
 **तथेति ।**  
-हेत्व्-अन्तराण्य्-अवतारयति -  
-तथेति ।  
-भिद्यन्त इति भेदा विकारास् तेषां परिमाणम् इयत्ता, ततो लिङ्गत्तदेव प्रधानम् अनुमिमते । विमतमविभक्तैकवस्तु-प्रकृतिकं, परिमितत्वात् , घटादि-वत् । प्रवृत्ति-शक्तिमत्त्वाद् अपि तद् एव प्रधानमनुमिन्वन्ति । विमतं जड-प्रकृतिकं सादित्वे सति प्रवृत्ति-शक्तिमत्त्वात् , रथादिवत् । सादित्वात् प्रकृति-मात्र-सिद्धौ तद् विशेष-सिद्ध्य्-अर्थं विशेषणम् । कारण-कार्य-विभागाद् अपि लिङ्गात् तद् एव निश्चिन्वन्ति । यत उत्पद्यते तत्-कारणं यच्चोत्पद्यते तत्कार्यमित्य् एतयोर् लोक-प्रसिद्ध्योर् विभागः । स च समयोर् एव दृष्टः । तथाच जगत्प्रकृती तुल्य-स्वभावे, प्रकृति-विकार-सम्बन्ध-सम्बन्धित्वात् , मृद्धटवत् । वैश्वरूप्यं विचित्र-नाना-रूपत्वं तस्याविभागादविभक्त-जडवस्तु-प्रकृति-गमकत्वाद् अपि तदेवाध्यवस्यन्ति । विमतम् एक-जडवस्तु-प्रकृतिकं, विचित्र-रचनात्मकत्वात् , एक-बीज-प्रसूताङ्कुर-पुष्प-फलादिवदित्यर्थः ।
+भिद्यन्त इति भेदा विकारास्तेषां परिमाणमियत्ता, ततो लिङ्गत्तदेव प्रधानमनुमिमते । विमतमविभक्तैकवस्तुप्रकृतिकं, परिमितत्वात् , घटादिवत् । प्रवृत्तिशक्तिमत्त्वादपि तदेव प्रधानमनुमिन्वन्ति । विमतं जडप्रकृतिकं सादित्वे सति प्रवृत्तिशक्तिमत्त्वात् , रथादिवत् । सादित्वात्प्रकृतिमात्रसिद्धौ तद्विशेषसिद्ध्यर्थं विशेषणम् । कारणकार्यविभागादपि लिङ्गात्तदेव निश्चिन्वन्ति । यत उत्पद्यते तत्कारणं यच्चोत्पद्यते तत्कार्यमित्येतयोर्लोकप्रसिद्ध्योर्विभागः । स च समयोरेव दृष्टः । तथाच जगत्प्रकृती तुल्यस्वभावे, प्रकृतिविकारसम्बन्धसम्बन्धित्वात् , मृद्धटवत् । वैश्वरूप्यं विचित्रनानारूपत्वं तस्याविभागादविभक्तजडवस्तुप्रकृतिगमकत्वादपि तदेवाध्यवस्यन्ति । विमतमेकजडवस्तुप्रकृतिकं, विचित्ररचनात्मकत्वात् , एकबीजप्रसूताङ्कुरपुष्पफलादिवदित्यर्थः ।
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -510,11 +541,6 @@ The existence of the pradhāna is to be inferred from other circumstances also, 
 तथा चोत्पत्तेः प्राक् सुखदुःखमोहात्मकस्याव्यक्तस्य घटस्य सत्त्वात् तत्पूर्वकत्वाच्च व्यक्तघटस्य दृष्टान्ते साध्यसाधनयोः प्रसिद्धिः । दृष्टान्ते च तादृश्याव्यक्तावस्था मृदाश्रयैव । अनेन दृष्टान्तेन महत्तत्त्वं पक्षीकृत्य सुखदुःखमोहात्मकाव्यक्तावस्थापूर्वकत्वे साध्यमाने तस्या अवस्थाया य आश्रयः, तत् प्रधानमेव भवति । भाष्ये सामान्यग्रहणं बाह्याध्यात्मिकानां पदार्थानां असाधारणोपादानान्यपि सुखदुःखमोहात्मकान्येव भवन्तीति तैरर्थान्तरता स्यादिति शङ्कानिराकरणार्थम् । तथा च घटशरावादिकार्यानुस्यूतस्वान्वितमृत्पूर्वकत्वं यथा घटस्य, एवं स्वान्वितसर्वकार्यानुस्यूतसुखदुःखमोहात्मकवस्तुपूर्वकत्वं साध्यमानं प्रधानमादायैव पर्यवस्यति । असाधारणकारणानां सर्वकार्यानुस्यूतत्वाभावेन सामान्यरूपत्वाभावात् । न चैवमपि यद्यत् कार्यं येन येन सामान्येनान्वितं, तत् तत्पूर्वकमिति व्याप्तिर्वक्तव्या । सा न सम्भवति । जातिरूपसामान्य।न्वितत्वेऽपि तत्पूर्वकत्वाभावादिति वाच्यम् । द्रव्यरूपसामान्येनान्वितमिति विवक्षितत्वात् । तथा विमतं सोपादानकं, परिमाणादित्यनेन चानुमानेनोपादानं सिध्यत् कार्यसदृशं सुखदुःखमोहात्मकमेव सिध्यतीति न ब्रह्मणा अर्थान्तरता । नापि परमाणुभिः । तथात्वे अनेककारणकल्पना भवेत् । प्रधानपक्षे तु तदेकमिति । परिमाणादित्यनेन परिमितत्वमव्यापकत्वं विवक्षितम् । शक्तितः प्रवृत्तेरित्यनेन विमतं शक्तिरूपसूक्ष्मावस्थापूर्वकं भवति । कार्यत्वात् । घटवदिति महदादेराद्यकार्यस्य शक्तिपूर्वकत्वं सिध्यत्तस्याश्शक्तेराश्रयभूतं प्रधानमादाय पर्यवस्यति ।
 
 निराश्रयशक्त्ययोगात् कारणकार्यविभागादविभागा द्वैश्वरूप्यस्येत्यंशस्यायमर्थः — विश्वरूपमेव वैश्वरूप्यं स्वार्थे ष्यञ् । विश्वरूपस्य कृत्स्नस्य कार्यस्याविभागात् । कारणे तिरोभावात् कार्यकारणविभागात् कार्यस्य कारणादाविर्भावात् यदाविर्भवति तत् सूक्ष्मावस्थापूर्वकं भवति । यत तिरोभवति, तत सूक्ष्मावस्थान्तं भवति यथा कूर्माङ्गानि । तथा चादावन्ते च सूक्ष्मावस्थाश्रयतया यत् सिध्यति, तदेव प्रधानमिति, तदाह—तथा परिमाणादिभिरिति । नन्वेतैस्तर्कैः साङ्ख्येन सत्त्वरजस्तमोगुणात्मकं कार्यसूक्ष्मावस्थाश्रयरूपमुपादानं सर्वस्य प्रधानं साधनीयं, तन् सिद्धान्तेऽपि स्वीक्रियते अविद्यामायादिपदाभिलपनीयम् । तथा च सिद्धसाधनम् । न च चेतनानधिष्ठितमेव प्रधानं उपादानतया साध्यते । तथा च नोक्तदोष इति वाच्यम् । एवंसति विमतं चेतनाधिष्ठिताचेतनपूर्वकम् । कार्यत्वादिति घटादिदृष्टान्तेनैव प्रतिरोधः । उच्यते—चेतनाधिष्ठानानुमानस्य पूर्वेण समबलत्वे हि प्रतिरोधस्स्यात, न तु तदस्ति । चेतनाधिष्ठानानुमानपक्षे हि अधिष्ठातेश्वरोऽतिरिक्तः स्वीकार्तव्य इति गौरवं, न तु चेतनानधिष्ठानानुमान इति । अनुमीयत इत्यनुमानं प्रधानं, तच्चेतनानधिष्ठितमेव कार्योपादानमिति, न । तथासति रचनायाः संस्थानस्य कार्यस्यानुपपत्तेरिति सूत्रं योजयन् चेतनाधिष्ठितमेवाचेतनमुपादानमिति साध्ये व्याप्तिं दर्शयति—यदि दृष्टान्तबलेनैवेत्यादिना । महदादिकार्यं चेतनाधिष्ठिताचेतनोपादानकमिति प्रतिरोधानुमाने पराभिप्रेतं गौरवमाशङ्क्य निराकरोति—न च मृदादीति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अवर्गळिल् साङ्गियर् ऎण्णुगिऱार्गळ्। कुडम् सरावम् मुदलिय वॆव्वेऱाऩ कारियङ्गळ् मण् स्वरूबत्तुडऩे सेर्न्दिरुप्पवैगळ् मण् स्वरूबमा युळ्ळ सामाऩ्यत्तै (पॊदुवायुळ्ळदै) मुऩ्ऩिट्टे ऎप्पडि उलगत्तिल् काणप्पडुगिऩ्ऱऩवो, अप्पडिये वॆळियिलुळ्ळदु आत्यात्मिगमायुळ्ळदु ऎऩ्ऱ ऎल्ला वॆव्वेऱाऩ कारियङ्गळुम् सुगम्, तुक्कम्, मोहम् ऎऩ्ऱ स्वरूबत्तुडऩेये सेर्न्दिरुप्पवैगळ् सुगम्, तुक्कम्, मोहम् ऎऩ्ऱदै स्वरूबमायुळ्ळ सामाऩ्यत्तै मुऩ्ऩिट्टे इरुप्पदुदाऩ् न्यायम्। अन्द सुग, तुक्कमोह स्वरूबमायुळ्ळ सामाऩ्यम् ऎदुवो, अदु मूऩ्ऱु कुणङ्गळैयुडैय पिरदाऩम्, मण् पोल असेदऩ मायिरुप्पदु, सेदऩऩाऩ पुरुषऩुक्कु पिरयोजऩत्तै सादिप्पदऱ्काग स्वबावत् तिऩालेये विगारस्वरूबमाग विसित्तिरमायुळ्ळ माऱुगिऱदु। अप्पडिये माऱुदल् मुदलाऩ लिङ्गङ्गळैक् कॊण्डुम्, अन्द पिरदाऩत्तैये अऩुमाऩिक्किऱार्गळ्।
 </details>
 </details>
 
@@ -542,6 +568,11 @@ If you Sānkhyas base your theory on parallel instances merely, we point out tha
 <details><summary>मूलम्</summary>
 
 तत्र वदामः — यदि दृष्टान्तबलेनैवैतन्निरूप्येत, नाचेतनं लोके चेतनानधिष्ठितं स्वतन्त्रं किञ्चिद्विशिष्टपुरुषार्थनिर्वर्तनसमर्थान्विकारान्विरचयद्दृष्टम्। गेहप्रासादशयनासनविहारभूम्यादयो हि लोके प्रज्ञावद्भिः शिल्पिभिर्यथाकालं सुखदुःखप्राप्तिपरिहारयोग्या रचिता दृश्यन्ते। तथेदं जगदखिलं पृथिव्यादि नानाकर्मफलोपभोगयोग्यं बाह्यमाध्यात्मिकं च शरीरादि नानाजात्यन्वितं प्रतिनियतावयवविन्यासमनेककर्मफलानुभवाधिष्ठानं दृश्यमानं प्रज्ञावद्भिः सम्भाविततमैः शिल्पिभिर्मनसाप्यालोचयितुमशक्यं सत् कथमचेतनं प्रधानं रचयेत् ? लोष्टपाषाणादिष्वदृष्टत्वात्। मृदादिष्वपि कुम्भकाराद्यधिष्ठितेषु विशिष्टाकारा रचना दृश्यते — तद्वत्प्रधानस्यापि चेतनान्तराधिष्ठितत्वप्रसङ्गः ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अव्विषयत्तिल् सॊल्गिऱोम्; तिरुष्टान्द पलत्तिऩालेये इदु निरूबिक्कप्पडुमाऩाल्, उलगत्तिल् सेदऩऩाल् अदिष्टिदमिल्लाद असेदऩम् ऎदुवुम् स्वदन्दिरमाग पुरुषऩुडैय कुऱिप्पिट्ट पिरयो जऩत्तै एऱ्पडुत्तिक्कॊडुक्क सामर्त्तिय मुळ्ळ कारियङ्गळै उण्डु पण्णुवदागक् काणप्पड विल्लै। वीडु माळिगै पडुक्कै आसऩम् विहारस्तलम् मुदलियवैगळ् उलगत्तिल् ़ मिगुन्द अऱिवुळ्ळ सिल्बिगळाल् कालत्तिऱ्कुत्तक्कबडि सुगत्तै अडैयवुम्, तुक्कत्तै विलक्कवुम् योक्कियदै उळ्ळवैगळाग उण्डाक्कप्पडुवदागवल्लवा काणप् पडुगिऩ्ऱऩ? अप्पडिये इन्द जगत्तु ऎल्लाम्, पलविद कर्माक्कळिऩ् पलऩै अऩुबविक्कत्तगुन्ददाऩ वॆळियिलुळ्ळ पिरुदिवि मुदलियदु पलविद जादियुडै यदाय्, अवरवर्गळुक्कुत् तऩित्तऩियाग एऱ्पट्ट अवयव अमैप्पुळ्ळदाय्, पलविद कर्म पलऩ्गळै अऩुबविप्पदऱ्कु इरुप्पिडमाय् काणप्पडुम् आत्यात् मिगमाऩ सरीरम् मुदलियदु, मिगवुम् वॆगुमदिक्कप्पट्ट अऱिवाळिगळाऩ सिल्बिगळाल् मऩसिऩाल् कूड आलोसिक्क मुडियाददायिरुप्पदै असेदऩमाऩ पिरदाऩम् ऎप्पडि रसऩै सॆय्य मुडियुम्? मण्गट्टि, कल् मुदलियवैगळिल् काणप्पडाददिऩाल्, मण् मुदलियवैगळिलुम् कुयवऩ् मुदलाऩवर्गळाल् अदिष्टिदमायिरुक्कुम् पोदुदाऩ् विसेषमाऩ उरुव मुळ्ळ रसऩै काणप्पडुगिऱदु। अप्पडिये पिरदाऩत् तिऱ्कुम्, वेऱु सेदऩऩाल् अदिष्टिदमायिरुक्कुम् तऩ्मै एऱ्पडुम्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -591,102 +622,59 @@ If you Sānkhyas base your theory on parallel instances merely, we point out tha
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**तत्रेति ।**  
-समन्वयस्य साङ्ख्य-युक्ति-विरोधाद् असम्भवे प्राप्ते सिद्धान्तयति -  
-तत्रेति ।
+समन्वयस्य साङ्ख्ययुक्तिविरोधादसम्भवे प्राप्ते सिद्धान्तयति -  
+**तत्रेति ।**
 
+यत्त्वनुमानैरचेतनप्रकृतिकं जगदिति तत्राचेतनप्रकृतिकत्वमात्रं जगतः साध्यं स्वतन्त्राचेतनप्रकृतिकत्वं वा । प्रथमे सिद्धसाधनम् , ईश्वराधिष्ठितत्रिगुणात्मकमायाया जगत्प्रकृतिकत्वावगमात् । द्वितीये विरुद्धता सत्प्रतिपक्षसाधनता चेति मत्वाह -  
 **यदीति ।**  
-यत्त्वनुमानैर् अचेतन-प्रकृतिकं जगद् इति तत्राचेतन-प्रकृतिकत्व-मात्रं जगतः साध्यं स्व-तन्त्राचेतन-प्रकृतिकत्वं वा । प्रथमे सिद्ध-साधनम् , ईश्वराधिष्ठित-त्रिगुणात्मक-मायाया जगत्-प्रकृतिकत्वावगमात् । द्वितीये विरुद्धता सत्-प्रतिपक्ष-साधनता चेति मत्वाह -  
-यदीति ।  
-स्वतन्त्रमचेतनं जगद्-उपादानम् एतद् इत्य् उक्तम् ।
+स्वतन्त्रमचेतनं जगदुपादानमेतदित्युक्तम् ।
 
-**नाचेतनम् इति ।**  
-दृष्टान्तस्य साध्य-विकलतामभिसन्धायोक्तम् -  
-नाचेतनम् इति ।
+दृष्टान्तस्य साध्यविकलतामभिसन्धायोक्तम् -  
+**नाचेतनमिति ।**
 
-**चेतनेति ।**  
-स्वातन्त्र्यम् एव व्याचष्टे -  
-चेतनेति ।
+स्वातन्त्र्यमेव व्याचष्टे -  
+**चेतनेति ।**
 
-**विशिष्टेति ।**  
-याद् ऋच्छिकवायु-जलादि-भूतान्तर-सम्पर्काधीनतया कार्यमात्रोत्पत्तावपि जलाहरणादि-समर्थ-घटादि-कार्य-जनकत्वं चेतनानधिष्ठितस्य मृद्-आदेर् नास्तीति मन्वानो विशिनष्टि -  
-विशिष्टेति ।
+यादृच्छिकवायुजलादिभूतान्तरसम्पर्काधीनतया कार्यमात्रोत्पत्तावपि जलाहरणादिसमर्थघटादिकार्यजनकत्वं चेतनानधिष्ठितस्य मृदादेर्नास्तीति मन्वानो विशिनष्टि -  
+**विशिष्टेति ।**
 
+अधुना विरुद्धतां सप्रतिसाधनतां च दर्शयन्व्याप्तिमाह -  
 **गेहेति ।**  
-अधुना विरुद्धतां सप्रतिसाधनतां च दर्शयन्व्याप्तिम् आह -  
-गेहेति ।  
-यद्धि विचित्रं कार्यं तन् न स्वतन्त्राचेतन-प्रकृतिकं यथा गृह-प्रासादादीत्यर्थः ।
+यद्धि विचित्रं कार्यं तन्न स्वतन्त्राचेतनप्रकृतिकं यथा गृहप्रासादादीत्यर्थः ।
 
-**तथेति ।**  
-विचित्र-कार्यत्वस्य पक्ष-धर्मतामादर्शयति -  
-तथेति ।
+विचित्रकार्यत्वस्य पक्षधर्मतामादर्शयति -  
+**तथेति ।**
 
+जगद्विविधं बाह्यमाध्यात्मिकं च । बाह्यं पृथिव्यादि । तद्विशिनष्टि -  
 **नानेति ।**  
-जगद्विविधं बाह्यमाध्यात्मिकं च । बाह्यं पृथिव्य्-आदि । तद् विशिनष्टि -  
-नानेति ।  
-नानाविधं कर्म शुभाशुभं व्यामिश्र-रूपं, अस्य फलं सुखं दुःखं च, तद् उपभोग-योग्यम् , साधनमित्य् अर्थः ।
+नानाविधं कर्म शुभाशुभं व्यामिश्ररूपं, अस्य फलं सुखं दुःखं च, तदुपभोगयोग्यम् , साधनमित्यर्थः ।
 
+आध्यात्मिकं देहादिजगद्विशिनष्टि -  
 **नानेत्यादिना ।**  
-आध्यात्मिकं देहादि-जगद्-विशिनष्टि -  
-नानेत्यादिना ।  
-देव-तिर्यङ्मनुष्यत्वाद्या नानाविधा जातयस्ताभिर् अन्वितम् , तासामधिष्ठानमित्य् अर्थः ।
+देवतिर्यङ्मनुष्यत्वाद्या नानाविधा जातयस्ताभिरन्वितम् , तासामधिष्ठानमित्यर्थः ।
 
-**प्रतिनियतेति ।**  
-तस्य चेतन-कृतत्व-सम्भावनार्थम् आह -  
-प्रतिनियतेति ।
+तस्य चेतनकृतत्वसम्भावनार्थमाह -  
+**प्रतिनियतेति ।**
 
-**अनेक-कर्मेति ।**  
-प्रतिनियता अवयव-विन्यासा यत्र देहादौ तत्तथोक्तम् । देहाद्याश्रयस्यैवात्मनः सुखाद्य्-अनुभवात् तद् अधिष्ठानत्वं देहादेर् औपचारिकम् इति मत्वोक्तम् -  
-अनेक-कर्मेति ।
+प्रतिनियता अवयवविन्यासा यत्र देहादौ तत्तथोक्तम् । देहाद्याश्रयस्यैवात्मनः सुखाद्यनुभवात्तदधिष्ठानत्वं देहादेरौपचारिकमिति मत्वोक्तम् -  
+**अनेककर्मेति ।**
 
-**प्रज्ञावद्भिर् इति ।**  
-विशिष्ट-रचनात्मकतां जगतो दर्शयति -  
-प्रज्ञावद्भिर् इति ।  
-तेन क्षेत्र-ज्ञान-धिष्ठित-प्रधान-कार्यत्वं जगतो ऽर्थादपास्तम् ।
+विशिष्टरचनात्मकतां जगतो दर्शयति -  
+**प्रज्ञावद्भिरिति ।**  
+तेन क्षेत्रज्ञानधिष्ठितप्रधानकार्यत्वं जगतोऽर्थादपास्तम् ।
 
-**कथम् इति ।**  
-विमतं न स्व-तन्त्राचेतन-कार्यं, विचित्र-कार्यत्वात् , विशिष्ट-रचनात्मकत्वाद् वा, विशिष्टशिल्पिनिर्मित-प्रासादादिवदित्य् अनुमानम् आह -  
-कथम् इति ।
+विमतं न स्वतन्त्राचेतनकार्यं, विचित्रकार्यत्वात् , विशिष्टरचनात्मकत्वाद्वा, विशिष्टशिल्पिनिर्मितप्रासादादिवदित्यनुमानमाह -  
+**कथमिति ।**
 
-**लोष्टेति ।**  
-किञ्च न प्रधानं जगत्-कारणं, केवलाचेतनत्वात् , लोष्टवद् इत्याह -  
-लोष्टेति ।
+किञ्च न प्रधानं जगत्कारणं, केवलाचेतनत्वात् , लोष्टवदित्याह -  
+**लोष्टेति ।**
 
-**मृदादिष्वपीति ।**  
-किञ्च विमतं विशिष्ट-चेतनाधिष्ठितम् एव स्व-कार्य-करम् , अचेतनत्वात् , मृद्-आदिवदित्याह -  
-मृदादिष्वपीति ।
+किञ्च विमतं विशिष्टचेतनाधिष्ठितमेव स्वकार्यकरम् , अचेतनत्वात् , मृदादिवदित्याह -  
+**मृदादिष्वपीति ।**
 
+ननु दृष्टान्तधर्मिण्यचेतनं तावदुपादानं दृष्टं तत्र चेतनप्रयुक्तत्वे दृष्टेऽपि तत्प्रयुक्तत्वं बहिरङ्गत्वादप्रयोजकमचेतनत्वमात्रमुपादानगतमन्तरङ्गत्वात्प्रयोजकम् । तथा च यथा निषिद्धत्वप्रयुक्ता व्याप्तिरधर्मत्वस्य हिंसात्वेऽध्यस्यते तथा विशिष्टरचनात्मकत्वादावेकत्र साधने प्रकृतिगताचेतनत्वचेतनाधिष्ठितत्वसाध्यद्वयवत्यन्तरङ्गाचेतनत्वप्रयुक्ता हेतुसाध्ययोर्व्याप्तिर्बहिरङ्गचेतनाधिष्ठितत्वेऽध्यस्तेति कुतो जगतश्चेतनाधिष्ठिताचेतनप्रकृतिकत्वमत आह -  
 **न चेति ।**  
-ननु दृष्टान्त-धर्मिण्य् अचेतनं तावद् उपादानं दृष्टं तत्र चेतन-प्रयुक्तत्वे दृष्टे ऽपि तत्-प्रयुक्तत्वं बहिर्-अङ्गत्वादप्रयोजकमचेतनत्व-मात्रम् उपादान-गतम् अन्तरङ्गत्वात् प्रयोजकम् । तथा च यथा निषिद्धत्व-प्रयुक्ता व्याप्तिरधर्मत्वस्य हिंसात्वेऽध्यस्य ते तथा विशिष्ट-रचनात्मकत्वादावेकत्र साधने प्रकृतिगताचेतनत्व-चेतनाधिष्ठितत्व-साध्य-द्वयवत्यन्तरङ्गाचेतनत्व-प्रयुक्ता हेतु-साध्ययोर् व्याप्तिर् बहिर्-अङ्गचेतनाधिष्ठितत्वे ऽध्यस्तेति कुतो जगतश् चेतनाधिष्ठिताचेतनप्रकृतिकत्वमत आह -  
-न चेति ।  
-नान्तरङ्ग-बहिर्-अङ्गत्व-कृते व्यापकत्वाव्यापकत्वे किं त्वव्यभिचार-व्यभिचार-कृते । महानसादि-स्वरूपस्यान्तरङ्गस्यापि व्यभिचाराद् धूमवत्त्वं प्रत्यव्यापकत्वात् , बहिर्-अङ्गस्यापि वह्नि-संयोगस्याव्यभिचाराद् व्यापकत्वाद् इति भावः ।
-
-**न चैवमिति ।**  
-किञ्च मृद्-आदि-गत-चेतन-प्रयुक्तत्वस्य जगत्-प्रकृताव् अनुपगमो मानान्तर-विरोधाद् वा तद् अनुग्रहाभावाद् वेति विकल्प्याद्यं दूषयति -  
-न चैवमिति ।  
-मृद्-आदि-लौकिक-प्रकृतिषु दृष्ट-चेतन-प्रयुक्तत्वस्य जगत् प्रकृताव् अभ्युपगमे सतीति यावत् ।
-
-**प्रत्युतेति ।**  
-द्वितीयं प्रत्याह -  
-प्रत्युतेति ।
-
-**अत इति ।**  
-सम्प्रति साधनत्वादिफलमुपसंहरति -  
-अत इति ।
-
-**अन्वयादीति ।**  
-पादस्याद्ये सूत्रे हेत्व्-अन्तरानुक्तिपरे च शब्दानुपपत्तिर् इत्य् आशङ्क्याह -  
-अन्वयादीति ।  
-नाचेतनं जगत्कारणमनुमातव्यम् इति पूर्वेण हेत्वन्तरं सम्बध्यते ।
-
-**न हीति ।**  
-ननु सर्वस्यापि कार्यस्य यथायथं सुखादि-व्यञ्जकत्वेन तद् अन्वितत्वानुभवात् कथम् अन्वयानुपपत्तिः, तत्राह -  
-न हीति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अव्विषयत्तिल् सॊल्गिऱोम्; तिरुष्टान्द पलत्तिऩालेये इदु निरूबिक्कप्पडुमाऩाल्, उलगत्तिल् सेदऩऩाल् अदिष्टिदमिल्लाद असेदऩम् ऎदुवुम् स्वदन्दिरमाग पुरुषऩुडैय कुऱिप्पिट्ट पिरयो जऩत्तै एऱ्पडुत्तिक्कॊडुक्क सामर्त्तिय मुळ्ळ कारियङ्गळै उण्डु पण्णुवदागक् काणप्पड विल्लै। वीडु माळिगै पडुक्कै आसऩम् विहारस्तलम् मुदलियवैगळ् उलगत्तिल् ़ मिगुन्द अऱिवुळ्ळ सिल्बिगळाल् कालत्तिऱ्कुत्तक्कबडि सुगत्तै अडैयवुम्, तुक्कत्तै विलक्कवुम् योक्कियदै उळ्ळवैगळाग उण्डाक्कप्पडुवदागवल्लवा काणप् पडुगिऩ्ऱऩ? अप्पडिये इन्द जगत्तु ऎल्लाम्, पलविद कर्माक्कळिऩ् पलऩै अऩुबविक्कत्तगुन्ददाऩ वॆळियिलुळ्ळ पिरुदिवि मुदलियदु पलविद जादियुडै यदाय्, अवरवर्गळुक्कुत् तऩित्तऩियाग एऱ्पट्ट अवयव अमैप्पुळ्ळदाय्, पलविद कर्म पलऩ्गळै अऩुबविप्पदऱ्कु इरुप्पिडमाय् काणप्पडुम् आत्यात् मिगमाऩ सरीरम् मुदलियदु, मिगवुम् वॆगुमदिक्कप्पट्ट अऱिवाळिगळाऩ सिल्बिगळाल् मऩसिऩाल् कूड आलोसिक्क मुडियाददायिरुप्पदै असेदऩमाऩ पिरदाऩम् ऎप्पडि रसऩै सॆय्य मुडियुम्? मण्गट्टि, कल् मुदलियवैगळिल् काणप्पडाददिऩाल्, मण् मुदलियवैगळिलुम् कुयवऩ् मुदलाऩवर्गळाल् अदिष्टिदमायिरुक्कुम् पोदुदाऩ् विसेषमाऩ उरुव मुळ्ळ रसऩै काणप्पडुगिऱदु। अप्पडिये पिरदाऩत् तिऱ्कुम्, वेऱु सेदऩऩाल् अदिष्टिदमायिरुक्कुम् तऩ्मै एऱ्पडुम्।
+नान्तरङ्गबहिरङ्गत्वकृते व्यापकत्वाव्यापकत्वे किं त्वव्यभिचारव्यभिचारकृते । महानसादिस्वरूपस्यान्तरङ्गस्यापि व्यभिचाराद्धूमवत्त्वं प्रत्यव्यापकत्वात् , बहिरङ्गस्यापि वह्निसंयोगस्याव्यभिचाराद्व्यापकत्वादिति भावः ।
 </details>
 </details>
 
@@ -721,9 +709,24 @@ The word 'and' (in the Sutra) adds other reasons on account of which the pradhā
 [^fn_324]: 366:3 Which differences cannot be reconciled with the Sānkhya hypothesis of the object itself consisting of either pleasure or pain, &c.--'If things consisted in themselves of pleasure, pain, &c., then sandal ointment (which is cooling, and on that account pleasant in summer) would be pleasant in winter also; for sandal never is anything but sandal. And as thistles never are anything but thistles they ought, on the Sānkhya hypothesis, to be eaten with enjoyment not only by camels but by men also.' Bhā.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: With regard to this we say that if this has to be decided on the strength of analogy alone, then it is not seen in this world that any independent insentient thing that is not guided by some sentient being can produce modifications to serve some special purpose of a man; for what is noticed in the world is that houses, palaces, beds, seats, recreation grounds, etc., are made by the intelligent engineers and others at the proper time and in a way suitable for ensuring or avoiding comfort or discomfort. So how can the insentient Pradhāna create this universe, which cannot even be mentally conceived of by the intelligent (i.e. skilful) and most far-famed architects, which is seen in the external context to consist of the earth etc. that are fit places for experiencing the results of various works, and in the context of the individual person, of the body and other things having different castes etc., in which the limbs are arranged according to a regular design, and which are seen as the seats for experiencing various fruits of actions? For this is not noticed in the case of a lump of earth or stone. Even in the cases of earth etc. it is noticed that special creations take place under the control of potters and others. On that analogy, the possibility arises of Pradhāna also being under the control of some conscious entity. There can be no hard and fast rule that the primal cause is to be traced through the attribute (of insentiency) that inheres in the very nature of the material causes like earth, but that it is not to be traced through the qualities inherent in the external factors like the potter. And from this latter point of view nothing is contradicted, rather the Vedas stand vindicated, since the Vedas present a conscious entity as the cause. Accordingly, by reason of the impossibility of design as well, the insentient Pradhāna should not be inferred to be the cause of the universe. By the word "and" (in the aphorism) is adduced the additional argument that the ground of inference (i.e. the middle term) is absent from the major term (universe) on account of the hollowness of the argument about the inherence of the qualities of happiness etc. in the universe (that was advanced by the Sāṁkhyas). For the external and corporeal modifications cannot logically remain transfused with happiness, misery, and delusion as their very substance, for happiness etc. are perceived to be internal (i.e. mental), whereas sound etc. are not perceived to be of that kind (they being external), and the latter are perceived as the cause of the former. Moreover, even when the sound etc. continue to be the same, happiness etc. (connected with them) are felt to be different in accordance with the mental attitudes towards them. Similarly if somebody infers that "since limited products like roots, sprouts, etc. are born out of a combination of many materials, therefore all external and corporeal modifications too must have been similarly formed out of the combination of many materials; for they too are limited", then one will be faced with the predicament of sattva, rajas, and tamas also springing out of a combination of many materials, they too being equally limited. On the contrary, as a causal relation is in evidence even in the case of beds, seats, etc., that are (seen to be) manufactured (by sentient beings) after deliberation, therefore after noticing a causal relationship in the cases of external things and personal modifications one cannot jump to the conclusion that these must also have been created by some insentient entity.footnote{The Sāṁkhya's argument was that Pradhāna is that principle where the series of division between the cause and effect terminates. But the Vedāntin holds that the series can as well end in either Brahman or Māyā. The series does not end in an insentient principle that has no}
+</details>
+
 <details><summary>मूलम्</summary>
 
 न च मृदाद्युपादानस्वरूपव्यपाश्रयेणैव धर्मेण मूलकारणमवधारणीयम् , न बाह्यकुम्भकारादिव्यपाश्रयेण — इति किञ्चिन्नियामकमस्ति। न चैवं सति किञ्चिद्विरुध्यते, प्रत्युत श्रुतिरनुगृह्यते, चेतनकारणसमर्पणात्। अतो रचनानुपपत्तेश्च हेतोर्नाचेतनं जगत्कारणमनुमातव्यं भवति। अन्वयाद्यनुपपत्तेश्चेति चशब्देन हेतोरसिद्धिं समुच्चिनोति। न हि बाह्याध्यात्मिकानां भेदानां सुखदुःखमोहात्मकतयान्वय उपपद्यते, सुखादीनां चान्तरत्वप्रतीतेः, शब्दादीनां चातद्रूपत्वप्रतीतेः, तन्निमित्तत्वप्रतीतेश्च, शब्दाद्यविशेषेऽपि च भावनाविशेषात्सुखादिविशेषोपलब्धेः ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम्, मण् मुदलाऩ उबादाऩ स्वरूबत्तै आसिरयित्त (असेदऩत्तऩ्मै ऎऩ्ऱ) तर्मत्तैक् कॊण्डुदाऩ् मूल कारणम् तीर्माऩिक्कवेण्डुम्। मण्णुक्कु वॆळिप्पट्ट कुयवऩ् मुदलाऩदै आसिरयित्त (सेदऩ प्रयुक्तमॆऩ्ऱ) तर्मत्तैक् कॊण्डु तीर्माऩिक्कक्कूडादु ऎऩ्ऱु नियमऩम् सॆय्वदऱ्कुक् कारणमॆदुवुमिल्लै। इव्विदमिरुप् पदिऩाल्, ऎदुवुम् विरोदप्पडुवदिल्लै ऎऩ्बदुडऩ् सेदऩऩै कारणमाग वैत्तुक्कॊण्डाल् सुरुदियुम् ऒप्पुक् कॊळ्ळप्पट्टदाग आगिऱदु। आगैयाल्, रसऩै पॊरुन्दादु ऎऩ्ऱ कारणत्तिऩालुम् असेदऩमा युळ्ळदु जगत्तिऱ्कुक् कारणमॆऩ्ऱु अऩुमाऩिक् कत्तक्कदिल्लै।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+“उम्" ऎऩ्ऱ सप्तत्तिऩाल् अऩ्वयम् मुदलाऩदु पॊरुन्दाददिऩालुम् हेदु सित्तिक्कविल्लै ऎऩ्बदै सेर्त्तुच् चॊल्गिऱार्। वॆळियिलुळ्ळदुम् आत्यात्मिगमा युळ्ळदुमाऩ कारियङ्गळुक्कु सुग, तुक्क, मोह स्वरूबत्तुडऩ् अऩ्वयम् पॊरुन्दविल्लै, सुगम् मुदलाऩवैगळ् उळ्ळेयिरुप्पदागत् तॆरिवदालुम्, सप्तम् मुदलाऩवै अन्द (सुगम् मुदलाऩ) रूबत्तु टऩिल्लैयॆऩ्ऱु तॆरिवदालुम् अवैगळुक्कु (सुगम् मुदलाऩदिऱ्कु) निमित्तमायिरुप्पदाय् तॆरिवदालुम् मेलुम्, सप्तम् मुदलियदिल् वित्तियासमिल्लाद पोदुम्गूड ऎण्णत्तिलुळ्ळ वित्तियासत्तिऩाल् सुगम् मुदलाऩदिल् वित्तियासम् तॆरिवदिऩालुम्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -759,22 +762,32 @@ The word 'and' (in the Sutra) adds other reasons on account of which the pradhā
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**सुखादीनाम् इति ।**  
-प्रत्यक्ष-विरुद्धतया कालात्ययापदिष्टत्वाच् चायुक्तः समन्वय-हेतुर् इत्याह -  
-सुखादीनाम् इति ।
+किञ्च मृदादिगतचेतनप्रयुक्तत्वस्य जगत्प्रकृतावनुपगमो मानान्तरविरोधाद्वा तदनुग्रहाभावाद्वेति विकल्प्याद्यं दूषयति -  
+**न चैवमिति ।**  
+मृदादिलौकिकप्रकृतिषु दृष्टचेतनप्रयुक्तत्वस्य जगत्प्रकृतावभ्युपगमे सतीति यावत् ।
 
-**तन्-निमित्तत्वेति ।**  
-किञ्च शब्दादयो न सुखाद्य्-आत्मानः, तन्-निमित्तत्वात् , यद्यन्निमित्तं न तत् तद् आत्मकं, यथा कुलालादि कुम्भादि-निमित्तं न तद् आत्मकम् इति प्रत्यनुमानम् आह -  
-तन्-निमित्तत्वेति ।
+द्वितीयं प्रत्याह -  
+**प्रत्युतेति ।**
 
+सम्प्रति साधनत्वादिफलमुपसंहरति -  
+**अत इति ।**
+
+पादस्याद्ये सूत्रे हेत्वन्तरानुक्तिपरे चशब्दानुपपत्तिरित्याशङ्क्याह -  
+**अन्वयादीति ।**  
+नाचेतनं जगत्कारणमनुमातव्यमिति पूर्वेण हेत्वन्तरं सम्बध्यते ।
+
+ननु सर्वस्यापि कार्यस्य यथायथं सुखादिव्यञ्जकत्वेन तदन्वितत्वानुभवात्कथमन्वयानुपपत्तिः, तत्राह -  
+**न हीति ।**
+
+प्रत्यक्षविरुद्धतया कालात्ययापदिष्टत्वाच्चायुक्तः समन्वयहेतुरित्याह -  
+**सुखादीनामिति ।**
+
+किञ्च शब्दादयो न सुखाद्यात्मानः, तन्निमित्तत्वात् , यद्यन्निमित्तं न तत्तदात्मकं, यथा कुलालादि कुम्भादिनिमित्तं न तदात्मकमिति प्रत्यनुमानमाह -  
+**तन्निमित्तत्वेति ।**
+
+किञ्च शब्दाद्युपलभमानानां प्रत्येकमपर्यायेण सुखदुःखमोहप्रतीत्यभावाद्योग्यानुपलब्धिविरुद्धमनुमानमित्याह -  
 **शब्दादीति ।**  
-किञ्च शब्दाद्य्-उपलभमानानां प्रत्येकम् अपर्यायेण सुख-दुःख-मोह-प्रतीत्य्-अभावाद् योग्यानुपलब्धि-विरुद्धमनुमानमित्याह -  
-शब्दादीति ।  
-भावना तत्तज्-जातियोग्या वासना तद् विशेषादुष्ट्रादीनां कण्टकादौ सुखादि-दर्शनात् स्वतः सुखादि-रूपताभावाद् रूपादीनां सामान्यादीनां च द्रव्येष्व् अनुगत-नाम तद् उपादानत्वाद् अनैकान्तिकश् च समन्वयः । तस्माद् अनुपपत्तिः सिद्धेत्यर्थः ।
-
-**तथेति ।**  
-आदि-शब्दोपात्तां परिमितत्वानुपपत्तिं कथयति -  
-तथेति ।
+भावना तत्तज्जातियोग्या वासना तद्विशेषादुष्ट्रादीनां कण्टकादौ सुखादिदर्शनात्स्वतः सुखादिरूपताभावाद्रूपादीनां सामान्यादीनां च द्रव्येष्वनुगतनामतदुपादानत्वादनैकान्तिकश्च समन्वयः । तस्मादनुपपत्तिः सिद्धेत्यर्थः ।
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -782,16 +795,6 @@ The word 'and' (in the Sutra) adds other reasons on account of which the pradhā
 चेतनानधिष्ठितस्यैव प्रधानस्यानुमाने मृदादिस्वरूपमात्रं दृष्टान्तेऽनुसर्तव्यं, न तु कुलालोऽपि स्वरूपबाह्यः । तथाचातिरिक्तेश्वरकल्पनाप्रसङ्गाभावात् न गौरवमित्यभिमाने न किञ्चिन्नियामकमस्ति । तथात्यंतिलाघवात् उपादानमपि नानुमातव्यं भवेत् । अतिरिक्तप्रधानकल्पनागौरवादिति स्वभाववादप्रसङ्गः । यदि यत् कार्यं, तत् सोपादानकं लोके दृष्टमित्युपादानमनुमीयत इति प्रामाणिकं गौरवं न दोषाय, तथासति यत् कार्यं, तत् सकर्तृकमित्यपि लोके दृष्टमिति प्रामाणिकत्वादिदमपि गौरवं सोढव्यमित्यर्थः । एवं चेतनानधिष्ठानानुमाने सत्प्रतिपक्षमुद्भाव्य चेतनाधिष्ठानानुमानस्य प्राबल्यं दर्शयति—न चैवंसतीति । रचनानुपपत्तेश्चेति चकारो नोक्तहेतुसमुच्चयार्थः । पूर्वं कस्यचिद्धेतोरनुक्तेरित्याशङ्क्यानुक्तसमुच्चयार्थ इत्याह—अन्वयाद्यनुपपत्तेश्चेति । तथा च महदादिकार्यं सुखदुःखमोहात्मकप्रधानोपादानकम् । सुखाद्यन्वितत्वादिति हेतौ स्वरूपासिद्धिसूचनार्थः चकार इति द्रष्टव्यम् । ननु, विषयाणां सुखदुःखाद्यात्मकत्वं निरस्य तद्धेतुत्वाभ्युपगमे तत एव सुखदुःखाद्यात्मकत्वं भवेदित्याशङ्क्याह—शब्दाद्यविशेषेऽपीति । शब्दादीनां सर्वदा सर्वं प्रति सुखहेतुत्वं तावन्नास्ति । एक एव हि शब्दः कदाचित् कञ्चित प्रति सुखाय भवति, कञ्चित् प्रति कदाचित् दुःखाय भवति । तत्र च वासनाविशेषः सहकारी । यस्य यस्मिन् वस्तुनि रमणीयत्ववासना यदा उद्बुद्धा भवति, तदा तत् सुखाय भवति । यदा त्वरमणीयत्ववासनोद्बोधो भवति, तदा दुःखाय भवति । अतो नैषां नियतं सुखदुःखादिहेतुत्वम् ।
 
 अनियतसुखदुःखादिहेतुत्वं तु न सुखादिरूपत्वे प्रयोजकम् । यथा ह्यनिच्छाद्वेषस्वरूपाणामपि घटादीनामिच्छादिजनकत्वम्, एवमसुखादिरूपाणामपि सुखादिजनकत्वोपपत्तेः । अपि च यत् यदन्वितं, तत् तदुपादानमिति नास्ति व्याप्तिः । जात्यन्वितानामपि तदुपादानत्वाभावात् । न च येन द्रव्येणान्वितं यत्, तत् तदुपादानमिति व्याप्तिः । द्रव्यपरिभाषाया अप्रयोजकत्वात् । तत्परिभाषाप्यम्बनेऽपि सुखादीनामद्रव्यतया तदुपादानत्वासिद्धेश्च । एवं समन्वयादिति हेतुं निराकृत्य परिमाणादिति हेतुं निराकरोति—तथा परिमितानामिति । साङ्ख्येन परिमितत्वात् सोपादानकमिति साधने ब्रह्मणोपादानेनार्थान्तरतावारणाय परस्परसंयुक्तानेकद्रव्योपादानकत्वं साधनीयम् । न च तथापि परमाणुभिरर्थान्तरता । तेषामनेकत्वेन गौरवापत्त्या एकस्यैव प्रधानस्य त्रिगुणस्योपादानतया सिद्धिसम्भवादिति मनसि निधायोक्तं—संसर्गपूर्वकत्वमित्यादि । परिमितत्वाविशेषादिति । ननु, परिमितत्वं यदि सङ्ख्येयत्वमिति विवक्ष्येत, तदा गुणानामपि सङ्ख्येयत्वेन परिमितत्वात् भवेद्व्यभिचारः । न तु तथा विवक्ष्यते । अपि तु परिमितत्वमव्यापकत्वम् । गुणास्तु व्यापका इत्येव तेषामुपगमः। ततो न व्यभिचारः । न च प्रलये गुणानां सङ्कोचात् तदानीं तेषु अव्यापकत्वमस्तीति वाच्यम् । न हि प्रलये अव्याप्तिरूपो गुणानां सङ्कोच उपेयते, अपि तु व्यापकानामेव सतामभिभवः ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-मेलुम्, मण् मुदलाऩ उबादाऩ स्वरूबत्तै आसिरयित्त (असेदऩत्तऩ्मै ऎऩ्ऱ) तर्मत्तैक् कॊण्डुदाऩ् मूल कारणम् तीर्माऩिक्कवेण्डुम्। मण्णुक्कु वॆळिप्पट्ट कुयवऩ् मुदलाऩदै आसिरयित्त (सेदऩ प्रयुक्तमॆऩ्ऱ) तर्मत्तैक् कॊण्डु तीर्माऩिक्कक्कूडादु ऎऩ्ऱु नियमऩम् सॆय्वदऱ्कुक् कारणमॆदुवुमिल्लै। इव्विदमिरुप् पदिऩाल्, ऎदुवुम् विरोदप्पडुवदिल्लै ऎऩ्बदुडऩ् सेदऩऩै कारणमाग वैत्तुक्कॊण्डाल् सुरुदियुम् ऒप्पुक् कॊळ्ळप्पट्टदाग आगिऱदु। आगैयाल्, रसऩै पॊरुन्दादु ऎऩ्ऱ कारणत्तिऩालुम् असेदऩमा युळ्ळदु जगत्तिऱ्कुक् कारणमॆऩ्ऱु अऩुमाऩिक् कत्तक्कदिल्लै।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-“उम्" ऎऩ्ऱ सप्तत्तिऩाल् अऩ्वयम् मुदलाऩदु पॊरुन्दाददिऩालुम् हेदु सित्तिक्कविल्लै ऎऩ्बदै सेर्त्तुच् चॊल्गिऱार्। वॆळियिलुळ्ळदुम् आत्यात्मिगमा युळ्ळदुमाऩ कारियङ्गळुक्कु सुग, तुक्क, मोह स्वरूबत्तुडऩ् अऩ्वयम् पॊरुन्दविल्लै, सुगम् मुदलाऩवैगळ् उळ्ळेयिरुप्पदागत् तॆरिवदालुम्, सप्तम् मुदलाऩवै अन्द (सुगम् मुदलाऩ) रूबत्तु टऩिल्लैयॆऩ्ऱु तॆरिवदालुम् अवैगळुक्कु (सुगम् मुदलाऩदिऱ्कु) निमित्तमायिरुप्पदाय् तॆरिवदालुम् मेलुम्, सप्तम् मुदलियदिल् वित्तियासमिल्लाद पोदुम्गूड ऎण्णत्तिलुळ्ळ वित्तियासत्तिऩाल् सुगम् मुदलाऩदिल् वित्तियासम् तॆरिवदिऩालुम्।
 </details>
 </details>
 
@@ -822,6 +825,11 @@ Further [^fn_327], it is impossible to use the relation of cause and effect as a
 तथा परिमितानां भेदानां मूलाङ्कुरादीनां संसर्गपूर्वकत्वं दृष्ट्वा बाह्याध्यात्मिकानां भेदानां परिमितत्वात्संसर्गपूर्वकत्वमनुमिमानस्य सत्त्वरजस्तमसामपि संसर्गपूर्वकत्वप्रसङ्गः, परिमितत्वाविशेषात्। कार्यकारणभावस्तु प्रेक्षापूर्वकनिर्मितानां शयनासनादीनां दृष्ट इति न कार्यकारणभावाद्बाह्याध्यात्मिकानां भेदानामचेतनपूर्वकत्वं शक्यं कल्पयितुम् ॥ १ ॥
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अप्पडिये वेर्, मुळै मुदलिय अळवुक्कुट् पट्ट कारियङ्गळिल् पल वस्तुक्कळिऩ् सेर्क्कैयै मुऩ्ऩिट्टु उण्डागुम् तऩ्मैयै पार्त्तु विट्टु, वॆळियिलुळ्ळदुम् आत्यात्मिगमा युळ्ळदुमाऩ ऎल्ला कारियङ्गळुम्, अळवुक्कुट् पट्टिरुप्पदिऩाल् पल वस्तुक्कळिऩ् सेर्क्कैयै मुऩ्ऩिट्टु उण्डागुम् तऩ्मैयै अऩुमाऩम् सॆय्गिऱवऩुक्कु सत्वम् रजस्, तमस् इवैगळुक्कुम् कूड, अळविऱ्कुट् पट्टिरुक्कुम् तऩ्मैयिल् वित्तियासमिल्लाददाल् पल वस्तुक्कळिऩ् सेर्क्कैयै मुऩ्ऩिट्टु उण्डागुम् तऩ्मै उण्डु ऎऩ्ऱु एऱ्पडुम्। आलोसऩैयै मुऩ्ऩिट्टुच् चॆय्यप्पडुम् पडुक्कै, आसऩम् मुदलियवैगळुक्कु कार्यम्, कारणम् ऎऩ्ऱ तऩ्मै काणप्पडुगिऱदु ऎऩ्बदिऩाल्, कार्य कारणत्तऩ्मै इरुप्पदिऩाल् वॆळियिलुळ्ळदुम् आत्यात्मिगमायुळ्ळदुमाऩ कारियङ् गळुक्कु असेदऩत्तै मुऩ्ऩिट्टु इरुक्क वेण्डुम् ऎऩ्ऱु कल्बिक्कमुडियादु।
+</details>
+
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **तथा परिमितानां भेदानाम् इति ।**  
@@ -833,31 +841,26 @@ Further [^fn_327], it is impossible to use the relation of cause and effect as a
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**परिमितानाम् इति ।**  
-तस्याः स्फुटी-करणार्थं परोक्तम् अनुमानम् अनुवदति -  
-परिमितानाम् इति ।
+आदिशब्दोपात्तां परिमितत्वानुपपत्तिं कथयति -  
+**तथेति ।**
 
-**सत्त्वेति ।**  
-अविभक्तम् एकम् अनुगतं वस्तु संसर्ग-शब्देन लक्ष्यते । देशतो वा कालतो वा वस्तुतो वा परिमितत्वम् । आद्ये भागा-सिद्धिर् आकाशादिष्वभावात् । द्वितीये स्वरूपासिद्धिः, पञ्चविंशति-तत्त्वातिरिक्त-कालानभ्युपगमात् । न च कारणम् एव केनचिद् उपाधिना काल-शब्द-वाच्यं, तथा सति परिमितत्वस्य तद् व्याप्यत्वस्य पुरुषेष्वनैकान्तिकत्वादित्यभिप्रेत्य तृतीयं प्रत्याह -  
-सत्त्वेति ।
+तस्याः स्फुटीकरणार्थं परोक्तमनुमानमनुवदति -  
+**परिमितानामिति ।**
 
-**संसर्ग-पूर्वकत्व-प्रसङ्ग इति ।**  
-गुणानां संसृष्टानेकवस्तु-प्रकृतिकत्व-प्रसक्तिर् इत्यर्थः ।
+अविभक्तमेकमनुगतं वस्तु संसर्गशब्देन लक्ष्यते । देशतो वा कालतो वा वस्तुतो वा परिमितत्वम् । आद्ये भागासिद्धिराकाशादिष्वभावात् । द्वितीये स्वरूपासिद्धिः, पञ्चविंशतितत्त्वातिरिक्तकालानभ्युपगमात् । न च कारणमेव केनचिदुपाधिना कालशब्दवाच्यं, तथा सति परिमितत्वस्य तद्व्याप्यत्वस्य पुरुषेष्वनैकान्तिकत्वादित्यभिप्रेत्य तृतीयं प्रत्याह -  
+**सत्त्वेति ।**
 
+**संसर्गपूर्वकत्वप्रसङ्ग इति ।**  
+गुणानां संसृष्टानेकवस्तुप्रकृतिकत्वप्रसक्तिरित्यर्थः ।
+
+प्रकृतिविकारतुल्यस्वभावानुमानस्य प्रत्यनुमानविरोधमाह -  
 **कार्येति ।**  
-प्रकृति-विकार-तुल्य-स्वभावानुमानस्य प्रत्यनुमान-विरोधम् आह -  
-कार्येति ।  
-विमतं न केवलाचेतन-पूर्वकं, कार्यत्वात् , सम्प्रतिपन्नवद् इत्यर्थः ॥ १ ॥
+विमतं न केवलाचेतनपूर्वकं, कार्यत्वात् , सम्प्रतिपन्नवदित्यर्थः ॥ १ ॥
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 यथा हेमन्तग्रीष्मयोपि व्याप्यैव विद्यमानयोर्घर्महिमयोरभिभवः , ग्रीष्महेमन्तयोस्तूद्भवः, एवं गुणानामपि प्रलये अभिभवः , सृष्टौ त्वाविर्भाव इति चेत्, एवं तर्हि तत्तद्गुणाविर्भावस्याव्यापकत्तया तत्तद्गुणमात्रकार्यतया च संसृष्टानेकोपादानत्वाभावान्नव्यभिचार इति द्रष्टव्यम् । कारणकार्यविभागादित्यादितर्कं दूषयति—कार्यकारणभावस्त्विति । कार्यस्य कारणात् भावः अभिव्यक्तिरित्यर्थः ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अप्पडिये वेर्, मुळै मुदलिय अळवुक्कुट् पट्ट कारियङ्गळिल् पल वस्तुक्कळिऩ् सेर्क्कैयै मुऩ्ऩिट्टु उण्डागुम् तऩ्मैयै पार्त्तु विट्टु, वॆळियिलुळ्ळदुम् आत्यात्मिगमा युळ्ळदुमाऩ ऎल्ला कारियङ्गळुम्, अळवुक्कुट् पट्टिरुप्पदिऩाल् पल वस्तुक्कळिऩ् सेर्क्कैयै मुऩ्ऩिट्टु उण्डागुम् तऩ्मैयै अऩुमाऩम् सॆय्गिऱवऩुक्कु सत्वम् रजस्, तमस् इवैगळुक्कुम् कूड, अळविऱ्कुट् पट्टिरुक्कुम् तऩ्मैयिल् वित्तियासमिल्लाददाल् पल वस्तुक्कळिऩ् सेर्क्कैयै मुऩ्ऩिट्टु उण्डागुम् तऩ्मै उण्डु ऎऩ्ऱु एऱ्पडुम्। आलोसऩैयै मुऩ्ऩिट्टुच् चॆय्यप्पडुम् पडुक्कै, आसऩम् मुदलियवैगळुक्कु कार्यम्, कारणम् ऎऩ्ऱ तऩ्मै काणप्पडुगिऱदु ऎऩ्बदिऩाल्, कार्य कारणत्तऩ्मै इरुप्पदिऩाल् वॆळियिलुळ्ळदुम् आत्यात्मिगमायुळ्ळदुमाऩ कारियङ् गळुक्कु असेदऩत्तै मुऩ्ऩिट्टु इरुक्क वेण्डुम् ऎऩ्ऱु कल्बिक्कमुडियादु।
 </details>
 </details>
 
@@ -873,9 +876,35 @@ Further [^fn_327], it is impossible to use the relation of cause and effect as a
 2. And on account of (the impossibility of) activity.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And on account of (the impossibility of such) a tendency (to create).
+
+प्रवृत्तेः Of a tendency च and.
+
+Even granting that such a creation is possible for the Pradhâna, still there are other objections.
+
+Inert Pradhâna cannot again be credited with the desire or tendency to create. Clay by itself is never seen to create a pot without the agency of an intelligent being. So the inert Pradhâna cannot be the cause, for in that case the activity necessary for the production of the world would be impossible. There must be some ruling intelligence for that purpose.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रवृत्तेश्च ॥ २ ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे सांख्ययुक्तिविरोधात् समन्वयासिद्धिः सिद्धान्ते तद्विरोधात् तत्सिद्धिरिति फलभेदः । प्रधानमचेतनं जगदुपादानमिति साङ्ख्यसिद्धान्तोऽत्र विषयः । स किं प्रमाणमूलो भ्रान्तिमूलो वेति सन्देहे जगत् सुखदुःखमोहात्मकवस्तूपादानकं तदन्वितत्वान्मृदन्वितघटवदित्यनुमानेन यत्सुखाद्यात्मकं सिद्धं तदेव त्रिगुणात्मकं प्रधानम् । अतः प्रामाणिकः सांख्यसिद्धान्त इति पूर्वः पक्षः । नोक्तानुमानसिद्धं प्रधानं जगदुपादानं, कुतः, रचनानुपपत्तेः अचेतनात् स्रष्टृज्ञानशून्यात् प्रधानादनेकविधविचित्रजगद्रचनानुपपत्तेरित्यर्थः । लोके विचित्रप्रासादादिरचनाया बुद्धिकुशलशिल्प्यादिकार्यत्वदर्शनादिति भावः । सूत्रे चशब्देन हेतोः स्वरूपासिद्धिं समुच्चिनोति । सुखादीनामान्तरत्वप्रतिपत्तेस्तदन्वितत्वं जगतोऽसिद्धम् । तस्मान्न प्रामाणिकः सांख्यसिद्धान्त इति ।
+
+लोके ह्यचेतनरथादिप्रवृत्तेश्चेतनाधीनत्वदर्शनात् प्रधानस्य साम्यावस्थाप्रच्युतिरूपप्रवृत्तेश्चेतनप्रेरणमन्तरेणानुपपत्तेरित्यर्थः ।
+अन्यत्र व्यभिचारमाशङ्क्य परिहरति—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+प्रवृत्तिर्गुणानां साम्यावस्थातः प्रच्युतिस्तस्या अनुपपत्तेरिति चकारादनुषज्यते । चेतनाधिष्ठानमन्तरेणाचेतनस्य व्यापारादर्शनादिति भावः ।
+१५ ] इत्यादिसूत्रस्य च नासंगतिर्न चोक्तदोष इति दिक् । यदि तु पञ्चीकरणादिकं यथाश्रुत्यर्थरूपं गृह्यते तदा ऽस एतमेव सीमानं विदार्यऽ [ ऐ० ३।१२ ] इत्यादेः श्रुतेरपि यथाश्रुतार्थग्रहणापत्तिः ।
+१४ ] इत्यादिदूषणमुक्तमस्तु परमाणुभिः क्षणिकैः संघातवादो वैनाशिकानाम् । न च चेतनाधिष्ठानानुपपत्त्या संघातो᳙ऽपि कथमिति वाच्यम् । क्षणिकानां मध्ये येभ्यः कार्योपधानं तेषामनतिप्रसक्तत्वेन चेतनाधिष्ठानानुपयोगाद्विरिदर्यामकङ्कुराद्युत्पत्त्या व्यभिचाराच्च । सन्मात्रं च क्षणिकमर्थक्रियाकारित्वाद्यन्नैवं तन्नैवं यथा खपुष्पम् । तथा च परमाणूनां चतुर्विधानां खरस्नेहोष्णत्वेरणस्वभावानां पृथिव्यादिबाह्यरूपेण पञ्चस्कन्धानां चाध्यात्मरूपेण संघातो᳙ जायते । सविषयाणीन्द्रियाणि रूपस्कन्धः । अहमितीदमिति च निर्विकल्पकं विज्ञा-
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -958,9 +987,12 @@ Further [^fn_327], it is impossible to use the relation of cause and effect as a
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-यत् तु ‘शक्तितः प्रवृत्तेश् च’ इति, तत्राह -  
-प्रवृत्तेश् चेति ।  
-प्रवृत्तेश्चानुपपत्तेर् नानुमानिकं कारणम् इति योजना ।
+यत्तु ‘शक्तितः प्रवृत्तेश्च’ इति, तत्राह -  
+**प्रवृत्तेश्चेति ।**  
+प्रवृत्तेश्चानुपपत्तेर्नानुमानिकं कारणमिति योजना ।
+
+यद्यपि स्वतन्त्रस्य कारणस्य प्रवृत्तिरत्र निरस्यते तथापि तुल्यन्यायतया कार्यस्यापि सा निरस्तैव भवतीति ‘शक्तितः प्रवृत्तेश्च’ इत्यस्य हेतोर्विरुद्धतोपदर्शनमिदमित्याशयवानाह -  
+**आस्तामिति ।**
 </details>
 </details>
 
@@ -993,6 +1025,11 @@ Leave alone this design. It is not possible for the insentient Pradhāna in its 
 <details><summary>मूलम्</summary>
 
 आस्तां तावदियं रचना। तत्सिद्ध्यर्था या प्रवृत्तिः — साम्यावस्थानात्प्रच्युतिः, सत्त्वरजस्तमसामङ्गाङ्गिभावरूपापत्तिः, विशिष्टकार्याभिमुखप्रवृत्तिता — सापि नाचेतनस्य प्रधानस्य स्वतन्त्रस्योपपद्यते, मृदादिष्वदर्शनाद्रथादिषु च। न हि मृदादयो रथादयो वा स्वयमचेतनाः सन्तश्चेतनैः कुलालादिभिरश्वादिभिर्वानधिष्ठिता विशिष्टकार्याभिमुखप्रवृत्तयो दृश्यन्ते। दृष्टाच्चादृष्टसिद्धिः। अतः प्रवृत्त्यनुपपत्तेरपि हेतोर्नाचेतनं जगत्कारणमनुमातव्यं भवति ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इन्द रसऩै इरुक्कट्टुम्। अदु (रसऩै) सित्तिप्पदऱ्काग ऎन्द पिरविरुत्ति अदावदु, सममायिरुक्कुम् निलैयिलिरुन्दु नऴुवुदल्, सत्वम्, रजस् तमस् इवैगळुक्कुळ् अङ्गमायुम् अङ्गियायु मिरुत्तल् (पिरदाऩमागवुम्, अप्रदाऩमागवुम्) ऎऩ्ऱ तऩ्मैयै अडैदल्, कुऱिप्पिट्ट कार्यत्तै युत्तेसित्तु पिरविरुत्तियुडऩिरुत्तल्, ऎदुवो अदुवुम् असेदऩमाय् स्वदन्दिरमायुळ्ळ पिरदाऩत्तिऱ्कुप् पॊरुन्दादु। मण् मुदलियवैगळिलुम् रदम् मुदलियवैगळिलुम् काणाददिऩाल्। मण् मुदलियवैगळो रदम् मुदलियवैगळो ताऩ् असेदऩमाय् इरुप्पवैगळ्, सेदऩर्गळाऩ कुयवऩ् मुदलाऩवर्गळालेयो कुदिरै मुदलाऩवै कळालेयो अदिष्टिदमिल्लामल् कुऱिप्पिट्ट कार्यत्तैयुत्तेसित्तु पिरविरुत्तियुळ्ळवैगळाग काणप्पडुवदिल्लैये? काणप्पडुवदैक् कॊण्डु ताऩ् काणप्पडाददऱ्कु तीर्माऩ मेऱ्पड वेण्डुम्। आगैयाल् पिरविरुत्ति पॊरुन्दामै ऎऩ्ऱ कारणत्तिऩालुम् कूड असेदऩम् जगत् कारणमॆऩ्ऱु अऩुमाऩिक्कत्तक्कदिल्लै।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -1070,158 +1107,34 @@ Leave alone this design. It is not possible for the insentient Pradhāna in its 
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**आस्ताम् इति ।**  
-यद्यपि स्व-तन्त्रस्य कारणस्य प्रवृत्तिर् अत्र निरस्यते तथापि तुल्य-न्यायतया कार्यस्यापि सा निरस्तैव भवतीति ‘शक्तितः प्रवृत्तेश् च’ इत्य् अस्य हेतोर् विरुद्धतोपदर्शनम् इदम् इत्य् आशय-वानाह -  
-आस्ताम् इति ।
+का सा रचनार्था प्रवृत्तिर्यस्याः संप्रत्यनुपपत्तिरुपन्यस्यते, तामाह -  
+**साम्येति ।**
 
-**साम्येति ।**  
-का सा रचनार्था प्रवृत्तिर् यस्याः संप्रत्य्-अनुपपत्तिर् उपन्यस्य ते, तामाह -  
-साम्येति ।
-
-**सत्त्वेति ।**  
 नन्वेषैव रचना न पुना रचनार्थेत्याशङ्क्याह -  
-सत्त्वेति ।
+**सत्त्वेति ।**
 
-**विशिष्टेति ।**  
 तस्य रचनार्थत्वं स्पष्टयति -  
-विशिष्टेति ।  
-न हि साम्यावस्थायां प्रधानस्य विचित्र-विकार-रचनाभिमुख्येन प्रवृत्तिर् अवकल्पते, तथा च गुणवैषम्यापत्तेर् भवति रचनार्थेत्यास्थेयमित्य् अर्थः ।
+**विशिष्टेति ।**  
+न हि साम्यावस्थायां प्रधानस्य विचित्रविकाररचनाभिमुख्येन प्रवृत्तिरवकल्पते, तथा च गुणवैषम्यापत्तेर्भवति रचनार्थेत्यास्थेयमित्यर्थः ।
 
-**सापीति ।**  
-विमतं न प्रवृत्ति-शक्तिमत् , केवलाचेतनत्वात् , संमतवद् इत्याह -  
-सापीति ।
+विमतं न प्रवृत्तिशक्तिमत् , केवलाचेतनत्वात् , संमतवदित्याह -  
+**सापीति ।**
 
-**न हीति ।**  
-दृष्टान्तस्य साध्य-वैकल्यम् उद्धरति -  
-न हीति ।
+दृष्टान्तस्य साध्यवैकल्यमुद्धरति -  
+**न हीति ।**
 
-**दृष्टाच् चेति ।**  
-तेषु स्वतन्त्रेषु प्रवृत्त्य्-अभावे ऽपि प्रधाने तथाविधे सा स्याद् इति व्यवस्थामाशङ्क्याह -  
-दृष्टाच् चेति ।  
-अचेतनं मृद्-आदि चेतनानधिष्ठितं प्रवृत्ति-शक्ति-शून्यं दृष्टं, ततश्चादृष्टे प्रधाने ऽपि स्व-तन्त्रे प्रवृत्ति-शक्तिर् आहित्याम् इति कल्पनाया दृष्टानुसारित्वादित्यर्थः ।
+तेषु स्वतन्त्रेषु प्रवृत्त्यभावेऽपि प्रधाने तथाविधे सा स्यादिति व्यवस्थामाशङ्क्याह -  
+**दृष्टाच्चेति ।**  
+अचेतनं मृदादि चेतनानधिष्ठितं प्रवृत्तिशक्तिशून्यं दृष्टं, ततश्चादृष्टे प्रधानेऽपि स्वतन्त्रे प्रवृत्तिशक्तिराहित्यामिति कल्पनाया दृष्टानुसारित्वादित्यर्थः ।
 
+अनुमानफलं निगमयति -  
 **अत इति ।**  
-अनुमान-फलं निगमयति -  
-अत इति ।  
-समन्वयाद्यनुपपत्तिं दृष्टान्तयितुम् अपि शब्दः ।
-
-**नन्व् इति ।**  
-अचेतनस्य प्रवृत्तिं प्रतिषेधता केवल-चेतनस्य वा तस्यैवाचेतन-संयुक्तस्य वा प्रवृत्तिर् विवक्षितेति विकल्प्याद्यं दूषयन्नाशङ्कते -  
-नन्व् इति ।
-
-**सत्यम् इति ।**  
-केवलस्य चेतनस्य प्रवृत्तिरदृष्टेत्येतद्-अङ्गीकरोति -  
-सत्यम् इति ।
-
-**तथापीति ।**  
-केवलस्याचेतनस्यैव प्रवृत्तिः स्याद् इत्याशङ्क्याह -  
-तथापीति ।  
-चेतनमात्रस्यादृष्टापि प्रवृत्तिर् उभय-सम्बन्धाद् उत्पद्यमाना किम् इत्य् अचेतनाधीना, चेतनाधीनैव किं न स्याद् इत्यर्थः ।
-
-**न त्विति ।**  
-उभय-सम्बन्धात् प्रवृत्त्य्-उत्पत्तावपि चेतनस्य तद् आश्रयत्वादर्शनाद् अचेतनस्यैव तद् दर्शनात्तस्यैव प्रवृत्तिर् इति मन्वानो द्वितीयं निराकुर्वन्नाशङ्कते -  
-न त्विति ।  
-तुशब्दश् चेतनस्य जगत्-सर्गे प्रवृत्तिर् इति मत-व्यावृत्त्य्-अर्थः । सर्वा प्रवृत्तिर् अचेतनाश्रयैव दृष्टा न तु चेतनाश्रया तन् न सिद्धान्त-सिद्धिर् इत्य् अर्थः ।
-
-**किं पुनर् इति ।**  
-तन्न प्रश्न-पूर्वकं सिद्धान्ती गूढाभिसन्धिर् विमृशति -  
-किं पुनर् इति ।  
-केवलस्य चेतनस्याचेतनस्य वा प्रवृत्त्य-दर्शन-दशायाम् इति सप्तम्य्-अर्थः ।
-
-**नन्व् इति ।**  
-यस्मिन् नित्य-चेतनस्य रथादेर् उक्तिः । तस्येति संयोगिनश् चेतनस्याभिधानम् । तत्र साङ्ख्यो ब्रूते -  
-नन्व् इति ।
-
-**उभयोर् इति ।**  
-युक्तत्वे हेतुम् आह -  
-उभयोर् इति ।  
-प्रवृत्ति तद् आश्रययोर् इति यावत् ।
-
-**न त्विति ।**  
-आत्मनो ऽपि प्रत्यक्षत्वात् प्रवृत्ति तद् आश्रययोस् तुल्यं प्रत्यक्षत्वं पक्षान्तरे ऽपीत्याशङ्क्याह -  
-न त्विति ।
-
-**प्रवृत्तीति ।**  
-प्रत्यक्षत्वाभावे कथम् आत्म-सिद्धिर् इत्य् आशङ्क्यानुमानादित्याह -  
-प्रवृत्तीति ।  
-अनुमान-सिद्धस्य चेतनस्य न प्रवृत्त्याश्रयतेति दर्शयितुम् एव कारः ।
-
-**केवलेति ।**  
-कथम् अनुमानमित्य् अपेक्षायां तत्-प्रकारं सूचयति -  
-केवलेति ।  
-वैलक्षण्यं प्राणादिमत्त्वम् । इति-शब्दो यस्माद् अर्थे । जीवद्-देहः सात्मकः, प्राणादिमत्त्वात् , न यः सात्मको न स प्राणादिमान् यथा रथ इत्य् अनुमानात् तत्-सद्-भाव-मात्रं सिध्यतीत्यर्थः ।
-
-**अत एवेति ।**  
-केवल-चेतनो न प्रवृत्त्याश्रयतया प्रत्यक्षो भवतीत्यत्र लिङ्गम् आह -  
-अत एवेति ।  
-केवलश् चेतनो यतो न प्रत्यक्षीभवत्य् अत एव लोकायतानां विवादः । अन्यथा व्यतिरिक्तात्मनि विवादो न स्याद् इत्यर्थः । दर्शनात् प्रवृत्तेश् चैतन्यस्य चेत्य् अध्याहारः ।
-
-**तस्माद् इति ।**  
-चेतनाश्रय-प्रवृत्तिर् अप्रत्यक्षा प्रत्यक्षा त्वचेतनाश्रयेति स्थिते फलितम् आह -  
-तस्माद् इति ।
-
-**तद् अभिधीयत इति ।**  
-अचेतनस्य प्रवृत्तिमत्त्वम् उपेत्य चेतनस्य तत्र प्रयोजकत्वम् एष्टव्यम् इति परिहरति -  
-तद् अभिधीयत इति ।
-
-**नेत्यादिना ।**  
-किम् अचेतनस्य प्रवृत्त्याश्रयत्वम् एव साध्यते किं वा प्रवृत्तेश् चेतनानपेक्षत्वम् अपीति विकल्प्याद्यमङ्गीकरोति -  
-नेत्यादिना ।
-
-**सा त्विति ।**  
-द्वितीयं प्रत्याह -  
-सा त्विति ।
-
-**तद्भाव इति ।**  
-प्रवृत्तेश् चेतन-कृतत्वे ऽन्वय-व्यतिरेकौ प्रमाणयति -  
-तद्भाव इति ।  
-न च रथादौ प्राणाद्य्-अभावे ऽपि प्रवृत्त्य्-अभावासम्भवाद् व्यतिरेकासिद्धिः । प्राणादेर् अपि रथादिवद-चेतनत्वाच्चेतनाधीन-प्रवृत्तिकत्वानुमानात् प्राणादीनां च प्राणाद्य्-अन्तराभावे ऽपि प्रवृत्ति-दर्शनाद् इति भावः ।
-
-**यथेति ।**  
-अन्यगतापि प्रवृत्तिर् अन्याधीनेत्य् अत्र दृष्टान्तम् आह -  
-यथेति ।
-
-**तत्-संयोग इति ।**  
-तत्राप्यन्वय-व्यतिरेकौ दर्शयति -  
-तत्-संयोग इति ।
-
-**तद्वद् इति ।**  
-तथोक्ताभ्याम् अन्वय-व्यतिरेकाभ्यामचेतने दृष्टापि प्रवृत्तिश् चेतने सम्भवतीति चेतन-कृतैवेत्याह -  
-तद्वद् इति ।
-
-**लौकायतिकानाम् इति ।**  
-लोकायतमते चेतनस्यैवानुपगमात् कथम् अन्वयादिना तस्य प्रवृत्तौ प्रयोजकत्वमित्याशङ्क्याह -  
-लौकायतिकानाम् इति ।
-
-**नन्व् इति ।**  
-अचेतनस्य प्रवृत्तिरत्त्वेऽपि प्रवृत्तेश् चेतनाधीनत्वम् आवश्यकम् इति सिद्धान्तिना स्वाभिसन्धिरुक्तः । सम्प्रति प्रवृत्तिमताम् एव राज-प्रभृतीनां प्रवर्तकत्वोपलम्भाद् आत्मनस्तद्-अभावान्न प्रवर्तकतेति शङ्कते -  
-नन्व् इति ।
-
-**नेत्यादिना ।**  
-लोक-सिद्धेन साङ्ख्य-सम्मतेन च दृष्टान्तेन निराचष्टे -  
-नेत्यादिना ।
-
-**यथेति ।**  
-लोक-सिद्ध-दृष्टान्तं विवृणोति -  
-यथेति ।
-
-**यथा वेति ।**  
-द्वितीयम् उदाहरणं प्रपञ्चयति -  
-यथा वेति ।
-
-**एवम् इति ।**  
-दृष्टान्तयोर् दार्ष्टान्तिकम् आह -  
-एवम् इति ।
+समन्वयाद्यनुपपत्तिं दृष्टान्तयितुमपिशब्दः ।
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 साम्यावस्थानात्प्रच्युतिरिति । इयं साङ्ख्यानां परिभाषा—प्रलये त्रयो गुणास्साम्येन तिष्ठन्ति । न कस्यापि उत्कर्षः, नापि कस्यचिदपकर्षः । सेयं साम्यावस्थैव प्रधानमित्युच्यते । सर्गारम्भे तु स्वत एव गुणा उत्कर्षापकर्षरूपतां प्राप्नुवन्ति।तत्रोत्कृष्टं सत्त्वं रजस्तमसी अभिभूय ताभ्यां सहितं शान्तां स्वप्रवृत्तिमरभते। तत्र सत्त्वमङ्गि, रजस्तमसी अङ्गभूते । रज उत्कृष्टं सत्त्वतमसी अभिभूय ताभ्यां सहितं घोरां स्वप्रवृत्तिमरभते । तत्र रजः प्रधानं, सत्त्वतमसी अङ्गभूते । तम उत्कृष्टं मूढां स्वप्रवृत्तिमरभते । तत्र रजस्सत्त्वयोरङ्गत्वं, तमसोऽङ्गित्वम् । एवं परस्परमङ्गाङ्गिभावेन मेलने सति महदादिकार्यारम्भः । तत्र या प्रथमा प्रवृत्तिः प्रधानस्य, सापि चेतनाधिष्ठानं विना न सम्भवति । किमुतानन्तरकार्यारम्भ इति । एवं च यथा प्राथमिकी प्रवृत्तिः चेतनाधिष्ठानपूर्विका, एवमुत्तरकार्यस्यापि या शक्तिः प्रवृत्तिः, सापि चेतनाधिष्ठानपूर्वीकेवेति शक्तेः प्रवृत्तेरिति तर्कोऽप्युक्त एव । एवं सिद्धान्तिना चेतनाधिष्ठितत्वे साधिते स चेतनः व्यापारयुक्त एवाधिष्ठाता, उत तद्रहितः । नान्त्यः । निर्व्यापारस्याधिष्ठातृत्वायोगात् । आद्यस्तु न सम्भवतीत्याहनन्विति । अत्र च यद्यपि चेतनस्यापीच्छायत्नादिरूपा प्रवृत्तिरधिष्ठातृत्वोपयोगिनी प्रत्यक्षेणैव दृष्टा । वक्ष्यति च सूत्रकारः- ऽकर्ता शास्त्रार्थवत्त्वादिऽति तथा च ईश्वरोऽपि ऽसोऽकामयत इदं सर्वमसृजतेऽ त्यादिश्रुतिपर्यालोचनया दृष्टानुसारान्नाधिष्ठातृत्वोपयुक्तव्यापारयुक्त एवेति वक्तुं शक्यम् । तथापि जीवे व्यापारस्य दृष्टष्टत्वाभावमुपेत्यैव परिहरति-सत्यमिति । तथा च अचेतनप्रवृत्तौ चेतनस्यापेक्षितत्वान्निर्व्यापारस्य च तस्यापेक्षितत्वानुपपत्तेः तदुपपत्तये चेतनेऽपि व्यापारः कल्प्यत इति गूढोऽभिसन्धिः । तमभिसन्धिमजानन्निव तावता किमुभयत्रापि प्रवृत्तिर्विवक्षिता, नेत्याह सांख्यः-न त्वचेतनसंयुक्तस्येति । ननु, चेतनाचेतनसंयोगे प्रवृत्तिर्दृष्टा । सा अचेतनस्यैव, न तु चेतनस्य । नापि चेतनप्रयुक्तस्येति सांख्यस्य गूढोऽभिसन्धिः । स कथमित्याशङ्कायां विमृशति साङ्ख्यःकिं पुनरत्र युक्तमिति । स एव निर्णयमाह-नन्विति । ननु, चेतनाचेतनसंयोगे अचेतनगता स्पन्दरूपा या प्रवृत्तिर्दृष्टा, सा चेतनस्येत्यस्माभिर्नोच्यते । अपि तु तादृशस्पन्दप्रयोजिका प्रयत्नादिरूपा प्रवृत्तिः चेतने अभ्युपेयेत्युच्यते । निर्व्यापारस्य चेतनस्य प्रवृत्त्युपयोगानुपपत्तेः । न चेष्टापत्तिः । तथासति मृतशरीरेऽपि चेष्टाप्रसङ्गादित्याशङ्कयाह साङ्ख्यः-प्रवृत्त्याश्रयदेहादिसंयुक्तस्येति । तथा च मृतशरीरे चेतनासंयोगः, जीवति शरीरे तु तत्संयोग इति वैलक्षण्यमित्येतावता एकत्र निर्व्यापारता, अन्यत्र सव्यापारता, न तु तावता व्यापारे चेतनस्याधिष्ठातृत्वम् । येन तत्रापि यत्नादिकं सिध्येत् । न हि सर्वस्याकाशसंयोग एव व्यापार इत्याकाशोऽप्यधिष्ठातोपेयत इति भावः । यो व्यापारो यस्य दृष्टस्तस्यैव सः, न तु तत्र प्रयोजकः तदतिरिक्तश्चेतनोऽपेक्षित इत्यत्र लोकायतभ्रमं संवादयति-अत एवेति । चेतनसम्बन्धे सत्येव जीवच्छरीरे प्रवृत्तिदर्शनात् मृतशरीरे च तदसम्बन्धे प्रवृत्त्यदर्शनात् अन्वयव्यतिरेकाभ्यां अचेतनप्रवृत्तौ चेतनस्याधिष्ठातृत्वमुपेयते । आकाशे त्वन्वयमात्रे सत्यपि व्यतिरेको नास्ति । अतोऽप्रयोजकत्वमित्यभिप्रायेण परिहरति-अत्राभिधीयत इत्यादिना । ननु, वेदान्तिनोऽपि चेतनयोर्जीवेश्वरयोरसङ्गचैतन्यमात्रस्वरूपयोः कथमधिष्ठातृत्वमित्याशङ्कय सन्निधिमात्रेण तद्भविष्यतीति सदृष्टान्तमाह-ननु, तव देहादिसंयुक्तस्येत्यादिना । यदि सन्निधिमात्रेणैव चेतनस्याधिष्ठातृत्वमुच्यते, तर्हि क्षेत्रज्ञसन्निधानादेव सर्गोपपत्तेः किमीश्वरेणेत्याशङ्क्योक्तं सर्वज्ञस्सर्वशक्तिश्चेति । लोके उपादानगोचरज्ञानादिमत एवाधिष्ठातृत्वदर्शनात् तादृशः परमेश्वर एवाद्यसर्गाधिष्ठाता सिध्यति, न तु क्षेत्रज्ञः। तस्यासर्वज्ञस्यासर्वशक्तेस्तदसम्भवात् । अयस्कान्तवदिति तु तात्कालिकं समाधानमिति भावः । एकत्वात् प्रवृत्त्यभाव इति । उपलक्षणमेतत् निर्गुणस्य सर्वज्ञत्वादिकमित्यस्यापि । परमार्थतोऽद्वितीयस्य निर्गुणस्यापि आविद्यकं सद्वितीयत्वं सर्वज्ञत्वादिगुणयुक्तत्वं च भवतीति परिहाराभिप्रायः ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इन्द रसऩै इरुक्कट्टुम्। अदु (रसऩै) सित्तिप्पदऱ्काग ऎन्द पिरविरुत्ति अदावदु, सममायिरुक्कुम् निलैयिलिरुन्दु नऴुवुदल्, सत्वम्, रजस् तमस् इवैगळुक्कुळ् अङ्गमायुम् अङ्गियायु मिरुत्तल् (पिरदाऩमागवुम्, अप्रदाऩमागवुम्) ऎऩ्ऱ तऩ्मैयै अडैदल्, कुऱिप्पिट्ट कार्यत्तै युत्तेसित्तु पिरविरुत्तियुडऩिरुत्तल्, ऎदुवो अदुवुम् असेदऩमाय् स्वदन्दिरमायुळ्ळ पिरदाऩत्तिऱ्कुप् पॊरुन्दादु। मण् मुदलियवैगळिलुम् रदम् मुदलियवैगळिलुम् काणाददिऩाल्। मण् मुदलियवैगळो रदम् मुदलियवैगळो ताऩ् असेदऩमाय् इरुप्पवैगळ्, सेदऩर्गळाऩ कुयवऩ् मुदलाऩवर्गळालेयो कुदिरै मुदलाऩवै कळालेयो अदिष्टिदमिल्लामल् कुऱिप्पिट्ट कार्यत्तैयुत्तेसित्तु पिरविरुत्तियुळ्ळवैगळाग काणप्पडुवदिल्लैये? काणप्पडुवदैक् कॊण्डु ताऩ् काणप्पडाददऱ्कु तीर्माऩ मेऱ्पड वेण्डुम्। आगैयाल् पिरविरुत्ति पॊरुन्दामै ऎऩ्ऱ कारणत्तिऩालुम् कूड असेदऩम् जगत् कारणमॆऩ्ऱु अऩुमाऩिक्कत्तक्कदिल्लै।
 </details>
 </details>
 
@@ -1276,6 +1189,11 @@ Sāṁkhya: Well, the reasonable position is that it should belong to that in wh
 ननु चेतनस्यापि प्रवृत्तिः केवलस्य न दृष्टा — सत्यमेतत् — तथापि चेतनसंयुक्तस्य रथादेरचेतनस्य प्रवृत्तिर्दृष्टा; न त्वचेतनसंयुक्तस्य चेतनस्य प्रवृत्तिर्दृष्टा। किं पुनरत्र युक्तम् — यस्मिन्प्रवृत्तिर्दृष्टा तस्य सा, उत यत्सम्प्रयुक्तस्य दृष्टा तस्य सेति ? ननु यस्मिन्दृश्यते प्रवृत्तिस्तस्यैव सेति युक्तम् , उभयोः प्रत्यक्षत्वात्; न तु प्रवृत्त्याश्रयत्वेन केवलश्चेतनो रथादिवत्प्रत्यक्षः। प्रवृत्त्याश्रयदेहादिसंयुक्तस्यैव तु चेतनस्य सद्भावसिद्धिः — केवलाचेतनरथादिवैलक्षण्यं जीवद्देहस्य दृष्टमिति। अत एव च प्रत्यक्षे देहे सति दर्शनादसति चादर्शनाद्देहस्यैव चैतन्यमपीति लोकायतिकाः प्रतिपन्नाः। तस्मादचेतनस्यैव प्रवृत्तिरिति ।
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+वॆऱुम् सेदऩऩुक्कुम् पिरविरुत्ति काणप् पडविल्लैये? इदु वास्तवम्। अप्पडियिरुन्दालुम्, सेदऩऩोडु सेर्न्दु इरुक्कुम् रदम् मुदलिय असेदऩत्तिऱ्कु पिरविरुत्ति काणप्पडुगिऱदु। आऩाल् असेदऩत्तोडु सेर्न्दिरुक्कुम् सेदऩऩुक्कु पिरविरुत्ति काणप्पडविल्लै। इङ्गे ऎदु न्यायम्? ऎदिल् पिरविरुत्ति काणप्पडुगिऱदो अदु अदैच्चेर्न्ददु ऎऩ्ऱा? अल्लदु ऎदऩुडऩ् सेर्न्ददऱ्कु पिरविरुत्ति काणप्पडुगिऱदो अदु अदैच् चेर्न्ददु ऎऩ्ऱा? ऎदिल् पिरविरुत्ति काणप्पडुगिऱदो अदु अदैच्चेर्न्ददुदाऩ् ऎऩ्बदु ताऩे न्यायम्, इरण्डुम् पिरत्यक्षमायिरुप् पदाल् पिरविरुत्तिक्कु आसिरयमाग रदम् मुदलियदैप् पोल वॆऱुम् सेदऩऩ् पिरत्यक्षमिल्लै। आऩाल् पिरविरुत्तिक्कु आसिरयमायुळ्ळ तेहम् मुदलियदुडऩ् सेर्न्दिरुक्कुम् सेदऩऩुक्कुत् ताऩ् इरुक्कुम् तऩ्मैये सित्तिक्किऱदु, उयिरुडऩिरुक्कुम् तेहत्तिऱ्कु वॆऱुम् असेदऩमाऩ रदम् मुदलियवैगळिलिरुन्दु वेऱ्ऱुमै काणप्पडुगिऱदु ऎऩ्बदिऩाल्, इदिऩाल्दाऩ् पिरत्यक्ष माग तेहम् इरुक्कुम्बोदु सैदऩ्यम् काणप्पडुव तालुम्, इल्लादबोदु काणप्पडाददिलुम्, सैदऩ्यमुम् तेहत्तैये सेर्न्ददॆऩ्ऱु लोगायदिगर्गळ् ऎण्णु किऱार्गळ्। आगैयाल् पिरविरुत्ति ऎऩ्बदु असेदऩत् तिऱ्कुत्ताऩ्, ऎऩ्ऱु।
+</details>
+
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **ननु चेतनस्यापि प्रवृत्तिर् इति ।**  
@@ -1293,9 +1211,50 @@ Sāṁkhya: Well, the reasonable position is that it should belong to that in wh
 न तावच् चेतनः प्रवृत्त्याश्रयतया तत्-प्रयोजकतया वा प्रत्यक्षमीक्ष्यते, केवलं प्रवृत्तिस् तद् आश्रयश्चाचेतनो देहरथादिः प्रत्यक्षेण प्रतीयते, तत्राचेतनस्य प्रवृत्तिस् तन्-निमित्तैव न तु चेतन-निमित्ता । सद्-भाव-मात्रं तु तत्र चेतनस्य गम्यते रथादिवैलक्षण्याज्जीवद्-देहस्य । न च सद्-भाव-मात्रेण कारणत्व-सिद्धिः । मा भूद् आकाश उत्पत्तिमतां घटादीनां निमित्त-कारणम् अस्ति हि सर्वत्रेति । तद् अनेन देहातिरिक्ते सत्य् अपि चेतने तस्य न प्रवृत्तिं प्रति निमित्त-भावो ऽस्तीत्युक्तम् । यतश् चास्य न प्रवृत्ति-हेतु-भावो ऽस्ति अत एव प्रत्यक्षे देहे सति प्रवृत्ति-दर्शनादसति चादर्शनाद्देहस्यैव चैतन्यम् इति लौकायतिकाः प्रतिपन्नाः, तथा च न चिद्-आत्म-निमित्ता प्रवृत्तिर् इति सिद्धम् । तस्मान्न रचनायाः प्रवृत्तेर् वा चिद्-आत्म-कारणत्वसिद्धिर्जगत इति औपनिषदः परिहरति
 </details>
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-वॆऱुम् सेदऩऩुक्कुम् पिरविरुत्ति काणप् पडविल्लैये? इदु वास्तवम्। अप्पडियिरुन्दालुम्, सेदऩऩोडु सेर्न्दु इरुक्कुम् रदम् मुदलिय असेदऩत्तिऱ्कु पिरविरुत्ति काणप्पडुगिऱदु। आऩाल् असेदऩत्तोडु सेर्न्दिरुक्कुम् सेदऩऩुक्कु पिरविरुत्ति काणप्पडविल्लै। इङ्गे ऎदु न्यायम्? ऎदिल् पिरविरुत्ति काणप्पडुगिऱदो अदु अदैच्चेर्न्ददु ऎऩ्ऱा? अल्लदु ऎदऩुडऩ् सेर्न्ददऱ्कु पिरविरुत्ति काणप्पडुगिऱदो अदु अदैच् चेर्न्ददु ऎऩ्ऱा? ऎदिल् पिरविरुत्ति काणप्पडुगिऱदो अदु अदैच्चेर्न्ददुदाऩ् ऎऩ्बदु ताऩे न्यायम्, इरण्डुम् पिरत्यक्षमायिरुप् पदाल् पिरविरुत्तिक्कु आसिरयमाग रदम् मुदलियदैप् पोल वॆऱुम् सेदऩऩ् पिरत्यक्षमिल्लै। आऩाल् पिरविरुत्तिक्कु आसिरयमायुळ्ळ तेहम् मुदलियदुडऩ् सेर्न्दिरुक्कुम् सेदऩऩुक्कुत् ताऩ् इरुक्कुम् तऩ्मैये सित्तिक्किऱदु, उयिरुडऩिरुक्कुम् तेहत्तिऱ्कु वॆऱुम् असेदऩमाऩ रदम् मुदलियवैगळिलिरुन्दु वेऱ्ऱुमै काणप्पडुगिऱदु ऎऩ्बदिऩाल्, इदिऩाल्दाऩ् पिरत्यक्ष माग तेहम् इरुक्कुम्बोदु सैदऩ्यम् काणप्पडुव तालुम्, इल्लादबोदु काणप्पडाददिलुम्, सैदऩ्यमुम् तेहत्तैये सेर्न्ददॆऩ्ऱु लोगायदिगर्गळ् ऎण्णु किऱार्गळ्। आगैयाल् पिरविरुत्ति ऎऩ्बदु असेदऩत् तिऱ्कुत्ताऩ्, ऎऩ्ऱु।
+अचेतनस्य प्रवृत्तिं प्रतिषेधता केवलचेतनस्य वा तस्यैवाचेतनसंयुक्तस्य वा प्रवृत्तिर्विवक्षितेति विकल्प्याद्यं दूषयन्नाशङ्कते -  
+**नन्विति ।**
+
+केवलस्य चेतनस्य प्रवृत्तिरदृष्टेत्येतदङ्गीकरोति -  
+**सत्यमिति ।**
+
+केवलस्याचेतनस्यैव प्रवृत्तिः स्यादित्याशङ्क्याह -  
+**तथापीति ।**  
+चेतनमात्रस्यादृष्टापि प्रवृत्तिरुभयसम्बन्धादुत्पद्यमाना किमित्यचेतनाधीना, चेतनाधीनैव किं न स्यादित्यर्थः ।
+
+उभयसम्बन्धात्प्रवृत्त्युत्पत्तावपि चेतनस्य तदाश्रयत्वादर्शनादचेतनस्यैव तद्दर्शनात्तस्यैव प्रवृत्तिरिति मन्वानो द्वितीयं निराकुर्वन्नाशङ्कते -  
+**न त्विति ।**  
+तुशब्दश्चेतनस्य जगत्सर्गे प्रवृत्तिरिति मतव्यावृत्त्यर्थः । सर्वा प्रवृत्तिरचेतनाश्रयैव दृष्टा न तु चेतनाश्रया तन्न सिद्धान्तसिद्धिरित्यर्थः ।
+
+तन्न प्रश्नपूर्वकं सिद्धान्ती गूढाभिसन्धिर्विमृशति -  
+**किं पुनरिति ।**  
+केवलस्य चेतनस्याचेतनस्य वा प्रवृत्त्यदर्शनदशायामिति सप्तम्यर्थः ।
+
+यस्मिन्नित्यचेतनस्य रथादेरुक्तिः । तस्येति संयोगिनश्चेतनस्याभिधानम् । तत्र साङ्ख्यो ब्रूते -  
+**नन्विति ।**
+
+युक्तत्वे हेतुमाह -  
+**उभयोरिति ।**  
+प्रवृत्तितदाश्रययोरिति यावत् ।
+
+आत्मनोऽपि प्रत्यक्षत्वात्प्रवृत्तितदाश्रययोस्तुल्यं प्रत्यक्षत्वं पक्षान्तरेऽपीत्याशङ्क्याह -  
+**न त्विति ।**
+
+प्रत्यक्षत्वाभावे कथमात्मसिद्धिरित्याशङ्क्यानुमानादित्याह -  
+**प्रवृत्तीति ।**  
+अनुमानसिद्धस्य चेतनस्य न प्रवृत्त्याश्रयतेति दर्शयितुमेवकारः ।
+
+कथमनुमानमित्यपेक्षायां तत्प्रकारं सूचयति -  
+**केवलेति ।**  
+वैलक्षण्यं प्राणादिमत्त्वम् । इतिशब्दो यस्मादर्थे । जीवद्देहः सात्मकः, प्राणादिमत्त्वात् , न यः सात्मको न स प्राणादिमान् यथा रथ इत्यनुमानात्तत्सद्भावमात्रं सिध्यतीत्यर्थः ।
+
+केवलचेतनो न प्रवृत्त्याश्रयतया प्रत्यक्षो भवतीत्यत्र लिङ्गमाह -  
+**अत एवेति ।**  
+केवलश्चेतनो यतो न प्रत्यक्षीभवत्यत एव लोकायतानां विवादः । अन्यथा व्यतिरिक्तात्मनि विवादो न स्यादित्यर्थः । दर्शनात्प्रवृत्तेश्चैतन्यस्य चेत्यध्याहारः ।
+
+चेतनाश्रयप्रवृत्तिरप्रत्यक्षा प्रत्यक्षा त्वचेतनाश्रयेति स्थिते फलितमाह -  
+**तस्मादिति ।**
 </details>
 </details>
 
@@ -1328,6 +1287,11 @@ Vedāntin: That is being answered: We do not say that the tendency does not belo
 तदभिधीयते — न ब्रूमः यस्मिन्नचेतने प्रवृत्तिर्दृश्यते न तस्य सेति। भवतु तस्यैव सा। सा तु चेतनाद्भवतीति ब्रूमः, तद्भावे भावात्तदभावे चाभावात् — यथा काष्ठादिव्यपाश्रयापि दाहप्रकाशादिलक्षणा विक्रिया, अनुपलभ्यमानापि च केवले ज्वलने, ज्वलनादेव भवति, तत्संयोगे दर्शनात्तद्वियोगे चादर्शनात् — तद्वत्। लोकायतिकानामपि चेतन एव देहोऽचेतनानां रथादीनां प्रवर्तको दृष्ट इत्यविप्रतिषिद्धं चेतनस्य प्रवर्तकत्वम् ।
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अव्विषयत्तिल् सॊल्लप्पडुगिऱदु: ऎन्द असेदऩत्तिल् पिरविरुत्ति काणप्पडुगिऱदो अदु अदऩुडैयदु अल्लवॆऩ्ऱु नाङ्गळ् सॊल्लविल्लै। अदु अदऩुडैयदागवे इरुक्कट्टुम्। आऩाल् अदु (अन्द पिरविरुत्ति) सेदऩऩाल् एऱ्पडुगिऱदु ऎऩ्ऱु सॊल्गिऱोम्। अदु इरुक्कुम्बोदु इरुप्पदाल्, अदु इल्लैयाऩाल् इल्लाददिऩाल्; ऎप्पडि कट्टै मुदलि यदै आसिरयमायुळ्ळदाऩालुम् ऎरिदल्, वॆळिच्चम् ऎऩ्ऱ लक्षणमुळ्ळ विगारम् वॆऱुम् नॆरुप्पिल् काणप्पडाम लिरुन्दबोदिलुम्, नॆरुप्पिऩाल् ताऩ् एऱ्पडुगिऱदु। अदऩ् सेर्क्कैयुळ्ळबोदु काण्बदालुम् अदु विलगुम् पोदु काणप्पडाददालुम्, अदैप्पोल (सेदऩऩाल् ताऩ् असेदऩत्तिल् पिरविरुत्ति एऱ्पडुगिऱदु) लोगायदिगर्गळुक्कुम् कूड सेदऩमाऩ तेहमे असेदऩमाऩ रदम् मुदलियवैगळै पिरविरुत्तिक्कच् चॆय्वदाग काणप्पडुगिऱदु ऎऩ्बदाल्, सेदऩऩुक्कुप् पिरविरुत्तिक्कच् चॆय्युम् तऩ्मै उण्डु ऎऩ्बदिल् मऱुप्पिल्लै।
+</details>
+
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **तद् अभिधीयते न ब्रूम इति ।**  
@@ -1351,9 +1315,38 @@ Vedāntin: That is being answered: We do not say that the tendency does not belo
 लौकायतिकानाम् अपीति ।
 </details>
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-अव्विषयत्तिल् सॊल्लप्पडुगिऱदु: ऎन्द असेदऩत्तिल् पिरविरुत्ति काणप्पडुगिऱदो अदु अदऩुडैयदु अल्लवॆऩ्ऱु नाङ्गळ् सॊल्लविल्लै। अदु अदऩुडैयदागवे इरुक्कट्टुम्। आऩाल् अदु (अन्द पिरविरुत्ति) सेदऩऩाल् एऱ्पडुगिऱदु ऎऩ्ऱु सॊल्गिऱोम्। अदु इरुक्कुम्बोदु इरुप्पदाल्, अदु इल्लैयाऩाल् इल्लाददिऩाल्; ऎप्पडि कट्टै मुदलि यदै आसिरयमायुळ्ळदाऩालुम् ऎरिदल्, वॆळिच्चम् ऎऩ्ऱ लक्षणमुळ्ळ विगारम् वॆऱुम् नॆरुप्पिल् काणप्पडाम लिरुन्दबोदिलुम्, नॆरुप्पिऩाल् ताऩ् एऱ्पडुगिऱदु। अदऩ् सेर्क्कैयुळ्ळबोदु काण्बदालुम् अदु विलगुम् पोदु काणप्पडाददालुम्, अदैप्पोल (सेदऩऩाल् ताऩ् असेदऩत्तिल् पिरविरुत्ति एऱ्पडुगिऱदु) लोगायदिगर्गळुक्कुम् कूड सेदऩमाऩ तेहमे असेदऩमाऩ रदम् मुदलियवैगळै पिरविरुत्तिक्कच् चॆय्वदाग काणप्पडुगिऱदु ऎऩ्बदाल्, सेदऩऩुक्कुप् पिरविरुत्तिक्कच् चॆय्युम् तऩ्मै उण्डु ऎऩ्बदिल् मऱुप्पिल्लै।
+अचेतनस्य प्रवृत्तिमत्त्वमुपेत्य चेतनस्य तत्र प्रयोजकत्वमेष्टव्यमिति परिहरति -  
+**तदभिधीयत इति ।**
+
+किमचेतनस्य प्रवृत्त्याश्रयत्वमेव साध्यते किं वा प्रवृत्तेश्चेतनानपेक्षत्वमपीति विकल्प्याद्यमङ्गीकरोति -  
+**नेत्यादिना ।**
+
+द्वितीयं प्रत्याह -  
+**सा त्विति ।**
+
+प्रवृत्तेश्चेतनकृतत्वेऽन्वयव्यतिरेकौ प्रमाणयति -  
+**तद्भाव इति ।**  
+न च रथादौ प्राणाद्यभावेऽपि प्रवृत्त्यभावासम्भवाद्व्यतिरेकासिद्धिः । प्राणादेरपि रथादिवदचेतनत्वाच्चेतनाधीनप्रवृत्तिकत्वानुमानात्प्राणादीनां च प्राणाद्यन्तराभावेऽपि प्रवृत्तिदर्शनादिति भावः ।
+
+अन्यगतापि प्रवृत्तिरन्याधीनेत्यत्र दृष्टान्तमाह -  
+**यथेति ।**
+
+तत्राप्यन्वयव्यतिरेकौ दर्शयति -  
+**तत्संयोग इति ।**
+
+तथोक्ताभ्यामन्वयव्यतिरेकाभ्यामचेतने दृष्टापि प्रवृत्तिश्चेतने सम्भवतीति चेतनकृतैवेत्याह -  
+**तद्वदिति ।**
+
+लोकायतमते चेतनस्यैवानुपगमात्कथमन्वयादिना तस्य प्रवृत्तौ प्रयोजकत्वमित्याशङ्क्याह -  
+**लौकायतिकानामिति ।**
+
+अचेतनस्य प्रवृत्तिरत्त्वेऽपि प्रवृत्तेश्चेतनाधीनत्वमावश्यकमिति सिद्धान्तिना स्वाभिसन्धिरुक्तः । सम्प्रति प्रवृत्तिमतामेव राजप्रभृतीनां प्रवर्तकत्वोपलम्भादात्मनस्तदभावान्न प्रवर्तकतेति शङ्कते -  
+**नन्विति ।**
+
+लोकसिद्धेन साङ्ख्यसम्मतेन च दृष्टान्तेन निराचष्टे -  
+**नेत्यादिना ।**
 </details>
 </details>
 
@@ -1399,6 +1392,16 @@ Vedāntin: No, for it has been said again and again that God can be the impeller
 ननु तव देहादिसंयुक्तस्याप्यात्मनो विज्ञानस्वरूपमात्रव्यतिरेकेण प्रवृत्त्यनुपपत्तेरनुपपन्नं प्रवर्तकत्वमिति चेत् , न। अयस्कान्तवद्रूपादिवच्च प्रवृत्तिरहितस्यापि प्रवर्तकत्वोपपत्तेः। यथायस्कान्तो मणिः स्वयं प्रवृत्तिरहितोऽप्ययसः प्रवर्तको भवति, यथा वा रूपादयो विषयाः स्वयं प्रवृत्तिरहिता अपि चक्षुरादीनां प्रवर्तका भवन्ति, एवं प्रवृत्तिरहितोऽपीश्वरः सर्वगतः सर्वात्मा सर्वज्ञः सर्वशक्तिश्च सन् सर्वं प्रवर्तयेदित्युपपन्नम्। एकत्वात्प्रवर्त्याभावे प्रवर्तकत्वानुपपत्तिरिति चेत् , न। अविद्याप्रत्युपस्थापितनामरूपमायावेशवशेनासकृत्प्रत्युक्तत्वात्। तस्मात्सम्भवति प्रवृत्तिः सर्वज्ञकारणत्वे, न त्वचेतनकारणत्वे ॥ २ ॥
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+तेहम् मुदलियदुडऩ् सेर्न्दिरुन्दबोदिलुम् आत्मावुक्कु उङ्गळ् मदत्तिल् अऱिवु स्वरूबमात्तिरमा यिरुप्पदैत् तविर वेऱु पिरविरुत्ति पॊरुन्दाददिऩाल्, पिरविरुत्तिक्कच् चॆय्युम् तऩ्मै पॊरुन्दादे? ऎऩ्ऱाल्, अप्पडियल्ल। अयस्कान्दम् रूबम् मुदलियवैगळैप् पोल, पिरविरुत्तियऱ्ऱदुक्कुम् कूडबिरविरुत्तिक्कच् चॆय्युम् तऩ्मै पॊरुन्दुमाऩदिऩाल्, अयस्कान्द मॆऩ्ऱ मणि ताऩ् पिरविरुत्तियऱ्ऱदायिरुन्द पोदिलुम् कूड इरुम्बै पिरविरुत्तिक्कुम्बडिच् चॆय्वदायिरुक्किऱदु ऎप्पडियो; रूबम् मुदलाऩ विषयङ्गळ् ताङ्गळ् पिरविरुत्तियऱ्ऱिरुन्द पोदिलुम् कूड कण् मुदलिय वैगळै पिरविरुत्तिक्कच् चॆय्बवैगळाग इरुक्किऩ्ऱऩ ऎऩ्बदु ऎप्पडियो; इव्विदमे पिरविरुत्तियऱ्ऱ वरागयिरुन्द पोदिलुम् ऎङ्गुमुळ्ळ वराय् ऎल्ला स्वरूबमाय् सर्वक्ञराय् सर्व सक्तियुमुळ्ळ वरायिरुक्कुम् ईसुवरऩ् ऎल्लावऱ्ऱैयुम् पिरविरुत्तिक्कुम् पडि सॆय्यलाम् ऎऩ्बदु पॊरुत्तमाऩदे।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+ऒरुवरायिरुप्पदाल् प्रविरुत्तिक्कप्पडुम् वेऱु वस्तु इल्लाददिऩाल् पिरविरुत्तिक्कच् चॆय्युम् तऩ्मै पॊरुन्दादु ऎऩ्ऱाल् अप्पडियल्ल। अवित्यैयिऩाल् एऱ्पडुत्तप्पट्ट नाम रूबमागिय मायासम्बन्दवसमाग ऎऩ्ऱु पल तडवै पदिल् सॊल्लियिरुप्पदाल्। आगैयाल् सर्वक्ञऩुक्कु कारणत्तऩ्मै ऎऩ्ऱाल् पिरविरुत्ति सम्बविक्कुम्, असेदऩत्तिऱ्कु कारणत् तऩ्मै ऎऩ्ऱाल् सम्बविक्कादु।
+</details>
+
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **न ।**  
@@ -1433,48 +1436,39 @@ Vedāntin: No, for it has been said again and again that God can be the impeller
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**सर्व-गत इति ।**  
-तस्य प्रवर्तकत्वार्थं प्रवर्त्य-सम्बन्धम् आह -  
-सर्व-गत इति ।
+लोकसिद्धदृष्टान्तं विवृणोति -  
+**यथेति ।**
 
-**सर्वात्मेति ।**  
-सर्व-मूर्त-संयोगं व्यावर्तयति -  
-सर्वात्मेति ।
+द्वितीयमुदाहरणं प्रपञ्चयति -  
+**यथा वेति ।**
 
-**सर्वज्ञ इति ।**  
-बुद्धि-पूर्वकारिणो हि प्रवर्तकत्वं दृष्टमित्य् उपेत्यात्रापि तदापादयति -  
-सर्वज्ञ इति ।
+दृष्टान्तयोर्दार्ष्टान्तिकमाह -  
+**एवमिति ।**
 
-**सर्वेति ।**  
-ईश्वरस्य सर्व-प्रवर्तकत्वे युक्त्य्-अन्तरम् आह -  
-सर्वेति ।
+तस्य प्रवर्तकत्वार्थं प्रवर्त्यसम्बन्धमाह -  
+**सर्वगत इति ।**
 
-**एकत्वाद् इति ।**  
+सर्वमूर्तसंयोगं व्यावर्तयति -  
+**सर्वात्मेति ।**
+
+बुद्धिपूर्वकारिणो हि प्रवर्तकत्वं दृष्टमित्युपेत्यात्रापि तदापादयति -  
+**सर्वज्ञ इति ।**
+
+ईश्वरस्य सर्वप्रवर्तकत्वे युक्त्यन्तरमाह -  
+**सर्वेति ।**
+
 सर्वात्मेत्युक्तमद्वितीयत्वं श्रुत्या चोदयति -  
-एकत्वाद् इति ।
+**एकत्वादिति ।**
 
+कल्पितस्य द्वैतस्य प्रवर्त्यत्वसम्भवान्मायोपाधिकस्येश्वरस्य प्रवर्तकत्वमविरुद्धमिति परिहरति -  
 **न । आविद्येति ।**  
-कल्पितस्य द्वैतस्य प्रवर्त्यत्व-सम्भवान्मायोपाधिकस्येश्वरस्य प्रवर्तकत्वमविरुद्धम् इति परिहरति -  
-न । आविद्येति ।  
-अनादिर् अनिर्वाच्याविद्या तया प्रत्य्-उपस्थापिते कल्पिते नाम-रूपे एव माया-कार्यत्वान् माया तत्रावेशो ऽध्यस्तचिद्-आत्म-सम्बन्धस् तद्वशेन तस्येश्वरादि-भावस्यासकृद्-उक्तत्वेनास्य चोद्यस्य प्रत्युक्तत्वान्मैवमित्यर्थः ।
+अनादिरनिर्वाच्याविद्या तया प्रत्युपस्थापिते कल्पिते नामरूपे एव मायाकार्यत्वान्माया तत्रावेशोऽध्यस्तचिदात्मसम्बन्धस्तद्वशेन तस्येश्वरादिभावस्यासकृदुक्तत्वेनास्य चोद्यस्य प्रत्युक्तत्वान्मैवमित्यर्थः ।
 
-**तस्माद् इति ।**  
-स्व-पक्षे रचनार्थ-प्रवृत्त्युपपत्तिमुपसंहरति -  
-तस्माद् इति ।
+स्वपक्षे रचनार्थप्रवृत्त्युपपत्तिमुपसंहरति -  
+**तस्मादिति ।**
 
-**न त्विति ॥ २ ॥**  
 परमते तदनुपपत्तिं निगमयति -  
-न त्विति ॥ २ ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-तेहम् मुदलियदुडऩ् सेर्न्दिरुन्दबोदिलुम् आत्मावुक्कु उङ्गळ् मदत्तिल् अऱिवु स्वरूबमात्तिरमा यिरुप्पदैत् तविर वेऱु पिरविरुत्ति पॊरुन्दाददिऩाल्, पिरविरुत्तिक्कच् चॆय्युम् तऩ्मै पॊरुन्दादे? ऎऩ्ऱाल्, अप्पडियल्ल। अयस्कान्दम् रूबम् मुदलियवैगळैप् पोल, पिरविरुत्तियऱ्ऱदुक्कुम् कूडबिरविरुत्तिक्कच् चॆय्युम् तऩ्मै पॊरुन्दुमाऩदिऩाल्, अयस्कान्द मॆऩ्ऱ मणि ताऩ् पिरविरुत्तियऱ्ऱदायिरुन्द पोदिलुम् कूड इरुम्बै पिरविरुत्तिक्कुम्बडिच् चॆय्वदायिरुक्किऱदु ऎप्पडियो; रूबम् मुदलाऩ विषयङ्गळ् ताङ्गळ् पिरविरुत्तियऱ्ऱिरुन्द पोदिलुम् कूड कण् मुदलिय वैगळै पिरविरुत्तिक्कच् चॆय्बवैगळाग इरुक्किऩ्ऱऩ ऎऩ्बदु ऎप्पडियो; इव्विदमे पिरविरुत्तियऱ्ऱ वरागयिरुन्द पोदिलुम् ऎङ्गुमुळ्ळ वराय् ऎल्ला स्वरूबमाय् सर्वक्ञराय् सर्व सक्तियुमुळ्ळ वरायिरुक्कुम् ईसुवरऩ् ऎल्लावऱ्ऱैयुम् पिरविरुत्तिक्कुम् पडि सॆय्यलाम् ऎऩ्बदु पॊरुत्तमाऩदे।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-ऒरुवरायिरुप्पदाल् प्रविरुत्तिक्कप्पडुम् वेऱु वस्तु इल्लाददिऩाल् पिरविरुत्तिक्कच् चॆय्युम् तऩ्मै पॊरुन्दादु ऎऩ्ऱाल् अप्पडियल्ल। अवित्यैयिऩाल् एऱ्पडुत्तप्पट्ट नाम रूबमागिय मायासम्बन्दवसमाग ऎऩ्ऱु पल तडवै पदिल् सॊल्लियिरुप्पदाल्। आगैयाल् सर्वक्ञऩुक्कु कारणत्तऩ्मै ऎऩ्ऱाल् पिरविरुत्ति सम्बविक्कुम्, असेदऩत्तिऱ्कु कारणत् तऩ्मै ऎऩ्ऱाल् सम्बविक्कादु।
+**न त्विति ॥ २ ॥**
 </details>
 </details>
 
@@ -1511,9 +1505,6 @@ The Sânkhyas try to get over the difficulty by saying that even as water flows 
 
 <details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
 
-लोके ह्यचेतनरथादिप्रवृत्तेश्चेतनाधीनत्वदर्शनात् प्रधानस्य साम्यावस्थाप्रच्युतिरूपप्रवृत्तेश्चेतनप्रेरणमन्तरेणानुपपत्तेरित्यर्थः ।
-अन्यत्र व्यभिचारमाशङ्क्य परिहरति—
-
 नन्वचेतनस्य स्वयं प्रवृत्तिर्दृश्यते यथा क्षीरं वत्सविवृद्धये स्वयमेव प्रवर्तते, यथा वा जलं स्वयमेव स्यन्दते तद्वत् प्रधानमपि स्वयमेव प्रवर्तते इति चेत्, तत्रापि परमात्मैव प्रेरकः श्रूयते ऽयोऽप्सु तिष्ठन्ऽ (बृ. ३-७-४) इत्यादिना । तथा च पयोऽम्बुनोः पक्षत्वाच्च व्यभिचार इति भावः ।
 नन्वेवमपि धर्माद्यपेक्षया प्रधानस्य प्रवृत्तिः स्यादित्याशङ्कचाह—
 </details>
@@ -1530,12 +1521,6 @@ The Sânkhyas try to get over the difficulty by saying that even as water flows 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यथा पयोम्बुनोश्चेतनानधिष्ठितयोः स्वत एव प्रवृत्तिर् एवं प्रधानस्यापीति शङ्कार्थः । तत्रापि चेतनाधिष्ठितत्वं साध्यं, न च साध्येनैव व्यभिचारः, तथा सत्य् अनुमान-मात्रोच्छेद-प्रसङ्गात् , सर्वत्रास्य सुलभत्वात् । न चासाध्यम् । अत्रापि चेतनाधिष्ठानस्यागमसिद्धत्वात् । न च सपक्षेण व्यभिचार इति शङ्कानिराकरणस्यार्थः ।
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-केवलाचेतनस्य मृदादेर् अदृष्टापि प्रवृत्तिस् तथा-भूतस्यान्यस्य दृष्टेत्य-चेतन-कारणत्व-पक्षे ऽपि प्रवृत्तिः सम्भवतीति शङ्कित्वा परिहरति -  
-पयोम्बुवदिति ।
 </details>
 </details>
 
@@ -1565,45 +1550,6 @@ This argumentation, we reply, is unsound again; for as the adherents of both doc
 स्यादेतत् — यथा क्षीरमचेतनं स्वभावेनैव वत्सविवृद्ध्यर्थं प्रवर्तते, यथा च जलमचेतनं स्वभावेनैव लोकोपकाराय स्यन्दते, एवं प्रधानमचेतनं स्वभावेनैव पुरुषार्थसिद्धये प्रवर्तिष्यत इति। नैतत्साधूच्यते, यतस्तत्रापि पयोम्बुनोश्चेतनाधिष्ठितयोरेव प्रवृत्तिरित्यनुमिमीमहे, उभयवादिप्रसिद्धे रथादावचेतने केवले प्रवृत्त्यदर्शनात् ।
 </details>
 
-<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
-
-अनादि-जडस्य प्रवृत्तिश् चेतनादिना, प्रवृत्तित्वात् , रथादिप्रवृत्तिवदिति स्थितम् । तत्र क्षीरादौ व्यभिचारम् आशङ्क्य तस्यापि पक्ष-समत्वेनोक्तानुमानाद् आगमेन च साध्य-सिद्धिर् न व्यभिचार इति सूत्रं व्याचष्टे -  
-स्याद् एतद् इत्य्-आदिना ।
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**स्याद् एतद् इति ।**  
-सूत्रे शङ्काभागं विभजते -  
-स्याद् एतद् इति ।
-
-**स्वभावेनेति ।**  
-क्षीरस्यापि चेतनाधिष्ठितस्यैव प्रवृत्तिर् इत्य् आशङ्क्य विशिनष्टि -  
-स्वभावेनेति ।
-
-**वत्सेति ।**  
-तत्-प्रवृत्तेर् अर्थवत्त्वम् आह -  
-वत्सेति ।
-
-**यथा चेति ।**  
-केवल-चेतनस्याप्रवृत्तिरित्यत्र क्षीरे व्यभिचारम् उक्त्वा जले ऽपि व्यभिचारम् आह -  
-यथा चेति ।
-
-**एवम् इति ।**  
-दार्ष्टान्तिकम् आह -  
-एवम् इति ।  
-पुरुषार्थो भोगश् चापवर्गश् च ।
-
-**नैतदिति ।**  
-तत्रापीति परिहारमवतार्य व्याचष्टे -  
-नैतदिति ।
-
-**उभय-वादीति ।**  
-कथम् अनुमानमित्य् उक्ते तत्-प्रकारं सूचयति -  
-उभय-वादीति ।  
-विमता प्रवृत्तिश् चेतनाधिष्ठान-पूर्विका, अचेतन-प्रवृत्तित्वात् , सम्प्रतिपन्नप्रवृत्तिवदित्य् अनुमानात् पयोम्बुनोरपि पक्षान्तर्भावान्न व्यभिचाराशङ्केत्यर्थः ।
-</details>
-
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 इदु इरुक्कलाम्; असेदऩमाऩ पाल् कऩ्ऱिऩ् वळर्च्चिक्काग स्वबावत्तिऩालेये( ताऩागवे) ऎप्पडि पिरवर्त्तिक्किऱदो; असेदऩमाऩ जलम् स्वबावत्तिऩा लेये (ताऩागवे) जऩङ्गळिऩ् उबगारत्तिऱ्काग ओडुगिऱदु ऎप्पडियो; अव्विदम् असेदऩमाऩ पिरदाऩ मुम् स्वबावत्तिऩालेये पुरुषऩुक्कु पिरयोजऩम् एऱ्पडवेण्डियदऱ्काग पिरविरुत्तिक्कलाम् ऎऩ्ऱु।
@@ -1612,6 +1558,41 @@ This argumentation, we reply, is unsound again; for as the adherents of both doc
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 इदु सरियाग सॊल्लप्पडविल्लै। एऩॆऩ्ऱाल्, अङ्गेयुम् सेदऩऩाल् अदिष्टिदामायुळ्ळ पालुक्कुम्, जलत्तिऱ्कुम् ताऩ् पिरविरुत्ति ऎऩ्ऱु अऩुमाऩम् सॆय्गिऱोम्, वादम् सॆय्युम् इरुवरुक्कुम् पिरसित्तमायुळ्ळ वॆऱुम् असेदऩमाऩ रदम् मुदलियदिल् पिरविरुत्तियैक्काणाददिऩाल्।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
+
+अनादि-जडस्य प्रवृत्तिश् चेतनादिना, प्रवृत्तित्वात् , रथादिप्रवृत्तिवदिति स्थितम् । तत्र क्षीरादौ व्यभिचारम् आशङ्क्य तस्यापि पक्ष-समत्वेनोक्तानुमानाद् आगमेन च साध्य-सिद्धिर् न व्यभिचार इति सूत्रं व्याचष्टे -  
+स्याद् एतद् इत्य्-आदिना ।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+केवलाचेतनस्य मृदादेरदृष्टापि प्रवृत्तिस्तथाभूतस्यान्यस्य दृष्टेत्यचेतनकारणत्वपक्षेऽपि प्रवृत्तिः सम्भवतीति शङ्कित्वा परिहरति -  
+**पयोम्बुवदिति ।**
+
+सूत्रे शङ्काभागं विभजते -  
+**स्यादेतदिति ।**
+
+क्षीरस्यापि चेतनाधिष्ठितस्यैव प्रवृत्तिरित्याशङ्क्य विशिनष्टि -  
+**स्वभावेनेति ।**
+
+तत्प्रवृत्तेरर्थवत्त्वमाह -  
+**वत्सेति ।**
+
+केवलचेतनस्याप्रवृत्तिरित्यत्र क्षीरे व्यभिचारमुक्त्वा जलेऽपि व्यभिचारमाह -  
+**यथा चेति ।**
+
+दार्ष्टान्तिकमाह -  
+**एवमिति ।**  
+पुरुषार्थो भोगश्चापवर्गश्च ।
+
+तत्रापीति परिहारमवतार्य व्याचष्टे -  
+**नैतदिति ।**
+
+कथमनुमानमित्युक्ते तत्प्रकारं सूचयति -  
+**उभयवादीति ।**  
+विमता प्रवृत्तिश्चेतनाधिष्ठानपूर्विका, अचेतनप्रवृत्तित्वात् , सम्प्रतिपन्नप्रवृत्तिवदित्यनुमानात्पयोम्बुनोरपि पक्षान्तर्भावान्न व्यभिचाराशङ्केत्यर्थः ।
 </details>
 </details>
 
@@ -1651,6 +1632,16 @@ Vedāntin: This is not a correct statement, since we infer that even in those ca
 शास्त्रं च — ‘योऽप्सु तिष्ठन् … योऽपोऽन्तरो यमयति’ (बृ. उ. ३। ७। ४) ‘एतस्य वा अक्षरस्य प्रशासने गार्गि प्राच्योऽन्या नद्यः स्यन्दन्ते’ (बृ. उ. ३। ८। ९) इत्येवंजातीयकं समस्तस्य लोकपरिस्पन्दितस्येश्वराधिष्ठिततां श्रावयति। तस्मात्साध्यपक्षनिक्षिप्तत्वात्पयोम्बुवदित्यनुपन्यासः — चेतनायाश्च धेन्वाः स्नेहेच्छया पयसः प्रवर्तकत्वोपपत्तेः, वत्सचोषणेन च पयस आकृष्यमाणत्वात्। न चाम्बुनोऽप्यत्यन्तमनपेक्षा, निम्नभूम्याद्यपेक्षत्वात्स्यन्दनस्य; चेतनापेक्षत्वं तु सर्वत्रोपदर्शितम् ।
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+“ऎवर् जलत्तिल् इरुन्दुगॊण्डु ऎवर् जलत्तै उळ्ळे इरुप्पवराय् नियमऩम् सॆय्गिऱारो” (पिरुहत् III-७-४), "हे कार्क्कि, इन्द अक्षरत्तिऩ् आळुगैयिल् ताऩ्, किऴक्केयुळ्ळ मऱ्ऱ नदिगळ् पिरवहिक्किऩ्ऱऩ" (पिरुहत् III-८-९) ऎऩ्बदु पोलुळ्ळ सास्तिरमुम्, उलगत्तिलुळ्ळ असैवु ऎल्लावऱ्ऱिऱ्कुम् ईस्वरऩाल् अदिष्टिक्कप्पट्टिरुक्कुम् तऩ्मैयै सॊल्गिऱदु। आगैयाल् सादिक्कवेण्डिय पक्षत्तिल् अगप्पट्टु उळ्ळदाल् पाल् जलम् पोल् ऎऩ्बदु सरियाऩ वार्त्तैयिल्लै।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम्, सेदऩमायुळ्ळ पसुविऱ्कु (कऩ्ऱिडमुळ्ळ) अऩ्बिऩाल् एऱ्पडुम् विरुप्पत्तिऩाल् पालै पिरविरुत्तिक्कच् चॆय्युम् तऩ्मै पॊरुन्दुमादलालुम्, कऩ्ऱु उऱुञ्जुवदिऩाल् पाल् इऴुक्कप्पडुवदालुम् जलत्तिऱ्कुम्गूड पूरावुम् अबेक्षैयिल्लै ऎऩ्बदिल्लै। पिरवहिप्पदु पळ्ळमाऩबूमि मुदलियदै अबेक्षिप्पदाल् सेदऩऩै अबेक्षिक्कुम् तऩ्मैयो ऎल्लाविडत्तिलुम् काट्टप्पट्टदु।
+</details>
+
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 सपक्ष-निक्षिप्तत्वाद् इत्य् अपि द्रष्टव्यम् । ननु “उपसंहार-दर्शनात्”(ब्र. सू. २ । १ । २४) इत्य्-अत्रानपेक्षस्य प्रवृत्तिर् दर्शिता, इह तु सर्वस्य चेतनापेक्षा प्रवृत्तिः प्रतिपाद्यत इति कुतो न विरोध इत्य् अत आह
@@ -1672,45 +1663,28 @@ Vedāntin: This is not a correct statement, since we infer that even in those ca
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**शास्त्रं चेति ।**  
 किञ्च शास्त्रेण तत्रापि चेतनाधिष्ठितत्वस्य सिद्धत्वेन सपक्षत्वान्न व्यभिचार इत्याह -  
-शास्त्रं चेति ।
+**शास्त्रं चेति ।**
 
-**समस्तस्येति ।**  
 तस्यार्थं सङ्क्षिपति -  
-समस्तस्येति ।
+**समस्तस्येति ।**
 
-**तस्माद् इति ।**  
 शास्त्रानुमानाभ्यां सिद्धमर्थमुपसंहरति -  
-तस्माद् इति ।  
-साध्य-पक्ष-निक्षिप्तत्वं साध्यवति पक्षे प्रविष्टत्वम् एव । तच् च सपक्ष-निक्षिप्तत्वस्याप्युपलक्षणम् । अनुपन्यासो न व्यभिचार-भूमिर् इत्यर्थः ।
+**तस्मादिति ।**  
+साध्यपक्षनिक्षिप्तत्वं साध्यवति पक्षे प्रविष्टत्वमेव । तच्च सपक्षनिक्षिप्तत्वस्याप्युपलक्षणम् । अनुपन्यासो न व्यभिचारभूमिरित्यर्थः ।
 
-**चेतनायाश् चेति ।**  
-इतश् च क्षीर-दृष्टान्ते ऽपि व्यभिचारो नास्तीत्याह -  
-चेतनायाश् चेति ।
+इतश्च क्षीरदृष्टान्तेऽपि व्यभिचारो नास्तीत्याह -  
+**चेतनायाश्चेति ।**
 
-**वत्स-चोषणेनेति ।**  
-केवलाचेतनस्य पयसो न प्रवृत्तिरित्यत्र हेत्वन्तरम् आह -  
-वत्स-चोषणेनेति ।
+केवलाचेतनस्य पयसो न प्रवृत्तिरित्यत्र हेत्वन्तरमाह -  
+**वत्सचोषणेनेति ।**
 
-**न चेति ।**  
-अम्बु-दृष्टान्ते ऽपि सर्वथानपेक्षत्वं चेतनानपेक्षत्वं वा प्रवृत्ताव् इति विकल्प्याद्यं दूषयति -  
-न चेति ।
+अम्बुदृष्टान्तेऽपि सर्वथानपेक्षत्वं चेतनानपेक्षत्वं वा प्रवृत्ताविति विकल्प्याद्यं दूषयति -  
+**न चेति ।**
 
-**चेतनेति ।**  
 द्वितीयं निरस्यति -  
-चेतनेति ।  
+**चेतनेति ।**  
 उपदर्शितम् । शास्त्रेणेति शेषः ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-“ऎवर् जलत्तिल् इरुन्दुगॊण्डु ऎवर् जलत्तै उळ्ळे इरुप्पवराय् नियमऩम् सॆय्गिऱारो” (पिरुहत् III-७-४), "हे कार्क्कि, इन्द अक्षरत्तिऩ् आळुगैयिल् ताऩ्, किऴक्केयुळ्ळ मऱ्ऱ नदिगळ् पिरवहिक्किऩ्ऱऩ" (पिरुहत् III-८-९) ऎऩ्बदु पोलुळ्ळ सास्तिरमुम्, उलगत्तिलुळ्ळ असैवु ऎल्लावऱ्ऱिऱ्कुम् ईस्वरऩाल् अदिष्टिक्कप्पट्टिरुक्कुम् तऩ्मैयै सॊल्गिऱदु। आगैयाल् सादिक्कवेण्डिय पक्षत्तिल् अगप्पट्टु उळ्ळदाल् पाल् जलम् पोल् ऎऩ्बदु सरियाऩ वार्त्तैयिल्लै।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-मेलुम्, सेदऩमायुळ्ळ पसुविऱ्कु (कऩ्ऱिडमुळ्ळ) अऩ्बिऩाल् एऱ्पडुम् विरुप्पत्तिऩाल् पालै पिरविरुत्तिक्कच् चॆय्युम् तऩ्मै पॊरुन्दुमादलालुम्, कऩ्ऱु उऱुञ्जुवदिऩाल् पाल् इऴुक्कप्पडुवदालुम् जलत्तिऱ्कुम्गूड पूरावुम् अबेक्षैयिल्लै ऎऩ्बदिल्लै। पिरवहिप्पदु पळ्ळमाऩबूमि मुदलियदै अबेक्षिप्पदाल् सेदऩऩै अबेक्षिक्कुम् तऩ्मैयो ऎल्लाविडत्तिलुम् काट्टप्पट्टदु।
 </details>
 </details>
 
@@ -1732,6 +1706,11 @@ If, finally, our opponent should point to Sūtra II, 1, 24 as contradicting the 
 ‘उपसंहारदर्शनान्नेति चेन्न क्षीरवद्धि’ (ब्र. सू. २। १। २४) इत्यत्र तु बाह्यनिमित्तनिरपेक्षमपि स्वाश्रयं कार्यं भवतीत्येतल्लोकदृष्ट्या निदर्शितम्। शास्त्रदृष्ट्या पुनः सर्वत्रैवेश्वरापेक्षत्वमापद्यमानं न पराणुद्यते ॥ ३ ॥
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+"उबसम्हारम् काणप्पडुवदाल् इल्लैयॆऩ् ऱाल् इल्लै पाल् पोलल्लवा?” (सूत्रम् II - १-२४) ऎऩ्ऱविडत्तिलो वॆळियिलुळ्ळ निमित्तत्तै अबेक्षिक् कामलुम् कूड तऩ्ऩैये आसिरयित्तु कारियम् एऱ्पडुम् ऎऩ्ऱ इदु उलग तिरुष्टियाल् काट्टप्पट्टदु। सास्तिर तिरुष्टियालो ऎङ्गेयुमे एऱ्पडुगिऱ ईस्वरऩै अबेक्षिक्कुम् तऩ्मै मऱुक्कप्पडविल्लै।
+</details>
+
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 स्थूल-दर्शिलोकाभिप्रायानुरोधेन तद् उक्तं न तु परमार्थत इत्य् अर्थः ॥ ३ ॥
@@ -1745,19 +1724,14 @@ If, finally, our opponent should point to Sūtra II, 1, 24 as contradicting the 
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-सूत्र-कारस्य पूर्वापर-विरोधम् आशङ्क्य परिहरति -  
-उपसंहारेति ।  
-लोक-दृष्ट्या शास्त्र-दृष्टया चेति सूत्र-द्वयमविरुद्धमित्यर्थः ॥ ३ ॥
+सूत्रकारस्य पूर्वापरविरोधमाशङ्क्य परिहरति -  
+**उपसंहारेति ।**  
+लोकदृष्ट्या शास्त्रदृष्टया चेति सूत्रद्वयमविरुद्धमित्यर्थः ॥ ३ ॥
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 यद्यत् कार्यं, तच्चेतनाधिष्ठिताचेतनोपादानकं, न तु चेतनानधिष्ठिताचेतनोपादानकमित्यस्य वत्संविवृद्ध्यर्थं क्षीरप्रस्रवे जलस्यन्दने च व्यभिचारशङ्कानिवृत्त्यर्थमिदम् । पयोऽम्बुनोरपि पक्षसमत्वान्न तत्र व्यभिचारशङ्का दोषावहेति परिहाराभिप्रायः । तयोस्सपक्षतामप्याह—शास्त्रं चेत्यादिना । साध्यपक्षनिक्षिप्तत्वात् पक्षसमत्वान् सपक्षत्वाच्चेत्यपि द्रष्टव्यम् । ननु, ऽउपसंहारदर्शनान्नेति चेत् न क्षीरवद्धीऽत्यत्र क्षीरस्य दध्याद्याकारपरिणामे बाह्यं साधनं नापेक्षितमित्युक्तम् । इह तु कार्यमात्रे उपादानस्वरूपात् बहिर्भूतस्याधिष्ठातुरपेक्षोच्यत इति विरोध इत्याशङ्कयाह—उपसंहारदर्शनादिति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-"उबसम्हारम् काणप्पडुवदाल् इल्लैयॆऩ् ऱाल् इल्लै पाल् पोलल्लवा?” (सूत्रम् II - १-२४) ऎऩ्ऱविडत्तिलो वॆळियिलुळ्ळ निमित्तत्तै अबेक्षिक् कामलुम् कूड तऩ्ऩैये आसिरयित्तु कारियम् एऱ्पडुम् ऎऩ्ऱ इदु उलग तिरुष्टियाल् काट्टप्पट्टदु। सास्तिर तिरुष्टियालो ऎङ्गेयुमे एऱ्पडुगिऱ ईस्वरऩै अबेक्षिक्कुम् तऩ्मै मऱुक्कप्पडविल्लै।
 </details>
 </details>
 
@@ -1771,6 +1745,15 @@ If, finally, our opponent should point to Sūtra II, 1, 24 as contradicting the 
 <details><summary>Thibaut</summary>
 
 4. And because (the pradhāna), on account of there existing nothing beyond it, stands in no relation; (it cannot be active.)
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And because (the Pradhâna) is not dependent (on anything), there being no extraneous agency besides it, (its activity and non-activity cannot be explained).
+
+व्यतिरेकानवस्थिते: There being no extraneous agency besides it च and अनपेक्षत्वात् because it is not dependent.
+
+The Pradhâna of the Sânkhyas being inert, it cannot of itself start to be active, or when once set in motion, cease to be active of itself. So in the absence of an intelligent guiding principle it is impossible for the Sânkhyas to explain creation and dissolution at the beginning and end of a cycle, which they admit. The only other principle besides the Pradhâna that they admit is the Purusha or soul, but according to them it is not an agent, for it is indifferent. All other principles which they admit including even Karma are but products of the Pradhâna and as such cannot have any determining effect on it. Hence their position launches them into a contradiction.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1795,12 +1778,6 @@ If, finally, our opponent should point to Sūtra II, 1, 24 as contradicting the 
 
 यद्यपि साङ्ख्यानाम् अपि विचित्र-कर्म-वासना-वासितं प्रधानं साम्यावस्थायाम् अपि तथापि न कर्म-वासनाः सर्गस्येशते, किन्तु प्रधानम् एव स्वकार्ये प्रवर्तमानम् अधर्म-प्रतिबद्धं सन्न सुखमयीं सृष्टिं कर्तुमुत्सहत इति धर्मेणाधर्म-प्रतिबन्धो ऽपनीयते । एवम् अधर्मेण धर्म-प्रतिबन्धो ऽपनीयते दुःखमय्यां सृष्टौ । स्वयम् एव च प्रधानम् अनपेक्ष्य सृष्टौ प्रवर्तते । यथाहुः “निमित्तम् अप्रयोजकं प्रकृतीनां वरण-भेदस् तु ततः क्षेत्रिकवत्”(यो.सू. ४-३) इति । ततश् च प्रतिबन्धकापनय-साधने धर्माधर्म-वासने अपि संनिहिते इत्य् आगन्तोरपेक्षणीयस्याभावात् सदैव साम्येन परिणम् एत वैषम्येण वा, न त्वयं कादाचित्कः परिणाम-भेद उपपद्येत । ईश्वरस्य तु महामायस्य चेतनस्य लीलया वा यद् ऋच्छया वा स्वभाव-वैचित्र्याद् वा कर्म-परिपाकापेक्षस्य प्रवृत्तिनिवृत्ती उपपद्येते एवेति ॥ ४ ॥
 </details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-प्रधानस्य स्वातन्त्र्येण प्रवृत्त्य्-असम्भवे ऽपि धर्माद्य्-अपेक्षया प्रवृत्तिः स्याद् इत्य् आशङ्क्याह -  
-व्यतिरेकेति ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1819,9 +1796,19 @@ If, finally, our opponent should point to Sūtra II, 1, 24 as contradicting the 
 The three guṇas of the Sānkhyas when in a state of equipoise form the pradhāna. Beyond the pradhāna there exists no external principle which could either impel the pradhāna to activity or restrain it from activity. The soul (purusha), as we know, is indifferent, neither moves to--nor restrains from--action. As therefore the pradhāna stands in no relation, it is impossible to see why it should sometimes modify itself into the great principle (mahat) and sometimes not. The activity and non-activity (by turns) of the Lord, on the other hand, are not contrary to reason, on account of his omniscience and omnipotence, and his being connected with the power of illusion (māyā).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Pradhāna according to the Sāṁkhyas, consists of the three guṇas in a state of balance. Apart from these, nothing else exists externally to Pradhāna, on which it can depend for either impelling or stopping it. As for the (external) soul (puruṣa), it is a passive (witness), neither impelling nor stopping. Hence Pradhāna is without any other help, and being without help, it is wrong to maintain that it gets sometimes transformed into mahat etc., while at other times it does not.footnote{For there is no adventitious ground for these changes of mood, merit and demerit also being a part and parcel of Pradhāna, and not an extraneous compelling force.} But since God has omniscience, omnipotence, and the great power of Māyā, His engagement in or disengagement from activity presents no contradiction.
+</details>
+
 <details><summary>मूलम्</summary>
 
 साङ्ख्यानां त्रयो गुणाः साम्येनावतिष्ठमानाः प्रधानम्; न तु तद्व्यतिरेकेण प्रधानस्य प्रवर्तकं निवर्तकं वा किञ्चिद्बाह्यमपेक्ष्यमवस्थितमस्ति। पुरुषस्तूदासीनो न प्रवर्तको न निवर्तकः — इत्यतोऽनपेक्षं प्रधानम्। अनपेक्षत्वाच्च कदाचित्प्रधानं महदाद्याकारेण परिणमते, कदाचिन्न परिणमते, इत्येतदयुक्तम्। ईश्वरस्य तु सर्वज्ञत्वात्सर्वशक्तित्वान्महामायत्वाच्च प्रवृत्त्यप्रवृत्ती न विरुध्येते ॥ ४ ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+साङ्गियर्गळुक्कु मूऩ्ऱु कुणङ्गळुम् सममाग यिरुप्पदु पिरदाऩम्। अवैगळैत् तविर पिरदाऩत्तै पिरविरुत्तिक्कुम्बडि सॆय्यवो निविरुत्तिक्कुम्बडि सॆय्यवो वॆळियिलुळ्ळदाय् अबेक्षिक्कप्पडुवदाय् ऎदुवुम् इरुप्पदु इल्लै। पुरुषऩो, उदासीऩऩ्, पिरवर्त्तगऩुमिल्लै, निवर्त्तगऩुमिल्लै ऎऩ्बदिऩाल् पिरदाऩम् अबेक्षैयऱ्ऱदु। अबेक्षैयऱ्ऱु इरुप्पदि ऩालो, पिरदाऩम् सिल समयम् महत् मुदलाऩ रूबत्तुडऩ् परिणमिक्किऱदु। सिल समयम् परिणमिक्किऱदु इल्लै ऎऩ्ऱ इदु युक्तमिल्लै। ईस्वरऩुक्को सर्वक्ञरायिरुप्पदालुम्, सर्व सक्तियुळ्ळवरायिरुप् पदिऩालुम् महामायैयै उडैयवरायिरुप्पदालुम् पिरविरुत्ति निविरुत्तिगळ् विरोदप्पडादु।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -1833,40 +1820,32 @@ The three guṇas of the Sānkhyas when in a state of equipoise form the pradhā
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**साङ्ख्यानाम् इति ।**  
-व्यतिरेकानवस्थितिं दर्शयितुं पर-पक्षम् अनुवदति -  
-साङ्ख्यानाम् इति ।
+प्रधानस्य स्वातन्त्र्येण प्रवृत्त्यसम्भवेऽपि धर्माद्यपेक्षया प्रवृत्तिः स्यादित्याशङ्क्याह -  
+**व्यतिरेकेति ।**
 
-**नेत्यादिना ।**  
+व्यतिरेकानवस्थितिं दर्शयितुं परपक्षमनुवदति -  
+**साङ्ख्यानामिति ।**
+
 सम्प्रति व्यतिरेकानवस्थितिं दर्शयति -  
-नेत्यादिना ।  
-धर्मादेः सत्त्वे ऽपि प्रतिबन्ध-निवृत्तिमात्रोपयोगादकादाचित्कत्वाच् च न कादाचित्क-प्रवृत्त्यादि-प्रयोजकतेति भावः ।
+**नेत्यादिना ।**  
+धर्मादेः सत्त्वेऽपि प्रतिबन्धनिवृत्तिमात्रोपयोगादकादाचित्कत्वाच्च न कादाचित्कप्रवृत्त्यादिप्रयोजकतेति भावः ।
 
-**बाह्यम् इति ।**  
-किञ्च प्रधानान्तर्भूतत्वाद्धर्मादेर् न तत्-प्रवृत्ति-प्रयोजकत्वम् । न हि किञ्चिद् अपि प्रधानातिरिक्तं तन्-मते संमतम् अस्ति । न च तद् एव तत्-प्रवृत्त्यादौ प्रयोजकी-भवतीत्यभिप्रेत्याह -  
-बाह्यम् इति ।
+किञ्च प्रधानान्तर्भूतत्वाद्धर्मादेर्न तत्प्रवृत्तिप्रयोजकत्वम् । न हि किञ्चिदपि प्रधानातिरिक्तं तन्मते संमतमस्ति । न च तदेव तत्प्रवृत्त्यादौ प्रयोजकीभवतीत्यभिप्रेत्याह -  
+**बाह्यमिति ।**
 
-**पुरुषस्त्व् इति ।**  
-मा भूद्धर्मादि प्रधानस्य प्रवर्तकं निवर्तकं वा, पुरुषस् तु तथेत्याशङ्क्याह -  
-पुरुषस्त्व् इति ।
+मा भूद्धर्मादि प्रधानस्य प्रवर्तकं निवर्तकं वा, पुरुषस्तु तथेत्याशङ्क्याह -  
+**पुरुषस्त्विति ।**
 
-**इत्यत इति ।**  
-अपेक्षणीयाभावाद् अनपेक्षत्वे प्रधानस्यागन्तुक-प्रवृत्ति-निवृत्त्योर् अनुपपत्तिर् इति फलितम् आह -  
-इत्यत इति ।
+अपेक्षणीयाभावादनपेक्षत्वे प्रधानस्यागन्तुकप्रवृत्तिनिवृत्त्योरनुपपत्तिरिति फलितमाह -  
+**इत्यत इति ।**
 
-**ईश्वरस्येति ॥ ४ ॥**  
-पर-पक्षे ऽनुपपत्तिम् उक्त्वा स्व-पक्षम् उपपादयति -  
-ईश्वरस्येति ॥ ४ ॥
+परपक्षेऽनुपपत्तिमुक्त्वा स्वपक्षमुपपादयति -  
+**ईश्वरस्येति ॥ ४ ॥**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 न तद्व्यतिरेकण बाह्यं किञ्चिदपेक्ष्यमस्तीति । ननु, धर्माधर्मापेक्षास्ति । इयं हि तन्मतस्थितिः—धर्मकार्यमधर्मेण प्रतिबध्यते । धर्मेण तु प्रतिबन्धकस्याधर्मस्य निरासः क्रियते । एवमधर्मकार्यं धर्मेण प्रतिबध्यते । अधर्मेण धर्मनिरासः क्रियते । तथा च प्रतिबन्धकनिरासाय धर्माधर्मापेक्षा, न तु साक्षादेव कार्य इति चेत् , तथासति प्रलये धर्माधर्मयोरपि सत्त्वात् प्रतिबन्धकनिरासे कार्यं स्यादेवेति प्रलयानुपपत्तिरेव । ननु, तर्हि वेदान्तिनोऽपि प्रलयानुपपत्तिः । प्रलयेऽपि धर्माधर्मयोस्सम्भवात् । न च तयोः परिपाकाभावात् न तदानीं सृष्टिरिति वाच्यम् । परिपाकाभावस्य साङ्ख्यमतेऽपि वक्तुं शक्यत्वादित्यत आह—ईश्वरस्य त्विति । लोके हि कार्योपयोगी परिपाकः चेतनाधीनो दृष्टः । तथा च सिद्धान्ते ईश्वरसिसृक्षावशाद्धर्माधर्मयोः पाकः सम्भवति । साङ्ख्यमते तदसम्भवात् न तयोः पाक उपपद्यत इति भावः ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-साङ्गियर्गळुक्कु मूऩ्ऱु कुणङ्गळुम् सममाग यिरुप्पदु पिरदाऩम्। अवैगळैत् तविर पिरदाऩत्तै पिरविरुत्तिक्कुम्बडि सॆय्यवो निविरुत्तिक्कुम्बडि सॆय्यवो वॆळियिलुळ्ळदाय् अबेक्षिक्कप्पडुवदाय् ऎदुवुम् इरुप्पदु इल्लै। पुरुषऩो, उदासीऩऩ्, पिरवर्त्तगऩुमिल्लै, निवर्त्तगऩुमिल्लै ऎऩ्बदिऩाल् पिरदाऩम् अबेक्षैयऱ्ऱदु। अबेक्षैयऱ्ऱु इरुप्पदि ऩालो, पिरदाऩम् सिल समयम् महत् मुदलाऩ रूबत्तुडऩ् परिणमिक्किऱदु। सिल समयम् परिणमिक्किऱदु इल्लै ऎऩ्ऱ इदु युक्तमिल्लै। ईस्वरऩुक्को सर्वक्ञरायिरुप्पदालुम्, सर्व सक्तियुळ्ळवरायिरुप् पदिऩालुम् महामायैयै उडैयवरायिरुप्पदालुम् पिरविरुत्ति निविरुत्तिगळ् विरोदप्पडादु।
 </details>
 </details>
 
@@ -1925,8 +1904,8 @@ Nor is the spontaneous modification of the Pradhâna possible. If you cite grass
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-चेतनम् अचेतनं वा निमित्तम् अनपेक्ष्य प्रधानस्य परिणामो न युक्त इत्य् उक्तम् । इदानीं तद् अभावे ऽपि प्रवृत्तेर् दृष्टत्वात् कथम् अनुपपत्तिर् इत्याशङ्क्याह -  
-अन्यत्रेति ।
+चेतनमचेतनं वा निमित्तमनपेक्ष्य प्रधानस्य परिणामो न युक्त इत्युक्तम् । इदानीं तदभावेऽपि प्रवृत्तेर्दृष्टत्वात्कथमनुपपत्तिरित्याशङ्क्याह -  
+**अन्यत्रेति ।**
 </details>
 </details>
 
@@ -1959,6 +1938,11 @@ How is it known that grass etc. are not helped by other factors?
 स्यादेतत् — यथा तृणपल्लवोदकादि निमित्तान्तरनिरपेक्षं स्वभावादेव क्षीराद्याकारेण परिणमते, एवं प्रधानमपि महदाद्याकारेण परिणंस्यत इति। कथं च निमित्तान्तरनिरपेक्षं तृणादीति गम्यते ? निमित्तान्तरानुपलम्भात्। यदि हि किञ्चिन्निमित्तमुपलभेमहि, ततो यथाकामं तेन तेन तृणाद्युपादाय क्षीरं सम्पादयेमहि; न तु सम्पादयामहे। तस्मात्स्वाभाविकस्तृणादेः परिणामः। तथा प्रधानस्यापि स्यादिति ।
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इदु इरुक्कलाम्; पुल् तुळिर्जलम् मुदलियदु वेऱु निमित्तत्तै अबेक्षिक्कामल् स्वबावत्तिऩाले पाल् मुदलाऩ रूबत्तुडऩ् ऎप्पडि परिणमिक्किऱदो अप्पडिये पिरदाऩमुम् महत् मुदलाऩ रूबत्तुडऩ् परिणमिक्किऱदु, ऎऩ्ऱु पुल् मुदलियदु वेऱु निमित्तत्तै अबेक्षिक्काददु ऎऩ्ऱु। ऎप्पडि अऱियप्पडुगिऱदु? वेऱु निमित्तम् काणप्पडाददाल्। एदेऩुम् ऒरु निमित्तत्तैक् काणुवोमेयाऩाल् अदैक्कॊण्डु पुल् मुदलियदै ऎडुत्तु पालै इष्टप्पडि उण्डु पण्णिविडुवोम्। आऩाल् उण्डुबण्णुवदिल्लै। आगैयाल् पुल् मुदलियदिऩ् परिणामम् स्वबावत्तिलेये एऱ्पडुवदु। अप्पडिये पिरदाऩत्तिऱ्कुम् इरुक्कलाम् ऎऩ्ऱु।
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 उत्तरम् -  
@@ -1967,47 +1951,25 @@ How is it known that grass etc. are not helped by other factors?
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**स्याद् एतद् इति ।**  
-सूत्र-व्यावर्त्यामाशङ्काम् आह -  
-स्याद् एतद् इति ।
+सूत्रव्यावर्त्यामाशङ्कामाह -  
+**स्यादेतदिति ।**
 
-**कथम् इति ।**  
-दृष्टान्ते निरपेक्षत्व-निश्चयहेतुं पृच्छति -  
-कथम् इति ।
+दृष्टान्ते निरपेक्षत्वनिश्चयहेतुं पृच्छति -  
+**कथमिति ।**
 
-**निमित्तान्तरेति ।**  
 योग्यानुपलब्धेस्तथेत्याह -  
-निमित्तान्तरेति ।
+**निमित्तान्तरेति ।**
 
-**यदि हीति ।**  
-तद् अनुपलब्धिम् एव व्यतिरेक-द्वारा स्फोरयति -  
-यदि हीति ।
+तदनुपलब्धिमेव व्यतिरेकद्वारा स्फोरयति -  
+**यदि हीति ।**
 
-**तस्माद् इति ।**  
 योग्यानुपलब्ध्या निमित्तान्तराभावे सिद्धे फलितं दृष्टान्तमुपसंहृत्य दार्ष्टान्तिकमुपसंहरति -  
-तस्माद् इति ।
-
-**अत्रेति ।**  
-धेन्वाश्चेतनस्य क्षीर-परिणामे नास्ति कारणता किन्तु तृणाद्य्-उपयोगेनोपकारितेति चोद्यम् अनूद्य सूत्रम् अवतारयति -  
-अत्रेति ।
-
-**भवेद् इति ।**  
-‘न तृणादिवत्’ इति भागं विभजते -  
-भवेद् इति ।
-
-**कथम् इति ।**  
-आकाङ्क्षापूर्वकं सूत्रावयवमादत्ते -  
-कथम् इति ।
+**तस्मादिति ।**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 - स्वभावादेव क्षीराकारेण परिणमत इति । तथा च क्षीराकारपरिणतियोग्यपाकविशेषस्य तृणादिगतस्य चेतनाधिष्ठानं विनापि दर्शनात् न पाके सर्वत्र चेतनापेक्षेति शङ्काभिप्रायः । यनैव ह्युपयुक्तं तृणादीति । तथा च तृणादेरपि क्षीरादिपरिणामयोग्यपाकार्यं धेनुचैतन्यस्यापेक्षितत्वात् न तत्र व्यभिचार इति परिहाराभिप्रायः ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इदु इरुक्कलाम्; पुल् तुळिर्जलम् मुदलियदु वेऱु निमित्तत्तै अबेक्षिक्कामल् स्वबावत्तिऩाले पाल् मुदलाऩ रूबत्तुडऩ् ऎप्पडि परिणमिक्किऱदो अप्पडिये पिरदाऩमुम् महत् मुदलाऩ रूबत्तुडऩ् परिणमिक्किऱदु, ऎऩ्ऱु पुल् मुदलियदु वेऱु निमित्तत्तै अबेक्षिक्काददु ऎऩ्ऱु। ऎप्पडि अऱियप्पडुगिऱदु? वेऱु निमित्तम् काणप्पडाददाल्। एदेऩुम् ऒरु निमित्तत्तैक् काणुवोमेयाऩाल् अदैक्कॊण्डु पुल् मुदलियदै ऎडुत्तु पालै इष्टप्पडि उण्डु पण्णिविडुवोम्। आऩाल् उण्डुबण्णुवदिल्लै। आगैयाल् पुल् मुदलियदिऩ् परिणामम् स्वबावत्तिलेये एऱ्पडुवदु। अप्पडिये पिरदाऩत्तिऱ्कुम् इरुक्कलाम् ऎऩ्ऱु।
 </details>
 </details>
 
@@ -2054,6 +2016,11 @@ From the non-occurrence (of such a thing) elsewhere. For grass etc. eaten by a c
 अत्रोच्यते — भवेत्तृणादिवत्स्वाभाविकः प्रधानस्यापि परिणामः, यदि तृणादेरपि स्वाभाविकः परिणामोऽभ्युपगम्येत; न त्वभ्युपगम्यते, निमित्तान्तरोपलब्धेः। कथं निमित्तान्तरोपलब्धिः ? अन्यत्राभावात्। धेन्वैव ह्युपभुक्तं तृणादि क्षीरीभवति, न प्रहीणम् अनडुदाद्युपभुक्तं वा। यदि हि निर्निमित्तमेतत्स्यात् , धेनुशरीरसम्बन्धादन्यत्रापि तृणादि क्षीरीभवेत्। न च यथाकामं मानुषैर्न शक्यं सम्पादयितुमित्येतावता निर्निमित्तं भवति। भवति हि किञ्चित्कार्यं मानुषसम्पाद्यम् , किञ्चिद्दैवसम्पाद्यम्। मनुष्या अपि शक्नुवन्त्येवोचितेनोपायेन तृणाद्युपादाय क्षीरं सम्पादयितुम्। प्रभूतं हि क्षीरं कामयमानाः प्रभूतं घासं धेनुं चारयन्ति; ततश्च प्रभूतं क्षीरं लभन्ते। तस्मान्न तृणादिवत्स्वाभाविकः प्रधानस्य परिणामः ॥ ५ ॥
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अङ्गु सॊल्लप्पडुगिऱदु; पुल् मुदलियदिऱ्कुम् परिणामम् स्वबावसित्तम् ऎऩ्ऱु ऒप्पुक्कॊळ्ळप् पट्टाल्, पुल् मुदलियदुबोल पिरदाऩत्तिऱ्कुम् परिणामम् स्वाबाविगम् ऎऩ्ऱु आगुम्। आऩाल् ऒप्पुक् कॊळ्ळप्पडविल्लैये। वेऱु निमित्तम् काणुवदाल् ऎप्पडि वेऱु निमित्तम् काणप्पडुगिऱदु? "वेऱिडत्तिल् इल्लाददिऩाल्" पसुविऩाल् साप्पिडप्पट्ट पुल् मुदलि यदुदाऩ् पालाग आगिऱदु। ऎऱिन्दुविडप्पट्टदो काळै मुदलियदाल् साप्पिडप्पट्टदो आवदिल्लै। इदु निमित्त मऩ्ऩियिल् इरुक्कुमेयाऩाल् पसुविऩ् सरीरत्तिऩ् सम्बन्दत्तै तविर वेऱु इडत्तिलुम् कूड पुल् मुदलियदु पालाग आग वेण्डुम्। मऩिदर्गळाल् इष्टप् पडि सम्बादिक्क मुडियविल्लैयॆऩ्ऱ इव्वळविऩाल् निमित्तमऱ्ऱदॆऩ्ऱु एऱ्पडादु। सिल कार्यम् मऩिदर्गळाल् सम्बादिक्कत्तगुन्ददु। सिलदु तैवत्तऩाल् सम्बादिक्कत् तगुन्ददु ऎऩ्बदु पिरसित्तम्। मऩिदर्गळ्गूड तक्क उबायत्तिऩाल् पुल् मुदलियदै ऎडुत्तु पालै एऱ्पडुत् तिक्कॊळ्ळ मुडियुम्। एराळमाऩ पाल् वेण्डुगिऱवर्गळ् पसुवै एराळमाऩ पुल्लै मेयुम्बडि सॆय्गिऱार् कळल्लवा? अदिलिरुन्दु एराळमाऩ पालैयुम् अडैगिऱार्गळ्। आगैयाल् पुल् मुदलियदैप्पोल पिरदाऩत्तिऩ् परिणामम् स्वाबाविगम् इल्लै।
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अत्रोच्यत इति ।**  
@@ -2068,42 +2035,38 @@ From the non-occurrence (of such a thing) elsewhere. For grass etc. eaten by a c
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**धेन्वैवेति ।**  
-तृणादेः सर्वत्र वा क्षीरी-भावे निरपेक्षत्वं चेतने वेति विकल्प्याद्ये दोषम् आह -  
-धेन्वैवेति ।
+धेन्वाश्चेतनस्य क्षीरपरिणामे नास्ति कारणता किन्तु तृणाद्युपयोगेनोपकारितेति चोद्यमनूद्य सूत्रमवतारयति -  
+**अत्रेति ।**
 
-**न प्रहीणम् इति ।**  
-एव कार-व्यावर्त्यं कीर्तयति -  
-न प्रहीणम् इति ।
+‘न तृणादिवत्’ इति भागं विभजते -  
+**भवेदिति ।**
 
-**यदि हीति ।**  
-अनुडुहाद्य्-उपयुक्तम् इति तु भाष्य उपयुक्तत्वं नाशङ्कास्पदम् । एतद् एव व्यतिरेक-द्वारा विवृणोति -  
-यदि हीति ।
+आकाङ्क्षापूर्वकं सूत्रावयवमादत्ते -  
+**कथमिति ।**
 
-**न चेति ।**  
-क्षीरी-भवनं तृणादेर् एतदित्युच्यते यत् तु निमित्तान्तरोपलम्भे तेनैव निमित्तेन तृणान्य् उपादाय यथाकामं क्षीरं सम्पाद्यताम् इति, तत्राह -  
-न चेति ।
+तृणादेः सर्वत्र वा क्षीरीभावे निरपेक्षत्वं चेतने वेति विकल्प्याद्ये दोषमाह -  
+**धेन्वैवेति ।**
 
-**भवति हीति ।**  
-चेतनानपेक्षत्व-पक्षं प्रत्याह -  
-भवति हीति ।
+एवकारव्यावर्त्यं कीर्तयति -  
+**न प्रहीणमिति ।**
 
-**मनुष्या इति ।**  
-मनुष्याणां तृणादिना क्षीर-सम्पादनं दुष्करमित्य् उपेत्योक्तम् । इदानीं तद् एव नास्तीत्याह -  
-मनुष्या इति ।
+अनुडुहाद्युपयुक्तमिति तु भाष्य उपयुक्तत्वं नाशङ्कास्पदम् । एतदेव व्यतिरेकद्वारा विवृणोति -  
+**यदि हीति ।**
 
-**प्रभूतम् इति ।**  
-तेषामुचितोपायोपादानेन तृणान्यादाय क्षीर-सम्पादन-सामर्थ्यमेवोदाहरति -  
-प्रभूतम् इति ।
+क्षीरीभवनं तृणादेरेतदित्युच्यते यत्तु निमित्तान्तरोपलम्भे तेनैव निमित्तेन तृणान्युपादाय यथाकामं क्षीरं सम्पाद्यतामिति, तत्राह -  
+**न चेति ।**
 
-**तस्माद् इति ॥ ५ ॥**  
-तृणादेः स्वाभाविक-परिणामासम्भवे स्थिते फलितम् आह -  
-तस्माद् इति ॥ ५ ॥
-</details>
+चेतनानपेक्षत्वपक्षं प्रत्याह -  
+**भवति हीति ।**
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+मनुष्याणां तृणादिना क्षीरसम्पादनं दुष्करमित्युपेत्योक्तम् । इदानीं तदेव नास्तीत्याह -  
+**मनुष्या इति ।**
 
-अङ्गु सॊल्लप्पडुगिऱदु; पुल् मुदलियदिऱ्कुम् परिणामम् स्वबावसित्तम् ऎऩ्ऱु ऒप्पुक्कॊळ्ळप् पट्टाल्, पुल् मुदलियदुबोल पिरदाऩत्तिऱ्कुम् परिणामम् स्वाबाविगम् ऎऩ्ऱु आगुम्। आऩाल् ऒप्पुक् कॊळ्ळप्पडविल्लैये। वेऱु निमित्तम् काणुवदाल् ऎप्पडि वेऱु निमित्तम् काणप्पडुगिऱदु? "वेऱिडत्तिल् इल्लाददिऩाल्" पसुविऩाल् साप्पिडप्पट्ट पुल् मुदलि यदुदाऩ् पालाग आगिऱदु। ऎऱिन्दुविडप्पट्टदो काळै मुदलियदाल् साप्पिडप्पट्टदो आवदिल्लै। इदु निमित्त मऩ्ऩियिल् इरुक्कुमेयाऩाल् पसुविऩ् सरीरत्तिऩ् सम्बन्दत्तै तविर वेऱु इडत्तिलुम् कूड पुल् मुदलियदु पालाग आग वेण्डुम्। मऩिदर्गळाल् इष्टप् पडि सम्बादिक्क मुडियविल्लैयॆऩ्ऱ इव्वळविऩाल् निमित्तमऱ्ऱदॆऩ्ऱु एऱ्पडादु। सिल कार्यम् मऩिदर्गळाल् सम्बादिक्कत्तगुन्ददु। सिलदु तैवत्तऩाल् सम्बादिक्कत् तगुन्ददु ऎऩ्बदु पिरसित्तम्। मऩिदर्गळ्गूड तक्क उबायत्तिऩाल् पुल् मुदलियदै ऎडुत्तु पालै एऱ्पडुत् तिक्कॊळ्ळ मुडियुम्। एराळमाऩ पाल् वेण्डुगिऱवर्गळ् पसुवै एराळमाऩ पुल्लै मेयुम्बडि सॆय्गिऱार् कळल्लवा? अदिलिरुन्दु एराळमाऩ पालैयुम् अडैगिऱार्गळ्। आगैयाल् पुल् मुदलियदैप्पोल पिरदाऩत्तिऩ् परिणामम् स्वाबाविगम् इल्लै।
+तेषामुचितोपायोपादानेन तृणान्यादाय क्षीरसम्पादनसामर्थ्यमेवोदाहरति -  
+**प्रभूतमिति ।**
+
+तृणादेः स्वाभाविकपरिणामासम्भवे स्थिते फलितमाह -  
+**तस्मादिति ॥ ५ ॥**
 </details>
 </details>
 
@@ -2117,6 +2080,15 @@ From the non-occurrence (of such a thing) elsewhere. For grass etc. eaten by a c
 <details><summary>Thibaut</summary>
 
 6. Even if we admit (the Sānkhya position refuted in what precedes, it is invalidated by other objections) on account of the absence of a purpose (on the part of the pradhāna).
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+Even accepting (the Sânkhyan position with regard to the spontaneous modification of the Pradhâna, it cannot be the First Cause) because of the absence of any purpose.
+
+अभ्युपगमे Accepting अपि even अर्थाभावात् because of the absence of any purpose.
+
+Granting the spontaneity of the Pradhâna, it will lead to a contradiction in their philosophy. If the Pradhâna is active spontaneously, then this activity cannot have any purpose, which would contradict the Sânkhyan view that the modification of the Pradhâna is for the experience and Liberation of the soul. Moreover, the soul being perfect, it is already free and nothing can be added to or taken away from it. Hence the Pradhâna cannot be the First Cause.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2143,7 +2115,7 @@ From the non-occurrence (of such a thing) elsewhere. For grass etc. eaten by a c
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 प्रधानस्य स्वाभाविकीं प्रवृत्तिमुपेत्यापि दूषयति -  
-अभ्युपगमे ऽपीति ।
+**अभ्युपगमेऽपीति ।**
 </details>
 </details>
 
@@ -2164,9 +2136,21 @@ From the non-occurrence (of such a thing) elsewhere. For grass etc. eaten by a c
 Even if we, accommodating ourselves to your (the Sānkhya's) belief, should admit what has been disproved in the preceding Sūtra, viz. that the pradhāna is spontaneously active, still your opinion would lie open to an objection 'on account of the absence of a purpose.' For if the spontaneous activity of the pradhāna has, as you say, no reference to anything else, it will have no reference not only to any aiding principle, but also to any purpose or motive, and consequently your doctrine that the pradhāna is active in order to effect the purpose of man will become untenable.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+It has been established that Pradhāna has no natural tendency to act. If now as a concession to your belief we admit that Pradhāna has a spontaneous impulsion to act, still defects will persist.
+
+Why?
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वाभाविकी प्रधानस्य प्रवृत्तिर्न भवतीति स्थापितम्। अथापि नाम भवतः श्रद्धामनुरुध्यमानाः स्वाभाविकीमेव प्रधानस्य प्रवृत्तिमभ्युपगच्छेम, तथापि दोषोऽनुषज्येतैव। कुतः ? अर्थाभावात्। यदि तावत्स्वाभाविकी प्रधानस्य प्रवृत्तिर्न किञ्चिदन्यदिहापेक्षत इत्युच्यते, ततो यथैव सहकारि किञ्चिन्नापेक्षते एवं प्रयोजनमपि किञ्चिन्नापेक्षिष्यते — इत्यतः प्रधानं पुरुषस्यार्थं साधयितुं प्रवर्तत इतीयं प्रतिज्ञा हीयेत ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+पिरदाऩत्तिऩ् पिरविरुत्ति स्वबावत्तिऩालुळ्ळदु इल्लै ऎऩ्ऱु स्ताबिक्कप्पट्टदु। अप्पडियाऩालुम् उम्मुडैय सिरत्तैयै अऩुसरित्तु पिरदाऩत्तिऩ् पिरविरुत्ति स्वाबाविगम् ताऩ् ऎऩ्ऱु ऒप्पुक् कॊण्डालुम्, अप्पडियुम् तोषम् इरुन्दे तीरुम्। एऩ्? “पिरयोजऩमिल्लाददिऩाल्” पिरदाऩत्तिऩुडैय पिरविरुत्ति स्वाबाविगम् वेऱु ऎदैयुम् इङ्गे अबेक्षिक्किऱदिल्लै ऎऩ्ऱु सॊल्लप्पडुमेयाऩाल्, अप्पॊऴुदु ऎप्पडि सहायत्तिऱ्कु ऎदैयुम् अबेक्षिक् किऱदिल्लैयो। अव्विदमे पिरयोजऩत्तैयुम् अबेक्षिक्कादु ऎऩ्ऱु एऱ्पडुमाऩदिऩाल्, पिरदाऩम् पुरुषऩुक्कु पिरयोजऩत्तै सादित्तुक् कॊडुप् पदऱ्काग पिरविरुत्तिक्किऱदु ऎऩ्ऱ इन्द पिरदिक्ञै वीणाय् पोय्विडुम्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -2183,84 +2167,17 @@ Even if we, accommodating ourselves to your (the Sānkhya's) belief, should admi
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**स्वाभाविकीति ।**  
-वृत्तम् अनूद्याभ्युपगमे ऽपीति भागम् अपेक्षितं पूरयन्व्याकरोति -  
-स्वाभाविकीति ।
+वृत्तमनूद्याभ्युपगमेऽपीति भागमपेक्षितं पूरयन्व्याकरोति -  
+**स्वाभाविकीति ।**
 
-**कुत इति ।**  
-प्रश्न-पूर्वकं हेतुमादत्ते -  
-कुत इति ।
+प्रश्नपूर्वकं हेतुमादत्ते -  
+**कुत इति ।**
 
-**यदीति ।**  
-पराभिप्रायमनूद्य प्रयोजनापेक्षाभाव-प्रसङ्गाद् इत्य् एवं-परतया हेतुं व्याचष्टे -  
-यदीति ।
+पराभिप्रायमनूद्य प्रयोजनापेक्षाभावप्रसङ्गादित्येवंपरतया हेतुं व्याचष्टे -  
+**यदीति ।**
 
-**इत्यत इति ।**  
-प्रसङ्ग-फलं प्रतिज्ञाहानिं प्रदर्शयति -  
-इत्यत इति ।
-
-**स यदीति ।**  
-हेतोर् अर्थान्तरं वक्तुं शङ्कते -  
-स यदीति ।
-
-**तथापीति ।**  
-व्यवस्थापकाभावान्नैषा व्यवस्थेत्य्-अभिप्रेत्यार्थासम्भवाद् इति हेत्वर्थं वदन्विकल्पयति -  
-तथापीति ।
-
-**भोगश् चेद् इति ।**  
-आद्यमनूद्याक्षिपति -  
-भोगश् चेद् इति ।  
-अनाधेयातिशयस्य सुख-दुःख-प्राप्ति-परिहार-रूपातिशय-शून्यस्येत्यर्थः ।
-
-**अनिर्मोक्षेति ।**  
-भोगार्थैव प्रधानप्रवृत्तिरित्यत्र दोषान्तरम् आह -  
-अनिर्मोक्षेति ।  
-न हि निरतिशयस्य पुरुषस्य स्वारसिकौ भोगापवर्गावङ्गी-क्रियते । तेन प्रधान-प्रवृत्तेर् भोगैक-प्रयोजनत्वे हेत्वभावान्नैव पुंसो मोक्षः सेद्धुमर्हेदित्यर्थः ।
-
-**अपवर्गश् चेद् इति ।**  
-द्वितीयम् अनूद्य दूषयति -  
-अपवर्गश् चेद् इति ।  
-स्वरूपावस्थानस्य सद्-आतनत्वादित्यर्थः ।
-
-**शब्दादीति ।**  
-ननु बन्ध-प्रध्वंस-रूपापवर्गसिद्ध्यर्थंः प्रधान-प्रवृत्तिर् अर्थवतीति चेत् । न । प्रधानाविवेकं विना पुरुषे बन्धासिद्धेः । न च तदविवेक-निवृत्त्य्-अर्था तत्-प्रवृत्तिर् इति युक्तं, तथा सति हेत्व्-अभावाद् भोगाभाव-प्रसङ्गाद् इत्याह -  
-शब्दादीति ।  
-तद् उपलब्धेर् भोगत्वादित्यर्थः ।
-
-**उभयार्थतेति ।**  
-तृतीये ऽपि कतिपय-शब्दाद्य्-उपलब्धिर् वा समस्त तद् उपलब्धिर् वा भोग इति विकल्प्याद्ये सर्वेषामेकदैव मुक्तिः स्याद् इति मन्वानो द्वितीयं प्रत्याह -  
-उभयार्थतेति ।
-
-**न चेति ।**  
-औत्सुक्य-निवृत्त्य्-अर्था प्रधान-चेष्टेतीष्टत्वाद्यावद् औत्सुक्यं तत्-प्रवृत्तेर् नोक्ते दोषोऽस्तीत्याशङ्क्याह -  
-न चेति ।
-
-**न हीति ।**  
-ब्रह्म-सूत्रा भाष्या तद् धि प्रधानस्य वा पुरुषस्य वा । नाद्य इत्य् आह -  
-न हीति ।  
-औत्सुक्यापर-पर्याय-कुतूहलितायाश् चेतन-गामित्वावगमाद् इत्य् अर्थः ।
-
-**न चेति ।**  
-न द्वितीय इत्याह -  
-न चेति ।  
-स्वरसतो हि पुरुषो निर्मलो ऽभिलप्यते न तस्यौत्सुक्य-रूपम् अल-सम्बन्धः सिध्यति । तेन पुरुषस्यापि न सम्भवत्यौत्सुक्यमित्यर्थः ।
-
-**दृक्-शक्तीति ।**  
-अस्ति पुरुषस्य दृक्-शक्तिर् न च सा दृश्यम् अन्तरेणार्थवती, प्रधानस्य च सर्ग-शक्तिः सा सृष्टिं विनानर्थिका, तत्र चोभय-विध-शक्ति-वैयर्थ्य-परिहारार्थं प्रधान-प्रवृत्तिर् इति शङ्कते -  
-दृक्-शक्तीति ।
-
-**सर्गेति ।**  
-तर्हि शक्त्योर् नित्यत्वात् तद् अर्थवत्त्वाय सदा प्रधान-प्रवृत्तेर् मोक्षा-सिद्धिर् इति दूषयति -  
-सर्गेति ।
-
-**तस्माद् इति ॥ ६ ॥**  
-अर्थासम्भवान् निरपेक्षस्यैव प्रधानस्य प्रवृत्तिर् इत्य् एतदयुक्तमित्युपसंहरति -  
-तस्माद् इति ॥ ६ ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-पिरदाऩत्तिऩ् पिरविरुत्ति स्वबावत्तिऩालुळ्ळदु इल्लै ऎऩ्ऱु स्ताबिक्कप्पट्टदु। अप्पडियाऩालुम् उम्मुडैय सिरत्तैयै अऩुसरित्तु पिरदाऩत्तिऩ् पिरविरुत्ति स्वाबाविगम् ताऩ् ऎऩ्ऱु ऒप्पुक् कॊण्डालुम्, अप्पडियुम् तोषम् इरुन्दे तीरुम्। एऩ्? “पिरयोजऩमिल्लाददिऩाल्” पिरदाऩत्तिऩुडैय पिरविरुत्ति स्वाबाविगम् वेऱु ऎदैयुम् इङ्गे अबेक्षिक्किऱदिल्लै ऎऩ्ऱु सॊल्लप्पडुमेयाऩाल्, अप्पॊऴुदु ऎप्पडि सहायत्तिऱ्कु ऎदैयुम् अबेक्षिक् किऱदिल्लैयो। अव्विदमे पिरयोजऩत्तैयुम् अबेक्षिक्कादु ऎऩ्ऱु एऱ्पडुमाऩदिऩाल्, पिरदाऩम् पुरुषऩुक्कु पिरयोजऩत्तै सादित्तुक् कॊडुप् पदऱ्काग पिरविरुत्तिक्किऱदु ऎऩ्ऱ इन्द पिरदिक्ञै वीणाय् पोय्विडुम्।
+प्रसङ्गफलं प्रतिज्ञाहानिं प्रदर्शयति -  
+**इत्यत इति ।**
 </details>
 </details>
 
@@ -2295,6 +2212,11 @@ If both, then, on account of the infinite number of the objects of pradhāna to 
 <details><summary>मूलम्</summary>
 
 स यदि ब्रूयात् — सहकार्येव केवलं नापेक्षते, न प्रयोजनमपीति। तथापि प्रधानप्रवृत्तेः प्रयोजनं विवेक्तव्यम् — भोगो वा स्यात् , अपवर्गो वा, उभयं वेति। भोगश्चेत् — कीदृशोऽनाधेयातिशयस्य पुरुषस्य भोगो भवेत् ? अनिर्मोक्षप्रसङ्गश्च। अपवर्गश्चेत् — प्रागपि प्रवृत्तेरपवर्गस्य सिद्धत्वात्प्रवृत्तिरनर्थिका स्यात् , शब्दाद्यनुपलब्धिप्रसङ्गश्च। उभयार्थताभ्युपगमेऽपि भोक्तव्यानां प्रधानमात्राणामानन्त्यादनिर्मोक्षप्रसङ्ग एव ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+सहगारियायुळ्ळदैत्ताऩ् अबेक्षिक्किऱदिल् लैये तविर पिरयोजऩत्तैयुम् अबेक्षिक्कविल्लै यॆऩ्बदिल्लैयॆऩ्ऱु अवऩ् सॊऩ्ऩाल्, अप्पडियुम् पिरदाऩत्तिऩ् पिरविरुत्तिक्कुप् पिरयोजऩम् पोगमायि रुक्कलामा मोक्षमा अल्लदु इरण्डुमा ऎऩ्ऱु पिरित्तुक्काट्ट वेण्डुम्। पोगम् ऎऩ्ऱाल् ऎव्विद विसेषमुम् एऱ्ऱमुडियाद पुरुषऩुक्कु ऎव्विद पोगमाग इरुक्क मुडियुम्; (मेलुम् पिरदाऩम् पोगत्तैये कॊडुत्तुक् कॊण्डिरुक्किऱबडियाल्) मोक्षमेयिल्लै यॆऩ्ऱुम् एऱ्पट्टुविडुम्। मोक्षम् ऎऩ्ऱाल्, पिरविरुत् तिक्कु मुऩ्ऩालेये मोक्षम् सित्तमायिरुप्पदाल् पिरविरुत्ति पिरयोजऩमऱ्ऱदाग आगुम्; सप्तम् मुदलि यदै अऱिवदु ऎऩ्ऱ पोगम् एऱ्पडादु। इरण्डुविद पिरयोजऩङ्गळुम्दाऩ् ऎऩ्ऱु ऒप्पुक्कॊण्डालुम् अऩुबविक्क वेण्डियदायुळ्ळ पिरदाऩत्ताल् वरुम् पोग वस्तुक्कळुक्कु ऎल्लै यिल्लाददिऩाल् मोक्षम् किडैयादु ऎऩ्ऱे एऱ्पडुम्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -2377,14 +2299,37 @@ If both, then, on account of the infinite number of the objects of pradhāna to 
 मीयन्ते भुज्य्-अन्त इति मात्रा भोग्याः ।
 </details>
 
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+हेतोरर्थान्तरं वक्तुं शङ्कते -  
+**स यदीति ।**
+
+व्यवस्थापकाभावान्नैषा व्यवस्थेत्यभिप्रेत्यार्थासम्भवादिति हेत्वर्थं वदन्विकल्पयति -  
+**तथापीति ।**
+
+आद्यमनूद्याक्षिपति -  
+**भोगश्चेदिति ।**  
+अनाधेयातिशयस्य सुखदुःखप्राप्तिपरिहाररूपातिशयशून्यस्येत्यर्थः ।
+
+भोगार्थैव प्रधानप्रवृत्तिरित्यत्र दोषान्तरमाह -  
+**अनिर्मोक्षेति ।**  
+न हि निरतिशयस्य पुरुषस्य स्वारसिकौ भोगापवर्गावङ्गीक्रियते । तेन प्रधानप्रवृत्तेर्भोगैकप्रयोजनत्वे हेत्वभावान्नैव पुंसो मोक्षः सेद्धुमर्हेदित्यर्थः ।
+
+द्वितीयमनूद्य दूषयति -  
+**अपवर्गश्चेदिति ।**  
+स्वरूपावस्थानस्य सदातनत्वादित्यर्थः ।
+
+ननु बन्धप्रध्वंसरूपापवर्गसिद्ध्यर्थंः प्रधानप्रवृत्तिरर्थवतीति चेत् । न । प्रधानाविवेकं विना पुरुषे बन्धासिद्धेः । न च तदविवेकनिवृत्त्यर्था तत्प्रवृत्तिरिति युक्तं, तथा सति हेत्वभावाद्भोगाभावप्रसङ्गादित्याह -  
+**शब्दादीति ।**  
+तदुपलब्धेर्भोगत्वादित्यर्थः ।
+
+तृतीयेऽपि कतिपयशब्दाद्युपलब्धिर्वा समस्ततदुपलब्धिर्वा भोग इति विकल्प्याद्ये सर्वेषामेकदैव मुक्तिः स्यादिति मन्वानो द्वितीयं प्रत्याह -  
+**उभयार्थतेति ।**
+</details>
+
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 एवं साङ्ख्यमते जगद्रचना नोपपद्यते चेतनाधिष्ठानं विनेति ऽपयोऽम्बुवच्चेत्तत्रापिऽत्यन्तैस्त्रिभिः सूत्रैः प्रतिपादितम् । अनन्तरं द्वाभ्यां सूत्राभ्यां चेतनाधिष्ठानं विना सृष्टिप्रलयव्यवस्था नोपपद्यत इत्युक्तम् । अनेन तु सूत्रेण यत् साङ्ख्यैरुच्यते- चेतनानाधिष्ठितमेव प्रधानं पुरुषप्रयोजनाय प्रवर्तत इति, तन्निराक्रियते । तन्मते पुरुषप्रयोजनस्यैव निरूपणासम्भवादिति । भोगो वा स्यादिति । भोग एव वा स्यादपवर्ग एव वा स्यात्, उभयं वेति विकल्पार्थः । कीदृशो वानाधेयातिशयस्येति । भोगो हि सुखदुःखसाक्षात्काररूपो धर्मः । सोऽसङ्गे पुरुषे न सम्भवति । अनिर्मोक्षप्रसङ्गश्चेति । भोगार्थमेव प्रवृत्तेरुपगमात् । प्रागपि प्रवृत्तेरपवर्गस्येति । अपवर्गो हि पुरुषस्य स्वरूपेणावस्थितिः, सा नित्यसिद्धेति भावः । शब्दाद्यनुपलब्धिप्रसङ्गश्चेति । मोक्षार्थमेव प्रवृत्तत्वात् । ननु, पुरुषस्य दृक्छक्तिरस्ति । प्रधानस्य सर्गशक्तिरस्ति । तदुभयसार्थक्याय प्रधानं प्रवर्तते । अन्यथा हि सर्गाभावात् सर्गशक्तिवैयर्थ्यं स्यात् । सृष्ट्यभावे च विषयाभावेन तत्प्रकाशाभावात् दृक्छक्तिरपि व्यर्था भवेत् । अत उभयसार्थक्याय सर्ग इति शङ्कते -दृक्छक्तिसर्गशक्तीति । अनिर्मोक्षप्रसङ्ग एवेति । ननु, बुद्धौ चैतन्यप्रतिबिम्बात् पुरुषेण भेदाग्रहे सति बुद्धिस्सुखदुःखाद्यात्मना परिणमते । तद्दर्शनं भोगः । श्रवणमनननिदिध्यासनैः विवेके उत्पन्ने अविवेकानावृत्तौ तन्मूलसुखदुःखादिपरिणामाभावात्तद्दर्शनाभावेन स्वरूपावस्थानं मोक्ष उपपद्यत इति चेत्, न । सुखदुःखादिदर्शनस्य भोगस्य मोक्षोपायस्य बुद्धेर्विवेकस्य चासङ्गे पुरुषे असम्भवात् । न च भोगविवेकौ बुद्धिगतावेव पुरुषेण स्वस्मिन्नारोप्येते इति वाच्यम् । आरोपस्यापि असङ्गे पुरुषे असम्भवात् । न च सिद्धान्त इव द्वैतयाथार्थ्यवादिना अमृतस्यैव संसारस्य विवेकस्य तदारोपस्य चासङ्गे पुरुषे उपपत्तिरिति वक्तुं शक्यम् ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-सहगारियायुळ्ळदैत्ताऩ् अबेक्षिक्किऱदिल् लैये तविर पिरयोजऩत्तैयुम् अबेक्षिक्कविल्लै यॆऩ्बदिल्लैयॆऩ्ऱु अवऩ् सॊऩ्ऩाल्, अप्पडियुम् पिरदाऩत्तिऩ् पिरविरुत्तिक्कुप् पिरयोजऩम् पोगमायि रुक्कलामा मोक्षमा अल्लदु इरण्डुमा ऎऩ्ऱु पिरित्तुक्काट्ट वेण्डुम्। पोगम् ऎऩ्ऱाल् ऎव्विद विसेषमुम् एऱ्ऱमुडियाद पुरुषऩुक्कु ऎव्विद पोगमाग इरुक्क मुडियुम्; (मेलुम् पिरदाऩम् पोगत्तैये कॊडुत्तुक् कॊण्डिरुक्किऱबडियाल्) मोक्षमेयिल्लै यॆऩ्ऱुम् एऱ्पट्टुविडुम्। मोक्षम् ऎऩ्ऱाल्, पिरविरुत् तिक्कु मुऩ्ऩालेये मोक्षम् सित्तमायिरुप्पदाल् पिरविरुत्ति पिरयोजऩमऱ्ऱदाग आगुम्; सप्तम् मुदलि यदै अऱिवदु ऎऩ्ऱ पोगम् एऱ्पडादु। इरण्डुविद पिरयोजऩङ्गळुम्दाऩ् ऎऩ्ऱु ऒप्पुक्कॊण्डालुम् अऩुबविक्क वेण्डियदायुळ्ळ पिरदाऩत्ताल् वरुम् पोग वस्तुक्कळुक्कु ऎल्लै यिल्लाददिऩाल् मोक्षम् किडैयादु ऎऩ्ऱे एऱ्पडुम्।
 </details>
 </details>
 
@@ -2409,9 +2354,19 @@ It is, therefore, impossible to maintain that the pradhāna enters on its activi
 [^fn_335]: 373:3 The MSS. of Ānanda Giri omit saṁsārānu_kkh_edāt; the Bhāmatī's reading is: Sargaśaktyanu_kkh_edavad dr̥kśaktyanu_kkh_edāt.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Because of the absence of any purpose. If it be said that Pradhāna has a spontaneous tendency to act and that there is no need of any other auxiliary in this matter, then from this it will follow that just as Pradhāna does not require any help for its activity, so also it will not stand in need of any purpose as well; and thereby the proposition that Pradhāna acts for accomplishing the purposes of the soul will be set at naught. If, however, the opponent says that the need of any auxiliary alone is discarded, but not so any purpose, still we have to search for the purpose leading to Pradhāna's actions. This purpose may be experience (of joy and sorrow) or liberation, or both. If experience of pleasure and pain be the motive, then what kind of experience can be provided (by Pradhāna) for a soul which has no scope for its own perfection or imperfection (which such an experience can bring about)? Besides, liberation will become an impossibility.footnote{For Pradhāna will not be working for it.} If liberation be the purpose, then liberation being an accomplished factfootnote{The soul being naturally free.} even before Pradhāna acts, its engagement in activity will be useless. Moreover, there will be the contingency of an absence of the experience of sound etc.footnote{For Pradhāna, when acting for liberation, has no such purpose in view.} If both the purposes (experience and liberation) be admitted, still since the products of Pradhāna, which are to be experienced, are infinite, there will arise the predicament of non-release (from them, since the experience will be limitless). And the impulse to act cannot be for the sake of satisfying some desire (or curiosity), since neither the insentient Pradhāna can have any curiosity, nor can the partless and pure soul have it. If out of a fear that the powers of knowing and creating (that are present in the soul and Pradhāna respectively) will become infructuous (in the absence of objects and creation), Pradhāna be supposed to act, then just as the soul's power to know can never be eradicated, so also Pradhāna's power to create will continue interminably, so that the predicament of liberation becoming impossible will be just the same. Hence it is wrong to say that Pradhāna acts for the sake of the soul.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न चौत्सुक्यनिवृत्त्यर्था प्रवृत्तिः। न हि प्रधानस्याचेतनस्यौत्सुक्यं सम्भवति। न च पुरुषस्य दृक्शक्तिसर्गशक्तिवैयर्थ्यभयाच्चेत्प्रवृत्तिः, तर्हि दृक्शक्त्यनुच्छेदवत्सर्गशक्त्यनुच्छेदात्संसारानुच्छेदादनिर्मोक्षप्रसङ्ग एव। तस्मात्प्रधानस्य पुरुषार्था प्रवृत्तिरित्येतदयुक्तम् ॥ ६ ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+(विळैयाट्टैप्पोल) औत्सुक्यत्तै (पेरावलै) निवर्त्ति सॆय्वदै पिरयोजऩमाग उडैयदु पिरविरुत्ति ऎऩ्बदुमिल्लै। एऩॆऩ्ऱाल्, असेदऩमाऩ पिरदाऩत्तिऱ्कु औत्सुक्यम् (आवल्) सम्बविक्कादु; निर्मलऩाय् अंस मऱ्ऱवऩायिरुक्कुम् पुरुषऩुक्कुम् औत्सुक्यम् किडैयादु। पुरुषऩुडैय ञाऩसक्ति पिरदाऩत्तिऩ् स्रुष्टिक्कुम् सक्ति इवै कळुक्कु पिरयोजऩमिल्लात् तऩ्मैयेऱ्पडुमे यॆऩ्ऱ पयत्तिऩाल् पिरविरुत्ति ऎऩ्ऱाल्, अप्पॊऴुदु ञाऩसक्ति नासत्तैयडैयाददु पोल स्रुष्टि सक्तियुम् नासत्तै यडैयाददाल् संसारम् नासत्तैयडैयादु ऎऩ्बदि ऩाल् मोक्षम् एऱ्पडादु ऎऩ्ऱु एऱ्पडुम्। आगैयाल् पिरदाऩत्तिऱ्कु पुरुषऩुडैय पिरयोजऩत्तिऱ्काग पिरविरुत्ति ऎऩ्बदु युक्तमिल्लै।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -2435,9 +2390,27 @@ It is, therefore, impossible to maintain that the pradhāna enters on its activi
 दृक्-शक्तीति ॥६॥
 </details>
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-(विळैयाट्टैप्पोल) औत्सुक्यत्तै (पेरावलै) निवर्त्ति सॆय्वदै पिरयोजऩमाग उडैयदु पिरविरुत्ति ऎऩ्बदुमिल्लै। एऩॆऩ्ऱाल्, असेदऩमाऩ पिरदाऩत्तिऱ्कु औत्सुक्यम् (आवल्) सम्बविक्कादु; निर्मलऩाय् अंस मऱ्ऱवऩायिरुक्कुम् पुरुषऩुक्कुम् औत्सुक्यम् किडैयादु। पुरुषऩुडैय ञाऩसक्ति पिरदाऩत्तिऩ् स्रुष्टिक्कुम् सक्ति इवै कळुक्कु पिरयोजऩमिल्लात् तऩ्मैयेऱ्पडुमे यॆऩ्ऱ पयत्तिऩाल् पिरविरुत्ति ऎऩ्ऱाल्, अप्पॊऴुदु ञाऩसक्ति नासत्तैयडैयाददु पोल स्रुष्टि सक्तियुम् नासत्तै यडैयाददाल् संसारम् नासत्तैयडैयादु ऎऩ्बदि ऩाल् मोक्षम् एऱ्पडादु ऎऩ्ऱु एऱ्पडुम्। आगैयाल् पिरदाऩत्तिऱ्कु पुरुषऩुडैय पिरयोजऩत्तिऱ्काग पिरविरुत्ति ऎऩ्बदु युक्तमिल्लै।
+औत्सुक्यनिवृत्त्यर्था प्रधानचेष्टेतीष्टत्वाद्यावदौत्सुक्यं तत्प्रवृत्तेर्नोक्ते दोषोऽस्तीत्याशङ्क्याह -  
+**न चेति ।**
+
+ब्रह्मसूत्रा भाष्या तद्धि प्रधानस्य वा पुरुषस्य वा । नाद्य इत्याह -  
+**न हीति ।**  
+औत्सुक्यापरपर्यायकुतूहलितायाश्चेतनगामित्वावगमादित्यर्थः ।
+
+न द्वितीय इत्याह -  
+**न चेति ।**  
+स्वरसतो हि पुरुषो निर्मलोऽभिलप्यते न तस्यौत्सुक्यरूपमलसम्बन्धः सिध्यति । तेन पुरुषस्यापि न सम्भवत्यौत्सुक्यमित्यर्थः ।
+
+अस्ति पुरुषस्य दृक्शक्तिर्न च सा दृश्यमन्तरेणार्थवती, प्रधानस्य च सर्गशक्तिः सा सृष्टिं विनानर्थिका, तत्र चोभयविधशक्तिवैयर्थ्यपरिहारार्थं प्रधानप्रवृत्तिरिति शङ्कते -  
+**दृक्शक्तीति ।**
+
+तर्हि शक्त्योर्नित्यत्वात्तदर्थवत्त्वाय सदा प्रधानप्रवृत्तेर्मोक्षासिद्धिरिति दूषयति -  
+**सर्गेति ।**
+
+अर्थासम्भवान्निरपेक्षस्यैव प्रधानस्य प्रवृत्तिरित्येतदयुक्तमित्युपसंहरति -  
+**तस्मादिति ॥ ६ ॥**
 </details>
 </details>
 
@@ -2502,8 +2475,8 @@ The Sânkhyas hold that though the Purusha is itself inactive yet it can direct 
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-पुरुषस्य प्रवर्तकत्वं निरस्तम् अपि दृष्टान्तेन पुनर्-आशङ्क्य निरस्यति -  
-पुरुषाश्मवदिति ।
+पुरुषस्य प्रवर्तकत्वं निरस्तमपि दृष्टान्तेन पुनराशङ्क्य निरस्यति -  
+**पुरुषाश्मवदिति ।**
 </details>
 </details>
 
@@ -2540,6 +2513,16 @@ Opposition thus raises its head by relying on analogy.
 स्यादेतत् — यथा कश्चित्पुरुषो दृक्शक्तिसम्पन्नः प्रवृत्तिशक्तिविहीनः पङ्गुः अपरं पुरुषं प्रवृत्तिशक्तिसम्पन्नं दृक्शक्तिविहीनमन्धमधिष्ठाय प्रवर्तयति, यथा वा अयस्कान्तोऽश्मा स्वयमप्रवर्तमानोऽप्ययः प्रवर्तयति, एवं पुरुषः प्रधानं प्रवर्तयिष्यति — इति दृष्टान्तप्रत्ययेन पुनः प्रत्यवस्थानम्। अत्रोच्यते — तथापि नैव दोषान्निर्मोक्षोऽस्ति। अभ्युपेतहानं तावद्दोष आपतति, प्रधानस्य स्वतन्त्रस्य प्रवृत्त्यभ्युपगमात् , पुरुषस्य च प्रवर्तकत्वानभ्युपगमात्। कथं चोदासीनः पुरुषः प्रधानं प्रवर्तयेत् ? पङ्गुरपि ह्यन्धं पुरुषं वागादिभिः प्रवर्तयति। नैवं पुरुषस्य कश्चिदपि प्रवर्तनव्यापारोऽस्ति, निष्क्रियत्वान्निर्गुणत्वाच्च ।
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इदु इरुक्कलाम्: ञाऩसक्ति (पार्क्कुम् सक्ति)योडु कूडिय पिरविरुत्ति सक्तियऱ्ऱ (नडक्कुम् सक्ति) नॊण्डियाऩ ऒरु मऩिदऩ् पिरविरुत्ति सक्तियुळ्ळवऩाय् ञाऩसक्तियिल्लादवऩाय् कुरुडऩायिरुक्कुम् वेऱु मऩिदऩै आसिरयित्तुक् कॊण्डु (अवऩै) ऎव्विदम् पिरविरुत्तिक्कुम्बडि सॆय्गिऱाऩो; कान्दक्कल् ताऩ् पिरविरुत्तिक्कामलिरुन्द पोदिलुम् इरुम्बै ऎव्विदम् पिरविरुत्तिक्कुम्बडि सॆय्गिऱदो; अव्विदम् पुरुषऩ् पिरदाऩत्तै पिरविरुत्तिक्कुम्बडि सॆय्यलाम् ऎऩ्ऱु तिरुष्टान् दत्तै नम्बि मऱुबडियुम् आक्षेबम् वरलाम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अङ्गु सॊल्लप्पडुगिऱदु; "अप्पडियुम् कूड” तोषत्तिलिरुन्दु विडुबडुवदेयिल्लै ऒप्पुक् कॊण्डदै विडुवदाऩ तोषम् एऱ्पडुगिऱदु। स्वदन्दिरमायुळ्ळ पिरदाऩत्तिऱ्कु पिरविरुत्तियै ऒप्पुक्कॊण्डिरुप्पदालुम्। पुरुषऩुक्कु पिरविरुत् तिक्कच् चॆय्युम् तऩ्मै किडैयादु ऎऩ्ऱु ऒप्पुक्कॊण्डिरुप् पदालुम् सीऩऩायुळ्ळ पुरुषऩ् पिरदाऩत्तै ऎप्पडि पिरविरुत्तिक्कच् चॆय्य मुडियुम्? नॊण्डियायिरुप् पवऩुम् कुरुडऩाऩ मऩिदऩै पेच्चु मुदलियवैगळाल् पिरविरुत्तिक्कच् चॆय्गिऱाऩ्। पुरुषऩुक्को इव्विदम् पिरविरुत्तिक्कच् चॆय्युम् वियाबारम् ऎदुवुम् किडैयादु। सॆयलऱ्ऱवऩाऩदिऩालुम् कुणमऱ्ऱवऩाऩदिऩालुम्।
+</details>
+
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **कथं चोदासीन इति ।**  
@@ -2553,58 +2536,39 @@ Opposition thus raises its head by relying on analogy.
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**स्याद् एतद् इति ।**  
 चोद्यं विभजते -  
-स्याद् एतद् इति ।
+**स्यादेतदिति ।**
 
-**यथा वेति ।**  
-पङ्गोर् अपि वागादि-द्वारा प्रवर्तकत्व-सम्भवात्तद्विरहिणि पुरुषे न प्रवर्तकतेत्यपरितुष्यन्तं प्रत्याह -  
-यथा वेति ।
+पङ्गोरपि वागादिद्वारा प्रवर्तकत्वसम्भवात्तद्विरहिणि पुरुषे न प्रवर्तकतेत्यपरितुष्यन्तं प्रत्याह -  
+**यथा वेति ।**
 
-**एवम् इति ।**  
-दार्ष्टान्तिकम् आह -  
-एवम् इति ।
+दार्ष्टान्तिकमाह -  
+**एवमिति ।**
 
-**इति दृष्टान्तेति ।**  
-पुरुषस्तूदासीनो न प्रवर्तको नापि निवर्तक इत्य्-अत्रैव तत्-प्रवर्तकत्वे प्रत्युक्ते कथं पुनर्-आशङ्कोन्मिषेद् इत्य् आशङ्क्याह -  
-इति दृष्टान्तेति ।
+पुरुषस्तूदासीनो न प्रवर्तको नापि निवर्तक इत्यत्रैव तत्प्रवर्तकत्वे प्रत्युक्ते कथं पुनराशङ्कोन्मिषेदित्याशङ्क्याह -  
+**इति दृष्टान्तेति ।**
 
-**अत्रेति ।**  
-पूर्व-पक्षम् अनूद्य सिद्धान्तमवतार्यापेक्षितं पूरयन्व्याकरोति -  
-अत्रेति ।
+पूर्वपक्षमनूद्य सिद्धान्तमवतार्यापेक्षितं पूरयन्व्याकरोति -  
+**अत्रेति ।**
 
-**अभ्युपेतेति ।**  
-कथं दोषानिवृत्तिर् इत्य् आशङ्क्यापसिद्धान्तापत्तिं तावद् आह -  
-अभ्युपेतेति ।
+कथं दोषानिवृत्तिरित्याशङ्क्यापसिद्धान्तापत्तिं तावदाह -  
+**अभ्युपेतेति ।**
 
+पुरुषस्य प्रधानप्रवर्तकत्वमङ्गीकुर्वतस्तत्प्र वर्तकत्वानभ्युपगमस्यासिद्धिरित्याशङ्क्याह -  
 **कथं चेति ।**  
-पुरुषस्य प्रधान-प्रवर्तकत्वमङ्गीकुर्वतस् तत्-प्र वर्तकत्वानभ्युपगमस्यासिद्धिर् इत्य् आशङ्क्याह -  
-कथं चेति ।  
-न हि प्रवर्तकत्वमुदासीनस्य युक्तम् उदासीनत्व-व्याघातादित्यर्थः ।
+न हि प्रवर्तकत्वमुदासीनस्य युक्तमुदासीनत्वव्याघातादित्यर्थः ।
 
-**पङ्गुर्-अपीति ।**  
-पङ्गु-दृष्टान्तं विघट-यति -  
-पङ्गुर्-अपीति ।  
-पुरुषस्य प्रस्पन्द-प्रयत्न-व्यापार-राहित्यं वक्तुं हेतु-द्वयम् ।
+पङ्गुदृष्टान्तं विघटयति -  
+**पङ्गुरपीति ।**  
+पुरुषस्य प्रस्पन्दप्रयत्नव्यापारराहित्यं वक्तुं हेतुद्वयम् ।
 
-**नापीति ।**  
-अयस्कान्त-दृष्टान्तेन स्व-गत-व्यापारमन्तरेणापि पुरुषस्य प्रवर्तकत्वमुपदिष्टमित्याशङ्क्याह -  
-नापीति ।
+अयस्कान्तदृष्टान्तेन स्वगतव्यापारमन्तरेणापि पुरुषस्य प्रवर्तकत्वमुपदिष्टमित्याशङ्क्याह -  
+**नापीति ।**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 यदि चेतनाधिष्ठितमेवाचेतनं कार्यं रचयतीत्युच्यते, तथापि नालौकिक ईश्वरः कल्पनीयः । अपि तु क्षेत्रज्ञाधिष्ठितस्यैव प्रधानस्य कार्योत्पादकता भविष्यतीति शङ्कितुस्तात्पर्यम् । निष्क्रियत्वात् निर्गुणत्वाच्चेति । लोके हि चिकीर्षादिगुणयुक्तो यत्नाख्यान्तराक्रियावशात् बाह्यमचेतनं व्यापारयति चेतन इति प्रसिद्धम् । तत्र तु तदनङ्गीकारात् कथं पुरुषस्य प्रवर्तकतेति भावः ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इदु इरुक्कलाम्: ञाऩसक्ति (पार्क्कुम् सक्ति)योडु कूडिय पिरविरुत्ति सक्तियऱ्ऱ (नडक्कुम् सक्ति) नॊण्डियाऩ ऒरु मऩिदऩ् पिरविरुत्ति सक्तियुळ्ळवऩाय् ञाऩसक्तियिल्लादवऩाय् कुरुडऩायिरुक्कुम् वेऱु मऩिदऩै आसिरयित्तुक् कॊण्डु (अवऩै) ऎव्विदम् पिरविरुत्तिक्कुम्बडि सॆय्गिऱाऩो; कान्दक्कल् ताऩ् पिरविरुत्तिक्कामलिरुन्द पोदिलुम् इरुम्बै ऎव्विदम् पिरविरुत्तिक्कुम्बडि सॆय्गिऱदो; अव्विदम् पुरुषऩ् पिरदाऩत्तै पिरविरुत्तिक्कुम्बडि सॆय्यलाम् ऎऩ्ऱु तिरुष्टान् दत्तै नम्बि मऱुबडियुम् आक्षेबम् वरलाम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अङ्गु सॊल्लप्पडुगिऱदु; "अप्पडियुम् कूड” तोषत्तिलिरुन्दु विडुबडुवदेयिल्लै ऒप्पुक् कॊण्डदै विडुवदाऩ तोषम् एऱ्पडुगिऱदु। स्वदन्दिरमायुळ्ळ पिरदाऩत्तिऱ्कु पिरविरुत्तियै ऒप्पुक्कॊण्डिरुप्पदालुम्। पुरुषऩुक्कु पिरविरुत् तिक्कच् चॆय्युम् तऩ्मै किडैयादु ऎऩ्ऱु ऒप्पुक्कॊण्डिरुप् पदालुम् सीऩऩायुळ्ळ पुरुषऩ् पिरदाऩत्तै ऎप्पडि पिरविरुत्तिक्कच् चॆय्य मुडियुम्? नॊण्डियायिरुप् पवऩुम् कुरुडऩाऩ मऩिदऩै पेच्चु मुदलियवैगळाल् पिरविरुत्तिक्कच् चॆय्गिऱाऩ्। पुरुषऩुक्को इव्विदम् पिरविरुत्तिक्कच् चॆय्युम् वियाबारम् ऎदुवुम् किडैयादु। सॆयलऱ्ऱवऩाऩदिऩालुम् कुणमऱ्ऱवऩाऩदिऩालुम्।
 </details>
 </details>
 
@@ -2645,6 +2609,21 @@ Vedāntin: To this we reply that "even so", there is no escaping the defect. For
 नाप्ययस्कान्तवत्सन्निधिमात्रेण प्रवर्तयेत् , सन्निधिनित्यत्वेन प्रवृत्तिनित्यत्वप्रसङ्गात्। अयस्कान्तस्य त्वनित्यसन्निधेरस्ति स्वव्यापारः सन्निधिः, परिमार्जनाद्यपेक्षा चास्यास्ति — इत्यनुपन्यासः पुरुषाश्मवदिति। तथा प्रधानस्याचैतन्यात्पुरुषस्य चौदासीन्यात्तृतीयस्य च तयोः सम्बन्धयितुरभावात्सम्बन्धानुपपत्तिः। योग्यतानिमित्ते च सम्बन्धे योग्यतानुच्छेदादनिर्मोक्षप्रसङ्गः। पूर्ववच्चेहाप्यर्थाभावो विकल्पयितव्यः; परमात्मनस्तु स्वरूपव्यपाश्रयमौदासीन्यम् , मायाव्यपाश्रयं च प्रवर्तकत्वम् — इत्यस्त्यतिशयः ॥ ७ ॥
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अयस्कान्दम् पोल समीबत्तिलिरुप्पदिऩालेये पिरविरुत्तिक्कच् चॆय्यादु ऎप्पॊऴुदुम् समीबत्तिलिरुप् पदाल् पिरविरुत्तियुम् ऎप्पॊऴुदुमिरुक्कु मॆऩ्ऱु एऱ्पडु माऩदिऩाल्, अयस्कान्दत्तिऱ्को मुऩ्ऩिरुप्पदु नित्य मिल्लाददिऩाल् मुऩ्ऩिरुप्पदु अदऩ् वियाबारमागिऱदु। अदऱ्कु तुडैप्पदु मुदलियदिऩ् अबेक्षैयुमिरुक्किऱदु ऎऩ्बदिऩाल् "मऩिदऩ् कल्बोल" ऎऩ्ऱु सॊऩ्ऩदु सरियल्ल।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अप्पडिये पिरदाऩत्तिऱ्कु सैदऩ्यमिल्लाद तिऩालुम् पुरुषऩुक्कु उदासीऩत्तऩ्मै इरुप्पदालुम् इरण्डैयुम् सेर्त्तुवैक्कुम् मूऩ्ऱावदु किडैयाद तिऩालुम् (पिरदाऩम्, पुरुषऩ् इरण्डिऱ्कुम्) सम्बन्दम् पॊरुन्दादु। सम्बन्दम् योक्कियमायिरुक्कुम् तऩ्मैयै निमित्तमायुडैयदु ऎऩ्ऱाल्, योक्कियमायिरुक्कुम् तऩ्मैक्कु नासमिल्लाददिऩाल् मोक्षमिल्लैयॆऩ्ऱे एऱ्पडुम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अप्पडिये पिरदाऩत्तिऱ्कु सैदऩ्यमिल्लाद तिऩालुम् पुरुषऩुक्कु उदासीऩत्तऩ्मै इरुप्पदालुम् इरण्डैयुम् सेर्त्तुवैक्कुम् मूऩ्ऱावदु किडैयाद तिऩालुम् (पिरदाऩम्, पुरुषऩ् इरण्डिऱ्कुम्) सम्बन्दम् पॊरुन्दादु। सम्बन्दम् योक्कियमायिरुक्कुम् तऩ्मैयै निमित्तमायुडैयदु ऎऩ्ऱाल्, योक्कियमायिरुक्कुम् तऩ्मैक्कु नासमिल्लाददिऩाल् मोक्षमिल्लैयॆऩ्ऱे एऱ्पडुम्।
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **योग्यतेति ।**  
@@ -2664,59 +2643,35 @@ Vedāntin: To this we reply that "even so", there is no escaping the defect. For
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
+अयस्कान्तसंनिधावयोवत्कदाचिदेव संनिधौ सत्यपि प्रवृत्तिः स्यादित्याशङ्क्याह -  
 **अयस्कान्तस्येति ।**  
-अयस्कान्त-संनिधावयोवत्-कदाचिदेव संनिधौ सत्य् अपि प्रवृत्तिः स्याद् इत्याशङ्क्याह -  
-अयस्कान्तस्येति ।  
-परिमार्जनादीत्यादि-शब्देन मुखाभिमुख्य-सम्पादनं सङ्गृहीतम् ।
+परिमार्जनादीत्यादिशब्देन मुखाभिमुख्यसम्पादनं सङ्गृहीतम् ।
 
-**इत्य्-अनुपन्यास इति ।**  
-दृष्टान्त-दार्ष्टान्तिकयोर् वैषम्यम् उक्त्वा फलितम् आह -  
-इत्य्-अनुपन्यास इति ।
+दृष्टान्तदार्ष्टान्तिकयोर्वैषम्यमुक्त्वा फलितमाह -  
+**इत्यनुपन्यास इति ।**
 
+किञ्च प्रवर्त्यप्रवर्तकभावस्य सम्बन्धसापेक्षत्वात्प्रधाननिमित्तो वा पुरुषनिमित्तो वा तदुभयव्यतिरिक्तनिमित्तो वा सम्बन्धस्तयोरिति विकल्पयति -  
 **तथेति ।**  
-किञ्च प्रवर्त्य-प्रवर्तक-भावस्य सम्बन्ध-सापेक्षत्वात् प्रधान-निमित्तो वा पुरुष-निमित्तो वा तद् उभय-व्यतिरिक्त-निमित्तो वा सम्बन्ध-स्तयोर् इति विकल्पयति -  
-तथेति ।  
-सति विकल्प-त्रये सम्बन्धानुपपत्तिर् इति सम्बन्धः ।
+सति विकल्पत्रये सम्बन्धानुपपत्तिरिति सम्बन्धः ।
 
-**प्रधानस्येति ।**  
 नाद्य इत्याह -  
-प्रधानस्येति ।
+**प्रधानस्येति ।**
 
-**पुरुषस्येति ।**  
 न द्वितीय इत्याह -  
-पुरुषस्येति ।
+**पुरुषस्येति ।**
 
-**तृतीयस्येति ।**  
 न तृतीय इत्याह -  
-तृतीयस्येति ।
+**तृतीयस्येति ।**
 
-**योग्यतेति ।**  
-प्रधानस्याचेतनत्वादृश्यत्वे पुरुषस्य चेतनत्वाद् द्रष्टृत्वे योग्यतास्तीति तन्-निमित्तो द्रष्टृ-दृश्य्-अभाव एव सम्बन्धस् तयोर् इत्याशङ्क्याह -  
-योग्यतेति ।
+प्रधानस्याचेतनत्वादृश्यत्वे पुरुषस्य चेतनत्वाद्द्रष्टृत्वे योग्यतास्तीति तन्निमित्तो द्रष्टृदृश्यभाव एव सम्बन्धस्तयोरित्याशङ्क्याह -  
+**योग्यतेति ।**
 
-**पूर्ववच् चेति ।**  
-किञ्च यथा स्वाभाविक-प्रवृत्तिपक्षे विकल्प्यार्थाभावो दर्शितस् तथा पुरुष-सम्बन्धात् प्रधान-प्रवृत्तिपक्षे ऽपि भोगो वा फलम् अपवर्गो वा द्वयं वेत्येवं विकल्प्यार्थाभावो वक्तव्य इत्याह -  
-पूर्ववच् चेति ।
+किञ्च यथा स्वाभाविकप्रवृत्तिपक्षे विकल्प्यार्थाभावो दर्शितस्तथा पुरुषसम्बन्धात्प्रधानप्रवृत्तिपक्षेऽपि भोगो वा फलमपवर्गो वा द्वयं वेत्येवं विकल्प्यार्थाभावो वक्तव्य इत्याह -  
+**पूर्ववच्चेति ।**
 
-**परमात्मनस्त्व् इति ।**  
-नन्वयस्कान्त-दृष्टान्तावष्टम्भेन भवतापि परमात्मा कूटस्थ-नित्य एव प्रवर्तको ऽभ्युपगतस् तथा चोक्तनीत्या त्वत्-पक्षो ऽपि न सिध्यति, तत्राह -  
-परमात्मनस्त्व् इति ।  
-अतिशयः साङ्ख्याभिमतात् पुरुषाद् इति शेषः ॥ ७ ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अयस्कान्दम् पोल समीबत्तिलिरुप्पदिऩालेये पिरविरुत्तिक्कच् चॆय्यादु ऎप्पॊऴुदुम् समीबत्तिलिरुप् पदाल् पिरविरुत्तियुम् ऎप्पॊऴुदुमिरुक्कु मॆऩ्ऱु एऱ्पडु माऩदिऩाल्, अयस्कान्दत्तिऱ्को मुऩ्ऩिरुप्पदु नित्य मिल्लाददिऩाल् मुऩ्ऩिरुप्पदु अदऩ् वियाबारमागिऱदु। अदऱ्कु तुडैप्पदु मुदलियदिऩ् अबेक्षैयुमिरुक्किऱदु ऎऩ्बदिऩाल् "मऩिदऩ् कल्बोल" ऎऩ्ऱु सॊऩ्ऩदु सरियल्ल।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अप्पडिये पिरदाऩत्तिऱ्कु सैदऩ्यमिल्लाद तिऩालुम् पुरुषऩुक्कु उदासीऩत्तऩ्मै इरुप्पदालुम् इरण्डैयुम् सेर्त्तुवैक्कुम् मूऩ्ऱावदु किडैयाद तिऩालुम् (पिरदाऩम्, पुरुषऩ् इरण्डिऱ्कुम्) सम्बन्दम् पॊरुन्दादु। सम्बन्दम् योक्कियमायिरुक्कुम् तऩ्मैयै निमित्तमायुडैयदु ऎऩ्ऱाल्, योक्कियमायिरुक्कुम् तऩ्मैक्कु नासमिल्लाददिऩाल् मोक्षमिल्लैयॆऩ्ऱे एऱ्पडुम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अप्पडिये पिरदाऩत्तिऱ्कु सैदऩ्यमिल्लाद तिऩालुम् पुरुषऩुक्कु उदासीऩत्तऩ्मै इरुप्पदालुम् इरण्डैयुम् सेर्त्तुवैक्कुम् मूऩ्ऱावदु किडैयाद तिऩालुम् (पिरदाऩम्, पुरुषऩ् इरण्डिऱ्कुम्) सम्बन्दम् पॊरुन्दादु। सम्बन्दम् योक्कियमायिरुक्कुम् तऩ्मैयै निमित्तमायुडैयदु ऎऩ्ऱाल्, योक्कियमायिरुक्कुम् तऩ्मैक्कु नासमिल्लाददिऩाल् मोक्षमिल्लैयॆऩ्ऱे एऱ्पडुम्।
+नन्वयस्कान्तदृष्टान्तावष्टम्भेन भवतापि परमात्मा कूटस्थनित्य एव प्रवर्तकोऽभ्युपगतस्तथा चोक्तनीत्या त्वत्पक्षोऽपि न सिध्यति, तत्राह -  
+**परमात्मनस्त्विति ।**  
+अतिशयः साङ्ख्याभिमतात्पुरुषादिति शेषः ॥ ७ ॥
 </details>
 </details>
 
@@ -2730,6 +2685,15 @@ Vedāntin: To this we reply that "even so", there is no escaping the defect. For
 <details><summary>Thibaut</summary>
 
 8. And, again, (the pradhāna cannot be active) because the relation of principal (and subordinate matter) is impossible (between the three guṇas).
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And because the relation of principal (and subordinate) is impossible (among the Gunas, the Pradhâna cannot be active).
+
+अङ्गित्व-अनुपपत्ते: Owing to the impossibility of the relation of principal (and subordinate) च and.
+
+The Pradhâna, according to the Sânkhyas, consists of the three Gunas (constituents), Sattva, Rajas, and Tamas, which are independent of each other and in a state of equilibrium before creation. Creation begins when this equilibrium is upset and one Guna becomes more predominant than the other two. Equilibrium cannot be upset without any external force, nor can the Gunas, which are absolutely independent in the state of Pradhâna, take of themselves a subsidiary position to another Guna without losing their independence. Hence creation would be impossible.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2750,8 +2714,8 @@ Vedāntin: To this we reply that "even so", there is no escaping the defect. For
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-प्रधानस्य स्वाभाविकी पुरुष-संनिधेर् वा न प्रवृत्तिर् इत्युक्तम् । इदानीं कस्यचिद् गुणस्य प्राधान्यं कस्यचिद् उपसर्जनत्वम् इत्य् अपि वैषम्यम् अभ्युपगतं स्वतः परतो वा न सम्भवतीत्याह -  
-अङ्गित्वेति ।
+प्रधानस्य स्वाभाविकी पुरुषसंनिधेर्वा न प्रवृत्तिरित्युक्तम् । इदानीं कस्यचिद्गुणस्य प्राधान्यं कस्यचिदुपसर्जनत्वमित्यपि वैषम्यमभ्युपगतं स्वतः परतो वा न सम्भवतीत्याह -  
+**अङ्गित्वेति ।**
 </details>
 </details>
 
@@ -2772,9 +2736,19 @@ For the following reason also activity on the part of the pradhāna is not possi
 The condition of the pradhāna consists in the three guṇas, viz. goodness, passion, and darkness, abiding in themselves in a state of equipoise without standing to one another in the relation of mutual superiority or inferiority. In that state the guṇas cannot possibly enter into the relation of mutual subserviency because thereby they would forfeit their essential characteristic, viz. absolute independence. And as there exists no extraneous principle to stir up the guṇas, the production of the great principle and the other effects--which would acquire for its operative cause a non-balanced state of the guṇas--is impossible.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+For this additional reason no activity for Pradhāna is possible. The state of Pradhāna is a condition of balance of the three constituents (sattva, rajas, and tamas) continuing in their absolute intrinsic nature after giving up the reciprocal relation of predominance over or subordination to one another. There cannot be any relation of predominance or subordination among them in that state of their existence in their pristine nature which is independent of their reciprocal relation; for a contrary supposition will lead to a negation of their individual nature. And since there is no external factor to excite them, there can be no origin of mahat and the rest that results from the disturbance of the balance of the three constituents.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इतश्च न प्रधानस्य प्रवृत्तिरवकल्पते — यद्धि सत्त्वरजस्तमसामन्योन्यगुणप्रधानभावमुत्सृज्य साम्येन स्वरूपमात्रेणावस्थानम् , सा प्रधानावस्था। तस्यामवस्थायामनपेक्षस्वरूपाणां स्वरूपप्रणाशभयात्परस्परं प्रत्यङ्गाङ्गिभावानुपपत्तेः, बाह्यस्य च कस्यचित्क्षोभयितुरभावात् , गुणवैषम्यनिमित्तो महदाद्युत्पादो न स्यात् ॥ ८ ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इदिऩालुम् पिरदाऩत्तिऱ्कु पिरविरुत्ति युक्तमागादु; सत्वरजस्तमो कुणङ्गळुक्कुळ् ऒऩ्ऱुक्कॊऩ्ऱु उळ् पट्टदु मुक्यमायुळ्ळदु ऎऩ्ऱ तऩ्मैयै विट्टु सममाऩ स्वरूबमात्तिरमाग इरुप्पदु ऎदुवो अदु पिरदाऩत्तिऩ् निलै। अन्द निलैयिल् ऎदैयुम् अबेक्षिक् काद स्वरूबमुळ्ळवैगळुक्कु (कुणङ्गळुक्कु) स्वरूबत् तिऱ्कु नासम् एऱ्पट्टुविडुम् ऎऩ्ऱ पयत्तिऩाल् ऒऩ्ऱुक् कॊऩ्ऱु अङ्गम् अङ्गि ऎऩ्ऱ तऩ्मै पॊरुन्दादिऩाल्, कलक्कक्कूडियदाय् वॆळियिलुळ्ळदाय् ऎदुवुम् इल्लाददि ऩाल्, कुणङ्गळुक्कुळ् वैषम्यत्तै निमित्तमायुळ्ळ महत् मुदलियदिऩ् उत्पत्ति एऱ्पड मुडियादु
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -2801,32 +2775,23 @@ The condition of the pradhāna consists in the three guṇas, viz. goodness, pas
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**इतश् चेति ।**  
-चकार-सूचितां प्रतिज्ञां प्रकटीकरोति -  
-इतश् चेति ।
+चकारसूचितां प्रतिज्ञां प्रकटीकरोति -  
+**इतश्चेति ।**
 
-**यद्धीति ।**  
-पञ्चम्य्-अर्थम् एव दर्शयन् प्रधानावस्थाम् अनुवदति -  
-यद्धीति ।
+पञ्चम्यर्थमेव दर्शयन्प्रधानावस्थामनुवदति -  
+**यद्धीति ।**
 
-**तस्याम् इति ।**  
-सा च कूटस्था वा विकारिणी वेति विकल्प्याद्ये दोषम् आह -  
-तस्याम् इति ।  
-अनपेक्ष-स्वरूपाणां परस्परानपेक्षाणां गुण-प्रधानत्वहीनानामङ्गाङ्गित्वायोगात् कार्यानुत्पत्तिर् इत्यर्थः ।
+सा च कूटस्था वा विकारिणी वेति विकल्प्याद्ये दोषमाह -  
+**तस्यामिति ।**  
+अनपेक्षस्वरूपाणां परस्परानपेक्षाणां गुणप्रधानत्वहीनानामङ्गाङ्गित्वायोगात्कार्यानुत्पत्तिरित्यर्थः ।
 
-**बाह्यस्येति ॥ ८ ॥**  
 द्वितीयं दूषयति -  
-बाह्यस्येति ॥ ८ ॥
+**बाह्यस्येति ॥ ८ ॥**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 ‘व्यतिरेकानवस्थितेरि’ति सूत्रे प्रधानस्य साम्येनावस्थानरूपः प्रलयो नोपपद्यत इति उक्तम् । तत्रेयं परस्याशङ्का—अनुमानात् सिद्ध्यत् प्रधानमव्यक्तात्मकं साम्येनावस्थितं प्रलयकालवर्त्येव सिध्यति । तथा च प्रमाणसिद्धस्य तस्य कथं निरास इति । तत्रोत्तरं सूत्रम् । अनपेक्षस्वरूपाणामिति । प्रलये गुणाः परस्परापेक्षा न भवन्ति । अङ्गाङ्गिभावेन सर्गारम्भे परस्परापेक्षा भवन्ति । तथा च निरपेक्षस्वरूपाणां सतां सापेक्षत्वापत्तौ स्वरूपनाशो भवेत् । अतोऽङ्गाङ्गिभावानुपपत्तिः । बाह्यस्य च कस्यचित् क्षोभयितुरभावादिति । साम्यावस्थातः प्रच्युतिसम्पादकः क्षोभकः । तथा च निर्निमित्तवैषम्यं नोपपद्यत इति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इदिऩालुम् पिरदाऩत्तिऱ्कु पिरविरुत्ति युक्तमागादु; सत्वरजस्तमो कुणङ्गळुक्कुळ् ऒऩ्ऱुक्कॊऩ्ऱु उळ् पट्टदु मुक्यमायुळ्ळदु ऎऩ्ऱ तऩ्मैयै विट्टु सममाऩ स्वरूबमात्तिरमाग इरुप्पदु ऎदुवो अदु पिरदाऩत्तिऩ् निलै। अन्द निलैयिल् ऎदैयुम् अबेक्षिक् काद स्वरूबमुळ्ळवैगळुक्कु (कुणङ्गळुक्कु) स्वरूबत् तिऱ्कु नासम् एऱ्पट्टुविडुम् ऎऩ्ऱ पयत्तिऩाल् ऒऩ्ऱुक् कॊऩ्ऱु अङ्गम् अङ्गि ऎऩ्ऱ तऩ्मै पॊरुन्दादिऩाल्, कलक्कक्कूडियदाय् वॆळियिलुळ्ळदाय् ऎदुवुम् इल्लाददि ऩाल्, कुणङ्गळुक्कुळ् वैषम्यत्तै निमित्तमायुळ्ळ महत् मुदलियदिऩ् उत्पत्ति एऱ्पड मुडियादु
 </details>
 </details>
 
@@ -2873,12 +2838,6 @@ If it be inferred from the effects that the cause, the Pradhâna, consists of Gu
 अन्यथेति ।  
 अनपेक्ष-स्वभावाद् अन्यथा सापेक्षत्वेन गुणानाम् अनुमानात् पूर्व-सूत्रोक्तो दोषो न प्रसज्यते ।
 </details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-गुणानाम् अनपेक्ष-स्वभावत्वान्न स्वतो वैषम्यमित्य् अत्रासिद्धिम् आशङ्क्य परिहरति -  
-अन्यथेति ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2911,6 +2870,11 @@ Sāṁkhya: Even then, we shall draw the inference in a different way, so that t
 अथापि स्यात् — अन्यथा वयमनुमिमीमहे — यथा नायमनन्तरो दोषः प्रसज्येत। न ह्यनपेक्षस्वभावाः कूटस्थाश्चास्माभिर्गुणा अभ्युपगम्यन्ते, प्रमाणाभावात्। कार्यवशेन तु गुणानां स्वभावोऽभ्युपगम्यते। यथा यथा कार्योत्पाद उपपद्यते, तथा तथैतेषां स्वभावोऽभ्युपगम्यते; चलं गुणवृत्तमिति चास्त्यभ्युपगमः। तस्मात्साम्यावस्थायामपि वैषम्योपगमयोग्या एव गुणा अवतिष्ठन्त इति। एवमपि प्रधानस्य ज्ञशक्तिवियोगाद्रचनानुपपत्त्यादयः पूर्वोक्ता दोषास्तदवस्था एव ।
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अल्लदु, इन्द मुऩ् कण्ड तोषम् ऎप्पडि एऱ्पडादो अप्पडि वेऱुविदमाग अऩुमाऩम् सॆय्गिऱोम् ऎऩ्ऱिरुक्कलाम्। वेऱु ऎदैयुम् अबेक्षिक्काद स्वबावमुळ्ळवैगळाग कूडस्तङ्गळाग ऎङ्गळाल् कुणङ्गळ् ऒप्पुक्कॊळ्ळप्पडुवदिल्लै, पिरमाणमिल्लाददिऩाल्, आऩाल् कार्य वसत्तिऩाल् कुणङ्गळिऩ् स्वबावम् ऒप्पुक्कॊळ्ळप्पडुगिऱदु। ऎप्पडि ऎप्पडि कार्यत्तिऩ् उत्पत्ति पॊरुत्तमागुमो, अप्पडि अप्पडि अवैगळुडैय स्वबावम् ऒप्पुक् कॊळ्ळप्पडुगिऱदु। सलिप्पदु कुणङ्गळिऩ् स्वबावम् ऎऩ्ऱु ऒप्पुक्कॊळ्ळप्पट्टिरुक्किऱदु। अदिऩाल् सममायि रुक्कुम् निलैयिलुम् वैषम्यत्तै अडैय योक्किय तैयुळ्ळदागवे कुणङ्गळ् इरुक्किऩ्ऱऩ; ऎऩ्ऱु। इव्विदमाऩालुम्, पिरदाऩत्तिऱ्कु ञाऩसक्तियिल्लाद पडियाल् रसऩै पॊरुन्दादॆऩ्बदु मुदलाऩ मुऩ् सॊऩ्ऩ तोषङ्गळ् अप्पडियेयिरुक्कुम्।
+</details>
+
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अङ्गित्वानुपपत्ति-लक्षणो दोषस्तावन्न भवद्भिः शक्यः परिहर्तुम् इति वक्ष्यामः । अभ्युपगम्याप्यस्यादोषत्वमुच्यत इत्य् अर्थः । संप्रत्यङ्गित्वानुपपत्तिमुपपादयति
@@ -2934,52 +2898,38 @@ Sāṁkhya: Even then, we shall draw the inference in a different way, so that t
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**अथापीति ।**  
+गुणानामनपेक्षस्वभावत्वान्न स्वतो वैषम्यमित्यत्रासिद्धिमाशङ्क्य परिहरति -  
+**अन्यथेति ।**
+
 तत्रान्यथानुमितौ चेति भागं पूर्वपक्षत्वेन व्याकरोति -  
-अथापीति ।  
-निरपेक्षेषु गुणेषु गुण-प्रधान-भावानुपपत्तावपीति यावत् ।
+**अथापीति ।**  
+निरपेक्षेषु गुणेषु गुणप्रधानभावानुपपत्तावपीति यावत् ।
 
-**न हीति ।**  
-गुणानाम् अङ्गाङ्गित्वानुपपत्त्या महद्-आदि-कार्यानुत्पत्ति-रूपो दोषो यथा न भवति तथा मिथो ऽनपेक्षत्व-लक्षण-स्वभावाद् अन्यथा प्रकारान्तरेण गुणानन्योन्य-सापेक्षान् एव कल्पयामो ऽतो न प्राग् उक्त-दोष-प्रसक्तिर् इत्युक्तम् । प्रकारान्तरेण कल्पनाम् एव प्रकटयति -  
-न हीति ।
+गुणानामङ्गाङ्गित्वानुपपत्त्या महदादिकार्यानुत्पत्तिरूपो दोषो यथा न भवति तथा मिथोऽनपेक्षत्वलक्षणस्वभावादन्यथा प्रकारान्तरेण गुणानन्योन्यसापेक्षानेव कल्पयामोऽतो न प्रागुक्तदोषप्रसक्तिरित्युक्तम् । प्रकारान्तरेण कल्पनामेव प्रकटयति -  
+**न हीति ।**
 
-**कार्येति ।**  
 तेषां मिथः सापेक्षत्वे विकारित्वे च तुल्यं प्रमाणासत्त्वमित्याशङ्क्याह -  
-कार्येति ।
+**कार्येति ।**
 
-**यथा यथेति ।**  
-तथापि कथं मिथः सापेक्षत्वं विकारित्वं वा गुणानाम् इति, तत्राह -  
-यथा यथेति ।
+तथापि कथं मिथः सापेक्षत्वं विकारित्वं वा गुणानामिति, तत्राह -  
+**यथा यथेति ।**
 
-**चलम् इति ।**  
 अपसिद्धान्तं शङ्कित्वोक्तम् -  
-चलम् इति ।
+**चलमिति ।**
 
-**तस्माद् इति ।**  
-उक्तोपगम-फलम् आह -  
-तस्माद् इति ।
+उक्तोपगमफलमाह -  
+**तस्मादिति ।**
 
-**एवम् इति ।**  
-पूर्वपक्षम् अनूद्य ‘ज्ञशक्ति-वियोगात्’ इत्यादि व्याकुर्वन् परिहरति -  
-एवम् इति ।
+पूर्वपक्षमनूद्य ‘ज्ञशक्तिवियोगात्’ इत्यादि व्याकुर्वन्परिहरति -  
+**एवमिति ।**
 
-**ज्ञेति ।**  
-येन येन विना कार्यं नोपपद्यते तत्तदपि तद्-वशाद् एवानुमेयम् इत्य् आशङ्क्याह -  
-ज्ञेति ।
-
-**वैषम्येति ।**  
-अनन्तरोक्त-दोष-निरासं स्वीकृत्य व्यवहित-दोषापत्तिम् उक्त्वा संप्रत्यङ्गीकारं त्यजति -  
-वैषम्येति ।
+येन येन विना कार्यं नोपपद्यते तत्तदपि तद्वशादेवानुमेयमित्याशङ्क्याह -  
+**ज्ञेति ।**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 चलं गुणवृत्तमिति चेति । कदाचित् साम्यावस्था, कदाचिद्वैषम्यावस्थेति, चलस्वभावा गुणा इत्यर्थः । ज्ञशक्तिं ज्ञानशक्तिम् ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अल्लदु, इन्द मुऩ् कण्ड तोषम् ऎप्पडि एऱ्पडादो अप्पडि वेऱुविदमाग अऩुमाऩम् सॆय्गिऱोम् ऎऩ्ऱिरुक्कलाम्। वेऱु ऎदैयुम् अबेक्षिक्काद स्वबावमुळ्ळवैगळाग कूडस्तङ्गळाग ऎङ्गळाल् कुणङ्गळ् ऒप्पुक्कॊळ्ळप्पडुवदिल्लै, पिरमाणमिल्लाददिऩाल्, आऩाल् कार्य वसत्तिऩाल् कुणङ्गळिऩ् स्वबावम् ऒप्पुक्कॊळ्ळप्पडुगिऱदु। ऎप्पडि ऎप्पडि कार्यत्तिऩ् उत्पत्ति पॊरुत्तमागुमो, अप्पडि अप्पडि अवैगळुडैय स्वबावम् ऒप्पुक् कॊळ्ळप्पडुगिऱदु। सलिप्पदु कुणङ्गळिऩ् स्वबावम् ऎऩ्ऱु ऒप्पुक्कॊळ्ळप्पट्टिरुक्किऱदु। अदिऩाल् सममायि रुक्कुम् निलैयिलुम् वैषम्यत्तै अडैय योक्किय तैयुळ्ळदागवे कुणङ्गळ् इरुक्किऩ्ऱऩ; ऎऩ्ऱु। इव्विदमाऩालुम्, पिरदाऩत्तिऱ्कु ञाऩसक्तियिल्लाद पडियाल् रसऩै पॊरुन्दादॆऩ्बदु मुदलाऩ मुऩ् सॊऩ्ऩ तोषङ्गळ् अप्पडियेयिरुक्कुम्।
 </details>
 </details>
 
@@ -3013,13 +2963,6 @@ Vedāntin: Even so, the faults like the impossibility of sustaining design etc. 
 ज्ञशक्तिमपि त्वनुमिमानः प्रतिवादित्वान्निवर्तेत, चेतनमेकमनेकप्रपञ्चस्य जगत उपादानमिति ब्रह्मवादप्रसङ्गात्। वैषम्योपगमयोग्या अपि गुणाः साम्यावस्थायां निमित्ताभावान्नैव वैषम्यं भजेरन् , भजमाना वा निमित्ताभावाविशेषात्सर्वदैव वैषम्यं भजेरन् — इति प्रसज्यत एवायमनन्तरोऽपि दोषः ॥ ९ ॥
 </details>
 
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-विपक्षे दण्डम् आह -  
-भजमाना वेति ।  
-अनन्तरो दोषो महद्-आदि-कार्योत्पादा-योगः ॥ ९ ॥
-</details>
-
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 ञाऩसक्तियैयुम् अऩुमाऩम् सॆय्वदायिरुप् पवऩ् पिरदिवादित्तऩ्मैयिलिरुन्दु विलगिविडुवाऩ्, सेदऩमायुळ्ळ ऒऩ्ऱु पलवाग विस्तारत्तैयडैन् दिरुक्किऱ जगत्तिऱ्कु उबादाऩम् ऎऩ्ऱु पिरह्मत्तैच् चॊल्लुम् वादमे आगिविडुमाऩदिऩाल्,
@@ -3028,6 +2971,16 @@ Vedāntin: Even so, the faults like the impossibility of sustaining design etc. 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 वैषम्यत्तै अडैयक्कूडिय योक्कियदैयुळ् ळऩवाग इरुन्दालुम् कुणङ्गळ् सममायिरुक्कुम् निलैयिल् निमित्तमिल्लाददिऩाल् वैषम्यत्तै अडैयादु। अडैवदायिरुन्दालो, निमित्तमिल्लै यॆऩ्बदिल् वित्तियासमिल्लाददिऩाल् ऎप्पॊऴुदुमे वैषम्यत्तै अडैन्दिरुक्क वेण्डुमॆऩ्ऱ इन्द वेऱु तोषमुम् एऱ्पडुम्।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+अनन्तरोक्तदोषनिरासं स्वीकृत्य व्यवहितदोषापत्तिमुक्त्वा संप्रत्यङ्गीकारं त्यजति -  
+**वैषम्येति ।**
+
+विपक्षे दण्डमाह -  
+**भजमाना वेति ।**  
+अनन्तरो दोषो महदादिकार्योत्पादायोगः ॥ ९ ॥
 </details>
 </details>
 
@@ -3041,6 +2994,15 @@ Vedāntin: Even so, the faults like the impossibility of sustaining design etc. 
 <details><summary>Thibaut</summary>
 
 10. And moreover (the Sānkhya doctrine) is objectionable on account of its contradictions.
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+Also because of contradictions (the Sânkhyan theory) is inconsistent.
+
+विप्रतिषेधात् Because of contradictions च also असमञ्जसम् inconsistent.
+
+There are various contradictions in the Sânkhya philosophy, as, for example, sometimes the senses are said to be eleven and again they are said to be seven, again the Tanmâtras are said to be produced from Mahat in one place and in another place from Ahaṅkâra (Ego), and so on. Its differences with Sruti and Smriti are well known. Hence the doctrine of the Pradhâna of the Sânkhyas cannot be accepted.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3065,8 +3027,8 @@ Vedāntin: Even so, the faults like the impossibility of sustaining design etc. 
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-इतश् चासङ्गतं साङ्ख्य-मतमित्याह -  
-विप्रतिषेधाच् चेति ।
+इतश्चासङ्गतं साङ्ख्यमतमित्याह -  
+**विप्रतिषेधाच्चेति ।**
 </details>
 </details>
 
@@ -3093,9 +3055,19 @@ For these reasons also the Sānkhya system is objectionable.
 [^fn_339]: 376:3 Buddhi in the latter case being the generic name for buddhi, ahankāra, and manas.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+And this thesis of the Sāṁkhyas is self-contradictory. For sometimes they enumerate seven organs and sometimes eleven; similarly sometimes they teach about the origin of the subtle elements from mahat, and sometimes from the ego; so also sometimes they mention three internal organs, and sometimes one. And their opposition to the Upaniṣads, speaking of God as the cause, as also to the Smṛtis which follow the Upaniṣads, is a patent fact. For these reasons also the philosophy of the Sāṁkhyas is incoherent.
+</details>
+
 <details><summary>मूलम्</summary>
 
 परस्परविरुद्धश्चायं साङ्ख्यानामभ्युपगमः — क्वचित्सप्तेन्द्रियाण्यनुक्रामन्ति, क्वचिदेकादश; तथा क्वचिन्महतस्तन्मात्रसर्गमुपदिशन्ति, क्वचिदहंकारात्; तथा क्वचित्त्रीण्यन्तःकरणानि वर्णयन्ति, क्वचिदेकमिति। प्रसिद्ध एव तु श्रुत्येश्वरकारणवादिन्या विरोधस्तदनुवर्तिन्या च स्मृत्या। तस्मादप्यसमञ्जसं साङ्ख्यानां दर्शनमिति ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+साङ्गियर्गळुडैय इन्द कॊळ्गै ऒऩ्ऱुक् ॊऩ्ऱु विरुत्तमागवुमिरुक्किऱदु। ऒरु इडत्तिल् इन्दिरियङ्गळ् एऴु ऎऩ्ऱु ऎण्णुगिऱार्गळ्। ऒरु इडत्तिल् पदिऩॊऩ्ऱु ऎऩ्ऱु। अप्पडिये सिलविडङ्गळिल् तऩ्मात्तिरैगळुडैय स्रुष्टि महत्तिलिरुन्दु ऎऩ्गिऱार्गळ्, सिलविडङ्गळिल् अहङ्गारत्तिलिरुन्दु ऎऩ्ऱु। अप्पडिये सिलविडङ् गळिल् उळ् करुविगळ् मूऩ्ऱु ऎऩ्ऱु वर्णिक्किऱार्गळ्। सिलविडङ्गळिल् ऒऩ्ऱु ऎऩ्ऱु। ईसुवरऩैक् कारणमागच् चॊल्लुम् वेदत्तुडऩुम् अदै अऩुसरित्तिरुक्कुम् स्मिरुदियुडऩुम् विरोद मॆऩ्बदु पिरसित्तमे। अदिऩालुम् साङ्गियर्गळिऩ् तर्सऩम् सरियाऩदल्ल ऎऩ्ऱु।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -3125,42 +3097,40 @@ For these reasons also the Sānkhya system is objectionable.
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**परस्परेति ।**  
 सूत्रं विभजते -  
-परस्परेति ।
+**परस्परेति ।**
 
-**क्वचिद् इति ।**  
 विरोधमुदाहरति -  
-क्वचिद् इति ।  
-त्वङ्भात्रम् एव धीन्द्रियम् अनेक-रूपादिधीसमर्थं कर्मेन्द्रियाणि पञ्च मनश् चेति सप्तेन्द्रियाणीत्यर्थः ।
+**क्वचिदिति ।**  
+त्वङ्भात्रमेव धीन्द्रियमनेकरूपादिधीसमर्थं कर्मेन्द्रियाणि पञ्च मनश्चेति सप्तेन्द्रियाणीत्यर्थः ।
 
-**क्वचिद् इति ।**  
-पञ्च ज्ञानेन्द्रियाणि पञ्च कर्मेन्द्रियाण्येकादशं मन इत्य् एकादशेन्द्रियाणीत्याह -  
-क्वचिद् इति ।
+पञ्च ज्ञानेन्द्रियाणि पञ्च कर्मेन्द्रियाण्येकादशं मन इत्येकादशेन्द्रियाणीत्याह -  
+**क्वचिदिति ।**
 
+प्रकारान्तरेण विप्रतिषेधमाह -  
 **तथेति ।**  
-प्रकारान्तरेण विप्रतिषेधम् आह -  
-तथेति ।  
-तन्-मात्रा भूत-सूक्ष्माणि । बुद्धिर् अहङ्कारो मन इति त्रीणि । एकम् इति बुद्धिरेवोच्यते । मिथो-विरोध-समाप्तावितिशब्दः ।
+तन्मात्रा भूतसूक्ष्माणि । बुद्धिरहङ्कारो मन इति त्रीणि । एकमिति बुद्धिरेवोच्यते । मिथोविरोधसमाप्तावितिशब्दः ।
 
-**प्रसिद्ध इति ।**  
-विप्रतिषेध-शब्दस्यार्थान्तरम् आह -  
-प्रसिद्ध इति ।
+विप्रतिषेधशब्दस्यार्थान्तरमाह -  
+**प्रसिद्ध इति ।**
 
-**तस्माद् इति ।**  
-साङ्ख्य-वादस्योक्त-नीत्या भ्रान्ति-मूलत्वात् तदीय-न्याय-विरोधो न समन्वयस्येत्युपसंहरति -  
-तस्माद् इति ।
+साङ्ख्यवादस्योक्तनीत्या भ्रान्तिमूलत्वात्तदीयन्यायविरोधो न समन्वयस्येत्युपसंहरति -  
+**तस्मादिति ।**
+
+साङ्ख्यसमन्वयस्यासामञ्जस्यादुपेक्षणीयत्वे प्रतिबन्द्या साङ्ख्यश्चोदयति -  
+**अत्रेति ।**
+
+चोद्यं विवृणोति -  
+**नन्विति ।**
+
+सिद्धान्तस्यासामञ्जस्ये हेतुमाह -  
+**तप्येति ।**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 क्वचित् सप्तेन्द्रियाणीति । पञ्च कर्मेन्द्रियाणि, त्वगात्मकं ज्ञानेन्द्रियमेकमेव मनश्चेति सप्त । क्वचिदेकादशेति । पञ्च ज्ञानेन्द्रियाणि, पञ्च कर्मेन्द्रियाणि, मनश्चैकादश । क्वचिन्महत इति । महत्तत्त्वात्तन्मात्राणां शब्दस्पर्शरूपरसगन्धानां सर्गम् । क्वचित् त्रीणीति । मनो, बुद्धिः, अहंकार इति । क्वचिदेकमिति । मनोरूपम् । साङ्ख्यः अद्वैतमते प्रत्यक्षादिविरोधादसामञ्जस्यं शङ्कते—नन्वौपनिषदानामिति । तप्यतापकयोरिति । तापो दुःखं, तदाश्रयस्तप्यः । दुःखहेतुः तृष्णादिस्तापकः । तयोरात्मोपादानकत्वेनात्मनसकाशात् पृथग्भावानभ्युपगमादित्यर्थः । सङ्ग्रहवाक्यं विवृणोति-एकं हीति । ततः किं, तत्राह-यदि चैताविति । योऽपि जलवीचीति । ऽभोक्त्रापत्तेरविभागश्चेदिऽति सूत्र इत्यर्थः । अपि च तप्यतापकयोर्भेदो लोकप्रसिद्धः । सोऽपि नोपपद्यते । एकेन ब्रह्मणाऽभिन्नयोस्तयोः परस्परभेदस्यावश्यकत्वादित्याह-प्रसिद्धश्चायं तप्यतापकयोरिति । जात्यन्तरभावो भेदः । स नोपपद्यत इति शेषः । तप्यतापकस्वरूपं, तयोर्भेदं च विवृण्वन् तयोरेकब्रह्माभिन्नत्वे न केवलं प्रत्यक्षादिविरोधः, अपि तु मोक्षोऽप्यनुपपन्न इत्याह-तथा हीत्यादिना । अर्थः सुखसाधनं, सुखं च । अनर्थो दुःखसाधनं, दुःखं च । वैषयिकं च सुखं दुःखपर्यवसायित्वादुःखतुल्यम् । सर्वमेतत्तापकम् । तत्सम्बन्धी पुरुषः तप्यः । तथा च तप्यतापकयोर्भेद एकेनात्मना तयोरभिन्नत्वेन नोपपद्यते । आत्माभिन्नत्वे च तयोरात्मस्वरूपान्तर्भावात् तस्य च ज्ञानेनोच्छेत्तुमशक्यत्वान्मोक्षानुपपत्तिरिति ऽतथाहीत्यादेरत्रोच्यतऽ इत्यतः प्राक्तनस्य ग्रन्थस्यार्थः । परमार्थगत्या तप्यतापकभाव एव नास्ति । कस्याआनुपपत्तिरद्वैतवादिने प्रत्यापाद्यत इत्यभिप्रेत्य परिहरति-अत्रोच्यते-नैकत्वादिति । तर्हि तप्यतापकभावप्रसिद्धेः का गतिरिति पृच्छति-क पुनरिति । आविद्यकोऽयं तप्यतापकभाव इति वक्तुमुपक्रमतेकिं न पश्यसीति । संहतत्वं मिलितत्वम् । परमार्थत इति शेषः । सत्त्वं बुद्धिगतःसत्त्वांशः । स हि सुखादिदर्शनात्मना परिणमते । तापकं रज इति । बुद्धिगतो रजो᳙ऽशः । स हि रागाद्युत्पादनेन दुःखहेतुः । नित्यत्वाभ्युपगमादिति । रजोगुणे हि तापकः । स च नित्यस्सङ्ख्यायते । यद्यपि सत्त्वरजसोस्तप्यतापकयोः शक्तिर्नित्या, तथापि न मोक्षानुपपत्तिः । यदा हि तमस उद्रेको भवति, तदा बुद्धेरात्मना सह विवेकाग्रहो न भवति । तदा च सा रजो᳙ऽशेन दुःखादिजनिका तापहेतुर्भवति । दुःखदर्शनात्मना परिणतं सत्त्वं तप्यं भवति । यदा तु सत्त्वोद्रेकेणात्मना सह विवेको बुद्धौ भवति, तदा अविवेकनिवृत्तौ निमित्ताभावात्तप्यतापकभावश्शक्तिमात्रावशेषो भवति । न तु दुःखादिकं तद्दर्शनं वा । स एव मोक्ष इति शङ्कते -तप्यतापकशक्त्योर्नित्यत्वेऽपीति । निमित्तं तमस उद्रेकः । तत्कृतस्संयोगोऽविवेकः । तदपेक्षत्वात् फलजननाय । अदर्शनस्य तमसो नित्यत्वाभ्युपगमादिति । तथा च तमोगुणस्य नित्यतया नित्यमेवाविवेकस्स्यादित्यान्निर्मोक्षः । उद्भूत एव तमोगुणोऽविवेकहेतुः । उद्भवस्य चानियतत्वात् नानिर्मोक्ष इत्याशङ्क्याभिभनस्यानियतत्वादभिभूतस्यापि तमसः पुनरुद्भवान्मुक्तानामपि बन्धस्स्यादित्यभिप्रेत्याह -उद्भवाभिभवयोरनियतत्वादिति ।
 ॥ इति रचनानुपपत्त्यधिकरणम् ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-साङ्गियर्गळुडैय इन्द कॊळ्गै ऒऩ्ऱुक् ॊऩ्ऱु विरुत्तमागवुमिरुक्किऱदु। ऒरु इडत्तिल् इन्दिरियङ्गळ् एऴु ऎऩ्ऱु ऎण्णुगिऱार्गळ्। ऒरु इडत्तिल् पदिऩॊऩ्ऱु ऎऩ्ऱु। अप्पडिये सिलविडङ्गळिल् तऩ्मात्तिरैगळुडैय स्रुष्टि महत्तिलिरुन्दु ऎऩ्गिऱार्गळ्, सिलविडङ्गळिल् अहङ्गारत्तिलिरुन्दु ऎऩ्ऱु। अप्पडिये सिलविडङ् गळिल् उळ् करुविगळ् मूऩ्ऱु ऎऩ्ऱु वर्णिक्किऱार्गळ्। सिलविडङ्गळिल् ऒऩ्ऱु ऎऩ्ऱु। ईसुवरऩैक् कारणमागच् चॊल्लुम् वेदत्तुडऩुम् अदै अऩुसरित्तिरुक्कुम् स्मिरुदियुडऩुम् विरोद मॆऩ्बदु पिरसित्तमे। अदिऩालुम् साङ्गियर्गळिऩ् तर्सऩम् सरियाऩदल्ल ऎऩ्ऱु।
 </details>
 </details>
 
@@ -3191,9 +3161,19 @@ The system of the Vedāntins also, he says, must be declared to be objectionable
 [^fn_341]: 377:1 In the case of the lamp, light and heat are admittedly essential; hence the Vedāntin is supposed to bring forward the sea with its waves, and so on, as furnishing a case where attributes pass away while the substance remains.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+To this the Sāṁkhya says: Is not the philosophy of the followers of the Upaniṣads equally incoherent, since in this it is denied that the tormented (individual being) and the tormentor (world) belong to distinct categories? For when they postulate that the one Brahman, which is the Self of all, is the cause of the entire world-appearance, they have necessarily to admit that the afflicted and the afflicter are but two aspects of one and the same Self, and that they do not belong to different categories. If these two, the tormentor and the tormented, be but two aspects of the same Self, then that Self will never get freed from those two, so that the scripture teaching about right knowledge for the sake of getting rid of affliction will become useless. For a lamp possessed of the properties of heat and light cannot reasonably get freed from heat and light so long as it continues to be a lamp. As for the illustration of water, ripple, wave, foam, etc., even there, the same single water has the appearances of ripple etc. which merge and emerge for ever, so that in the case of the water as well, there can be no getting rid of these ripple etc. Moreover the tormentor and the tormented are well known in this world to belong to distinct categories. Thus it is that the seeker (who is afflicted by the desire) and the thing sought (which afflicts), are seen to be entirely different. If the thing sought did not differ in substance from the seeker, then the thing sought by any seeker being ever an accomplished fact for that seeker, he should have no desire for that thing, just as a lamp, that is nothing but light, has got its light ever present in itself so that it has no desire (i.e. need) for it; for a seeker desires something that is still unattained. And so also an object (of desire) will cease to be an object (unless there be a difference between the man and his object). And should it be ever coveted, the desire will be only about itself. But this does not accord with facts; for the terms seeker and the sought are relative expressions, they being mutually determined. A relation can subsist between two (mutually) related things, but not in a thing standing singly. Hence these seeker and the thing sought must be different and so also must be the detester and the thing detested. That which is favourable to the seeker is the desirable thing and that which is unfavourable is the undesirable thing. And a person becomes related to the desirable and the undesirable by turns. Since the desirable things are few, while the undesirable things are many, both the desirable and the undesirable are in effect a source of evil, and are hence called a source of torment. The tormented is the person who, though one, gets connected with each of these two by turns. If these afflicter and afflicted be identical, no liberation will be possible. But if they belong to different categories, then liberation may perchance be possible at times as a result of the removal of the causefootnote{Non-discrimination between the soul and the intellect. Bondage arises from this error of identity, and liberation from a knowledge of their difference. Bondage and liberation really belong to the intellect; but just like the figurative ascription of victory and defeat of the army to the king, bondage and liberation are asserted about the soul.} of their coming into contact.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत्राह — नन्वौपनिषदानामप्यसमञ्जसमेव दर्शनम् , तप्यतापकयोर्जात्यन्तरभावानभ्युपगमात्। एकं हि ब्रह्म सर्वात्मकं सर्वस्य प्रपञ्चस्य कारणमभ्युपगच्छताम् — एकस्यैवात्मनो विशेषौ तप्यतापकौ, न जात्यन्तरभूतौ — इत्यभ्युपगन्तव्यं स्यात्। यदि चैतौ तप्यतापकावेकस्यात्मनो विशेषौ स्याताम् , स ताभ्यां तप्यतापकाभ्यां न निर्मुच्येत — इति तापोपशान्तये सम्यग्दर्शनमुपदिशच्छास्त्रमनर्थकं स्यात्। न ह्यौष्ण्यप्रकाशधर्मकस्य प्रदीपस्य तदवस्थस्यैव ताभ्यां निर्मोक्ष उपपद्यते। योऽपि जलतरङ्गवीचीफेनाद्युपन्यासः, तत्रापि जलात्मन एकस्य वीच्यादयो विशेषा आविर्भावतिरोभावरूपेण नित्या एव इति, समानो जलात्मनो वीच्यादिभिरनिर्मोक्षः ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इङ्गु सॊल्लुगिऱाऩ् उबनिषत्तै ऒप्पुक् कॊळ्ळुबवर्गळुडैय तर्सऩमुम्, तबिक्कप्पडुवदु, तबिक्कच् चॆय्वदु ऎऩ्ऱु तऩित्तऩि इऩमायिरुप्पदै अङ्गीगरिक्काददिऩाल्, सरियाऩदिल्लैदाऩे? ऎल्ला स्वरूबमाय् ऒऩ्ऱाग इरुक्कुम् पिरह्मम् ऎल्ला जगत्तिऱ्कुम् कारणम् ऎऩ्ऱु ऒप्पुक्कॊळ्गिऱवर्गळुक्कु, ऒऩ्ऱागवेयिरुक्कुम् आत्मावुक्कु तबिक्कप्पडुवदु तबिक्कच्चॆय्वदु ऎऩ्ऱ विसेषङ्गळ् वॆव्वेऱु इऩत्तैच् चेर्न्ददिल्लैयॆऩ्ऱु ऒप्पुक्कॊळ्ळ वेण्डियदागुम्। इन्द तबिक्कप्पडुवदु तबिक्कच् चॆय्वदु ऎऩ्ऱ इरण्डुम् ऒरे आत्मावुक्कु विसेषमायिरुक्कुमे याऩाल्, अन्द तबिक्कप्पडुवदु तबिक्कच् चॆय्वदु ऎऩ्बदिलिरुन्दु अदु विडुबडवे मुडियादु ऎऩ्बदिऩाल्, ताबम् विलगुवदऱ्काग सम्यक् तर्सऩत्तै उबदेसिक्कुम् सास्तिरम् पिरयोजऩ मऱ्ऱदाग आगिविडुम्। उष्णत् तैयुम्, पिरगासत्तैयुम् स्वबावमाग उडैय तीबत्तिऱ्कु अन्निलैयिलेये यिरुक्कैयिल् अवैगळिलिरुन्दु विडुबडुवदु पॊरुन्दादल्लवा? जलम् तरङ्गम् अलैनुरै मुदलाऩदाग ऎदु सॊल्लप्पडुगिऱदो, अङ्गेयुम् जलस्वरूबमायुळ्ळ ऒऩ्ऱुक्के अलै मुदलियवैगळाऩ विसेषङ्गळ् तोऩ्ऱुवदु मऱैवदु ऎऩ्ऱ रूबत्तिऩाल् नित्यमे आवदाल् जलस्वरूबमा युळ्ळदिऱ्कु अलै मुदलियवैगळिलिरुन्दु विडुबडुव तिल्लैयॆऩ्बदु समाऩमागुम्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -3268,112 +3248,28 @@ The system of the Vedāntins also, he says, must be declared to be objectionable
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**अत्रेति ।**  
-साङ्ख्य-समन्वयस्यासामञ्जस्याद् उपेक्षणीयत्वे प्रतिबन्द्या साङ्ख्यश् चोदयति -  
-अत्रेति ।
-
-**नन्व् इति ।**  
-चोद्यं विवृणोति -  
-नन्व् इति ।
-
-**तप्येति ।**  
-सिद्धान्तस्यासामञ्जस्ये हेतुम् आह -  
-तप्येति ।
-
-**एकं हीति ।**  
 हेतुं साधयति -  
-एकं हीति ।
+**एकं हीति ।**
 
-**सर्वेति ।**  
-प्रपञ्चस्य ब्रह्मातिरेकात्कुतस् तद् ऐक्यं, तत्राह -  
-सर्वेति ।
+प्रपञ्चस्य ब्रह्मातिरेकात्कुतस्तदैक्यं, तत्राह -  
+**सर्वेति ।**
 
+तदपि कथं, तत्राह -  
 **सर्वस्येति ।**  
-तद् अपि कथं, तत्राह -  
-सर्वस्येति ।  
-न च तावेकस्य युक्तौ । पर-समवेत-क्रिया-फलशालि हि कर्म । ततस् तापकात् तप्यस्य भेदः, अन्यथा तद् भावायोगात्तदयोगे च व्यवहारे विरोधादयुक्तं त्वन्मतमित्य् अर्थः ।
+न च तावेकस्य युक्तौ । परसमवेतक्रियाफलशालि हि कर्म । ततस्तापकात्तप्यस्य भेदः, अन्यथा तद्भावायोगात्तदयोगे च व्यवहारे विरोधादयुक्तं त्वन्मतमित्यर्थः ।
 
-**यदीति ।**  
-एकस्यैवात्मनश् चेतनाचेतनात्मत्वात्तप्यतापक-व्यवहार-सिद्धौ नासामञ्जस्यम् इत्य् आशङ्क्याह -  
-यदीति ।
+एकस्यैवात्मनश्चेतनाचेतनात्मत्वात्तप्यतापकव्यवहारसिद्धौ नासामञ्जस्यमित्याशङ्क्याह -  
+**यदीति ।**
 
-**स इति ।**  
-किं तयोर् आत्म-रूपत्वं तद् धर्मत्वं वेति विकल्प्याद्यं प्रत्याह -  
-स इति ।
+किं तयोरात्मरूपत्वं तद्धर्मत्वं वेति विकल्प्याद्यं प्रत्याह -  
+**स इति ।**
 
-**न हीति ।**  
-द्वितीये ऽपि तयोः स्वरूपान्तर्भावो बहिर्-भावो वा ? प्रथमे प्राग्-उक्त-दोषानुषक्तिं दृष्टान्तेन स्पष्टयति -  
-न हीति ।
+द्वितीयेऽपि तयोः स्वरूपान्तर्भावो बहिर्भावो वा ? प्रथमे प्रागुक्तदोषानुषक्तिं दृष्टान्तेन स्पष्टयति -  
+**न हीति ।**
 
+औष्ण्यप्रकाशयोः स्वरूपत्वात्ताभ्यां दीपस्यानिर्मोक्षेऽपि तप्यतापकयोर्वीचीतरङ्गादिवद्धर्म्यनन्तर्भावाद्धर्मिणस्ताभ्यां पृथक्त्वान्नानिर्मुक्तिरिति पक्षान्तरमाशङ्क्याह -  
 **योऽपीति ।**  
-औष्ण्य-प्रकाशयोः स्वरूपत्वात्ताभ्यां दीपस्यानिर्मोक्षे ऽपि तप्यतापकयोर्वीचीतरङ्गादिवद्धर्म्य्-अनन्तर्भावाद्धर्मिणस्ताभ्यां पृथक्त्वान्नानिर्मुक्तिर् इति पक्षान्तरमाशङ्क्याह -  
-योऽपीति ।  
-वीचीतरङ्गादीनां जल-धर्मत्वे ऽपि तेभ्यो जलं पृथगिष्टं तथा तप्यतापकयोर् आत्म-धर्मत्वे ऽपि ताभ्याम् आत्मा पृथग् इति योऽपि मोक्ष-सम्भावनार्थम् उपन्यासः, तत्रापि जलात्मनो वीच्यादिभिरनिर्मोक्षस्तेषां तत्-सम्बन्धित्वेनाविर्भावादिना सदा सत्त्वात् , तथाऽऽत्मन्यपि तप्यतापकयोर् उद्भवादिना नित्यत्वाद् आत्मनस् ताभ्याम् अनिर्मोक्षान् मोक्ष-शास्त्रानर्थक्यमित्यर्थः ।
-
-**प्रसिद्धश् चेति ।**  
-कर्म-कर्तृत्वात्तप्यतापकयोर्भिन्नत्ववत् प्रसिद्धत्वाद् अपि तयोर्भिन्नत्वमित्याह -  
-प्रसिद्धश् चेति ।
-
-**तथा हीति ।**  
-लौकिकीं प्रसिद्धिं प्रकटयति -  
-तथा हीति ।
-
-**अर्थीति ।**  
-अर्थी तप्यस्तापकश्चार्थस् तयोर् भेदे तावद् अनुभवम् आह -  
-अर्थीति ।
-
-**यदीति ।**  
-तत्रैव युक्तिम् आह -  
-यदीति ।
-
-**यस्येति ।**  
-तयोर्भेदानुपगमे ऽर्थस्यार्थि-मात्रत्वमर्थिनो वार्थमात्रत्वम् । नाद्य इत्याह -  
-यस्येति ।
-
-**यथेति ।**  
-नित्य-प्राप्ते ऽर्थे नार्थितेत्य्-अत्र दृष्टान्तम् आह -  
-यथेति ।
-
-**अप्राप्ते हीति ।**  
-दार्ष्टान्तिकं विवक्षन्नाह -  
-अप्राप्ते हीति ।  
-स्वरूपत्वेन प्राप्ते ऽर्थे नार्थिनोऽर्थित्वम् इति शेषः । एवम् अर्थस्यार्थि-मात्रत्वं नेत्युपसंहर्तुम् इति-शब्दः ।
-
-**तथेति ।**  
-अर्थिनो ऽर्थमात्रत्वं प्रत्याह -  
-तथेति ।  
-अर्थिनो ऽर्थानतिरेके सतीति यावत् । अर्थिवदिति दृष्टान्तार्थो ऽपिशब्दः ।
-
-**न चेति ।**  
-इष्टापत्तिमाशङ्क्याह -  
-न चेति ।  
-अर्थस्य स्वार्थत्वे शेषत्वधीविरोधः स्याद् इत्य् अर्थः ।
-
-**सम्बन्धीति ।**  
-इतश् चार्थार्थिनोर् भिन्नतेत्याह -  
-सम्बन्धीति ।
-
-**द्वयोश् चेति ।**  
-तथापि कथं भिन्नत्वं, तत्राह -  
-द्वयोश् चेति ।
-
-**तस्माद् इति ।**  
-अर्थार्थिभेदम् अनुभव-युक्ति-सिद्धं निगमयति -  
-तस्माद् इति ।
-
-**तथेति ।**  
-अर्थार्थिनोरुक्त-न्यायमनर्थान् अर्थिनोर् अपि सञ्चारयति -  
-तथेति ।  
-अर्थार्थिवत्तावपि भिन्नावेवेति सम्बन्धः ।
-
-**अर्थिन इति ।**  
-अर्थानर्थयोर् भेदमुदाहरति -  
-अर्थिन इति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इङ्गु सॊल्लुगिऱाऩ् उबनिषत्तै ऒप्पुक् कॊळ्ळुबवर्गळुडैय तर्सऩमुम्, तबिक्कप्पडुवदु, तबिक्कच् चॆय्वदु ऎऩ्ऱु तऩित्तऩि इऩमायिरुप्पदै अङ्गीगरिक्काददिऩाल्, सरियाऩदिल्लैदाऩे? ऎल्ला स्वरूबमाय् ऒऩ्ऱाग इरुक्कुम् पिरह्मम् ऎल्ला जगत्तिऱ्कुम् कारणम् ऎऩ्ऱु ऒप्पुक्कॊळ्गिऱवर्गळुक्कु, ऒऩ्ऱागवेयिरुक्कुम् आत्मावुक्कु तबिक्कप्पडुवदु तबिक्कच्चॆय्वदु ऎऩ्ऱ विसेषङ्गळ् वॆव्वेऱु इऩत्तैच् चेर्न्ददिल्लैयॆऩ्ऱु ऒप्पुक्कॊळ्ळ वेण्डियदागुम्। इन्द तबिक्कप्पडुवदु तबिक्कच् चॆय्वदु ऎऩ्ऱ इरण्डुम् ऒरे आत्मावुक्कु विसेषमायिरुक्कुमे याऩाल्, अन्द तबिक्कप्पडुवदु तबिक्कच् चॆय्वदु ऎऩ्बदिलिरुन्दु अदु विडुबडवे मुडियादु ऎऩ्बदिऩाल्, ताबम् विलगुवदऱ्काग सम्यक् तर्सऩत्तै उबदेसिक्कुम् सास्तिरम् पिरयोजऩ मऱ्ऱदाग आगिविडुम्। उष्णत् तैयुम्, पिरगासत्तैयुम् स्वबावमाग उडैय तीबत्तिऱ्कु अन्निलैयिलेये यिरुक्कैयिल् अवैगळिलिरुन्दु विडुबडुवदु पॊरुन्दादल्लवा? जलम् तरङ्गम् अलैनुरै मुदलाऩदाग ऎदु सॊल्लप्पडुगिऱदो, अङ्गेयुम् जलस्वरूबमायुळ्ळ ऒऩ्ऱुक्के अलै मुदलियवैगळाऩ विसेषङ्गळ् तोऩ्ऱुवदु मऱैवदु ऎऩ्ऱ रूबत्तिऩाल् नित्यमे आवदाल् जलस्वरूबमा युळ्ळदिऱ्कु अलै मुदलियवैगळिलिरुन्दु विडुबडुव तिल्लैयॆऩ्बदु समाऩमागुम्।
+वीचीतरङ्गादीनां जलधर्मत्वेऽपि तेभ्यो जलं पृथगिष्टं तथा तप्यतापकयोरात्मधर्मत्वेऽपि ताभ्यामात्मा पृथगिति योऽपि मोक्षसम्भावनार्थमुपन्यासः, तत्रापि जलात्मनो वीच्यादिभिरनिर्मोक्षस्तेषां तत्सम्बन्धित्वेनाविर्भावादिना सदा सत्त्वात् , तथाऽऽत्मन्यपि तप्यतापकयोरुद्भवादिना नित्यत्वादात्मनस्ताभ्यामनिर्मोक्षान्मोक्षशास्त्रानर्थक्यमित्यर्थः ।
 </details>
 </details>
 
@@ -3403,6 +3299,11 @@ That that which causes suffering, and that which suffers constitute different cl
 <details><summary>मूलम्</summary>
 
 प्रसिद्धश्चायं तप्यतापकयोर्जात्यन्तरभावो लोके। तथा हि — अर्थी चार्थश्चान्योन्यभिन्नौ लक्ष्येते। यद्यर्थिनः स्वतोऽन्योऽर्थो न स्यात् , यस्यार्थिनो यद्विषयमर्थित्वं स तस्यार्थो नित्यसिद्ध एवेति, न तस्य तद्विषयमर्थित्वं स्यात् — यथा प्रकाशात्मनः प्रदीपस्य प्रकाशाख्योऽर्थो नित्यसिद्ध एवेति, न तस्य तद्विषयमर्थित्वं भवति — अप्राप्ते ह्यर्थेऽर्थिनोऽर्थित्वं स्यादिति। तथार्थस्याप्यर्थत्वं न स्यात्। यदि स्यात् स्वार्थत्वमेव स्यात्। न चैतदस्ति। सम्बन्धिशब्दौ ह्येतावर्थी चार्थश्चेति। द्वयोश्च सम्बन्धिनोः सम्बन्धः स्यात् , नैकस्यैव। तस्माद्भिन्नावेतावर्थार्थिनौ ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम्, इन्द तप्यम्, ताबगम् ऎऩ्बवै वॆव्वेऱु इऩत्तैच् चेर्न्दिरुप्पवै ऎऩ्बदु उलगत्तिल् पिरसित्तम्। अप्पडिये, वेण्डुबवऩ् वेण्डप्पडुवदु ऎऩ्ऱ इरण्डुम् ऒऩ्ऱुक्कॊऩ्ऱु वेऱुबट्टदागवे काणप्पडुगिऩ्ऱऩ। वेण्डुबवऩै विड वेण्डप्पडुवदु ताऩे वेऱाग इल्लैये याऩाल्, ऎन्द वेण्डुबवऩुक्कु ऎदु विषयमाऩ वेण्डुम् तऩ्मैयिरुक्किऱदो अन्द वेण्डप्पडुम् विषयम् अवऩुक्कु ऎप्पॊऴुदुमे सित्तमाऩदिऩाल् अवऩुक्कु अदु विषयमाऩ वेण्डुम् तऩ्मैयेयिरादु; पिरगास स्वरूबमायुळ्ळ तीबत्तिऱ्कु पिरगासमागिऱ विषयम् ऎप्पॊऴुदुम् सित्तमागवेयिरुप्पदाल् अदऱ्कु अदु विषयमाऩ वेण्डुम् तऩ्मै किडैयाददुबोल। किडैक्कामलिरुक्कुम् वस्तुविल्दाऩ् वेण्डुबवऩुक्कु वेण्डुम् तऩ्मै इरुक्कुमादलाल्। अप्पडिये वस्तु विऱ्कुम् वेण्डप्पडुम् तऩ्मैयिरादु। इरुक्कुमे याऩाल् तऩ्ऩैये वेण्डुवदाग एऱ्पडुम्; इदुवो किडैयादु। इन्द वेण्डुबवऩ् वेण्डप्पडुवदु ऎऩ्बदु सम्बन्दप्पडुम् वस्तुक्कळै सॊल्लुम् सप्तङ्गळ्। सम्बन्दप्पडुवदायुळ्ळ इरण्डु पदार्त्तङ् गळुक्कुळ् ताऩ् सम्बन्दम् ऎऩ्बदुण्डु; ऒरे पदार्त्तत् तिऱ्कु किडैयादु। आदलाल् वेण्डप्पडुम् पॊरुळ्, वेण्डुबवऩ् इरण्डुम् वॆव्वेऱाऩ पॊरुळ्गळ्। अप्पडिये वेण्डप्पडाददु वेण्डादवऩ् ऎऩ्ऱ इरण्डुम्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -3439,9 +3340,53 @@ That that which causes suffering, and that which suffers constitute different cl
 तथानर्थानर्थिनावपि भिन्नावित्यन्वयः ।
 </details>
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-मेलुम्, इन्द तप्यम्, ताबगम् ऎऩ्बवै वॆव्वेऱु इऩत्तैच् चेर्न्दिरुप्पवै ऎऩ्बदु उलगत्तिल् पिरसित्तम्। अप्पडिये, वेण्डुबवऩ् वेण्डप्पडुवदु ऎऩ्ऱ इरण्डुम् ऒऩ्ऱुक्कॊऩ्ऱु वेऱुबट्टदागवे काणप्पडुगिऩ्ऱऩ। वेण्डुबवऩै विड वेण्डप्पडुवदु ताऩे वेऱाग इल्लैये याऩाल्, ऎन्द वेण्डुबवऩुक्कु ऎदु विषयमाऩ वेण्डुम् तऩ्मैयिरुक्किऱदो अन्द वेण्डप्पडुम् विषयम् अवऩुक्कु ऎप्पॊऴुदुमे सित्तमाऩदिऩाल् अवऩुक्कु अदु विषयमाऩ वेण्डुम् तऩ्मैयेयिरादु; पिरगास स्वरूबमायुळ्ळ तीबत्तिऱ्कु पिरगासमागिऱ विषयम् ऎप्पॊऴुदुम् सित्तमागवेयिरुप्पदाल् अदऱ्कु अदु विषयमाऩ वेण्डुम् तऩ्मै किडैयाददुबोल। किडैक्कामलिरुक्कुम् वस्तुविल्दाऩ् वेण्डुबवऩुक्कु वेण्डुम् तऩ्मै इरुक्कुमादलाल्। अप्पडिये वस्तु विऱ्कुम् वेण्डप्पडुम् तऩ्मैयिरादु। इरुक्कुमे याऩाल् तऩ्ऩैये वेण्डुवदाग एऱ्पडुम्; इदुवो किडैयादु। इन्द वेण्डुबवऩ् वेण्डप्पडुवदु ऎऩ्बदु सम्बन्दप्पडुम् वस्तुक्कळै सॊल्लुम् सप्तङ्गळ्। सम्बन्दप्पडुवदायुळ्ळ इरण्डु पदार्त्तङ् गळुक्कुळ् ताऩ् सम्बन्दम् ऎऩ्बदुण्डु; ऒरे पदार्त्तत् तिऱ्कु किडैयादु। आदलाल् वेण्डप्पडुम् पॊरुळ्, वेण्डुबवऩ् इरण्डुम् वॆव्वेऱाऩ पॊरुळ्गळ्। अप्पडिये वेण्डप्पडाददु वेण्डादवऩ् ऎऩ्ऱ इरण्डुम्।
+कर्मकर्तृत्वात्तप्यतापकयोर्भिन्नत्ववत्प्रसिद्धत्वादपि तयोर्भिन्नत्वमित्याह -  
+**प्रसिद्धश्चेति ।**
+
+लौकिकीं प्रसिद्धिं प्रकटयति -  
+**तथा हीति ।**
+
+अर्थी तप्यस्तापकश्चार्थस्तयोर्भेदे तावदनुभवमाह -  
+**अर्थीति ।**
+
+तत्रैव युक्तिमाह -  
+**यदीति ।**
+
+तयोर्भेदानुपगमेऽर्थस्यार्थिमात्रत्वमर्थिनो वार्थमात्रत्वम् । नाद्य इत्याह -  
+**यस्येति ।**
+
+नित्यप्राप्तेऽर्थे नार्थितेत्यत्र दृष्टान्तमाह -  
+**यथेति ।**
+
+दार्ष्टान्तिकं विवक्षन्नाह -  
+**अप्राप्ते हीति ।**  
+स्वरूपत्वेन प्राप्तेऽर्थे नार्थिनोऽर्थित्वमिति शेषः । एवमर्थस्यार्थिमात्रत्वं नेत्युपसंहर्तुमितिशब्दः ।
+
+अर्थिनोऽर्थमात्रत्वं प्रत्याह -  
+**तथेति ।**  
+अर्थिनोऽर्थानतिरेके सतीति यावत् । अर्थिवदिति दृष्टान्तार्थोऽपिशब्दः ।
+
+इष्टापत्तिमाशङ्क्याह -  
+**न चेति ।**  
+अर्थस्य स्वार्थत्वे शेषत्वधीविरोधः स्यादित्यर्थः ।
+
+इतश्चार्थार्थिनोर्भिन्नतेत्याह -  
+**सम्बन्धीति ।**
+
+तथापि कथं भिन्नत्वं, तत्राह -  
+**द्वयोश्चेति ।**
+
+अर्थार्थिभेदमनुभवयुक्तिसिद्धं निगमयति -  
+**तस्मादिति ।**
+
+अर्थार्थिनोरुक्तन्यायमनर्थानर्थिनोरपि सञ्चारयति -  
+**तथेति ।**  
+अर्थार्थिवत्तावपि भिन्नावेवेति सम्बन्धः ।
+
+अर्थानर्थयोर्भेदमुदाहरति -  
+**अर्थिन इति ।**
 </details>
 </details>
 
@@ -3468,6 +3413,11 @@ But if, on the other hand, the two are assumed to constitute separate classes, t
 तथानर्थानर्थिनावपि; अर्थिनोऽनुकूलः अर्थः, प्रतिकूलः अनर्थः। ताभ्यामेकः पर्यायेणोभाभ्यां सम्बध्यते। तत्रार्थस्याल्पीयस्त्वात् , भूयस्त्वाच्चानर्थस्य उभावप्यर्थानर्थौ अनर्थ एवेति , तापकः स उच्यते। तप्यस्तु पुरुषः , य एकः पर्यायेणोभाभ्यां सम्बध्यते इति तयोस्तप्यतापकयोरेकात्मतायां मोक्षानुपपत्तिः। जात्यन्तरभावे तु तत्संयोगहेतुपरिहारात्स्यादपि कदाचिन्मोक्षोपपत्तिरिति ॥
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+वेण्डुबवऩुक्कु अऩुगूलमायिरुप्पदु वेण्डप्पडुवदु, पिरदिगूलमायिरुप्पदु वेण्डप् पडाददु। अव्विरण्डुगळुडऩ् ऒरुवऩे माऱिमाऱि सम्बन्दप्पडुगिऱाऩ्। अङ्गु वेण्डप्पडुवदु अल्बमा यिरुप्पदालुम्, वेण्डप्पडाददु एराळमायिरुप्पदालुम्, वेण्डप्पडुवदु, वेण्डप् पडाददु इरण्डुमे वेण्डप्पडाददुदाऩ् ऎऩ्बदिऩाल् अदु तबिक्कच् चॆय्वदु ऎऩ्ऱु सॊल्लप्पडुगिऱदु। ऎन्द ऒरु पुरुषऩ् इरण्डुडऩ् माऱिमाऱि सम्बन्दप्पडुगिऱाऩो अवऩ् तबिक्कप्पडुगिऱवऩ्। तबिक्कप्पडुवदु तबिक्कच्चॆय्वदु इरण्डुम् ऒरे तऩ्मैयुळ्ळदाऩाल्, मोक्षम् पॊरुन्दादु। वॆव्वेऱु इऩत्तैच् चेर्न्ददु ऎऩ्ऱालो अदऩुडऩ् सेरुवदऱ्कुक् कारणमायुळ्ळदै परिहारम् सॆय्वदाल् ऎप्पॊऴुदावदु मोक्षम् पॊरुन्दक् कूडियदागुम् ऎऩ्ऱु।
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अर्थिनो ऽनुकूल इति ।**  
@@ -3482,30 +3432,26 @@ But if, on the other hand, the two are assumed to constitute separate classes, t
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**ताभ्याम् इति ।**  
-तर्हि कथम् एकस्यैव विरुद्ध-धर्म-द्वयं, तत्राह -  
-ताभ्याम् इति ।
+तर्हि कथमेकस्यैव विरुद्धधर्मद्वयं, तत्राह -  
+**ताभ्यामिति ।**
 
-**तत्रेति ।**  
-तप्यतापकयोर् भिन्नत्व-प्रसिद्धिमुपक्रम्यान्य-देवोक्तम् । न चानर्थानर्थिनो स्तप्यतापकत्वेऽपि तद् अर्थार्थिनो रस्तीत्याशङ्क्याह -  
-तत्रेति ।
+तप्यतापकयोर्भिन्नत्वप्रसिद्धिमुपक्रम्यान्यदेवोक्तम् । न चानर्थानर्थिनोस्तप्यतापकत्वेऽपि तदर्थार्थिनोरस्तीत्याशङ्क्याह -  
+**तत्रेति ।**
 
-**इति तयोर् इति ।**  
-तप्यतापकयोर् भिन्नत्वम् उपपाद्य विपक्षे मोक्षासिद्धिं पूर्वोक्तामुपसंहरति -  
-इति तयोर् इति ।
+तप्यतापकयोर्भिन्नत्वमुपपाद्य विपक्षे मोक्षासिद्धिं पूर्वोक्तामुपसंहरति -  
+**इति तयोरिति ।**
 
-**जात्य्-अन्तरेति ।**  
-त्वन्-मते ऽपि भिन्नयोर् एव तप्य-तापकयोर्वीचीतरङ्गादिवदुद्भवाभिभवाभ्यां नित्यत्वात् कुतो मुक्तिर् इत्य् आशङ्क्य - पूर्व-पक्षी स्व-पक्षे मोक्ष-सिद्धिम् आह -  
-जात्य्-अन्तरेति ।
+त्वन्मतेऽपि भिन्नयोरेव तप्यतापकयोर्वीचीतरङ्गादिवदुद्भवाभिभवाभ्यां नित्यत्वात्कुतो मुक्तिरित्याशङ्क्य - पूर्वपक्षी स्वपक्षे मोक्षसिद्धिमाह -  
+**जात्यन्तरेति ।**
 
-**स्याद् अपीति ।**  
-नन्व् अविवेकस् तप्यतापकयोः संयोगे हेतुस् तस्य विवेकान्निवृत्तिर् इति मते नित्याद् आगन्तुकाद् वा ततस् तन्-निवृत्तिः । आद्ये सदामुक्ते संसाराभावः । द्वितीये त्वागन्तुकस्य विवेकस्यानाधेयातिशये पुंस्यसम्भवः । न च सत्त्वस्यैवासौ, तस्यैव सम्यग्-धिया मोक्षो बन्धश् च तद् अभावाद् इति पुंसो द्वयाभावापातात् । मैवम् । बुद्धि-सत्त्वस्थावपि बन्ध-मोक्षौ योद्धृ-गताविव जय-पराजयौ स्वामिनि पुंस्य्-उपचरितौ । तस्य बुद्धि-सत्त्वाविभागापत्त्या तत्-फल-भोक्तृत्वाद् इति मत्वाह -  
-स्याद् अपीति ।
-</details>
+नन्वविवेकस्तप्यतापकयोः संयोगे हेतुस्तस्य विवेकान्निवृत्तिरिति मते नित्यादागन्तुकाद्वा ततस्तन्निवृत्तिः । आद्ये सदामुक्ते संसाराभावः । द्वितीये त्वागन्तुकस्य विवेकस्यानाधेयातिशये पुंस्यसम्भवः । नच सत्त्वस्यैवासौ, तस्यैव सम्यग्धिया मोक्षो बन्धश्च तदभावादिति पुंसो द्वयाभावापातात् । मैवम् । बुद्धिसत्त्वस्थावपि बन्धमोक्षौ योद्धृगताविव जयपराजयौ स्वामिनि पुंस्युपचरितौ । तस्य बुद्धिसत्त्वाविभागापत्त्या तत्फलभोक्तृत्वादिति मत्वाह -  
+**स्यादपीति ।**
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+अनिर्मोक्षप्रसक्तेरयुक्तमौपनिषदं मतमिति प्राप्तमनूद्य समाधिसत्त्वं सूचयति -  
+**अत्रेति ।**
 
-वेण्डुबवऩुक्कु अऩुगूलमायिरुप्पदु वेण्डप्पडुवदु, पिरदिगूलमायिरुप्पदु वेण्डप् पडाददु। अव्विरण्डुगळुडऩ् ऒरुवऩे माऱिमाऱि सम्बन्दप्पडुगिऱाऩ्। अङ्गु वेण्डप्पडुवदु अल्बमा यिरुप्पदालुम्, वेण्डप्पडाददु एराळमायिरुप्पदालुम्, वेण्डप्पडुवदु, वेण्डप् पडाददु इरण्डुमे वेण्डप्पडाददुदाऩ् ऎऩ्बदिऩाल् अदु तबिक्कच् चॆय्वदु ऎऩ्ऱु सॊल्लप्पडुगिऱदु। ऎन्द ऒरु पुरुषऩ् इरण्डुडऩ् माऱिमाऱि सम्बन्दप्पडुगिऱाऩो अवऩ् तबिक्कप्पडुगिऱवऩ्। तबिक्कप्पडुवदु तबिक्कच्चॆय्वदु इरण्डुम् ऒरे तऩ्मैयुळ्ळदाऩाल्, मोक्षम् पॊरुन्दादु। वॆव्वेऱु इऩत्तैच् चेर्न्ददु ऎऩ्ऱालो अदऩुडऩ् सेरुवदऱ्कुक् कारणमायुळ्ळदै परिहारम् सॆय्वदाल् ऎप्पॊऴुदावदु मोक्षम् पॊरुन्दक् कूडियदागुम् ऎऩ्ऱु।
+वस्तुत्वं तप्यतापकयोरुपेत्यानिर्मोक्षो विवक्ष्यते भ्रान्तित्वं वेति विकल्प्याद्य निराह -  
+**नेत्यादिना ।**
 </details>
 </details>
 
@@ -3539,9 +3485,28 @@ But, the opponent rejoins, burning is a pain, and as such can affect an intellig
 [^fn_343]: 379:1 In reality neither suffering nor sufferers exist, as the Vedāntin had pointed out in the first sentences of his reply; but there can of course be no doubt as to who suffers and what causes suffering in the vyavahārika-state, i.e. the phenomenal world.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: With regard to this the answer is: There is no defect, since the relation of the tormentor and tormented cannot exist in the face of this very fact of unity (of the Self). This defect would have existed if even within the unity of the Self, the tormentor and the tormented could be related by way of being the subject and the object of each other. But this cannot be so precisely because of this unity. For fire does not either burn or illuminate itself precisely because it is one even though possessed of the different attributes of heat and light and subject to transformation. Need it be said that the relation of the tormentor and the tormented cannot be possible in the changeless Brahman which is one?
+
+Where will then this relation of the tormentor and the tormented exist? The answer is: Do you not see that the living body which stands as the object (of the act of scorching) is the tormented and the sun is the tormentor?
+
+Opponent: Torment means pain and that can affect a sentient being, but not the insentient body. Should affliction belong to the body, it will cease with the death of the body, so that no spiritual practice need be found out for the removal of that affliction.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत्रोच्यते — न, एकत्वादेव तप्यतापकभावानुपपत्तेः — भवेदेष दोषः, यद्येकात्मतायां तप्यतापकावन्योन्यस्य विषयविषयिभावं प्रतिपद्येयाताम्। न त्वेतदस्ति, एकत्वादेव; न ह्यग्निरेकः सन्स्वमात्मानं दहति, प्रकाशयति वा, सत्यप्यौष्ण्यप्रकाशादिधर्मभेदे परिणामित्वे च। किमु कूटस्थे ब्रह्मण्येकस्मिंस्तप्यतापकभावः सम्भवेत्। क्व पुनरयं तप्यतापकभावः स्यादिति ? उच्यते — किं न पश्यसि — कर्मभूतो जीवद्देहस्तप्यः, तापकः सवितेति ? ननु तप्तिर्नाम दुःखम्; सा चेतयितुः; नाचेतनस्य देहस्य। यदि हि देहस्यैव तप्तिः स्यात् , सा देहनाशे स्वयमेव नश्यतीति तन्नाशाय साधनं नैषितव्यं स्यादिति ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इङ्गु सॊल्लप्पडुगिऱदु; वस्तु ऒऩ्ऱागवे यिरुप्पदाल् (परमार्त्त निलैयिल्) तबिक्कप्पडुवदु तबिक्कच् चॆय्वदु ऎऩ्ऱ तऩ्मै पॊरुन्दादु ऎऩ्बदु तोषमागादु एगात्म पावनिलैयिल् तबिक्कप्पडुवदु तबिक्कच् चॆय्वदु ऎऩ्ऱु ऒऩ्ऱुक्कॊऩ्ऱु विषयम् विषयी ऎऩ्ऱ तऩ्मैयै उण्मैयाग अडैयुमेयाऩाल् इदु तोषमागलाम्। आऩाल् इदुवो इल्लै। ऒऩ्ऱायिरुप् पदिऩालेये ऒऩ्ऱायिरुक्कुम् अक्ऩि, उष्णम्, पिरगासम् मुदलाऩ धर्मङ्गळ् वेऱुबट्टिरुन्द पोदिलुम्, माऱुबडुम् तऩ्मैयिरुन्दबोदिलुम्, तऩ्ऩैये ऎरिप्पदु पिरगासप्पडुत्तुवदु ऎऩ्बदु किडैयादल्लवा? (अप्पडि यिरुक्क) कूडस्तऩाय् ऒऩ्ऱायिरुक्कुम् पिरह्मत्तिल् तबिक्कप्पडुवदु तबिक्कच् चॆय्वदु ऎऩ्ऱ तऩ्मै ऎप्पडि सम्बविक्कुम्?
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अप्पडियाऩाल् तबिक्कप्पडुवदु तबिक्कच्चॆय्वदु ऎऩ्ऱ तऩ्मै ऎङ्गे इरुक्कुम्? ऎऩ्ऱाल् सॊल्गिऱोम्। विषयमायुळ्ळ उयिरुडऩुळ्ळ तेहम् तबिक्कप्पडुगिऱदु। सूर्यऩ् तबिक्कच्चॆय्गिऱवऩ्, ऎऩ्बदै नी पार्क्क विल्लैया? ताबम् (सूडु) ऎऩ्बदु तुक्कम्; अदु अऱिबव ऩुक्कुत्ताऩे उण्डु, असेदऩमाऩ तेहत्तिऱ्कु किडैयादे? तेहत्तिऱ्के ताऩ् ताबम् ऎऩ्ऱिरुन्दाल्, तेहम् नासमडैयुम्बोदु ताऩागवे अन्द ताबमुम् नासमडैन्दुविडुमाऩदिऩाल् अदु पोवदऱ्काग सादऩत्तै तेड वेण्डियदिल्लैये? ऎऩ्ऱु।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -3608,153 +3573,31 @@ But, the opponent rejoins, burning is a pain, and as such can affect an intellig
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**अत्रेति ।**  
-अनिर्मोक्ष-प्रसक्तेर् अयुक्तम् औपनिषदं मतम् इति प्राप्तम् अनूद्य समाधिसत्त्वं सूचयति -  
-अत्रेति ।
+तदेव प्रपञ्चयति -  
+**भवेदिति ।**  
+विषयविषयिभावं तात्त्विकमिति शेषः ।
 
-**नेत्यादिना ।**  
-वस्तुत्वं तप्यतापकयोर् उपेत्या निर्मोक्षो विवक्ष्यते भ्रान्तित्वं वेति विकल्प्याद्य निराह -  
-नेत्यादिना ।
-
-**भवेद् इति ।**  
-तद् एव प्रपञ्चयति -  
-भवेद् इति ।  
-विषय-विषयिभावं तात्त्विकम् इति शेषः ।
-
+ऐक्ये तात्त्विको विषयविषयिभावो नेत्यत्र दृष्टान्तमाह -  
 **नहीति ।**  
-ऐक्ये तात्त्विको विषय-विषयिभावो नेत्य् अत्र दृष्टान्तम् आह -  
-नहीति ।  
-कैमुतिक-न्यायार्थं सत्य् अपीत्य् उक्तम् । किमु कूटस्थे ब्रह्मणीत्यत्राक्षेपार्थे किं-शब्दः ।
+कैमुतिकन्यायार्थं सत्यपीत्युक्तम् । किमु कूटस्थे ब्रह्मणीत्यत्राक्षेपार्थे किंशब्दः ।
 
-**क्वेति ।**  
 द्वितीयमवलम्बयितुं शङ्कयति -  
-क्वेति ।
+**क्वेति ।**
 
-**उच्यत इति ।**  
 बाह्यस्यान्तरस्य वाश्रयस्तप्यतापकत्वस्य पृच्छ्यते । प्रथमं प्रत्याह -  
-उच्यत इति ।
+**उच्यत इति ।**
 
-**नन्व् इति ।**  
-द्वितीयम् आदाय शङ्कते -  
-नन्व् इति ।
+द्वितीयमादाय शङ्कते -  
+**नन्विति ।**
 
-**यदीति ।**  
-सापि लिङ्ग-देहस्यैव स्याद् इत्याशङक्याह -  
-यदीति ।
+सापि लिङ्गदेहस्यैव स्यादित्याशङक्याह -  
+**यदीति ।**
 
-**उच्यत इति ।**  
-कल्पितात्मत्व-लिङ्गगामित्वेनान्तरस्य तस्य भ्रान्ति-मात्रत्वम् अभ्युपेतम् इत्याह -  
-उच्यत इति ।
+कल्पितात्मत्वलिङ्गगामित्वेनान्तरस्य तस्य भ्रान्तिमात्रत्वमभ्युपेतमित्याह -  
+**उच्यत इति ।**
 
-**देहेति ।**  
-यत् तु लिङ्गस्य नाशित्वात् तद् गत-तप्यतापकत्वस्य स्वयम् एव नाशाद्धेत्व्-अनुष्ठानानर्थक्यम् इति । तन् न । लिङ्गस्य यावद्-आत्मभावित्वेनामुक्तेर् अवस्थानादित्याशयेनाह -  
-देहेति ।
-
-**न चेति ।**  
-किञ्च साङ्ख्यस्यापि तप्य-तापकत्वमाविद्यं पारिशेष्य-सिद्धम् । तप्तिर् हि तन्-मते केवलस्य वा चेतनस्य संहतस्य वा तप्तेर् वा सत्त्वस्य वा । नाद्य इत्याह -  
-न चेति ।
-
-**नापीति ।**  
-न द्वितीय इत्याह -  
-नापीति ।
-
-**न चेति ।**  
-न तृतीय इत्याह -  
-न चेति ।
-
-**कथम् इति ।**  
-न च केवलस्य देहस्यैव तप्तिः ‘नाचेतनस्य देहस्य’ इत्य् उक्तत्वाद् इत्याक्षिपति -  
-कथम् इति ।
-
-**सत्त्वम् इति ।**  
-चतुर्थं शङ्कते -  
-सत्त्वम् इति ।
-
-**नेति ।**  
-तयोस् तप्यतापकत्वे तन्-निवृत्तये हेत्व्-अनुष्ठानं पुंसो न स्याद् इत्याह -  
-नेति ।
-
-**ताभ्याम् इति ।**  
-सत्त्वरजोभ्यामविवेकात्तस्यापि तप्तिः स्यादित्याशङ्क्याह -  
-ताभ्याम् इति ।
-
-**सत्त्वेति ।**  
-आत्मनस्तप्ते सत्त्वे प्रतिबिम्बितत्वाद् युक्ता तप्तिर् इति शङ्कते -  
-सत्त्वेति ।
-
-**परमार्थत इति ।**  
-किम् इव शब्दस्याभासो ऽर्थः सादृश्यं वा । प्रथमं प्रत्याह -  
-परमार्थत इति ।
-
-**न चेद् इति ।**  
-क्वचिद् इव-शब्दस्य सादृश्ये ऽपि प्रयोगाद् इहापि तथेति द्वितीयं शङ्कित्वाह -  
-न चेद् इति ।  
-चेतनस्य तप्यत्वं कल्पितमकल्पितं वोपेत्येवशब्दः सादृश्ये प्रयुक्तः । नाद्य, वस्तुतो ऽतप्यत्वे सादृश्यस्याकिञ्चित्करत्वादित्यर्थः ।
-
-**नहीति ।**  
-कथम् इव शब्दस्योक्त-सादृश्यस्याकिञ्चित्करत्वं, तप्यमान-सादृश्ये तप्यमानत्व-योगात् , तत्राह -  
-नहीति ।
-
-**अतश् चेति ।**  
-पारिशेष्यं निगमयति -  
-अतश् चेति ।
-
-**नैवम् इति ।**  
-परमते तप्यतापकत्वस्याविद्यत्वे किं ते जातं, तद् आह -  
-नैवम् इति ।
-
-**अथेति**  
-अनिर्वाच्यत्वेनाविद्यत्वं तप्यत्व् अस्य मया नेष्टम् इति कल्पान्तरम् आह -  
-अथेति
-
-**तवैवेति ।**  
-तप्ति-क्रियायास् तत्-सम्बन्धस्य च वस्तुत्वाज् ज्ञानाद् अनिवृत्तेर् न मुक्तिर् इत्याह -  
-तवैवेति ।
-
-**नित्यत्वेति ।**  
-सुतरामित्युक्तमतिशयम् आह -  
-नित्यत्वेति ।  
-प्रधानं तापकम् ।
-
-**तप्येति ।**  
-साङ्ख्यः स्व-पक्षे मोक्षसिद्धिं शङ्कते -  
-तप्येति ।  
-निमित्तेनादर्शनेन सह वर्तत इति सनिमित्तः प्रकृति-पुरुष-योगस्तद्-अपेक्षत्वादात्मनि तप्तेः, निमित्त-निवृत्त्या नैमित्तिक-निवृत्तौ शक्ति-नित्यत्वे ऽपि सर्वात्मना तापक्षय-लक्षणो मोक्षः सिध्यतीत्यर्थः ।
-
-**नेति ।**  
-अदर्शनस्याभावस्य नित्यत्वाद् अनिवृत्तेस् तत्त्वान्तरेषु चानन्तर्भावात् तमस्य् अन्तर्भावम् अभ्युपेत्य प्रत्याह -  
-नेति ।
-
-**गुणानां चेति ।**  
-उद्भूतेन तमसा तप्य-तापकयोः सम्बन्धोपपत्तेस् तत्त्व-धिया तमसो ऽभिभवे सम्बन्धाभावाद् बन्ध-ध्वस्तिर् इत्य् आशङ्क्याह -  
-गुणानां चेति ।
-
-**औपनिषदस्येति ।**  
-पर-पक्षे मोक्षासिद्धिं प्रसाध्य स्व-पक्षे तद् उपपत्तिमाह -  
-औपनिषदस्येति ।  
-अनिर्मोक्षा-शङ्का नेति सम्बन्धः ।
-
-**आत्मेति ।**  
-सा किं हेत्व्-अभावाद् वा तप्यतापकयोः स्वाभाविकत्वाद् वा । नाद्य इत्याह -  
-आत्मेति ।
-
-**एकस्येति ।**  
-न द्वितीय इत्याह -  
-एकस्येति ।
-
-**विकारेति ।**  
-तप्यतापकयोर् अस्वाभाविकत्वे ऽपि विकारोपाधिकयोर् उद्भवादिना नित्यत्वाद् अनिर्मोक्षाशङ्केत्य् आशङ्क्याह -  
-विकारेति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इङ्गु सॊल्लप्पडुगिऱदु; वस्तु ऒऩ्ऱागवे यिरुप्पदाल् (परमार्त्त निलैयिल्) तबिक्कप्पडुवदु तबिक्कच् चॆय्वदु ऎऩ्ऱ तऩ्मै पॊरुन्दादु ऎऩ्बदु तोषमागादु एगात्म पावनिलैयिल् तबिक्कप्पडुवदु तबिक्कच् चॆय्वदु ऎऩ्ऱु ऒऩ्ऱुक्कॊऩ्ऱु विषयम् विषयी ऎऩ्ऱ तऩ्मैयै उण्मैयाग अडैयुमेयाऩाल् इदु तोषमागलाम्। आऩाल् इदुवो इल्लै। ऒऩ्ऱायिरुप् पदिऩालेये ऒऩ्ऱायिरुक्कुम् अक्ऩि, उष्णम्, पिरगासम् मुदलाऩ धर्मङ्गळ् वेऱुबट्टिरुन्द पोदिलुम्, माऱुबडुम् तऩ्मैयिरुन्दबोदिलुम्, तऩ्ऩैये ऎरिप्पदु पिरगासप्पडुत्तुवदु ऎऩ्बदु किडैयादल्लवा? (अप्पडि यिरुक्क) कूडस्तऩाय् ऒऩ्ऱायिरुक्कुम् पिरह्मत्तिल् तबिक्कप्पडुवदु तबिक्कच् चॆय्वदु ऎऩ्ऱ तऩ्मै ऎप्पडि सम्बविक्कुम्?
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अप्पडियाऩाल् तबिक्कप्पडुवदु तबिक्कच्चॆय्वदु ऎऩ्ऱ तऩ्मै ऎङ्गे इरुक्कुम्? ऎऩ्ऱाल् सॊल्गिऱोम्। विषयमायुळ्ळ उयिरुडऩुळ्ळ तेहम् तबिक्कप्पडुगिऱदु। सूर्यऩ् तबिक्कच्चॆय्गिऱवऩ्, ऎऩ्बदै नी पार्क्क विल्लैया? ताबम् (सूडु) ऎऩ्बदु तुक्कम्; अदु अऱिबव ऩुक्कुत्ताऩे उण्डु, असेदऩमाऩ तेहत्तिऱ्कु किडैयादे? तेहत्तिऱ्के ताऩ् ताबम् ऎऩ्ऱिरुन्दाल्, तेहम् नासमडैयुम्बोदु ताऩागवे अन्द ताबमुम् नासमडैन्दुविडुमाऩदिऩाल् अदु पोवदऱ्काग सादऩत्तै तेड वेण्डियदिल्लैये? ऎऩ्ऱु।
+यत्तु लिङ्गस्य नाशित्वात्तद्गततप्यतापकत्वस्य स्वयमेव नाशाद्धेत्वनुष्ठानानर्थक्यमिति । तन्न । लिङ्गस्य यावदात्मभावित्वेनामुक्तेरवस्थानादित्याशयेनाह -  
+**देहेति ।**
 </details>
 </details>
 
@@ -3794,9 +3637,26 @@ If it is understood that its suffering is not real, we do not object to the phra
 [^fn_349]: 380:2 The Sānkhya Pūrvapakshin had objected to the Vedānta doctrine that, on the latter, we cannot account for the fact known from ordinary experience that there are beings suffering pain and things causing suffering. The Vedāntin in his turn endeavours to show that on the Sānkhya doctrine also the fact of suffering remains inexplicable, and is therefore to be considered not real, but fictitious merely, the product of Nescience.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: The answer is: A sentient being, when unassociated with a body, is not seen to suffer. Even you do not uphold the view that a change, called affliction, comes over the sentient being in its isolation; and the body and the sentient (soul) cannot get mixed up, since that would give rise to impurity etc. (in the soul). Nor do you admit that torment can torment itself. So even from your point of view how can there be a state where one becomes the tormentor and the other the tormented?
+
+Opponent: The attribute sattva is the tormented and the attribute rajas is the tormentor.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उच्यते — केवलस्य चेतनस्य तप्तिर्न दृष्टा। न च त्वयापि तप्तिर्नाम विक्रिया चेतयितुः केवलस्येष्यते। नापि देहचेतनयोः संहतत्वम् , अशुद्ध्यादिदोषप्रसङ्गात्। न च तप्तेरेव तप्तिमभ्युपगच्छसि। कथं तवापि तप्यतापकभावः ? सत्त्वं तप्यम् , तापकं रजः — इति चेत् , न। ताभ्यां चेतनस्य संहतत्वानुपपत्तेः। सत्त्वानुरोधित्वाच्चेतनोऽपि तप्यत इवेति चेत्; परमार्थतस्तर्हि नैव तप्यत इत्यापतति इवशब्दप्रयोगात्। न चेत्तप्यते नेवशब्दो दोषाय। न हि — डुण्डुभः सर्प इव इत्येतावता सविषो भवति, सर्पो वा डुण्डुभ इव इत्येतावता निर्विषो भवति। अतश्चाविद्याकृतोऽयं तप्यतापकभावः, न पारमार्थिकः — इत्यभ्युपगन्तव्यमिति; नैवं सति ममापि किञ्चिद्दुष्यति ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+सॊल्गिऱोम्; तेहमिल्लाद पोदुम् वॆऱुम् सेदऩऩुक्कु ताबम् काणप्पडुवदिल्लै। ताबम् ऎऩ्ऱ विगारम् वॆऱुम् सेदऩऩुक्कु ऎऩ्ऱु उऩ्ऩालुम् सॊल्लप्पडुवदिल्लै। तेहमुम्, सेदऩमुम् ऒऩ्ऱाय् सेर्न्दु इरुक्कुम् तऩ्मैयुम् किडैयादु। असुत्ति मुदलाऩ तोषङ्गळ् एऱ्पडुमाऩदिऩाल् ताबत्तिऱ्के ताबम् ऎऩ्ऱु नीयुम् ऒप्पुक्कॊळ्गिऱदिल्लै। उऩक्कुम् तबिक्कप्पडुवदु, तबिक्कच्चॆय्वदु ऎऩ्ऱ तऩ्मै ऎप्पडि? सत्वम् तबिक्कप्पडुवदु, रजस् तबिक्कच् चॆय्वदु, ऎऩ्ऱाल् सरियल्ल। सेदऩऩुक्कु अवैगळुडऩ् सेर्न्दु इरुक्कुम् तऩ्मै पॊरुन्दाददिऩाल्,
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+सत्वत्तै अऩुसरिप्पदाल् सेदऩऩुम् तबिक्कप्पडुगिऱदु पोल ऎऩ्ऱाल्, अप्पॊऴुदु वास्तवत्तिल् तबिक्कप्पडविल्लै ऎऩ्ऱु एऱ्पडुगिऱदु 'पोल' ऎऩ्ऱ सप्तम् पिरयोगित्तिरुप्पदाल् तबिक्कप् पडविल्लैयाऩाल् "पोल" ऎऩ्ऱ सप्तम् पिसगागादु। टुण्डुबम् (मण्णिलुळ्ळ पाम्बु) सर्प्पम् पोल ऎऩ्ऱदऩाले विषमुळ्ळदाग आगिविडादल्लवा! सर्प्पम् टुण्डुबम् पोल ऎऩ्ऱदऩालुम् विषमऱ्ऱदाग आगिविडादु। आगैयाल् इन्द तबिक्कप्पडुवदु, तबिक्कच्चॆय्वदु ऎऩ्ऱ तऩ्मै अवित्यैयिऩाल् एऱ्पट्टदु, वास्तवमल्ल। ऎऩ्ऱु ऒप्पुक्कॊळ्ळ वेण्डुम्, ऎऩ्ऱु। इव्विदमिरुन्दाल् ऎऩक्कुम् ऎव्विद तोषमुम् इल्लै।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -3832,14 +3692,50 @@ If it is understood that its suffering is not real, we do not object to the phra
 अथेत्यादिना ।
 </details>
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-सॊल्गिऱोम्; तेहमिल्लाद पोदुम् वॆऱुम् सेदऩऩुक्कु ताबम् काणप्पडुवदिल्लै। ताबम् ऎऩ्ऱ विगारम् वॆऱुम् सेदऩऩुक्कु ऎऩ्ऱु उऩ्ऩालुम् सॊल्लप्पडुवदिल्लै। तेहमुम्, सेदऩमुम् ऒऩ्ऱाय् सेर्न्दु इरुक्कुम् तऩ्मैयुम् किडैयादु। असुत्ति मुदलाऩ तोषङ्गळ् एऱ्पडुमाऩदिऩाल् ताबत्तिऱ्के ताबम् ऎऩ्ऱु नीयुम् ऒप्पुक्कॊळ्गिऱदिल्लै। उऩक्कुम् तबिक्कप्पडुवदु, तबिक्कच्चॆय्वदु ऎऩ्ऱ तऩ्मै ऎप्पडि? सत्वम् तबिक्कप्पडुवदु, रजस् तबिक्कच् चॆय्वदु, ऎऩ्ऱाल् सरियल्ल। सेदऩऩुक्कु अवैगळुडऩ् सेर्न्दु इरुक्कुम् तऩ्मै पॊरुन्दाददिऩाल्,
-</details>
+किञ्च साङ्ख्यस्यापि तप्यतापकत्वमाविद्यं पारिशेष्यसिद्धम् । तप्तिर्हि तन्मते केवलस्य वा चेतनस्य संहतस्य वा तप्तेर्वा सत्त्वस्य वा । नाद्य इत्याह -  
+**न चेति ।**
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+न द्वितीय इत्याह -  
+**नापीति ।**
 
-सत्वत्तै अऩुसरिप्पदाल् सेदऩऩुम् तबिक्कप्पडुगिऱदु पोल ऎऩ्ऱाल्, अप्पॊऴुदु वास्तवत्तिल् तबिक्कप्पडविल्लै ऎऩ्ऱु एऱ्पडुगिऱदु 'पोल' ऎऩ्ऱ सप्तम् पिरयोगित्तिरुप्पदाल् तबिक्कप् पडविल्लैयाऩाल् "पोल" ऎऩ्ऱ सप्तम् पिसगागादु। टुण्डुबम् (मण्णिलुळ्ळ पाम्बु) सर्प्पम् पोल ऎऩ्ऱदऩाले विषमुळ्ळदाग आगिविडादल्लवा! सर्प्पम् टुण्डुबम् पोल ऎऩ्ऱदऩालुम् विषमऱ्ऱदाग आगिविडादु। आगैयाल् इन्द तबिक्कप्पडुवदु, तबिक्कच्चॆय्वदु ऎऩ्ऱ तऩ्मै अवित्यैयिऩाल् एऱ्पट्टदु, वास्तवमल्ल। ऎऩ्ऱु ऒप्पुक्कॊळ्ळ वेण्डुम्, ऎऩ्ऱु। इव्विदमिरुन्दाल् ऎऩक्कुम् ऎव्विद तोषमुम् इल्लै।
+न तृतीय इत्याह -  
+**न चेति ।**
+
+नच केवलस्य देहस्यैव तप्तिः ‘नाचेतनस्य देहस्य’ इत्युक्तत्वादित्याक्षिपति -  
+**कथमिति ।**
+
+चतुर्थं शङ्कते -  
+**सत्त्वमिति ।**
+
+तयोस्तप्यतापकत्वे तन्निवृत्तये हेत्वनुष्ठानं पुंसो न स्यादित्याह -  
+**नेति ।**
+
+सत्त्वरजोभ्यामविवेकात्तस्यापि तप्तिः स्यादित्याशङ्क्याह -  
+**ताभ्यामिति ।**
+
+आत्मनस्तप्ते सत्त्वे प्रतिबिम्बितत्वाद्युक्ता तप्तिरिति शङ्कते -  
+**सत्त्वेति ।**
+
+किमिवशब्दस्याभासोऽर्थः सादृश्यं वा । प्रथमं प्रत्याह -  
+**परमार्थत इति ।**
+
+क्वचिदिवशब्दस्य सादृश्येऽपि प्रयोगादिहापि तथेति द्वितीयं शङ्कित्वाह -  
+**न चेदिति ।**  
+चेतनस्य तप्यत्वं कल्पितमकल्पितं वोपेत्येवशब्दः सादृश्ये प्रयुक्तः । नाद्य, वस्तुतोऽतप्यत्वे सादृश्यस्याकिञ्चित्करत्वादित्यर्थः ।
+
+कथमिवशब्दस्योक्तसादृश्यस्याकिञ्चित्करत्वं, तप्यमानसादृश्ये तप्यमानत्वयोगात् , तत्राह -  
+**नहीति ।**
+
+पारिशेष्यं निगमयति -  
+**अतश्चेति ।**
+
+परमते तप्यतापकत्वस्याविद्यत्वे किं ते जातं, तदाह -  
+**नैवमिति ।**
+
+अनिर्वाच्यत्वेनाविद्यत्वं तप्यत्वस्य मया नेष्टमिति कल्पान्तरमाह -  
+**अथेति**
 </details>
 </details>
 
@@ -3864,9 +3760,30 @@ And if (to get out of this difficulty) you maintain that, although the potential
 [^fn_351]: 380:4 For real suffering cannot be removed by mere distinctive knowledge on which--according to the Sānkhya also--release depends.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: No, since the sentient (soul) cannot enter into any combination with these two.footnote{If sattva and rajas be the afflicted and the afflicter, the soul need not strive for liberation. And this affliction cannot pass on to the soul by reason of its non-discrimination from the afflicted sattva, for the soul being unattached, cannot get attached to sattva etc. at all.}
+
+Opponent: Since sentience conforms to (i.e. becomes reflected on) sattva, it seems to be afflicted.
+
+Vedāntin: Then it comes to this that in reality it (i.e. the soul) is not afflicted at all, for you use the word "seems". And if it is not afflicted, then the word "seems" is not misplaced. For if somebody says, "A (non-poisonous) dundubha (snake) is like a (poisonous) snake", the dundubha does not thereby become poisonous; or if one says "A snake is like a dundubha," the snake does not thereby become non-poisonous. So it has to be understood that this state of one being the afflicted and the other the afflicter is a creation of ignorance; it does not exist in the truest sense. If such be your position, I too lose nothing. On the contrary if you understand that the sentient soul is afflicted in a real sense, then since you uphold that the tormentor (rajas) is eternal, there will be all the less possibility of liberation from your side.
+
+Opponent: Although the power to afflict and the capacity of being afflicted be everlasting, still affliction being dependent on the contact coexisting with the cause,footnote{The "cause" is ignorance consisting in the non-perception of the distinction between Nature and soul; it is tamas. The "contact"—i.e. the union between Nature and soul, which means "the idea that the soul has the attributes of sattva, rajas, tamas"—coexists with that "non-perception" or tamas.} an absolute cessation of contact follows from the cessation of non-perception (tamas) which is the cause of the contact. Absolute liberation becomes a logical outcome of this.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथ पारमार्थिकमेव चेतनस्य तप्यत्वमभ्युपगच्छसि, तवैव सुतरामनिर्मोक्षः प्रसज्येत, नित्यत्वाभ्युपगमाच्च तापकस्य। तप्यतापकशक्त्योर्नित्यत्वेऽपि सनिमित्तसंयोगापेक्षत्वात्तप्तेः, संयोगनिमित्तादर्शननिवृत्तौ आत्यन्तिकः संयोगोपरमः, ततश्चात्यन्तिको मोक्ष उपपन्नः — इति चेत् , न। अदर्शनस्य तमसो नित्यत्वाभ्युपगमात् ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अप्पडिक्कऩ्ऩियिल्, सेदऩऩुडैय तबिक्कप्पडुम् तऩ्मै पारमार्त्तिगम्दाऩ् ऎऩ्ऱु ऒप्पुक्कॊण्डाल् मोक्षम् किडैयादु ऎऩ्बदु उऩक्कुत्ताऩ् नऩ्ऱाग एऱ्पडुम् तबिक्कच्चॆय्वदु नित्यमॆऩ्ऱु ऒप्पुक् कॊळ्वदाल्
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+तबिक्कप्पडुवदु तबिक्कच्चॆय्वदु इवैगळिल् सक्ति नित्यमायिरुन्दबोदिलुम्, ताबम् ऎऩ्बदु निमित्तत्तोडु कूडिय सेर्क्कैयै अबेक्षिप्पदाल्, सेर्क्कैक्कु निमित्तमायुळ्ळ अऱियामै विलगिऩदुम् सेर्क्कै पूरावुम् निऩ्ऱुविडुम्, अदिलिरुन्दु आत्यन्दि कमाऩ मोक्षम् एऱ्पडक्कूडियदे, ऎऩ्ऱु सॊऩ्ऩाल् सरियल्ल, अऱियामैयागिऱ तमसिऱ्क्कु नित्यत्तऩ्मै ऒप्पुक्कॊळ्ळप्पडुवदाल्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -3884,14 +3801,21 @@ And if (to get out of this difficulty) you maintain that, although the potential
 नित्यत्वेति ।
 </details>
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-अप्पडिक्कऩ्ऩियिल्, सेदऩऩुडैय तबिक्कप्पडुम् तऩ्मै पारमार्त्तिगम्दाऩ् ऎऩ्ऱु ऒप्पुक्कॊण्डाल् मोक्षम् किडैयादु ऎऩ्बदु उऩक्कुत्ताऩ् नऩ्ऱाग एऱ्पडुम् तबिक्कच्चॆय्वदु नित्यमॆऩ्ऱु ऒप्पुक् कॊळ्वदाल्
-</details>
+तप्तिक्रियायास्तत्सम्बन्धस्य च वस्तुत्वाज्ज्ञानादनिवृत्तेर्न मुक्तिरित्याह -  
+**तवैवेति ।**
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+सुतरामित्युक्तमतिशयमाह -  
+**नित्यत्वेति ।**  
+प्रधानं तापकम् ।
 
-तबिक्कप्पडुवदु तबिक्कच्चॆय्वदु इवैगळिल् सक्ति नित्यमायिरुन्दबोदिलुम्, ताबम् ऎऩ्बदु निमित्तत्तोडु कूडिय सेर्क्कैयै अबेक्षिप्पदाल्, सेर्क्कैक्कु निमित्तमायुळ्ळ अऱियामै विलगिऩदुम् सेर्क्कै पूरावुम् निऩ्ऱुविडुम्, अदिलिरुन्दु आत्यन्दि कमाऩ मोक्षम् एऱ्पडक्कूडियदे, ऎऩ्ऱु सॊऩ्ऩाल् सरियल्ल, अऱियामैयागिऱ तमसिऱ्क्कु नित्यत्तऩ्मै ऒप्पुक्कॊळ्ळप्पडुवदाल्।
+साङ्ख्यः स्वपक्षे मोक्षसिद्धिं शङ्कते -  
+**तप्येति ।**  
+निमित्तेनादर्शनेन सह वर्तत इति सनिमित्तः प्रकृतिपुरुषयोगस्तदपेक्षत्वादात्मनि तप्तेः, निमित्तनिवृत्त्या नैमित्तिकनिवृत्तौ शक्तिनित्यत्वेऽपि सर्वात्मना तापक्षयलक्षणो मोक्षः सिध्यतीत्यर्थः ।
+
+अदर्शनस्याभावस्य नित्यत्वादनिवृत्तेस्तत्त्वान्तरेषु चानन्तर्भावात्तमस्यन्तर्भावमभ्युपेत्य प्रत्याह -  
+**नेति ।**
 </details>
 </details>
 
@@ -3913,9 +3837,19 @@ And as [^fn_352] there is no fixed rule for the (successive) rising and sinking 
 [^fn_352]: 381:1 This in answer to the remark that possibly the conjunction of soul and pradhāna may come to an end when the influence of Darkness declines, it being overpowered by the knowledge of Truth.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: It cannot be so, since you hold that tamas, which is of the nature of non-perception, is eternal. And since there is no fixed rule about the appearance or disappearance of the guṇas, the cessation of the cause (i.e. non-perception) of the contact (between Nature and soul) is not subject to any fixed law. Thus the separation between the two (soul and Nature) being also unpredictable the absence of liberation follows as an inevitable result of the Sāṁkhya view itself. But from the Upaniṣadic point of view, one cannot doubt even in dream of there being no liberation, because here it is admitted that the Self is one, that the one cannot be both the subject and object, and that all the different modifications are mentioned in the Upaniṣad to be based on mere speech. Yet within the range of empirical experiences, the state of one being the tormentor and another the tormented is to be accepted for the time being just for what it is worth. And (since its eradication follows as a matter of course from right knowledge) it is not either an object to be questioned about or avoided (in the state of knowledge).
+</details>
+
 <details><summary>मूलम्</summary>
 
 गुणानां चोद्भवाभिभवयोरनियतत्वादनियतः संयोगनिमित्तोपरम इति वियोगस्याप्यनियतत्वात्साङ्ख्यस्यैवानिर्मोक्षोऽपरिहार्यः स्यात्। औपनिषदस्य तु आत्मैकत्वाभ्युपगमात् , एकस्य च विषयविषयिभावानुपपत्तेः, विकारभेदस्य च वाचारम्भणमात्रत्वश्रवणात् , अनिर्मोक्षशङ्का स्वप्नेऽपि नोपजायते। व्यवहारे तु — यत्र यथा दृष्टस्तप्यतापकभावस्तत्र तथैव सः — इति न चोदयितव्यः परिहर्तव्यो वा भवति ॥१०॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+कुणङ्गळुडैय उत्पत्ति मऱैवुगळुक्कु नियदत्तऩ्मैयिल्लाददिऩाल् सेर्क्कैयिऩ् निमित्तमा युळ्ळदऱ्कु विलगुदलुम् नियदमिल्लैयॆऩ्बदिऩाल्, विलगुदलुक्कुम् नियदत्तऩ्मैयिल्लाददाल् साङ्गियऩुक् कुत्ताऩ् मोक्षमिल्लामल् पोवदु परिहरिक्क मुडियाददाग इरुक्कुम् उबनिषत्तै पिरमाणमाग सॊल्गिऱवरुक्को आत्मा ऒऩ्ऱेयॆऩ्ऱु ऒप्पुक्कॊळ् वदालुम्, ऒऩ्ऱायिरुप् पदऱ्कु विषयम् विषयी ऎऩ्ऱ तऩ्मै पॊरुन्दाददालुम्,विगारङ्गळिलुळ्ळ वेऱ्ऱुमै वाक्किऩाल् आरम्बिक्कप्पडुम् तऩ्मै मात्तिरम् ताऩ् ऎऩ्ऱु सॊल्लप्पट्टिरुप्पदिऩालुम्, मोक्षमिल्लामल् पोगुमॆऩ्ऱ सन्देहम् स्वप्ऩत्तिल्गूड एऱ्पडादु। व्यवहार तसैयिलो ऎङ्गे ऎप्पडि तबिक्कप्पडुवदु तबिक्कच्चॆय्वदु ऎऩ्ऱ तऩ्मै पार्क्कप्पडुगिऱदो, अङ्गे अप्पडियेदाऩ् अदु ऎऩ्बदिऩाल् केट्क वेण्डियदो परिहरिक्क वेण्डियदो ऒऩ्ऱुम् किडैयादु।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -3947,12 +3881,23 @@ And as [^fn_352] there is no fixed rule for the (successive) rising and sinking 
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-आत्मैक्योपगमे कथं दृश्यमानं तप्य-तापकत्वं, न खल्व् एकस्मिन्नेवार्थार्थित्वादि युक्तमित्याशङ्क्य काल्पनिके व्यावहारिके तस्मिन्नानुपपत्तिर् इत्याह -  
-व्यवहारे त्विति ॥१०॥
-</details>
+उद्भूतेन तमसा तप्यतापकयोः सम्बन्धोपपत्तेस्तत्त्वधिया तमसोऽभिभवे सम्बन्धाभावाद्बन्धध्वस्तिरित्याशङ्क्याह -  
+**गुणानां चेति ।**
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+परपक्षे मोक्षासिद्धिं प्रसाध्य स्वपक्षे तदुपपत्तिमाह -  
+**औपनिषदस्येति ।**  
+अनिर्मोक्षाशङ्का नेति सम्बन्धः ।
 
-कुणङ्गळुडैय उत्पत्ति मऱैवुगळुक्कु नियदत्तऩ्मैयिल्लाददिऩाल् सेर्क्कैयिऩ् निमित्तमा युळ्ळदऱ्कु विलगुदलुम् नियदमिल्लैयॆऩ्बदिऩाल्, विलगुदलुक्कुम् नियदत्तऩ्मैयिल्लाददाल् साङ्गियऩुक् कुत्ताऩ् मोक्षमिल्लामल् पोवदु परिहरिक्क मुडियाददाग इरुक्कुम् उबनिषत्तै पिरमाणमाग सॊल्गिऱवरुक्को आत्मा ऒऩ्ऱेयॆऩ्ऱु ऒप्पुक्कॊळ् वदालुम्, ऒऩ्ऱायिरुप् पदऱ्कु विषयम् विषयी ऎऩ्ऱ तऩ्मै पॊरुन्दाददालुम्,विगारङ्गळिलुळ्ळ वेऱ्ऱुमै वाक्किऩाल् आरम्बिक्कप्पडुम् तऩ्मै मात्तिरम् ताऩ् ऎऩ्ऱु सॊल्लप्पट्टिरुप्पदिऩालुम्, मोक्षमिल्लामल् पोगुमॆऩ्ऱ सन्देहम् स्वप्ऩत्तिल्गूड एऱ्पडादु। व्यवहार तसैयिलो ऎङ्गे ऎप्पडि तबिक्कप्पडुवदु तबिक्कच्चॆय्वदु ऎऩ्ऱ तऩ्मै पार्क्कप्पडुगिऱदो, अङ्गे अप्पडियेदाऩ् अदु ऎऩ्बदिऩाल् केट्क वेण्डियदो परिहरिक्क वेण्डियदो ऒऩ्ऱुम् किडैयादु।
+सा किं हेत्वभावाद्वा तप्यतापकयोः स्वाभाविकत्वाद्वा । नाद्य इत्याह -  
+**आत्मेति ।**
+
+न द्वितीय इत्याह -  
+**एकस्येति ।**
+
+तप्यतापकयोरस्वाभाविकत्वेऽपि विकारोपाधिकयोरुद्भवादिना नित्यत्वादनिर्मोक्षाशङ्केत्याशङ्क्याह -  
+**विकारेति ।**
+
+आत्मैक्योपगमे कथं दृश्यमानं तप्यतापकत्वं, न खल्वेकस्मिन्नेवार्थार्थित्वादि युक्तमित्याशङ्क्य काल्पनिके व्यावहारिके तस्मिन्नानुपपत्तिरित्याह -  
+**व्यवहारे त्विति ॥१०॥**
 </details>
 </details>

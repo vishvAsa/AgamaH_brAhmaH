@@ -15,27 +15,6 @@ title = "०२ सप्तगत्यधिकरणम्"
 5. (The prāṇas are) seven, on account of this being understood (from scriptural passages) and of the specification (of those seven).
 </details>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-The Vedic textual conflict about the origin of the prāṇas has been resolved. Now is being resolved the conflict about number. While on this topic of prāṇas, the (chief) Prāṇa (vital force) will be dealt with (by the aphorist) later; now is being determined the number of the other prāṇas (organs).
-
-The doubt (about the number) arises here owing to a conflict among the Vedic texts. At one place the prāṇas are declared to be seven, as in, "From Him emerge the seven prāṇas" (Mu. II. i. 8). At another place again eight prāṇas characterized as grahas (i.e. perceivers or sense-organs), are declared, as in, "There are eight grahas and eight atigrahas (i.e. super-grahas, i.e. sense-objects determining the nature of the perceptions)"—(Bṛ. III. ii. 1). At some place the number is nine: "The prāṇas in the head are seven indeed, and two are below" (Tai. S. V. i. 7.1). In some place the number is ten: "Nine indeed are the organs in a man, and the tenth is the navel" (Tai. S. V. iii. 2.3). In another place it is eleven: "The ten organs in the human body with the mind as the eleventh" (Bṛ. III. ix. 4). In some place it is twelve, for instance in the text (beginning with): "As the skin is the one goal of all kinds of touch" etc. (Bṛ. II. iv. 11); somewhere it is thirteen, as in the text (beginning with): "The organ of sight and the object of vision" etc. (Pr. IV. 8). Thus are the Vedic texts at variance as regards the number of the prāṇas. What then is the conclusion to be arrived at?
-
-Opponent: The prāṇas are surely seven in number.
-
-Why?
-
-"Because of being so known", because the organs are known to be so many from such Vedic texts as, "From Him emerge the seven prāṇas" (Mu. II. i. 8). Moreover, they are specified as such in, "The prāṇas in the head are seven indeed" (Tai. S. V. i. 7.1).
-
-Objection: We come across a repetition of the word "seven" in the text: "The prāṇas have been deposited (in the cavity of the heart) by seven and seven" (Mu. II. i. 8). And that repetition leads us to understand that the prāṇas are more than seven.
-
-Opponent: That is no defect; for the repetition is made from the point of view of the different persons, meaning thereby that the prāṇas are seven in each person, but not that each group of seven prāṇas differs from other groups of seven prāṇas intrinsically.
-
-Objection: Have not the numbers eight, etc. also been cited in regard to the prāṇas? So how can they be seven only?
-
-Opponent: True, they have been cited; but since there is a conflict, only one of the numbers has to be accepted. But as it is reasonable to assume the smallest number, (according to the law of parsimony), we stick to the number seven. The other figures that are met with in the texts, are used from the point of view of the difference of functions.
-</details>
-
 <details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
 
 (The organs are) seven (in number), because it is so known (from the scriptures) and on account of the specification (of those seven).
@@ -83,10 +62,10 @@ The number of the organs is ascertained in this and the next Sutra. This Sutra, 
 वायुमात्रादिन्द्रियमात्राच्च त्वंपदार्थस्य विवेकः कार्यः, सिद्धान्ते प्राणादपीति ॥
 </details>
 
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
 
-करणानाम् उत्पत्ति-निरूपणेन तद् विलक्षणं त्वम्पदार्थं निरूप्य तेषामेव संङ्ख्यां निर्णेतुं पूर्वपक्षयति -  
-सप्तेति ।
+ऽसप्त प्राणाः प्रभवन्ति तस्माद्ऽ (मु. २-१-८) इतीन्द्रियाणि सप्त सङ्कीर्त्यन्ते, कचिदष्टौ, कचिच्च, कचिद् दश, कचिदेकादशेत्येवं सप्तत्वाष्टत्वादिसङ्ख्याश्रुतीनां परस्परविरोधोऽस्ति न वेति सन्देहे अस्तीति पूर्वपक्ष एकदेशिसिद्धान्तः—सप्तेन्द्रियाणि, कुतः, गतेः श्रुत्या सप्तत्वावगतेः ऽसप्त वै शीर्षण्या प्राणाःऽ (तै सं. ५-१-७-१) इति शीर्षण्यत्वेन विशेषितत्वाच्च । अष्टत्वादिसङ्ख्याश्रवणं स्वेकस्यैवान्तःकरणस्य वृत्तिभेदाभिप्रायमिति न श्रुतीनां विरोध इति ।
+तदेकदेशिमतं दूषयति—
 </details>
 </details>
 
@@ -100,27 +79,12 @@ The number of the organs is ascertained in this and the next Sutra. This Sutra, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
-
-On account of the pre-existence of that (viz. the elements) (before) the organ of speech (etc.).
-
-वाचः Of the organ of speech (etc.) तत्पूर्वकत्वात् being preceded by them (the elements).
-
-"For truly, my boy, mind consists of earth, the vital force of water, the vocal organ of fire" (Chh. 6. 5. 4). This text clearly shows that the organs etc. are products of the elements, which in their turn spring from Brahman. Hence they too are products of Brahman. Being products of the elements, they are not separately mentioned in texts dealing with the origin of things.
-</details>
-
 <details><summary>मूलम्</summary>
 
 सप्तैकादश वाऽक्षाणि सप्त प्राणा इति श्रुतेः ॥  
 सप्त स्युर्मूर्धनिष्ठेषु च्छिद्रेषु च विशेषणात् ॥ ३ ॥  
 अशीर्षण्यस्य हस्तादेरपि वेदे समीरणात् ॥  
 ज्ञेयान्येकादशाक्षाणि तत्तत्कार्यानुसारतः ॥ ४ ॥
-</details>
-
-<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
-
-ऽसप्त प्राणाः प्रभवन्ति तस्माद्ऽ (मु. २-१-८) इतीन्द्रियाणि सप्त सङ्कीर्त्यन्ते, कचिदष्टौ, कचिच्च, कचिद् दश, कचिदेकादशेत्येवं सप्तत्वाष्टत्वादिसङ्ख्याश्रुतीनां परस्परविरोधोऽस्ति न वेति सन्देहे अस्तीति पूर्वपक्ष एकदेशिसिद्धान्तः—सप्तेन्द्रियाणि, कुतः, गतेः श्रुत्या सप्तत्वावगतेः ऽसप्त वै शीर्षण्या प्राणाःऽ (तै सं. ५-१-७-१) इति शीर्षण्यत्वेन विशेषितत्वाच्च । अष्टत्वादिसङ्ख्याश्रवणं स्वेकस्यैवान्तःकरणस्य वृत्तिभेदाभिप्रायमिति न श्रुतीनां विरोध इति ।
-तदेकदेशिमतं दूषयति—
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -170,12 +134,53 @@ Thus the scriptural passages disagree about the number of the prāṇas.
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Although the origin of the prāṇas is not mentioned in the context, "That created fire" etc. (Ch. VI. ii. 3), the origin of the three elements—fire, water, and earth—alone being heard of, still from the mention of the fact that (the organ of) speech, the vital force (Prāṇa), and the mind emanate from fire, water, and earth (respectively), which have Brahman as their material cause, it follows that all the organs must have originated from Brahman, for the latter too are on a par with the former, (all being equally prāṇas—organs). To explain this: In this very context (of the Chāndogya), speech, the vital force, and the mind are mentioned as proceeding (respectively) out of fire, water, and earth in the text, "For the mind is formed out of food (earth), O amiable one, the vital force is formed out of water, and speech is formed out of fire" (Ch. VI. v. 4). Now if their birth from earth etc. be spoken of in the primary sense in that text, it goes without saying that they must have originated from Brahman. Even though a secondary sense be assumed, still from the fact that their origin is mentioned in the course of (describing) the process of the manifestation of names and forms by Brahman, and from the fact that the start is made with the text, "That by knowing which the unheard becomes heard" (Ch. VI. i. 3) and the conclusion is made with the text, "All this has that (Brahman) as its self" (Ch. VI. viii. 7), and from the fact that this is a well-known fact in the other Upaniṣads, it becomes evident that when the mind etc. are spoken of as having originated from food etc., the motive is to elaborate the fact that they are produced from Brahman Itself. From this also it follows that the prāṇas originated from Brahman.
+The Vedic textual conflict about the origin of the prāṇas has been resolved. Now is being resolved the conflict about number. While on this topic of prāṇas, the (chief) Prāṇa (vital force) will be dealt with (by the aphorist) later; now is being determined the number of the other prāṇas (organs).
+
+The doubt (about the number) arises here owing to a conflict among the Vedic texts. At one place the prāṇas are declared to be seven, as in, "From Him emerge the seven prāṇas" (Mu. II. i. 8). At another place again eight prāṇas characterized as grahas (i.e. perceivers or sense-organs), are declared, as in, "There are eight grahas and eight atigrahas (i.e. super-grahas, i.e. sense-objects determining the nature of the perceptions)"—(Bṛ. III. ii. 1). At some place the number is nine: "The prāṇas in the head are seven indeed, and two are below" (Tai. S. V. i. 7.1). In some place the number is ten: "Nine indeed are the organs in a man, and the tenth is the navel" (Tai. S. V. iii. 2.3). In another place it is eleven: "The ten organs in the human body with the mind as the eleventh" (Bṛ. III. ix. 4). In some place it is twelve, for instance in the text (beginning with): "As the skin is the one goal of all kinds of touch" etc. (Bṛ. II. iv. 11); somewhere it is thirteen, as in the text (beginning with): "The organ of sight and the object of vision" etc. (Pr. IV. 8). Thus are the Vedic texts at variance as regards the number of the prāṇas. What then is the conclusion to be arrived at?
+
+Opponent: The prāṇas are surely seven in number.
+
+Why?
 </details>
 
 <details><summary>मूलम्</summary>
 
 उत्पत्तिविषयः श्रुतिविप्रतिषेधः प्राणानां परिहृतः। संख्याविषय इदानीं परिह्रियते। तत्र मुख्यं प्राणमुपरिष्टाद्वक्ष्यति। सम्प्रति तु कति इतरे प्राणा इति सम्प्रधारयति। श्रुतिविप्रतिपत्तेश्चात्र विशयः — क्वचित्सप्त प्राणाः सङ्कीर्त्यन्ते — ‘सप्त प्राणाः प्रभवन्ति तस्मात्’ (मु. उ. २। १। ८) इति; क्वचिदष्टौ प्राणा ग्रहत्वेन गुणेन सङ्कीर्त्यन्ते — ‘अष्टो ग्रहा अष्टावतिग्रहाः’ (बृ. उ. ३। २। १) इति; क्वचिन्नव — ‘सप्त वै शीर्षण्याः प्राणा द्वाववाञ्चौ’ (तै. सं. ५। १। ७। १) इति; क्वचिद्दश — ‘नव वै पुरुषे प्राणा नाभिर्दशमी’ इति; क्वचिदेकादश — ‘दशेमे पुरुषे प्राणा आत्मैकादशः’ (बृ. उ. ३। ९। ४) इति; क्वचिद्द्वादश — ‘सर्वेषाँ स्पर्शानां त्वगेकायनम्’ (बृ. उ. २। ४। ११) इत्यत्र; क्वचित्त्रयोदश — ‘चक्षुश्च द्रष्टव्यं च’ (प्र. उ. ४। ८) इत्यत्र — एवं हि विप्रतिपन्नाः प्राणेयत्तां प्रति श्रुतयः ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+(इन्दिरियङ्गळ् ऎत्तऩै ऎऩ्बदु इन्द अदिग रणत्तिल् विसारिक्कप्पडुगिऱदु। सुरुदिगळिल् इन्दिरियङ् गळैप्पऱ्ऱिच् चॊल्लुम्बॊऴुदु एऴु ऎऩ्ऱुम्, ऎट्टु ऎऩ्ऱुम्, ऒऩ्बदु ऎऩ्ऱुम्, पत्तु ऎऩ्ऱुम्, पदिऩॊऩ्ऱु ऎऩ्ऱुम्, पऩ्ऩिरॆण्डु ऎऩ्ऱुम्, पदिमूऩ्ऱु ऎऩ्ऱुम् पऱ्पलविदमागच् चॊल्वदाल् तीर्माऩिक्क मुडियविल्लै। इङ्गु पूर्वबक्षि एऴु ऎऩ्ऱु कूऱुगिऱार्। सुरुदि स्पष्टमाग एऴु ऎऩ्ऱु कूऱुवदालुम् मऱ्ऱोरिडत्तिल् तलैयिलुळ्ळ इन्दिरियङ्गळ् एऴु ऎऩ्ऱु अडैमॊऴि कॊडुत्तु एऴु ऎऩ्ऱु कूऱि इरुप्पदालुम् इन्दिरियङ्गळ् एऴुदाऩ्। एऴुक्कु मेल् ऎण्णिक्कै सॊल्लप्पट्टि रुन्दालुम् अदिगमाऩ ऎण्णै कल्बिप्पदै विड कुऱैन्द ऎण्णै कल्बिप्पदु ताऩ् उसिदम्। एऴु इन्दिरियङ्गळिऩ् सॆय्गैगळ् अनेगमायिरुप्पदाल् एऴुक्कु मेल्बट्ट ऎण्गळै सुरुदि कूऱुगिऱदु। आगैयाल् इन्दिरियङ्गळ् एऴुदाऩ् ऎऩ्ऱु पूर्वबक्षम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इन्द एऴु इन्दिरियङ्गळुडऩ् सम्बन्दप्पडाद विजादीयमाऩ कै, काल् मुदलाऩ इन्दिरियङ्गळैप् पऱ्ऱियुम् सुरुदि कूऱुवदाल् एऴु ऎऩ्ऱु तीर्माऩिक्क मुडियादु। एऴुक्कु मेल् ऎत्तऩै ऎऩ्ऱु सन्देहम् वरुम्बॊऴुदु सरीरत्तिल् पदिऩोऱुविद कार्यङ्गळ् नडैबॆऱुवदाल् अदऱ्कु पदिऩोऱु करणङ्गळ् तेवैयायिरुप्पदाल् इन्दिरियङ्गळ् पदिऩॊऩ्ऱु ऎऩ्ऱु तीर्माऩिक्कलाम्। पदिऩॊऩ्ऱिल् एऴै अडक्किविडलाम्। एऴिल् पदिऩॊऩ्ऱैयडक्क मुडियादु। पदिऩोऱु इन्दिरियङ्गळिल् ऒऩ्ऱाऩ अन्दक्करणत्तिऩ् कारियत्तिल् उळ्ळ माऱुबाट्टैक्कॊण्डु सिल इडङ्गळिल् १२ ऎऩ्ऱुम्, १३ ऎऩ्ऱुम् कूऱप्पडुगिऱदु। आऩालुम् पदिऩोऱु कारियङ्गळुक्कु मेलिल्लाददाल् इन्दिरियङ्गळ् पदिऩॊऩ्ऱु ताऩ् ऎऩ्ऱु सित्तान्दम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इन्द इरण्डु सूत्रङ्गळुक्कुम् वेऱॊरु विदमागवुम् आसार्याळ् वियाक्याऩम् सॆय्दुळ्ळार्गळ्। अदावदु सरीरत्तैविट्टु जीवऩ् वॆळिक्किळम्बुम्बॊऴुदु अवऩैप् पिऩ्बऱ्ऱि पिराणऩ् किळम्बुगिऱाऩ्। पिराणऩैप् पिऩ्बऱ्ऱि ऎल्ला इन्दिरियङ्गळुम् किळम्बुगिऩ्ऱऩ ऎऩ्ऱु पॊदुवागक् कूऱिविट्टु पिऩ्ऩर् एऴु इन्दिरियङ्गळैये कुऱिप्पिट्टिरुप्पदाल् इन्दिरि यङ्गळ् एऴु ताऩ् ऎऩ्ऱु पूर्वबक्षम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+कै मुदलाऩवैगळैयुम् संसारबन्दत्तिऱ्कुक् कारणमाग सुरुदि कूऱुवदाल् जीवऩै विट्टुप् पिरियाद कै मुदलाऩवैगळुम् जीवऩुडऩ्गूड ऒव्वॊरु सरीरत् तिऱ्कुम् पोवदाल् अवैगळैयुम् सेर्त्तु इन्दिरियङ् गळ् पदिऩॊऩ्ऱुदाऩ् पिरुहदारण्यगत्तिल् पदिऩोऱु इन्दिरियङ्गळ् सरीरत्तैविट्टु वॆळिक् किळम्बुवदाग कुऱिप्पिडप्पट्टिरुक्किऱदु। पिरच्ऩोबनिषत्तुम् कै मुदलाऩ इन्दिरियङ्गळैयुम् अवैगळिऩ् विषयङ् गळैयुम् तऩियागक् कूऱुगिऱदु। आगैयाल् इन्दिरियङ्गळ् पदिऩॊऩ्ऱु ताऩ् ऎऩ्ऱु सित्तान्दम्)।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+पिराणऩ्गळुडैय उत्पत्ति विषयमायुळ्ळ सुरुदि विरोदम् परिहरिक्कप्पट्टदु। इप्पॊऴुदु ऎण्णिक्कै विषयमायुळ्ळदु परिहरिक्कप्पडुगिऱदु।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अदिल् मुक्कियमाऩ पिराणऩैप् पऱ्ऱि मेलाल् सॊल्लप्पोगिऱार्; इप्पॊऴुदो मऱ्ऱ पिराणऩ्गळ् ऎत्तऩै ऎऩ्ऱु तीर्माऩिक्किऱार्। सुरुदिगळुक्कुळ् वित्यासमिरुप्पदाल् इव्विषयत्तिल् सन्देहम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+ओरिडत्तिल् “अदिलिरुन्दु एऴु पिराणऩ्गळ् उण्डागिऩ्ऱऩ" (मुण्डग।II।१-८) ऎऩ्ऱु एऴु पिराणऩ् कळ् सॊल्लप्पडुगिऩ्ऱऩ। ओरिडत्तिल् “ऎट्टु किरहङ्गळ्, ऎट्टु अदिगिरहङ्गळ्” (पिरुहत्।III।२-१) ऎऩ्ऱु किरहत् तऩ्मै ऎऩ्ऱ कुणत्तुडऩ् ऎट्टु पिराणऩ्गळ् सॊल्लप् पडुगिऩ्ऱऩ। ओरिडत्तिल् “सिरसिलुळ्ळ पिराणऩ्गळ् एऴु, कीऴेयुळ्ळवै इरण्डु” (तैत्तिरीय सम्हिदै।V।१-७,१) ऎऩ्ऱु ऒऩ्बदु ओरिडत्तिल् "सरीरत्तिल् पिराणऩ्गळ् ऒऩ्बदु, नाबि पत्तावदु” ऎऩ्ऱु पत्तु। ओरिडत्तिल् “सरीरत्तिल् इन्द पत्तु पिराणऩ्गळ्, आत्मा (मऩस्) पदिऩॊऩ्ऱावदु" (पिरुहत्।III।९-४) ऎऩ्ऱु पदिऩॊऩ्ऱु ओरिडत्तिल् ऎल्ला इन्दिरियङ्गळुक्कुम् त्वक् ऒरे इरुप्पिडम् (पिरु।२-४-११) ऎऩ्ऱ इडत्तिल् (ह्रुदयम् ऎऩ्ऱ पुत्तियै सेर्त्तु) पऩ्ऩिरॆण्डु। ओरिडत्तिल् “कण्णुम् पार्क्कप्पडुवदुम्" (पिरुहत्।IV।८) ऎऩ्ऱ विडत्तिल् (अहङ्गारत्तैयुम् सेर्त्तु) पदिमूऩ्ऱु इव्विदमल्लवा सुरुदिगळ् पिराणऩ्गळ् इत्तऩै ऎऩ्बदिल् पलविदमाय् इरुक्किऩ्ऱऩ?
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -266,79 +271,36 @@ Although the origin of the prāṇas is not mentioned in the context, "That crea
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**उत्पत्तीति ।**  
-पूर्वोत्तर-सङ्गतिम् आह -  
-उत्पत्तीति ।
+करणानामुत्पत्तिनिरूपणेन तद्विलक्षणं त्वम्पदार्थं निरूप्य तेषामेव संङ्ख्यां निर्णेतुं पूर्वपक्षयति -  
+**सप्तेति ।**
 
-**तत्रेति ।**  
-सर्व-प्राण-सङ्ख्या-विषयत्वं व्यावर्त्य वागादि-सङ्ख्या-विषयत्वमस्याधिकरणस्य दर्शयति -  
-तत्रेति ।
+पूर्वोत्तरसङ्गतिमाह -  
+**उत्पत्तीति ।**
 
-**श्रुतीति ।**  
-मुख्यादितरान् प्राणान् विषयत्वेनोक्त्वा सहेतुं संशयम् आह -  
-श्रुतीति ।
+सर्वप्राणसङ्ख्याविषयत्वं व्यावर्त्य वागादिसङ्ख्याविषयत्वमस्याधिकरणस्य दर्शयति -  
+**तत्रेति ।**
 
-**क्वचिद् इत्यादिना ।**  
-श्रुति-विप्रतिपत्तिमेवोपन्यस्यति -  
-क्वचिद् इत्यादिना ।  
-चक्षुर्-घ्राणं रसनं श्रोत्रं वाङ्मनस् त्वग् इति सप्त प्राणाः ।
+मुख्यादितरान् प्राणान्विषयत्वेनोक्त्वा सहेतुं संशयमाह -  
+**श्रुतीति ।**
+
+श्रुतिविप्रतिपत्तिमेवोपन्यस्यति -  
+**क्वचिदित्यादिना ।**  
+चक्षुर्घ्राणं रसनं श्रोत्रं वाङ्मनस्त्वगिति सप्त प्राणाः ।
 
 **ग्रहत्वेन**  
-बन्धत्वेनेति यावत् ।  
-त एव सहस्ताधिकाः सन्तो ऽष्टौ ।  
-तेषां च ग्रहत्वं बन्धन-हेतुत्वात् ।  
-एतेषां विषया रूपादयो ऽतिग्रहाः ।  
-ते हि रागमुत्पाद्येन्द्रिया-कर्षकत्वाद् ग्रहान् अतिशेरते ।  
-द्वे श्रोत्रे द्वे चक्षुषी द्वे घ्राणे वाग् इति सप्त शीर्ष्णि भवाः शीर्षण्या प्राणाः ।  
-द्वाववाञ्चौ पायूपस्थौ बुद्धिमनसी चेति नव ।  
-पुरुषे तद् आकारे देहे शिरः-पाण्यादिम् अत्युक्ता नव प्राणा नाभिश् च दशमी दशानां पूरणीति श्रुत्य्-अर्थः ।  
-पञ्च बुद्धीन्द्रियाणि पञ्च कर्मेन्द्रियाणि मनश् चाप्नोतीत्य् आत्मेत्य् एकादश प्राणाः ।  
-त एव सहृदया द्वादश ।  
-त एव साहङ्कारास् त्रयोदश ।
+बन्धत्वेनेति यावत् । त एव सहस्ताधिकाः सन्तोऽष्टौ । तेषां च ग्रहत्वं बन्धनहेतुत्वात् । एतेषां विषया रूपादयोऽतिग्रहाः । ते हि रागमुत्पाद्येन्द्रियाकर्षकत्वाद्ग्रहानतिशेरते । द्वे श्रोत्रे द्वे चक्षुषी द्वे घ्राणे वागिति सप्त शीर्ष्णि भवाः शीर्षण्या प्राणाः । द्वाववाञ्चौ पायूपस्थौ बुद्धिमनसी चेति नव । पुरुषे तदाकारे देहे शिरःपाण्यादिमत्युक्ता नव प्राणा नाभिश्च दशमी दशानां पूरणीति श्रुत्यर्थः । पञ्च बुद्धीन्द्रियाणि पञ्च कर्मेन्द्रियाणि मनश्चाप्नोतीत्यात्मेत्येकादश प्राणाः । त एव सहृदया द्वादश । त एव साहङ्कारास्त्रयोदश ।
 
-**एवम् इति ।**  
-श्रुति-विप्रतिपत्तिम् उपसंहरति -  
-एवम् इति ।
+श्रुतिविप्रतिपत्तिमुपसंहरति -  
+**एवमिति ।**
+
+प्रश्नपूर्वकं पूर्वपक्षसूत्रं योजयति -  
+**किमिति ।**  
+अत्र च प्राणसङ्ख्याश्रुतिविवादव्युदासेन तत्कारणे ब्रह्मणि समन्वयव्यवस्थापनात्पादादिसङ्गतयः । पूर्वपक्षे सप्तप्राणकारणे ब्रह्मणि समन्वयेऽप्येकादशप्राणकारणे तत्र तदसिद्धिः । सिद्धान्ते तदनुसारित्वादितरश्रुतीनामेकादशप्राणकारणे ब्रह्मणि तत्सिद्धिः ।
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 मुख्यं प्राणमिति । प्राणा द्विविधाः—मुख्याः, गौणाश्च । प्राणापानादयो मुख्याः । चक्षुरादयोऽमुख्याः । पूर्वस्मिन्नधिकरणे चक्षुरादीनां गौणानां प्राणानामुत्पत्तिर्निरूपिता । श्रेष्ठश्चेत्यधिकरणे मुख्यप्राणोत्पत्तिनिरूपणं भविष्यति । गौणानां प्राणानां सङ्ख्यास्मिन्नधिकरणे निरूप्यत इति समानविषयत्वं पूर्वोत्तराधिकरण योस्सङ्गतिः । उत्पत्तिमपेक्ष्य सङ्ख्याया बहिरङ्गत्वादानन्तर्यम् । क्वचित्सप्तेति । द्वे चक्षुषी, द्वे श्रोत्रे, द्वे नासिके, एका वागिति । क्वचिदष्टाविति । घ्राणरसनवाक्चक्षुश्श्रोत्रमनोहस्तत्वच इति । ग्रहत्वेनेति । यथा पिशाचादिमहाविष्टः पुरुषः कार्थमकार्यं वा न जानाति, एवमिन्द्रियैराकृष्टोऽपि पुरुषः कार्याकार्यविकलो भवतीति तेषां ग्रहत्वम् । अतिग्रहा विषयाः । इन्द्रियप्रवृत्तेर्विषयाधीनत्वात् । क्वचिच्चन ऽसप्त वै शीर्षण्यः प्राणाः, द्वाववाञ्चौऽ पूर्वोक्ताः सप्त शीर्षण्याः ऽपायूपस्थाववाञ्चौऽ । क्वचिद्दश-ऽनव वै पुरुषे प्राणाःऽ पूर्वोक्ताः नाभिरष्टमीऽ । क्वचिदेकादशेति । पञ्च ज्ञानेन्द्रियाणि । पञ्च कर्मेन्द्रियाणि । आत्मशब्दो मनःपरः । इन्द्रियसभभिव्याहारात् । क्वचिद्द्वादशेति । बाह्येन्द्रियाणि, हृदयमनोभ्यामन्तःकरणं द्विविधम् । यद्यपि सर्वेषां स्पर्शानां त्वगेकायनमिति मैत्रेयीब्राह्मणाम्नातैकायनप्रक्रियायां त्वगादिशब्दाः स्पर्शादिविशेषलयआधारतया स्पर्शादिसामान्यलक्षका इति वाक्यान्वयाधिकरणे प्रतिपादितं, तथापि लक्षणार्थं मुख्योऽप्यर्थः प्रतिपादनीय इति तावन्मात्रेणेन्द्रियसङ्ख्यापि लब्धा भवतीति तात्पर्यम् । क्वचिच्च त्रयोदशेति । यद्यपि प्रश्नोपनिषदि ऽचक्षुश्च द्रष्टव्यं चेऽ ति सन्दर्भे पञ्च कर्मेन्द्रियाणि, पञ्च ज्ञानेन्द्रियाणि, मनोबुद्धिरहङ्कारश्चित्तमिति चतुर्विधमन्तःकरणं, तेजः, प्राणश्चेति षोडश पर्यायाः समाम्नाताः । तत्र तेजःप्राणयोरिन्द्रियबहिर्भावेऽपि चतुर्दशेन्द्रियाणि प्राप्नुवन्ति, तथापि त्रयोदशत्वं चतुर्दशत्वस्याप्युपलक्षणम् । ततश्च श्रुतीनां प्राणसङ्ख्याप्रतिपादिकानां विरोधादप्रामाण्यमिति पूर्वपक्षे एकदेशिमतमाह-प्राप्तं सप्तैव प्राणा इति। विशेषिताश्चैत इति । शीर्षण्याः प्राणाः सप्तेति नात्र प्राणानां शीर्षण्यानां सप्तत्वं प्रतिपाद्यते । प्रसिद्धार्थप्रतिपादने वचनवैयर्थ्यापातात्, अपि तु ये शीर्षण्याः सप्त, त एव प्राणा इति । तथाचाशीर्षण्यानां प्राणत्वव्युदासात् वचनं सार्थकंमिति भावः । एवं ऽसप्त वै शीर्षण्याऽ इति श्रुत्यनुसारात् लाघवप्रथमोपस्थितिम्यां च सप्तत्वं प्राणानामवधार्य अष्टत्वादिसङ्ख्या वृत्त्यभिप्राया भविष्यतीत्युक्तम् । तत्र यदीत्थमुच्यते-अधिकसङ्ख्यायां न्यूनसङ्ख्याया अन्तर्भावात् सप्तत्वादिसङ्ख्यैवावयुत्यानुवाद इति, तदाप्येकादशैवेन्द्रियाणीति न सिद्धान्त्यभिमताथसिद्धिः । प्रश्नोपनिषत्पर्यालोचनया चतुर्दशत्वस्यैव प्रसङ्गादिति द्रष्टव्यम् ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-(इन्दिरियङ्गळ् ऎत्तऩै ऎऩ्बदु इन्द अदिग रणत्तिल् विसारिक्कप्पडुगिऱदु। सुरुदिगळिल् इन्दिरियङ् गळैप्पऱ्ऱिच् चॊल्लुम्बॊऴुदु एऴु ऎऩ्ऱुम्, ऎट्टु ऎऩ्ऱुम्, ऒऩ्बदु ऎऩ्ऱुम्, पत्तु ऎऩ्ऱुम्, पदिऩॊऩ्ऱु ऎऩ्ऱुम्, पऩ्ऩिरॆण्डु ऎऩ्ऱुम्, पदिमूऩ्ऱु ऎऩ्ऱुम् पऱ्पलविदमागच् चॊल्वदाल् तीर्माऩिक्क मुडियविल्लै। इङ्गु पूर्वबक्षि एऴु ऎऩ्ऱु कूऱुगिऱार्। सुरुदि स्पष्टमाग एऴु ऎऩ्ऱु कूऱुवदालुम् मऱ्ऱोरिडत्तिल् तलैयिलुळ्ळ इन्दिरियङ्गळ् एऴु ऎऩ्ऱु अडैमॊऴि कॊडुत्तु एऴु ऎऩ्ऱु कूऱि इरुप्पदालुम् इन्दिरियङ्गळ् एऴुदाऩ्। एऴुक्कु मेल् ऎण्णिक्कै सॊल्लप्पट्टि रुन्दालुम् अदिगमाऩ ऎण्णै कल्बिप्पदै विड कुऱैन्द ऎण्णै कल्बिप्पदु ताऩ् उसिदम्। एऴु इन्दिरियङ्गळिऩ् सॆय्गैगळ् अनेगमायिरुप्पदाल् एऴुक्कु मेल्बट्ट ऎण्गळै सुरुदि कूऱुगिऱदु। आगैयाल् इन्दिरियङ्गळ् एऴुदाऩ् ऎऩ्ऱु पूर्वबक्षम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इन्द एऴु इन्दिरियङ्गळुडऩ् सम्बन्दप्पडाद विजादीयमाऩ कै, काल् मुदलाऩ इन्दिरियङ्गळैप् पऱ्ऱियुम् सुरुदि कूऱुवदाल् एऴु ऎऩ्ऱु तीर्माऩिक्क मुडियादु। एऴुक्कु मेल् ऎत्तऩै ऎऩ्ऱु सन्देहम् वरुम्बॊऴुदु सरीरत्तिल् पदिऩोऱुविद कार्यङ्गळ् नडैबॆऱुवदाल् अदऱ्कु पदिऩोऱु करणङ्गळ् तेवैयायिरुप्पदाल् इन्दिरियङ्गळ् पदिऩॊऩ्ऱु ऎऩ्ऱु तीर्माऩिक्कलाम्। पदिऩॊऩ्ऱिल् एऴै अडक्किविडलाम्। एऴिल् पदिऩॊऩ्ऱैयडक्क मुडियादु। पदिऩोऱु इन्दिरियङ्गळिल् ऒऩ्ऱाऩ अन्दक्करणत्तिऩ् कारियत्तिल् उळ्ळ माऱुबाट्टैक्कॊण्डु सिल इडङ्गळिल् १२ ऎऩ्ऱुम्, १३ ऎऩ्ऱुम् कूऱप्पडुगिऱदु। आऩालुम् पदिऩोऱु कारियङ्गळुक्कु मेलिल्लाददाल् इन्दिरियङ्गळ् पदिऩॊऩ्ऱु ताऩ् ऎऩ्ऱु सित्तान्दम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इन्द इरण्डु सूत्रङ्गळुक्कुम् वेऱॊरु विदमागवुम् आसार्याळ् वियाक्याऩम् सॆय्दुळ्ळार्गळ्। अदावदु सरीरत्तैविट्टु जीवऩ् वॆळिक्किळम्बुम्बॊऴुदु अवऩैप् पिऩ्बऱ्ऱि पिराणऩ् किळम्बुगिऱाऩ्। पिराणऩैप् पिऩ्बऱ्ऱि ऎल्ला इन्दिरियङ्गळुम् किळम्बुगिऩ्ऱऩ ऎऩ्ऱु पॊदुवागक् कूऱिविट्टु पिऩ्ऩर् एऴु इन्दिरियङ्गळैये कुऱिप्पिट्टिरुप्पदाल् इन्दिरि यङ्गळ् एऴु ताऩ् ऎऩ्ऱु पूर्वबक्षम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-कै मुदलाऩवैगळैयुम् संसारबन्दत्तिऱ्कुक् कारणमाग सुरुदि कूऱुवदाल् जीवऩै विट्टुप् पिरियाद कै मुदलाऩवैगळुम् जीवऩुडऩ्गूड ऒव्वॊरु सरीरत् तिऱ्कुम् पोवदाल् अवैगळैयुम् सेर्त्तु इन्दिरियङ् गळ् पदिऩॊऩ्ऱुदाऩ् पिरुहदारण्यगत्तिल् पदिऩोऱु इन्दिरियङ्गळ् सरीरत्तैविट्टु वॆळिक् किळम्बुवदाग कुऱिप्पिडप्पट्टिरुक्किऱदु। पिरच्ऩोबनिषत्तुम् कै मुदलाऩ इन्दिरियङ्गळैयुम् अवैगळिऩ् विषयङ् गळैयुम् तऩियागक् कूऱुगिऱदु। आगैयाल् इन्दिरियङ्गळ् पदिऩॊऩ्ऱु ताऩ् ऎऩ्ऱु सित्तान्दम्)।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-पिराणऩ्गळुडैय उत्पत्ति विषयमायुळ्ळ सुरुदि विरोदम् परिहरिक्कप्पट्टदु। इप्पॊऴुदु ऎण्णिक्कै विषयमायुळ्ळदु परिहरिक्कप्पडुगिऱदु।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अदिल् मुक्कियमाऩ पिराणऩैप् पऱ्ऱि मेलाल् सॊल्लप्पोगिऱार्; इप्पॊऴुदो मऱ्ऱ पिराणऩ्गळ् ऎत्तऩै ऎऩ्ऱु तीर्माऩिक्किऱार्। सुरुदिगळुक्कुळ् वित्यासमिरुप्पदाल् इव्विषयत्तिल् सन्देहम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-ओरिडत्तिल् “अदिलिरुन्दु एऴु पिराणऩ्गळ् उण्डागिऩ्ऱऩ" (मुण्डग।II।१-८) ऎऩ्ऱु एऴु पिराणऩ् कळ् सॊल्लप्पडुगिऩ्ऱऩ। ओरिडत्तिल् “ऎट्टु किरहङ्गळ्, ऎट्टु अदिगिरहङ्गळ्” (पिरुहत्।III।२-१) ऎऩ्ऱु किरहत् तऩ्मै ऎऩ्ऱ कुणत्तुडऩ् ऎट्टु पिराणऩ्गळ् सॊल्लप् पडुगिऩ्ऱऩ। ओरिडत्तिल् “सिरसिलुळ्ळ पिराणऩ्गळ् एऴु, कीऴेयुळ्ळवै इरण्डु” (तैत्तिरीय सम्हिदै।V।१-७,१) ऎऩ्ऱु ऒऩ्बदु ओरिडत्तिल् "सरीरत्तिल् पिराणऩ्गळ् ऒऩ्बदु, नाबि पत्तावदु” ऎऩ्ऱु पत्तु। ओरिडत्तिल् “सरीरत्तिल् इन्द पत्तु पिराणऩ्गळ्, आत्मा (मऩस्) पदिऩॊऩ्ऱावदु" (पिरुहत्।III।९-४) ऎऩ्ऱु पदिऩॊऩ्ऱु ओरिडत्तिल् ऎल्ला इन्दिरियङ्गळुक्कुम् त्वक् ऒरे इरुप्पिडम् (पिरु।२-४-११) ऎऩ्ऱ इडत्तिल् (ह्रुदयम् ऎऩ्ऱ पुत्तियै सेर्त्तु) पऩ्ऩिरॆण्डु। ओरिडत्तिल् “कण्णुम् पार्क्कप्पडुवदुम्" (पिरुहत्।IV।८) ऎऩ्ऱ विडत्तिल् (अहङ्गारत्तैयुम् सेर्त्तु) पदिमूऩ्ऱु इव्विदमल्लवा सुरुदिगळ् पिराणऩ्गळ् इत्तऩै ऎऩ्बदिल् पलविदमाय् इरुक्किऩ्ऱऩ?
 </details>
 </details>
 
@@ -376,9 +338,37 @@ But, another objection will be raised, other scriptural passages speak of the pr
 True, we reply, the number of eight also is stated; but on account of the contradictory nature of the statements we have to decide in favour of either of the two numbers; hence we decide in favour of the number seven, in deference to the (simpler) assumption of a low number, and consider the statements of other numbers to refer to the difference of modifications (of the fundamental seven prāṇas).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+"Because of being so known", because the organs are known to be so many from such Vedic texts as, "From Him emerge the seven prāṇas" (Mu. II. i. 8). Moreover, they are specified as such in, "The prāṇas in the head are seven indeed" (Tai. S. V. i. 7.1).
+
+Objection: We come across a repetition of the word "seven" in the text: "The prāṇas have been deposited (in the cavity of the heart) by seven and seven" (Mu. II. i. 8). And that repetition leads us to understand that the prāṇas are more than seven.
+
+Opponent: That is no defect; for the repetition is made from the point of view of the different persons, meaning thereby that the prāṇas are seven in each person, but not that each group of seven prāṇas differs from other groups of seven prāṇas intrinsically.
+
+Objection: Have not the numbers eight, etc. also been cited in regard to the prāṇas? So how can they be seven only?
+
+Opponent: True, they have been cited; but since there is a conflict, only one of the numbers has to be accepted. But as it is reasonable to assume the smallest number, (according to the law of parsimony), we stick to the number seven. The other figures that are met with in the texts, are used from the point of view of the difference of functions.
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं तावत्प्राप्तम् ? सप्तैव प्राणा इति। कुतः ? गतेः; यतस्तावन्तोऽवगम्यन्ते ‘सप्त प्राणाः प्रभवन्ति तस्मात्’ (मु. उ. २। १। ८) इत्येवंविधासु श्रुतिषु, विशेषिताश्चैते ‘सप्त वै शीर्षण्याः प्राणाः’ इत्यत्र। ननु ‘प्राणा गुहाशया निहिताः सप्त सप्त’ इति वीप्सा श्रूयते; सा सप्तभ्योऽतिरिक्तान्प्राणान्गमयतीति — नैष दोषः। पुरुषभेदाभिप्रायेयं वीप्सा — प्रतिपुरुषं सप्त सप्त प्राणा इति; न तत्त्वभेदाभिप्राया — सप्त सप्त अन्येऽन्ये प्राणा इति। नन्वष्टत्वादिकापि संख्या प्राणेषु उदाहृता; कथं सप्तैव स्युः ? सत्यमुदाहृता; विरोधात्त्वन्यतमा संख्या अध्यवसातव्या। तत्र स्तोककल्पनानुरोधात्सप्तसंख्याध्यवसानम्। वृत्तिभेदापेक्षं च संख्यान्तरश्रवणमिति मन्यते ॥ ५ ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+पूर्वबक्षम् : ऎदु न्यायम्? पिराणऩ्गळ् एऴुदाऩ् ऎऩ्ऱु। एऩ्? "अऱियप्पडुवदिऩाल्"। एऩॆऩ्ऱाल्, “अदिलिरुन्दु एऴु पिराणऩ्गळ् उण्डागिऩ्ऱऩ" (मुण्डग।II।१-८) ऎऩ्बदु पोलुळ्ळ सुरुदिगळिल् अत्तऩै अऱियप्पडुगिऩ्ऱऩ। “सिरसिलुळ्ळ पिराणऩ् कळ् एऴे” ऎऩ्ऱु इवै कुऱिप्पिडप्पट्टिरुप्पदालुम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+"कुहैयिल् इरुप्पदाय् वैक्कप्पट्टिरुक्किऱ पिराणऩ्गळ् एऴु एऴु” (मुण्डग।II।१-८) ऎऩ्ऱु इरण्डु तडवै सॊल्लियिरुप्पदु काणप्पडुगिऱदे? अदु एऴुक्कु अदिगमाग पिराणऩ्गळै अऱिविक्किऱदे? ऎऩ्ऱाल्, इदु तोषमल्ल। सरीरत्तिलुळ्ळ पेदत्तै अबिप्पिरायप्पट्टु ऒव्वॊरु पुरुषऩुक्कुम् एऴु एऴु पिराणऩ्गळ् ऎऩ्ऱु तिरुप्पिच् चॊऩ्ऩदु; एऴु एऴु वॆव्वेऱु पिराणऩ्गळ् ऎऩ्ऱु तत्वङ्गळिऩ् पेदत्तै अबिप्पिरायप्पट्टु सॊऩ्ऩदल्ल।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+ऎट्टु मुदलाऩ ऎण्णिक्कैगळुम् पिराण विषयत्तिल् ऎडुत्तुक्काट्टप्पट्टदे? एऴुदाऩ् ऎऩ्ऱु ऎप्पडि इरुक्कुम्? सॊऩ्ऩदु वास्तवम्; आऩाल् विरोदमिरुप्पदाल् एदेऩुम् ऒरु ऎण्णिक्कैदाऩ् तीर्माऩिक्कप्पड वेण्डुम्। अवैगळिल् कुऱैन्ददै कल्बिप्पदै अऩुसरित्तु एऴु ऎऩ्ऱ ऎण्णिक्कै ऎऩ्ऱु मुडिवु; वेऱु ऎण्णिक्कैगळै सॊल्लियिरुप्पदु विरुत्तिगळिलुळ्ळ पेदत्तै अबेक्षित्तु; ऎऩ्ऱु ऎण्णुगिऱाऩ्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -410,76 +400,44 @@ True, we reply, the number of eight also is stated; but on account of the contra
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**किमिति ।**  
-प्रश्न-पूर्वकं पूर्वपक्ष-सूत्रं योजयति -  
-किमिति ।  
-अत्र च प्राण-सङ्ख्या-श्रुति-विवाद-व्युदासेन तत्कारणे ब्रह्मणि समन्वय-व्यवस्थापनात् पादादि-सङ्गतयः ।  
-पूर्व-पक्षे सप्त-प्राण-कारणे ब्रह्मणि समन्वयेऽप्येकादश-प्राण-कारणे तत्र तदसिद्धिः ।  
-सिद्धान्ते तद् अनुसारित्वाद् इतर-श्रुतीनाम् एकादश-प्राण-कारणे ब्रह्मणि तत्-सिद्धिः ।
+गतेरिति हेतुं प्रश्नद्वारा व्याचष्टे -  
+**कुत इति ।**
 
-**कुत इति ।**  
-गतेर् इति हेतुं प्रश्नद्वारा व्याचष्टे -  
-कुत इति ।
+न केवलं श्रुतितोऽधिगतेः सप्तैव प्राणाः किन्तु विशेषणादपीत्यवशिष्टं व्याचष्टे -  
+**विशेषिताश्चेति ।**  
+दक्षिणेनाक्ष्णा पश्यतीत्युक्ते वामेन न पश्यतीतिवत्प्राणाः शीर्षण्याः सप्तेत्युक्ते हस्तादीनामशीर्षण्यानामप्राणत्वं भातीत्यर्थः ।
 
-**विशेषिताश् चेति ।**  
-न केवलं श्रुतितो ऽधिगतेः सप्तैव प्राणाः किन्तु विशेषणाद् अपीत्य् अवशिष्टं व्याचष्टे -  
-विशेषिताश् चेति ।  
-दक्षिणेनाक्ष्णा पश्यतीत्युक्ते वामेन न पश्यतीतिवत् प्राणाः शीर्षण्याः सप्तेत्युक्ते हस्तादीनाम् अशीर्षण्यानाम् अप्राणत्वं भातीत्यर्थः ।
-
-**नन्व् इति ।**  
-प्राणानां सप्तत्वं वीप्सा-विरुद्धम् इति शङ्कते -  
-नन्व् इति ।  
+प्राणानां सप्तत्वं वीप्साविरुद्धमिति शङ्कते -  
+**नन्विति ।**  
 गुहायां हृदये शेरत इति गुहाशयाः स्वस्थानेषु निहिताः निक्षिप्ता इति यावत् ।
 
-**नेति ।**  
-वीप्सा पुनर्-वचनम् अन्यथापि स्याद् इति पूर्व-वाद्याह -  
-नेति ।
+वीप्सा पुनर्वचनमन्यथापि स्यादिति पूर्ववाद्याह -  
+**नेति ।**
 
-**प्रतीति ।**  
-पुरुष-भेद-कृत-वीप्साप्रवृत्तिं प्रकटयति -  
-प्रतीति ।
+पुरुषभेदकृतवीप्साप्रवृत्तिं प्रकटयति -  
+**प्रतीति ।**
 
-**नेत्यादिना ।**  
-व्यावर्त्यम् अंशम् आह -  
-नेत्यादिना ।
+व्यावर्त्यमंशमाह -  
+**नेत्यादिना ।**
 
-**नन्व् इति ।**  
-सङ्ख्यान्तर-श्रुति-विरोधं शङ्कते -  
-नन्व् इति ।
+सङ्ख्यान्तरश्रुतिविरोधं शङ्कते -  
+**नन्विति ।**
 
-**सत्यम् इति ।**  
-सङ्ख्यान्तर-श्रुतिमङ्गीकरोति -  
-सत्यम् इति ।
+सङ्ख्यान्तरश्रुतिमङ्गीकरोति -  
+**सत्यमिति ।**
 
+तर्हि सङ्ख्यान्तरमपि ग्राह्यं, नेत्याह -  
 **विरोधात्त्विति ।**  
-तर्हि सङ्ख्यान्तरम् अपि ग्राह्यं, नेत्याह -  
-विरोधात्त्विति ।  
-सप्तत्वावच्छिन्नानामेवाष्टत्वाद्य्-अवच्छेदायोगाद् अन्यतमत्यागावश्यम्-भावे कतमा सङ्ख्या ऽदेयेति विवक्षायां लाघवान् निश्चितं सप्तत्वम् इत्य् अर्थः ।
+सप्तत्वावच्छिन्नानामेवाष्टत्वाद्यवच्छेदायोगादन्यतमत्यागावश्यम्भावे कतमा सङ्ख्याऽदेयेति विवक्षायां लाघवान्निश्चितं सप्तत्वमित्यर्थः ।
 
+न्यूनाधिकसङ्ख्ययोरधिका ग्राह्या तस्यां न्यूनान्तर्भावादित्याशङ्क्यैकादशसङ्ख्यां गृहीत्वा वृत्तिभेदेन नवद्वादशत्रयोदशसङ्ख्यावदिहापि प्राथम्याल्लाघधवाच्च सप्तत्वस्यैव युक्तत्वाद्वृत्त्यपेक्षया सङ्ख्यान्तरमित्याह -  
 **वृत्तीति ।**  
-न्यूनाधिक-सङ्ख्ययोर् अधिका ग्राह्या तस्यां न्यूनान्तर्भावाद् इत्याशङ्क्यैकादश-सङ्ख्यां गृहीत्वा वृत्ति-भेदेन नवद्वादश-त्रयोदश-सङ्ख्यावद् इहापि प्राथम्याल् लाघधवाच् च सप्तत्वस्यैव युक्तत्वाद् वृत्त्य्-अपेक्षया सङ्ख्यान्तरम् इत्याह -  
-वृत्तीति ।  
-वक्ष्यमाण-युक्त्या मन्यतेरुक्तिः ॥ ५ ॥
+वक्ष्यमाणयुक्त्या मन्यतेरुक्तिः ॥ ५ ॥
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 आत्मेत्यधितिष्ठति इतरकरणग्राममिति, अन्तःकरणमित्यर्थः। द्वादशेति हृदयमधिकम्। त्रयोदशेत्यहङ्कारोऽधिकः। प्राणानामियत्ताम् संख्यापरिमितिमू प्रतिप्रश्नपूर्वकं सूत्रं योजयति—किं तावदित्यादिना ॥ गतेरिति सप्तानामवगमादित्युकम्; तदाक्षिपति—ननु प्राणा गुहाशया इति ॥ गुहायां हृदये शेरत इति गुहाशयाः स्वस्थाः। निहिताः निक्षिप्ता इत्यर्थः। वीप्सा पुनर्वचनम् अन्यथापि संभवतीत्याह पूर्ववादी—नैष दोष. इति ॥ पुनः सप्तत्वमाक्षिपति —नन्वष्टत्वादिकापीति ॥ अष्टत्वादिसंख्योदाहृतेत्येतत्सत्यम्; किं तु सप्तत्वावच्छिन्नानामेवाष्टत्वादिसंख्यान्तरावच्छेदविरोधादवश्यमन्यतमा त्याज्या,
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-पूर्वबक्षम् : ऎदु न्यायम्? पिराणऩ्गळ् एऴुदाऩ् ऎऩ्ऱु। एऩ्? "अऱियप्पडुवदिऩाल्"। एऩॆऩ्ऱाल्, “अदिलिरुन्दु एऴु पिराणऩ्गळ् उण्डागिऩ्ऱऩ" (मुण्डग।II।१-८) ऎऩ्बदु पोलुळ्ळ सुरुदिगळिल् अत्तऩै अऱियप्पडुगिऩ्ऱऩ। “सिरसिलुळ्ळ पिराणऩ् कळ् एऴे” ऎऩ्ऱु इवै कुऱिप्पिडप्पट्टिरुप्पदालुम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-"कुहैयिल् इरुप्पदाय् वैक्कप्पट्टिरुक्किऱ पिराणऩ्गळ् एऴु एऴु” (मुण्डग।II।१-८) ऎऩ्ऱु इरण्डु तडवै सॊल्लियिरुप्पदु काणप्पडुगिऱदे? अदु एऴुक्कु अदिगमाग पिराणऩ्गळै अऱिविक्किऱदे? ऎऩ्ऱाल्, इदु तोषमल्ल। सरीरत्तिलुळ्ळ पेदत्तै अबिप्पिरायप्पट्टु ऒव्वॊरु पुरुषऩुक्कुम् एऴु एऴु पिराणऩ्गळ् ऎऩ्ऱु तिरुप्पिच् चॊऩ्ऩदु; एऴु एऴु वॆव्वेऱु पिराणऩ्गळ् ऎऩ्ऱु तत्वङ्गळिऩ् पेदत्तै अबिप्पिरायप्पट्टु सॊऩ्ऩदल्ल।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-ऎट्टु मुदलाऩ ऎण्णिक्कैगळुम् पिराण विषयत्तिल् ऎडुत्तुक्काट्टप्पट्टदे? एऴुदाऩ् ऎऩ्ऱु ऎप्पडि इरुक्कुम्? सॊऩ्ऩदु वास्तवम्; आऩाल् विरोदमिरुप्पदाल् एदेऩुम् ऒरु ऎण्णिक्कैदाऩ् तीर्माऩिक्कप्पड वेण्डुम्। अवैगळिल् कुऱैन्ददै कल्बिप्पदै अऩुसरित्तु एऴु ऎऩ्ऱ ऎण्णिक्कै ऎऩ्ऱु मुडिवु; वेऱु ऎण्णिक्कैगळै सॊल्लियिरुप्पदु विरुत्तिगळिलुळ्ळ पेदत्तै अबेक्षित्तु; ऎऩ्ऱु ऎण्णुगिऱाऩ्।
 </details>
 </details>
 
@@ -500,23 +458,17 @@ To this argumentation the next Sūtra replies:
 अत्रोच्यते —
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इव्विषयत्तिल् सॊल्लप्पडुगिऱदु:-
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 सिद्धान्तिनाप्य् एकादशसु मनो-वृत्तिभेदान्निश्चयात्मिका बुद्धिः, गर्वात्मको ऽहङ्कारः, स्मरणात्मकं चित्तम् इति द्वादशादि-सङ्ख्यान्तर्भावनीया ।  
 ततो वरं प्राथमिक-सप्तत्वे ऽन्तर्भावः लाघवाद् इति प्राप्ते सिद्धान्तयति -  
 अत्रेति ।  
 आदानेन कर्मणा गृहीतः सम्बद्धः ।
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-सिद्धान्तयति -  
-अत्रेति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इव्विषयत्तिल् सॊल्लप्पडुगिऱदु:-
 </details>
 </details>
 
@@ -530,6 +482,20 @@ To this argumentation the next Sūtra replies:
 <details><summary>Thibaut</summary>
 
 6. But (there are also, in addition to the seven prāṇas mentioned,) the hands and so on. This being a settled matter, therefore (we must) not (conclude) thus (viz. that there are seven prāṇas only).
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: To this the reply is being given:
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+But hands etc. (are also referred to as sense-organs in scriptural texts). Since this is a fact, therefore (it is) not like this (i.e. they are not merely seven in number).
+
+हस्तादयः Hands etc. तु but स्थिते being a fact अतः therefore न not एवम् like this.
+
+‘But’ refutes the view of the previous Sutra. “The hands are the Graha (organs)” etc. (Brih. 3. 2. 8). Such texts show that the hands etc. are additional sense-organs. Therefore to the seven already enumerated, viz. eyes, nose, ears, tongue, touch, speech, and inner organ, four others, viz. hands, feet, anus, and the organ of generation, have to be added. In all, therefore, there are eleven organs. The different modifications of the inner organ, viz. mind, intellect, ego, and Chitta (memory), are not separate organs, and therefore cannot raise the number beyond eleven, which is therefore the number fixed. These are : the five organs of knowledge, the five organs of action, and the inner organ.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -572,6 +538,15 @@ To this argumentation the next Sūtra replies:
 (२)
 इन्द्रियाणि सर्वदेहविषयव्यापकान्यहंकारित्वात् ‘त एते सर्वेऽनन्ताः’ इति श्रुतेश्च । उत्क्रान्त्यादिकं तु वृत्तिसंकोचनादिनेति सांख्यमतं प्रसङ्गात्प्रत्याह—
 </details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+सिद्धान्तयति -  
+**अत्रेति ।**
+
+तत्प्रतिज्ञां विभजते -  
+**हस्तादयस्त्विति ।**
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -596,9 +571,24 @@ To this argumentation the next Sūtra replies:
 In addition to the seven prāṇas scripture mentions other prāṇas also, such as the hands, &c., 'The hand is one graha and that is seized by work as the atigraha; for with the hands one does work' (Br̥. Up. III, 2, 8), and similar passages. And as it is settled that there are more than seven, the number seven may be explained as being contained within the greater number. For wherever there is a conflict between a higher and a lower number, the higher number has to be accepted because the lower one is contained within it; while the higher is not contained within the lower. We therefore must not conclude that, in deference to the lower number, seven prāṇas have to be assumed, but rather that there are eleven prāṇas, in deference to the higher number. This conclusion is confirmed by one of the passages quoted, 'Ten are these prāṇas in man, and Ātman is the eleventh.' By the word Ātman we have to understand the internal organ, on account of its ruling over the organs.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+But hands and other prāṇas are mentioned in the Upaniṣads in addition to the seven prāṇas in such texts as, "The hands indeed are the grahas; they are controlled by the atigraha, work, for one does work with the hands" (Bṛ. III. ii. 8). "It being established" that there is an excess over seven, it is even possible to justify the number seven by considering it to be included in the greater number. When there is a dispute about a smaller and a greater number, the greater number should be accepted, for the smaller one can be accommodated within the greater; but not so can the greater be accommodated within the smaller. Hence it is not to be thought that the prāṇas must be seven in number in keeping with the logic of preferring the less (in conformity with the law of parsimony). Rather those prāṇas should be eleven only, in accordance with the (greater) number occurring later. In support of this, the text was quoted: "The ten organs in the human body with the ātmā, as the eleventh" (Bṛ. III. ix. 4). By the word ātmā, we are to understand the internal organ (mind), for the context is of the organs (and not of the Self which is the usual meaning of ātmā).
+</details>
+
 <details><summary>मूलम्</summary>
 
 हस्तादयस्त्वपरे सप्तभ्योऽतिरिक्ताः प्राणाः श्रूयन्ते — ‘हस्तौ वै ग्रहः स कर्मणातिग्राहेण गृहीतो हस्ताभ्यां हि कर्म करोति’ (बृ. उ. ३। २। ८) इत्येवमाद्यासु श्रुतिषु। स्थिते च सप्तत्वातिरेके सप्तत्वमन्तर्भावाच्छक्यते सम्भावयितुम्। हीनाधिकसंख्याविप्रतिपत्तौ हि अधिका संख्या सङ्ग्राह्या भवति। तस्यां हीना अन्तर्भवति, न तु हीनायामधिका। अतश्च नैवं मन्तव्यम् — स्तोककल्पनानुरोधात्सप्तैव प्राणाः स्युरिति। उत्तरसंख्यानुरोधात्तु एकादशैव ते प्राणाः स्युः। तथा च उदाहृता श्रुतिः — ‘दशेमे पुरुषे प्राणा आत्मैकादशः’ (बृ. उ. ३। ९। ४) इति; आत्मशब्देन च अत्र अन्तःकरणं परिगृह्यते, करणाधिकारात् ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+आऩाल् एऴुक्कु मेऱ्पट्ट कै मुदलाऩ पिराणऩ्गळ् “इरण्डु कैगळुमे किरहम्; अदु कर्मावागिऱ अदिगिरहत्तिऩाल् किरहिक्कप्पडुगिऱदु; कैगळालल्लवा कर्मावै सॆय्गिऱाऩ्”(पिरुहत्।III।२-८) ऎऩ्बदु मुदलाऩ सुरुदिगळिल् वेऱु सॊल्लप् पडुगिऩ्ऱऩ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+एऴु ऎऩ्बदऱ्कु अदिगमाऩ ऎण् इरुक्कुम्बॊऴुदु एऴायिरुप्तै उळ्ळडङ्गुमाऩदिऩाल् सरिप्पडुत्त मुडियुम् कुऱैन्ददु अदिगमायुळ्ळदु ऎऩ्ऱु ऎण्णिक्कै कळिल् वित्तियासम् एऱ्पडुम्बॊऴुदु, अदिगमायुळ्ळ ऎण्णिक्कै अल्लवा किरहिक्कत्तक्कदाय् इरुक्किऱदु। अदिल् कुऱैन्ददु उळ्ळडङ्गुम्; कुऱैन्ददिल् अदिगमा युळ्ळदु अडङ्गादु। इदिऩाल् कुऱैन्ददैक् कल्बिप्पदै अऩुसरित्तु पिराणऩ्गळ् एऴुदाऩ् उण्डु ऎऩ्ऱु इव्विदम् निऩैक्कक्कूडादु। मेलुळ्ळ ऎण्णिक्कैयै अऩुसरित्तु अन्द पिराणऩ्गळ् पदिऩॊऩ्ऱु ताऩ् इरुक्कुम्। अप्पडिये "पुरुषऩिडत्तिल् इन्द पत्तु पिराणऩ्गळ्, आत्मा पदिऩॊऩ्ऱावदु” (पिरुहत्।III।९-४) ऎऩ्ऱ सुरुदि ऎडुत्तुक्काट्टप्पट्टदु। इङ्गे आत्मा ऎऩ्ऱ सप्तत्तिऩाल् अन्दक् करणम् किरहिक्कप्पडुगिऱदु। करुविगळुडैय पिरगरणमाय् इरुप्पदाल्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -659,39 +649,21 @@ In addition to the seven prāṇas scripture mentions other prāṇas also, such
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**हस्तादयस्त्व् इति ।**  
-तत्-प्रतिज्ञां विभजते -  
-हस्तादयस्त्व् इति ।
+गृह्णाति पुरुषं बध्नातीति ग्रहः, तत्रेन्द्रियाणामर्थद्वारा पुरुषबन्धने हेतुत्वमित्यतिग्रहत्वमर्थानां ततोऽतिग्रहेण कर्मणा हस्तनिर्वर्त्यादानेन हस्तो गृहीतः सम्बद्धः । तदेव स्पष्टयति -  
+**हस्ताभ्यामिति ।**  
+सप्तत्वादतिरेकश्रुतेर्न सप्तत्वनियतिरित्यर्थः ।
 
-**हस्ताभ्याम् इति ।**  
-गृह्णाति पुरुषं बध्नातीति ग्रहः, तत्रेन्द्रियाणाम् अर्थ-द्वारा पुरुष-बन्धने हेतुत्वम् इत्य् अतिग्रहत्वम् अर्थानां ततो ऽतिग्रहेण कर्मणा हस्त-निर्वर्त्यादानेन हस्तो गृहीतः सम्बद्धः ।  
-तद् एव स्पष्टयति -  
-हस्ताभ्याम् इति ।  
-सप्तत्वाद् अतिरेकश्रुतेर् न सप्तत्व-नियतिर् इत्यर्थः ।
+सप्तत्वमपि श्रुतमेवेत्याशङ्क्य सूत्रावयवं व्याचष्टे -  
+**स्थिते चेति ।**
 
-**स्थिते चेति ।**  
-सप्तत्वम् अपि श्रुतम् एवेत्य् आशङ्क्य सूत्रावयवं व्याचष्टे -  
-स्थिते चेति ।
-
-**हीनेति ।**  
 अन्तर्भावेन सप्तत्वं साधयति - -  
-हीनेति ।
+**हीनेति ।**
 
-**अतश् चेति ।**  
 अतो नेत्यादि योजयति -  
-अतश् चेति ।
+**अतश्चेति ।**
 
-**उत्तरेति ।**  
-प्राणस् तर्हि कतीत्य् अपेक्षायाम् आह -  
-उत्तरेति ।
-
-**तथेति ।**  
-तर्हि गौरवम् इत्याशङ्क्य प्राणानाम् एकादशत्वं न कल्प्यते येन लाघवम् अन्वेष्यम् इत्याह -  
-तथेति ।
-
-**आत्मेति ।**  
-आत्म-शब्दस्य प्रतीचि रूढेर् न प्राण-भेद-विषयतेत्याशङ्क्याह -  
-आत्मेति ।
+प्राणस्तर्हि कतीत्यपेक्षायामाह -  
+**उत्तरेति ।**
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
@@ -703,16 +675,6 @@ In addition to the seven prāṇas scripture mentions other prāṇas also, such
 अन्यतमा च ग्राह्या । तत्र कतमोपादानं भवत्विति वीक्षायां लाघवसाहाय्यात् सप्तत्वनिश्चयं मन्यते पूर्ववादीत्याह—सत्यमित्यादिना ॥
 
 सिद्धान्तसूत्रं योजयति—हस्तादयस्त्वित्यादिना ॥ गृह्णाति पुरुषं बध्नातीति ग्रहः; तत्रेन्द्रियाणां विषयसमर्पणेनैव पुरुषबन्धनहेतुत्वादतिग्रहत्वं विषयाणाम्; ततोऽतिग्रहेण कर्मणा हस्तनिर्वर्त्येन दानेन हस्तो गृहीतः सम्बद्धः; तदेवाह-हस्ताभ्यां हीति ॥ सप्तत्वातिरेकस्य श्रुतत्वात् सप्तैवेति न शक्यते वक्तुमित्यर्थः । ननु सप्तत्वमपि श्रुतमेवेत्याशङ्कयाह-स्थिते चेति ॥ किं च कल्पनायां लाघवमन्वेषणीयम्; नैकादशत्वं कल्पनामात्रमित्याह-तथा चोदाहृतेति ॥ नन्वात्मशब्दः प्रत्यगात्मनि रूढ इत्याशङ्कयाह-आत्मशब्देन चेति ॥ एकादशत्वस्य श्रुतत्वाच्चेद्ग्रहणं तर्हि द्वादशत्वत्रयोदशत्वे श्रुतिः किं[श्रुते] न गृह्यते
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-आऩाल् एऴुक्कु मेऱ्पट्ट कै मुदलाऩ पिराणऩ्गळ् “इरण्डु कैगळुमे किरहम्; अदु कर्मावागिऱ अदिगिरहत्तिऩाल् किरहिक्कप्पडुगिऱदु; कैगळालल्लवा कर्मावै सॆय्गिऱाऩ्”(पिरुहत्।III।२-८) ऎऩ्बदु मुदलाऩ सुरुदिगळिल् वेऱु सॊल्लप् पडुगिऩ्ऱऩ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-एऴु ऎऩ्बदऱ्कु अदिगमाऩ ऎण् इरुक्कुम्बॊऴुदु एऴायिरुप्तै उळ्ळडङ्गुमाऩदिऩाल् सरिप्पडुत्त मुडियुम् कुऱैन्ददु अदिगमायुळ्ळदु ऎऩ्ऱु ऎण्णिक्कै कळिल् वित्तियासम् एऱ्पडुम्बॊऴुदु, अदिगमायुळ्ळ ऎण्णिक्कै अल्लवा किरहिक्कत्तक्कदाय् इरुक्किऱदु। अदिल् कुऱैन्ददु उळ्ळडङ्गुम्; कुऱैन्ददिल् अदिगमा युळ्ळदु अडङ्गादु। इदिऩाल् कुऱैन्ददैक् कल्बिप्पदै अऩुसरित्तु पिराणऩ्गळ् एऴुदाऩ् उण्डु ऎऩ्ऱु इव्विदम् निऩैक्कक्कूडादु। मेलुळ्ळ ऎण्णिक्कैयै अऩुसरित्तु अन्द पिराणऩ्गळ् पदिऩॊऩ्ऱु ताऩ् इरुक्कुम्। अप्पडिये "पुरुषऩिडत्तिल् इन्द पत्तु पिराणऩ्गळ्, आत्मा पदिऩॊऩ्ऱावदु” (पिरुहत्।III।९-४) ऎऩ्ऱ सुरुदि ऎडुत्तुक्काट्टप्पट्टदु। इङ्गे आत्मा ऎऩ्ऱ सप्तत्तिऩाल् अन्दक् करणम् किरहिक्कप्पडुगिऱदु। करुविगळुडैय पिरगरणमाय् इरुप्पदाल्।
 </details>
 </details>
 
@@ -737,9 +699,21 @@ In addition to the seven prāṇas scripture mentions other prāṇas also, such
 Should it be objected that scripture also mentions numbers higher than eleven, viz. twelve and thirteen, we admit that, but remark that there are no objective effects in addition to the eleven (well-known) objective effects on account of which additional organs would have to be assumed. There are five distinctions of buddhi having for their respective objects sound, touch, colour, taste, and smell, and on their account there are the five intellectual organs; again there are five classes of action, viz. speaking, taking, going, evacuation, and begetting, and on their account there are the five organs of action; finally there is the manas which has all things for its objects and extends to the past, the present, and the future; it is one only but has various functions. On account of the plurality of its functions we find it designated by different terms in different places, as manas or buddhi or ahaṁkāra or citta. Thus scripture also after having enumerated the various functions such as desire, &c., says at the end, 'All this is manas only.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Were not numbers greater than eleven, viz twelve and thirteen cited by us?
+
+Vedāntin: Truly they were cited; but there are no such objects (or functions) over and above eleven, for the sake of which one would have to posit more organs. The five sense-objects are sound, touch, colour, taste, and smell; and there are five sense-organs (ear, skin, eye, tongue, and nose) for their perception. The five activities are speaking, grasping, walking, ejecting, and enjoying, for which are the five motor-organs. And the mind which has to deal with all the objects and which operates over all the three periods of time is but one having various functions. According to the difference of these functions, that same internal organ is sometimes referred to by various names, viz mind, intellect, mind-stuff (memory), and egoism, as though these are quite different. Thus it is that after enumerating the different functions starting with desire, the Upaniṣad says: “(Desire, resolve, doubt, faith, want of faith, steadiness, unsteadiness, shame, intelligence, and fear)—all these are but the mind” (Bṛ. I. v. 3). Moreover, one who would consider the seven organs (two eyes, two ears, two nostrils, and tongue) in the head to be the only organs, would really accept four organs (of seeing, hearing, smelling, and talking); for though they are really four, they become manifested in different places and are then counted as seven, viz two ears, two eyes, two nostrils, and one tongue. It cannot be asserted that the other organs are but the different functions of these four, for the functions of the (motor-organs like) hands etc. belong altogether to a different class. Similarly in the text, “Nine indeed are the prāṇas in a man, the tenth is the navel” (Tai. S. VII. v. 1.2), the prāṇas are numbered as ten from the point of view of the orifices in the body, but not from the point of view of the difference in the nature of the organs, which fact becomes clear from the statement, “The navel is the tenth.” For no such organ as the navel is recognized anywhere. But for the chief vital force, the navel, too, is a special place of residence, and hence it is said that the navel is the tenth. Some organs are counted somewhere for the sake of meditation (Tai. S. V. i. 7.1), whereas elsewhere they are counted by way of illustrating (some point in view) (as in Bṛ. III. ii. 1). Thus since the counting of the organs follows diverse patterns, one has to consider what point of view is involved in a particular statement. The final conclusion that stands established, however, is that the mention of the prāṇas as eleven is authoritative, since that conforms to the objects (or functions) of the organs.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नन्वेकादशत्वादप्यधिके द्वादशत्रयोदशत्वे उदाहृते — सत्यमुदाहृते। न त्वेकादशभ्यः कार्यजातेभ्योऽधिकं कार्यजातमस्ति, यदर्थमधिकं करणं कल्प्येत। शब्दस्पर्शरूपरसगन्धविषयाः पञ्च बुद्धिभेदाः, तदर्थानि पञ्च बुद्धीन्द्रियाणि। वचनादानविहरणोत्सर्गानन्दाः पञ्च कर्मभेदाः, तदर्थानि च पञ्च कर्मेन्द्रियाणि। सर्वार्थविषयं त्रैकाल्यवृत्ति मनस्तु एकम् अनेकवृत्तिकम्। तदेव वृत्तिभेदात् क्वचिद्भिन्नवद्व्यपदिश्यते — ‘मनो बुद्धिरहंकारश्चित्तं च’ इति। तथा च श्रुतिः कामाद्या नानाविधा वृत्तीरनुक्रम्याह — ‘एतत्सर्वं मन एव’ (बृ. उ. १। ५। ३) इति ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+पदिऩॊऩ्ऱु ऎऩ्बदऱ्कुम् अदिगमाग पऩ्ऩिरॆण्डु, पदिमूऩ्ऱु ऎऩ्ऱु काट्टप्पट्टदे? ऎऩ्ऱाल्, वास्तवम् काट्टप्पट्टदु। आऩाल् ऎदऱ्काग अदिगमाग करुवि कल्बिक्कवेण्डुमो अव्विदम् पदिऩॊऩ्ऱु सॆयल् कूट्टङ्गळुक्कु अदिगमाग सॆयल्गूट्टम् किडैयादु। सप्तम्, स्पर्सम्, रूबम्, रसम्, कन्दम् इवैगळै विषयमायुळ्ळ ऐन्दु ञाऩप्पिरिवुगळ्; अवैगळुक्काग ऐन्दु ञाऩेन्दिरियङ्गळ्। सॊल्वदु, ऎडुप्पदु, नडप्पदु उत्सर्क्कम्, आऩन्दम् ऎऩ्ऱु ऐन्दु कर्मप्पिरिवुगळ्; अवैगळुक्काग ऐन्दु कर्मेन्दिरियङ्गळ् ऎल्ला विषयङ्गळैयुम् विषयीगरिप्पदाय् मूऩ्ऱु कालङ्गळिलु मिरुप्पदाय् अनेग विरुत्तिगळैयुडैयदाय् उळ्ळ मऩसो ऒऩ्ऱु। अदुदाऩे विरुत्तियिलुळ्ळ पेदत्ति ऩाल् सिलविडङ्गळिल्, मऩस् पुत्ति अहङ्गारम् सित्तम् ऎऩ्ऱु वेऱुबट्टदुबोल कुऱिप्पिडप्पडुगिऱदु। अप्पडिये सुरुदियुम् कर्मम् मुदलाऩ पल विदमाऩ विरुत्तिगळै आरम्बित्तु “इदु ऎल्लाम् मऩस् ताऩ्” (पिरुहत्। १।५-३) ऎऩ्ऱु सॊल्गिऱदु।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -784,35 +758,47 @@ Should it be objected that scripture also mentions numbers higher than eleven, v
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**नन्व् इति ।**  
-एकादशत्वस्य श्रुतत्वाद् ग्रहणे द्वादशत्व-त्रयोदशत्वयोर् अपि तथा ग्रहः स्याद् इति शङ्कते -  
-नन्व् इति ।
+तर्हि गौरवमित्याशङ्क्य प्राणानामेकादशत्वं न कल्प्यते येन लाघवमन्वेष्यमित्याह -  
+**तथेति ।**
 
-**सत्यम् इति ।**  
-श्रुतीनां मिथो-विरोधाद् अर्थ-व्यवस्था-सिद्धौ मानान्तर-वशेन व्यवस्था वाच्या ।  
-तथाच कार्य-लिङ्गकानुमानानुगृहीतैकादश-प्राण-श्रुतिरेवादरणीयेत्याह -  
-सत्यम् इति ।
+आत्मशब्दस्य प्रतीचि रूढेर्न प्राणभेदविषयतेत्याशङ्क्याह -  
+**आत्मेति ।**
 
-**शब्देति ।**  
-कार्य-लिङ्गकम् अनुमानं विशदयति -  
-शब्देति ।
+एकादशत्वस्य श्रुतत्वाद्ग्रहणे द्वादशत्वत्रयोदशत्वयोरपि तथा ग्रहः स्यादिति शङ्कते -  
+**नन्विति ।**
 
+श्रुतीनां मिथोविरोधादर्थव्यवस्थासिद्धौ मानान्तरवशेन व्यवस्था वाच्या । तथाच कार्यलिङ्गकानुमानानुगृहीतैकादशप्राणश्रुतिरेवादरणीयेत्याह -  
+**सत्यमिति ।**
+
+कार्यलिङ्गकमनुमानं विशदयति -  
+**शब्देति ।**
+
+बाह्येन्द्रियाणामित्थमनुमानेऽपि कथं मनसोऽनुमानं, तत्राह -  
 **सर्वेति ।**  
-बाह्येन्द्रियाणाम् इत्थमनुमाने ऽपि कथं मनसो ऽनुमानं, तत्राह -  
-सर्वेति ।  
-इन्द्रियाणां वर्तमान तत् तद् एकार्थ-नियतत्वाद् अतीतादि-सर्वार्थ-ज्ञानाच् च तद् अर्थम् इन्द्रियान्तरं कल्प्यम् इत्य् अर्थः ।
+इन्द्रियाणां वर्तमानतत्तदेकार्थनियतत्वादतीतादिसर्वार्थज्ञानाच्च तदर्थमिन्द्रियान्तरं कल्प्यमित्यर्थः ।
 
-**अनेकेति ।**  
-सङ्कल्पादि-दृष्टेस् तद् अर्थं करणान्तरम् अपि कल्प्यम् इत्य् आशङ्क्याह -  
-अनेकेति ।
+सङ्कल्पादिदृष्टेस्तदर्थं करणान्तरमपि कल्प्यमित्याशङ्क्याह -  
+**अनेकेति ।**
 
-**तद् एवेति ।**  
-मनसश् चेद् एकत्वं तर्हि कथं भेदोक्तिः, तत्राह -  
-तद् एवेति ।
+मनसश्चेदेकत्वं तर्हि कथं भेदोक्तिः, तत्राह -  
+**तदेवेति ।**
 
-**तथाचेति ।**  
-एकस्यैव वृत्ति-भेदात् किम् इत्य् अनेक-धात्वं, धर्मिभेद एव कुतो न स्याद् इत्याशङ्क्य धर्म्यभेद–श्रुति-विरोधाद् इत्याह -  
-तथाचेति ।
+एकस्यैव वृत्तिभेदात्किमित्यनेकधात्वं, धर्मिभेद एव कुतो न स्यादित्याशङ्क्य धर्म्यभेदश्रुतिविरोधादित्याह -  
+**तथाचेति ।**
+
+विशेषितत्वादित्युक्तं प्रत्याह -  
+**अपिचेति ।**
+
+कथं तर्हि सप्तत्वं, तत्राह -  
+**स्थानेति ।**  
+रूपादिधीरूपकार्याभेदादेकमेवेन्द्रियं स्थानभेदाद्भिन्नमिवोपचरितमित्यर्थः ।
+
+यत्तु वृत्तिभेदापेक्षं सङ्ख्यान्तरश्रवणं, तत्राह -  
+**न चेति ।**  
+अन्धादेरप्यादानादिकार्यदर्शनादितरेषां चक्षुरादिवृत्तित्वे तदसम्भवादिति भावः ।
+
+तथापि श्रुत्यन्तरेषु सत्सु कथमेकादशत्वं, तत्र दशत्वश्रुतेर्गतिमाह -  
+**तथेति ।**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -823,11 +809,6 @@ Should it be objected that scripture also mentions numbers higher than eleven, v
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 प्रकटार्थविवरणम्
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-पदिऩॊऩ्ऱु ऎऩ्बदऱ्कुम् अदिगमाग पऩ्ऩिरॆण्डु, पदिमूऩ्ऱु ऎऩ्ऱु काट्टप्पट्टदे? ऎऩ्ऱाल्, वास्तवम् काट्टप्पट्टदु। आऩाल् ऎदऱ्काग अदिगमाग करुवि कल्बिक्कवेण्डुमो अव्विदम् पदिऩॊऩ्ऱु सॆयल् कूट्टङ्गळुक्कु अदिगमाग सॆयल्गूट्टम् किडैयादु। सप्तम्, स्पर्सम्, रूबम्, रसम्, कन्दम् इवैगळै विषयमायुळ्ळ ऐन्दु ञाऩप्पिरिवुगळ्; अवैगळुक्काग ऐन्दु ञाऩेन्दिरियङ्गळ्। सॊल्वदु, ऎडुप्पदु, नडप्पदु उत्सर्क्कम्, आऩन्दम् ऎऩ्ऱु ऐन्दु कर्मप्पिरिवुगळ्; अवैगळुक्काग ऐन्दु कर्मेन्दिरियङ्गळ् ऎल्ला विषयङ्गळैयुम् विषयीगरिप्पदाय् मूऩ्ऱु कालङ्गळिलु मिरुप्पदाय् अनेग विरुत्तिगळैयुडैयदाय् उळ्ळ मऩसो ऒऩ्ऱु। अदुदाऩे विरुत्तियिलुळ्ळ पेदत्ति ऩाल् सिलविडङ्गळिल्, मऩस् पुत्ति अहङ्गारम् सित्तम् ऎऩ्ऱु वेऱुबट्टदुबोल कुऱिप्पिडप्पडुगिऱदु। अप्पडिये सुरुदियुम् कर्मम् मुदलाऩ पल विदमाऩ विरुत्तिगळै आरम्बित्तु “इदु ऎल्लाम् मऩस् ताऩ्” (पिरुहत्। १।५-३) ऎऩ्ऱु सॊल्गिऱदु।
 </details>
 </details>
 
@@ -852,9 +833,19 @@ That passage again which speaks of the prāṇas of the head as seven means four
 Nor can it be maintained that there are in reality only so many (i.e. seven), the other prāṇas being mere functions of the seven; for the functions of the hands and so on are absolutely different (from the functions of the seven senses admitted by the pūrvapakshin).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Here is an alternative way of explaining the two aphorisms:
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च सप्तैव शीर्षण्यान्प्राणानभिमन्यमानस्य चत्वार एव प्राणा अभिमताः स्युः। स्थानभेदाद्ध्येते चत्वारः सन्तः सप्त गण्यन्ते — ‘द्वे श्रोत्रे द्वे चक्षुषी द्वे नासिके एका वाक्’ इति। न च तावतामेव वृत्तिभेदा इतरे प्राणा इति शक्यते वक्तुम् , हस्तादिवृत्तीनामत्यन्तविजातीयत्वात् ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम् सिरसिलुळ्ळ पिराणऩ्गळ् एऴुदाऩ् ऎऩ्ऱु निऩैप्पवरुक्कु नाऩ्गु पिराणऩ्गळ् ताऩ् सम्मदमागुम्, एऩॆऩ्ऱाल् नाऩ्गाग इरुप्पवैगळ्दाऩ् स्ताऩबेदत्तिऩाल् इरण्डु कादुगळ्, इरण्डु कण्गळ्, इरण्डु मूक्कु त्वारङ्गळ्, ऒरु वाय् ऎऩ्ऱु एऴाग कणक्किडप्पडुगिऩ्ऱऩ। इवैगळुडैय विरुत्ति पेदङ्गळ् ताऩ् मऱ्ऱ पिराणऩ्गळ् ऎऩ्ऱु सॊल्ल मुडियादु। कै मुदलियदिऩ् विरुत्तिगळ् पूरावुम् वेऱु इऩत्तैच् चेर्न्दवैगळादलाल्।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -870,24 +861,8 @@ Nor can it be maintained that there are in reality only so many (i.e. seven), th
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**अपि चेति ।**  
-विशेषितत्वाद् इत्युक्तं प्रत्याह -  
-अपि चेति ।
-
-**स्थानेति ।**  
-कथं तर्हि सप्तत्वं, तत्राह -  
-स्थानेति ।  
-रूपादिधीरूप–कार्याभेदाद् एकम् एवेन्द्रियं स्थान-भेदाद् भिन्नम् इवोपचरितम् इत्य् अर्थः ।
-
-**न चेति ।**  
-यत्तु वृत्ति-भेदापेक्षं सङ्ख्यान्तर-श्रवणं, तत्राह -  
-न चेति ।  
-अन्धादेर् अप्य् आदानादि-कार्य-दर्शनाद् इतरेषां चक्षुर्-आदि-वृत्तित्वे तदसम्भवाद् इति भावः ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-मेलुम् सिरसिलुळ्ळ पिराणऩ्गळ् एऴुदाऩ् ऎऩ्ऱु निऩैप्पवरुक्कु नाऩ्गु पिराणऩ्गळ् ताऩ् सम्मदमागुम्, एऩॆऩ्ऱाल् नाऩ्गाग इरुप्पवैगळ्दाऩ् स्ताऩबेदत्तिऩाल् इरण्डु कादुगळ्, इरण्डु कण्गळ्, इरण्डु मूक्कु त्वारङ्गळ्, ऒरु वाय् ऎऩ्ऱु एऴाग कणक्किडप्पडुगिऩ्ऱऩ। इवैगळुडैय विरुत्ति पेदङ्गळ् ताऩ् मऱ्ऱ पिराणऩ्गळ् ऎऩ्ऱु सॊल्ल मुडियादु। कै मुदलियदिऩ् विरुत्तिगळ् पूरावुम् वेऱु इऩत्तैच् चेर्न्दवैगळादलाल्।
+स्थानभेदात्सप्त वै शीर्षण्या इति सप्तत्वोक्तिवदिति यावत् । नाभिर्दशमीत्युक्तत्वात्प्राणत्वं तस्या अपीत्याशङ्क्याह -  
+**नहीति ।**
 </details>
 </details>
 
@@ -924,6 +899,16 @@ In some places so and so many are counted for the purpose of meditation; in othe
 तथा ‘नव वै पुरुषे प्राणा नाभिर्दशमी’ इत्यत्रापि देहच्छिद्रभेदाभिप्रायेणैव दश प्राणा उच्यन्ते, न प्राणतत्त्वभेदाभिप्रायेण, ‘नाभिर्दशमी’ इति वचनात्। न हि नाभिर्नाम कश्चित्प्राणः प्रसिद्धोऽस्ति। मुख्यस्य तु प्राणस्य भवति नाभिरप्येकं विशेषायतनमिति — अतो ‘नाभिर्दशमी’ इत्युच्यते। क्वचिदुपासनार्थं कतिचित्प्राणा गण्यन्ते, क्वचित्प्रदर्शनार्थम्। तदेवं विचित्रे प्राणेयत्ताम्नाने सति, क्व किंपरम् आम्नानमिति विवेक्तव्यम्। कार्यजातवशात्त्वेकादशत्वाम्नानं प्राणविषयं प्रमाणमिति स्थितम् ॥
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अप्पडिये “पुरुषऩिडत्तिल् ऒऩ्बदु पिराणऩ् कळ्, नाबि पत्तावदु” ऎऩ्ऱ विडत्तिलुम् सरीरत्तिलुळ्ळ तुवारङ्गळिऩ् पेदत्तै अबिप्पिरायप्पट्टुत्ताऩ् पत्तु पिराणऩ्गळ् ऎऩ्ऱु सॊल्लप्पडुगिऱदे तविर, पिराण : तत्वङ्गळिऩ् वेऱ्ऱुमै ऎऩ्ऱ अबिप्पिरायत्तिल् अल्ल, नाबि पत्तावदु ऎऩ्ऱु सॊल्लियिरुप्पदाल् नाबि ऎऩ्ऱु ऒरु पिराणऩुम् पिरसित्तमाय् किडैयादल्लवा? नाबियुम् कूड मुक्किय पिराणऩुक्कु ऒरु विसेषमाऩ इरुप्पिडमॆऩ्बदिऩाल् नाबि पत्तावदु ऎऩ्ऱु सॊल्लप्पडुगिऱदु। सिल इडङ्गळिल् उबासऩैक्काग सिल पिराणऩ्गळ् ऎण्णप्पडुगिऩ्ऱऩ। सिलविडङ्गळिल् (ऎदॆल्लाम् ऎऩ्ऱु) काट्टुवदऱ्काग।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+आगैयाल् इव्विदम् पिराणऩ्गळ् इत्तऩै ऎऩ्ऱु सॊल्वदु पल विदमायिरुप्पदाल्, ऎङ्गे ऎऩ्ऩ तात्पर्यत्तुडऩ् सॊल्लप्पट्टदु ऎऩ्ऱु पगुत्तऱिय वेण्डुम्। सॆयल् कूट्टङ्गळै अऩुसरित्तो पिराण विषयमाग पदिऩॊऩ्ऱु ऎऩ्ऱु सॊल्वदु पिरमाणम् ऎऩ्ऱु निलैक्किऱदु।
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 कथं तर्हि छिद्रे प्राण-शब्द इत्य् आशङ्क्य लक्षणयेत्याह -  
@@ -935,53 +920,31 @@ In some places so and so many are counted for the purpose of meditation; in othe
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**तथेति ।**  
-तथापि श्रुत्य्-अन्तरेषु सत्सु कथम् एकादशत्वं, तत्र दशत्व-श्रुतेर् गतिमाह -  
-तथेति ।
+कथं तर्हि तत्र प्राणशब्द इत्याशङ्‌क्य लक्षणयेत्याह -  
+**मुख्यस्येति ।**
 
-**नहीति ।**  
-स्थान-भेदात् सप्त वै शीर्षण्या इति सप्तत्वोक्तिवद् इति यावत् ।  
-नाभिर् दशमीत्य् उक्तत्वात् प्राणत्वं तस्या अपीत्य् आशङ्क्याह -  
-नहीति ।
+सप्त प्राणाः प्रभवन्तीत्यादेर्गतिमाह -  
+**क्वचिदिति ।**
 
-**मुख्यस्येति ।**  
-कथं तर्हि तत्र प्राण-शब्द इत्याशङ्‌क्य लक्षणयेत्याह -  
-मुख्यस्येति ।
-
-**क्वचिद् इति ।**  
-सप्त प्राणाः प्रभवन्तीत्यादेर् गतिम् आह -  
-क्वचिद् इति ।
-
-**क्वचिद् इति ।**  
 अष्टौ ग्रहा इत्यादेर्गतिं सूचयति -  
-क्वचिद् इति ।
+**क्वचिदिति ।**
 
-**तद् एवम् इति ।**  
-किं तर्हि वाक्यम् उपासनादि-विषयं किंवा तत्त्व-विषयम् इत्य् उक्ते विचारस्य सावकाशत्वम् आह -  
-तद् एवम् इति ।
+किं तर्हि वाक्यमुपासनादिविषयं किंवा तत्त्वविषयमित्युक्ते विचारस्य सावकाशत्वमाह -  
+**तदेवमिति ।**
 
-**कार्येति ।**  
 कर्थ तर्हि निर्णयः, तत्राह -  
-कार्येति ।
+**कार्येति ।**
 
-**इति स्थितम् इति ।**  
-एवं प्राण-सङ्ख्या-विषय–श्रुति-विवादाभावाद् एकादश-प्राण-कारणे ब्रह्मणि समन्वय-सिद्धिरित्युपसंहरति -  
-इति स्थितम् इति ।
+एवं प्राणसङ्ख्याविषयश्रुतिविवादाभावादेकादशप्राणकारणे ब्रह्मणि समन्वयसिद्धिरित्युपसंहरति -  
+**इति स्थितमिति ।**
+
+वर्णकान्तरमाह -  
+**इयमिति ।**
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 [गृह्येते] इत्याह-नन्वेकादशत्वादपीति ॥ न श्रुतत्वमात्रेणैकादशत्वाङ्गीकारः, किं तु कार्यदर्शनबलेनापीत्याह-सत्यमुदाहृते इत्यादिना ॥ यच्चोक्तं विशेषितत्वादिति तद्दूषयति-अपि च सप्तैवेति ॥ यच्चोक्तं वृत्तिभेदापेक्षं संख्यान्तरश्रवणमिति तन्नाह-न च तावतामिति ॥ अन्धबधिरादेरपि हस्तादिदर्शनादिति भावः । पूर्वोदाहृतवचनान्तरस्य गतिमाह-तथा नवेति ॥ किंनिमित्तस्तर्हि तत्र प्राणशब्दप्रयोग इत्याशङ्क्याह-मुख्यस्य त्विति ॥ वाक्यान्तराणामपि गत्यन्तरमुक्त्वा सिद्धान्तमुपसंहरति-क्वचिदुपासनार्थमित्यादिना ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अप्पडिये “पुरुषऩिडत्तिल् ऒऩ्बदु पिराणऩ् कळ्, नाबि पत्तावदु” ऎऩ्ऱ विडत्तिलुम् सरीरत्तिलुळ्ळ तुवारङ्गळिऩ् पेदत्तै अबिप्पिरायप्पट्टुत्ताऩ् पत्तु पिराणऩ्गळ् ऎऩ्ऱु सॊल्लप्पडुगिऱदे तविर, पिराण : तत्वङ्गळिऩ् वेऱ्ऱुमै ऎऩ्ऱ अबिप्पिरायत्तिल् अल्ल, नाबि पत्तावदु ऎऩ्ऱु सॊल्लियिरुप्पदाल् नाबि ऎऩ्ऱु ऒरु पिराणऩुम् पिरसित्तमाय् किडैयादल्लवा? नाबियुम् कूड मुक्किय पिराणऩुक्कु ऒरु विसेषमाऩ इरुप्पिडमॆऩ्बदिऩाल् नाबि पत्तावदु ऎऩ्ऱु सॊल्लप्पडुगिऱदु। सिल इडङ्गळिल् उबासऩैक्काग सिल पिराणऩ्गळ् ऎण्णप्पडुगिऩ्ऱऩ। सिलविडङ्गळिल् (ऎदॆल्लाम् ऎऩ्ऱु) काट्टुवदऱ्काग।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-आगैयाल् इव्विदम् पिराणऩ्गळ् इत्तऩै ऎऩ्ऱु सॊल्वदु पल विदमायिरुप्पदाल्, ऎङ्गे ऎऩ्ऩ तात्पर्यत्तुडऩ् सॊल्लप्पट्टदु ऎऩ्ऱु पगुत्तऱिय वेण्डुम्। सॆयल् कूट्टङ्गळै अऩुसरित्तो पिराण विषयमाग पदिऩॊऩ्ऱु ऎऩ्ऱु सॊल्वदु पिरमाणम् ऎऩ्ऱु निलैक्किऱदु।
 </details>
 </details>
 
@@ -1017,9 +980,33 @@ But, it may be objected, this passage says 'all the other prāṇas;' how then d
 The Sūtra replies, 'on account of their being specified.' Seven senses only, from seeing up to feeling, are specified there because so many only are under discussion; as we see from the enumeration given in the passage, 'When that person in the eye turns away then he ceases to know any forms. He has become one they say. he does not see' &c. The word 'all' refers here only to what is under discussion, i.e. only to the seven prāṇas mentioned before, not to any other. Analogously when we say 'all the Brāhmaṇas have been fed,' we mean only those Brāhmaṇas who have been invited and concern us at the time, not any other.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: The prāṇas (organs) must be seven in number, since the Upaniṣad mentions the departure of seven only (at the time of death) in the text, “When it (the soul) departs, the vital force follows; when the vital force departs all the (sense-) organs follow” (Bṛ. IV. iv. 2).
+
+Objection: Is not the word “all” also mentioned there? Why is it asserted that the seven organs alone depart?
+
+Opponent: The answer is given in, “because there is such a specification”. The relevant seven organs alone, counting from the eyes to the skin, are “specified”, that is to say, dealt with here one by one by making the start with, “[When this (soul) becomes weak and senseless, as it were, the organs come to it] … When the presiding deity of the eye turns back from all sides, the man fails to notice colour. The eye becomes united (with the subtle body); then people say, ‘He does not see’” (Bṛ. IV. iv. 1-2). Besides, the word “all” refers to all that is relevant (to the context). Thus when it is said, “All the Brāhmaṇas have to be fed”, the invited Brāhmaṇas, who form the subject of the speech, are alone meant by the word “all” and not the others (who are uninvited). Similarly in the present context, the seven prāṇas which are under discussion (viz the organs of vision, smell, speech, enjoyment, hearing, thinking, touch) are referred to by the word “all”, but not the others.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इयमपरा सूत्रद्वययोजना — सप्तैव प्राणाः स्युः, यतः सप्तानामेव गतिः श्रूयते — ‘तमुत्क्रामन्तं प्राणोऽनूत्क्रामति प्राणमनूत्क्रामन्तं सर्वे प्राणा अनूत्क्रामन्ति’ (बृ. उ. ४। ४। २) इत्यत्र। ननु सर्वशब्दोऽत्र पठ्यते, तत्कथं सप्तानामेव गतिः प्रतिज्ञायत इति ? विशेषितत्वादित्याह — सप्तैव हि प्राणाश्चक्षुरादयस्त्वक्पर्यन्ता विशेषिता इह प्रकृताः ‘स यत्रैष चाक्षुषः पुरुषः पराङ्पर्यावर्ततेऽथारूपज्ञो भवति’ (बृ. उ. ४। ४। १) ‘एकीभवति न पश्यतीत्याहुः’ (बृ. उ. ४। ४। २) इत्येवमादिना अनुक्रमणेन। प्रकृतगामी च सर्वशब्दो भवति; यथा सर्वे ब्राह्मणा भोजयितव्या इति ये निमन्त्रिताः प्रकृता ब्राह्मणास्त एव सर्वशब्देनोच्यन्ते, नान्ये — एवमिहापि ये प्रकृताः सप्त प्राणास्त एव सर्वशब्देनोच्यन्ते, नान्य इति ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इदु वेऱुविदमाय् इरण्डु सूत्तिरङ्गळुक्कुम् अर्त्तम् सॆय्वदु ;
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+पूर्वबक्षम्: पिराणऩ्गळ् एऴुदाऩ् उण्डु। ऎदिऩाल् एऴुक्कुत्ताऩ् पोवदु सॊल्लप्पट्टिरुक् किऱदो, “वॆळिक्किळम्बुगिऱ अवऩै (जीवऩै) अऩुसरित्तु पिराणऩ् किळम्बुगिऱदु। कूडक्किळम्बुम् पिराणऩै अऩुसरित्तु ऎल्ला पिराणऩ्गळुम् किळम्बुगिऩ्ऱऩ” (पिरुहत्।IV।४-२) ऎऩ्ऱ इडत्तिल्,
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इङ्गे "ऎल्ला" ऎऩ्ऱ सप्तमुम् सॊल्लप् पट्टिरुक्किऱदे! अप्पडियिरुक्क, एऴुक्के पोगुदल् ऎऩ्ऱु ऎप्पडि पिरदिक्ञै सॆय्यप्पट्टदु? ऎऩ्ऱाल् “कुऱिप् पिट्टिरुक्किऱबडियाल्” ऎऩ्ऱु सॊल्लुगिऱार्। इङ्गे कण् मुदल् त्वक् मुडिय एऴे पिराणऩ्गळ् ताऩ् पिरगिरुदमाय् कुऱिप्पिडप्पट्टिरुक्किऩ्ऱऩ। “अन्द, इन्द कण्णिलुळ्ळ पुरुषऩ् तिरुम्बिविडुगिऱाऩो अप्पॊऴुदु रूबत्तै अऱियादवऩाग आगिऱाऩ्” (पिरुहत्। IV;४-१) “ऒऩ्ऱाग आगिविडुगिऱाऩ् अवऩ् पार्क्कविल्लै ऎऩ्ऱु सॊल्गिऱार्गळ्” (पिरुहत्। IV;४-२) ऎऩ्बदु मुदलाऩदाग आरम्बित्तिरुप्पदाल्, “ऎल्लाम्” ऎऩ्ऱ सप्तम् पिरगिरुदत्तुडऩ्दाऩ् सेरुम्। "ऎल्ला पिराह्मणर्गळुम् पोजऩम् सॆय्विक्क वेण्डियवर्गळ्” ऎऩ्ऱाल् ऎन्द पिराह्मणर्गळ् वरिक्कप्पट्टु पिरगिरुदमाऩवर्गळो अवर्गळ्दाऩ्“ऎल्लाम्” ऎऩ्ऱ सप्तत्तिऩाल् सॊल्लप्पडु किऱार्गळ्, मऱ्ऱवर्गळ् अल्ल। ऎऩ्बदु पोल इङ्गेयुम् कूड ऎन्द एऴु पिराणऩ्गळ् पिरगिरुदमो अवैदाऩ् “ऎल्लाम्” ऎऩ्ऱ सप्तत्तिऩाल् सॊल्लप्पडुगिऩ्ऱऩ; मऱ्ऱयवैयल्ल।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -1060,35 +1047,25 @@ The Sūtra replies, 'on account of their being specified.' Seven senses only, fr
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**इयम् इति ।**  
-वर्णकान्तरम् आह -  
-इयम् इति ।
-
+इन्द्रियाण्येव विषयस्तानि किं सप्त किं वैकादशेति श्रुतिविमत्या सन्देहे पूर्वपक्षमाह -  
 **सप्तेति ।**  
-इन्द्रियाण्य् एव विषयस्तानि किं सप्त किं वैकादशेति श्रुति-विमत्या सन्देहे पूर्व-पक्षम् आह -  
-सप्तेति ।  
-येषां सह गमनं तेषामेव जन्मान्तरीय-भोगोपायत्वाद् इन्द्रियत्वम् , इह तु सप्तानाम् एव गतिः श्रूयते ।  
-तस्मात् तेषाम् एवेन्द्रियत्वम् इत्य् अर्थः ।
+येषां सह गमनं तेषामेव जन्मान्तरीयभोगोपायत्वादिन्द्रियत्वम् , इह तु सप्तानामेव गतिः श्रूयते । तस्मात्तेषामेवेन्द्रियत्वमित्यर्थः ।
 
-**नन्व् इत्यादिना ।**  
 सप्तगतेरिति व्याख्याय शङ्कोत्तरत्वेन पदान्तरमादत्ते -  
-नन्व् इत्यादिना ।
+**नन्वित्यादिना ।**
 
+तद्व्याकरोति -  
 **सप्तैवेति ।**  
-तद् व्याकरोति -  
-सप्तैवेति ।  
-चक्षुरादय इत्यादि-शब्देन घ्राण-रसना-वाक्श्रोत्रत्वङ्मनांसि गृह्यन्ते ।  
-इहेत्य् उत्क्रान्ति-प्रकरणोक्तिः ।  
-यत्र यस्याम् अवस्थायां चक्षुर् अधिष्ठातृ देवतांशः स एष पुरुष-शब्दितः पराङ् पर्यावर्तते बहिर्देशात्स्व-स्थानं प्रति व्यावर्तते तदानीमरूपज्ञो जीवो भवति हृदये चक्षुर् एकी-भवति पार्श्वस्थाश् च नायं पश्यतीत्याहुः ।  
-न जिघ्रति न रसयते न वदति न श्रृणोति न मनुते न स्पृशतीत्येवं सप्तैव विशेषिता इत्य् अर्थः ।
+चक्षुरादय इत्यादिशब्देन घ्राणरसनावाक्श्रोत्रत्वङ्मनांसि गृह्यन्ते । इहेत्युत्क्रान्तिप्रकरणोक्तिः । यत्र यस्यामवस्थायां चक्षुरधिष्ठातृदेवतांशः स एष पुरुषशब्दितः पराङ् पर्यावर्तते बहिर्देशात्स्वस्थानं प्रति व्यावर्तते तदानीमरूपज्ञो जीवो भवति हृदये चक्षुरेकीभवति पार्श्वस्थाश्च नायं पश्यतीत्याहुः । न जिघ्रति न रसयते न वदति न श्रृणोति न मनुते न स्पृशतीत्येवं सप्तैव विशेषिता इत्यर्थः ।
 
-**प्रकृतेति ।**  
-तथापि सर्वश्रुत्या सर्वप्राणगमनम् आशङ्क्य प्रकरणात् तस्याः सङ्कोचम् आह -  
-प्रकृतेति ।
+तथापि सर्वश्रुत्या सर्वप्राणगमनमाशङ्क्य प्रकरणात्तस्याः सङ्कोचमाह -  
+**प्रकृतेति ।**
 
-**यथेत्यादिना ।**  
-प्रकरणेन श्रुति-सङ्कोचं दृष्टान्तेन स्पष्टयति -  
-यथेत्यादिना ।
+प्रकरणेन श्रुतिसङ्कोचं दृष्टान्तेन स्पष्टयति -  
+**यथेत्यादिना ।**
+
+‘एकीभवति न विजानातीत्याहुः’ इतिबुद्धेरपि पाठादसिद्धं सप्तानामेवानुक्रमणमित्याह -  
+**नन्विति ।**
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
@@ -1096,21 +1073,6 @@ The Sūtra replies, 'on account of their being specified.' Seven senses only, fr
 इयमपरा सूत्रद्वययोजना—सप्तैव प्राणाः स्युः यतः सप्तानामेव गतिः श्रूयते—“तमुत्क्रामन्तं प्राणोऽनूत्क्रामति प्राणमनूत्क्रामन्तं सर्वे प्राणा अनूत्क्रामन्ति” इत्यत्र । ननु सर्वशब्दोऽत्र पठ्यते, तत्कथं सप्तानामेव गतिः प्रतिज्ञायत इति ; विशेषितत्वादित्याह—सप्तैव हि प्राणाश्चक्षुरादयस्त्वक्पर्यन्ता विशेषिता इह प्रकृताः “स यत्रैष चाक्षुषः पुरुषः पराङ् पर्यावर्ततेऽथारूपज्ञो भवत्येकीभवति न पश्यतीत्याहुः” इत्येवमादिनानुक्रमणेन ; प्रकृतगामी च सर्वशब्दो भवति ; यथा सर्वे ब्राह्मणा भोजयितव्या इति ये निमन्त्रिताः प्रकृता ब्राह्मणास्त एव सर्वशब्देनोच्यन्ते, नान्ये—एवमिहापि ये प्रकृताः सप्त प्राणास्त एव सर्वशब्देनोच्यन्ते, नान्य इति । नन्वत्र विज्ञानमष्टममनुक्रान्तम् ; कथं सप्तानामेवानुक्रमणम् ? नैष दोषः । मनोविज्ञानयोस्तत्त्वाभेदाद् वृत्ति-
 
 वर्णकान्तरमाह—इयमपरेत्यादि ॥ सप्तानामेव गमनश्रवणादित्यस्यासिद्धिमाशङ्क्य पदान्तरमवतारयति—ननु सर्वशब्द इति ॥ यत्र यस्मिन्मरणकाले स एष चक्षुरनुग्राहकः सूर्यपुरुषः पराङ् पर्यावर्तते बहिः स्वस्थानं प्रति व्यावर्तते, तदानीं अरूपज्ञो जीवो भवति एकीभवति हृदये चक्षुः; न पश्यतीत्याहुः पार्श्वस्थाः; न जिघ्रति न रसयतीत्यादिना पठनेन सप्तैव विशेषिता इत्यर्थः । ननु तथापि सर्वशब्दः सर्वान् परामृशतीत्याशङ्क्याह—प्रकृतगामी चेति ॥ एकीभवति न विजानातीत्यनेन बुद्धिरपि पठितास्तीत्याह—नन्वत्रेति ॥ सप्तत्वविघातकारणं न भवतीत्याह—नैष दोष
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इदु वेऱुविदमाय् इरण्डु सूत्तिरङ्गळुक्कुम् अर्त्तम् सॆय्वदु ;
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-पूर्वबक्षम्: पिराणऩ्गळ् एऴुदाऩ् उण्डु। ऎदिऩाल् एऴुक्कुत्ताऩ् पोवदु सॊल्लप्पट्टिरुक् किऱदो, “वॆळिक्किळम्बुगिऱ अवऩै (जीवऩै) अऩुसरित्तु पिराणऩ् किळम्बुगिऱदु। कूडक्किळम्बुम् पिराणऩै अऩुसरित्तु ऎल्ला पिराणऩ्गळुम् किळम्बुगिऩ्ऱऩ” (पिरुहत्।IV।४-२) ऎऩ्ऱ इडत्तिल्,
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इङ्गे "ऎल्ला" ऎऩ्ऱ सप्तमुम् सॊल्लप् पट्टिरुक्किऱदे! अप्पडियिरुक्क, एऴुक्के पोगुदल् ऎऩ्ऱु ऎप्पडि पिरदिक्ञै सॆय्यप्पट्टदु? ऎऩ्ऱाल् “कुऱिप् पिट्टिरुक्किऱबडियाल्” ऎऩ्ऱु सॊल्लुगिऱार्। इङ्गे कण् मुदल् त्वक् मुडिय एऴे पिराणऩ्गळ् ताऩ् पिरगिरुदमाय् कुऱिप्पिडप्पट्टिरुक्किऩ्ऱऩ। “अन्द, इन्द कण्णिलुळ्ळ पुरुषऩ् तिरुम्बिविडुगिऱाऩो अप्पॊऴुदु रूबत्तै अऱियादवऩाग आगिऱाऩ्” (पिरुहत्। IV;४-१) “ऒऩ्ऱाग आगिविडुगिऱाऩ् अवऩ् पार्क्कविल्लै ऎऩ्ऱु सॊल्गिऱार्गळ्” (पिरुहत्। IV;४-२) ऎऩ्बदु मुदलाऩदाग आरम्बित्तिरुप्पदाल्, “ऎल्लाम्” ऎऩ्ऱ सप्तम् पिरगिरुदत्तुडऩ्दाऩ् सेरुम्। "ऎल्ला पिराह्मणर्गळुम् पोजऩम् सॆय्विक्क वेण्डियवर्गळ्” ऎऩ्ऱाल् ऎन्द पिराह्मणर्गळ् वरिक्कप्पट्टु पिरगिरुदमाऩवर्गळो अवर्गळ्दाऩ्“ऎल्लाम्” ऎऩ्ऱ सप्तत्तिऩाल् सॊल्लप्पडु किऱार्गळ्, मऱ्ऱवर्गळ् अल्ल। ऎऩ्बदु पोल इङ्गेयुम् कूड ऎन्द एऴु पिराणऩ्गळ् पिरगिरुदमो अवैदाऩ् “ऎल्लाम्” ऎऩ्ऱ सप्तत्तिऩाल् सॊल्लप्पडुगिऩ्ऱऩ; मऱ्ऱयवैयल्ल।
 </details>
 </details>
 
@@ -1150,9 +1112,31 @@ In addition to the seven senses, other prāṇas also, such as the hands, are kn
 [^fn_55]: 83:1 The eightfold aggregate of which the Self is freed in final release only comprises the five prāṇas (vital airs), the pentad of the five subtle elements, the pentad of the organs of intellect, the pentad of the organs of action, the tetrad of internal organs (manas, &c.), avidyā, desire (kāma), and karman.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: Is not the intellect also counted (in Bṛ. IV. iv. 2) as the eighth? So how can it be said that the seven alone are enumerated?
+
+Opponent: That is no defect; for although the mind and the intellect differ in their functions (of thinking and knowing), they have no substantial difference; and hence the number seven is justifiable. Therefore the prāṇas are seven only.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नन्वत्र विज्ञानमष्टममनुक्रान्तम्; कथं सप्तानामेवानुक्रमणम् ? नैष दोषः। मनोविज्ञानयोस्तत्त्वाभेदाद्वृत्तिभेदेऽपि सप्तत्वोपपत्तेः। तस्मात्सप्तैव प्राणा इति। एवं प्राप्ते, ब्रूमः — हस्तादयस्त्वपरे सप्तभ्योऽतिरिक्ताः प्राणाः प्रतीयन्ते ‘हस्तो वै ग्रहः’ (बृ. उ. ३। २। ८) इत्यादिश्रुतिषु। ग्रहत्वं च बन्धनभावः, गृह्यते बध्यते क्षेत्रज्ञः अनेन ग्रहसंज्ञकेन बन्धनेनेति। स च क्षेत्रज्ञो नैकस्मिन्नेव शरीरे बध्यते, शरीरान्तरेष्वपि तुल्यत्वाद्बन्धनस्य। तस्माच्छरीरान्तरसञ्चारि इदं ग्रहसंज्ञकं बन्धनम् इत्यर्थादुक्तं भवति। तथा च स्मृतिः — ‘पुर्यष्टकेन लिङ्गेन प्राणाद्येन स युज्यते। तेन बद्धस्य वै बन्धो मोक्षो मुक्तस्य तेन च’ इति प्राङ्मोक्षात् ग्रहसंज्ञकेन बन्धनेन अवियोगं दर्शयति। आथर्वणे च विषयेन्द्रियानुक्रमणे ‘चक्षुश्च द्रष्टव्यं च’ (प्र. उ. ४। ८) इत्यत्र तुल्यवद्धस्तादीनीन्द्रियाणि सविषयाण्यनुक्रामति — ‘हस्तौ चादातव्यं चोपस्थश्चानन्दयितव्यं च पायुश्च विसर्जयितव्यं च पादौ च गन्तव्यं च’ (प्र. उ. ४। ८) इति ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इङ्गे ऎट्टावदाग विज्ञानम् सॊल्लप् पट्टिरुक्किऱदे, एऴुक्कुत्ताऩ् सॊल्लुदल् ऎऩ्बदु ऎप्पडि? इदु तोषमिल्लै, मऩस् विज्ञानम् इरण् डिऱ्कुम् विरुत्तियिऩ् पेदमिरुन्दबोदिलुम् तत्वत्तिल् पेदमिल्लाददिऩाल् एऴु ऎऩ्बदु पॊरुन्दुमाऩदिऩाल्। आगैयाल् पिराणऩ्गळ् एऴुदाऩ् ऎऩ्ऱु,
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+सित्तान्दम्: इव्विदम् वरुम् पोदु सॊल्लु किऱोम्; एऴुक्कु वेऱाग कै मुदलाऩ वेऱु पिराणऩ्गळ् इरुप्पदाग “इरण्डु कैगळुमे किरहम्” (पिरुहत्।III;२-८) ऎऩ्बदु मुदलाऩ सुरुदिगळिल् तॆरिगिऩ्ऱऩ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+क्षेत्तिरक्ञऩ् (जीवऩ्) इन्द किरहम् ऎऩ्ऱ पॆयरुळ्ळ कट्टिऩाल् कट्टप्पडुगिऱाऩ् ऎऩ्बदिऩाल् किरहत्तऩ्मै ऎऩ्बदु कट्टुम् तऩ्मै ऎऩ्ऱु अऱियप्पडुगिऱदु। अन्द क्षेत्तिरक्ञऩ् ऒरे सरीरत्तिल् ताऩ् कट्टप्पडुगिऱाऩ् ऎऩ्बदु इल्लै, मऱ्ऱ सरीरङ्गळिलुमे कट्टु समाऩमायिरुप्पदाल्। आगैयाल् वेऱु सरीरङ्गळिलुम् सञ्जरिक्कक्कूडिय कट्टु इन्द किरहम् ऎऩ्ऱ पॆयरुळ्ळदु ऎऩ्ऱु अर्त्तात् सॊऩ्ऩदाग आगिऱदु। अप्पडिये स्मिरुदियुम् “पिराणऩ् मुदलाऩ ऎट्टु कूट्टङ्गयुैडैय लिङ्ग सरीरत्तुडऩ् अवऩ् सेरुगिऱाऩ्। अदिऩाल् कट्टुण्डवऩुक्कुत्ताऩ् पन्दम् अदिऩाल् विडप्पट्टवऩुक्कु मोक्षम्” ऎऩ्ऱु मोक्षत् तिऱ्कु मुऩ्ऩाल् इन्द किरहम् ऎऩ्ऱ पॆयरुळ्ळ इन्द कट्टिलिरुन्दु विलगामलिरुप्पदैक् काट्टुगिऱदु। आदर्व णत्तिलुम्, विषयङ्गळ् इन्दिरियङ्गळ् इवैगळैच् चॊल्लुम्बोदु “कण्णुम् पार्क्कप्पडुवदुम्” ऎऩ्ऱ विडत्तिल् समाऩमाग विषयङ्गळोडु कूडिऩ कै मुदलाऩ इन्दिरियङ्गळैयुम् वरिसैयागच् चॊल्गिऱदु, “कैगळुम् ऎडुक्क वेणडियदुम्, उबस्तमुम् आऩन्दिक्क वेण्डियदुम्, पायुवुम् विसर्क्कम् सॆय्य वेण्डियदुम्, काल्गळुम्, पोग वेण्डियदुम्” (पिरच्ऩ। IV।८) ऎऩ्ऱु।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -1183,79 +1167,46 @@ In addition to the seven senses, other prāṇas also, such as the hands, are kn
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**नन्व् इति ।**  
-‘एकीभवति न विजानातीत्याहुः’ इति-बुद्धेर् अपि पाठाद् असिद्धं सप्तानाम् एवानुक्रमणम् इत्याह -  
-नन्व् इति ।
+बुद्धेरनुक्रमणं न सप्तत्वविघातकमित्याह -  
+**नेति ।**
 
-**नेति ।**  
-बुद्धेर् अनुक्रमणं न सप्तत्व-विघातकमित्याह -  
-नेति ।
+पूर्वपक्षमुपसंहरति -  
+**तस्मादिति ।**
 
-**तस्माद् इति ।**  
-पूर्व-पक्षम् उपसंहरति -  
-तस्माद् इति ।
+तदनुवादेन सिद्धान्तयति -  
+**एवमिति ।**
 
-**एवम् इति ।**  
-तद् अनुवादेन सिद्धान्तयति -  
-एवम् इति ।
+अक्षरार्थाविशेषेऽपि तात्पर्यार्थे विशेषं दर्शयितुमक्षरार्थं सङ्क्षिपति -  
+**हस्तादयस्त्विति ।**
 
-**हस्तादयस्त्व् इति ।**  
-अक्षरार्थाविशेषे ऽपि तात्पर्यार्थे विशेषं दर्शयितुम् अक्षरार्थं सङ्क्षिपति -  
-हस्तादयस्त्व् इति ।
+यदुक्तमनुयायिनामेवेेन्द्रियत्वं तदङ्गीकृत्यानुयायित्वमेकादशानामस्तीत्याह -  
+**ग्रहत्वं चेति ।**
 
-**ग्रहत्वं चेति ।**  
-यद् उक्तम् अनुयायिनाम् एवेेन्द्रियत्वं तद् अङ्गीकृत्यानुयायित्वम् एकादशानाम् अस्तीत्याह -  
-ग्रहत्वं चेति ।
+कथमेतावता सर्वदेहानुयायित्वमित्याशङ्क्य जीवस्य सर्वदेहेषु बद्धत्वसिद्धेस्तद्धीरित्याह -  
+**स चेति ।**
 
-**स चेति ।**  
-कथम् एतावता सर्व-देहानुयायित्वम् इत्य् आशङ्क्य जीवस्य सर्व-देहेषु बद्धत्व-सिद्धेस्तद्धीर् इत्य् आह -  
-स चेति ।
+सर्वेषु देहेषु जीवस्य बद्धत्वेऽपि कुतो ग्रहसंज्ञकस्य हस्तादेरनुयायित्वं, तत्राह -  
+**तस्मादिति ।**
 
-**तस्माद् इति ।**  
-सर्वेषु देहेषु जीवस्य बद्धत्वेऽपि कुतो ग्रह-संज्ञकस्य हस्तादेर् अनुयायित्वं, तत्राह -  
-तस्माद् इति ।
+हृदयग्रहसंज्ञकहस्तादिबन्धस्याऽऽमोक्षादात्मानुयायित्वे स्मृतिमाह -  
+**तथाचेति ।**
 
-**तथाचेति ।**  
-हृदय-ग्रह-संज्ञक-हस्तादि-बन्धस्याऽऽमोक्षाद् आत्मानुयायित्वे स्मृतिम् आह -  
-तथाचेति ।
-
-**प्राणाद्येनेति ।**  
 पुर्यष्टकं विशिनष्टि -  
-प्राणाद्येनेति ।
+**प्राणाद्येनेति ।**
 
-**प्राग् इति ।**  
-प्राणादि-पञ्चकं भूत-सूक्ष्म-पञ्चकं कर्मेन्द्रिय-पञ्चकं ज्ञानेन्द्रिय-पञ्चकं मनआद्य्-अन्तःकरण-चतुष्कम् अविद्या कामः कर्म चेति पुर्यष्टकम् ।  
-तच्चानेनात्मा लिङ्ग्यते ज्ञायत इति लिङ्गम् ।  
-प्रकृतोपयोगि-तात्पर्यं स्मृतेर् दर्शयति -  
-प्राग् इति ।
+प्राणादिपञ्चकं भूतसूक्ष्मपञ्चकं कर्मेन्द्रियपञ्चकं ज्ञानेन्द्रियपञ्चकं मनआद्यन्तःकरणचतुष्कमविद्या कामः कर्म चेति पुर्यष्टकम् । तच्चानेनात्मा लिङ्ग्यते ज्ञायत इति लिङ्गम् । प्रकृतोपयोगितात्पर्यं स्मृतेर्दर्शयति -  
+**प्रागिति ।**
 
-**आथर्वणे चेति ।**  
-सार्थेन्द्रिय-प्रस्तावे हस्तादीनां सार्थानाम् उक्तेर् अपि तेषाम् इन्द्रियत्वं देहान्तर-सञ्चारित्वं च प्रसिद्धम् इत्याह -  
-आथर्वणे चेति ।
+सार्थेन्द्रियप्रस्तावे हस्तादीनां सार्थानामुक्तेरपि तेषामिन्द्रियत्वं देहान्तरसञ्चारित्वं च प्रसिद्धमित्याह -  
+**आथर्वणे चेति ।**
 
-**तथेति ।**  
-इतश् च हस्तादीनाम् अस्तीन्द्रियत्वं देहान्तर-सञ्चारित्वं चेत्याह -  
-तथेति ।
+इतश्च हस्तादीनामस्तीन्द्रियत्वं देहान्तरसञ्चारित्वं चेत्याह -  
+**तथेति ।**
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 प्रकटार्थविवरणम् इति ॥ सप्तानां गमनादिति हेत्वसिद्ध्या परिहरति—हस्तादयस्त्वत्यादिना ॥ नन्वत्र हस्तादीनां ग्रहत्वमात्रं प्रतीयते, न तु जीवेन सह उत्क्रमणमित्याशङ्क्य शरीरान्तरसञ्चारित्वमापादयति — ग्रहत्वं चेत्यादिना ॥ प्राणादिभूतपञ्चकं भूतसूक्ष्मपञ्चकं कर्मेन्द्रियपञ्चकं ज्ञानेन्द्रियपञ्चकं मनआदिशब्दवाच्यमन्तःकरणम् अविद्या कामः कर्म चेति पुर्यष्टकम् । लिङ्ग्यतेऽनुमीयत इति लिङ्गम् । वाकयान्तरबलादपि हस्तादीनामिन्द्रियत्वं देहान्तरसञ्चारित्वं चाह—आथर्वणे चेत्यादिना ॥ यच्चोक्तं प्रकृतगामी सर्वशब्द इति तद्दूषयति—सर्वशब्दोऽपि चेति ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इङ्गे ऎट्टावदाग विज्ञानम् सॊल्लप् पट्टिरुक्किऱदे, एऴुक्कुत्ताऩ् सॊल्लुदल् ऎऩ्बदु ऎप्पडि? इदु तोषमिल्लै, मऩस् विज्ञानम् इरण् डिऱ्कुम् विरुत्तियिऩ् पेदमिरुन्दबोदिलुम् तत्वत्तिल् पेदमिल्लाददिऩाल् एऴु ऎऩ्बदु पॊरुन्दुमाऩदिऩाल्। आगैयाल् पिराणऩ्गळ् एऴुदाऩ् ऎऩ्ऱु,
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-सित्तान्दम्: इव्विदम् वरुम् पोदु सॊल्लु किऱोम्; एऴुक्कु वेऱाग कै मुदलाऩ वेऱु पिराणऩ्गळ् इरुप्पदाग “इरण्डु कैगळुमे किरहम्” (पिरुहत्।III;२-८) ऎऩ्बदु मुदलाऩ सुरुदिगळिल् तॆरिगिऩ्ऱऩ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-क्षेत्तिरक्ञऩ् (जीवऩ्) इन्द किरहम् ऎऩ्ऱ पॆयरुळ्ळ कट्टिऩाल् कट्टप्पडुगिऱाऩ् ऎऩ्बदिऩाल् किरहत्तऩ्मै ऎऩ्बदु कट्टुम् तऩ्मै ऎऩ्ऱु अऱियप्पडुगिऱदु। अन्द क्षेत्तिरक्ञऩ् ऒरे सरीरत्तिल् ताऩ् कट्टप्पडुगिऱाऩ् ऎऩ्बदु इल्लै, मऱ्ऱ सरीरङ्गळिलुमे कट्टु समाऩमायिरुप्पदाल्। आगैयाल् वेऱु सरीरङ्गळिलुम् सञ्जरिक्कक्कूडिय कट्टु इन्द किरहम् ऎऩ्ऱ पॆयरुळ्ळदु ऎऩ्ऱु अर्त्तात् सॊऩ्ऩदाग आगिऱदु। अप्पडिये स्मिरुदियुम् “पिराणऩ् मुदलाऩ ऎट्टु कूट्टङ्गयुैडैय लिङ्ग सरीरत्तुडऩ् अवऩ् सेरुगिऱाऩ्। अदिऩाल् कट्टुण्डवऩुक्कुत्ताऩ् पन्दम् अदिऩाल् विडप्पट्टवऩुक्कु मोक्षम्” ऎऩ्ऱु मोक्षत् तिऱ्कु मुऩ्ऩाल् इन्द किरहम् ऎऩ्ऱ पॆयरुळ्ळ इन्द कट्टिलिरुन्दु विलगामलिरुप्पदैक् काट्टुगिऱदु। आदर्व णत्तिलुम्, विषयङ्गळ् इन्दिरियङ्गळ् इवैगळैच् चॊल्लुम्बोदु “कण्णुम् पार्क्कप्पडुवदुम्” ऎऩ्ऱ विडत्तिल् समाऩमाग विषयङ्गळोडु कूडिऩ कै मुदलाऩ इन्दिरियङ्गळैयुम् वरिसैयागच् चॊल्गिऱदु, “कैगळुम् ऎडुक्क वेणडियदुम्, उबस्तमुम् आऩन्दिक्क वेण्डियदुम्, पायुवुम् विसर्क्कम् सॆय्य वेण्डियदुम्, काल्गळुम्, पोग वेण्डियदुम्” (पिरच्ऩ। IV।८) ऎऩ्ऱु।
 </details>
 </details>
 
@@ -1288,65 +1239,14 @@ Moreover the word 'all' (which occurs in the passage. Br̥. Up. IV, 4, 2) must, 
 Hence the word 'all' includes all prāṇas without exception. Nothing on the other hand prevents the enumeration of seven prāṇas being taken as illustrative only. It is therefore an established conclusion, resting on the number of the effects as well as on Vedic statement, that there are eleven prāṇas.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: This being the position, we say: “But there are in evidence other organs like the hands etc. over and above the seven”, as mentioned in such texts as, “The two hands are the graha” etc. (Bṛ. III. ii. 8). This state of being a graha conveys the sense of bondage, implying that the embodied soul becomes bound down by this bondage called the graha (lit. one that grasps). That embodied soul is not bound down to a single body, for bondage exists equally in other bodies as well. So by implication this comes to mean that this bondage, called graha, moves over to other bodies as well. And in support of this is the Smṛti text: "He (the soul) becomes associated with the assemblage of eight,footnote{(i) The five vital forces, (ii) the five subtle elements, (iii) the five organs of actions, (iv) the five organs of perception, (v) the mind in its four aspects, (vi) ignorance, (vii) desire, and (viii) action.} counting from Prāṇa, which (eight) become its indicatory marks. One becomes bound when one is under their bondage, and free when liberated from them." This text shows that till liberation, the soul does not become dissociated from this bondage, called graha. And in the Praśna Upaniṣad of the Atharva Veda, where the organs and their objects are enumerated in the passage opening with, "the organ of sight, and the object of vision" (IV. 8), the organs (of action) like hands etc. are also enumerated along with their objects in a similar way in, "the hands and the objects grasped, sex and enjoyment, the organ of excretion and the excreta, the feet and the space trodden" (ibid.). Similarly, the text, "These are the ten organs in the human body, with the mind as the eleventh. When they depart from this mortal body, they make (one's relations) weep" (Bṛ. III. ix. 4), shows that the eleven organs leave the body (after death). And the word "all", being connected with the word prāṇas, indicates all the prāṇas, and hence it cannot be confined to the seven alone on the strength of the immediate topic; for a direct Vedic text is of higher authority than a topic. Even in the example, "All the Brāhmaṇas are to be fed", we should logically understand all the Brāhmaṇas on the earth, for that is the meaning of the word "all". But since the feeding of all is not possible, we understand by a figure of speech that the "all" implies all the invited Brāhmaṇas. But in the case under discussion there is no valid ground for restricting the meaning of "all". Therefore all the prāṇas are to be understood here by the word "all", though the seven are presented by way of illustration. Thus this is beyond criticism. Hence, the conclusion arrived at is that the prāṇas are eleven in number as gathered from the Vedic texts and in accordance with their function.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा ‘दशेमे पुरुषे प्राणा आत्मैकादशस्ते यदास्माच्छरीरान्मर्त्यादुत्क्रामन्त्यथ रोदयन्ति’ (बृ. उ. ३। ९। ४) इत्येकादशानां प्राणानामुत्क्रान्तिं दर्शयति। सर्वशब्दोऽपि च प्राणशब्देन सम्बध्यमानोऽशेषान्प्राणानभिदधानो न प्रकरणवशेन सप्तस्वेवावस्थापयितुं शक्यते, प्रकरणाच्छब्दस्य बलीयस्त्वात्। सर्वे ब्राह्मणा भोजयितव्याः इत्यत्रापि सर्वेषामेव अवनिवर्तिनां ब्राह्मणानां ग्रहणं न्याय्यम् , सर्वशब्दसामर्थ्यात्। सर्वभोजनासम्भवात्तु तत्र निमन्त्रितमात्रविषया सर्वशब्दस्य वृत्तिराश्रिता। इह तु न किञ्चित्सर्वशब्दार्थसङ्कोचने कारणमस्ति। तस्मात्सर्वशब्देन अत्र अशेषाणां प्राणानां परिग्रहः। प्रदर्शनार्थं च सप्तानामनुक्रमणमित्यनवद्यम्। तस्मादेकादशैव प्राणाः — शब्दतः कार्यतश्चेति सिद्धम् ॥ ६ ॥
-</details>
-
-<details><summary>वाचस्पति-मिश्रः - भामती</summary>
-
-तथाथर्वण-श्रुतिरप्येषामेकादशानामुत्क्रान्तिमभिवदति ।  
-तस्माच् छ्रुत्य्-अन्तरेभ्यः स्मृतेश् च सर्व-शब्दार्थासङ्कोचाच् च सर्वेषाम् उत्क्रमेण स्थिते ऽस्मिन्नैवं यद् उक्तं सप्तैवेति, किन्तु प्रदर्शनार्थं सप्तत्व-सङ्ख्येति सिद्धम् ॥ ६ ॥
-</details>
-
-<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
-
-प्राणादि-पञ्चकं भूत-सूक्ष्म-पञ्चकं ज्ञानेन्द्रिय-पञ्चकं कर्मेन्द्रिय-पञ्चकम् अन्तःकरण-चतुष्टयम् अविद्या कामः कर्म चेति पुर्यष्टकम् आत्मनो ज्ञापकत्वाल् लिङ्गं सति सम्भवे सर्व-श्रुति-सङ्कोचो न युक्त इत्याह -  
-सर्व-शब्दो ऽपीति ।  
-तस्मात् सङ्ख्या-श्रुतीनाम् अविरोधाद् एकादशेन्द्रिय-कारणे ब्रह्मणि समन्वय इति सिद्धम् ॥६॥
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**सर्वेति ।**  
-यत् तु सर्व-शब्दः प्रकृतगामीति, तत्राह -  
-सर्वेति ।  
-अनुयायिनाम् एवेन्द्रियत्वे वाच्ये प्राणम् अनूत्क्रामन्तम् इत्य् अत्र सर्व-शब्देन प्राकरणिक-सप्त-प्रणोक्तिर्वा ‘दशेमे पुरुषे प्राणा आत्मैकादश’ इति श्रुत्य्-अन्तर-सिद्धैकादश-प्राणानां सर्वे प्राणा इति प्राण-श्रुत्युक्तानाम् उक्तिर् वेति ।  
-विमर्शे प्राकरणिक-सप्त-ग्रहाद्वरं श्रौतैकादश-ग्रहः संनिकर्षाद् इति भावः ।
-
-**सर्व इति ।**  
-परोक्तं दृष्टान्तं विघटयति -  
-सर्व इति ।
-
-**सर्वेति ।**  
-कथं तर्हि सङ्कोचः, तत्राह -  
-सर्वेति ।
-
-**इह त्विति ।**  
-उत्क्रान्ति-वाक्ये ऽपि तथा सङ्कोचः स्यात् , नेत्य् आह -  
-इह त्विति ।  
-अनुपपत्तिके सङ्कोचे प्राकरणिकः सङ्ख्या-नियमो युक्तः ।  
-दार्ष्टान्तिके तु नानुपपत्तिर् इति कुतः सङ्कोच इत्य् अर्थः ।
-
-**तस्माद् इति ॥ ६ ॥**  
-सङ्कोचाभावे फलितम् आह -  
-तस्माद् इति ॥ ६ ॥
-</details>
-
-<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
-
-यच्चोक्तं सप्त वै शीर्षण्याः प्राणा इति वाक्यमपूर्वाध्र्धलाभायाशीर्षण्यानां प्राणत्वव्यावृत्त्यर्थमिति, तन्न । प्रमाणबलेनेन्द्रियाणामधिकानां सिद्धत्वेन व्यावृत्तेरसम्भवात् । अपि चायं ऽवसवस्त्वा धूपयन्त्वऽ त्यादिना आम्नातानां सप्तानां मन्त्राणांमुखाधूपने विनियोजकस्य सप्तभिर्धूपयन्तीति विधेरर्थवादोऽयं-ऽसप्त वै शीर्षण्याः प्राणाः शिरो वा एतद्यज्ञस्य यन्मुखं शीर्षन्नेव यज्ञस्य प्राणान् दधातीऽति। न चात्र स्तुत्यर्थं शीर्षण्यानां छिद्राणां सप्तत्वं कीर्त्तयतो वाक्यस्य क्लेशेनाशीर्षण्यानां प्राणत्वव्यावृत्तिपरता कल्पयितुमुचिता। प्राप्तानुवादेनैव स्तुतिसम्भवात् । अस्मिन् पादे सप्तदशकराशिरूपाल्लिङ्गशरीरात् जीवं विवेचयितुं तदवयवभूताः प्राणा निरूप्यन्ते । तत्र पादाद्यधिकरणपूर्वपक्षे प्राणानामनुत्पत्तौ जीववन्नित्यत्वेन विवेकस्तेषां जीवात् न सम्यक् सिध्यति । सिद्धान्ते तु नित्यत्वानित्यत्वविरुद्धधर्माक्रान्ततया जीवप्राणयोर्विवेकः सिध्यति । एतदधिकरणपूर्वपक्षे तु प्राणानां सप्तत्वे तेभ्य एव जीवातिरेकोऽनुसन्धेयः । तद्वृत्तिभूतानामितरेषां विवेकस्तु तत एवार्थसिद्धो भवति । सिद्धान्ते तु एकादशानामपि स्वतन्त्रतया सर्वेभ्य एव विवेकः स्वातन्त्र्येणानुसन्धेय इति सूत्रद्वयस्य वर्णकान्तरमाह- इयमपरेति । पूर्ववर्णके एकादशेन्द्रियाणीति यदुक्तं, तदुपत्येव तेषु मध्ये जीवेन सह कत्युत्क्रामन्तीत्यत्र विचार्यते - क्वचिद्धि चक्षुर्घाणरसनवाक्श्रोत्रमनस्त्वग्विज्ञानान्यष्टावुपक्रम्य तमुत्क्रामन्तं प्राणोऽनूत्क्रामति प्राणमनूत्क्रामन्तं सर्वे प्राणा अनूत्क्रामन्तीत्याम्नातम् ।
-
-तत्र सर्वशब्दः प्रकृतत्वाच्चक्षुरादिपर इति मनोविज्ञानयोरेकत्वात् सप्तानामेवोत्क्रान्तिः प्रतीयते । ऽदशेमे पुरुषे प्राणा आत्मैकादशः, ते यदास्माच्छरीरादुत्क्रामन्त्यथैनं रोदयन्तीऽति वचनपर्यालोचनया पूकादशानामुत्क्रान्तिः प्रतीयते । ततश्च विरोधादप्रमाणमिति पूर्वपक्षे लाघवात् सप्तानामेवोत्क्रान्तिः । उत्क्रम्यमाणानामेकादशत्वप्रतिपादिका तु श्रुतिस्तेषामेव सप्तानां वृत्त्यभिप्राया भविष्यतीत्येकदेशिमतं व्युत्पादयति-सप्तैव प्राणास्सयुरिति। उत्क्रामन्तीति शेषः । न चैवंसति हस्तादीनां सहोत्क्रान्त्यभावे लोकान्तरगतस्यादानादिकार्थं कथं स्यादिति वाच्यम् । अभिनवानामेव तत्रोत्पत्तिसम्भवात् हस्तादीनां ग्रहत्वोक्त्या मोक्षपर्यन्तं बन्धसम्पादकतया अनुवृत्तिसूचनात् केषांचिदिन्द्रियाणां मरणकाले मोक्षः , पुनः परलोके अभिनवानामुत्पत्तिरिति कल्पनैव गौरवपराहतेति सिद्धान्तमाह-हस्तादयस्त्वपर इति । पुर्यष्टकेनेति । ज्ञानेन्द्रियं कर्मेन्द्रियं प्राणादिप्रभेदो भूतसूक्ष्माणीति चत्वारि पञ्चकानि, चतुर्विधमन्तःकरणं, अविद्या कामः कर्म चेति पुर्यष्टकम् । प्रदर्शनार्थं च सप्तानामिति । ऽयथा स यत्रैष चाक्षुषः पुरुषः पराङ् पर्यावर्तते । अथारूपज्ञो भवतीऽत्युपक्रमः । यत्र यस्यां मुमूर्षादशायां चाक्षुषश्चक्षुरधिष्ठितो जीवः पराङ् पराङ्मुखतया हृदयदेशमायाति, अथ तदा अरूपज्ञो भवति एकीभवति चक्षुरवच्छिन्नं चैतन्यं हृदयपुण्डरीकावच्छिन्नेन सह एकीभवतीति उपपादयन् चक्षुरभिमानमात्रपरित्यागविषयोऽपि यथाश्रुतः प्रतीयमानः सर्वेन्द्रियाभिमानपरित्यागोपलक्षणम्, एवं केषाञ्चिदिन्द्रियाणां ग्रहणं सर्वेन्द्रियोपलक्षणार्थमिति ।
-
-प्रयोजनं पूर्वपक्षे अननूत्क्रामत्स्विन्द्रियेषु जीवस्य वैलक्षण्यं स्फुटमिति विवेकोऽयुक्तः । सगुणोपासनेषु चोत्क्रान्तिध्यानकाले सप्तानामेवोत्क्रान्तिर्ध्येया । सिद्धान्ते तु सर्वेषामपि मोक्षपर्यन्तं जीवेन सह संश्लेषेण स्फुटाविवेचनत्वाभावात् सर्वेन्द्रियेभ्यः जीवस्य विवेकायात्यन्तं यत्न आस्थेयः । सगुणोपासनेषु च सर्वेषामुत्क्रान्तिर्ध्येया । ॥ इति सप्तगत्यधिकरणम् ।
-
-पूर्वाधिकरणे प्राणानामुत्क्रान्तिरुक्ता । सा तेषां विभुत्वान्नाञ्जसीत्याक्षिप्यत इति सङ्गतिः । ऽते यदास्माच्छरीरादुत्क्रामन्तीति तए ते सर्व एव समास्सर्वेऽनन्ताऽ इति श्रुतेश्च विरोधादप्रामाण्यम् । न हि विभूनामुत्क्रान्तिस्सम्भवति । एवं पूर्वपक्षे श्रुतीनां परस्परकलहेनाऽनिर्णायकत्वे सति साङ्ख्यस्मृत्यनुसारेण प्राणानां विभुत्वमेवाश्रयणीयम् । तादृशस्मृत्यनुसाराच्चानन्त्यश्रुतिर्मुख्यार्था । उत्क्रान्तिश्चास्मिञ्छरीरे कार्याक्षमत्वाभिप्रेयेत्येकदेशिमताभिप्रायः । सिद्धान्तमाह-अणवश्चैत इति । प्राणानामुत्क्रान्त्यादिकं हि तत्र तत्र प्रदेशे बहुधाऽम्नायते । आनन्त्यं तु क्वचिदेव, तदपि ऽस यो हैताननन्तानुपास्तऽ इति वाक्यशेषपर्यालोचनयोपासनार्थं कल्पितमित्येव प्रतीयते । अतो न प्राणानां महत्त्वम् । सौक्ष्म्यपरिच्छे [ ]दिति। सौक्ष्म्यम् अतीन्द्रियत्वं, परिच्छिन्नत्वं मध्यमपरिमाणत्वम् । साङ्ख्यानां मते अहङ्कारकार्याणीन्द्रियाणि। अहङ्कारस्य विभुत्वात्तान्यपि विभूनि । न च तथासति सर्वत्र दर्शनादिकार्योपलब्धिप्रसङ्गः । शरीरावच्छिन्नेन्द्रियप्रदेशस्यैव ज्ञानादिकार्यकरत्वादिति । तदाशङ्कते - सर्वगतानामपीति ।
-</details>
-
-<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
-
-प्रकटार्थविवरणम्
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1367,5 +1267,54 @@ Hence the word 'all' includes all prāṇas without exception. Nothing on the ot
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 आगैयाल् सप्तत्तिऩालुम्, सॆयल्गळिऩालुम् पिराणऩ्गळ् पदिऩॊऩ्ऱु ताऩ् ऎऩ्बदु सित्तम्।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
+
+तथाथर्वण-श्रुतिरप्येषामेकादशानामुत्क्रान्तिमभिवदति ।  
+तस्माच् छ्रुत्य्-अन्तरेभ्यः स्मृतेश् च सर्व-शब्दार्थासङ्कोचाच् च सर्वेषाम् उत्क्रमेण स्थिते ऽस्मिन्नैवं यद् उक्तं सप्तैवेति, किन्तु प्रदर्शनार्थं सप्तत्व-सङ्ख्येति सिद्धम् ॥ ६ ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
+
+प्राणादि-पञ्चकं भूत-सूक्ष्म-पञ्चकं ज्ञानेन्द्रिय-पञ्चकं कर्मेन्द्रिय-पञ्चकम् अन्तःकरण-चतुष्टयम् अविद्या कामः कर्म चेति पुर्यष्टकम् आत्मनो ज्ञापकत्वाल् लिङ्गं सति सम्भवे सर्व-श्रुति-सङ्कोचो न युक्त इत्याह -  
+सर्व-शब्दो ऽपीति ।  
+तस्मात् सङ्ख्या-श्रुतीनाम् अविरोधाद् एकादशेन्द्रिय-कारणे ब्रह्मणि समन्वय इति सिद्धम् ॥६॥
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+यत्तु सर्वशब्दः प्रकृतगामीति, तत्राह -  
+**सर्वेति ।**  
+अनुयायिनामेवेन्द्रियत्वे वाच्ये प्राणमनूत्क्रामन्तमित्यत्र सर्वशब्देन प्राकरणिकसप्तप्रणोक्तिर्वा ‘दशेमे पुरुषे प्राणा आत्मैकादश’ इति श्रुत्यन्तरसिद्धैकादशप्राणानां सर्वे प्राणा इति प्राणश्रुत्युक्तानामुक्तिर्वेति । विमर्शे प्राकरणिकसप्तग्रहाद्वरं श्रौतैकादशग्रहः संनिकर्षादिति भावः ।
+
+परोक्तं दृष्टान्तं विघटयति -  
+**सर्व इति ।**
+
+कथं तर्हि सङ्कोचः, तत्राह -  
+**सर्वेति ।**
+
+उत्क्रान्तिवाक्येऽपि तथा सङ्कोचः स्यात् , नेत्याह -  
+**इह त्विति ।**  
+अनुपपत्तिके सङ्कोचे प्राकरणिकः सङ्ख्यानियमो युक्तः । दार्ष्टान्तिके तु नानुपपत्तिरिति कुतः सङ्कोच इत्यर्थः ।
+
+सङ्कोचाभावे फलितमाह -  
+**तस्मादिति ॥ ६ ॥**
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+यच्चोक्तं सप्त वै शीर्षण्याः प्राणा इति वाक्यमपूर्वाध्र्धलाभायाशीर्षण्यानां प्राणत्वव्यावृत्त्यर्थमिति, तन्न । प्रमाणबलेनेन्द्रियाणामधिकानां सिद्धत्वेन व्यावृत्तेरसम्भवात् । अपि चायं ऽवसवस्त्वा धूपयन्त्वऽ त्यादिना आम्नातानां सप्तानां मन्त्राणांमुखाधूपने विनियोजकस्य सप्तभिर्धूपयन्तीति विधेरर्थवादोऽयं-ऽसप्त वै शीर्षण्याः प्राणाः शिरो वा एतद्यज्ञस्य यन्मुखं शीर्षन्नेव यज्ञस्य प्राणान् दधातीऽति। न चात्र स्तुत्यर्थं शीर्षण्यानां छिद्राणां सप्तत्वं कीर्त्तयतो वाक्यस्य क्लेशेनाशीर्षण्यानां प्राणत्वव्यावृत्तिपरता कल्पयितुमुचिता। प्राप्तानुवादेनैव स्तुतिसम्भवात् । अस्मिन् पादे सप्तदशकराशिरूपाल्लिङ्गशरीरात् जीवं विवेचयितुं तदवयवभूताः प्राणा निरूप्यन्ते । तत्र पादाद्यधिकरणपूर्वपक्षे प्राणानामनुत्पत्तौ जीववन्नित्यत्वेन विवेकस्तेषां जीवात् न सम्यक् सिध्यति । सिद्धान्ते तु नित्यत्वानित्यत्वविरुद्धधर्माक्रान्ततया जीवप्राणयोर्विवेकः सिध्यति । एतदधिकरणपूर्वपक्षे तु प्राणानां सप्तत्वे तेभ्य एव जीवातिरेकोऽनुसन्धेयः । तद्वृत्तिभूतानामितरेषां विवेकस्तु तत एवार्थसिद्धो भवति । सिद्धान्ते तु एकादशानामपि स्वतन्त्रतया सर्वेभ्य एव विवेकः स्वातन्त्र्येणानुसन्धेय इति सूत्रद्वयस्य वर्णकान्तरमाह- इयमपरेति । पूर्ववर्णके एकादशेन्द्रियाणीति यदुक्तं, तदुपत्येव तेषु मध्ये जीवेन सह कत्युत्क्रामन्तीत्यत्र विचार्यते - क्वचिद्धि चक्षुर्घाणरसनवाक्श्रोत्रमनस्त्वग्विज्ञानान्यष्टावुपक्रम्य तमुत्क्रामन्तं प्राणोऽनूत्क्रामति प्राणमनूत्क्रामन्तं सर्वे प्राणा अनूत्क्रामन्तीत्याम्नातम् ।
+
+तत्र सर्वशब्दः प्रकृतत्वाच्चक्षुरादिपर इति मनोविज्ञानयोरेकत्वात् सप्तानामेवोत्क्रान्तिः प्रतीयते । ऽदशेमे पुरुषे प्राणा आत्मैकादशः, ते यदास्माच्छरीरादुत्क्रामन्त्यथैनं रोदयन्तीऽति वचनपर्यालोचनया पूकादशानामुत्क्रान्तिः प्रतीयते । ततश्च विरोधादप्रमाणमिति पूर्वपक्षे लाघवात् सप्तानामेवोत्क्रान्तिः । उत्क्रम्यमाणानामेकादशत्वप्रतिपादिका तु श्रुतिस्तेषामेव सप्तानां वृत्त्यभिप्राया भविष्यतीत्येकदेशिमतं व्युत्पादयति-सप्तैव प्राणास्सयुरिति। उत्क्रामन्तीति शेषः । न चैवंसति हस्तादीनां सहोत्क्रान्त्यभावे लोकान्तरगतस्यादानादिकार्थं कथं स्यादिति वाच्यम् । अभिनवानामेव तत्रोत्पत्तिसम्भवात् हस्तादीनां ग्रहत्वोक्त्या मोक्षपर्यन्तं बन्धसम्पादकतया अनुवृत्तिसूचनात् केषांचिदिन्द्रियाणां मरणकाले मोक्षः , पुनः परलोके अभिनवानामुत्पत्तिरिति कल्पनैव गौरवपराहतेति सिद्धान्तमाह-हस्तादयस्त्वपर इति । पुर्यष्टकेनेति । ज्ञानेन्द्रियं कर्मेन्द्रियं प्राणादिप्रभेदो भूतसूक्ष्माणीति चत्वारि पञ्चकानि, चतुर्विधमन्तःकरणं, अविद्या कामः कर्म चेति पुर्यष्टकम् । प्रदर्शनार्थं च सप्तानामिति । ऽयथा स यत्रैष चाक्षुषः पुरुषः पराङ् पर्यावर्तते । अथारूपज्ञो भवतीऽत्युपक्रमः । यत्र यस्यां मुमूर्षादशायां चाक्षुषश्चक्षुरधिष्ठितो जीवः पराङ् पराङ्मुखतया हृदयदेशमायाति, अथ तदा अरूपज्ञो भवति एकीभवति चक्षुरवच्छिन्नं चैतन्यं हृदयपुण्डरीकावच्छिन्नेन सह एकीभवतीति उपपादयन् चक्षुरभिमानमात्रपरित्यागविषयोऽपि यथाश्रुतः प्रतीयमानः सर्वेन्द्रियाभिमानपरित्यागोपलक्षणम्, एवं केषाञ्चिदिन्द्रियाणां ग्रहणं सर्वेन्द्रियोपलक्षणार्थमिति ।
+
+प्रयोजनं पूर्वपक्षे अननूत्क्रामत्स्विन्द्रियेषु जीवस्य वैलक्षण्यं स्फुटमिति विवेकोऽयुक्तः । सगुणोपासनेषु चोत्क्रान्तिध्यानकाले सप्तानामेवोत्क्रान्तिर्ध्येया । सिद्धान्ते तु सर्वेषामपि मोक्षपर्यन्तं जीवेन सह संश्लेषेण स्फुटाविवेचनत्वाभावात् सर्वेन्द्रियेभ्यः जीवस्य विवेकायात्यन्तं यत्न आस्थेयः । सगुणोपासनेषु च सर्वेषामुत्क्रान्तिर्ध्येया । ॥ इति सप्तगत्यधिकरणम् ।
+
+पूर्वाधिकरणे प्राणानामुत्क्रान्तिरुक्ता । सा तेषां विभुत्वान्नाञ्जसीत्याक्षिप्यत इति सङ्गतिः । ऽते यदास्माच्छरीरादुत्क्रामन्तीति तए ते सर्व एव समास्सर्वेऽनन्ताऽ इति श्रुतेश्च विरोधादप्रामाण्यम् । न हि विभूनामुत्क्रान्तिस्सम्भवति । एवं पूर्वपक्षे श्रुतीनां परस्परकलहेनाऽनिर्णायकत्वे सति साङ्ख्यस्मृत्यनुसारेण प्राणानां विभुत्वमेवाश्रयणीयम् । तादृशस्मृत्यनुसाराच्चानन्त्यश्रुतिर्मुख्यार्था । उत्क्रान्तिश्चास्मिञ्छरीरे कार्याक्षमत्वाभिप्रेयेत्येकदेशिमताभिप्रायः । सिद्धान्तमाह-अणवश्चैत इति । प्राणानामुत्क्रान्त्यादिकं हि तत्र तत्र प्रदेशे बहुधाऽम्नायते । आनन्त्यं तु क्वचिदेव, तदपि ऽस यो हैताननन्तानुपास्तऽ इति वाक्यशेषपर्यालोचनयोपासनार्थं कल्पितमित्येव प्रतीयते । अतो न प्राणानां महत्त्वम् । सौक्ष्म्यपरिच्छे [ ]दिति। सौक्ष्म्यम् अतीन्द्रियत्वं, परिच्छिन्नत्वं मध्यमपरिमाणत्वम् । साङ्ख्यानां मते अहङ्कारकार्याणीन्द्रियाणि। अहङ्कारस्य विभुत्वात्तान्यपि विभूनि । न च तथासति सर्वत्र दर्शनादिकार्योपलब्धिप्रसङ्गः । शरीरावच्छिन्नेन्द्रियप्रदेशस्यैव ज्ञानादिकार्यकरत्वादिति । तदाशङ्कते - सर्वगतानामपीति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम्
 </details>
 </details>

@@ -15,31 +15,6 @@ title = "१६ परायत्ताधिकरणम्"
 41. But from the highest (Lord there result saṁsāra and moksha), because scripture teaches that.
 </details>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-Doubt: It has been said that the agentship of the individual soul occurs owing to the limiting adjuncts during the state of ignorance. Now it has to be considered whether that agentship occurs with or without any dependence on God.
-
-Opponent: Under the circumstances, the conclusion arrived at is that the soul does not depend on God for its agentship.
-
-Why?
-
-Because there is no need to depend. For this soul, impelled by likes, dislikes, etc. and endowed with all the other paraphernalia of action, can by itself have experiences of agentship. What has God to do for it? And it is not a recognized fact in the world
-
-and so on. The fuel is an agent so far as its own action is concerned, but as regards cooking, it is an instrument. that in such works as agriculture one has need of God, in the sense that one has of bullocks etc. Besides, a God, who creates creatures and endows them with an agentship that is essentially painful, will be open to the charge of cruelty as well as partiality owing to ordaining an agentship that leads to unequal results.
-
-Objection: Was it not said that "No partiality and cruelty (can be charged against God) because of His taking other factors into consideration" (B. S. II. i. 34)?
-
-Opponent: What was said would have been true if God could possibly depend on other things; and that dependence would be possible for God if the creatures could possess merit and demerit. These again would have been possible if the individual souls had agentship. Now, if that agentship be dependent on God, then on what will God have His dependence? (If again God ordains without dependence on results of action), then on that supposition the individual will get unmerited fruits. Hence the individual has his agentship independently and naturally.
-
-Vedāntin: This contingency is ruled out by the aphorist by the word "but", and his own position is stated in "the agentship (etc.)". During the state of ignorance, when the individual soul is blinded by the darkness of ignorance and cannot understand itself to be different from the assemblage of body and organs, it derives its transmigratory state, consisting in its becoming an agent and experiencer, from the behest of the supreme Self who presides over all activities and resides in all beings, and who is the witness (of all), imparts intelligence (to all), and is the supreme Lord. Liberation, too, results from realization that is vouchsafed by Him out of His grace.
-
-Why?
-
-That is what is stated in the Vedic texts. Although the individual being is impelled by such defects as attachment and is endowed with the accessories of activity, and although in ordinary experience, such activities as agriculture are not recognized as caused by God, still it is ascertained from the Vedic texts that God is the directing (i.e. ultimate efficient) cause behind all activities. To this effect occurs the text: "It is He who makes him do good works whom He would raise above these worlds, and it is He who makes them do evil works whom He would drag down" (Kau. III. 8), as also "He who dwells in the sound and controls the soul from within" (Ś. B. XIV. vi. 7.30, Bṛ. III. vii. 3-23), and other texts of this kind.
-
-Opponent: If God has the (ultimate) power of directing in this way, He will have partiality and cruelty and the individual beings will reap unmerited results.
-</details>
-
 <details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
 
 परात् From the Supreme Lord तु but तत् that (agency) श्रुतेः so declares the Sruti.
@@ -72,6 +47,12 @@ The agency of the soul is also due to the Supreme Lord. The soul does good and b
 अस्य चोपाध्यधीनत्वमीश्वरायत्तता तथा
 
 ज्ञेयांशत्वं वियत्पादे न्यायाः षट्पदोत्यमी
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र च ऽएष ह्येव साधु कर्म कारयतिऽ (कौ. ३-८) इत्यादिश्रुतेर्विध्यादिशास्त्रेण विरोधोऽस्ति न वेति सन्देहे रागद्वेषादिवशात् स्वत एवात्मनः कर्तृत्वसम्भवात् तत्प्रतिपादकविध्यादिशास्त्रेण विरोधोऽस्तीति पूर्वः पक्षः । सिद्धान्तस्तु सौत्रतुशब्दः पूर्वपक्षव्यावृत्त्यर्थः । न स्वतो जीवस्य कर्तृत्वादिसिद्धिः किन्तु परात् परस्मादीश्वरात् कर्माध्यक्षादविद्यातिमिरान्धस्य कर्तृत्वादिसंसारसिद्धिः, तदनुग्रहे तु विज्ञानेन मोक्षसिद्धिर्भविष्यति । कुतः, तच्छ्रुतेः ऽएष ह्येव साधु कर्म कारयतीऽत्यादिकायाः श्रुतेस्तस्येश्वरस्य हेतुकर्तृत्वमवसीयत इत्यर्थः ।
+नन्वीश्वरस्य कारयितृत्वे वैषम्यनैर्घृण्ये स्यातामित्यत आह—
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -132,8 +113,8 @@ The agency of the soul is also due to the Supreme Lord. The soul does good and b
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-औपाधिकम् अपि पूर्वोक्तं कर्तृत्वम् ईश्वरायत्तमित्याह -  
-परात्त्विति ।
+औपाधिकमपि पूर्वोक्तं कर्तृत्वमीश्वरायत्तमित्याह -  
+**परात्त्विति ।**
 </details>
 </details>
 
@@ -147,27 +128,12 @@ The agency of the soul is also due to the Supreme Lord. The soul does good and b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
-
-Otherwise (i.e. if the intellect or mind be not accepted) there would result either perpetual perception or perpetual non-perception, or else the limitation of the power of either of the two (viz. the soul or the senses).
-
-नित्योपलब्धि-अनुपलब्धि-प्रसङ्ग: There would result perpetual perception or non-perception अन्यतरनियम: limitation of the power of either of the two वा or else अन्यथा otherwise.
-
-What is the necessity of accepting an internal organ (Antahkarana), of which the intellect is only a mode? The Sutra says that if it be not accepted, the senses being always in contact with their objects, there would always result perception of everything, for all the requisites, viz. the soul, the senses, and the objects, are present. If, however, this be denied, then it would mean that knowledge can never result, and nothing would ever be cognized. So the opponent will have to accept the limitation of the power either of the soul or of the senses. Such a thing is not possible in the Âtman, which is changeless. Nor can it be said that the power of the senses, which is not impeded either in the previous moment or in the subsequent moment, is so limited in the middle. Hence we have to accept an internal organ (Antahkarana), through whose connection and disconnection perception and non-perception take place. The Sruti also refers to a common experience of ours, "I was absent-minded, I did not hear it" (Brih. 1. 5. 3). Hence there exists an internal organ, of which the intellect is a mode, and it is the connection with this that causes the Âtman to appear as the individualized soul, as explained in Sutra 29.
-</details>
-
 <details><summary>मूलम्</summary>
 
 प्रवर्तकोऽस्य रागादिरीशो वा, रागतः कृषौ ॥  
 दृष्टा प्रवृत्तिर्वैषम्यमीशस्य प्रेरणे भवेत् ॥ ३१ ॥  
 सस्येषु वृष्टिवज्जीवेष्वीशस्याविषमत्वतः ॥  
 रागोऽन्तर्याम्यधीनोऽत ईश्वरोऽस्य प्रवर्तकः ॥ ३२ ॥
-</details>
-
-<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
-
-अत्र च ऽएष ह्येव साधु कर्म कारयतिऽ (कौ. ३-८) इत्यादिश्रुतेर्विध्यादिशास्त्रेण विरोधोऽस्ति न वेति सन्देहे रागद्वेषादिवशात् स्वत एवात्मनः कर्तृत्वसम्भवात् तत्प्रतिपादकविध्यादिशास्त्रेण विरोधोऽस्तीति पूर्वः पक्षः । सिद्धान्तस्तु सौत्रतुशब्दः पूर्वपक्षव्यावृत्त्यर्थः । न स्वतो जीवस्य कर्तृत्वादिसिद्धिः किन्तु परात् परस्मादीश्वरात् कर्माध्यक्षादविद्यातिमिरान्धस्य कर्तृत्वादिसंसारसिद्धिः, तदनुग्रहे तु विज्ञानेन मोक्षसिद्धिर्भविष्यति । कुतः, तच्छ्रुतेः ऽएष ह्येव साधु कर्म कारयतीऽत्यादिकायाः श्रुतेस्तस्येश्वरस्य हेतुकर्तृत्वमवसीयत इत्यर्थः ।
-नन्वीश्वरस्य कारयितृत्वे वैषम्यनैर्घृण्ये स्यातामित्यत आह—
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -213,9 +179,42 @@ The pūrvapakshin maintains that the soul as far as it is an agent does not depe
 [^fn_39]: 58:1 I.e. the constituents of action such as instrument, object, &c., exclusive of the agent.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: It has been said that the agentship of the individual soul occurs owing to the limiting adjuncts during the state of ignorance. Now it has to be considered whether that agentship occurs with or without any dependence on God.
+
+Opponent: Under the circumstances, the conclusion arrived at is that the soul does not depend on God for its agentship.
+
+Why?
+
+Because there is no need to depend. For this soul, impelled by likes, dislikes, etc. and endowed with all the other paraphernalia of action, can by itself have experiences of agentship. What has God to do for it? And it is not a recognized fact in the world
+
+and so on. The fuel is an agent so far as its own action is concerned, but as regards cooking, it is an instrument. that in such works as agriculture one has need of God, in the sense that one has of bullocks etc. Besides, a God, who creates creatures and endows them with an agentship that is essentially painful, will be open to the charge of cruelty as well as partiality owing to ordaining an agentship that leads to unequal results.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदिदमविद्यावस्थायामुपाधिनिबन्धनं कर्तृत्वं जीवस्याभिहितम् , तत्किमनपेक्ष्येश्वरं भवति, आहोस्विदीश्वरापेक्षमिति भवति विचारणा। तत्र प्राप्तं तावत् — नेश्वरमपेक्षते जीवः कर्तृत्व इति। कस्मात् ? अपेक्षाप्रयोजनाभावात्। अयं हि जीवः स्वयमेव रागद्वेषादिदोषप्रयुक्तः कारकान्तरसामग्रीसम्पन्नः कर्तृत्वमनुभवितुं शक्नोति। तस्य किमीश्वरः करिष्यति। न च लोके प्रसिद्धिरस्ति — कृष्यादिकासु क्रियास्वनडुदादिवत् ईश्वरोऽपेक्षितव्य इति। क्लेशात्मकेन च कर्तृत्वेन जन्तून्संसृजत ईश्वरस्य नैर्घृण्यं प्रसज्येत। विषमफलं च एषां कर्तृत्वं विदधतो वैषम्यम् ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+(जीवऩुक्कु उबादि सम्बन्दत्ताल् एऱ्पडुगिऱ सॆय्गिऱ तऩ्मै ईसुवरऩै यबेक्षित्तु एऱ्पडुगिऱदा अल्लदु ईसुवरऩै यबेक्षिक्कामला? अदावदु जीवऩै सॆय्युम्बडि तूण्डुवदु अवऩिडमुळ्ळ आसै मुदलाऩ तोषङ्गळा? अल्लदु ईसुवरऩा ऎऩ्ऱु सन्देहम्। लौगिगमाऩ पयिर्त्तॊऴिल् मुदलियवैगळिल् राग त्वेषङ्गळाल्दाऩ् मुऩैगिऱाऩ् ऎऩ्बदु यावरुम् अऱिन्ददे। अङ्गु यारैयुम् ईसुवरऩ् तूण्डुवदागत् तॆरियविल्लै। अदेबोल् तर्मादर्म कारियङ्गळिलुम्। जीवऩैत् तूण्डुवदु राग त्वेषङ्गळे तविर ईसऩल्ल। ईसऩैत् तूण्डुबवराग ऒप्पुक्कॊण्डाल् सिलरै तर्मत्तिलुम्, सिलरै अदर्मत्तिलुम् पिरवर्त्तिक्कच् चॆय्वदाल् पारबक्षम् तयैयिल्लामै मुदलाऩ तोषङ्गळ् एऱ्पडुम् ऎऩ्ऱु पूर्वबक्षम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+जीवऩ् कर्माक्कळैच् चॆय्वदऱ्कु ईसऩ् कारणम्। अन्दन्द विदैगळाल् अन्दन्द पयिर्गळ् उण्डाऩ पोदिलुम् ऎल्लावऱ्ऱिऱ्कुम् मऴै पॊदुक्कारणमाग इरुप्पदुबोल ईसुवरऩ् पॊदुक्कारणमागिऱाऩ्। अदऩाल् वैषम्यम् मुदलाऩ तोषङ्गळ् इल्लै। जीवऩ्गळ् वॆव्वेऱाऩ कर्माक्कळैच् चॆय्वदऱ्कुम् वॆव्वेऱाऩ पलऩै अडैवदऱ्कुम् अवरवर्गळिऩ् पूर्वगर्मावुम् वासऩैयुम् कारणम्। जीवऩ् सॆय्युम् ऎल्लाक् कारियङ्गळुक्कुम् अन्दर्यामियाऩ ईसुवरऩ् पॊदुवाऩ कारणम् ऎऩ्ऱु सित्तान्दम्)।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अवित्या तसैयिल् उबादिगारणमाग जीवऩुक्कु सॆय्युम् तऩ्मै ऎऩ्ऱु ऎदु सॊल्लप्पट्टदो, अदु ईसुवरऩै अबेक्षित्तु एऱ्पडुगिऱदा अल्लदु ईसुवरऩै अबेक्षिक्कगामलेया? ऎऩ्ऱु विसारणै एऱ्पडुगिऱदु।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+पूर्वबक्षम्: जीवऩ् सॆय्युम् तऩ्मै विषयत्तिल् ईसुवरऩै अबेक्षिक्किऱदिल्लै ऎऩ्ऱु किडैक्किऱदु। ऎदिऩाल्? अबेक्षैक्कु पिरयोजऩमिल्लाददिऩाल्। इन्द जीवऩोदाऩागवे रागम्, तुवेषम् मुदलिय तोषङ्गळाल् एवप्पट्टु वेऱु - कारगङ्गळागिऱ सामक्किरिगळुडऩ् कूडियवऩाग इरुन्दु सॆय्युम् तऩ्मैयै अऩुबविक्क मुडियुम्। अवऩुक्कु ईसुवरऩ् ऎऩ्ऩ सॆय्वाऩ्? उलगत्तिल् पयिऱ्सॆय्वदु मुदलाऩ कार्यङ्गळिल्, काळैमाडु मुदलियवैबोल्, वेऱाग ईसुवरऩ् ऎऩ्ऱॊरुवर् अबेक्षिक्क वेण्डियवराग पिरसित्तियुम् इल्लै। किलेसरूबमायुळ्ळ सॆय्युम् तऩ्मैयुडऩ् जन्दुक्कळै सेर्न्दुविडुम् ईसुवरऩुक्कु तयवु इल्लैयॆऩ्ऱु एऱ्पडुम्। इवर्गळुक्कु विषममाऩ (वित्तियासमुळ्ळ) पलऩैयुडैय सॆय्युम् तऩ्मैयै एऱ्पडुत्तुगिऱवरुक्कु वैषम्यम् (पक्षबादम्) ऎऩ्बदुगूड एऱ्पडुम्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -254,42 +253,35 @@ The pūrvapakshin maintains that the soul as far as it is an agent does not depe
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**यद् इति ।**  
-विषयम् अनूद्य जीवस्य करणादि-पौष्कल्याद् ईश्वरस्य कारयितृत्व-श्रुतेश् च संशयम् आह -  
-यद् इति ।
+विषयमनूद्य जीवस्य करणादिपौष्कल्यादीश्वरस्य कारयितृत्वश्रुतेश्च संशयमाह -  
+**यदिति ।**
 
+कर्ममीमांसकपक्षं गृह्णाति -  
 **तत्रेति ।**  
-कर्म-मीमांसक-पक्षं गृह्णाति -  
-तत्रेति ।  
-अत्र च ‘एष ह्येव’ इत्यादि-श्रुतीनां विधि-श्रुत्यादिभिर् विरोध-समाधानेन सर्व-नियामके ब्रह्मणि समन्वय-समाधानात् पादादि-सङ्गतयः ।  
-पूर्व-पक्षे दर्शित-श्रुतीनां मिथो-विरोधाद् अप्रामाण्याद् उक्ते ब्रह्मणि समन्वयासिद्धिः ।  
-सिद्धान्ते तासाम् अविरोधेन प्रामाण्यात् तत्र तत्-सिद्धिः ।
+अत्र च ‘एष ह्येव’ इत्यादिश्रुतीनां विधिश्रुत्यादिभिर्विरोधसमाधानेन सर्वनियामके ब्रह्मणि समन्वयसमाधानात्पादादिसङ्गतयः । पूर्वपक्षे दर्शितश्रुतीनां मिथोविरोधादप्रामाण्यादुक्ते ब्रह्मणि समन्वयासिद्धिः । सिद्धान्ते तासामविरोधेन प्रामाण्यात्तत्र तत्सिद्धिः ।
 
-**कस्माद् इति ।**  
-शास्त्राद् ईश्वरस्यापेक्षणीयतेति शङ्कते -  
-कस्माद् इति ।
+शास्त्रादीश्वरस्यापेक्षणीयतेति शङ्कते -  
+**कस्मादिति ।**
 
-**अपेक्षेति ।**  
-कर्तृत्व-सामग्र्यामीश्वरो ऽन्तर्भूतो न वेति विकल्प्य द्वितीयं निरस्यति -  
-अपेक्षेति ।
+कर्तृत्वसामग्र्यामीश्वरोऽन्तर्भूतो न वेति विकल्प्य द्वितीयं निरस्यति -  
+**अपेक्षेति ।**
 
-**अयं हीति ।**  
 आद्यं प्रत्याह -  
-अयं हीति ।  
-कारकान्तराणि तत् तत्-कार्य-निर्माण-कारणानि करणादीनि तेषां सामग्री-सम्पूर्णता तया सम्पन्नः सहितः सन्निति यावत् ।
+**अयं हीति ।**  
+कारकान्तराणि तत्तत्कार्यनिर्माणकारणानि करणादीनि तेषां सामग्रीसम्पूर्णता तया सम्पन्नः सहितः सन्निति यावत् ।
 
-**तस्येति ।**  
-एवं कर्तृत्वे सम्भवति नेश्वरापेक्षा केवल-व्यतिरेकाभावाद् इत्याह -  
-तस्येति ।
+एवं कर्तृत्वे सम्भवति नेश्वरापेक्षा केवलव्यतिरेकाभावादित्याह -  
+**तस्येति ।**
 
-**नचेति ।**  
-मा भूदीश्वरस्य शास्त्र-वशाद् अपेक्ष्यत्वं, मानान्तरात् तु भविष्यति, तत्राह -  
-नचेति ।
+मा भूदीश्वरस्य शास्त्रवशादपेक्ष्यत्वं, मानान्तरात्तु भविष्यति, तत्राह -  
+**नचेति ।**
 
-**क्लेशेति ।**  
-किञ्चेश्वरो द्वेष-पक्ष-पात-रहितः साध्वसाधुनोर्न कर्मणोर्जीवान् प्रवर्तयेत् , तस्य स्व-तन्त्रस्य कारुणिकत्वात् कर्मणि साधुन्य् एव प्रवर्तकत्वात् ।  
-अतो विचित्रसर्गासिद्धिर् इत्य् आह -  
-क्लेशेति ।
+किञ्चेश्वरो द्वेषपक्षपातरहितः साध्वसाधुनोर्न कर्मणोर्जीवान्प्रवर्तयेत् , तस्य स्वतन्त्रस्य कारुणिकत्वात्कर्मणि साधुन्येव प्रवर्तकत्वात् । अतो विचित्रसर्गासिद्धिरित्याह -  
+**क्लेशेति ।**
+
+उक्तोत्तरत्वादनवकाशं चोद्यमिति शङ्कते -  
+**नन्विति ।**  
+तत्रेश्वरस्य जगत्कारणत्वप्रकृतदोषाभावश्चिन्तितः । अत्र तु जीवस्य कर्तृत्वेऽपीश्वरस्य प्रयोजकत्वकृतदोषाभावं सापेक्षत्वमाक्षिप्य चिन्तयतीत्यर्थः ।
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -306,26 +298,6 @@ The pūrvapakshin maintains that the soul as far as it is an agent does not depe
 प्रकटार्थविवरणम्
 
 उक्तचोद्यनिरासाय सूत्रान्तरमवतारयति — नन्वेवमिति ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-(जीवऩुक्कु उबादि सम्बन्दत्ताल् एऱ्पडुगिऱ सॆय्गिऱ तऩ्मै ईसुवरऩै यबेक्षित्तु एऱ्पडुगिऱदा अल्लदु ईसुवरऩै यबेक्षिक्कामला? अदावदु जीवऩै सॆय्युम्बडि तूण्डुवदु अवऩिडमुळ्ळ आसै मुदलाऩ तोषङ्गळा? अल्लदु ईसुवरऩा ऎऩ्ऱु सन्देहम्। लौगिगमाऩ पयिर्त्तॊऴिल् मुदलियवैगळिल् राग त्वेषङ्गळाल्दाऩ् मुऩैगिऱाऩ् ऎऩ्बदु यावरुम् अऱिन्ददे। अङ्गु यारैयुम् ईसुवरऩ् तूण्डुवदागत् तॆरियविल्लै। अदेबोल् तर्मादर्म कारियङ्गळिलुम्। जीवऩैत् तूण्डुवदु राग त्वेषङ्गळे तविर ईसऩल्ल। ईसऩैत् तूण्डुबवराग ऒप्पुक्कॊण्डाल् सिलरै तर्मत्तिलुम्, सिलरै अदर्मत्तिलुम् पिरवर्त्तिक्कच् चॆय्वदाल् पारबक्षम् तयैयिल्लामै मुदलाऩ तोषङ्गळ् एऱ्पडुम् ऎऩ्ऱु पूर्वबक्षम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-जीवऩ् कर्माक्कळैच् चॆय्वदऱ्कु ईसऩ् कारणम्। अन्दन्द विदैगळाल् अन्दन्द पयिर्गळ् उण्डाऩ पोदिलुम् ऎल्लावऱ्ऱिऱ्कुम् मऴै पॊदुक्कारणमाग इरुप्पदुबोल ईसुवरऩ् पॊदुक्कारणमागिऱाऩ्। अदऩाल् वैषम्यम् मुदलाऩ तोषङ्गळ् इल्लै। जीवऩ्गळ् वॆव्वेऱाऩ कर्माक्कळैच् चॆय्वदऱ्कुम् वॆव्वेऱाऩ पलऩै अडैवदऱ्कुम् अवरवर्गळिऩ् पूर्वगर्मावुम् वासऩैयुम् कारणम्। जीवऩ् सॆय्युम् ऎल्लाक् कारियङ्गळुक्कुम् अन्दर्यामियाऩ ईसुवरऩ् पॊदुवाऩ कारणम् ऎऩ्ऱु सित्तान्दम्)।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अवित्या तसैयिल् उबादिगारणमाग जीवऩुक्कु सॆय्युम् तऩ्मै ऎऩ्ऱु ऎदु सॊल्लप्पट्टदो, अदु ईसुवरऩै अबेक्षित्तु एऱ्पडुगिऱदा अल्लदु ईसुवरऩै अबेक्षिक्कगामलेया? ऎऩ्ऱु विसारणै एऱ्पडुगिऱदु।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-पूर्वबक्षम्: जीवऩ् सॆय्युम् तऩ्मै विषयत्तिल् ईसुवरऩै अबेक्षिक्किऱदिल्लै ऎऩ्ऱु किडैक्किऱदु। ऎदिऩाल्? अबेक्षैक्कु पिरयोजऩमिल्लाददिऩाल्। इन्द जीवऩोदाऩागवे रागम्, तुवेषम् मुदलिय तोषङ्गळाल् एवप्पट्टु वेऱु - कारगङ्गळागिऱ सामक्किरिगळुडऩ् कूडियवऩाग इरुन्दु सॆय्युम् तऩ्मैयै अऩुबविक्क मुडियुम्। अवऩुक्कु ईसुवरऩ् ऎऩ्ऩ सॆय्वाऩ्? उलगत्तिल् पयिऱ्सॆय्वदु मुदलाऩ कार्यङ्गळिल्, काळैमाडु मुदलियवैबोल्, वेऱाग ईसुवरऩ् ऎऩ्ऱॊरुवर् अबेक्षिक्क वेण्डियवराग पिरसित्तियुम् इल्लै। किलेसरूबमायुळ्ळ सॆय्युम् तऩ्मैयुडऩ् जन्दुक्कळै सेर्न्दुविडुम् ईसुवरऩुक्कु तयवु इल्लैयॆऩ्ऱु एऱ्पडुम्। इवर्गळुक्कु विषममाऩ (वित्तियासमुळ्ळ) पलऩैयुडैय सॆय्युम् तऩ्मैयै एऱ्पडुत्तुगिऱवरुक्कु वैषम्यम् (पक्षबादम्) ऎऩ्बदुगूड एऱ्पडुम्।
 </details>
 </details>
 
@@ -353,12 +325,19 @@ Hence the soul's activity is independent.
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-This internal organ, constituting a conditioning factor for the Self is variously spoken of in different places as the manas (faculty of thinking—Bṛ. I. v. 3), buddhi (faculty of knowing—Ka. II. iii. 10), vijñāna (cognition or egoism—Tai. II. v. 1), citta (feeling or memory—Mu. III. i. 9, Pr. IV. 8). Occasionally it is called variously in accordance with its moods—it being called the mind when it functions as the doubter, (thinker), etc., the intellect when it makes specific ascertainment, and so on. And it must of necessity be admitted that an internal organ of this kind does exist, for unless that organ is admitted, there will be the contingency of either constant perception or non-perception. For when the accessories of perception, viz the soul, organs, and objects of perception, are in contiguity, perception should occur always. Or even if in the presence together of all the factors of perception no result is produced, then there will be the possibility of constant non-perception. But this does not tally with experience. Or else it will have to be admitted that the power of either of the factors (involved in perception)—viz the soul or the sense-organ—stands debarred from itself. But it is not possible for the power of the soul to be debarred from the soul, since the soul is changeless. Nor can the power of any sense-organ be debarred from the organ, for an organ that has its power intact in the earlier and succeeding moments, cannot have it denied suddenly (in the middle). Accordingly the mind must be the entity, through the alertness of which perception occurs, and through the want of alertness of which it does not occur. In support of this is the Vedic text, “I was absent-minded, I did not see it; I was absent-minded, I did not hear it” (Bṛ. I. v. 3), and “It is through the mind that one sees and hears” (ibid.). The Upaniṣadic text also shows that desire etc. are its modes, “Desire, resolve, doubt, faith, want of faith, steadiness, unsteadiness, shame, intelligence, and fear—all these are but the mind” (ibid.). Hence the aphorism stands justified that “The soul comes to have such appellations because of the dominance of the attributes of that intellect” (II. iii. 29).
+Objection: Was it not said that "No partiality and cruelty (can be charged against God) because of His taking other factors into consideration" (B. S. II. i. 34)?
+
+Opponent: What was said would have been true if God could possibly depend on other things; and that dependence would be possible for God if the creatures could possess merit and demerit. These again would have been possible if the individual souls had agentship. Now, if that agentship be dependent on God, then on what will God have His dependence? (If again God ordains without dependence on results of action), then on that supposition the individual will get unmerited fruits. Hence the individual has his agentship independently and naturally.
 </details>
 
 <details><summary>मूलम्</summary>
 
 ननु ‘वैषम्यनैर्घृण्ये न सापेक्षत्वात्’ (ब्र. सू. २। १। ३४) इत्युक्तम् — सत्यमुक्तम् , सति तु ईश्वरस्य सापेक्षत्वसम्भवे; सापेक्षत्वं च ईश्वरस्य सम्भवति सतोर्जन्तूनां धर्माधर्मयोः। तयोश्च सद्भावः सति जीवस्य कर्तृत्वे। तदेव चेत्कर्तृत्वमीश्वरापेक्षं स्यात् , किंविषयमीश्वरस्य सापेक्षत्वमुच्यते। अकृताभ्यागमश्चैवं जीवस्य प्रसज्येत। तस्मात्स्वत एवास्य कर्तृत्वमि
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+“वैषम्यमुम्, तयैयिल्लामैयुम् किडैयादु, साबेक्षमायिरुप्पदाल्” (सूत्रम्।I।४-१७) ऎऩ्ऱु सॊल्लप् पट्टु विट्टदे? ऎऩ्ऱाल्, वास्तवम् सॊल्लप्पट्टदु, आऩाल् ईसुवरऩुक्कु साबेक्षमायिरुक्कुम् तऩ्मै सम्बवित्ताल्दाऩे? पिराणिगळुक्कु तर्मादर्मङ्गळि लिरुन्ददेयाऩाल्, ईसुवरऩुक्कु साबेक्षमायिरुक्कुम् तऩ्मै सम्बविक्कुम्; अवैगळुडैय इरुप्पो, जीवऩुक्कु कर्त्ता ऎऩ्ऱ तऩ्मैयिरुन्दाल्; अन्द कर्त्ता ऎऩ्ऱ तऩ्मैये ईसुवरऩै अबेक्षित्तदायिरुन्दाल्, ईसुवरऩुडैय साबेक्षत्तऩ्मै ऎदै विषयमायुळ्ळ तॆऩ्ऱु सॊल्ल मुडियुम्? इव्विदमाऩाल् जीवऩुक्कु सॆय्याददु वन्ददु ऎऩ्ऱ तोषमुम् एऱ्पडुम्। आगैयाल् ताऩागवे ताऩ् इवऩुडैय कर्त्ता ऎऩ्ऱ तऩ्मै, ऎऩ्ऱु।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -380,36 +359,22 @@ This internal organ, constituting a conditioning factor for the Self is variousl
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**नन्व् इति ।**  
-उक्तोत्तरत्वाद् अनवकाशं चोद्यम् इति शङ्कते -  
-नन्व् इति ।  
-तत्रेश्वरस्य जगत्-कारणत्व-प्रकृत-दोषाभावश् चिन्तितः ।  
-अत्र तु जीवस्य कर्तृत्वे ऽपीश्वरस्य प्रयोजकत्व-कृत-दोषाभावं सापेक्षत्वमाक्षिप्य चिन्तयतीत्यर्थः ।
-
-**सत्यम् इति ।**  
 भेदमुपेत्याह -  
-सत्यम् इति ।  
-ईश्वरस्य कारयितृत्वे जीवस्य कर्तृत्वं ततस् तद् अधीन-कर्मापेक्षमीश्वरस्य कारयितृत्वम् इति चक्रकादि-दोष-प्रसङ्गान्नेश्वरस्य सापेक्षत्वादित्यर्थः ।
+**सत्यमिति ।**  
+ईश्वरस्य कारयितृत्वे जीवस्य कर्तृत्वं ततस्तदधीनकर्मापेक्षमीश्वरस्य कारयितृत्वमिति चक्रकादिदोषप्रसङ्गान्नेश्वरस्य सापेक्षत्वादित्यर्थः ।
 
-**अकृतेति ।**  
-ईश्वरायत्ते जीवस्य कर्तृत्वे पूर्व-पूर्व-कर्म-वासनासापेक्षम् उत्तरोत्तर-कर्तृत्वम् इत्य् अपि न सिध्यतीत्याह -  
-अकृतेति ।
+ईश्वरायत्ते जीवस्य कर्तृत्वे पूर्वपूर्वकर्मवासनासापेक्षमुत्तरोत्तरकर्तृत्वमित्यपि न सिध्यतीत्याह -  
+**अकृतेति ।**
 
-**तस्माद् इति ।**  
-जीवस्येश्वरापेक्षाभावे फलितम् आह -  
-तस्माद् इति ।  
-स्वतश्चेदस्य कर्तृत्वं विध्यादि-श्रुति-सिद्धं तदा ‘एष ह्येव’ इत्यादि-श्रुति-विरोधे समन्वया-सिद्धिरित्युपसंहर्तुम् इति-शब्दः ।
+जीवस्येश्वरापेक्षाभावे फलितमाह -  
+**तस्मादिति ।**  
+स्वतश्चेदस्य कर्तृत्वं विध्यादिश्रुतिसिद्धं तदा ‘एष ह्येव’ इत्यादिश्रुतिविरोधे समन्वयासिद्धिरित्युपसंहर्तुमितिशब्दः ।
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 ननु, यदीश्वरस्य जीवगतधर्माधर्मापेक्षत्वात् न वैषम्यनैर्घृण्यादिप्रसक्तिः, तथासति सर्गादौ धर्माधर्मयोरसम्भवात् कथमीश्वरस्य प्रेरकता । अत आह-अपि चेति ।
 इति परायत्ताधिकरणम् ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-“वैषम्यमुम्, तयैयिल्लामैयुम् किडैयादु, साबेक्षमायिरुप्पदाल्” (सूत्रम्।I।४-१७) ऎऩ्ऱु सॊल्लप् पट्टु विट्टदे? ऎऩ्ऱाल्, वास्तवम् सॊल्लप्पट्टदु, आऩाल् ईसुवरऩुक्कु साबेक्षमायिरुक्कुम् तऩ्मै सम्बवित्ताल्दाऩे? पिराणिगळुक्कु तर्मादर्मङ्गळि लिरुन्ददेयाऩाल्, ईसुवरऩुक्कु साबेक्षमायिरुक्कुम् तऩ्मै सम्बविक्कुम्; अवैगळुडैय इरुप्पो, जीवऩुक्कु कर्त्ता ऎऩ्ऱ तऩ्मैयिरुन्दाल्; अन्द कर्त्ता ऎऩ्ऱ तऩ्मैये ईसुवरऩै अबेक्षित्तदायिरुन्दाल्, ईसुवरऩुडैय साबेक्षत्तऩ्मै ऎदै विषयमायुळ्ळ तॆऩ्ऱु सॊल्ल मुडियुम्? इव्विदमाऩाल् जीवऩुक्कु सॆय्याददु वन्ददु ऎऩ्ऱ तोषमुम् एऱ्पडुम्। आगैयाल् ताऩागवे ताऩ् इवऩुडैय कर्त्ता ऎऩ्ऱ तऩ्मै, ऎऩ्ऱु।
 </details>
 </details>
 
@@ -433,9 +398,21 @@ Setting aside this primā facie by means of the word 'but,' the Sūtrakāra asse
 Why so?--'Because scripture teaches that.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: This contingency is ruled out by the aphorist by the word "but", and his own position is stated in "the agentship (etc.)". During the state of ignorance, when the individual soul is blinded by the darkness of ignorance and cannot understand itself to be different from the assemblage of body and organs, it derives its transmigratory state, consisting in its becoming an agent and experiencer, from the behest of the supreme Self who presides over all activities and resides in all beings, and who is the witness (of all), imparts intelligence (to all), and is the supreme Lord. Liberation, too, results from realization that is vouchsafed by Him out of His grace.
+
+Why?
+</details>
+
 <details><summary>मूलम्</summary>
 
 — एतां प्राप्तिं तुशब्देन व्यावर्त्य प्रतिजानीते — परादिति। अविद्यावस्थायां कार्यकरणसङ्घाताविवेकदर्शिनो जीवस्याविद्यातिमिरान्धस्य सतः परस्मादात्मनः कर्माध्यक्षात्सर्वभूताधिवासात्साक्षिणश्चेतयितुरीश्वरात्तदनुज्ञया कर्तृत्वभोक्तृत्वलक्षणस्य संसारस्य सिद्धिः। तदनुग्रहहेतुकेनैव च विज्ञानेन मोक्षसिद्धिर्भवितुमर्हति। कुतः ? तच्छ्रुतेः ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+सित्तान्दम्: इव्विदम् वरुवदै “आऩाल्” ऎऩ्ऱ सप्तत्तिऩाल् विलक्किविट्टु “परऩिडमिरुन्दु” ऎऩ्ऱु पिरदिक्ञै सॆय्गिऱार्। अवित्या तसैयिल् तेहम् इन्दिरियङ्गळ् सेर्न्द कूट्टत्तिलिरुन्दु पिरित्तुप्पार्क् कादवऩाय्, अवित्यैयागिऱ तिमिररोगत्तिऩाल् कुरुडऩायिरुन्दु कॊण्डिरुक्किऱ जीवऩुक्कु, कर्माक् कळुक्कु अत्यक्षराय् ऎल्ला पिराणिगळिलुमिरुप्पवराय् साक्षियाय् अऱिबवराय् इरुक्कुम् ईसुवरऩिडमिरुन्दु अवरुडैय अऩुमदियिऩ् पेरिल् कर्त्ता ऎऩ्ऱ तऩ्मै पोक्ता ऎऩ्ऱ तऩ्मै इवैगळै लक्षणमायुळ्ळ संसारम् एऱ्पडुवदुम्, अवरुडैय अऩुक्रहत्तैये कारणमायुळ्ळ ञाऩत्तिऩाल् मोक्षम् एऱ्पडुवदुम्, उसिदम्, एऩ्? “अव्विदम् सॊल्वदाल्”।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -451,65 +428,42 @@ Why so?--'Because scripture teaches that.'
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**एताम् इति ।**  
 सिद्धान्तयति -  
-एताम् इति ।
+**एतामिति ।**
 
-**अविद्येति ।**  
 प्रतिज्ञां विवृणोति -  
-अविद्येति ।
+**अविद्येति ।**
 
+जीवस्येश्वरादेव संसारस्य मोक्षस्य च सिद्धिर्भवितुमर्हतीति सम्बन्धः । तस्य परस्मदत्यन्तान्यत्वं निरस्यति -  
 **अविद्येति ।**  
-जीवस्येश्वराद् एव संसारस्य मोक्षस्य च सिद्धिर्भवितुमर्हतीति सम्बन्धः ।  
-तस्य परस्मद्-अत्यन्तान्यत्वं निरस्यति -  
-अविद्येति ।  
-सैव तिमिरं विद्या-प्रकाशम् अन्तरेणानिराकरणात् तेनान्धः स्वरूप-ज्ञान-हीनश् चिद्-आत्मा तस्यावच्छिन्न-स्वभावस्य देहादि-समुदाय-विषया विवेक-दर्शनं विभ्रमस् तच्-छीलस्य विक्षिप्तस्य जीवस्य सतो ऽविद्या-दशायां संसारस्य पृथक्त्वेन कल्पिताद् ईश्वरात् सिद्धिर् इति यावत् ।
+सैव तिमिरं विद्याप्रकाशमन्तरेणानिराकरणात्तेनान्धः स्वरूपज्ञानहीनश्चिदात्मा तस्यावच्छिन्नस्वभावस्य देहादिसमुदायविषयाविवेकदर्शनं विभ्रमस्तच्छीलस्य विक्षिप्तस्य जीवस्य सतोऽविद्यादशायां संसारस्य पृथक्त्वेन कल्पितादीश्वरात्सिद्धिरिति यावत् ।
 
-**परस्माद् इति ।**  
-तस्य वास्तव-पर-रूपम् आह -  
-परस्माद् इति ।
+तस्य वास्तवपररूपमाह -  
+**परस्मादिति ।**
 
-**कर्मेति ।**  
-सर्व-विषय-ज्ञानाभावे कथं कारयितृत्वं, तत्राह -  
-कर्मेति ।
+सर्वविषयज्ञानाभावे कथं कारयितृत्वं, तत्राह -  
+**कर्मेति ।**
 
-**सर्वेति ।**  
-तथापि सर्वत्र संनिध्य्-अभावे कारयितृत्वासिद्धिः, तत्राह -  
-सर्वेति ।
+तथापि सर्वत्र संनिध्यभावे कारयितृत्वासिद्धिः, तत्राह -  
+**सर्वेति ।**
 
-**साक्षिण इति ।**  
-तथापि तज्-ज्ञानाभावे तद् असिद्धिः, तत्राह -  
-साक्षिण इति ।
+तथापि तज्ज्ञानाभावे तदसिद्धिः, तत्राह -  
+**साक्षिण इति ।**
 
-**चेतयितुर् इति ।**  
-तद् उपपादयति -  
-चेतयितुर् इति ।
+तदुपपादयति -  
+**चेतयितुरिति ।**
 
-**तद् इति ।**  
-ईश्वरस्य कारयितृत्वे स्व-गत-व्यापारवत्त्वम् आशङ्क्योक्तम् -  
-तद् इति ।
+ईश्वरस्य कारयितृत्वे स्वगतव्यापारवत्त्वमाशङ्क्योक्तम् -  
+**तदिति ।**
 
-**कर्तृत्वेति ।**  
 संसारस्यानर्थत्वेन हेयत्वार्थं विशिनष्टि -  
-कर्तृत्वेति ।
+**कर्तृत्वेति ।**
 
-**तद् अनुग्रहेति ।**  
-कथं बन्ध-हेतुर् ईश्वरस् तद् विरुद्ध-मोक्ष-हेतुः स्यात् , तत्राह -  
-तद् अनुग्रहेति ।
+कथं बन्धहेतुरीश्वरस्तद्विरुद्धमोक्षहेतुः स्यात् , तत्राह -  
+**तदनुग्रहेति ।**
 
-**कुत इति ।**  
-जीवस्य दोष-प्रयुक्तत्वात् कारकान्तर-सामग्रीमत्त्वादीश्वरस्य कृष्यादिषु कारणत्वाप्रसिद्धेश् च न तद् अपेक्षं कर्तृत्वम् इत्याह -  
-कुत इति ।
-
-**तद् इति ।**  
-सौत्रं हेतुम् अवतार्य व्याचष्टे -  
-तद् इति ।  
-केवल-व्यतिरेकाभावे ऽपि श्रुतेर् ईश्वरस्य सुखादौ धर्मादेर् इव कारणत्वं केवल-व्यतिरेकस्य दृष्ट-कारण-क्लृप्ति-विषयत्वाद् आगमस्याद् ऋष्ट-कारण-कल्पकत्वेन व्यवस्थानाद् इति भावः ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-सित्तान्दम्: इव्विदम् वरुवदै “आऩाल्” ऎऩ्ऱ सप्तत्तिऩाल् विलक्किविट्टु “परऩिडमिरुन्दु” ऎऩ्ऱु पिरदिक्ञै सॆय्गिऱार्। अवित्या तसैयिल् तेहम् इन्दिरियङ्गळ् सेर्न्द कूट्टत्तिलिरुन्दु पिरित्तुप्पार्क् कादवऩाय्, अवित्यैयागिऱ तिमिररोगत्तिऩाल् कुरुडऩायिरुन्दु कॊण्डिरुक्किऱ जीवऩुक्कु, कर्माक् कळुक्कु अत्यक्षराय् ऎल्ला पिराणिगळिलुमिरुप्पवराय् साक्षियाय् अऱिबवराय् इरुक्कुम् ईसुवरऩिडमिरुन्दु अवरुडैय अऩुमदियिऩ् पेरिल् कर्त्ता ऎऩ्ऱ तऩ्मै पोक्ता ऎऩ्ऱ तऩ्मै इवैगळै लक्षणमायुळ्ळ संसारम् एऱ्पडुवदुम्, अवरुडैय अऩुक्रहत्तैये कारणमायुळ्ळ ञाऩत्तिऩाल् मोक्षम् एऱ्पडुवदुम्, उसिदम्, एऩ्? “अव्विदम् सॊल्वदाल्”।
+जीवस्य दोषप्रयुक्तत्वात्कारकान्तरसामग्रीमत्त्वादीश्वरस्य कृष्यादिषु कारणत्वाप्रसिद्धेश्च न तदपेक्षं कर्तृत्वमित्याह -  
+**कुत इति ।**
 </details>
 </details>
 
@@ -533,9 +487,19 @@ Why so?--'Because scripture teaches that.'
 For although the soul has its own imperfections, such as passion and so on, for motives, and is furnished with the whole apparatus of action, and although ordinary experience does not show that the Lord is a cause in occupations such as ploughing and the like, yet we ascertain from scripture that the Lord is a causal agent in all activity. For scripture says, 'He makes him whom he wishes to lead up from these worlds do a good deed; and the same makes him whom he wishes to lead down from these worlds, do a bad deed' (Kau. Up. III, 8); and again, 'He who dwelling within the Self pulls the Self within' (Śat. Br. XIV, 6, 7, 30).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+That is what is stated in the Vedic texts. Although the individual being is impelled by such defects as attachment and is endowed with the accessories of activity, and although in ordinary experience, such activities as agriculture are not recognized as caused by God, still it is ascertained from the Vedic texts that God is the directing (i.e. ultimate efficient) cause behind all activities. To this effect occurs the text: "It is He who makes him do good works whom He would raise above these worlds, and it is He who makes them do evil works whom He would drag down" (Kau. III. 8), as also "He who dwells in the sound and controls the soul from within" (Ś. B. XIV. vi. 7.30, Bṛ. III. vii. 3-23), and other texts of this kind.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यद्यपि दोषप्रयुक्तः सामग्रीसम्पन्नश्च जीवः, यद्यपि च लोके कृष्यादिषु कर्मसु नेश्वरकारणत्वं प्रसिद्धम् , तथापि सर्वास्वेव प्रवृत्तिष्वीश्वरो हेतुकर्तेति श्रुतेरवसीयते। तथा हि श्रुतिर्भवति — ‘एष ह्येव साधु कर्म कारयति तं यमेभ्यो लोकेभ्य उन्निनीषते। एष ह्येवासाधु कर्म कारयति तं यमधो निनीषते’ (कौ. उ. ३। ७) इति, ‘य आत्मनि तिष्ठन्नात्मानमन्तरो यमयति’ इति च एवंजातीयका ॥ ४१ ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+तोषत्तिऩाल् एवप्पट्टवऩाय् सामक्रियुळ्ळ वऩाय् जीवऩ् इरुन्दबोदिलुम्, उलगत्तिल् पयिर् सॆय्वदु मुदलिय कर्माक्कळिल् ईसुवरऩुक्कु कारणमा यिरुक्कुम् तऩ्मै पिरसित्तमिल्लैयाऩालुम्, अप्पडियुम् कूड ऎल्ला पिरविरुत्तिगळिलुमे ईसुवरऩ् हेदु कर्त्ता (सॆय्विप्पवर्) ऎऩ्ऱु सुरुदियिलिरुन्दु तीर्माऩिक्कप्पडु किऱदु। अप्पडिये"ऎवऩै इन्द लोगत्तिलिरुन्दु मेले अऴैत्तुच्चॆल्ल विरुम्बुगिऱारो अवऩै इवरे नल्ल कर्मावैच् चॆय्युम्बडिच् चॆय्गिऱार्; ऎवऩै कीऴे अऴैत्तुच् चॆल्ल विरुम्बुगिऱारो अवऩै इवरे कॆट्ट कर्मावैच् चॆय्युम्बडिच् चॆय्गिऱार्" (कौषीदगी। III-८) ऎऩ्ऱु सुरुदि इरुक्किऱदु; "ऎवर् आत्माविल् इरुन्दु कॊण्डु उळ्ळेयिरुन्दु कॊण्डु आत्मावै नियमऩम् सॆय्गिऱारो” ऎऩ्बदु पोलुळ्ळदुम्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -554,13 +518,12 @@ For although the soul has its own imperfections, such as passion and so on, for 
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-तामेव श्रुतिम् आह -  
-तथाहीति ॥ ४१ ॥
-</details>
+सौत्रं हेतुमवतार्य व्याचष्टे -  
+**तदिति ।**  
+केवलव्यतिरेकाभावेऽपि श्रुतेरीश्वरस्य सुखादौ धर्मादेरिव कारणत्वं केवलव्यतिरेकस्य दृष्टकारणक्लृप्तिविषयत्वादागमस्यादृष्टकारणकल्पकत्वेन व्यवस्थानादिति भावः ।
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-तोषत्तिऩाल् एवप्पट्टवऩाय् सामक्रियुळ्ळ वऩाय् जीवऩ् इरुन्दबोदिलुम्, उलगत्तिल् पयिर् सॆय्वदु मुदलिय कर्माक्कळिल् ईसुवरऩुक्कु कारणमा यिरुक्कुम् तऩ्मै पिरसित्तमिल्लैयाऩालुम्, अप्पडियुम् कूड ऎल्ला पिरविरुत्तिगळिलुमे ईसुवरऩ् हेदु कर्त्ता (सॆय्विप्पवर्) ऎऩ्ऱु सुरुदियिलिरुन्दु तीर्माऩिक्कप्पडु किऱदु। अप्पडिये"ऎवऩै इन्द लोगत्तिलिरुन्दु मेले अऴैत्तुच्चॆल्ल विरुम्बुगिऱारो अवऩै इवरे नल्ल कर्मावैच् चॆय्युम्बडिच् चॆय्गिऱार्; ऎवऩै कीऴे अऴैत्तुच् चॆल्ल विरुम्बुगिऱारो अवऩै इवरे कॆट्ट कर्मावैच् चॆय्युम्बडिच् चॆय्गिऱार्" (कौषीदगी। III-८) ऎऩ्ऱु सुरुदि इरुक्किऱदु; "ऎवर् आत्माविल् इरुन्दु कॊण्डु उळ्ळेयिरुन्दु कॊण्डु आत्मावै नियमऩम् सॆय्गिऱारो” ऎऩ्बदु पोलुळ्ळदुम्।
+तामेव श्रुतिमाह -  
+**तथाहीति ॥ ४१ ॥**
 </details>
 </details>
 
@@ -580,20 +543,14 @@ But if causal agency thus belongs to the Lord, it follows that he must be cruel 
 This objection the following Sūtra refutes.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: If God has the (ultimate) power of directing in this way, He will have partiality and cruelty and the individual beings will reap unmerited results.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु एवमीश्वरस्य कारयितृत्वे सति वैषम्यनैर्घृण्ये स्याताम् , अकृताभ्यागमश्च जीवस्येति। नेत्युच्यते —
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**नन्व् इति ।**  
-चोद्यान्तरमनुद्रवति -  
-नन्व् इति ।
-
-**नेतीति ।**  
-उत्तरत्वेन सूत्रम् अवतारयति -  
-नेतीति ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -689,6 +646,11 @@ The word "however" is used for refuting the objections raised. In causing the in
 तुशब्दश्चोदितदोषव्यावर्तनार्थः। कृतो यः प्रयत्नो जीवस्य धर्माधर्मलक्षणः, तदपेक्ष एवैनमीश्वरः कारयति। ततश्चैते चोदिता दोषा न प्रसज्यन्ते — जीवकृतधर्माधर्मवैषम्यापेक्ष एव तत्तत्फलानि विषमं विभजते पर्जन्यवत् ईश्वरो निमित्तत्वमात्रेण — यथा लोके नानाविधानां गुच्छगुल्मादीनां व्रीहियवादीनां च असाधारणेभ्यः स्वस्वबीजेभ्यो जायमानानां साधारणं निमित्तं भवति पर्जन्यः — न हि असति पर्जन्ये रसपुष्पफलपलाशादिवैषम्यं तेषां जायते, नाप्यसत्सु स्वस्वबीजेषु — एवं जीवकृतप्रयत्नापेक्ष ईश्वरः तेषां शुभाशुभं विदध्यादिति श्लिष्यते ।
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+“आऩाल्” ऎऩ्ऱ सप्तम् सॊऩ्ऩ तोषत्तै विलक्कुवदै पिरयोजऩमायुळ्ळदु। (तर्मादर्म) रूबमाऩ ऎन्द पिरयत्तिऩम् जीवऩाल् सॆय्यप्पट्टदो, अदै अबेक्षिक्किऱवरागत्ताऩ् ईसुवरऩ् इवऩै सॆय्युम्बडिच् चॆय्गिऱार्। आगैयाल् सॊल्लप्पट्ट इन्द तोषङ्गळ् एऱ्पडादु। जीवऩाल् सॆय्यप्पट्ट तर्मा तर्मङ्गळिलुळ्ळ वित्तियासत्तै अबेक्षिक्किऱवरागवे इरुन्दु कॊण्डु ईसुवरऩ् अदऩदऩ् पलऩ्गळै वित्तियासत्तुडऩ् पिरित्तुक् कॊडुप्पार्, मऴैबोल निमित्तमाग मात्तिरम् इरुन्दु कॊण्डु। ऎप्पडि उलगत्तिल् पॊदुवायिल्लाद (तऩित्तऩियाऩ) अन्दन्द विदैगळिलिरुन्दु उण्डागिऱ पलविदमाऩ सॆडि, कॊडि, पुदर् मुदलियवैगळुक्कुम् नॆल् यवम् मुदलियवैग ळुक्कुम् मऴै पॊदुवायुळ्ळ निमित्तमाग इरुक्किऱदो अप्पडि, अवैगळिलुळ्ळ रसम्, पुष्पम्, पऴम्, इलै मुदलियदु सम्बन्दमाऩ वेऱ्ऱुमै मऴैयिल्लै याऩाल् एऱ्पडुगिऱदिल्लै; अन्दन्द विदैगळ् इल्लै याऩालुम् एऱ्पडुगिऱदिल्लै अल्लवा? इव्विदमे जीवऩ् सॆय्युम् पिरयत्तिऩत्तै अबेक्षिक्किऱ वरायिरुन्दुगॊण्डु अवर्गळुक्कु नल्लदु, कॆट्टदै एऱ्पडुत्तलाम् ऎऩ्बदु पॊरुत्तमागिऱदु।
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **पर्जन्यवदिति ।**  
@@ -704,55 +666,41 @@ The word "however" is used for refuting the objections raised. In causing the in
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**तुशब्द इति ।**  
-तद् अक्षराणि व्याकरोति -  
-तुशब्द इति ।
+चोद्यान्तरमनुद्रवति -  
+**नन्विति ।**
 
-**ततश् चेति ।**  
-ईश्वरस्य प्रवर्त्यादृष्टापेक्षया प्रवर्तकत्वे फलितम् आह -  
-ततश् चेति ।
+उत्तरत्वेन सूत्रमवतारयति -  
+**नेतीति ।**
 
-**जीवेति ।**  
-दोषाणामप्रसङ्गम् एव प्रकटयति -  
-जीवेति ।
+तदक्षराणि व्याकरोति -  
+**तुशब्द इति ।**
 
+ईश्वरस्य प्रवर्त्यादृष्टापेक्षया प्रवर्तकत्वे फलितमाह -  
+**ततश्चेति ।**
+
+दोषाणामप्रसङ्गमेव प्रकटयति -  
+**जीवेति ।**
+
+धर्माधर्माभ्यामेव फलवैषम्यासिद्धेरलमीश्वरेणेत्याशङ्क्य पर्जन्यवदित्युक्तम् । तद्विवृणोति -  
 **यथेति ।**  
-धर्माधर्माभ्याम् एव फलवैषम्यासिद्धेर् अलमीश्वरेणेत्याशङ्क्य पर्जन्यवद् इत्य् उक्तम् ।  
-तद् विवृणोति -  
-यथेति ।  
 अतिदीर्घा वल्ल्यो गुच्छाः, ह्रस्वा गुल्मा इति भेदः ।
 
-**न हीति ।**  
-बीजेभ्यो जायमान-व्रीह्यादीनां कृतं पर्जन्येनेत्याशङ्क्याह -  
-न हीति ।
+बीजेभ्यो जायमानव्रीह्यादीनां कृतं पर्जन्येनेत्याशङ्क्याह -  
+**न हीति ।**
 
-**नापीति ।**  
-कृतं तर्हि बीजैर् इत्याशङ्क्याह -  
-नापीति ।
+कृतं तर्हि बीजैरित्याशङ्क्याह -  
+**नापीति ।**
 
-**एवम् इति ।**  
 दार्ष्टान्तिकं विवृणोति -  
-एवम् इति ।
+**एवमिति ।**
 
-**नन्व् इति ।**  
-यदि जीवेन कृतः स्वेच्छया कश्चित् प्रयत्नस्तदा तद् अपेक्षः सन्नीश्वरो विषमं कर्तृत्वं कुर्यात् ।  
-न तु तद् अस्ति, चक्रकापत्तेर् इति शङ्कते -  
-नन्व् इति ।
-
-**नेति ।**  
-किम् ईश्वरस्य कारयितृत्वे जीवस्य कर्तृत्वम् एव नेत्यापाद्यते किं वा तस्य कर्तृत्वे कारयितृत्वमीश्वरस्य नेति, तत्राद्यं प्रत्याह –  
-नेति ।  
-न हि गुर्वधीनो माणवको नाध्ययनस्य कर्तेति भावः ।
+यदि जीवेन कृतः स्वेच्छया कश्चित्प्रयत्नस्तदा तदपेक्षः सन्नीश्वरो विषमं कर्तृत्वं कुर्यात् । न तु तदस्ति, चक्रकापत्तेरिति शङ्कते -  
+**नन्विति ।**
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 गुच्छगुल्मादीनां स्तबकग्रन्थ्यादीनाम् । गुच्छा ह्रस्ववल्लीरूपाः; गुल्मा अपि दीर्घवल्ल्यः; पलाशदि पत्रादि; स्वेच्छया यदि जीवेन कृतः कश्चित्प्रयत्नः
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-“आऩाल्” ऎऩ्ऱ सप्तम् सॊऩ्ऩ तोषत्तै विलक्कुवदै पिरयोजऩमायुळ्ळदु। (तर्मादर्म) रूबमाऩ ऎन्द पिरयत्तिऩम् जीवऩाल् सॆय्यप्पट्टदो, अदै अबेक्षिक्किऱवरागत्ताऩ् ईसुवरऩ् इवऩै सॆय्युम्बडिच् चॆय्गिऱार्। आगैयाल् सॊल्लप्पट्ट इन्द तोषङ्गळ् एऱ्पडादु। जीवऩाल् सॆय्यप्पट्ट तर्मा तर्मङ्गळिलुळ्ळ वित्तियासत्तै अबेक्षिक्किऱवरागवे इरुन्दु कॊण्डु ईसुवरऩ् अदऩदऩ् पलऩ्गळै वित्तियासत्तुडऩ् पिरित्तुक् कॊडुप्पार्, मऴैबोल निमित्तमाग मात्तिरम् इरुन्दु कॊण्डु। ऎप्पडि उलगत्तिल् पॊदुवायिल्लाद (तऩित्तऩियाऩ) अन्दन्द विदैगळिलिरुन्दु उण्डागिऱ पलविदमाऩ सॆडि, कॊडि, पुदर् मुदलियवैगळुक्कुम् नॆल् यवम् मुदलियवैग ळुक्कुम् मऴै पॊदुवायुळ्ळ निमित्तमाग इरुक्किऱदो अप्पडि, अवैगळिलुळ्ळ रसम्, पुष्पम्, पऴम्, इलै मुदलियदु सम्बन्दमाऩ वेऱ्ऱुमै मऴैयिल्लै याऩाल् एऱ्पडुगिऱदिल्लै; अन्दन्द विदैगळ् इल्लै याऩालुम् एऱ्पडुगिऱदिल्लै अल्लवा? इव्विदमे जीवऩ् सॆय्युम् पिरयत्तिऩत्तै अबेक्षिक्किऱ वरायिरुन्दुगॊण्डु अवर्गळुक्कु नल्लदु, कॆट्टदै एऱ्पडुत्तलाम् ऎऩ्बदु पॊरुत्तमागिऱदु।
 </details>
 </details>
 
@@ -785,6 +733,16 @@ Vedāntin: That creates no difficulty. Although the individual's agentship is de
 ननु कृतप्रयत्नापेक्षत्वमेव जीवस्य परायत्ते कर्तृत्वे नोपपद्यते — नैष दोषः; परायत्तेऽपि हि कर्तृत्वे, करोत्येव जीवः, कुर्वन्तं हि तमीश्वरः कारयति। अपि च पूर्वप्रयत्नमपेक्ष्य इदानीं कारयति, पूर्वतरं च प्रयत्नमपेक्ष्य पूर्वमकारयदिति — अनादित्वात्संसारस्येति — अनवद्यम् ।
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+जीवऩुडैय सॆय्युम् तऩ्मै मऱ्ऱॊरुवरुक्कु उळ्बट्टिरुक्कुम्बोदु, सॆय्द पिरयत्तिऩत्तै अबेक्षिक्कुम् तऩ्मैये पॊरुन्दादे ऎऩ्ऱाल्, इदु तोषमिल्लै। सॆय्युम् तऩ्मै मऱ्ऱॊरुवरुक्कु उळ्बट्टिरुन्दालुम् कूड जीवऩ् ताऩे सॆय्गिऱाऩ्? सॆय्गिऱ अवऩैयल्लवा ईसुवरऩ् सॆय्युम्बडिच् चॆय्गिऱार्?
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम्, मुऩ् पिरयत्तिऩत्तै अबेक्षित्तु इप्पॊऴुदु सॆय्विक्किऱार्, अदऱ्कु मुऩ्ऩुळ्ळ पिरयत्तिऩत्तै अबेक्षित्तु मुऩ्बु सॆय्वित्तार् ऎऩ्ऱु संसारम् आदियऱ्ऱदायिरुप्पदाल् ऎव्विद तोषमुमिल्लै।
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **नैष दोष इति ।**  
@@ -801,30 +759,22 @@ Vedāntin: That creates no difficulty. Although the individual's agentship is de
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**कुर्वन्तं हीति ।**  
-द्वितीयं दूषयति -  
-कुर्वन्तं हीति ।  
-अध्ययन-शक्तं प्रत्य् एवाध्यापकत्वोपलम्भात् क्रिया-शक्तिमन्तं जीवं प्रत्य् अपि कारयितृत्वमीश्वरस्य युक्तम् इति भावः ।
+किमीश्वरस्य कारयितृत्वे जीवस्य कर्तृत्वमेव नेत्यापाद्यते किं वा तस्य कर्तृत्वे कारयितृत्वमीश्वरस्य नेति, तत्राद्यं प्रत्याह –  
+**नेति ।**  
+न हि गुर्वधीनो माणवको नाध्ययनस्य कर्तेति भावः ।
 
-**अपि चेति ।**  
+द्वितीयं दूषयति -  
+**कुर्वन्तं हीति ।**  
+अध्ययनशक्तं प्रत्येवाध्यापकत्वोपलम्भात्क्रियाशक्तिमन्तं जीवं प्रत्यपि कारयितृत्वमीश्वरस्य युक्तमिति भावः ।
+
 चक्रकापत्तिं निरस्याति -  
-अपि चेति ।  
-अनवद्यं जीवस्य कर्तृत्वं तत्-कृत-धर्मा-धर्मापेक्षया च कारयितृत्वमीश्वरस्येति शेषः ।
+**अपिचेति ।**  
+अनवद्यं जीवस्य कर्तृत्वं तत्कृतधर्माधर्मापेक्षया च कारयितृत्वमीश्वरस्येति शेषः ।
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 प्रकटार्थविवरणम् स्यात्तदा तदपेक्ष ईश्वर विषमं कर्तृत्वं प्रयच्छतीति वक्तुं शक्येत; तदेव नास्तीत्याह - ननु कृतप्रयत्नत्वमेवेति ॥ जीवेन कृतः प्रयत्न एव नास्तीति न शक्यते वक्तुम्, तस्यैव प्रधानकर्तृत्वात्; न ह्याचार्याधीनो माणवक इत्येतावता नाध्ययनस्य कर्तेत्याह-नैष दोष इति ॥ यच्चोक्तमितरेतराश्रयत्वं तदपि नास्तीत्याह-अपि च पूर्वमिति ॥ उत्तरं सूत्रभागमवतारयति -कथं पुनरित्यादिना ॥ अन्यथेति ॥ ईश्वरस्य अनपेक्षत्वे सति तद्विध्‍यादिकर्मनर्थं स्यात् । न हि बलवदनिलसलिलौघनुद्यमान इव पुरुषे बलादीश्वरेण प्रवर्त्यमाने विध्यादेरर्थवत्त्वसंभावनेति भावः । आनर्थक्यमेव स्फुटयति-ईश्वर एव विधिप्रतिषेधयोः स्थाने नियुज्येत; यद्विधिप्रतिषेधाभ्यां कर्तव्यं तदीश्वर एव कुर्यादित्यर्थः । आदिशब्दाद्दोषान्तरमाह - तथा विहितकारिण-
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-जीवऩुडैय सॆय्युम् तऩ्मै मऱ्ऱॊरुवरुक्कु उळ्बट्टिरुक्कुम्बोदु, सॆय्द पिरयत्तिऩत्तै अबेक्षिक्कुम् तऩ्मैये पॊरुन्दादे ऎऩ्ऱाल्, इदु तोषमिल्लै। सॆय्युम् तऩ्मै मऱ्ऱॊरुवरुक्कु उळ्बट्टिरुन्दालुम् कूड जीवऩ् ताऩे सॆय्गिऱाऩ्? सॆय्गिऱ अवऩैयल्लवा ईसुवरऩ् सॆय्युम्बडिच् चॆय्गिऱार्?
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-मेलुम्, मुऩ् पिरयत्तिऩत्तै अबेक्षित्तु इप्पॊऴुदु सॆय्विक्किऱार्, अदऱ्कु मुऩ्ऩुळ्ळ पिरयत्तिऩत्तै अबेक्षित्तु मुऩ्बु सॆय्वित्तार् ऎऩ्ऱु संसारम् आदियऱ्ऱदायिरुप्पदाल् ऎव्विद तोषमुमिल्लै।
 </details>
 </details>
 
@@ -870,6 +820,16 @@ The (Vedāntin's) answer is contained in, "so that the injunctions and prohibiti
 कथं पुनरवगम्यते — कृतप्रयत्नापेक्ष ईश्वर इति ? विहितप्रतिषिद्धावैयर्थ्यादिभ्यः इत्याह। एवं हि ‘स्वर्गकामो यजेत’ ‘ब्राह्मणो न हन्तव्यः’ इत्येवंजातीयकस्य विहितस्य प्रतिषिद्धस्य च अवैयर्थ्यं भवति। अन्यथा तदनर्थकं स्यात्। ईश्वर एव विधिप्रतिषेधयोर्नियुज्येत, अत्यन्तपरतन्त्रत्वाज्जीवस्य। तथा विहितकारिणमप्यनर्थेन संसृजेत् , प्रतिषिद्धकारिणमप्यर्थेन। ततश्च प्रामाण्यं वेदस्यास्तमियात्। ईश्वरस्य च अत्यन्तानपेक्षत्वे लौकिकस्यापि पुरुषकारस्य वैयर्थ्यम् , तथा देशकालनिमित्तानाम्। पूर्वोक्तदोषप्रसङ्गश्च — इत्येवंजातीयकं दोषजातमादिग्रहणेन दर्शयति ॥ ४२ ॥
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+सॆय्द पिरयत्तिऩत्तै अबेक्षिक्किऱवराग ईसुवरऩ् इरुक्किऱार् ऎऩ्ऱु ऎप्पडि अऱियप्पडुगिऱदु ऎऩ्ऱु “विदिक्कप्पट्टदु, तडुक्कप्पट्टदु इवैगळुडैय वीणागप्पोगादिरुत्तल् मुदलियवैगळिलिरुन्दु" ऎऩ्ऱु सॊल्गिऱार्। इव्विदम् इरुन्दाल्दाऩे “स्वर्क्कत्तै विरुम्बुगिऱवऩ् यागम् सॆय्य वेण्डुम्”, “पिराह्म णऩ् कॊल्लक्कूडादवऩ्” ऎऩ्बदु पोलुळ्ळ विदिक्कप् पट्टदिऱ्कुम्, तडुक्कप्पट्टदिऱ्कुम् वीण् पोगाद तऩ्मै एऱ्पडुम्? वेऱु विदमायिरुन्दाल् अदु वीणागप् पोय्विडुम्। विदि निषेदङ्गळिल् ईसुवरऩे कट्टळै यिडप्पडवेण्डिवरुम्। जीवऩ् पूरावुम् परदन्दिरऩायि रुप्पदाल् अप्पडिये विदित्तिरुप्पदै सॆय्गिऱवऩैक् कूड कॆडुदलोडु (अवर्) सेर्क्कलाम्, तडुत्तिरुप्पदै सॆय्गिऱवऩैयुम् नल्लदुडऩ् सेर्क्कलाम् ऎऩ्ऱु एऱ्पडुम्। अदिऩाल् वेदत्तिऱ्कु पिरामाण्यमे पोय्विडुम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+ईसुवरऩ् मुऴुवदुम् अबेक्षैयऱ्ऱिरुन्दाल् लौगिगमाऩ पुरुषप् पिरयत्तिऩत्तिऱ्कुक्कूड वीणागुम् तऩ्मै, तेसम्, कालम्, निमित्तम् इवैगळुक्कु मुऩ् सॊऩ्ऩ (सॊय्याददु वरुवदु) तोषमेऱ्पडल्, इदु पोलुळ्ळ तोषक्कूट्टम्, इवैगळै “मुदलिय” ऎऩ्ऱ सॊल्लाल् काट्टुगिऱार्।
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **कथम् इत्यादिना ।**  
@@ -893,57 +853,34 @@ The (Vedāntin's) answer is contained in, "so that the injunctions and prohibiti
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**कथम् इति ।**  
 तस्य सापेक्षत्वे मानं पृच्छति -  
-कथम् इति ।
+**कथमिति ।**
 
-**विहितेति ।**  
 तत्र मानोक्तिपरं सूत्रावयवमादत्ते -  
-विहितेति ।
+**विहितेति ।**
 
-**एवम् इति ।**  
-ईश्वरस्य सापेक्षत्वे विहितस्य निषिद्धस्य चावैयर्थ्यम् , तस्य चेन्नैरपेक्ष्यं तदा तयोरानार्थक्यम् ।  
-अतस् तयोर् अर्थवत्त्वानुपपत्तिर् ईश्वरस्य सापेक्षत्व-साधिकेत्याह -  
-एवम् इति ।
+ईश्वरस्य सापेक्षत्वे विहितस्य निषिद्धस्य चावैयर्थ्यम् , तस्य चेन्नैरपेक्ष्यं तदा तयोरानार्थक्यम् । अतस्तयोरर्थवत्त्वानुपपत्तिरीश्वरस्य सापेक्षत्वसाधिकेत्याह -  
+**एवमिति ।**
 
+किमितीश्वरस्य नैरपेक्ष्ये विहितादिवैयर्थ्यं, तत्राह -  
 **ईश्वरइति ।**  
-किम् इतीश्वरस्य नैरपेक्ष्ये विहितादि-वैयर्थ्यं, तत्राह -  
-ईश्वरइति ।  
-तयोः स्थाने स एव नियुज्येत यत्ताभ्यां कार्यं तदसावेव कुर्याद् इति तयोर् आनर्थक्यम् इत्यर्थः ।
+तयोः स्थाने स एव नियुज्येत यत्ताभ्यां कार्यं तदसावेव कुर्यादिति तयोरानर्थक्यमित्यर्थः ।
 
+जीवं प्रति प्रवर्तकत्वेन निवर्तकत्वेन च तदर्थवत्त्वमाशङ्क्याह -  
 **अत्यन्तेति ।**  
-जीवं प्रति प्रवर्तकत्वेन निवर्तकत्वेन च तद् अर्थवत्त्वमाशङ्क्याह -  
-अत्यन्तेति ।  
-सर्वात्मना जीवस्येश्वराधीनत्वात् तत्-प्रेरितस्य प्रवृत्ति-निवृत्ति-भाक्त्वात् कृतं विधि-निषेधाभ्यामित्यर्थः ।
+सर्वात्मना जीवस्येश्वराधीनत्वात्तत्प्रेरितस्य प्रवृत्तिनिवृत्तिभाक्त्वात्कृतं विधिनिषेधाभ्यामित्यर्थः ।
 
-**तथेति ।**  
-आदि-शब्दार्थम् आह -  
-तथेति ।
+आदिशब्दार्थमाह -  
+**तथेति ।**
 
-**ततश् चेति ।**  
-अत्यन्तं स्वातन्त्र्याद् एवं कुर्वन्नपीश्वरो न पर्यनुयोगम् अर्हतीत्य् आशङ्क्याह -  
-ततश् चेति ।  
-ईश्वरस्य स्वातन्त्र्येण फल-हेतुत्वे समीहिता-समीहित-हेतु-भेद-विधायि शास्रममानं स्याद् इत्यर्थः ।
+अत्यन्तं स्वातन्त्र्यादेवं कुर्वन्नपीश्वरो न पर्यनुयोगमर्हतीत्याशङ्क्याह -  
+**ततश्चेति ।**  
+ईश्वरस्य स्वातन्त्र्येण फलहेतुत्वे समीहितासमीहितहेतुभेदविधायि शास्रममानं स्यादित्यर्थः ।
 
-**ईश्वरस्येति ।**  
-आदि-शब्द-गृहीतं दोषान्तरम् आह -  
-ईश्वरस्येति ।
+आदिशब्दगृहीतं दोषान्तरमाह -  
+**ईश्वरस्येति ।**
 
-**पुरुष-कारस्य ।**  
-इष्टानिष्टाप्ति-हानानुकूलस्य यत् नस्येति यावत् ।  
-पुरुष-कार-वैयर्थ्यं दृष्टान्तयितुं तथेत्युक्तम् ।  
-तेषां वैयर्थ्यम् इति सम्बन्धः ।  
-पूर्वोक्त-दोषोऽकृताभ्यागमादिः ।  
-तद् एवम् ‘एष हि’ इत्यादि-श्रुतीनां विध्य्-आदि-श्रुतिभिर् अविरोधात् परस्मिन्नशेषनियन्तरि समन्वय-सिद्धिर् इति ॥ ४२ ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-सॆय्द पिरयत्तिऩत्तै अबेक्षिक्किऱवराग ईसुवरऩ् इरुक्किऱार् ऎऩ्ऱु ऎप्पडि अऱियप्पडुगिऱदु ऎऩ्ऱु “विदिक्कप्पट्टदु, तडुक्कप्पट्टदु इवैगळुडैय वीणागप्पोगादिरुत्तल् मुदलियवैगळिलिरुन्दु" ऎऩ्ऱु सॊल्गिऱार्। इव्विदम् इरुन्दाल्दाऩे “स्वर्क्कत्तै विरुम्बुगिऱवऩ् यागम् सॆय्य वेण्डुम्”, “पिराह्म णऩ् कॊल्लक्कूडादवऩ्” ऎऩ्बदु पोलुळ्ळ विदिक्कप् पट्टदिऱ्कुम्, तडुक्कप्पट्टदिऱ्कुम् वीण् पोगाद तऩ्मै एऱ्पडुम्? वेऱु विदमायिरुन्दाल् अदु वीणागप् पोय्विडुम्। विदि निषेदङ्गळिल् ईसुवरऩे कट्टळै यिडप्पडवेण्डिवरुम्। जीवऩ् पूरावुम् परदन्दिरऩायि रुप्पदाल् अप्पडिये विदित्तिरुप्पदै सॆय्गिऱवऩैक् कूड कॆडुदलोडु (अवर्) सेर्क्कलाम्, तडुत्तिरुप्पदै सॆय्गिऱवऩैयुम् नल्लदुडऩ् सेर्क्कलाम् ऎऩ्ऱु एऱ्पडुम्। अदिऩाल् वेदत्तिऱ्कु पिरामाण्यमे पोय्विडुम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-ईसुवरऩ् मुऴुवदुम् अबेक्षैयऱ्ऱिरुन्दाल् लौगिगमाऩ पुरुषप् पिरयत्तिऩत्तिऱ्कुक्कूड वीणागुम् तऩ्मै, तेसम्, कालम्, निमित्तम् इवैगळुक्कु मुऩ् सॊऩ्ऩ (सॊय्याददु वरुवदु) तोषमेऱ्पडल्, इदु पोलुळ्ळ तोषक्कूट्टम्, इवैगळै “मुदलिय” ऎऩ्ऱ सॊल्लाल् काट्टुगिऱार्।
+**पुरुषकारस्य ।**  
+इष्टानिष्टाप्तिहानानुकूलस्य यत्नस्येति यावत् । पुरुषकारवैयर्थ्यं दृष्टान्तयितुं तथेत्युक्तम् । तेषां वैयर्थ्यमिति सम्बन्धः । पूर्वोक्तदोषोऽकृताभ्यागमादिः । तदेवम् ‘एष हि’ इत्यादिश्रुतीनां विध्यादिश्रुतिभिरविरोधात्परस्मिन्नशेषनियन्तरि समन्वयसिद्धिरिति ॥ ४२ ॥
 </details>
 </details>

@@ -15,19 +15,6 @@ title = "१२ ज्ञाधिकरणम्"
 18. For this very reason (the individual soul is) intelligent.
 </details>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-Doubt: Schools of thought are not agreed as to whether the soul is naturally insentient but becomes endowed with an adventitious sentience as is believed by the followers of Kaṇāda, or it is eternally conscious by nature as the Sāṁkhyas believe; therefore a doubt arises. What is the conclusion to be arrived at then?
-
-Opponent: The conclusion is that the consciousness of the soul is adventitious, arising from the conjunction of the soul and the mind, like redness etc. resulting from the contact of fire and a pot etc. For if the consciousness be eternal, it should be in evidence even in the cases of those who are asleep, have fainted, or are possessed by supernatural beings. But when questioned (afterwards), they say, "We were not conscious of anything"; and they are seen to have consciousness when brought back to normalcy. Thus since the soul is possessed of impermanent (intermittent) consciousness, its consciousness is adventitious.
-
-Vedāntin: This being the position, it is being refuted: "This soul is a cognizer", it is endowed with eternal consciousness, exactly for the reason already adduced, viz that it has no origin, but that it is only the supreme Brahman Itself, which while remaining immutable, appears to exist as an individual soul owing to association with limiting adjuncts. That the supreme Brahman is eternal consciousness by Its very nature is mentioned in such Vedic texts as, "Knowledge, Bliss, Brahman" (Bṛ. III. ix. 28.7), "Brahman is Truth, Knowledge, Infinite" (Tai. II. i. 1), "Without interior or exterior, entire, and pure Intelligence alone" (Bṛ. IV. v. 13), etc. Now if the individual soul is but the supreme Brahman Itself, then it can be understood that like fire possessing heat and light, the soul is also possessed of eternal consciousness by its very nature. Besides, in the course of the topic dealing with the soul identified with the intellect occur such texts as the following: “Himself awake, watches those (organs of speech etc.) that are asleep” (Bṛ. IV. iii. 11), “In this (dream) state, the man himself becomes his own light (i.e. self-effulgent)” (Bṛ. IV. iii. 9, 14), “for the knower’s function of knowing can never be lost” (Bṛ. IV. iii. 30), and so on. And from the fact that there is a continuity of knowledge through the medium of all the sense-organs, such as, “I know this, I know this”, it can be concluded on the authority of the text, “And he who knows, ‘I smell this’, is the Self” (Ch. VIII. xii. 4), that the individual soul has that nature (of eternal consciousness).footnote{The sense-organs change, but consciousness continues invariably. This cannot be so unless there is a soul which is eternally conscious.}
-
-Opponent: If the soul be eternal consciousness by its very nature, then the senses of smell etc. become superfluous.
-
-Vedāntin: No, for the senses are meant for perceiving the particular objects of smell etc. And this is shown by saying, “The sense of smell is meant for perceiving smell” (Ch. VIII. xii. 4) etc. As for the objection that the people in sleep etc. have no awareness, that is answered by the Upaniṣad itself when it says with regard to the sleeping man, “That (the soul) does not see in that state is because, although seeing then, it does not see; for the vision of the witness can never be lost, because it is immortal. But (then) no second thing exists there separate from it which it can see” (Bṛ. IV. iii. 23), etc. This is what is meant: This appearance of absence of awareness is owing to the absence of objects of knowledge, but not owing to the absence of consciousness. It is like the non-manifestation of light, spread over space, owing to the absence of things on which it can be reflected, but not owing to its own absence. And the arguments of the Vaiśeṣikas and others are falsified because of their opposition to Vedic texts. Hence we confirm that the soul is eternal consciousness by its very nature.
-</details>
-
 <details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
 
 For this very reason (viz. that it is not created), (the individual soul is) intelligence (itself).
@@ -59,6 +46,12 @@ The Vaiseshikas say that the individual soul is not intelligent by nature, for i
 ‘असुप्तः सुप्तानभिचाकशीति’ ‘अत्रायं पुरुषः स्वयंज्योतिर्भवति’ इत्यादिजीवस्वप्रकाशत्ववादिनीनाम्, ‘पश्यंश्चक्षुः शृण्वञ्श्रोत्रम्ऽ इत्याद्यागन्तुकजीवचैतन्यवादितीनां च श्रुतीनां विरोधः । पूर्वत्र जीवस्य ब्रह्मैक्यात् न जीवो जायत इत्युक्तम्, तत्रैक्यमेवासिद्धम्, आगन्तुकज्ञानस्य जीवस्य नित्यज्ञानेन ईश्वरेणैक्यायोगादित्याक्षेपिकी संगतिः । तत्रैकदेशी श्रुतीनामविरोधमाह-
 कर्मणा हि जानात्यर्थो व्याप्तः, अतस्तदभावे सुषुप्त्यादौ न भवेत्, भवति च आत्मा; तथा च न ज्ञानमात्मस्वरूपम्; तदनुवृत्तौ व्याववृत्तत्वात्, दुःखवत् । इन्द्रियान्वयव्यतिरेकानुविधायित्वाच्च तज्जन्यं ज्ञानं न जीवस्वभावः; इतरथा इन्द्रियादिवैयर्थ्यापातात् । जीवचैतन्यस्य नित्यत्ववादिन्यः श्रुतयः तच्छक्तिनित्यत्वपराः । अस्ति हि ज्ञानोत्पादनशक्तिर्नित्या जीवानाम्, अन्यथा इन्द्रियादिसंनिकर्षेऽपि व्योम्नीव तेषु ज्ञानं न स्यात्; तस्माज्जडा जीवा इति प्राप्ते, अभिधीयते-
 आत्मा स्वयंप्रकाशः, शश्वत्संदेहरहितत्वात्, यन्नैवं तन्नैवं घट इव; न च असिद्धो हेतुः; न हि कश्चिदात्मनि संदिग्धे स्यामहम्, न वा- इति । न चैतत् परप्रकाशत्वे घटते; घटादिष्वदर्शनात् । न चात्राप्रसिद्धविशेषणत्वम्; अयं घटः एतदन्यज्ञेयत्वानाधिकरणभासमानान्धः, प्रमेयत्वात्, पटवदिति किंचिन्निष्ठे स्वप्रकाशत्वे सिद्धे, तस्यात्मन्यनुमानेन साधयितुं शक्यत्वात् ; सकर्मकत्वम् इन्द्रियजन्यत्वं च बुद्धिवृत्तीनां ज्ञानानां भवति नात्मचैतन्यस्येति ॥
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+अतो ज्ञानस्य स्वप्रकाशस्योत्पत्त्यसंभवादेव जीवो ज्ञो नित्यस्वप्रकाश एव । वृत्तिज्ञानविषयकस्य ज्ञानस्य ज्ञानान्तरविषयत्वेऽनवस्थापत्तेः स्वप्रकाशत्वकल्पनात्तस्य चोत्पत्त्यादिकल्पने गौरवात् । ततश्च पश्यन्नित्यादेरागन्तुकचाक्षुषादिवृत्तिपरत्वेऽप्यसुप्त इत्यादेर्नित्यस्वप्रकाश चैतन्यपरत्वात्तस्य जीवरूपस्येशाभिन्नत्वमुपपन्नमेवेति भावः ।
+[ १२ ]
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -103,14 +96,6 @@ The Vaiseshikas say that the individual soul is not intelligent by nature, for i
 ब्रह्माभेदविरोधिष्वनित्यत्वास्वप्रकाशत्वाणुत्वस्वाभाविककर्तृत्वेषु निरस्तेषु ज्ञाततदभेदयोग्यताकस्येत्यर्थः । यद्यपि कर्ता शास्त्रार्थवत्त्वा (ब्र. अ. २ पा. ३ सू. ३३) दित्यधिकरणेनोपपादनीयं जीवगतं कर्तृत्वमध्यस्तमित्येतदेवाभेदयोग्यता-ज्ञानोपयोगि न तु परात्तु तच्छ्रुते (ब्र. अ. २ पा. ३ सू. ४१) रित्यधिकरणे व्युत्पादयिष्यमाणं जीवेश्वरयोः प्रवर्त्यप्रवर्तकत्वमपि । तत्तु भेदसापेक्षं सदभेदयोग्यताविरोधित्वशङ्कास्कन्दितं काल्पनिकभेदेन कथंचिदुपपादनीयं तथापि तद्विषयश्रुतिकलहोऽपि क्वचिद्वारणीय इति प्रसङ्गादत्रैव पादे तद्वारणं कृतम् । अतो मूलाधिकरणसङ्गत्यैव प्रासङ्गिकाधिकरणमप्यत्र सङ्गतमिति भावः ॥१८॥  
 इति द्वादशं ज्ञाधिकरणम् ॥
 </details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-आत्मनो नित्यत्वम् उक्त्वा तद् अनुत्पत्ति-हेतोः स्व-प्रकाशत्वम् आह -  
-ज्ञ इति ।  
-अनुत्पत्तौ हि स्व-प्रकाशं ब्रह्मैवोपहितं जीव इति तत्स्वप्रकाशता ।  
-न चैवं गतार्थत्वमनुत्पन्नस्यापि जीवस्यानित्य-ज्ञानत्व-श्रुत्या ब्रह्मान्यत्व-शङ्कायां ब्रह्मैक्य-योग्यत्वायात्र जीवस्य स्व-प्रकाशतोक्तेरिति भावः ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -129,12 +114,6 @@ The Vaiseshikas say that the individual soul is not intelligent by nature, for i
 चिदभावात्सुषुप्त्यादौ जाग्रच्चिन्मनसा कृता ॥ २३ ॥  
 ब्रह्मत्वादेव चिद्रूपश्चित्सुषुप्तौ न लुप्यते ॥  
 द्वैतादृष्टिद्वैतलोपान्नहि द्रष्टुरिति श्रुतेः ॥ २४ ॥
-</details>
-
-<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
-
-अतो ज्ञानस्य स्वप्रकाशस्योत्पत्त्यसंभवादेव जीवो ज्ञो नित्यस्वप्रकाश एव । वृत्तिज्ञानविषयकस्य ज्ञानस्य ज्ञानान्तरविषयत्वेऽनवस्थापत्तेः स्वप्रकाशत्वकल्पनात्तस्य चोत्पत्त्यादिकल्पने गौरवात् । ततश्च पश्यन्नित्यादेरागन्तुकचाक्षुषादिवृत्तिपरत्वेऽप्यसुप्त इत्यादेर्नित्यस्वप्रकाश चैतन्यपरत्वात्तस्य जीवरूपस्येशाभिन्नत्वमुपपन्नमेवेति भावः ।
-[ १२ ]
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -175,9 +154,36 @@ Owing to the conflicting views of the philosophical schools there arises a doubt
 The pūrvapakshin maintains that the intelligence of the Self is adventitious, and is produced by the conjunction of the Self with the mind (manas), just as, for instance, the quality of redness is produced in a jar by the conjunction of the jar with fire. For if the soul were of eternal (essential) intelligence, it would remain intelligent in the states of deep sleep, swoon, and possession, while as a matter of fact, men when waking from sleep and so on declare in reply to questions addressed to them that they were not conscious of anything. Men in their ordinary state, on the other hand, are seen to be (actively) intelligent. Hence, as intelligence is clearly intermittent, we conclude that the Self's intelligence is adventitious only.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: Schools of thought are not agreed as to whether the soul is naturally insentient but becomes endowed with an adventitious sentience as is believed by the followers of Kaṇāda, or it is eternally conscious by nature as the Sāṁkhyas believe; therefore a doubt arises. What is the conclusion to be arrived at then?
+
+Opponent: The conclusion is that the consciousness of the soul is adventitious, arising from the conjunction of the soul and the mind, like redness etc. resulting from the contact of fire and a pot etc. For if the consciousness be eternal, it should be in evidence even in the cases of those who are asleep, have fainted, or are possessed by supernatural beings. But when questioned (afterwards), they say, "We were not conscious of anything"; and they are seen to have consciousness when brought back to normalcy. Thus since the soul is possessed of impermanent (intermittent) consciousness, its consciousness is adventitious.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स किं काणभुजानामिवागन्तुकचैतन्यः, स्वतोऽचेतनः, आहोस्वित्साङ्ख्यानामिव नित्यचैतन्यस्वरूप एव, इति वादिविप्रतिपत्तेः संशयः। किं तावत्प्राप्तम् ? आगन्तुकमात्मनश्चैतन्यमात्ममनःसंयोगजम् , अग्निघटसंयोगजरोहितादिगुणवदिति प्राप्तम्। नित्यचैतन्यत्वे हि सुप्तमूर्छितग्रहाविष्टानामपि चैतन्यं स्यात्। ते पृष्टाः सन्तः ‘न किञ्चिद्वयमचेतयामहि’ इति जल्पन्ति; स्वस्थाश्च चेतयमाना दृश्यन्ते। अतः कादाचित्कचैतन्यत्वादागन्तुकचैतन्य आत्मेति ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+(जीवऩै सिलर् सित्रूबऩागवुम् सिलर् असित्रूब ऩागवुम् कूऱुवदाल् ऎदु न्यायम् ऎऩ्बदैत् तीर्माऩिप् पदऱ्काग विसारम् सॆय्गिऱार्। सुषुप्ति, मूर्च्चै मुदलाऩ निलैगळिल् अऱिवु इल्लाददालुम् जागरावस् तैयिल् मऩदिऩ् सम्बन्दत्ताल् ञाऩम् एऱ्पडुवदालुम् आत्माविल् ऎप्पॊऴुदुम् ञाऩम् इरुप्पदिल्लै। सिल समयम् वन्दुबोय्विडुगिऱदु ऎऩ्ऱु पूर्वबक्षम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+पिरह्ममे माऱामल् उबादि सम्बन्दत्ताल् जीवऩागत् तोऩ्ऱुवदाग सुरुदिगळ् कूऱुवदाल् पिरह्मम् सैदऩ्य स्वरूबमाऩदाल् जीवऩुम् स्वबावत्तिलेये सैदऩ्य स्वरूबऩ्दाऩ्। सु षुप्ति मुदलाऩ निलै कळिल् सित्पिरगासमिरुन्दालुम् पिरगासप्पडुत्त वेण्डिय विषयङ्गळिल्लाददाल् तॆरियविल्लै सैदऩ्य पिरगासत्तिऱ्कु ऒरुक्कालुम् नासम् किडैयादु। जागरत् तिलुम् विषय वडिवमाऩ मऩोविरुत्तियिल् अबिव्यक् तमाऩ सैदऩ्य पिरगासत्ताल्दाऩ् विषयम् तॆरिगिऱदु। आदलाल् जीवात्मा सित्रूबऩ् ऎऩ्ऱु सित्तान्दम्)।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अवऩ् (जीवऩ्) कणाद मदस्तर्गळुक्कुप्पोल, तऩ् निलैयिल् असेदऩऩ्, पुदिदाय् वरुम् सैदऩ्यत्तै उडैयवऩ् ऎऩ्बदा अल्लदु साङ्गियर्गळुक्कुप्पोल, ऎप्पॊऴुदुम् सैदऩ्यत्तै स्वरूबमाग उडैयवऩ् ऎऩ्बदा, ऎऩ्ऱु वादिगळुक्कुळ् अबिप्रायबेदम् इरुप्प ताल् सन्देहम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+पूर्वबक्षम्: ऎदु न्यायम्? आत्माविऩुडैय सैदऩ्यम् पुदिदाय् वरुवदु, आत्मावुक्कुम्, मऩसिऱ्कुम्, एऱ्पडुम् सेर्क्कैयिऩाल् उण्डागिऱदु। अक्ऩिक्कुम्, कुडत्तिऱ्कुम् एऱ्पडुम् सेर्क्कैयिऩाल् उण्डागिऱ सिवप्पु निऱम् मुदलाऩ कुणङ्गळैप्पोल, ऎऩ्ऱु एऱ्पडुगिऱदु। ऎप्पॊऴुदुम् सैदऩ्यमुळ्ळदाऩाल्, तूङ्गुगिऱवऩ् मूर्च्चैयिलिरुप्पवऩ्। किरहावेस मडैन्दवऩ् इवर्गळुक्कुम् सैदऩ्यम् इरुक्कवेण्डु मल्लवा? केट्कप्पट्टालुम् अवर्गळ् “नाङ्गळ् ऎदैयुम् अऱियविल्लै" ऎऩ्ऱु सॊल्गिऱार्गळ्; तऩ् निलैयिलि रुप्पवर्गळो अऱिबवर्गळाग काणप्पडुगिऱार्गळ्। आगै याल्, सिल वेळैगळिल् मात्तिरम् सैदऩ्यमुळ्ळदाल्, आत्मा पुदिदाग वरुगिऱ सैदऩ्यत्तैयुडैयदु ऎऩ्ऱु।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -200,76 +206,50 @@ The pūrvapakshin maintains that the intelligence of the Self is adventitious, a
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**स इति ।**  
-विषय-संशय तत्-कारणानि दर्शयति -  
-स इति ।
+आत्मनो नित्यत्वमुक्त्वा तदनुत्पत्तिहेतोः स्वप्रकाशत्वमाह -  
+**ज्ञ इति ।**  
+अनुत्पत्तौ हि स्वप्रकाशं ब्रह्मैवोपहितं जीव इति तत्स्वप्रकाशता । न चैवं गतार्थत्वमनुत्पन्नस्यापि जीवस्यानित्यज्ञानत्वश्रुत्या ब्रह्मान्यत्वशङ्कायां ब्रह्मैक्ययोग्यत्वायात्र जीवस्य स्वप्रकाशतोक्तेरिति भावः ।
 
-**किमिति ।**  
+विषयसंशयतत्कारणानि दर्शयति -  
+**स इति ।**
+
 विमृश्य पूर्वपक्षं गृह्णाति -  
-किमिति ।  
-अत्र च ‘आत्मैवास्य ज्योतिः’ इत्यादि-श्रुतीनां ‘पश्यंश्चक्षुः’ इत्यादि-श्रुतिभिर् जीवानित्य-धीत्व-वादिनीभिर् विरोध-समाधान-द्वारा चिद्-रूप-प्रत्यग् ब्रह्मणि समन्वय-साधनात् पादादि-सङ्गतयः ।  
-पूर्व-पक्षे यथोक्त-श्रुतीनां मिथो विरोधाद् अनैकमत्याद् अप्रामाण्याद् उक्ते ब्रह्मणि समन्वयासिद्धिः ।  
-सिद्धान्ते तासामविरोधाद् एक-वाक्यतया प्रामाण्यात् तत्र तत्-सिद्धिः ।
+**किमिति ।**  
+अत्र च ‘आत्मैवास्य ज्योतिः’ इत्यादिश्रुतीनां ‘पश्यंश्चक्षुः’ इत्यादिश्रुतिभिर्जीवानित्यधीत्ववादिनीभिर्विरोधसमाधानद्वारा चिद्रूपप्रत्यग्ब्रह्मणि समन्वयसाधनात्पादादिसङ्गतयः । पूर्वपक्षे यथोक्तश्रुतीनां मिथो विरोधादनैकमत्यादप्रामाण्यादुक्ते ब्रह्मणि समन्वयासिद्धिः । सिद्धान्ते तासामविरोधादेकवाक्यतया प्रामाण्यात्तत्र तत्सिद्धिः ।
 
+आत्मनश्चेत् चैतन्यमागन्तुकं किं तर्हि तस्य कारणमागन्तुकस्य तदपेक्षत्वात्तत्राह -  
 **आत्मेति ।**  
-आत्मनश् चेत् चैतन्यम् आगन्तुकं किं तर्हि तस्य कारणम् आगन्तुकस्य तद् अपेक्षत्वात्तत्राह -  
-आत्मेति ।  
-आत्मा कादाचित्क-ज्ञानः, तद् अर्थमादीयमान-साधनत्वात् , ईश्वर-वद् इति व्यतिरेकीत्यर्थः ।
+आत्मा कादाचित्कज्ञानः, तदर्थमादीयमानसाधनत्वात् , ईश्वरवदिति व्यतिरेकीत्यर्थः ।
 
-**अग्नीति ।**  
-समवाय्य-समवायिविषयं विशेषणं निमित्तं त्वदृष्टादि ।  
-आत्म-मनः संयोगाद् असमवायिनश् चैतन्यम् आत्म-गुणो भवतीत्यत्र पिठर-पाक-प्रक्रियया दृष्टान्तम् आह -  
-अग्नीति ।
+समवाय्यसमवायिविषयं विशेषणं निमित्तं त्वदृष्टादि । आत्ममनः संयोगादसमवायिनश्चैतन्यमात्मगुणो भवतीत्यत्र पिठरपाकप्रक्रियया दृष्टान्तमाह -  
+**अग्नीति ।**
 
-**इति प्राप्तम् इति ।**  
-किं चात्मा ज्ञानान्तर-प्रकाश्यः, वस्तुत्वात् , घटवदिति मत्वाह -  
-इति प्राप्तम् इति ।
+किं चात्मा ज्ञानान्तरप्रकाश्यः, वस्तुत्वात् , घटवदिति मत्वाह -  
+**इति प्राप्तमिति ।**
 
-**नित्येति ।**  
-आत्मा न नित्य-चैतन्यः, तद् व्यभिचारित्वात् , घटवद् इत्य् आह -  
-नित्येति ।
+आत्मा न नित्यचैतन्यः, तद्व्यभिचारित्वात् , घटवदित्याह -  
+**नित्येति ।**
 
-**ते पृष्टा इति ।**  
 इष्टापत्तिं निराचष्टे -  
-ते पृष्टा इति ।
+**ते पृष्टा इति ।**
 
-**स्व-स्थाश्चेति ।**  
-तदा तेषामसत्त्वाद् एव चैतन्य-व्यभिचारित्वम् इत्याशङ्क्याह -  
-स्व-स्थाश्चेति ।
+तदा तेषामसत्त्वादेव चैतन्यव्यभिचारित्वमित्याशङ्क्याह -  
+**स्वस्थाश्चेति ।**
 
-**चेतयमाना इति ।**  
 तथापि कथं चैतन्यस्यागन्तुकत्वं, तत्राह -  
-चेतयमाना इति ।
+**चेतयमाना इति ।**
 
+आत्मा न ज्ञानस्वभावः, स्वसंसर्गिसर्वनवभासकत्वात् , आदित्यवदिति व्यतिरेकेणोपसंहरति -  
 **अत इति ।**  
-आत्मा न ज्ञान-स्वभावः, स्व-संसर्गि-सर्व-नवभासकत्वात् , आदित्यवद् इति व्यतिरेकेणोपसंहरति -  
-अत इति ।  
-भाष्ये हेतु-साध्य-निरुक्त्या साध्याविशिष्टत्वं निरसनीयम् ।
+भाष्ये हेतुसाध्यनिरुक्त्या साध्याविशिष्टत्वं निरसनीयम् ।
+
+आत्मनः स्वप्रकाशत्वश्रुतीनामनित्यधीत्वश्रुतीनां च विरोधे समन्वयासिद्धिरिति पक्षमनूद्य सिद्धान्तयति -  
+**एवमिति ।**
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 प्रकटार्थविवरणम् ज्ञोऽत एव ॥ एवं तावन्महावाक्यार्थान्वयित्वंपदार्थसमर्पकावान्तरसमन्वयस्योत्प - त्त्यादिश्रुतिविरोधो नास्तीत्युपपाद्य इदानीं जडत्वग्राहकप्रमाणविरोधोऽपि नास्तीत्युपपादयितुं विचारमारभते—स किं काणभुजा मिवेति॥ पूर्वपक्षमाहकिं तावदिति ॥ आत्मा न प्रकाशस्वभावः, तदर्थमुपादीयमानसाधनत्वात्, यो यदर्थमुपादीयमानसाधनः, नासौ तत्स्वभावः, यथा छेदार्थमुपादीयमानसाधनो न छिदिस्वभाव इति प्रयोगः । विपक्षे बाधकमाह—नित्यचैतन्यत्वे हीति ॥ सिद्धान्तसूत्रं योजयति—ज्ञो नित्यचैतन्य इत्यादिना ॥ न केवलं नित्यचैतन्यब्रह्मस्वभावत्वात् जीवस्य नित्यचैतन्यत्वम्, स्वप्रकाशश्रवणादपीत्याह-
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-(जीवऩै सिलर् सित्रूबऩागवुम् सिलर् असित्रूब ऩागवुम् कूऱुवदाल् ऎदु न्यायम् ऎऩ्बदैत् तीर्माऩिप् पदऱ्काग विसारम् सॆय्गिऱार्। सुषुप्ति, मूर्च्चै मुदलाऩ निलैगळिल् अऱिवु इल्लाददालुम् जागरावस् तैयिल् मऩदिऩ् सम्बन्दत्ताल् ञाऩम् एऱ्पडुवदालुम् आत्माविल् ऎप्पॊऴुदुम् ञाऩम् इरुप्पदिल्लै। सिल समयम् वन्दुबोय्विडुगिऱदु ऎऩ्ऱु पूर्वबक्षम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-पिरह्ममे माऱामल् उबादि सम्बन्दत्ताल् जीवऩागत् तोऩ्ऱुवदाग सुरुदिगळ् कूऱुवदाल् पिरह्मम् सैदऩ्य स्वरूबमाऩदाल् जीवऩुम् स्वबावत्तिलेये सैदऩ्य स्वरूबऩ्दाऩ्। सु षुप्ति मुदलाऩ निलै कळिल् सित्पिरगासमिरुन्दालुम् पिरगासप्पडुत्त वेण्डिय विषयङ्गळिल्लाददाल् तॆरियविल्लै सैदऩ्य पिरगासत्तिऱ्कु ऒरुक्कालुम् नासम् किडैयादु। जागरत् तिलुम् विषय वडिवमाऩ मऩोविरुत्तियिल् अबिव्यक् तमाऩ सैदऩ्य पिरगासत्ताल्दाऩ् विषयम् तॆरिगिऱदु। आदलाल् जीवात्मा सित्रूबऩ् ऎऩ्ऱु सित्तान्दम्)।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अवऩ् (जीवऩ्) कणाद मदस्तर्गळुक्कुप्पोल, तऩ् निलैयिल् असेदऩऩ्, पुदिदाय् वरुम् सैदऩ्यत्तै उडैयवऩ् ऎऩ्बदा अल्लदु साङ्गियर्गळुक्कुप्पोल, ऎप्पॊऴुदुम् सैदऩ्यत्तै स्वरूबमाग उडैयवऩ् ऎऩ्बदा, ऎऩ्ऱु वादिगळुक्कुळ् अबिप्रायबेदम् इरुप्प ताल् सन्देहम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-पूर्वबक्षम्: ऎदु न्यायम्? आत्माविऩुडैय सैदऩ्यम् पुदिदाय् वरुवदु, आत्मावुक्कुम्, मऩसिऱ्कुम्, एऱ्पडुम् सेर्क्कैयिऩाल् उण्डागिऱदु। अक्ऩिक्कुम्, कुडत्तिऱ्कुम् एऱ्पडुम् सेर्क्कैयिऩाल् उण्डागिऱ सिवप्पु निऱम् मुदलाऩ कुणङ्गळैप्पोल, ऎऩ्ऱु एऱ्पडुगिऱदु। ऎप्पॊऴुदुम् सैदऩ्यमुळ्ळदाऩाल्, तूङ्गुगिऱवऩ् मूर्च्चैयिलिरुप्पवऩ्। किरहावेस मडैन्दवऩ् इवर्गळुक्कुम् सैदऩ्यम् इरुक्कवेण्डु मल्लवा? केट्कप्पट्टालुम् अवर्गळ् “नाङ्गळ् ऎदैयुम् अऱियविल्लै" ऎऩ्ऱु सॊल्गिऱार्गळ्; तऩ् निलैयिलि रुप्पवर्गळो अऱिबवर्गळाग काणप्पडुगिऱार्गळ्। आगै याल्, सिल वेळैगळिल् मात्तिरम् सैदऩ्यमुळ्ळदाल्, आत्मा पुदिदाग वरुगिऱ सैदऩ्यत्तैयुडैयदु ऎऩ्ऱु।
 </details>
 </details>
 
@@ -292,9 +272,24 @@ The pūrvapakshin maintains that the intelligence of the Self is adventitious, a
 To this reply that the soul is of eternal intelligence, for that very reason that it is not a product but nothing else but the unmodified highest Brahman which, owing to the contact with its limiting adjuncts, appears as individual soul. That intelligence constitutes the essential nature of the highest Brahman, we know from scriptural passages such as 'Brahman is knowledge and bliss' (Br̥. Up. III, 9, 28, 7); 'Brahman is true, knowledge, infinite' (Taitt. Up. II, 1); 'Having neither inside nor outside, but being altogether a mass of knowledge' (Br̥. Up. IV, 5, 13). Now, if the individual soul is nothing but that highest Brahman, then eternal intelligence constitutes the soul's essential nature also, just as light and heat constitute the nature of fire.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: This being the position, it is being refuted: "This soul is a cognizer", it is endowed with eternal consciousness, exactly for the reason already adduced, viz that it has no origin, but that it is only the supreme Brahman Itself, which while remaining immutable, appears to exist as an individual soul owing to association with limiting adjuncts. That the supreme Brahman is eternal consciousness by Its very nature is mentioned in such Vedic texts as, "Knowledge, Bliss, Brahman" (Bṛ. III. ix. 28.7), "Brahman is Truth, Knowledge, Infinite" (Tai. II. i. 1), "Without interior or exterior, entire, and pure Intelligence alone" (Bṛ. IV. v. 13), etc. Now if the individual soul is but the supreme Brahman Itself, then it can be understood that like fire possessing heat and light, the soul is also possessed of eternal consciousness by its very nature. Besides, in the course of the topic dealing with the soul identified with the intellect occur such texts as the following: “Himself awake, watches those (organs of speech etc.) that are asleep” (Bṛ. IV. iii. 11), “In this (dream) state, the man himself becomes his own light (i.e. self-effulgent)” (Bṛ. IV. iii. 9, 14), “for the knower’s function of knowing can never be lost” (Bṛ. IV. iii. 30), and so on. And from the fact that there is a continuity of knowledge through the medium of all the sense-organs, such as, “I know this, I know this”, it can be concluded on the authority of the text, “And he who knows, ‘I smell this’, is the Self” (Ch. VIII. xii. 4), that the individual soul has that nature (of eternal consciousness).footnote{The sense-organs change, but consciousness continues invariably. This cannot be so unless there is a soul which is eternally conscious.}
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं प्राप्ते, अभिधीयते — ज्ञः नित्यचैतन्योऽयमात्मा — अत एव — यस्मादेव नोत्पद्यते, परमेव ब्रह्म अविकृतमुपाधिसम्पर्काज्जीवभावेनावतिष्ठते। परस्य हि ब्रह्मणश्चैतन्यस्वरूपत्वमाम्नातम् — ‘विज्ञानमानन्दं ब्रह्म’ (बृ. उ. ३। ९। २८) ‘सत्यं ज्ञानमनन्तं ब्रह्म’ (तै. उ. २। १। १) ‘अनन्तरोऽबाह्यः कृत्स्नः प्रज्ञानघन एव’ (बृ. उ. ४। ५। १३) इत्यादिषु श्रुतिषु। तदेव चेत्परं ब्रह्म जीवः, तस्माज्जीवस्यापि नित्यचैतन्यस्वरूपत्वमग्न्यौष्ण्यप्रकाशवदिति गम्यते ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+सित्तान्दम्: इव्विदम् एऱ्पडुम्बोदु सॊल्लप् पडुगिऱदु। इन्द आत्मा ञाऩस्वरूबऩ्, ऎप्पॊऴुदुम् सैदऩ्यमुळ्ळवऩ्, “इदिऩालेये” ऎदिऩालेये उण्डावदिल्लैयो, विगारमडैयाद परबिरह्ममे उबादियिऩ् सेर्क्कैयिऩाल् जीवत्तऩ्मैयुडऩ् इरुक्किऱदो। (अदऩाल्)
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+परबिरह्मत्तिऱ्कु सैदऩ्य स्वरूबमायिरुक्कुम् तऩ्मै “विज्ञानम् आऩन्दम् पिरह्मम्" (पिरुहत्। III।९-२८), 'सत्यम्, ञाऩम् ऎल्लैयऱ्ऱदु पिरह्मम्' (तैत्तिरीय। II। १-१) उळ् अऱ्ऱदु, वॆळियऱ्ऱदु, पूरावा युळ्ळदु, पिरक्ञाऩक्कट्टिये (पिरुहत्। IV।५-१३) ऎऩ्बदु मुदलाऩ सुरुदिगळिल् सॊल्लप्पट्टिरुक्किऱदु पिरसित्तम्। अन्द परबिरह्ममे जीवऩ् ऎऩ्ऱाल्, अदिलिरुन्दु ़ जीवऩुक्कुम्गूड ऎप्पॊऴुदुम् सैदऩ्य स्वरूबमायिरुक्कुम् तऩ्मै, अक्ऩिक्कु उष्णत् तऩ्मै, पिरगासम्बोल, ऎऩ्ऱु अऱियप्पडुगिऱदु।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -306,51 +301,31 @@ To this reply that the soul is of eternal intelligence, for that very reason tha
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**एवम् इति ।**  
-आत्मनः स्व-प्रकाशत्व-श्रुतीनाम् अनित्य-धीत्व-श्रुतीनां च विरोधे समन्वयासिद्धिर् इति पक्षमनूद्य सिद्धान्तयति -  
-एवम् इति ।
-
-**ज्ञ इति ।**  
 सूत्रं योजयति -  
-ज्ञ इति ।
+**ज्ञ इति ।**
 
-**यस्माद् इति ।**  
 अत एवेत्युक्तं व्यनक्ति -  
-यस्माद् इति ।
+**यस्मादिति ।**
 
-**परम् इति ।**  
-उत्पत्त्य्-अभावे हेतुम् आह -  
-परम् इति ।
+उत्पत्त्यभावे हेतुमाह -  
+**परमिति ।**
 
-**उपाधीति ।**  
 तस्य कुतो जीवत्वं, तत्राह -  
-उपाधीति ।  
-येन ब्रह्माभिन्नत्वेनोत्पत्तिर् आत्मनो निरस्ता तेनैव तस्य नित्य-चैतन्यता ऽपि सुप्रतिपदा ।  
-विमतं चैतन्य-स्वभावं, ब्रह्माभिन्नत्वात् , तद्वद् इत्य् अर्थः ।
+**उपाधीति ।**  
+येन ब्रह्माभिन्नत्वेनोत्पत्तिरात्मनो निरस्ता तेनैव तस्य नित्यचैतन्यताऽपि सुप्रतिपदा । विमतं चैतन्यस्वभावं, ब्रह्माभिन्नत्वात् , तद्वदित्यर्थः ।
 
-**परस्येति ।**  
-दृष्टान्तस्य साध्य-वैकल्यम् उद्धरति -  
-परस्येति ।
+दृष्टान्तस्य साध्यवैकल्यमुद्धरति -  
+**परस्येति ।**
 
-**तद् एवेति ।**  
 हेत्वसिद्धिं प्रत्याह -  
-तद् एवेति ।  
-चेच्छब्दो निश्चयार्थः ।  
-प्रकृति-विकारत्व-हीन-द्रव्यार्थ-पद-सामानाधिकरण्यम् , एक-द्रव्य-निष्ठम् , उक्त-सामानाधिकरण्यत्वात् , सोऽयमिति वद् इत्य् अनुमानात् प्रवेश-श्रुतेश् च ब्रह्मैव जीवो निश्चित इति हेतु-सिद्धिर् इत्य् अर्थः ।
+**तदेवेति ।**  
+चेच्छब्दो निश्चयार्थः । प्रकृतिविकारत्वहीनद्रव्यार्थपदसामानाधिकरण्यम् , एकद्रव्यनिष्ठम् , उक्तसामानाधिकरण्यत्वात् , सोऽयमितिवदित्यनुमानात्प्रवेशश्रुतेश्च ब्रह्मैव जीवो निश्चित इति हेतुसिद्धिरित्यर्थः ।
 
-**तस्माद् इति ।**  
-ब्रह्माभिन्नत्व-फलं निगमयति -  
-तस्माद् इति ।
-</details>
+ब्रह्माभिन्नत्वफलं निगमयति -  
+**तस्मादिति ।**
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-सित्तान्दम्: इव्विदम् एऱ्पडुम्बोदु सॊल्लप् पडुगिऱदु। इन्द आत्मा ञाऩस्वरूबऩ्, ऎप्पॊऴुदुम् सैदऩ्यमुळ्ळवऩ्, “इदिऩालेये” ऎदिऩालेये उण्डावदिल्लैयो, विगारमडैयाद परबिरह्ममे उबादियिऩ् सेर्क्कैयिऩाल् जीवत्तऩ्मैयुडऩ् इरुक्किऱदो। (अदऩाल्)
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-परबिरह्मत्तिऱ्कु सैदऩ्य स्वरूबमायिरुक्कुम् तऩ्मै “विज्ञानम् आऩन्दम् पिरह्मम्" (पिरुहत्। III।९-२८), 'सत्यम्, ञाऩम् ऎल्लैयऱ्ऱदु पिरह्मम्' (तैत्तिरीय। II। १-१) उळ् अऱ्ऱदु, वॆळियऱ्ऱदु, पूरावा युळ्ळदु, पिरक्ञाऩक्कट्टिये (पिरुहत्। IV।५-१३) ऎऩ्बदु मुदलाऩ सुरुदिगळिल् सॊल्लप्पट्टिरुक्किऱदु पिरसित्तम्। अन्द परबिरह्ममे जीवऩ् ऎऩ्ऱाल्, अदिलिरुन्दु ़ जीवऩुक्कुम्गूड ऎप्पॊऴुदुम् सैदऩ्य स्वरूबमायिरुक्कुम् तऩ्मै, अक्ऩिक्कु उष्णत् तऩ्मै, पिरगासम्बोल, ऎऩ्ऱु अऱियप्पडुगिऱदु।
+न केवलं नित्यचैतन्यब्रह्मत्वाज्जीवस्य नित्यचैतन्यत्वं किन्तु स्वप्रकाशत्वश्रवणादपीत्याह -  
+**विज्ञानेति ।**
 </details>
 </details>
 
@@ -378,9 +353,24 @@ In the chapter treating of that which consists of knowledge, there are, moreover
 From the soul's essential nature being intelligence it does not follow that the senses are useless; for they serve the purpose of determining the special object of each sense, such as smell and so on. This is expressly declared by scripture, 'Smell is for the purpose of perceiving odour' (Cḥ. Up. VIII, 12, 4).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: If the soul be eternal consciousness by its very nature, then the senses of smell etc. become superfluous.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विज्ञानमयप्रक्रियायां च श्रुतयो भवन्ति — ‘असुप्तः सुप्तानभिचाकशीति’ (बृ. उ. ४। ३। ११) ‘अत्रायं पुरुषः स्वयंज्योतिर्भवति’ (बृ. उ. ४। ३। ९) इति, ‘न हि विज्ञातुर्विज्ञातेर्विपरिलोपो विद्यते’ (बृ. उ. ४। ३। ३०) इत्येवंरूपाः । ‘अथ यो वेदेदं जिघ्राणीति स आत्मा’ (छा. उ. ८। १२। ४) इति च — सर्वैः करणद्वारैः ‘इदं वेद, इदं वेद’ इति विज्ञानेनानुसन्धानात् तद्रूपत्वसिद्धिः। नित्यचैतन्यस्वरूपत्वे घ्राणाद्यानर्थक्यमिति चेत् , न, गन्धादिविषयविशेषपरिच्छेदार्थत्वात्। तथा हि दर्शयति — ‘गन्धाय घ्राणम्’ इत्यादि ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+विज्ञानमयऩै (जीवऩै) सॊल्लुम् पिरगरणङ्गळिल् कूड "तूङ्गामलिरुन्दुगॊण्डु तूङ्गु पवैगळै पिरगासप्पडुत्तुगिऱाऩ्" (पिरुहत्।IV३-११), "इङ्गु इन्द पुरुषऩ् स्वयम् ज्योदिसाग इरुक्कि : ऱाऩ्” (पिरुहत्।IV।३-९) ऎऩ्ऱुम्, "अऱिगिऱवऩुडैय अऱिविऱ्कु अऴिवु किडैयादल्लवा” (पिरुहत्।IV।३-३०) ऎऩ्बदु पोल सुरुदिगळ् इरुक्किऩ्ऱऩ। “इऩि, ऎवऩ् इदै मुगरुगिऱेऩ् ऎऩ्ऱु अऱिगिऱाऩो अवऩ् आत्मा” (सान्।VIII।१२-४) ऎऩ्ऱु ऎल्ला इन्दिरियङ्गळ् वऴियाग इदै अऱिगिऱेऩ् इदै अऱिगिऱेऩ् ऎऩ्ऱु अऱिवुडऩ् कूड अऩुसन्दाऩम् वरुवदाल् ञाऩ स्वरूबमागवेयि रुक्कुम् तऩ्मै सित्तिक्किऱदु।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+सैदऩ्यम् ऎप्पॊऴुदुमुळ्ळ स्वरूबमायिरुन्दाल् मूक्कु मुदलिय इन्दिरियङ्गळुक्कु पिरयोजऩमिल् लैये? ऎऩ्ऱाल् अप्पडियल्ल। कन्दम् मुदलिय विसेष विषयङ्गळिऩ् विरुत्ति एऱ्पडुवदै पिरयोजऩमायु टैयदाल् अप्पडिये “कन्दत्तिऱ्काग (कन्द विषयमाऩ मऩोविरुत्तिक्काग) मूक्कु" ऎऩ्बदु मुदलियदु काट्टुगिऱदु।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -406,34 +396,23 @@ From the soul's essential nature being intelligence it does not follow that the 
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**विज्ञानेति ।**  
-न केवलं नित्य-चैतन्य-ब्रह्मत्वाज् जीवस्य नित्य-चैतन्यत्वं किन्तु स्व-प्रकाशत्व-श्रवणाद् अपीत्याह -  
-विज्ञानेति ।
-
+‘योऽयं विज्ञानमयः प्राणेषु’ इत्यारभ्य तत्प्रकरणस्थाः श्रुतीरात्मस्वप्रकाशत्वसाधनायोपन्यस्यन्नुक्तानुमानानां कालात्ययापदिष्टत्वमाह -  
 **असुप्त इति ।**  
-‘योऽयं विज्ञानमयः प्राणेषु’ इत्य् आरभ्य तत्-प्रकरणस्थाः श्रुतीरात्मस्व-प्रकाशत्व-साधनायोपन्यस्यन्न् उक्तानुमानानां कालात्ययापदिष्टत्वम् आह -  
-असुप्त इति ।  
-स्वयम् असुप्तो भासमान एवात्मा सुप्तान् वागादीन् उपरत-व्यापारानभिपश्यतीति यावत् ।  
-अत्रेति स्वप्नोक्तिः ।  
-न च तत्र मनसो भावात् तन्-निमित्तम् आत्मनो ज्योतिष्ट्वं तदा तस्य कर्मत्वादकरणत्वाद् इति भावः ।
+स्वयमसुप्तो भासमान एवात्मा सुप्तान्वागादीनुपरतव्यापारानभिपश्यतीति यावत् । अत्रेति स्वप्नोक्तिः । नच तत्र मनसो भावात्तन्निमित्तमात्मनो ज्योतिष्ट्वं तदा तस्य कर्मत्वादकरणत्वादिति भावः ।
 
+व्यभिचारिकरणजन्यबुद्धीनामव्यभिचारिचैतन्यं विना नियतानुसन्धानासिद्धेरात्मनो नित्यचैतन्यत्वमित्याह -  
 **अथेति ।**  
-व्यभिचारिकरण-जन्य-बुद्धीनाम् अव्यभिचारि-चैतन्यं विना नियतानुसन्धानासिद्धेर् आत्मनो नित्य-चैतन्यत्वमित्याह -  
-अथेति ।  
-आत्मा नित्य-चैतन्य-स्वभावः, स्व-सत्तायां तद् व्यतिरेक-शून्यत्वात् , ईश्वर-संवेदनवदिति भावः ।
+आत्मा नित्यचैतन्यस्वभावः, स्वसत्तायां तद्व्यतिरेकशून्यत्वात् , ईश्वरसंवेदनवदिति भावः ।
 
-**नित्येति ।**  
-प्रतिकूल-तर्क-पराहतिं शङ्कते -  
-नित्येति ।
+प्रतिकूलतर्कपराहतिं शङ्कते -  
+**नित्येति ।**
 
+आत्मनो नित्यचैतन्यत्वेऽपि स्वतोऽसङ्गतया विषयासंसर्गात्तद्विशेषयोगद्वारा तत्परिच्छेदार्थमन्तःकरणाद्यपेक्षणान्न तद्वैयर्थ्यमित्याह -  
 **नेति ।**  
-आत्मनो नित्य-चैतन्यत्वे ऽपि स्वतो ऽसङ्गतया विषया-संसर्गात् तद् विशेष-योग-द्वारा तत्-परिच्छेदार्थम् अन्तः-करणाद्य्-अपेक्षणान्न तद् वैयर्थ्यमित्याह -  
-नेति ।  
-न चासंसर्गित्वाद् एव विषय-विशेषा-संसर्गे कुतस् तद् भानं मिथोऽयोगेऽपि द्वयोर् एकान्तःकरण-संसर्गाद् युक्तत्वेन भान-सम्भवान् मुखरक्तिमगुणयोर् मिथोऽयोगेऽपि स्फटिकोपरागाधीन-सम्बन्धवद् इति भावः ।
+न चासंसर्गित्वादेव विषयविशेषासंसर्गे कुतस्तद्भानं मिथोऽयोगेऽपि द्वयोरेकान्तःकरणसंसर्गाद्युक्तत्वेन भानसम्भवान्मुखरक्तिमगुणयोर्मिथोऽयोगेऽपि स्फटिकोपरागाधीनसम्बन्धवदिति भावः ।
 
-**तथाहीति ।**  
-गन्धादि-विषय-विशेषस्य परिच्छेदस् तद् अवच्छिन्नश् चित्-प्रकाशस् तद् व्यञ्जक-जड-प्रकाशान्तःकरण-परिणामोदयार्थत्वाद् घ्राणादीनां नानर्थक्यमित्यत्र श्रौतं लिङ्गम् आह -  
-तथाहीति ।
+गन्धादिविषयविशेषस्य परिच्छेदस्तदवच्छिन्नश्चित्प्रकाशस्तद्व्यञ्जकजडप्रकाशान्तःकरणपरिणामोदयार्थत्वाद्घ्राणादीनां नानर्थक्यमित्यत्र श्रौतं लिङ्गमाह -  
+**तथाहीति ।**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -445,16 +424,6 @@ From the soul's essential nature being intelligence it does not follow that the 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 विज्ञानमयप्रक्रियायां चेति ॥ स्वयमस्रुप्तः प्रकाशमान एव सुप्तान् करणादीन् अभिपश्यतीत्यर्थः । किञ्च-विज्ञानेन लक्ष्यमाणत्वादपि न केवलं नित्यचैतन्य आत्मेत्याह-अथ यो वेदेदमिति ॥ अत्र प्रयोगः-आत्मा स्वप्रकाशः, स्वसत्तायां प्रकाशाव्यतिरेकशून्यत्वात्, सवितृवदिति । प्रतिकूलतर्क शङ्कतेनित्यचैतन्यस्वरूपत्व इति ॥ गन्धादिविषयस्य परिच्छेदो नाम गन्धादिविषयावच्छिन्नश्चित्प्रकाशः तद्व्यञ्जकजडप्रकाशान्तःकरणपरिणामोदयार्थत्वात् घ्राणादीनां नानर्थक्यमित्यर्थः । अत एव पूर्ववादिनो हेतुरसिद्धः । यच्च तेन बाधकमुक्तं तत् दूषयति-यच्चित्यदिना ॥ अन्तःकरणवृत्तियुक्ता रूपाद्यः चैतन्यस्य विषया भवन्ति । तदभावादचेतयमानं[मानता न] तु चैतन्याभावात्,
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-विज्ञानमयऩै (जीवऩै) सॊल्लुम् पिरगरणङ्गळिल् कूड "तूङ्गामलिरुन्दुगॊण्डु तूङ्गु पवैगळै पिरगासप्पडुत्तुगिऱाऩ्" (पिरुहत्।IV३-११), "इङ्गु इन्द पुरुषऩ् स्वयम् ज्योदिसाग इरुक्कि : ऱाऩ्” (पिरुहत्।IV।३-९) ऎऩ्ऱुम्, "अऱिगिऱवऩुडैय अऱिविऱ्कु अऴिवु किडैयादल्लवा” (पिरुहत्।IV।३-३०) ऎऩ्बदु पोल सुरुदिगळ् इरुक्किऩ्ऱऩ। “इऩि, ऎवऩ् इदै मुगरुगिऱेऩ् ऎऩ्ऱु अऱिगिऱाऩो अवऩ् आत्मा” (सान्।VIII।१२-४) ऎऩ्ऱु ऎल्ला इन्दिरियङ्गळ् वऴियाग इदै अऱिगिऱेऩ् इदै अऱिगिऱेऩ् ऎऩ्ऱु अऱिवुडऩ् कूड अऩुसन्दाऩम् वरुवदाल् ञाऩ स्वरूबमागवेयि रुक्कुम् तऩ्मै सित्तिक्किऱदु।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-सैदऩ्यम् ऎप्पॊऴुदुमुळ्ळ स्वरूबमायिरुन्दाल् मूक्कु मुदलिय इन्दिरियङ्गळुक्कु पिरयोजऩमिल् लैये? ऎऩ्ऱाल् अप्पडियल्ल। कन्दम् मुदलिय विसेष विषयङ्गळिऩ् विरुत्ति एऱ्पडुवदै पिरयोजऩमायु टैयदाल् अप्पडिये “कन्दत्तिऱ्काग (कन्द विषयमाऩ मऩोविरुत्तिक्काग) मूक्कु" ऎऩ्बदु मुदलियदु काट्टुगिऱदु।
 </details>
 </details>
 
@@ -479,9 +448,29 @@ The absence of actual intelligising is due to the absence of objects, not to the
 The reasoning of the Vaiśeshikas and others is, as contradicting scripture, merely fallacious, and we therefore decide that eternal intelligence is the essential nature of the soul.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: No, for the senses are meant for perceiving the particular objects of smell etc. And this is shown by saying, “The sense of smell is meant for perceiving smell” (Ch. VIII. xii. 4) etc. As for the objection that the people in sleep etc. have no awareness, that is answered by the Upaniṣad itself when it says with regard to the sleeping man, “That (the soul) does not see in that state is because, although seeing then, it does not see; for the vision of the witness can never be lost, because it is immortal. But (then) no second thing exists there separate from it which it can see” (Bṛ. IV. iii. 23), etc. This is what is meant: This appearance of absence of awareness is owing to the absence of objects of knowledge, but not owing to the absence of consciousness. It is like the non-manifestation of light, spread over space, owing to the absence of things on which it can be reflected, but not owing to its own absence. And the arguments of the Vaiśeṣikas and others are falsified because of their opposition to Vedic texts. Hence we confirm that the soul is eternal consciousness by its very nature.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यत्तु सुप्तादयो न चेतयन्त इति, तस्य श्रुत्यैव परिहारोऽभिहितः , सुषुप्तं प्रकृत्य — ‘यद्वै तन्न पश्यति पश्यन्वै तन्न पश्यति; न हि द्रष्टुर्दृष्टेर्विपरिलोपो विद्यतेऽविनाशित्वात्; न तु तद्द्वितीयमस्ति ततोऽन्यद्विभक्तं यत्पश्येत्’ (बृ. उ. ४। ३। २३) इत्यादिना। एतदुक्तं भवति — विषयाभावादियमचेतयमानता, न चैतन्याभावादिति — यथा वियदाश्रयस्य प्रकाशस्य प्रकाश्याभावादनभिव्यक्तिः, न स्वरूपाभावात् — तद्वत्। वैशेषिकादितर्कश्च श्रुतिविरोध आभासीभवति। तस्मान्नित्यचैतन्यस्वरूप एव आत्मेति निश्चिनुमः ॥ १८ ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+तूङ्गुगिऱवऩ् मुदलाऩवर्गळ् अऱियविल्लैये ऎऩ्ऱु ऎदुवो अदऱ्कु परिहारम् सुरुदियिऩालेये सॊल्लप्पट्टिरुक्किऱदु। नऩ्ऱाग तूङ्गुगिऱवऩैप् पऱ्ऱि ‘अदै पार्क्कविल्लै ऎऩ्बदु ऎदुवो, अदै पार्त्तुक् कॊण्डु ताऩे पार्क्कविल्लै। पार्क्किऱवऩुडैय पार्वैक्कु अऴिवु किडैयादल्लवा? नासमडैयुम् तऩ्मै इल्लाददिऩाल् अवऩैविड वेऱाग पिरिन्ददाग ऎदै पार्प्पाऩो अव्विद अन्द इरण्डावदु वस्तु इल्लैये” (पिरुहत्। V। ३-२३) ऎऩ्बदु मुदलियदाल्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इदु सॊऩ्ऩदाग आगिऱदु; इन्द अऱियाम लिरुक्कुम् तऩ्मै विषयमिल्लाददिऩाल्, सैदऩ्य मिल्लाददिऩाल् अल्ल, ऎऩ्ऱु। आगासत्तै आसिरयित् तिरुक्किऱ पिरगासत्तिऱ्कु पिरगासिक्कप्पडुवदु इल्लाद तिऩाल् तॆरियामलिरुक्कुम् तऩ्मै, स्वरूबम् इल्लाद तिऩाल् अल्ल, ऎऩ्बदु ऎप्पडियो अदैप्पोल, वैसेषिगर् मुदलाऩवर्गळिऩ् तर्क्कमो सुरुदिक्कु विरोदमायिरुप्पदाल् आबासमाग (वास्तवमिल्ला तदाग) आगि विडुगिऱदु।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+आगैयाल् आत्मा ऎप्पॊऴुदुमुळ्ळ सैदऩ्यत्तै स्वरूबमायुडैयवर् ऎऩ्ऱु निच्चयिक्किऱोम्।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -509,51 +498,28 @@ The reasoning of the Vaiśeshikas and others is, as contradicting scripture, mer
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**यत्त्विति ।**  
-स्व-सत्तायां तद् अव्यभिचारित्वाद् इति हेतोरसिद्धिं परिहर्तुं परोक्तं तद् व्यभिचारित्व-हेतुमनुवदति -  
-यत्त्विति ।
+स्वसत्तायां तदव्यभिचारित्वादिति हेतोरसिद्धिं परिहर्तुं परोक्तं तद्व्यभिचारित्वहेतुमनुवदति -  
+**यत्त्विति ।**
 
-**तस्येति ।**  
-स्वकीय-हेतोर् असिद्धिमुद्धरन्परकीय-हेतोर् आगम-विरोधम् आह -  
-तस्येति ।
+स्वकीयहेतोरसिद्धिमुद्धरन्परकीयहेतोरागमविरोधमाह -  
+**तस्येति ।**
 
-**नहीति ।**  
-पश्यन्नित्येतद्-उपपादयति -  
-नहीति ।
+पश्यन्नित्येतदुपपादयति -  
+**नहीति ।**
 
-**न त्विति ।**  
 न पश्यतीत्युक्तं व्यनक्ति -  
-न त्विति ।
+**न त्विति ।**
 
-**एतद् इति ।**  
-पश्यन् न पश्यतीति विरोधमाशङ्क्याह -  
-एतद् इति ।
+पश्यन्न पश्यतीति विरोधमाशङ्क्याह -  
+**एतदिति ।**
 
-**यथेति ।**  
 विषयाभावादचेतयमानत्वं दृष्टान्तेन स्पष्टयति -  
-यथेति ।
+**यथेति ।**
 
-**वैशेषिकादीति ।**  
-वस्तुत्वादि-हेतोर् अनित्य-चैतन्यत्व-सिद्धाव् आत्मनश् चिद्-रूपता कुतः स्याद् इत्याशङ्क्याह -  
-वैशेषिकादीति ।
+वस्तुत्वादिहेतोरनित्यचैतन्यत्वसिद्धावात्मनश्चिद्रूपता कुतः स्यादित्याशङ्क्याह -  
+**वैशेषिकादीति ।**
 
-**तस्माद् इति ॥ १८ ॥**  
-आत्म-चैतन्यस्यागन्तुकत्वे मानाभावात् तस्य नित्य-चैतन्यत्वे पश्यन्नित्यादि-श्रुतीनां स्व-प्रकाशत्व-श्रुत्य्-अनुसारेण नयनाद् अन्योन्यमविरोधान् नित्य-चैतन्ये प्रत्यग्-ब्रह्मणि समन्वय-सिद्धिरित्युपसंहरति -  
-तस्माद् इति ॥ १८ ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-तूङ्गुगिऱवऩ् मुदलाऩवर्गळ् अऱियविल्लैये ऎऩ्ऱु ऎदुवो अदऱ्कु परिहारम् सुरुदियिऩालेये सॊल्लप्पट्टिरुक्किऱदु। नऩ्ऱाग तूङ्गुगिऱवऩैप् पऱ्ऱि ‘अदै पार्क्कविल्लै ऎऩ्बदु ऎदुवो, अदै पार्त्तुक् कॊण्डु ताऩे पार्क्कविल्लै। पार्क्किऱवऩुडैय पार्वैक्कु अऴिवु किडैयादल्लवा? नासमडैयुम् तऩ्मै इल्लाददिऩाल् अवऩैविड वेऱाग पिरिन्ददाग ऎदै पार्प्पाऩो अव्विद अन्द इरण्डावदु वस्तु इल्लैये” (पिरुहत्। V। ३-२३) ऎऩ्बदु मुदलियदाल्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इदु सॊऩ्ऩदाग आगिऱदु; इन्द अऱियाम लिरुक्कुम् तऩ्मै विषयमिल्लाददिऩाल्, सैदऩ्य मिल्लाददिऩाल् अल्ल, ऎऩ्ऱु। आगासत्तै आसिरयित् तिरुक्किऱ पिरगासत्तिऱ्कु पिरगासिक्कप्पडुवदु इल्लाद तिऩाल् तॆरियामलिरुक्कुम् तऩ्मै, स्वरूबम् इल्लाद तिऩाल् अल्ल, ऎऩ्बदु ऎप्पडियो अदैप्पोल, वैसेषिगर् मुदलाऩवर्गळिऩ् तर्क्कमो सुरुदिक्कु विरोदमायिरुप्पदाल् आबासमाग (वास्तवमिल्ला तदाग) आगि विडुगिऱदु।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-आगैयाल् आत्मा ऎप्पॊऴुदुमुळ्ळ सैदऩ्यत्तै स्वरूबमायुडैयवर् ऎऩ्ऱु निच्चयिक्किऱोम्।
+आत्मचैतन्यस्यागन्तुकत्वे मानाभावात्तस्य नित्यचैतन्यत्वे पश्यन्नित्यादिश्रुतीनां स्वप्रकाशत्वश्रुत्यनुसारेण नयनादन्योन्यमविरोधान्नित्यचैतन्ये प्रत्यग्ब्रह्मणि समन्वयसिद्धिरित्युपसंहरति -  
+**तस्मादिति ॥ १८ ॥**
 </details>
 </details>

@@ -15,23 +15,6 @@ title = "०५ वायुक्रियाधिकरणम्"
 9. (The chief prāṇa is) neither air nor function, on account of its being mentioned separately.
 </details>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-Now is being considered the nature of this chief Prāṇa. When on this subject, the apparent view is that prāṇa is air according to the Upaniṣad: "That which is Prāṇa is air, and that air is of five kinds: outgoing breath, incoming breath, that which is spread over the whole body, that which moves upward, and that which digests." Or the conclusion may be that Prāṇa is the combined activity of all the organs, as it is believed by another school of thought (Sāṁkhyas). For the followers of that school speak thus: "The five kinds of vāyu (air), counting from Prāṇa, are merely the combined activities of the organs." Vedāntin: With regard to this the answer is: "Prāṇa is neither air nor any function (of the organs)." Why? "Because it is taught separately." For example, Prāṇa is spoken of separately from air in, "Prāṇa indeed is a quadrant of Brahman; it shines and scatters heatfootnote{Becomes manifest and active in its own sphere.} with air as its light" (Ch. III. xviii. 4). Had Prāṇa been the same as air, it would not have been mentioned separately from air. Similarly Prāṇa is spoken of separately from the activities of the organs, for after enumerating the organs of speech and the rest one by one, instruction is given about Prāṇa separately at various places. Since one who functions and the function itself are non-different, therefore Prāṇa would not have been spoken of separately if it were a mere function of the organs. Besides, we should take into consideration the instructions about Prāṇa separately from air and the functions as contained in such texts as: "From Him originates Prāṇa as well as the mind and all the organs, space, and air" (Mu. II. i. 3). Moreover, it is not a possibility that all the organs should have a single combined function, for each one has its individual function, and a collection of things cannot have any such independent activity.
-
-Opponent: This can be possible on the analogy of moving a cage. Just as eleven birds living in the same cage can have their well-determined individual activities, and yet in their combination may shake the cage, similarly, though the eleven organs contained in the same body have their well-defined individual functions, yet in their combination they perform a function which is called Prāṇa.
-
-Vedāntin: The answer is, no. In the illustration, it is quite possible for the birds to shake the cage in their combination, endowed as they are with some individual subsidiary activities conducive to the shaking of the cage; for this is a matter of experience. But in the case under discussion, it is not reasonable to hold that the organs, possessed of the subsidiary (individual) functions of hearing etc., should perform in their combination the function of Prāṇa (viz living), because there is no proof in support of this, and because the function of living is quite different in nature from those of hearing etc.footnote{There is nothing to prove that the ears etc. act in a way to produce life. Also there is no proof that all of them act simultaneously.} Moreover, the declaration of the superiority etc. of Prāṇa, and the taking up of positions subordinate to it by speech etc., do not fit in with a Prāṇa conceived of as a mere function of the organs. Therefore (the chief) Prāṇa is different both from air and the functions (of the organs).
-
-Opponent: How then can there be such a text as: "That which is Prāṇa is air" (Bṛ. III. i. 5)?
-
-Vedāntin: The answer is: It is the selfsame air itself that, after entering the body and assuming five aspects, and existing there with some specialized features (not present in common air), is called by the word Prāṇa; but it is neither a different principle nor is it mere air. Hence there is no conflict between the texts showing identity and difference.
-
-Opponent: It may well be then that just like the soul, (the chief) Prāṇa also becomes independent in this body by virtue of its own predominance and the acceptance of secondary positions by the organs of speech and the rest. It is in accordance with this that many kinds of glory of Prāṇa are mentioned by the Vedic texts, such for instance as: "When the organs go to sleep, Prāṇa alone keeps awake"; "Prāṇa alone is not overpowered by death" (Bṛ. I. v. 21); "Prāṇa is the place of merger" (Ch. IV. iii. 3), for it withdraws into itself the organs of speech etc.; "Prāṇa protects the other organs like a mother her sons" (Pr. II. 13). Hence there arises the possibility of Prāṇa too having independence like the soul.
-
-Vedāntin: That position is being refuted.
-</details>
-
 <details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
 
 (The chief Prâna) is neither air nor any function (of the organs) on account of its being mentioned separately.
@@ -60,6 +43,17 @@ The Sutra refutes these views and says that Prâna is a separate principle, for 
 "सामान्यकरणवृत्तिः प्राणाद्या वायवः पञ्च" इति ।  
 तस्मात् - न तत्त्वान्तरं प्राणः ॥  
 इति प्राप्ते, ब्रूमः - "प्राण एव ब्रह्मणश्चतुर्थः पादः, स वायुना ज्योतिषा भाति (च तपति च ) इति" श्रुत्यन्तरे चतुष्पाद्ब्रह्मोपासनप्रसङ्गेनाऽऽध्यात्मिकप्राणस्याऽऽधिदैविकवायोश्चानुग्राह्यानुग्राहकरूपेण भेदः स्पष्टमेव निर्दिष्टः । अतः - "यः प्राणः स वायुः" इत्येकत्वश्रुतिः कार्यकरणयोरभेदवृत्त्या नेतव्या । यत्तु - साङ्ख्यैरुक्तम् । तदसत् , इन्द्रियाणां सामान्यवृत्त्यसम्भवात् । पक्षिणां तु चालनान्येकविधानि पञ्जरचालनस्यानुकूलानि, न तु तथेन्द्रियाणां दर्शनश्रवणगमनादिव्यापारा एकविधाः । नापि देहचालनानुकूलाः । तस्मात् - तत्त्वान्तरं प्राणः - इति परिशिष्यते ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+तत्र मुख्यप्राणः किं वायुरेव, उतेन्द्रियव्यापार, आहोस्विद् वायुविशेष इति सन्देहे ऽयः प्राणः स वायुःऽ इति ऽएतस्माज्जायते प्राणो मनः सर्वेन्द्रियाणि चऽ (मु. २-१-३) इति प्राणभेदाभेदश्रुत्योरुभयोर्विरोधे मुख्यार्थत्वासम्भवेन स्तोककल्पनानुरोधाद् भेदश्रुतेर्गौणत्वे वायुरेव प्राण इत्येकः पूर्वः पक्षः । भेदश्रुत्यवष्टम्भेऽपि धर्मिभेदाद् धर्मभेदो लघीयानिति न्यायेन सर्वेन्द्रियव्यापार एव प्राण इत्यपरः पूर्वः पक्षः । सिद्धान्तस्तु न वायुक्रिये, मुख्यप्राणो न वायुर्नापि क्रियेन्द्रियव्यापारः, किन्तु वायुविशेष एव, कुतः, ऽस वायुना ज्योतिषाऽ (छा. ३-१-८४) इति पृथगुपदेशात् । तथा ऽएतस्माज्जायते प्राणऽ इत्यादिना करणेभ्यः पृथगुपदेशात् । न हीन्द्रियव्यापारस्यैव सत इन्द्रियेभ्यः पृथगुपदेशो युज्यते । तस्माद्वायुविशेषोऽयमध्यात्मभावापन्नः पञ्चवृत्तिः प्राणः । ततश्च न श्रुत्योर्विरोध इति सिद्धम् ।
+इन्द्रियव्यापारः प्राणो न चेत्, तर्हि तस्येन्द्रियवत् करणत्वानङ्गीकाराज्जीववत् स्वातन्त्र्यं स्यादित्यत आह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+वायुमात्रं क्रिया मिलितेन्द्रियवृत्तिश्च न मुख्यः प्राणः । ‘यः प्राणः स वायुः’ इत्यस्य वायुमात्राभेदाबोधकत्वेन ‘जायते प्राणः’ इत्यादौनि-
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -160,12 +154,6 @@ The Sutra refutes these views and says that Prâna is a separate principle, for 
 न वायुक्रिये पृथग् उपदेशात् ।
 </details>
 
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-मुख्य-प्राणोत्पत्ति-चिन्तानन्तरं तत्-स्वरूपं चिन्तयति -  
-नेत्यादिना ।
-</details>
-
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 प्रकटार्थविवरणम् सूत्रकारः "श्रेष्ठश्च" इति सूत्रयामासेत्याशङ्क्याह — श्रेष्ठ इति चेति ॥ श्रुतिं योजयति — श्रेष्ठश्च प्राण इत्यादिना ॥ न वायुक्रिये पृथगुपदेशात् ॥ एवं प्राणस्योत्पत्तिं निरूप्य स्वभावविशेषं निरूपयितुमुपक्रमत इत्याहस पुनरिति ॥ पूर्वपक्षमाह — तत्र प्राप्तमिति ॥ सांख्याभिप्राण्ये पूर्वपक्ष इत्याह — अथ वेति ॥ सिद्धान्तसूत्रमवतारयति — अत्रोच्यत इति ॥
@@ -182,36 +170,12 @@ The Sutra refutes these views and says that Prâna is a separate principle, for 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
-
-But (Prâna is subordinate to the soul) like eyes etc. on account of (its) being taught with them and for other reasons.
-
-चक्षुरादिवत् Like eyes etc. तु but तत्-सह-शिष्ट्यादिभ्यः on account of (its) being taught with them and other reasons.
-
-If the vital force is a separate entity from the organs, which are subordinate to it, then it, like the soul, must also be independent in the body. The Sutra refutes this and says that the vital force is subordinate to the soul. Why? Because in the conversation of the Prânas which we find in the Upanishads it is mentioned along with the sense-organs. Now in such grouping only those of a class are grouped together. So the vital force, like the organs, is subordinate to the soul. The other reasons referred to in the Sutra are its being composed of parts, its being insentient, and so on.
-</details>
-
 <details><summary>मूलम्</summary>
 
 वायुर्वाऽक्षक्रिया वाऽन्यो वा प्राणः श्रुतितोऽनिलः ॥  
 सामान्येन्द्रियवृत्तिर्वा साङ्ख्यैरेवमुदीरणात् ॥ ९ ॥  
 भाति प्राणो वायुनेति भेदोक्तेरेकताश्रुतिः ॥  
 वायुजत्वेन सामन्यवृत्तिर्नाक्षेष्वतोऽन्यता ॥ १० ॥
-</details>
-
-<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
-
-तत्र मुख्यप्राणः किं वायुरेव, उतेन्द्रियव्यापार, आहोस्विद् वायुविशेष इति सन्देहे ऽयः प्राणः स वायुःऽ इति ऽएतस्माज्जायते प्राणो मनः सर्वेन्द्रियाणि चऽ (मु. २-१-३) इति प्राणभेदाभेदश्रुत्योरुभयोर्विरोधे मुख्यार्थत्वासम्भवेन स्तोककल्पनानुरोधाद् भेदश्रुतेर्गौणत्वे वायुरेव प्राण इत्येकः पूर्वः पक्षः । भेदश्रुत्यवष्टम्भेऽपि धर्मिभेदाद् धर्मभेदो लघीयानिति न्यायेन सर्वेन्द्रियव्यापार एव प्राण इत्यपरः पूर्वः पक्षः । सिद्धान्तस्तु न वायुक्रिये, मुख्यप्राणो न वायुर्नापि क्रियेन्द्रियव्यापारः, किन्तु वायुविशेष एव, कुतः, ऽस वायुना ज्योतिषाऽ (छा. ३-१-८४) इति पृथगुपदेशात् । तथा ऽएतस्माज्जायते प्राणऽ इत्यादिना करणेभ्यः पृथगुपदेशात् । न हीन्द्रियव्यापारस्यैव सत इन्द्रियेभ्यः पृथगुपदेशो युज्यते । तस्माद्वायुविशेषोऽयमध्यात्मभावापन्नः पञ्चवृत्तिः प्राणः । ततश्च न श्रुत्योर्विरोध इति सिद्धम् ।
-इन्द्रियव्यापारः प्राणो न चेत्, तर्हि तस्येन्द्रियवत् करणत्वानङ्गीकाराज्जीववत् स्वातन्त्र्यं स्यादित्यत आह—
-</details>
-
-<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
-
-श्रेष्ठो वायुरूपोऽपि प्राणो जायते श्रेष्ठत्वं प्राणसंवादरीत्या निषेधश्रुतिस्तस्याप्यानीदित्यस्य स्वधाशब्दितमायासहितस्य ब्रह्मणः स्थितिरूपजीवनमात्रार्थकत्वात्प्राणजन्मश्रुतेर्मुख्यत्वात् ।
-(४)
-‘यः प्राणः स वायुः’ इत्यत्र वायुमात्रस्यैव प्राणत्वोक्तेः ‘जायते प्राणो मनः सर्वेन्द्रियाणि च खं वायुः’ [मु० २ ।
-
-वायुमात्रं क्रिया मिलितेन्द्रियवृत्तिश्च न मुख्यः प्राणः । ‘यः प्राणः स वायुः’ इत्यस्य वायुमात्राभेदाबोधकत्वेन ‘जायते प्राणः’ इत्यादौनि-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -265,45 +229,6 @@ Or else the pūrvapaksha may be formulated according to the view of another phil
 स पुनर्मुख्यः प्राणः किंस्वरूप इति इदानीं जिज्ञास्यते। तत्र प्राप्तं तावत् — श्रुतेः वायुः प्राण इति। एवं हि श्रूयते — ‘यः प्राणः स वायुः स एष वायुः पञ्चविधः प्राणोऽपानो व्यान उदानः समानः’ इति। अथवा तन्त्रान्तरीयाभिप्रायात् समस्तकरणवृत्तिः प्राण इति प्राप्तम्; एवं हि तन्त्रान्तरीया आचक्षते — ‘सामान्या करणवृत्तिः प्राणाद्या वायवः पञ्च’ इति ॥
 </details>
 
-<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
-
-**तत्रेति ।**  
-मुख्यः प्राणः किं वायु-मात्रम् उत करणानां साधारण-व्यापार आहो स्वित् तत्त्वान्तरम् इति वायु-प्राणयोर् भेदाभेद-श्रुतीनां मिथो-विरोधात् संशये पूर्व-पक्षम् आह -  
-तत्रेति ।
-
-**अथवेति ।**  
-द्वितीयं साङ्ख्य-पूर्व-पक्षम् आह -  
-अथवेति ।
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**स इति ।**  
-अधिकरण-तात्पर्यम् आह -  
-स इति ।  
-मुख्य-प्राणो वायु-मात्रं वा करण-वृत्तिर् वा तत्त्वान्तरं वेति विप्रतिपत्त्या सन्दिह्य तत्त्वान्तरत्वं निर्धार्यत इत्य् अर्थः ।  
-अत्र च भेदाभेद-श्रुति-विरोध-निषेधेन वाय्वाद्य्–अतिरिक्त-प्राण-कारणे ब्रह्मणि समन्वय-साधनात् पादादि-सङ्गतिः ।  
-पूर्व-पक्षे भेदाभेद-श्रुत्योर् मिथो विरोधाद् उक्त-समन्वयासिद्धिः ।  
-सिद्धान्ते तदविरोधात् तत्-सिद्धिः ।  
-यद् वा पूर्व-पक्षे वायु-मात्राद् इन्द्रिय-मात्राद् वा त्वम् अर्थस्य विवेकः ।
-
-**तत्रेति ।**  
-सिद्धान्ते तत्त्वान्तरात् प्राणात् तद् विवेक इत्यङ्गीकृत्य पूर्वपक्षम् आह -  
-तत्रेति ।
-
-**एवं हीति ।**  
-अभेद-श्रुतिर् इव भेद-श्रुतिर् अपि स वायुनेत्याद्या प्राणस्य वायोर् अस्तीत्याशङ्क्योभयोर् मुख्यत्वा-सिद्धेस् तोक-कल्पनानुरोधाद्गौणी भेद-श्रुतिर् इति मत्वाह -  
-एवं हीति ।
-
-**अथवेति ।**  
-भेद-श्रुत्य्-अवष्टम्भे ऽपि ‘धर्मिभेदाद् धर्म-भेदो लघीयान्’ इति न्यायेन वागादीनां सम्भूय देह-चालनादि-हेतु-सामान्य-व्यापार-सम्भवान्न प्राणाख्यं पदार्थान्तरं कल्प्यं, गौरवाद् इन्द्रिय-वृत्तितया तद् भेदस्यापि वक्तुं शक्यत्वाद् इति पक्षान्तरम् आह -  
-अथवेति ।
-
-**एवंं हीति ।**  
-तन्त्रान्तरीयाभिप्रायं विवृणोति -  
-एवंं हीति ।
-</details>
-
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 (पुल्लाङ्गुऴलिऩ् ओट्टैक्कुळ् इरुक्कुम् वायु पोल् मुगत्तिऱ्कुळ् इरुक्कुम् वायुदाऩ् पिराणऩा, अल्लदु ऎल्ला इन्दिरियङ्गळुक्कुम् पॊदुवाऩ सॆयल्दाऩ् पिराणऩ् ऎऩ्ऱु सॊल्लप्पडुगिऱदा, अल्लदु पिराणऩ् तऩिप्पट्टदाऩ वस्तुवा ऎऩ्ऱु सन्देहम्।
@@ -327,6 +252,42 @@ Or else the pūrvapaksha may be formulated according to the view of another phil
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 पूर्वबक्षम्: अङ्गु सुरुदियिलिरुन्दु पिराणऩ् वायु ऎऩ्ऱु एऱ्पडुगिऱदु। "ऎदु पिराणऩो अदु वायु। अन्द इन्द वायु पिराणऩ्, अबाऩऩ्, वियाऩऩ्, उदाऩऩ्, समाऩऩ् ऎऩ्ऱु ऐन्दु विदम्” ऎऩ्ऱल्लवा सॊल्लप्पडुगिऱदु! अल्लदु वेऱु सास्तिरङ्गळिऩ् अबिप्पिरायप्पडि ऎल्ला इन्दिरियङ्गळुडैय पॊदुवाऩ सॆयल् पिराणऩ् ऎऩ्ऱु एऱ्पडुगिऱदु। इव्विदमल्लवा वेऱु सास्तिरगारर्गळ् सॊल्लुगिऱार्गळ्,"पॊदु वायुळ्ळ इन्दिरियङ्गळिऩ् सॆयल्बिराणऩ् मुदलाऩ ऐन्दु वायुक्कळ्” ऎऩ्ऱु।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
+
+**तत्रेति ।**  
+मुख्यः प्राणः किं वायु-मात्रम् उत करणानां साधारण-व्यापार आहो स्वित् तत्त्वान्तरम् इति वायु-प्राणयोर् भेदाभेद-श्रुतीनां मिथो-विरोधात् संशये पूर्व-पक्षम् आह -  
+तत्रेति ।
+
+**अथवेति ।**  
+द्वितीयं साङ्ख्य-पूर्व-पक्षम् आह -  
+अथवेति ।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+मुख्यप्राणोत्पत्तिचिन्तानन्तरं तत्स्वरूपं चिन्तयति -  
+**नेत्यादिना ।**
+
+अधिकरणतात्पर्यमाह -  
+**स इति ।**  
+मुख्यप्राणो वायुमात्रं वा करणवृत्तिर्वा तत्त्वान्तरं वेति विप्रतिपत्त्या सन्दिह्य तत्त्वान्तरत्वं निर्धार्यत इत्यर्थः । अत्र च भेदाभेदश्रुतिविरोधनिषेधेन वाय्वाद्यतिरिक्तप्राणकारणे ब्रह्मणि समन्वयसाधनात्पादादिसङ्गतिः । पूर्वपक्षे भेदाभेदश्रुत्योर्मिथो विरोधादुक्तसमन्वयासिद्धिः । सिद्धान्ते तदविरोधात्तत्सिद्धिः । यद्वा पूर्वपक्षे वायुमात्रादिन्द्रियमात्राद्वा त्वमर्थस्य विवेकः ।
+
+सिद्धान्ते तत्त्वान्तरात्प्राणात्तद्विवेक इत्यङ्गीकृत्य पूर्वपक्षमाह -  
+**तत्रेति ।**
+
+अभेदश्रुतिरिव भेदश्रुतिरपि स वायुनेत्याद्या प्राणस्य वायोरस्तीत्याशङ्क्योभयोर्मुख्यत्वासिद्धेस्तोककल्पनानुरोधाद्गौणी भेदश्रुतिरिति मत्वाह -  
+**एवं हीति ।**
+
+भेदश्रुत्यवष्टम्भेऽपि ‘धर्मिभेदाद्धर्मभेदो लघीयान्’ इति न्यायेन वागादीनां सम्भूय देहचालनादिहेतुसामान्यव्यापारसम्भवान्न प्राणाख्यं पदार्थान्तरं कल्प्यं, गौरवादिन्द्रियवृत्तितया तद्भेदस्यापि वक्तुं शक्यत्वादिति पक्षान्तरमाह -  
+**अथवेति ।**
+
+तन्त्रान्तरीयाभिप्रायं विवृणोति -  
+**एवंं हीति ।**
+
+वायुमात्रादिन्द्रियमात्राद्वा त्वमर्थस्य विवेक इति प्राप्तमनूद्य सिद्धान्तयति -  
+**अत्रेति ।**
 </details>
 </details>
 
@@ -361,9 +322,29 @@ To this we reply that the prāṇa is neither air nor the function of an organ; 
 Thus it is also mentioned separately from the functions of the organs; for the texts enumerate speech and the other organs and mention prāṇa separately from them, and the function and that to which the function belongs (the organ) are identical. If it were a mere function of an organ, it would not be mentioned separately from the organs. Other passages also in which the prāṇa is mentioned separately from air and the organs are here to be considered so, e.g. 'From him is born breath, mind, and all organs of sense, ether, air,' &c. (Mu. Up. II, 1, 3). Nor is it possible that all the organs together should have one function (and that that function should be the prāṇa); for each organ has its own special function and the aggregate of them has no active power of its own.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Now is being considered the nature of this chief Prāṇa. When on this subject, the apparent view is that prāṇa is air according to the Upaniṣad: "That which is Prāṇa is air, and that air is of five kinds: outgoing breath, incoming breath, that which is spread over the whole body, that which moves upward, and that which digests." Or the conclusion may be that Prāṇa is the combined activity of all the organs, as it is believed by another school of thought (Sāṁkhyas). For the followers of that school speak thus: "The five kinds of vāyu (air), counting from Prāṇa, are merely the combined activities of the organs." Vedāntin: With regard to this the answer is: "Prāṇa is neither air nor any function (of the organs)." Why? "Because it is taught separately." For example, Prāṇa is spoken of separately from air in, "Prāṇa indeed is a quadrant of Brahman; it shines and scatters heatfootnote{Becomes manifest and active in its own sphere.} with air as its light" (Ch. III. xviii. 4). Had Prāṇa been the same as air, it would not have been mentioned separately from air. Similarly Prāṇa is spoken of separately from the activities of the organs, for after enumerating the organs of speech and the rest one by one, instruction is given about Prāṇa separately at various places. Since one who functions and the function itself are non-different, therefore Prāṇa would not have been spoken of separately if it were a mere function of the organs. Besides, we should take into consideration the instructions about Prāṇa separately from air and the functions as contained in such texts as: "From Him originates Prāṇa as well as the mind and all the organs, space, and air" (Mu. II. i. 3). Moreover, it is not a possibility that all the organs should have a single combined function, for each one has its individual function, and a collection of things cannot have any such independent activity.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत्रोच्यते — न वायुः प्राणः, नापि करणव्यापारः। कुतः ? पृथगुपदेशात्। वायोस्तावत् प्राणस्य पृथगुपदेशो भवति — ‘प्राण एव ब्रह्मणश्चतुर्थः पादः स वायुना ज्योतिषा भाति च तपति च’ (छा. उ. ३। १८। ४) इति। न हि वायुरेव सन् वायोः पृथगुपदिश्येत। तथा करणवृत्तेरपि पृथगुपदेशो भवति, वागादीनि करणान्यनुक्रम्य तत्र तत्र पृथक्प्राणस्यानुक्रमणात् , वृत्तिवृत्तिमतोश्चाभेदात्। न हि करणव्यापार एव सन् करणेभ्यः पृथगुपदिश्येत। तथा ‘एतस्माज्जायते प्राणो मनः सर्वेन्द्रियाणि च। खं वायुः’ (मु. उ. २। १। ३) इत्येवमादयोऽपि वायोः करणेभ्यश्च प्राणस्य पृथगुपदेशा अनुसर्तव्याः ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+सित्तान्दम्: इङ्गु सॊल्गिऱोम्; पिराणऩ् वायु अल्ल, इन्दिरियङ्गळुडैय सॆयलुम् अल्ल, एऩ्? वेऱाग उबदेसित्तिरुप्पदाल्, वायुवैक्काट्टिलुम् वेऱाग पिराणऩुक्कु उबदेसम् इरुक्किऱदु। “पिराणऩ् ताऩ् पिरह्मत्तिऩ् नाऩ्गावदु पादम् ; अदु वायुवागिऱ ज्योदियिऩाल् पिरगासिक्किऱदु तबिक्किऱदु” (सान्।III;१८-४) ऎऩ्ऱु, वायुवागवे इरुप्पदु वायुवुक्कु वेऱाग उबदेसिक्कप्पडादु अल्लवा?
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अप्पडिये इन्दिरियङ्गळुडैय विरुत्तिक्कुम् वेऱाग उबदेसम् इरुक्किऱदु। वाक्कु मुदलाऩ इन्दिरि यङ्गळै आरम्बित्तु अङ्गङ्गु वेऱाग पिराणऩैच् चॊल्लियिरुप्पदाल् विरुत्तिक्कुम् विरुत्तियैयुडैय तिऱ्कुम् पेदमिल्लाददिऩालुम्। इन्दिरियङ्गळिऩ् वियाबारमागवे इरुप्पदु इन्दिरियङ्गळुक्कु वेऱाग उबदेसिक्कप्पडादु अल्लवा?
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अप्पडिये, “इदिलिरुन्दु उण्डागिऱदु पिराणऩ्, मऩस्, ऎल्ला इन्दिरियङ्गळुम्, आगासम्, वायु" (मुण्डग।II;१-३) ऎऩ्बदु मुदलाऩ, वायुवुक्कुम्, इन्दिरियङ्गळुक्कुम् वेऱाग पिराणऩुक्कु सॆय्यप् पट्टिरुक्कुम्, उबदेसङ्गळुम् अऩुसरिक्क वेण्डियवै।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -381,57 +362,28 @@ Thus it is also mentioned separately from the functions of the organs; for the t
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**अत्रेति ।**  
-वायु-मात्राद् इन्द्रिय-मात्राद् वा त्वम् अर्थस्य विवेक इति प्राप्तम् अनूद्य सिद्धान्तयति -  
-अत्रेति ।
+न वायुः प्राण इत्यत्र पृथगुपदेशहेतुं विशदयति -  
+**वायोरिति ।**  
+‘मनो ब्रह्मेत्युपासीत ‘ इत्युपक्रम्य मनोब्रह्मणो वाक्प्राणचक्षुःश्रोत्रैः पादैश्चतुष्पात्त्वमुक्तम् । मनो हि वागादिभिः स्वविषयेषु गौरिव पादैः प्रवर्तते । तत्र प्राण एव मनोब्रह्मणो वागाद्यपेक्षया चतुर्थपादः । स च वायुनाधिदैविकेन भात्यभिव्यज्यते स्वव्यापारे च तपत्युद्गच्छतीत्यर्थः ।
 
-**वायोर् इति ।**  
-न वायुः प्राण इत्य् अत्र पृथग्-उपदेशहेतुं विशदयति -  
-वायोर् इति ।  
-‘मनो ब्रह्मेत्य् उपासीत ‘ इत्य् उपक्रम्य मनो-ब्रह्मणो वाक्-प्राण-चक्षुःश्रोत्रैः पादैश् चतुष्पात्त्वम् उक्तम् । मनो हि वागादिभिः स्वविषयेषु गौर् इव पादैः प्रवर्तते । तत्र प्राण एव मनो-ब्रह्मणो वागाद्य्-अपेक्षया चतुर्थ-पादः । स च वायुनाधिदैविकेन भात्य्-अभिव्यज्यते स्व-व्यापारे च तपत्य् उद्गच्छतीत्य् अर्थः ।
+यद्यपि छान्दोग्यभाष्ये घ्राणेन्द्रियमिन्द्रियप्रकरणात्प्राण इत्युक्तं तथापि प्राणश्रुतिवशादत्र मुख्यप्राणो गृह्यते । अंशांशित्वेन भेदश्रुतिरित्याशङ्क्योपचारप्रसङ्गान्मैवमित्याह -  
+**न हीति ।**
 
-**न हीति ।**  
-यद्यपि छान्दोग्य-भाष्ये घ्राणेन्द्रियम् इन्द्रिय-प्रकरणात् प्राण इत्य् उक्तं तथापि प्राण-श्रुति-वशाद् अत्र मुख्य-प्राणो गृह्यते ।  
-अंशांशित्वेन भेद-श्रुतिर् इत्याशङ्क्योपचार-प्रसङ्गान्मैवमित्याह -  
-न हीति ।
-
+नापि करणव्यापार इत्यत्र पृथगुपदेशं हेतुं विभज्य व्याचष्टे -  
 **तथेति ।**  
-नापि करण-व्यापार इत्य् अत्र पृथग् उपदेशं हेतुं विभज्य व्याचष्टे -  
-तथेति ।  
-प्राणस्य वागादीनां च मिथः संवाद-लिङ्गेनोत्पत्ति-भेद-लिङ्गेन चेन्द्रियतद् व्यापारेभ्यो भिन्नत्व-सिद्धेर् न लाघवात् तद्-वृत्तित्वम् इत्य् अर्थः ।
+प्राणस्य वागादीनां च मिथः संवादलिङ्गेनोत्पत्तिभेदलिङ्गेन चेन्द्रियतद्व्यापारेभ्यो भिन्नत्वसिद्धेर्न लाघवात्तद्वृत्तित्वमित्यर्थः ।
 
-**वृत्तीति ।**  
-पृथग् अनुक्रमणं वृत्ति-वृत्ति-मतोर् भेदाद् इत्याशङ्क्याह -  
-वृत्तीति ।
+पृथगनुक्रमणं वृत्तिवृत्तिमतोर्भेदादित्याशङ्क्याह -  
+**वृत्तीति ।**
 
-**न हीति ।**  
-तादात्म्याद् भेदो ऽप्य् अस्तीत्याशङ्क्य भेद-वादस्याफलत्वान् मैवम् इत्याह -  
-न हीति ।
-
-**तथेति ।**  
-प्रतिज्ञा-द्वये ऽपि हेतुं विभज्य व्याख्याया-विभागेनापि व्याख्याति -  
-तथेति ।
+तादात्म्याद्भेदोऽप्यस्तीत्याशङ्क्य भेदवादस्याफलत्वान्मैवमित्याह -  
+**न हीति ।**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 एवं मुख्यप्राणमिन्द्रियाणि च निरूप्य इदानीं तेषां धर्मधर्मिभावो वा स्वातन्त्र्यं वेति निरूप्यते । तत्र क्वचिद्वायुप्राणयोरभेदः श्रुतिषु प्रतिपाद्यते । पृथगुत्पत्त्युपकार्योपकारकप्रतिपादनमुखेन तयोर्भेदः प्रतिपाद्यते । तथा च विरोधादप्रामाण्यशङ्कायां स्मृत्यनुसारेणैकदेशी साङ्ख्यो मन्यते-वायुप्राणयोर्नाभेदः । नाप्युपादानोपादेयभावः, अपि तु प्राणस्सर्वेषामिन्द्रियाणां क्रिया । तथा च प्राणस्य वायोर्भेदसूचकानि वचनानि मुख्यान्येव वायुरूपताप्रतिपादकानि चलद्रूपतया गौणानि भविष्यन्तीति । तदिदमाह-अथवा तन्त्रान्तरीयेति । यथा वायोः पृथगुपदेशान्न बाह्यवायुरेव प्राणः, एवं प्राणमनूत्क्रामन्तं सर्वे प्राणा अनूत्क्रामन्तीति मुख्यस्य प्राणस्य गौणेभ्यः प्राणेभ्यः पृथङ्निर्देशान्नेन्द्रियवृत्तिरपि प्राणः । साङ्ख्यस्मृतिस्तु श्रुतिविरोधादनादरणीया । ऽयः प्राणस्स वायुरिऽति सामानाधिकरण्यं तु वायुविकारत्वात् प्राणस्योपपद्यत इति सिद्धान्तयति-अत्रोच्यत इत्यादिना । प्राण एव ब्रह्मणश्चतुर्थ इति । अध्यात्मं मनोब्रह्मेत्युपासीतेति मनसि ब्रह्मदृष्टिं विधाय तदेतत् ब्रह्म चतुष्पादित्यपक्रम्य वाक्प्राणश्चक्षुश्श्रोत्राणि चतुरः पादान् प्रतिपाद्य प्राणारूये पादे गुणं विधातुमिदं वाक्यम् । ज्योतिषा प्राणव्यवहारोपकारिदैवतन, भाति लब्धस्वरूपतया अभिव्यक्तो भवति, तपति स्वव्यवहारसमर्थो भवति । न हि करणव्यापार इति । न च वृत्तिवृत्तिमतोरीषद्भेदस्यापि सम्भवात् पृथगुपदेशोपपत्तिरिति वाच्यम् । तमुत्क्रामन्तमित्यादौ हि प्राणोत्क्रान्त्यधीनोत्क्रान्तिमत्त्वेन इन्द्रियाण्याम्नायन्ते, नेदं प्राणस्येन्द्रियवृत्तित्वे उपपद्यते । एतस्माज्जायत इत्यादौ च इन्द्रियोत्पत्तिव्यतिरेकेण प्राणस्योत्पत्तिराम्नायते । न च वृत्तिमद्व्यतिरेकेण वृत्तेरुत्पत्तिराम्नातुमुचिता । धर्मरूपाया वृत्तेर्धर्मिणैव सिद्धत्वात् । एवं प्राणाधीनशरीरस्थितिकत्त्वादिना प्राणस्येन्द्रियभेदेनाम्नानमु । हर्तव्यम् । प्रत्येकमेकैकेति । चक्षुरादीनां हि रूपालोचनरूपा प्रत्येकवृत्तिरन्वयव्यतिरेकाभ्यामवधार्यते । चक्षुरन्वये तदन्वयात् चक्षुर्व्यतिरेके तद्व्यतिरेकाच्च, नैवं प्राणवृत्तौ व्यतिरेक उपपादयितुं शक्यते । अन्धादेश्चक्षुरादीनां प्रत्येकमभावेऽपि प्राणव्यापारदर्शनादिति भावः । पञ्जरचालनानुरूपैरिति । मिलितैः पक्षिभिः पञ्जरचलने जननीये प्रत्येकपक्षिगता व्यापाराः पञ्जरचलनानुकूलाः । रूपालोचनरूपाः प्रत्येकं चक्षुरादिव्यापारास्तु न तदनुगुणाः । सुषुप्तौ तेषां सर्वेषामभावेऽपि प्राणनदर्शनादिति भावः । तथा प्राणस्य श्रेष्ठत्वेति। भगवन्नोधि त्वं नश्श्रेष्ठोऽसीति प्राणं प्रति चक्षुरादिवचनात्तस्य श्रेष्ठत्वं, यदहं वसिष्ठोऽस्मि त्वं तद्वसिष्ठोऽसीत्यादि वागादिभिस्स्वस्वगुणस्य प्राणं प्रत्युपहरणाच्च तेषां प्राणं प्रति गुणाभावोऽवगम्यते । तथा हि ऽअनेकविधा विभूतिऽरिति तत्सर्वं परे देवे मनस्येकीभवतीत्यादिवाक्येन सुषुप्तौ मनश्शब्दोदिते जीवे इन्द्रियाणां लयं प्रतिपाद्य प्राणाग्नय एवैतस्मिन् पुरे जाग्रतीत्याम्नातम् । तथा वागादीन्यनुक्रम्य तानि मृत्युश्श्रमो भूत्वोपयेमे । अथैममेव नाप्नोद्योऽयं मध्यमः प्राण इति चाम्नायते । प्राणो वा व संवर्ग इत्यादिना च वागादिलयाधारत्वरूपं संवर्गत्त्वं च प्राणस्याम्नातम् । ऽमातेव पुत्रान् रक्षस्वेऽति च प्राणं प्रतीन्द्रियाणां वचनम् ।
 इति श्रीमत्परमहंसपरिव्राजकाचार्य श्रीमद्ब्रह्मानन्दसरस्वतीश्रीचरणानुग्रहलब्धसारस्वतपदस्य निरतिशयोदासीन्यादिगुणरत्नखचितयतिकुलोत्तंसश्रीमद्रामानन्दतीर्थमुखारविन्दनिर्गतशारीरकसूत्रभाष्यार्थस्वर्धुनीप्रवाहनिमज्जनसुहितस्य श्रीमदद्वैतानन्दस्य कृतौ शारीरकभाष्यव्याख्यायां ब्रह्मविद्याभरणाख्यायां द्वितीयस्याध्यायस्य चतुर्थः पादः ॥ ॥ समाप्तश्चाध्यायः ॥ ॐ
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-सित्तान्दम्: इङ्गु सॊल्गिऱोम्; पिराणऩ् वायु अल्ल, इन्दिरियङ्गळुडैय सॆयलुम् अल्ल, एऩ्? वेऱाग उबदेसित्तिरुप्पदाल्, वायुवैक्काट्टिलुम् वेऱाग पिराणऩुक्कु उबदेसम् इरुक्किऱदु। “पिराणऩ् ताऩ् पिरह्मत्तिऩ् नाऩ्गावदु पादम् ; अदु वायुवागिऱ ज्योदियिऩाल् पिरगासिक्किऱदु तबिक्किऱदु” (सान्।III;१८-४) ऎऩ्ऱु, वायुवागवे इरुप्पदु वायुवुक्कु वेऱाग उबदेसिक्कप्पडादु अल्लवा?
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अप्पडिये इन्दिरियङ्गळुडैय विरुत्तिक्कुम् वेऱाग उबदेसम् इरुक्किऱदु। वाक्कु मुदलाऩ इन्दिरि यङ्गळै आरम्बित्तु अङ्गङ्गु वेऱाग पिराणऩैच् चॊल्लियिरुप्पदाल् विरुत्तिक्कुम् विरुत्तियैयुडैय तिऱ्कुम् पेदमिल्लाददिऩालुम्। इन्दिरियङ्गळिऩ् वियाबारमागवे इरुप्पदु इन्दिरियङ्गळुक्कु वेऱाग उबदेसिक्कप्पडादु अल्लवा?
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अप्पडिये, “इदिलिरुन्दु उण्डागिऱदु पिराणऩ्, मऩस्, ऎल्ला इन्दिरियङ्गळुम्, आगासम्, वायु" (मुण्डग।II;१-३) ऎऩ्बदु मुदलाऩ, वायुवुक्कुम्, इन्दिरियङ्गळुक्कुम् वेऱाग पिराणऩुक्कु सॆय्यप् पट्टिरुक्कुम्, उबदेसङ्गळुम् अऩुसरिक्क वेण्डियवै।
 </details>
 </details>
 
@@ -459,9 +411,23 @@ This objection, we reply, is without force. The birds indeed may, by means of th
 Moreover, if the vital breath were the mere function of an organ (or the organs) it could not be glorified as the 'best,' and speech and so on could not be represented as subordinate to it. Hence the vital breath is different from air and the functions (of the organs).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: This can be possible on the analogy of moving a cage. Just as eleven birds living in the same cage can have their well-determined individual activities, and yet in their combination may shake the cage, similarly, though the eleven organs contained in the same body have their well-defined individual functions, yet in their combination they perform a function which is called Prāṇa.
+
+Vedāntin: The answer is, no. In the illustration, it is quite possible for the birds to shake the cage in their combination, endowed as they are with some individual subsidiary activities conducive to the shaking of the cage; for this is a matter of experience. But in the case under discussion, it is not reasonable to hold that the organs, possessed of the subsidiary (individual) functions of hearing etc., should perform in their combination the function of Prāṇa (viz living), because there is no proof in support of this, and because the function of living is quite different in nature from those of hearing etc.footnote{There is nothing to prove that the ears etc. act in a way to produce life. Also there is no proof that all of them act simultaneously.} Moreover, the declaration of the superiority etc. of Prāṇa, and the taking up of positions subordinate to it by speech etc., do not fit in with a Prāṇa conceived of as a mere function of the organs. Therefore (the chief) Prāṇa is different both from air and the functions (of the organs).
+
+Opponent: How then can there be such a text as: "That which is Prāṇa is air" (Bṛ. III. i. 5)?
+</details>
+
 <details><summary>मूलम्</summary>
 
 न च समस्तानां करणानामेका वृत्तिः सम्भवति, प्रत्येकमेकैकवृत्तित्वात् , समुदायस्य च अकारकत्वात्। ननु पञ्जरचालनन्यायेन एतद्भविष्यति — यथा एकपञ्जरवर्तिन एकादशपक्षिणः प्रत्येकं प्रतिनियतव्यापाराः सन्तः सम्भूय एकं पञ्जरं चालयन्ति, एवमेकशरीरवर्तिन एकादशप्राणाः प्रत्येकं प्रतिनियतवृत्तयः सन्तः सम्भूय एकां प्राणाख्यां वृत्तिं प्रतिलप्स्यन्त इति। नेत्युच्यते — युक्तं तत्र प्रत्येकवृत्तिभिरवान्तरव्यापारैः पञ्जरचालनानुरूपैरेवोपेताः पक्षिणः सम्भूय एकं पञ्जरं चालयेयुरिति, तथा दृष्टत्वात्। इह तु श्रवणाद्यवान्तरव्यापारोपेताः प्राणा न सम्भूय प्राण्युरिति युक्तम् , प्रमाणाभावात् , अत्यन्तविजातीयत्वाच्च श्रवणादिभ्यः प्राणनस्य। तथा प्राणस्य श्रेष्ठत्वाद्युद्घोषणम् , गुणभावोपगमश्च तं प्रति वागादीनाम् , न करणवृत्तिमात्रे प्राणेऽवकल्पते। तस्मादन्यो वायुक्रियाभ्यां प्राणः ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम्, ऎल्ला करणङ्गळुक्कुम्, ऒरे विरुत्ति सम्बविक्कादु। करणङ्गळुक्कु तऩित्तऩियाग ऒव्वॊरु विरुत्तियिरुप्पदालुम्। समुदायत्तिऱ्कु सॆय्युम् तऩ्मै किडैयाददालुम्, कूट्टै असैक्कुम् नियायप्पडि एऱ्पडलामे? ऒरे कूट्टिलुळ्ळ पदिऩोरु पक्षिगळ्, अददऱ्कुत् तऩित्तऩियाय् एऱ्पट्ट वियाबारङ्गळुडऩ् कूडिऩवैगळाग इरुन्दबोदिलुम्, सेर्न्दुगॊण्डु ऒरु कूट्टै ऎप्पडि असैक्किऩ्ऱऩवो, इव्विदमे ऒरे सरीरत्तिलुळ्ळ पदिऩोरु पिराणऩ्गळ्, अददऱ्कुत् तऩित् तऩियाय् एऱ्पट्ट विरुत्तिगळैयुडैयवैगळाग इरुन्द पोदिलुम्, सेर्न्दु कॊण्डु पिराणऩ् ऎऩ्ऱ ऒरु विरुत्तियैयडैयलामे? ऎऩ्ऱाल्, अप्पडियल्ल ऎऩ्ऱु सॊल्लप्पडुगिऱदु। अङ्गे, कूट्टै असैप्पदऱ्कु अऩुगूलमाऩ ऒव्वॊऩ्ऱिलुम् इरुक्किऱ तऩित्तऩि वियाबारङ्गळोडु कूडिऩ पक्षिगळ् ताऩ् ऒऩ्ऱु सेर्न्दु ऒरु कूट्टै असैक्कलाम् ऎऩ्बदु पॊरुत्तम्। अव् विदम् पार्क्कप्पडुवदाल् इङ्गेयो, केट्पदु मुदलाऩ तऩिप्पट्ट वियाबारङ्गळोडु कूडिऩ पिराणऩ्गळ् ऒऩ्ऱु सेर्न्दु पिराण वियाबारत्तै सॆय्युम्। अदावदु मूच्चुविडुमॆऩ्बदु पॊरुत्तमिल्लै। पिरमाणमिल्लाद तिऩाल्; मूच्चुविडुदल्, केट्पदु मुदलिय वैगळिलिरुन्दु पूरावुम् वेऱुबट्ट इऩत्तैच् चेर्न्ददिऩालुम्। पिराणऩ् इन्दिरियङ्गळुडैय विरुत्तियाग मात्तिर मिरुन्ददेयाऩाल्। पिराणऩुक्कु सिरेष्टत्तऩ्मै मुदलि यदैच् चॊल्वदुम्, अदऱ्कु कीऴ्बट्टदाग वाक्कु मुदलियवैगळैच् चॊल्वदुम्, पॊरुत्तमागादु। आगै याल् पिराणऩ् वायु, सॆयल् इवैगळिलिरुन्दु वेऱु।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -482,47 +448,41 @@ Moreover, if the vital breath were the mere function of an organ (or the organs)
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
+प्रतिज्ञाद्वयेऽपि हेतुं विभज्य व्याख्यायाविभागेनापि व्याख्याति -  
+**तथेति ।**
+
+श्रुत्यवष्टम्भेन पक्षद्वयं निराकृत्य कारणवृत्तित्वे दोषान्तरमाह -  
 **न चेति ।**  
-श्रुत्य्-अवष्टम्भेन पक्ष-द्वयं निराकृत्य कारण-वृत्तित्वे दोषान्तरम् आह -  
-न चेति ।  
-या चक्षुः-साध्या वृत्तिः सैव न श्रोत्र-साध्या, चक्षुर्-आदीनां प्रत्य्-एकम् एवैकरूप-ग्रहणादि-वृत्तौ स्वातन्त्र्यात् ।  
-अतो न प्राणः सामान्य-करण-वृत्तिर् इत्य् अर्थः ।
+या चक्षुःसाध्या वृत्तिः सैव न श्रोत्रसाध्या, चक्षुरादीनां प्रत्येकमेवैकरूपग्रहणादिवृत्तौ स्वातन्त्र्यात् । अतो न प्राणः सामान्यकरणवृत्तिरित्यर्थः ।
 
-**समुदायस्येति ।**  
-समुदायस्य करणत्वम् उपेत्योक्तं तद् एव नास्त्य् अवस्तुत्वात् ।  
-द्वित्रिकरण-विकलानां च प्राणना-भाव-प्रसङ्गात् ।  
-अतो ऽपि न करण-वृत्तिः प्राण इत्याह -  
-समुदायस्येति ।
+समुदायस्य करणत्वमुपेत्योक्तं तदेव नास्त्यवस्तुत्वात् । द्वित्रिकरणविकलानां च प्राणनाभावप्रसङ्गात् । अतोऽपि न करणवृत्तिः प्राण इत्याह -  
+**समुदायस्येति ।**
 
-**नन्व् इति ।**  
 दृष्टान्तेन समुदितानां करणानां करणत्वं शङ्कते -  
-नन्व् इति ।  
-एकादशत्वं पक्षिषु दार्ष्टान्तिकानुरोधाद् उक्तम् ।
+**नन्विति ।**  
+एकादशत्वं पक्षिषु दार्ष्टान्तिकानुरोधादुक्तम् ।
 
-**इति नेति ।**  
 वैषम्यं दर्शयन्परिहरति -  
-इति नेति ।  
+**इति नेति ।**  
 तत्रेति दृष्टान्तोक्तिः ।
 
-**इह त्विति ।**  
-दार्ष्टान्तिके ऽपि किम् इत्य् अवान्तर-व्यापारवतां प्राणानां प्राणाख्य-सामान्य-वृत्तिर् न स्याद् इत्य् आशङ्क्या-वान्तर-व्यापारस्तेषां श्रवणादिर् वा वृत्त्य्-अन्तरं वेति विक्ल्प्याद्ये श्रोत्रादीनां श्रवणादि-व्यापार-यौगपद्ये माना-योगान्मैवमित्याह -  
-इह त्विति ।
+दार्ष्टान्तिकेऽपि किमित्यवान्तरव्यापारवतां प्राणानां प्राणाख्यसामान्यवृत्तिर्न स्यादित्याशङ्क्यावान्तरव्यापारस्तेषां श्रवणादिर्वा वृत्त्यन्तरं वेति विक्ल्प्याद्ये श्रोत्रादीनां श्रवणादिव्यापारयौगपद्ये मानायोगान्मैवमित्याह -  
+**इह त्विति ।**
 
-**प्रमाणेति ।**  
 कल्पान्तरं प्रत्याह -  
-प्रमाणेति ।
+**प्रमाणेति ।**
 
-**अत्यन्तेति ।**  
-किञ्च श्रवणादीनामपरि स्पन्दत्वात् तत्-प्रधान-व्यापाराननुरूपत्वान्न तद् अवान्तर-व्यापारतेत्याह -  
-अत्यन्तेति ।
+किञ्च श्रवणादीनामपरिस्पन्दत्वात्तत्प्रधानव्यापाराननुरूपत्वान्न तदवान्तरव्यापारतेत्याह -  
+**अत्यन्तेति ।**
 
-**तथेति ।**  
-किञ्च वागादि-वृत्तित्वे प्राणस्य वागादि-पारतन्त्र्यं वाच्यं, तद् वैपरीत्यं चात्र दृष्टं, तन् न प्राणस्य वागादि-वृत्तितेत्याह -  
-तथेति ।
+किञ्च वागादिवृत्तित्वे प्राणस्य वागादिपारतन्त्र्यं वाच्यं, तद्वैपरीत्यं चात्र दृष्टं, तन्न प्राणस्य वागादिवृत्तितेत्याह -  
+**तथेति ।**
 
-**तस्माद् इति ।**  
-पृथग्-उपगदेश-युक्ति-फलम् उपसंहरति -  
-तस्माद् इति ।
+पृथगुपगदेशयुक्तिफलमुपसंहरति -  
+**तस्मादिति ।**
+
+अपृथगुपदेशस्य गतिं पृच्छति -  
+**कथमिति ।**
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
@@ -530,11 +490,6 @@ Moreover, if the vital breath were the mere function of an organ (or the organs)
 भाति प्रकाशते; तपति व्यवहारक्षमो भवति; वाय्वधिष्ठितत्वेन वायोज्र्योतिष्ट्वमौपचारिकम्। ननु कैरणेभ्य एव प्राणस्य पृथगुपदेशः, न वृत्तेरित्याशङ्क्याह—वृत्तिवृत्तिमतोश्चेति ॥ एवं श्रुत्यवष्टम्भेन पक्षद्वयं निराकृत्य करणवृत्तित्वे दूषणान्तरमाह—न च समस्तानामिति ॥ या चक्षुःसाध्या वृत्तिः सैव श्रोत्रसाध्या न भवति। चक्षुरादीनां प्रत्येकमेकैक रूपग्रहणादिवृत्तौ स्वातन्त्र्यात्, समुदायस्य च तैवावस्तुत्वेनाकरण[नाकरक]त्वादित्यर्थः। दृष्टान्तावष्टम्भेन समुदितानां कारकत्वं शङ्कते-ननु पञ्जरेत्यादिना ॥ वैलक्ष्म्याभिधानेन परि-
 
 प्रकटार्थविवरणम् हरति—नेत्युच्यत इत्यादिना ॥ प्रमाणाभावादिति ॥ अन्धबधिरादीनां प्राणाभावप्रसङ्गादिति भावः । किंच वागादिवृत्तित्वे प्राणस्य वागादिपारतन्त्र्यं वक्तव्यम् । तद्वैपरीत्यं च प्रतीयत इत्याह—तथा प्राणस्येति ॥ श्रुतेर्गतिं पृच्छति—कथं तर्हीति ॥ यथा मृदोऽवस्थाविशेषो घटो मृदात्मा, तथा वायोरवस्थाविशेषः प्राणो वाय्वात्मेति गतिमाह—उच्यत इति ॥ अध्यात्मं देहे प्राप्तपञ्चरूपो व्यावृत्तरूपेणावतिष्ठमानो वायुरेव प्राणो भण्यत इत्यर्थः ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-मेलुम्, ऎल्ला करणङ्गळुक्कुम्, ऒरे विरुत्ति सम्बविक्कादु। करणङ्गळुक्कु तऩित्तऩियाग ऒव्वॊरु विरुत्तियिरुप्पदालुम्। समुदायत्तिऱ्कु सॆय्युम् तऩ्मै किडैयाददालुम्, कूट्टै असैक्कुम् नियायप्पडि एऱ्पडलामे? ऒरे कूट्टिलुळ्ळ पदिऩोरु पक्षिगळ्, अददऱ्कुत् तऩित्तऩियाय् एऱ्पट्ट वियाबारङ्गळुडऩ् कूडिऩवैगळाग इरुन्दबोदिलुम्, सेर्न्दुगॊण्डु ऒरु कूट्टै ऎप्पडि असैक्किऩ्ऱऩवो, इव्विदमे ऒरे सरीरत्तिलुळ्ळ पदिऩोरु पिराणऩ्गळ्, अददऱ्कुत् तऩित् तऩियाय् एऱ्पट्ट विरुत्तिगळैयुडैयवैगळाग इरुन्द पोदिलुम्, सेर्न्दु कॊण्डु पिराणऩ् ऎऩ्ऱ ऒरु विरुत्तियैयडैयलामे? ऎऩ्ऱाल्, अप्पडियल्ल ऎऩ्ऱु सॊल्लप्पडुगिऱदु। अङ्गे, कूट्टै असैप्पदऱ्कु अऩुगूलमाऩ ऒव्वॊऩ्ऱिलुम् इरुक्किऱ तऩित्तऩि वियाबारङ्गळोडु कूडिऩ पक्षिगळ् ताऩ् ऒऩ्ऱु सेर्न्दु ऒरु कूट्टै असैक्कलाम् ऎऩ्बदु पॊरुत्तम्। अव् विदम् पार्क्कप्पडुवदाल् इङ्गेयो, केट्पदु मुदलाऩ तऩिप्पट्ट वियाबारङ्गळोडु कूडिऩ पिराणऩ्गळ् ऒऩ्ऱु सेर्न्दु पिराण वियाबारत्तै सॆय्युम्। अदावदु मूच्चुविडुमॆऩ्बदु पॊरुत्तमिल्लै। पिरमाणमिल्लाद तिऩाल्; मूच्चुविडुदल्, केट्पदु मुदलिय वैगळिलिरुन्दु पूरावुम् वेऱुबट्ट इऩत्तैच् चेर्न्ददिऩालुम्। पिराणऩ् इन्दिरियङ्गळुडैय विरुत्तियाग मात्तिर मिरुन्ददेयाऩाल्। पिराणऩुक्कु सिरेष्टत्तऩ्मै मुदलि यदैच् चॊल्वदुम्, अदऱ्कु कीऴ्बट्टदाग वाक्कु मुदलियवैगळैच् चॊल्वदुम्, पॊरुत्तमागादु। आगै याल् पिराणऩ् वायु, सॆयल् इवैगळिलिरुन्दु वेऱु।
 </details>
 </details>
 
@@ -555,9 +510,19 @@ How then have we to understand the scriptural passage, 'The prāṇa is air,' &c
 The air, we reply, passing into the adhyātma-state, dividing itself fivefold and thus abiding in a specialized condition is called prāṇa. It therefore is neither a different being nor is it mere air. Hence there is room for those passages as well which identify it with air as those which do not.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: The answer is: It is the selfsame air itself that, after entering the body and assuming five aspects, and existing there with some specialized features (not present in common air), is called by the word Prāṇa; but it is neither a different principle nor is it mere air. Hence there is no conflict between the texts showing identity and difference.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कथं तर्हीयं श्रुतिः — ‘यः प्राणः स वायुः’ इति ? उच्यते — वायुरेवायम् अध्यात्ममापन्नः पञ्चव्यूहो विशेषात्मनावतिष्ठमानः प्राणो नाम भण्यते, न तत्त्वान्तरम् , नापि वायुमात्रम्। अतश्चोभे अपि भेदाभेदश्रुती न विरुध्येते ॥ ९ ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अप्पडियाऩाल् "ऎदु पिराणऩो अदु वायु" ऎऩ्ऱ इन्द सुरुदि ऎप्पडि? ऎऩ्ऱु सॊल्गिऱोम्। इन्द वायुदाऩ् अत्यात्ममागि (सरीरत्तिल् सम्बन्दप्पट्टु) ऐन्दु पिरिवुळ्ळदाय् विसेषमाऩ स्वरूबत्तुडऩ् इरुन्दु कॊण्डु पिराणऩ् ऎऩ्ऱु सॊल्लप्पडुगिऱदु; इदु वायुवैक् काट्टिलुम् वेऱु तत्वम् अल्ल; वायुवे ताऩ् ऎऩ्बदुम् अल्ल। आगैयाल् पेदत्तै सॊल्लुम् सुरुदि अबेदत्तैच् चॊल्लुम् सुरुदि इरण्डुमे विरोदप्पडुवदिल्लै।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -569,29 +534,16 @@ The air, we reply, passing into the adhyātma-state, dividing itself fivefold an
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**कथम् इति ।**  
-अपृथग् उपदेशस्य गतिं पृच्छति -  
-कथम् इति ।
-
+यथा मृदोऽवस्थाविशेषो घटो मृदात्मा तथा वायोरवस्थाविशेषः प्राणो वाय्वात्मेत्याह -  
 **उच्यत इति ।**  
-यथा मृदो ऽवस्था-विशेषो घटो मृद्-आत्मा तथा वायोर् अवस्था-विशेषः प्राणो वाय्वात्मेत्याह -  
-उच्यत इति ।  
-अध्यात्मापन्नः शरीरे प्रतिष्ठितः पञ्च-व्यूहः प्राणापान-व्यानोदान-समानाख्यावस्था-विशेषवान् विशेषात्मना व्यावृत्त-रूपेणेति यावत् ।
+अध्यात्मापन्नः शरीरे प्रतिष्ठितः पञ्चव्यूहः प्राणापानव्यानोदानसमानाख्यावस्थाविशेषवान्विशेषात्मना व्यावृत्तरूपेणेति यावत् ।
 
-**नापीति ।**  
-कथं तर्हि पृथग् उपदेशः, तत्राह -  
-नापीति ।
+कथं तर्हि पृथगुपदेशः, तत्राह -  
+**नापीति ।**
 
-**अतश् चेति ।**  
-तत्त्वान्तरत्वस्य तन्-मात्रत्वस्य चास्वीकारे फलितम् आह -  
-अतश् चेति ।  
-‘यः प्राणः स वायुः’ इति सामानाधिकरण्य-वाक्येन प्राणस्य वायुत्वं सिद्धम् , ‘एतस्माज्जायते प्राणः’ इत्य् उत्पत्ति-भेद-लिङ्गेन स्वरूप-भेदो दृष्टः ।  
-द्वयोश् च वाक्य-लिङ्गयोर् विरोधे वाक्यं समीरण-स्वभावता-विषयं लिङ्गं व्यक्ति-भेद-विषयम् इति व्यवस्थाया वायोः प्राणस्य च विषय-भेदो युक्तः, लिङ्गस्य च बलीयस्त्वाद् इति भावः ॥ ९ ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अप्पडियाऩाल् "ऎदु पिराणऩो अदु वायु" ऎऩ्ऱ इन्द सुरुदि ऎप्पडि? ऎऩ्ऱु सॊल्गिऱोम्। इन्द वायुदाऩ् अत्यात्ममागि (सरीरत्तिल् सम्बन्दप्पट्टु) ऐन्दु पिरिवुळ्ळदाय् विसेषमाऩ स्वरूबत्तुडऩ् इरुन्दु कॊण्डु पिराणऩ् ऎऩ्ऱु सॊल्लप्पडुगिऱदु; इदु वायुवैक् काट्टिलुम् वेऱु तत्वम् अल्ल; वायुवे ताऩ् ऎऩ्बदुम् अल्ल। आगैयाल् पेदत्तै सॊल्लुम् सुरुदि अबेदत्तैच् चॊल्लुम् सुरुदि इरण्डुमे विरोदप्पडुवदिल्लै।
+तत्त्वान्तरत्वस्य तन्मात्रत्वस्य चास्वीकारे फलितमाह -  
+**अतश्चेति ।**  
+‘यः प्राणः स वायुः’ इति सामानाधिकरण्यवाक्येन प्राणस्य वायुत्वं सिद्धम् , ‘एतस्माज्जायते प्राणः’ इत्युत्पत्तिभेदलिङ्गेन स्वरूपभेदो दृष्टः । द्वयोश्च वाक्यलिङ्गयोर्विरोधे वाक्यं समीरणस्वभावताविषयं लिङ्गं व्यक्तिभेदविषयमिति व्यवस्थाया वायोः प्राणस्य च विषयभेदो युक्तः, लिङ्गस्य च बलीयस्त्वादिति भावः ॥ ९ ॥
 </details>
 </details>
 
@@ -614,9 +566,21 @@ Well, let this be granted. The prāṇa then also must be considered to be indep
 This view is impugned in the next Sūtra.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: It may well be then that just like the soul, (the chief) Prāṇa also becomes independent in this body by virtue of its own predominance and the acceptance of secondary positions by the organs of speech and the rest. It is in accordance with this that many kinds of glory of Prāṇa are mentioned by the Vedic texts, such for instance as: "When the organs go to sleep, Prāṇa alone keeps awake"; "Prāṇa alone is not overpowered by death" (Bṛ. I. v. 21); "Prāṇa is the place of merger" (Ch. IV. iii. 3), for it withdraws into itself the organs of speech etc.; "Prāṇa protects the other organs like a mother her sons" (Pr. II. 13). Hence there arises the possibility of Prāṇa too having independence like the soul.
+
+Vedāntin: That position is being refuted.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्यादेतत् — प्राणोऽपि तर्हि जीववत् अस्मिन् शरीरे स्वातन्त्र्यं प्राप्नोति, श्रेष्ठत्वात् , गुणभावोपगमाच्च तं प्रति वागादीनामिन्द्रियाणाम्। तथा हि अनेकविधा विभूतिः प्राणस्य श्राव्यते — सुप्तेषु वागादिषु प्राण एवैको जागर्ति, प्राण एवैको मृत्युना अनाप्तः, प्राणः संवर्गो वागादीन् संवृङ्क्ते, प्राण मातेव पुत्रान् — इति। तस्मात्प्राणस्यापि जीववत् स्वातन्त्र्यप्रसङ्गः; तं परिहरति —
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इदु इरुक्कलाम्। अप्पडियाऩाल्, जीवऩैप्पोल पिराणऩुम् इन्द सरीरत्तिल् स्वादन्दिरियम् अडैयुम्, सिरेष्टम् ऎऩ्बदिऩालुम्, अदै उत्तेसित्तु वाक्कु मुदलाऩ इन्दिरियङ्गळुक्कु उळ्बडुम् तऩ्मैयेऱ्पट्टि रुप्पदिऩालुम् अप्पडिये पिराणऩुक्कु पलविदमाऩ महिमै सॊल्लप्पट्टिरुक्किऱदु, “वाक्कु मुदलिय वैगळ् तूङ्गुम्बोदु पिराणऩ् ऒऩ्ऱे विऴित्तुक् कॊण्डिरुक्किऱदल्लवा? पिराणऩ् ऒऩ्ऱुदाऩ् मिरुत्यु विऩाल् अडैयप्पडाददु। पिराणऩ् संवर्क्कम्, वाक्कु मुदलियवैगळै सेर्त्तुक् कॊळ्गिऱदु। पिराणऩ् मऱ्ऱ पिराणऩ्गळै रक्षिक्किऱदु। तायार् पुत्तिरर्गळैप् पोल” ऎऩ्ऱु। आगैयाल् पिराणऩुक्कुम्गूड जीवऩैप्पोल स्वादन्दिरियम् एऱ्पडुम् अदै परिहरिक्किऱार्:-
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -625,34 +589,9 @@ This view is impugned in the next Sūtra.
 स्याद् एतद् इति ।
 </details>
 
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**स्याद् इति ।**  
-प्राणो वागादि-वृत्तिर् न चेत् तर्हि तस्येन्द्रिय-वत् करणत्वानङ्गीकाराज् जीववद् भोक्तृतेति शङ्कते -  
-स्याद् इति ।
-
-**तथाहीति ।**  
-प्राणस्य श्रेष्ठत्वम् इतरेषां तं प्रति गुणत्वं च साधयति -  
-तथाहीति ।
-
-**तस्माद् इति ।**  
-श्रेष्ठत्व-फलम् आह -  
-तस्माद् इति ।  
-प्राणस्यापि जीववद् अत्र भोक्तृत्वे विरुद्धाभिप्रायान् एकभोक्त्र्-अधिष्ठिततया देहस्य गमनादि न भवेद् इति भावः ।
-
-**तम् इति ।**  
-प्राणस्य चक्षुर्-आदिवदत्यन्तोपसर्जनत्वाभावे ऽपि परिचारकवतः सामन्तादे राजानं प्रति गुणत्व-वद्-गुणत्वं जीवं प्रति स्याद् इत्याह -  
-तम् इति ।
-</details>
-
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 यद्युक्तनीत्या वागादिवृत्तिः प्राणो न भवति, तर्हि तस्य भोक्तृत्वं प्रसज्येत ; अतोऽनिष्टपरिहाराय बलात्कारणवृत्तित्वमभ्युपगन्तव्यमित्याह — स्यादेतदिति ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इदु इरुक्कलाम्। अप्पडियाऩाल्, जीवऩैप्पोल पिराणऩुम् इन्द सरीरत्तिल् स्वादन्दिरियम् अडैयुम्, सिरेष्टम् ऎऩ्बदिऩालुम्, अदै उत्तेसित्तु वाक्कु मुदलाऩ इन्दिरियङ्गळुक्कु उळ्बडुम् तऩ्मैयेऱ्पट्टि रुप्पदिऩालुम् अप्पडिये पिराणऩुक्कु पलविदमाऩ महिमै सॊल्लप्पट्टिरुक्किऱदु, “वाक्कु मुदलिय वैगळ् तूङ्गुम्बोदु पिराणऩ् ऒऩ्ऱे विऴित्तुक् कॊण्डिरुक्किऱदल्लवा? पिराणऩ् ऒऩ्ऱुदाऩ् मिरुत्यु विऩाल् अडैयप्पडाददु। पिराणऩ् संवर्क्कम्, वाक्कु मुदलियवैगळै सेर्त्तुक् कॊळ्गिऱदु। पिराणऩ् मऱ्ऱ पिराणऩ्गळै रक्षिक्किऱदु। तायार् पुत्तिरर्गळैप् पोल” ऎऩ्ऱु। आगैयाल् पिराणऩुक्कुम्गूड जीवऩैप्पोल स्वादन्दिरियम् एऱ्पडुम् अदै परिहरिक्किऱार्:-
 </details>
 </details>
 
@@ -668,9 +607,30 @@ This view is impugned in the next Sūtra.
 10. But (the prāṇa is subordinate to the soul) like the eye, &c., on account of being taught with them (the eye, &c.), and for other reasons.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+But (Prâna is subordinate to the soul) like eyes etc. on account of (its) being taught with them and for other reasons.
+
+चक्षुरादिवत् Like eyes etc. तु but तत्-सह-शिष्ट्यादिभ्यः on account of (its) being taught with them and other reasons.
+
+If the vital force is a separate entity from the organs, which are subordinate to it, then it, like the soul, must also be independent in the body. The Sutra refutes this and says that the vital force is subordinate to the soul. Why? Because in the conversation of the Prânas which we find in the Upanishads it is mentioned along with the sense-organs. Now in such grouping only those of a class are grouped together. So the vital force, like the organs, is subordinate to the soul. The other reasons referred to in the Sutra are its being composed of parts, its being insentient, and so on.
+</details>
+
 <details><summary>मूलम्</summary>
 
 चक्षुरादिवत्तु तत्सहशिष्ट्यादिभ्यः ॥ १० ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+तुरुक्तशङ्कानिरासार्थः । न जीववत् प्राणः स्वतन्त्रः, किन्तु चक्षुरादिवज्जीवं प्रति करणभूतः, कुतः, तत्सहशिष्टयादिभ्यस्तैश्चक्षुरादिभिः सह प्राणसंवादादिषु प्राणस्य शिष्टेः शासनात्, सजातीयानामेव सहशासनस्य युक्तत्वात् । अचेतनत्वभौतिकत्वादिहेतुसङ्ग्रह आदिशब्दार्थः ।
+ननु प्राणस्य जीवोपकरणत्वं चेत्, तर्हि विषयान्तरं स्वरूपान्तरवत् प्रस-
+ज्येतेत्यत आह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+घ्राणसंवादादौ चक्षुरादिभिः सह प्राणस्य शिष्टेराम्नानात्तेभ्यः प्राशस्त्योक्तेस्तद्वृत्तिभ्यः पार्थक्येनोक्तेश्च तेषामिव तस्यापि स्वातन्त्र्यं न तद्वृत्तित्वम् ।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -723,6 +683,16 @@ Vedāntin: "Because instruction is imparted (in the scriptures) along with them,
 तुशब्दः प्राणस्य जीववत् स्वातन्त्र्यं व्यावर्तयति। यथा चक्षुरादीनि, राजप्रकृतिवत् , जीवस्य कर्तृत्वं भोक्तृत्वं च प्रति उपकरणानि, न स्वतन्त्राणि; तथा मुख्योऽपि प्राणः, राजमन्त्रिवत् , जीवस्य सर्वार्थकरत्वेन उपकरणभूतः, न स्वतन्त्रः। कुतः ? तत्सहशिष्ट्यादिभ्यः; तैश्चक्षुरादिभिः सहैव प्राणः शिष्यते प्राणसंवादादिषु; समानधर्मणां च सह शासनं युक्तं बृहद्रथंतरादिवत्। आदिशब्देन संहतत्वाचेतनत्वादीन् प्राणस्य स्वातन्त्र्यनिराकरणहेतून् दर्शयति ॥ १० ॥
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+“आऩाल्” ऎऩ्ऱ सप्तम् पिराणऩुक्कु जीवऩैप् पोल स्वादन्दिरियम् ऎऩ्बदै विलक्कुगिऱदु। ऎप्पडि कण् मुदलियवै अरसऩुक्कु पिरजैगळैप्पोल जीवऩुडैय सॆय्युम् तऩ्मै, अऩुबविक्कुम् तऩ्मै इवैगळुक्कु सादऩङ्गळे तविर स्वदन्दिर मिल्लैयो, अप्पडिये मुक्किय पिराणऩुम्, अरसऩुक्कु मन्दिरियैप्पोल जीवऩुक्कु ऎल्ला कार्यङ्गळैयुम् सॆय्युम् तऩ्मैयिऩाल् सादऩमायिरुप्पदे तविर स्वदन्दिरमिल्लै।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+एऩ्? “अवैगळुडऩ् सेर्त्तु सॊल्लप्पट्टि रुप्पदु मुदलियवैगळाल्” पिराण संवादम् मुदलाऩ विडङ्गळिल्, अन्द कण् मुदलियवैगळुडऩ् सेर्त्ते सॊल्लप्पट्टिरुक्किऱदु पिराणऩ्। समाऩमाऩ तर्मङ् गळै उडैयवैगळै सेर्त्तुच् चॊल्लुवदु न्यायम्। पिरुहत्रदन्दिरम् ऎऩ्ऱ सामङ्गळ् मुदलियदैप् पोल। (सूत्तिरत्तिल् उळ्ळ) 'मुदलियवै' ऎऩ्ऱ सप्तत्तिऩाल् पिराणऩुक्कु स्वादन्दिरियत्तै निरागरिक्कक् कारणमा युळ्ळ सेर्न्दिरुक्कुम् तऩ्मै, असेदऩमायिरुक्कुम् तऩ्मै। मुदलियदैक् काट्टुगिऱार्।
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 प्राणो न भोक्ता, भोगोपकरणत्वात् , चक्षुर्-आदिवदिति सूत्रार्थम् आह -  
@@ -733,22 +703,29 @@ Vedāntin: "Because instruction is imparted (in the scriptures) along with them,
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**तुशब्द इत्य् आदिना ।**  
+प्राणो वागादिवृत्तिर्न चेत्तर्हि तस्येन्द्रियवत्करणत्वानङ्गीकाराज्जीववद्भोक्तृतेति शङ्कते -  
+**स्यादिति ।**
+
+प्राणस्य श्रेष्ठत्वमितरेषां तं प्रति गुणत्वं च साधयति -  
+**तथाहीति ।**
+
+श्रेष्ठत्वफलमाह -  
+**तस्मादिति ।**  
+प्राणस्यापि जीववदत्र भोक्तृत्वे विरुद्धाभिप्रायानेकभोक्त्रधिष्ठिततया देहस्य गमनादि न भवेदिति भावः ।
+
+प्राणस्य चक्षुरादिवदत्यन्तोपसर्जनत्वाभावेऽपि परिचारकवतः सामन्तादे राजानं प्रति गुणत्ववद्गुणत्वं जीवं प्रति स्यादित्याह -  
+**तमिति ।**
+
 सूत्राक्षराणि व्याचष्टे -  
-तुशब्द इत्य् आदिना ।  
-प्राणो न स्वतन्त्रः, भोग-साधनत्वात् , चक्षुर्-आदिवदित्यर्थः ।
+**तुशब्द इत्यादिना ।**  
+प्राणो न स्वतन्त्रः, भोगसाधनत्वात् , चक्षुरादिवदित्यर्थः ।
 
-**समानेति ।**  
-प्राण-संवादादिष्वित्यादि-शब्देनान्येऽपि ज्ञान-ध्यान-प्रदेशा गृह्यन्ते ।  
-सहशासने ऽपि कथं प्राणस्य चक्षुर्-आदि-साम्यं, तत्राह -  
-समानेति ।
+प्राणसंवादादिष्वित्यादिशब्देनान्येऽपि ज्ञानध्यानप्रदेशा गृह्यन्ते । सहशासनेऽपि कथं प्राणस्य चक्षुरादिसाम्यं, तत्राह -  
+**समानेति ।**
 
-**बृहद् इति ।**  
-तत्र दृष्टान्तम् आह -  
-बृहद् इति ।  
-ते हि सामनी सहैव सर्वत्र पठ्येते तयोश् च कर्मणि सहैव प्रयुज्यमानत्वं दृष्टं सामत्वं वा साम्यम् ।  
-तथा प्राणस्यापि चक्षुर् आदिभिः सह पठितस्य जीवोपकरणता तुल्येत्यर्थः ।  
-संहतत्वाचेतनत्वादीत्यादि-शब्देन परिच्छिन्नत्वाद्यन्तवत्त्वादि-ग्रहणम् ॥ १० ॥
+तत्र दृष्टान्तमाह -  
+**बृहदिति ।**  
+ते हि सामनी सहैव सर्वत्र पठ्येते तयोश्च कर्मणि सहैव प्रयुज्यमानत्वं दृष्टं सामत्वं वा साम्यम् । तथा प्राणस्यापि चक्षुरादिभिः सह पठितस्य जीवोपकरणता तुल्येत्यर्थः । संहतत्वाचेतनत्वादीत्यादिशब्देन परिच्छिन्नत्वाद्यन्तवत्त्वादिग्रहणम् ॥ १० ॥
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -761,16 +738,6 @@ Vedāntin: "Because instruction is imparted (in the scriptures) along with them,
 तुशब्दः प्राणस्य जीववत् स्वातन्त्र्यं व्यावर्तयति । यथा चक्षुरादीनि, राजभृत्यवत्, जीवस्य कर्तृत्वं भोक्तृत्वं च प्रत्युपकरणानि, न स्वतन्त्राणि; तथा मुख्योऽपि प्राणः, राजमन्त्रिवत् जीवस्य सर्वार्थकरत्वेन उपकरणभूतः, न स्वतन्त्रः । कुतः ? तत्सहशिष्ट्यादिभ्यः; तैश्चक्षुरादिभिः सहैव प्राणः शिष्यते प्राणसंवादादिषु; समानधर्माणां च सह शासनं युक्तं बृहद्रथन्तरादिवत्; आदिशब्देन संहतत्वाचेतनत्वादीन् प्राणस्य स्वातन्त्र्यनिराकरणहेतून् दर्शयति ॥ स्यादेतत् —यदि चक्षुरादिवत् प्राणस्य जीवं प्रति करणभावोऽभ्युपगम्येत, विषयान्तरं रूपाच्लस्स्="इन्लिने" दिवत्प्रसज्येत —रूच्लस्स्="इन्लिने" पालोचनादिभिर्वृत्तिभिर्यथास्वं चक्षुरादीनां जीवं प्रति करणभावो भवति । अपि च एकादशैव
 
 प्राणो न स्वतन्त्रः, जीवस्य भोगसाधनत्वात्, चक्षुरादिवदित्याह—तुशब्द इत्यादिना ॥ ननु सहपाठमात्रेण कथं चक्षुरादिसाम्यमित्याशङ्क्याह — समानधर्माणां चेति ॥ यथा बृहद्रथन्तरे समानीया इत्यादौ बृहद्रथन्तरयोः सहपाठः कर्मणि सह प्रयोगसाम्येन तद्वदित्यर्थः । इतश्च प्राणो न स्वतन्त्रः, सावयवत्वात्, अचेतनत्वात्, परिच्छिन्नत्वात्, शरीरवदित्याह— आदिशब्देनेति ॥ यज्जीवस्य भोगकरणं तत् सविषयं दृष्टम्, यथा चक्षुरादि; तथा प्राणस्यापि विषयो वक्तव्यः; तदभावात् स्वतन्त्रः प्राण इत्याह—स्यादेतदिति ॥ किं च प्राणसाध्यप्रयोजनाभावादपि न प्राणाख्यं तत्त्वमभ्युपगन्तव्यम्, द्वादशेन्द्रियवदित्याह—अपि चेति ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-“आऩाल्” ऎऩ्ऱ सप्तम् पिराणऩुक्कु जीवऩैप् पोल स्वादन्दिरियम् ऎऩ्बदै विलक्कुगिऱदु। ऎप्पडि कण् मुदलियवै अरसऩुक्कु पिरजैगळैप्पोल जीवऩुडैय सॆय्युम् तऩ्मै, अऩुबविक्कुम् तऩ्मै इवैगळुक्कु सादऩङ्गळे तविर स्वदन्दिर मिल्लैयो, अप्पडिये मुक्किय पिराणऩुम्, अरसऩुक्कु मन्दिरियैप्पोल जीवऩुक्कु ऎल्ला कार्यङ्गळैयुम् सॆय्युम् तऩ्मैयिऩाल् सादऩमायिरुप्पदे तविर स्वदन्दिरमिल्लै।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-एऩ्? “अवैगळुडऩ् सेर्त्तु सॊल्लप्पट्टि रुप्पदु मुदलियवैगळाल्” पिराण संवादम् मुदलाऩ विडङ्गळिल्, अन्द कण् मुदलियवैगळुडऩ् सेर्त्ते सॊल्लप्पट्टिरुक्किऱदु पिराणऩ्। समाऩमाऩ तर्मङ् गळै उडैयवैगळै सेर्त्तुच् चॊल्लुवदु न्यायम्। पिरुहत्रदन्दिरम् ऎऩ्ऱ सामङ्गळ् मुदलियदैप् पोल। (सूत्तिरत्तिल् उळ्ळ) 'मुदलियवै' ऎऩ्ऱ सप्तत्तिऩाल् पिराणऩुक्कु स्वादन्दिरियत्तै निरागरिक्कक् कारणमा युळ्ळ सेर्न्दिरुक्कुम् तऩ्मै, असेदऩमायिरुक्कुम् तऩ्मै। मुदलियदैक् काट्टुगिऱार्।
 </details>
 </details>
 
@@ -803,34 +770,6 @@ Opponent: It may be said that if Prāṇa be assumed to be an organ of the soul 
 स्यादेतत् — यदि चक्षुरादिवत् प्राणस्य जीवं प्रति करणभावोऽभ्युपगम्येत, विषयान्तरं रूपादिवत् प्रसज्येत, रूपालोचनादिभिर्वृत्तिभिर्यथास्वं चक्षुरादीनां जीवं प्रति करणभावो भवति। अपि च एकादशैव कार्यजातानि रूपालोचनादीनि परिगणितानि, यदर्थमेकादश प्राणाः सङ्गृहीताः। न तु द्वादशमपरं कार्यजातमवगम्यते, यदर्थमयं द्वादशः प्राणः प्रतिज्ञायत इति। अत उत्तरं पठति —
 </details>
 
-<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
-
-ननु यद् भोगोपकरणं तत्सविषयं दृष्टं यथा चक्षुर्-आदिकम् , प्राणस्य तु निर्विषयत्वाद् असाधारण-कार्याभावाच् च नोपकरणत्वम् इति शङ्कते -  
-स्याद् एतद् इति ।
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**स्याद् इति ।**  
-सूत्रान्तर-व्यावर्त्यम् आह -  
-स्याद् इति ।
-
-**रूपेति ।**  
-प्राणस्य करणत्वे ऽपि कुतः सविषयत्व-प्रसक्तिर् इत्याशङ्क्य चक्षुरादिषु तथा दृष्टत्वाद् इत्याह -  
-रूपेति ।  
-यज् जीवस्य भोग-करणं तत्सविषयं दृष्टं, यथा चक्षुर्-आदि तथा प्राणस्यापि विषयो वाच्यः ।  
-तद् अभावात् तस्य स्वतन्त्रतेत्य् अर्थः ।
-
-**अपि चेति ।**  
-तर्हि प्राणे ऽपि कश्चिद्विषयो ऽस्तु, तत्राह -  
-अपि चेति ।  
-प्राण-साध्य-फलाभावाद् अपि चक्षुर् आदिवत् प्राणाख्यं तत्त्वं जीव-भोगोपकरणं द्वादशेन्द्रियवन् नोपेयम् इत्य् अर्थः ।
-
-**अत इति ।**  
-चोद्योत्तरं सूत्रं पातयति -  
-अत इति ।
-</details>
-
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 इदु इरुक्कलाम्; कण् मुदलियदैप्पोल पिराणऩुक्कु जीवऩ् विषयमाय् करुवियायिरुक्कुम् तऩ्मै ऒप्पुक्कॊळ्ळप्पडुमेयाऩाल्, रूबम् मुदलिय तैप्पोल (अदऱ्कु) वेऱु विषयम् इरुक्क वेण्डि वरुम्। कण् मुदलियवैगळुक्कु रूबम् मुदलिय, आलोसऩै मुदलिय विरुत्तिगळाल् अददऱ्कुत् तक्कबडि जीवऩ् विषयमाय् करुवियायिरुक्कुम् तऩ्मै इरुक्किऱदु। ऎदऱ्काग पदिऩोरु इन्दिरियङ्गळ् एऱ्पट्टु इरुक्किऩ्ऱ ऩवो अव्विद रूबम्, आलोसऩै मुदलाऩ कार्यक् कूट्टङ्गळुम् पदिऩॊऩ्ऱुदाऩ् कणक्किडप्पट्टिरुक् किऩ्ऱऩ। ऎदऱ्काग इन्द पिराणऩ् पऩ्ऩिरण्डावदु ऎऩ्ऱु तीर्माऩिक्क वेण्डुमो, अव्विदम् पऩ्ऩिरण् डावदाग वेऱु कार्यक् कूट्टमो अऱियप्पडविल्लै, ऎऩ्ऱु।
@@ -839,6 +778,12 @@ Opponent: It may be said that if Prāṇa be assumed to be an organ of the soul 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 अदऱ्काग पदिल् सॊल्गिऱार्।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
+
+ननु यद् भोगोपकरणं तत्सविषयं दृष्टं यथा चक्षुर्-आदिकम् , प्राणस्य तु निर्विषयत्वाद् असाधारण-कार्याभावाच् च नोपकरणत्वम् इति शङ्कते -  
+स्याद् एतद् इति ।
 </details>
 </details>
 
@@ -877,17 +822,11 @@ Nor is this the only function of the vital force. There are others, too, as the 
 
 <details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
 
-तुरुक्तशङ्कानिरासार्थः । न जीववत् प्राणः स्वतन्त्रः, किन्तु चक्षुरादिवज्जीवं प्रति करणभूतः, कुतः, तत्सहशिष्टयादिभ्यस्तैश्चक्षुरादिभिः सह प्राणसंवादादिषु प्राणस्य शिष्टेः शासनात्, सजातीयानामेव सहशासनस्य युक्तत्वात् । अचेतनत्वभौतिकत्वादिहेतुसङ्ग्रह आदिशब्दार्थः ।
-ननु प्राणस्य जीवोपकरणत्वं चेत्, तर्हि विषयान्तरं स्वरूपान्तरवत् प्रस-
-ज्येतेत्यत आह—
-
 अकरणत्वाच्च प्राणस्य विषयान्तरापेक्षादोषः, इन्द्रियान्तरेष्वसम्भावितासाधारणदेहदिधारणाख्यव्यापारस्य निर्वाहकत्वात् । तथा हि ऽप्राणस्यासाधारणव्यापारंऽ ऽतान् वरिष्ठः प्राण उवाचऽ ऽएतद् वाणमवष्टभ्य विधारयामिऽ (प्र. २-३) इति श्रुतिर्दर्शयतीत्यर्थः ।
 न केवलं देहधारणमेवास्यासाधारणम्, अपि त्वन्यदपीत्याह—
 </details>
 
 <details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
-
-घ्राणसंवादादौ चक्षुरादिभिः सह प्राणस्य शिष्टेराम्नानात्तेभ्यः प्राशस्त्योक्तेस्तद्वृत्तिभ्यः पार्थक्येनोक्तेश्च तेषामिव तस्यापि स्वातन्त्र्यं न तद्वृत्तित्वम् ।
 
 अनिन्द्रियत्वाद्विषयाग्राहकत्वं न दोषः । तर्हि तस्य केन कार्येण स्वातन्त्र्यं तत्राऽऽह-तथेति । ऽ अहमेवैतत्पञ्चधाऽऽत्मानं प्रविभज्यैतद्वाणमवष्टभ्य विधारयामि ऽ [ प्र० २ । ३ ] इति श्रुतिर्देहधारणं कार्यं दर्शयति । अहं प्राणः । बाणं देहं तस्य देहधारकत्वप्रकारम् ।
 </details>
@@ -947,6 +886,11 @@ For the (Chāndogya) Upaniṣad shows in such contexts as the story of Prāṇa 
 न तावद्विषयान्तरप्रसङ्गो दोषः, अकरणत्वात्प्राणस्य। न हि चक्षुरादिवत् प्राणस्य विषयपरिच्छेदेन करणत्वमभ्युपगम्यते। न च अस्य एतावता कार्याभाव एव। कस्मात् ? तथा हि श्रुतिः प्राणान्तरेष्वसम्भाव्यमानं मुख्यप्राणस्य वैशेषिकं कार्यं दर्शयति प्राणसंवादादिषु — ‘अथ ह प्राणा अहँ श्रेयसि व्यूदिरे’ (छा. उ. ५। १। ६) इत्युपक्रम्य, ‘यस्मिन्व उत्क्रान्ते शरीरं पापिष्ठतरमिव दृश्येत स वः श्रेष्ठः’ (छा. उ. ५। १। ७) इति च उपन्यस्य, प्रत्येकं वागाद्युत्क्रमणेन तद्वृत्तिमात्रहीनं यथापूर्वं जीवनं दर्शयित्वा, प्राणोच्चिक्रमिषायां वागादिशैथिल्यापत्तिं शरीरपातप्रसङ्गं च दर्शयन्ती श्रुतिः प्राणनिमित्तां शरीरेन्द्रियस्थितिं दर्शयति;
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+वेऱु विषयम् इरुक्कुम्बडि एऱ्पडुमॆऩ्ऱ तोषमिल्लै पिराणऩुक्कु करुवि ऎऩ्ऱ तऩ्मैयिल् लाददाल्। कण् मुदलियवैगळैप्पोल, पिराणऩुक्कु विषयत्तै अऱिवदऩ् मूलम् करुवित्तऩ्मैयॆऩ्ऱु ऒप्पुक्कॊळ्ळविल्लैये? इव्वळविऩाल् इदऱ्कु कार्यमिल्लै ऎऩ्बदुमिल्लै। एऩ्? अप्पडिये पिराण संवादम् मुदलाऩविडङ्गळिल्, मऱ्ऱ पिराणऩ्गळिल् इरुक्क मुडियाद विसेषमायुळ्ळ कार्यत्तै मुक्किय पिराणऩुक्कु सुरुदि काट्टुगिऱदु। “पिराणऩ्गळ् नाऩ् पॆरियवऩ्, ऎऩ्ऱ कारणत्तिऱ्काग विवादम् सॆय्दऩ” ऎऩ्ऱु आरम्बित्तु "उङ्गळुक्कुळ् यार् वॆळिक्कि ळम्बिऩाल् सरीरम् मिगवुम् कॆट्टदागक् काणप्पडुमो अवर् उङ्गळुक्कुळ् मिगवुम् मेलाऩवर्" (सान्। V-१-६,७) ऎऩ्ऱु सॊल्लिविट्टु, तऩित्तऩियाग वाक्कु मुदलियवै वॆळिक्किळम्बुवदिऩाल् अदऩ् सॆयल् मात्तिरमिल्लामल् मुऩ्बोलवे जीवित्तिरुप्पदैक् काट्टि, पिराणऩ् किळम्ब निऩैत्तदिल् वाक्कु मुदलियवैगळुक्कु तळर्च्चि एऱ्पडुवदैयुम्, सरीरम् विऴुन्दुविडुम् निलै एऱ्पडुवदैयुम् काट्टुम् सुरुदि सरीरम् इन्दिरियङ्गळ् इवैगळिऩ् निलै पिराणऩै निमित्तमायुळ्ळदॆऩ्ऱु काट्टुगिऱदु।
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 उक्त-व्याप्तेः शरीरे व्यभिचाराद्देहेन्द्रिय-धारणोत्क्रान्त्याद्य्–असाधारण-कार्य-सत्वाच् च निर्विषयस्यापि प्राणस्य शरीरवद् भोगोपकरणत्वम् अक्षतं न तु चक्षुर्-आदिवज्ज्ञान-कर्म-करणत्वम् अस्ति येन सविषयत्वं स्याद् इति परिहरति -  
@@ -957,28 +901,38 @@ For the (Chāndogya) Upaniṣad shows in such contexts as the story of Prāṇa 
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**न तावद् इति ।**  
-प्राणस्य जीव-भोगोपकरणत्वे सविषयत्व-प्रसक्तिमुक्तां प्रत्याह -  
-न तावद् इति ।
+सूत्रान्तरव्यावर्त्यमाह -  
+**स्यादिति ।**
 
-**न हीति ।**  
-प्राणस्याकरणत्वे कथं जीवस्य सर्वार्थत्वेनोपकरण-भूतो ऽसाव् इत्य् उक्तम् आशङ्क्याह -  
-न हीति ।
+प्राणस्य करणत्वेऽपि कुतः सविषयत्वप्रसक्तिरित्याशङ्क्य चक्षुरादिषु तथा दृष्टत्वादित्याह -  
+**रूपेति ।**  
+यज्जीवस्य भोगकरणं तत्सविषयं दृष्टं, यथा चक्षुरादि तथा प्राणस्यापि विषयो वाच्यः । तदभावात्तस्य स्वतन्त्रतेत्यर्थः ।
 
-**न चेति ।**  
-विषय-परिच्छेदाभावे प्रणस्याप्रमाणत्वान् न सत्त्वधीर् इत्य् अशङ्क्याह -  
-न चेति ।
+तर्हि प्राणेऽपि कश्चिद्विषयोऽस्तु, तत्राह -  
+**अपि चेति ।**  
+प्राणसाध्यफलाभावादपि चक्षुरादिवत्प्राणाख्यं तत्त्वं जीवभोगोपकरणं द्वादशेऽन्द्रियवन्नोपेयमित्यर्थः ।
 
-**कस्माद् इति ।**  
-कार्य-लिङ्गकम् अनुमानं प्राणे सम्भवतीत्य् उक्तं प्रश्न-पूर्वकं सूत्रावयवेन स्फुट-यति -  
-कस्माद् इति ।
+चोद्योत्तरं सूत्रं पातयति -  
+**अत इति ।**
 
-**प्राणान्तरेष्व् इति ।**  
-अन्वय-व्यतिरेक-सिद्धं प्राणानाम् असम्भाव्यं कार्यं मुख्य-प्राणस्य दर्शयति -  
-प्राणान्तरेष्व् इति ।  
-प्राणोपास्ति-प्रक्रमार्थो ऽथशब्दः ।  
-अहंश्रेयसीति स्वस्य श्रेष्ठता-निमित्तं व्यूदिरे विवादं चक्रिरे ।  
-तद् वृत्ति-मात्र-हीनं मूकादित्वेन स्थितम् इति यावत् ।
+प्राणस्य जीवभोगोपकरणत्वे सविषयत्वप्रसक्तिमुक्तां प्रत्याह -  
+**न तावदिति ।**
+
+प्राणस्याकरणत्वे कथं जीवस्य सर्वार्थत्वेनोपकरणभूतोऽसावित्युक्तमाशङ्क्याह -  
+**न हीति ।**
+
+विषयपरिच्छेदाभावे प्रणस्याप्रमाणत्वान्न सत्त्वधीरित्यशङ्क्याह -  
+**न चेति ।**
+
+कार्यलिङ्गकमनुमानं प्राणे सम्भवतीत्युक्तं प्रश्नपूर्वकं सूत्रावयवेन स्फुटयति -  
+**कस्मादिति ।**
+
+अन्वयव्यतिरेकसिद्धं प्राणानामसम्भाव्यं कार्यं मुख्यप्राणस्य दर्शयति -  
+**प्राणान्तरेष्विति ।**  
+प्राणोपास्तिप्रक्रमार्थोऽथशब्दः । अहंश्रेयसीति स्वस्य श्रेष्ठतानिमित्तं व्यूदिरे विवादं चक्रिरे । तद्वृत्तिमात्रहीनं मूकादित्वेन स्थितमिति यावत् ।
+
+न केवलं प्राणस्योत्क्रमणेच्छायां वागादिशैथिल्यापत्तिलिङ्गेन प्राणनिमित्ता देहस्थितिः किन्तु यथोक्तमर्थं श्रुतिः स्वयमेव निर्वक्तीत्याह -  
+**तानिति ।**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -991,11 +945,6 @@ For the (Chāndogya) Upaniṣad shows in such contexts as the story of Prāṇa 
 न तावद्विषयान्तरप्रसङ्गो दोषः, अकरणत्वात्प्राणस्य ; न हि चक्षुरादिवत्प्राणस्य विषयपरिच्छेदेन करणत्वमभ्युपगम्यते; न च अस्य एतावता कार्याभाव एव; कस्मात् ? तथा हि श्रुतिः प्राणान्तरेष्वसंभाव्यमानं मुख्यप्राणस्य वैशेषिकं कार्यं दर्शयति प्राणसंवादादिषु— "अथ ह प्राणा अहंश्रेयसि व्यूदिरे" इत्युपक्रम्य, "यस्मिन्व उत्क्रान्ते शरीरं पापिष्ठतरमिव दृश्येत स वः श्रेष्ठः" इति च उपन्यस्य, प्रत्येकं वागाद्युत्क्रमणेन तद्वृत्तिमात्रहीनं यथापूर्वं जीवनं दर्शयित्वा, प्राणोच्चिक्रमिषायां वागादिशैथिल्यापत्तिं शरीरपातप्रसङ्गं च दर्श-
 
 प्रकटार्थविवरणम् अकरणत्वाच्च न दोषस्तथा हि दर्शयति ॥ आद्यदोषं परिहरति—न तावदिति ॥ शरीरवद्विषयाभावेऽपि जीवभोगसाधनत्वं प्राणस्य भविष्यतीत्यर्थः। द्वितीयदोषं परिहरति—न चास्यैतावतेति ॥ अहंश्रेयसीति स्वस्य स्वस्य श्रेष्ठतानिमित्तम्; व्यूदिरे^१ विवादं चक्रिरे ॥ तद्व्यक्ति[तद्वृत्ति]मात्रहीनमिति ॥ मूकादिभावेन । न केवलं प्राणस्योत्क्रमणेच्छायां वागादिशैथिल्यापत्तिलिङ्गेन प्राणनिबन्धना शरीरादिस्थितिः, किं
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-वेऱु विषयम् इरुक्कुम्बडि एऱ्पडुमॆऩ्ऱ तोषमिल्लै पिराणऩुक्कु करुवि ऎऩ्ऱ तऩ्मैयिल् लाददाल्। कण् मुदलियवैगळैप्पोल, पिराणऩुक्कु विषयत्तै अऱिवदऩ् मूलम् करुवित्तऩ्मैयॆऩ्ऱु ऒप्पुक्कॊळ्ळविल्लैये? इव्वळविऩाल् इदऱ्कु कार्यमिल्लै ऎऩ्बदुमिल्लै। एऩ्? अप्पडिये पिराण संवादम् मुदलाऩविडङ्गळिल्, मऱ्ऱ पिराणऩ्गळिल् इरुक्क मुडियाद विसेषमायुळ्ळ कार्यत्तै मुक्किय पिराणऩुक्कु सुरुदि काट्टुगिऱदु। “पिराणऩ्गळ् नाऩ् पॆरियवऩ्, ऎऩ्ऱ कारणत्तिऱ्काग विवादम् सॆय्दऩ” ऎऩ्ऱु आरम्बित्तु "उङ्गळुक्कुळ् यार् वॆळिक्कि ळम्बिऩाल् सरीरम् मिगवुम् कॆट्टदागक् काणप्पडुमो अवर् उङ्गळुक्कुळ् मिगवुम् मेलाऩवर्" (सान्। V-१-६,७) ऎऩ्ऱु सॊल्लिविट्टु, तऩित्तऩियाग वाक्कु मुदलियवै वॆळिक्किळम्बुवदिऩाल् अदऩ् सॆयल् मात्तिरमिल्लामल् मुऩ्बोलवे जीवित्तिरुप्पदैक् काट्टि, पिराणऩ् किळम्ब निऩैत्तदिल् वाक्कु मुदलियवैगळुक्कु तळर्च्चि एऱ्पडुवदैयुम्, सरीरम् विऴुन्दुविडुम् निलै एऱ्पडुवदैयुम् काट्टुम् सुरुदि सरीरम् इन्दिरियङ्गळ् इवैगळिऩ् निलै पिराणऩै निमित्तमायुळ्ळदॆऩ्ऱु काट्टुगिऱदु।
 </details>
 </details>
 
@@ -1033,6 +982,11 @@ The same thing is declared by another passage, 'Then prāṇa as the best said t
 ‘तान्वरिष्ठः प्राण उवाच मा मोहमापद्यथाहमेवैतत्पञ्चधात्मानं प्रविभज्यैतद्बाणमवष्टभ्य विधारयामि’ इति च एतमेवार्थं श्रुतिराह । ‘प्राणेन रक्षन्नवरं कुलायम्’ (बृ. उ. ४। ३। १२) इति च सुप्तेषु चक्षुरादिषु प्राणनिमित्तां शरीररक्षां दर्शयति; ‘यस्मात्कस्माच्चाङ्गात्प्राण उत्क्रामति तदेव तच्छुष्यति’ (बृ. उ. १। ३। १९) , इति ‘तेन यदश्नाति यत्पिबति तेनेतरान्प्राणानवति’ इति च प्राणनिमित्तां शरीरेन्द्रियपुष्टिं दर्शयति; ‘कस्मिन्न्वहमुत्क्रान्त उत्क्रान्तो भविष्यामि कस्मिन्वा प्रतिष्ठिते प्रतिष्ठास्यामीति। स प्राणमसृजत’ इति च प्राणनिमित्ते जीवस्योत्क्रान्तिप्रतिष्ठे दर्शयति ॥ ११ ॥
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इन्द विषयत्तैये अवैगळैप् पार्त्तु मिगवुम् मेलाऩ पिराणऩ् सॊल्लिऱ्ऱु - मोहत्तै अडैयादीर्गळ्। नाऩ् ताऩ् इव्विदमाग ऎऩ्ऩै ऐन्दागप् पिरित्तुक्कॊण्डु इन्द सरीरत्तै निऱुत्तित् ताङ्गिक्कॊण्डिरुक्किऱेऩ्” (पिरच्ऩ २-३) ऎऩ्ऱ सुरुदि सॊल्गिऱदु। “कीऴ्बट्ट कूट्टै (सरीरत्तै) पिराणऩैक् कॊण्डु रक्षित्तुक्कॊण्डु" (पिरुहत्।IV;३-१२) ऎऩ्ऱुम् कण् मुदलाऩवै तूङ्गुम्बोदु पिराणऩ् निमित्तमाग सरीरम् रक्षिक्कप्पडुवदैक् काट्टुगिऱदु। "ऎन्द ऎन्द अङ्गत्तिलिरुन्दु पिराणऩ् वॆळिप्पडुगिऱदो, अदुदाऩ् अप्पॊऴुदु वाडुगिऱदु" (पिरुहत्।१;३-१९) “जीवऩ् अन्द पिराणऩ् मूलम् ऎदैच् चाप्पिडुगिऱाऩो, ऎदै कुडिक्किऱाऩो अदऩाल् मऱ्ऱप्पिराणऩ्गळै रक्षिक् किऱाऩ्” ऎऩ्ऱुम् सरीरम् इन्दिरियङ्गळ् इवैगळिऩ् पुष्टियुम् पिराणऩै निमित्तमायुळ्ळदु ऎऩ्ऱु काट्टु किऱदु। “ऎदु वॆळिक्किळम्बिऩाल् नाऩ् वॆळिक्किळम् पिऩवऩाग आवेऩ्? ऎदु निलैत्तिरुन्दाल् नाऩ् निलैत्तिरुप्पेऩ् ऎऩ्ऱुम् अवर् पिराणऩै स्रुष्टित् तार्" ऎऩ्ऱुम् पिराणऩै निमित्तमायुळ्ळदागवे जीवऩुडैय वॆळिक् किळम्बुदलैयुम्, निलैत्तिरुप् पदैयुम् काट्टुगिऱदु।
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 मूकादि-भावेन स्थितमित्य् अर्थः ।  
@@ -1044,34 +998,21 @@ The same thing is declared by another passage, 'Then prāṇa as the best said t
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**तानिति ।**  
-न केवलं प्राणस्योत्क्रमणेच्छायां वागादि-शैथिल्यापत्ति-लिङ्गेन प्राण-निमित्ता देहस्थितिः किन्तु यथोक्तम् अर्थं श्रुतिः स्वयम् एव निर्वक्तीत्याह -  
-तानिति ।
-
+तत्रैव श्रुत्यन्तरमाह -  
 **प्राणेनेति ।**  
-तत्रैव श्रुत्य्-अन्तरम् आह -  
-प्राणेनेति ।  
-अवरं निकृष्टम् अनेकाशुचि-नीडं कुलायं देहाख्यं गृहं प्राणान् उपसंहारेण रक्षञ्जीवः सुप्तिं याति ।  
-प्राणस्याप्य् उपसंहारे मृत-भ्रान्तिः स्याद् इत्य् अर्थः ।
+अवरं निकृष्टमनेकाशुचिनीडं कुलायं देहाख्यं गृहं प्राणानुपसंहारेण रक्षञ्जीवः सुप्तिं याति । प्राणस्याप्युपसंहारे मृतभ्रान्तिः स्यादित्यर्थः ।
 
-**यस्माद् इति ।**  
-प्राणस्य कार्यान्तरं श्रुत्य्-अन्तरेण दर्शयति -  
-यस्माद् इति ।  
-तेन प्राणेन यद् अश्नाति जीवस् ते नाशनादिनेति यावत् ।
+प्राणस्य कार्यान्तरं श्रुत्यन्तरेण दर्शयति -  
+**यस्मादिति ।**  
+तेन प्राणेन यदश्नाति जीवस्तेनाशनादिनेति यावत् ।
 
-**कस्मिन्निति । ॥ ११ ॥**  
 प्राणस्य कार्यान्तरं वाक्यान्तरेणोपन्यस्यति -  
-कस्मिन्निति । ॥ ११ ॥
+**कस्मिन्निति । ॥ ११ ॥**
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 प्रकटार्थविवरणम् त्विममर्थं स्वयं निर्वक्तीत्याह—तान्वरिष्ठ इति ॥ श्रुत्यन्तरमाह—प्राणेन रक्षन्निति ॥ अवरं निकृष्टम्; कुलायं गृहं शरीराख्यम्; प्राणानुपसंहारेण रक्षन् जीवः सुषुप्तिं याति । प्राणस्याप्युपसंहारेऽमृतभ्रान्तिरेव भवेदित्यर्थः । प्राणस्य कार्यान्तरं श्रुत्यन्तरेणाह-यस्मात्कस्माच्चेत्यादिना ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इन्द विषयत्तैये अवैगळैप् पार्त्तु मिगवुम् मेलाऩ पिराणऩ् सॊल्लिऱ्ऱु - मोहत्तै अडैयादीर्गळ्। नाऩ् ताऩ् इव्विदमाग ऎऩ्ऩै ऐन्दागप् पिरित्तुक्कॊण्डु इन्द सरीरत्तै निऱुत्तित् ताङ्गिक्कॊण्डिरुक्किऱेऩ्” (पिरच्ऩ २-३) ऎऩ्ऱ सुरुदि सॊल्गिऱदु। “कीऴ्बट्ट कूट्टै (सरीरत्तै) पिराणऩैक् कॊण्डु रक्षित्तुक्कॊण्डु" (पिरुहत्।IV;३-१२) ऎऩ्ऱुम् कण् मुदलाऩवै तूङ्गुम्बोदु पिराणऩ् निमित्तमाग सरीरम् रक्षिक्कप्पडुवदैक् काट्टुगिऱदु। "ऎन्द ऎन्द अङ्गत्तिलिरुन्दु पिराणऩ् वॆळिप्पडुगिऱदो, अदुदाऩ् अप्पॊऴुदु वाडुगिऱदु" (पिरुहत्।१;३-१९) “जीवऩ् अन्द पिराणऩ् मूलम् ऎदैच् चाप्पिडुगिऱाऩो, ऎदै कुडिक्किऱाऩो अदऩाल् मऱ्ऱप्पिराणऩ्गळै रक्षिक् किऱाऩ्” ऎऩ्ऱुम् सरीरम् इन्दिरियङ्गळ् इवैगळिऩ् पुष्टियुम् पिराणऩै निमित्तमायुळ्ळदु ऎऩ्ऱु काट्टु किऱदु। “ऎदु वॆळिक्किळम्बिऩाल् नाऩ् वॆळिक्किळम् पिऩवऩाग आवेऩ्? ऎदु निलैत्तिरुन्दाल् नाऩ् निलैत्तिरुप्पेऩ् ऎऩ्ऱुम् अवर् पिराणऩै स्रुष्टित् तार्" ऎऩ्ऱुम् पिराणऩै निमित्तमायुळ्ळदागवे जीवऩुडैय वॆळिक् किळम्बुदलैयुम्, निलैत्तिरुप् पदैयुम् काट्टुगिऱदु।
 </details>
 </details>
 
@@ -1085,6 +1026,15 @@ The same thing is declared by another passage, 'Then prāṇa as the best said t
 <details><summary>Thibaut</summary>
 
 12. It is designated as having five functions like mind.
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+It is taught as having a fivefold function like the mind.
+
+पञ्चवृत्तिः Having fivefold function मनोवत् like the mind व्यपदिश्यते it is taught.
+
+"I alone dividing myself fivefold support this body and keep it" (Pr. 2. 3). Fivefold, i.e. as Prâna, Apâna, Vyâna, Udâna, and Samâna each of which has a special function, viz. breathing in, exhaling, functioning throughout the body and aiding feats of strength, helping the soul to pass out of the body, and digesting the food eaten and carrying it to all parts of the body. In this respect it resembles the inner organ, which though one has a fourfold aspect as mind, intellect, ego, and Chitta (memory).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1122,12 +1072,6 @@ The same thing is declared by another passage, 'Then prāṇa as the best said t
 यद्यपि चात्राभाव-प्रत्ययालम्बना वृत्तिर् नेष्यते तथापि विक्षेप-संस्कार-लक्षणा मनो-वृत्तिरिहास्त्येवेति सर्वम् अवदातम् ॥ १२ ॥
 </details>
 
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-प्राणस्य प्राणान्तरेष्वसम्भाव्यमान-कार्य-सत्त्वे हेत्वन्तरम् आह -  
-पञ्चेति ।
-</details>
-
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 पञ्चवृत्तिर्मनोवद्व्यपदिश्यते ॥
@@ -1159,57 +1103,14 @@ The chief vital air has its specific effect for that reason also that in scriptu
 [^fn_59]: 90:1 Viz. the holding in of the breath; cp. Cḥ. Up. I, 3, 3-5.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Prāṇa has its own distinct functions for this further reason that Prāṇa is spoken of in the Upaniṣads as possessed of five modes (or states of existence): "Prāṇa, apāna, vyāna, udāna, and samāna" (Bṛ. I. v. 3). And this distinction of states is derived from the different kinds of activity. Prāṇa is that which moves forward and performs the function of exhaling etc. Apāna is that which goes backward and performs the function of inhaling etc. Vyāna exists in between these two and performs works requiring strength. Udāna moves upward and is the cause of such acts as departure from the body. Samāna is that which carries the essence of food equally (samāna) to all the limbs. Thus "Prāṇa has five states (modes) like the mind". Just as the mind has five modes, so has Prāṇa. The five modes of the mind that are caused by the (five) organs, ear etc., in relation to the (five) objects, sound etc., are well known. But desire, resolve, etc., enumerated in the Upaniṣad (Bṛ. I. v. 3), are not to be accepted (here), for they exceed the number five.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इतश्चास्ति मुख्यस्य प्राणस्य वैशेषिकं कार्यम् , यत्कारणं पञ्चवृत्तिरयं व्यपदिश्यते श्रुतिषु — ‘प्राणोऽपानो व्यान उदानः समानः’ (बृ. उ. १। ५। ३) इति। वृत्तिभेदश्चायं कार्यभेदापेक्षः — प्राणः प्राग्वृत्तिः उच्छ्वासादिकर्मा, अपानः अर्वाग्वृत्तिर्निश्वासादिकर्मा, व्यानः तयोः सन्धौ वर्तमानो वीर्यवत्कर्महेतुः, उदानः ऊर्ध्ववृत्तिरुत्क्रान्त्यादिहेतुः, समानः समं सर्वेष्वङ्गेषु योऽन्नरसान्नयति — इत्येवं पञ्चवृत्तिः प्राणः, मनोवत् — यथा मनसः पञ्च वृत्तयः, एवं प्राणस्यापीत्यर्थः। श्रोत्रादिनिमित्ताः शब्दादिविषया मनसः पञ्च वृत्तयः प्रसिद्धाः। न तु ‘कामः सङ्कल्पः’ इत्याद्याः परिपठिता गृह्येरन् , पञ्चसंख्यातिरेकात् ।
-</details>
-
-<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
-
-तत्रैव हेत्व्-अन्तरार्थं सूत्रं व्याचष्टे -  
-इतश् चेत्यादिना ।  
-वृत्तिर् अवस्था ।  
-अग्निम् अन्थनादिकं वीर्यवत् कर्म ।
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**इतश् चेति ।**  
-सूत्रं व्याकरोति -  
-इतश् चेति ।
-
-**वृत्तीति ।**  
-कथम् एतावताऽन्यत्रासम्भावि-कार्य-विशेष-सिद्धिः, तत्राह -  
-वृत्तीति ।
-
-**प्राण इति ।**  
-तद् एव विवृणोति -  
-प्राण इति ।  
-उच्छ्वासादीत्यादि-शब्दे न देह-धारणादि गृह्यते ।  
-एतेन निश्वासादीत्यादि-शब्दो व्याख्यातः ।  
-उत्क्रान्त्यादीत्यादि-पदेन गत्यागती गृह्येते ।
-
-**एवम् इति ।**  
-प्राणस्य पञ्च-वृत्तित्वम् उपसंहरति -  
-एवम् इति ।
-
-**यथेति ।**  
-दृष्टान्तं व्याचष्टे -  
-यथेति ।
-
-**श्रोत्रादीति ।**  
-कास्ता मनसः पञ्च-वृत्तयः, तत्राह -  
-श्रोत्रादीति ।
-
-**नत्विति ।**  
-लोक-प्रसिद्ध्य्-अपेक्षया श्रुति-प्रसिद्धेर् बलवत्त्वात् कामाद्या मनो-वृत्तयः स्युर् इत्य् आशङ्क्याह -  
-नत्विति ।
-</details>
-
-<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
-
-प्राग्वृत्तिरिति । बहिर्नासिकातो निस्सरणवृत्तिः । अवाग्वृत्तिरन्तराकर्षणवृत्तिः । तथा च छान्दोग्ये ऽयः प्राणिति स प्राणो योऽपानिति सोऽपानऽ इति । व्यानस्तयोस्सन्धाविति । तथा च छान्दोग्य एव ऽअथ यः प्राणापानयोस्स्रन्धिः स व्यानऽ इत्युपक्रम्य अतो यान्यन्यानि वीर्यवन्ति कर्माणि, तानि करोतीऽत्युक्तम् । समानः एतावाहुती भुक्तपीते समं नयतीति समान इति प्रतिपाद्येष्टफलमेवोदान ऽ इति स्वर्गादिरूपेष्टफलस्य उत्क्रमणेन प्रापकत्वात्तत्त्वेनोपचरित उदानः प्रश्नोपनिषदि । तत्तत्त्वमभिप्रेत्याह—उदान इत्यादिना । प्रमाणविपर्ययेति । प्रमाणं यथार्थज्ञानं, भ्रमः संशयसाधारण्येनान्यथाज्ञानं, विपर्ययः विकल्पः शशशृङ्गैत्येवंरूपः असत्ख्यातिः । विपर्ययविकल्पयोर्विषयसत्त्वासत्त्वाभ्यां विशेषः । निद्रा योगमते ज्ञानाभावेन मनसोऽवस्थानम् । सिद्धान्ते तु मनसस्सूक्ष्मावस्था । स्मृतिः प्रसिद्धा ज्ञानविशेषरूपा ।
-॥ इति वायुक्रियाधिकरणम् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1225,6 +1126,51 @@ The chief vital air has its specific effect for that reason also that in scriptu
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 “मऩसैप्पोल": ऎप्पडि मऩसिऱ्कु ऐन्दु विरुत्तिगळ् इरुक्किऩ्ऱऩवो, अप्पडिये पिराणऩुक्कुम् ऎऩ्ऱु अर्त्तम्। कादु मुदलाऩवैगळै निमित्तमागक् कॊण्डदुम् सप्तम् मुदलाऩवैगळै विषयङ्गळागक् कॊण्डदुमाऩ मऩसिऩ् ऐन्दु विरुत्तिगळ् पिरसित्त मायिरुक्किऩ्ऱऩ। (वेदत्तिल्) सॊल्लप्पट्टिरुक्कुम् कामम्, सङ्गल्बम् मुदलियवै इङ्गु ऎडुत्तुक्कॊळ्ळप् पडविल्लै, ऐन्दु ऎऩ्ऱ ऎण्णिक्कैक्कु अदिगमा यिरुप्पदाल्।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
+
+तत्रैव हेत्व्-अन्तरार्थं सूत्रं व्याचष्टे -  
+इतश् चेत्यादिना ।  
+वृत्तिर् अवस्था ।  
+अग्निम् अन्थनादिकं वीर्यवत् कर्म ।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+प्राणस्य प्राणान्तरेष्वसम्भाव्यमानकार्यसत्त्वे हेत्वन्तरमाह -  
+**पञ्चेति ।**
+
+सूत्रं व्याकरोति -  
+**इतश्चेति ।**
+
+कथमेतावताऽन्यत्रासम्भाविकार्यविशेषसिद्धिः, तत्राह -  
+**वृत्तीति ।**
+
+तदेव विवृणोति -  
+**प्राण इति ।**  
+उच्छ्वासादीत्यादिशब्देन देहधारणादि गृह्यते । एतेन निश्वासादीत्यादिशब्दो व्याख्यातः । उत्क्रान्त्यादीत्यादिपदेन गत्यागती गृह्येते ।
+
+प्राणस्य पञ्चवृत्तित्वमुपसंहरति -  
+**एवमिति ।**
+
+दृष्टान्तं व्याचष्टे -  
+**यथेति ।**
+
+कास्ता मनसः पञ्चवृत्तयः, तत्राह -  
+**श्रोत्रादीति ।**
+
+लोकप्रसिद्ध्यपेक्षया श्रुतिप्रसिद्धेर्बलवत्त्वात्कामाद्या मनोवृत्तयः स्युरित्याशङ्क्याह -  
+**नत्विति ।**
+
+पञ्चसङ्ख्याधिक्याच्चेत्कामाद्या वृत्तयो नेष्यन्ते तर्हि ज्ञानेऽपि पञ्चत्वनियमासिद्धेः श्रोत्रादिनिमित्ता इत्याद्ययुक्तमिति शङ्कते -  
+**नन्विति ।**
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+प्राग्वृत्तिरिति । बहिर्नासिकातो निस्सरणवृत्तिः । अवाग्वृत्तिरन्तराकर्षणवृत्तिः । तथा च छान्दोग्ये ऽयः प्राणिति स प्राणो योऽपानिति सोऽपानऽ इति । व्यानस्तयोस्सन्धाविति । तथा च छान्दोग्य एव ऽअथ यः प्राणापानयोस्स्रन्धिः स व्यानऽ इत्युपक्रम्य अतो यान्यन्यानि वीर्यवन्ति कर्माणि, तानि करोतीऽत्युक्तम् । समानः एतावाहुती भुक्तपीते समं नयतीति समान इति प्रतिपाद्येष्टफलमेवोदान ऽ इति स्वर्गादिरूपेष्टफलस्य उत्क्रमणेन प्रापकत्वात्तत्त्वेनोपचरित उदानः प्रश्नोपनिषदि । तत्तत्त्वमभिप्रेत्याह—उदान इत्यादिना । प्रमाणविपर्ययेति । प्रमाणं यथार्थज्ञानं, भ्रमः संशयसाधारण्येनान्यथाज्ञानं, विपर्ययः विकल्पः शशशृङ्गैत्येवंरूपः असत्ख्यातिः । विपर्ययविकल्पयोर्विषयसत्त्वासत्त्वाभ्यां विशेषः । निद्रा योगमते ज्ञानाभावेन मनसोऽवस्थानम् । सिद्धान्ते तु मनसस्सूक्ष्मावस्था । स्मृतिः प्रसिद्धा ज्ञानविशेषरूपा ।
+॥ इति वायुक्रियाधिकरणम् ।
 </details>
 </details>
 
@@ -1247,9 +1193,26 @@ Well, let us then follow the principle that the opinions of other (systems) if u
 In any case the Sūtra must be construed to mean that the prāṇa's subordinate position with regard to the soul follows from its having five functions like the manas.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Even from this viewpoint there are other mental states comprehending the past, future, etc., which are independent of the ear etc., and so here is an excess over the number five just the same.
+
+Vedāntin: In that case, in accordance with the dictum, "Unless an opponent's view is forbidden, it can be accepted as one's own", the five mental states well-known in the books on Yoga, can be accepted, which are, "Right knowledge, error, false knowledge, sleep, memory" (Patañjali, I. i. 6). Or it may be understood in this way, that, Prāṇa is compared with the mind in point of the plurality of the states only (but not their number). And the aphorism is to be construed to mean that since Prāṇa has five states, it is also an instrument of the soul just like the mind.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नन्वत्रापि श्रोत्रादिनिरपेक्षा भूतभविष्यदादिविषया अपरा मनसो वृत्तिरस्तीति समानः पञ्चसंख्यातिरेकः; एवं तर्हि ‘परमतमप्रतिषिद्धमनुमतं भवति’ इति न्यायात् इहापि योगशास्त्रप्रसिद्धा मनसः पञ्च वृत्तयः परिगृह्यन्ते — ‘प्रमाणविपर्ययविकल्पनिद्रास्मृतयः’ (पा. यो. सू. १। १। ६) नाम। बहुवृत्तित्वमात्रेण वा मनः प्राणस्य निदर्शनमिति द्रष्टव्यम्। जीवोपकरणत्वमपि प्राणस्य पञ्चवृत्तित्वात् , मनोवत् — इति वा योजयितव्यम् ॥ १२ ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इङ्गेयुम् कादु मुदलाऩदै अबेक्षिक्कामल् सॆऩ्ऱदु वरप्पोवदु मुदलियदै विषयमायुळ्ळ वेऱु विरुत्तियुम् मऩसिऱ्कु इरुक्किऱदॆऩ्बदाल्, ऐन्दु ऎऩ्ऱ ऎण्णिक्कैक्कु अदिगमायिरुप्पदु समाऩमल्लवा? अप्पडियाऩाल्, "पिऱरुडैय मदमुम् तडुक्कप्पडादिरुन् दाल् अऩुमदिक्कप्पट्टदाग आगुम्” ऎऩ्ऱ नियायप्पडि, इङ्गेयुम् योग सास्तिरत्तिल् पिरसित्तमायुळ्ळ \*“पिरमाणम्, विबर्ययम्, विगल्बम्, नित्तिरै, स्मिरुदि” (योगसूत्रम्। १;६) ऎऩ्ऱ मऩसिऩ् ऐन्दु विरुत्तिगळै ऎडुत्तुक्कॊळ्ळलाम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अल्लदु पल विरुत्तिगळैयुडैयदु ऎऩ्बदु मात्तिरत्तिल् पिराणऩुक्कु मऩस् तिरुष्टान्दम् ऎऩ्ऱु अऱिय वेण्डुम्। पिराणऩ् ऐन्दु विरुत्तियुळ्ळदाल् मऩसैप्पोल अदऱ्कुम् जीवऩुक्कु उदवुम् तऩ्मै ऎऩ्ऱुम् सेर्त्तुक् कॊळ्ळ वेण्डुम्।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -1274,32 +1237,20 @@ In any case the Sūtra must be construed to mean that the prāṇa's subordinate
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**नन्व् इति ।**  
-पञ्च-सङ्ख्याधिक्याच्चेत्कामाद्या वृत्तयो नेष्यन्ते तर्हि ज्ञाने ऽपि पञ्चत्व-नियमासिद्धेः श्रोत्रादि-निमित्ता इत्याद्य् अयुक्तम् इति शङ्कते -  
-नन्व् इति ।
+उक्ते पञ्चवृत्तित्वे मनसोऽरुचिकारणमुक्त्वा प्रकारान्तरेण तस्य पञ्चवृत्तित्वमाह -  
+**एवमिति ।**  
+इहेति प्रकृतसूत्रोक्तिः ।
 
-**एवम् इति ।**  
-उक्ते पञ्च-वृत्तित्वे मनसो ऽरुचिकारणम् उक्त्वा प्रकारान्तरेण तस्य पञ्च-वृत्तित्वम् आह -  
-एवम् इति ।  
-इहेति प्रकृत-सूत्रोक्तिः ।
-
+योगशास्त्रप्रसिद्धा मनोवृत्तीरेवानुक्रामति -  
 **प्रमाणेति ।**  
-योग-शास्त्र-प्रसिद्धा मनो-वृत्तीरेवानुक्रामति -  
-प्रमाणेति ।  
-प्रमासाधनं प्रमाणम् ।  
-मिथ्याध्यवसायो विपर्ययः ।  
-‘शब्द-ज्ञानानुपाती वस्तु-शून्यो विकल्पः’ अग्रहणं निद्रा ।  
-अनुभूत-मात्र-ज्ञानं स्मृतिः ।  
-पर-सिद्धेन परो बोधनीय इत्य् अस्मिन्नंशे विरोधाभावाद् अप्रतिषिद्धत्व-युक्तं न त्व् इदम् एवाभिप्रेतम् ।
+प्रमासाधनं प्रमाणम् । मिथ्याध्यवसायो विपर्ययः । ‘शब्दज्ञानानुपाती वस्तुशून्यो विकल्पः’ अग्रहणं निद्रा । अनुभूतमात्रज्ञानं स्मृतिः । परसिद्धेन परो बोधनीय इत्यस्मिन्नंशे विरोधाभावादप्रतिषिद्धत्वयुक्तं न त्विदमेवाभिप्रेतम् ।
 
-**बह्व् इति ।**  
-विपर्ययादीनामविद्या-वृत्तित्वोपगमाद् इन्द्रिय-व्यापारोपरममात्रत्वान्निद्राया मनो-वृत्तित्वासिद्धिर् इत्यपरितोषात् पक्षान्तरम् आह -  
-बह्व् इति ।
+विपर्ययादीनामविद्यावृत्तित्वोपगमादिन्द्रियव्यापारोपरममात्रत्वान्निद्राया मनोवृत्तित्वासिद्धिरित्यपरितोषात्पक्षान्तरमाह -  
+**बह्विति ।**
 
+मनोवत्पञ्चवृत्तित्वादुपकरणत्वं प्राणस्येत्येतदपि सूत्रार्थत्वेन द्रष्टव्यमित्याह -  
 **जीवेति ।**  
-मनोवत्-पञ्च-वृत्तित्वाद् उपकरणत्वं प्राणस्येत्य् एतद् अपि सूत्रार्थत्वेन द्रष्टव्यम् इत्याह -  
-जीवेति ।  
-तद् एवं वायोर् इन्द्रिय-वृत्तेश् च प्राणस्य भेदाभेद-श्रुत्योर् अविरोधाद्यथोक्त-प्राण-कारणे ब्रह्मणि समन्वयः सिध्यतीति सिद्धम् ॥ १२ ॥
+तदेवं वायोरिन्द्रियवृत्तेश्च प्राणस्य भेदाभेदश्रुत्योरविरोधाद्यथोक्तप्राणकारणे ब्रह्मणि समन्वयः सिध्यतीति सिद्धम् ॥ १२ ॥
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
@@ -1307,15 +1258,5 @@ In any case the Sūtra must be construed to mean that the prāṇa's subordinate
 पञ्चसंख्याधिक्याच्चेत् कामाद्या वृत्तयो न परिगृह्यन्ते, तर्हि ज्ञानेऽपि
 
 प्रकटार्थविवरणम् पञ्चत्वनियमो नास्तीत्याह—नन्वतापीति ॥ अरुचिं प्रदर्श्य प्रकारान्तरेणाह—एवं तर्हीति ॥ प्रमासाधनं प्रमाणमिति; अध्यवसायो विपर्ययः; "शब्दज्ञानानुपाती वस्तुशून्यो विकल्पः"; अग्रहणं निद्रा; अनुभूतमात्रज्ञानं स्मृतिः; परसिद्धोदाहरणेन परः प्रतिबोधनीय इत्यस्मिन्नंशे विरोधाभावाभिप्रा येणाप्रतिषिद्धत्वमुक्तम्, न तु रहस्याभिप्रा येण, विपर्ययादीनां अविद्यावृत्तित्त्वाभ्युपगमात् । अत एव पतञ्जलिपरिगणिता वृत्तीर्हित्वा स्वाभिप्रा येण व्याचष्टे— बहुवृत्तित्वमात्रेण वेति ॥ एवं प्राणस्य कार्यसद्भावे सूत्रं व्याख्यायेदानीं जीवोपकरणत्वेऽपि योजयितव्यमित्याह—जीवोपकरणत्वमपीति ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इङ्गेयुम् कादु मुदलाऩदै अबेक्षिक्कामल् सॆऩ्ऱदु वरप्पोवदु मुदलियदै विषयमायुळ्ळ वेऱु विरुत्तियुम् मऩसिऱ्कु इरुक्किऱदॆऩ्बदाल्, ऐन्दु ऎऩ्ऱ ऎण्णिक्कैक्कु अदिगमायिरुप्पदु समाऩमल्लवा? अप्पडियाऩाल्, "पिऱरुडैय मदमुम् तडुक्कप्पडादिरुन् दाल् अऩुमदिक्कप्पट्टदाग आगुम्” ऎऩ्ऱ नियायप्पडि, इङ्गेयुम् योग सास्तिरत्तिल् पिरसित्तमायुळ्ळ \*“पिरमाणम्, विबर्ययम्, विगल्बम्, नित्तिरै, स्मिरुदि” (योगसूत्रम्। १;६) ऎऩ्ऱ मऩसिऩ् ऐन्दु विरुत्तिगळै ऎडुत्तुक्कॊळ्ळलाम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अल्लदु पल विरुत्तिगळैयुडैयदु ऎऩ्बदु मात्तिरत्तिल् पिराणऩुक्कु मऩस् तिरुष्टान्दम् ऎऩ्ऱु अऱिय वेण्डुम्। पिराणऩ् ऐन्दु विरुत्तियुळ्ळदाल् मऩसैप्पोल अदऱ्कुम् जीवऩुक्कु उदवुम् तऩ्मै ऎऩ्ऱुम् सेर्त्तुक् कॊळ्ळ वेण्डुम्।
 </details>
 </details>

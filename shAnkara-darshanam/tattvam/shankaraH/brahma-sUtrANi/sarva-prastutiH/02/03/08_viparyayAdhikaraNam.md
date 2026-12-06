@@ -15,15 +15,6 @@ title = "०८ विपर्ययाधिकरणम्"
 14. The order (in which the elements are retracted into Brahman) is the reverse of that (i.e. the order in which they are created); this is proved (by its agreement with observation).
 </details>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-Doubt: The order of creation of the elements has been considered. After that the order of dissolution is being considered now, as to whether the dissolution comes about without any order, or it follows the order of creation, or it occurs in the reverse way. In the Upaniṣads we hear of all the three—the creation, continuance, and dissolution of the elements—as dependent on Brahman, as in, "That from which these elements emerge, that by which they are sustained after being born, and that towards which they proceed and into which they merge" (Tai. III. i. 1).
-
-Opponent: Now then, with regard to this, the conclusion is that there is no set order, as no specification is made; or if anyone should search for an order after hearing of a sequence stated in the Upaniṣads with regard to creation, then dissolution too may have the same sequence. This is what it comes to.
-
-Vedāntin: Hence we say: As compared with this order of creation, dissolution ought to have a reverse order. For the common experience is that the order in which a man ascends a staircase, is reversed when he comes down. Besides, it is seen that pots, plates, etc., which originate from earth, are reduced to earth again when they disintegrate; and ice, hail, etc. formed from water return to water. Hence also this is logical that earth which originates from water, should at the end of its period of continuance as earth, return to water; and water which is born out of fire, should merge in fire. It is also to be understood that the whole creation enters thus in this order successively into the finer and finer causes, and ultimately merges into Brahman which is the supreme cause and the acme of fineness. For it is not proper that a product should merge into the cause of its cause by skipping over its own cause. In the various places in the Smṛti also, dissolution is shown as occurring in the order opposite to that in which creation occurs, as for instance in such texts as, "The end of the world comes about thus, O divine saint: Earth, the basis of this world, is dissolved in water; water dissolves in fire; fire gets absorbed in air; (air dissolves in space, and space in the Unmanifested)" (Mbh. XII. 339. 29). The order of creation is mentioned in connection with dissolution. Moreover, that order is not expected in the case of dissolution, it being irrelevant there; because so long as the effect persists, the cause cannot logically dissolve, for when the cause gets dissolved, the effect cannot continue; but it is quite logical that the cause can persist even after the dissolution of the effect; for this is what is observed in the case of clay etc.
-</details>
-
 <details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
 
 (At Pralaya the elements are) indeed (withdrawn into Brahman) in the reverse order from that (of creation); and this is reasonable.
@@ -51,6 +42,22 @@ The question is whether at the time of cosmic dissolution the elements get withd
 "जगत्प्रतिष्ठा देवर्षे पृथिव्यप्सु प्रलीयते ।  
 ज्योतिष्यापः प्रलीयन्ते ज्योतिर्वायौ प्रलीयते ॥(वायुः प्रलीयते व्योम्नि तच्चाव्यक्ते प्रलीयते" । )  
 इति पुराणे विपरीतक्रमस्योक्तत्वात्क्लृप्त एवायं क्रमः । तस्मात् - सृष्टिविपरीतेन पृथिव्यादिक्रमेण प्रलीयते ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अस्य प्रासङ्गिकविचारस्यादैतब्रह्मध्यानं फलम् । अत्र किं भूतानां श्रुतोत्पत्तिक्रमेणैव लयक्रम उत सोपानपरम्पपरारूढस्य व्युत्क्रमेणावरोहणवद् व्युत्क्रमेणैव लयक्रम इति सन्देहे कल्प्यापेक्षया क्लृप्तस्य लघुत्वाच्छ्रुतोत्पत्तिक्रमेणैवेति पूर्वः पक्षः । सिद्धान्तस्तु अत उत्पत्तिक्रमाद् विपरीतक्रमेणैव लयक्रमः, स्वकारणे कार्याणां लयदर्शनात् । उपपद्यते च व्युत्क्रमेणैव लयक्रमः । इतरथा सति कार्ये कारणस्य नाशः स्यात् । तच्चानिष्टमित्यर्थः ।
+भूतोत्पत्तिलयक्रमविचारस्य यत् प्रयोजनं तदेव करणोत्पत्तिक्रमविचारस्येत्येकप्रयोजनकत्वसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+‘सोऽकामयत बहु स्याम्’ [ तै० २ ।
+(७) ।
+महाभूतानामुत्पत्तिलयान्यतरत्वेनानुमितो लयक्रमो यथा सृष्टौ तथैव श्रुतिसंनिधानात्तथाचाऽऽकाशाद्युपादानलयोत्तरं वाय्वादेर्लय इति प्रसङ्गात्प्रत्याह—
+
+अतः सृष्टिक्रर्माद्विपर्ययेणैव लयक्रमः । चो हेतौ । यतः स एवोपपद्यते । जगत्प्रतिष्ठा देवर्षे पृथिव्यप्सु प्रलीयते । ज्योतिष्यापः प्रलीयन्ते ज्योतिर्वायौ प्रलीयते’ इत्यादिस्मृतेः । उपादानासमवायिहेतुनाशं विनाऽपि कार्यनाशप्रकारस्योक्तत्वाच्च ।
+(८)
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -118,12 +125,6 @@ The question is whether at the time of cosmic dissolution the elements get withd
 इत्यष्टमं विपर्ययाधिकरणम् ॥
 </details>
 
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-सृष्टि-क्रमम् अभिधाय लय-क्रमम् अभिधत्ते -  
-विपर्ययेणेति ।
-</details>
-
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 भाष्यम्
@@ -150,18 +151,6 @@ The question is whether at the time of cosmic dissolution the elements get withd
 पृथिव्यप्स्विति चोक्तत्वाद्विपरीतक्रमो लये ॥ १६ ॥
 </details>
 
-<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
-
-अस्य प्रासङ्गिकविचारस्यादैतब्रह्मध्यानं फलम् । अत्र किं भूतानां श्रुतोत्पत्तिक्रमेणैव लयक्रम उत सोपानपरम्पपरारूढस्य व्युत्क्रमेणावरोहणवद् व्युत्क्रमेणैव लयक्रम इति सन्देहे कल्प्यापेक्षया क्लृप्तस्य लघुत्वाच्छ्रुतोत्पत्तिक्रमेणैवेति पूर्वः पक्षः । सिद्धान्तस्तु अत उत्पत्तिक्रमाद् विपरीतक्रमेणैव लयक्रमः, स्वकारणे कार्याणां लयदर्शनात् । उपपद्यते च व्युत्क्रमेणैव लयक्रमः । इतरथा सति कार्ये कारणस्य नाशः स्यात् । तच्चानिष्टमित्यर्थः ।
-भूतोत्पत्तिलयक्रमविचारस्य यत् प्रयोजनं तदेव करणोत्पत्तिक्रमविचारस्येत्येकप्रयोजनकत्वसङ्गत्येदमाह—
-</details>
-
-<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
-
-अतः सृष्टिक्रर्माद्विपर्ययेणैव लयक्रमः । चो हेतौ । यतः स एवोपपद्यते । जगत्प्रतिष्ठा देवर्षे पृथिव्यप्सु प्रलीयते । ज्योतिष्यापः प्रलीयन्ते ज्योतिर्वायौ प्रलीयते’ इत्यादिस्मृतेः । उपादानासमवायिहेतुनाशं विनाऽपि कार्यनाशप्रकारस्योक्तत्वाच्च ।
-(८)
-</details>
-
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 --वैयासिक-न्यायमाला
@@ -175,6 +164,12 @@ The question is whether at the time of cosmic dissolution the elements get withd
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 कारणमायिरुप्पदु इल्लामल् पोय्विडुम् पोदु, कार्यत्तिऱ्कु इरुप्पु ऎऩ्बदु पॊरुन्दादु ऎऩ्बदिऩालुम्, "पिरुदिवी जलत्तिल्" ऎऩ्ऱु सॊल्लप् पट्टिरुप्पदि ऩालुम्, लयत्तिल् नेर्माऱाऩ वरिसैदाऩ्।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+सृष्टिक्रममभिधाय लयक्रममभिधत्ते -  
+**विपर्ययेणेति ।**
 </details>
 </details>
 
@@ -201,57 +196,14 @@ The question here is whether their retractation takes place in an indefinite ord
 The pūrvapakshin maintains that the retractation of the elements is not bound to any definite order, because scripture contains no specific information on the point. Or else, he says, let him who wishes to know the order of the retractation accept the order of creation, since the latter is expressly mentioned in the texts.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: The order of creation of the elements has been considered. After that the order of dissolution is being considered now, as to whether the dissolution comes about without any order, or it follows the order of creation, or it occurs in the reverse way. In the Upaniṣads we hear of all the three—the creation, continuance, and dissolution of the elements—as dependent on Brahman, as in, "That from which these elements emerge, that by which they are sustained after being born, and that towards which they proceed and into which they merge" (Tai. III. i. 1).
+</details>
+
 <details><summary>मूलम्</summary>
 
 भूतानामुत्पत्तिक्रमश्चिन्तितः। अथेदानीम् अप्ययक्रमश्चिन्त्यते — किमनियतेन क्रमेणाप्ययः, उत उत्पत्तिक्रमेण, अथवा तद्विपरीतेनेति। त्रयोऽपि च उत्पत्तिस्थितिप्रलया भूतानां ब्रह्मायत्ताः श्रूयन्ते — ‘यतो वा इमानि भूतानि जायन्ते। येन जातानि जीवन्ति। यत्प्रयन्त्यभिसंविशन्ति’ (तै. उ. ३। १। १) इति। तत्रानियमोऽविशेषादिति प्राप्तम्। अथवा उत्पत्तेः क्रमस्य श्रुतत्वात्प्रलयस्यापि क्रमाकाङ्क्षिणः स एव क्रमः स्यादिति ॥
-</details>
-
-<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
-
-**भूतानाम् इति ।**  
-यद्यप्य् अत्र श्रुति-विरोधो न परिह्रियत इत्य् असङ्गतिस् तथाप्युत्पत्ति-क्रमे निरूपिते लय-क्रमो बुद्धिस्थो विचार्यत इति प्रासङ्गिक्यावेव पादावान्तरसङ्गती इति मत्वाह -  
-भूतानाम् इति ।  
-अत्रोत्पत्ति-क्रमाद् विपरीत-क्रम-निर्णयात् सिद्धान्ते भूतानां प्रातिलोम्येन लय-ध्यान-पूर्वकं प्रत्यग् ब्रह्मणि मनः-समाधानं फलम् , पूर्व-पक्षे तु कारण-नाशे सति कार्य-नाश इति सर्वलयाधार-ब्रह्मासिद्धे रुक्तसमाध्य-सिद्धिर् इति भेदः ।
-
-**त्रयो ऽपीति ।**  
-सति महाभूतानां लये क्रमचिन्ता स एव नास्तीति केचित्तान् प्रत्याह -  
-त्रयो ऽपीति ।  
-अनियम इत्यनास्थयोक्तं श्रौतस्य प्रलयस्य क्रमाकाङ्क्षायां श्रौत उत्पत्ति-क्रम एव ग्राह्यः, श्रौतत्वेनान्तरङ्गत्वाद् इत्येवं पूर्व-पक्षः ।  
-सति कारणे कार्यं नश्यतीति लोके दृश्यते ।  
-तथा च श्रौतोऽप्युत्पत्ति-क्रमो लये न गृह्यते किन्तु लौकिक-क्रम एव गृह्यते श्रुतेर् लोक-दृष्ट-पदार्थ-बोधाधीनत्वेन श्रौताद् अपि लौकिकस्यान्तरङ्गत्वाद् योग्यत्वाच् च ।  
-कारणम् एव हि कार्यस्य स्वरूपम् इति तद् अनन्यत्व-न्यायेन स्थापितम् ।
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**भूतानाम् इति ।**  
-यद्यप्य् अत्र श्रुति-विप्रतिषेधो न साक्षात् परिह्नियते तथाप्य् उत्पत्ति-क्रमे निरूपिते लय-क्रमो बुद्धि-स्थत्वाद् विचार्यत इति प्रासङ्गिकी सङ्गतिर् इत्य् अभिप्रेत्याह -  
-भूतानाम् इति ।  
-वस्तुतस् तु सर्व-प्रलयाधार-ब्रह्म-समन्वयस्य कारण-नाशात् कार्य-नाश इति न्यायानुगृहीत-सृष्टि-क्रम-श्रुति-विरोधो निरस्यत इति सङ्गतयः ।  
-पूर्व-पक्षे भूत-लयस्य श्रौत-संनिहित-क्रम-लाभादशेषलयाधार-ब्रह्म-समन्वयस्य न्यायोपेत-सृष्टि-क्रम् अविरोधादसिद्धिः ।  
-सिद्धान्ते लोकानुरोधिन्याः श्रुतेः श्रुति-संनिहिताद् अपि लौकिक-क्रमस्य संनिहिततरत्वात् तेन तद्बाधकतेत्युक्ते् ब्रह्मणि तत्-सिद्धिः ।
-
-**किमनियतेनेति ।**  
-‘अन्नेन सोम्य शुङ्गेनापो मूलमन्विच्छ’ इत्यादौ कार्य-लिङ्गकानुमान-प्रदर्शनात् , ‘यत्-प्रयन्ति’ इत्यादौ च लय-मात्र-श्रवणे ऽपि क्रमस्याश्रुतत्वात् , आकाङ्क्षायाश् च द्विधा ऽपि शान्तेश् चिन्ता-प्रकारमेवाभिनयति -  
-किमनियतेनेति ।
-
-**त्रयो ऽपीति ।**  
-सति प्रलये क्रमश्चिन्तनीयः, स एव नास्तीति केचित् , तान्प्रत्याह -  
-त्रयो ऽपीति ।
-
-**तत्रेति ।**  
-उपक्रम-मात्रेण पूर्वपक्षम् आह -  
-तत्रेति ।
-
-**अथवेति ।**  
-श्रुतोत्पत्ति-क्रमाद् एव नियमे सत्य-नियमो न युक्तिमान् इत्याशङ्क्य पक्षान्तरम् आह -  
-अथवेति ।
-
-**क्रम् आकाङ्क्षिण इति ।**  
-महा-भूत-प्रलयो ऽपि क्रमम् अपेक्षते, तद् उत्पत्ति-प्रलययोर् अन्यतरत्वात् , तद् उत्पत्तिवद् इत्य् अभिप्रेत्याह -  
-क्रम् आकाङ्क्षिण इति ।  
-तथा चासौ श्रौत-संनिहित-क्रमवान्न स्मार्तं व्यवहितं क्रममवलम्बते ।  
-तस्य बहिर्-अङ्गत्वाद् इति भावः ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -277,6 +229,51 @@ The pūrvapakshin maintains that the retractation of the elements is not bound t
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 अल्लदु, उत्पत्तिक्कु वरिसै सॊल्लप्पट्टि रुप्पदाल्, पिरळयत्तिऱ्कु वरिसैयै विरुम्बुगिऱवऩुक्कु, अदे वरिसै इरुक्कलाम् ऎऩ्ऱु।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
+
+**भूतानाम् इति ।**  
+यद्यप्य् अत्र श्रुति-विरोधो न परिह्रियत इत्य् असङ्गतिस् तथाप्युत्पत्ति-क्रमे निरूपिते लय-क्रमो बुद्धिस्थो विचार्यत इति प्रासङ्गिक्यावेव पादावान्तरसङ्गती इति मत्वाह -  
+भूतानाम् इति ।  
+अत्रोत्पत्ति-क्रमाद् विपरीत-क्रम-निर्णयात् सिद्धान्ते भूतानां प्रातिलोम्येन लय-ध्यान-पूर्वकं प्रत्यग् ब्रह्मणि मनः-समाधानं फलम् , पूर्व-पक्षे तु कारण-नाशे सति कार्य-नाश इति सर्वलयाधार-ब्रह्मासिद्धे रुक्तसमाध्य-सिद्धिर् इति भेदः ।
+
+**त्रयो ऽपीति ।**  
+सति महाभूतानां लये क्रमचिन्ता स एव नास्तीति केचित्तान् प्रत्याह -  
+त्रयो ऽपीति ।  
+अनियम इत्यनास्थयोक्तं श्रौतस्य प्रलयस्य क्रमाकाङ्क्षायां श्रौत उत्पत्ति-क्रम एव ग्राह्यः, श्रौतत्वेनान्तरङ्गत्वाद् इत्येवं पूर्व-पक्षः ।  
+सति कारणे कार्यं नश्यतीति लोके दृश्यते ।  
+तथा च श्रौतोऽप्युत्पत्ति-क्रमो लये न गृह्यते किन्तु लौकिक-क्रम एव गृह्यते श्रुतेर् लोक-दृष्ट-पदार्थ-बोधाधीनत्वेन श्रौताद् अपि लौकिकस्यान्तरङ्गत्वाद् योग्यत्वाच् च ।  
+कारणम् एव हि कार्यस्य स्वरूपम् इति तद् अनन्यत्व-न्यायेन स्थापितम् ।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+यद्यप्यत्र श्रुतिविप्रतिषेधो न साक्षात्परिह्नियते तथाप्युत्पत्तिक्रमे निरूपिते लयक्रमो बुद्धिस्थत्वाद्विचार्यत इति प्रासङ्गिकी सङ्गतिरित्यभिप्रेत्याह -  
+**भूतानामिति ।**  
+वस्तुतस्तु सर्वप्रलयाधारब्रह्मसमन्वयस्य कारणनाशात्कार्यनाश इति न्यायानुगृहीतसृष्टिक्रमश्रुतिविरोधो निरस्यत इति सङ्गतयः । पूर्वपक्षे भूतलयस्य श्रौतसंनिहितक्रमलाभादशेषलयाधारब्रह्मसमन्वयस्य न्यायोपेतसृष्टिक्रमविरोधादसिद्धिः । सिद्धान्ते लोकानुरोधिन्याः श्रुतेः श्रुतिसंनिहितादपि लौकिकक्रमस्य संनिहिततरत्वात्तेन तद्बाधकतेत्युक्ते् ब्रह्मणि तत्सिद्धिः ।
+
+‘अन्नेन सोम्य शुङ्गेनापो मूलमन्विच्छ’ इत्यादौ कार्यलिङ्गकानुमानप्रदर्शनात् , ‘यत्प्रयन्ति’ इत्यादौ च लयमात्रश्रवणेऽपि क्रमस्याश्रुतत्वात् , आकाङ्क्षायाश्च द्विधाऽपि शान्तेश्चिन्ताप्रकारमेवाभिनयति -  
+**किमनियतेनेति ।**
+
+सति प्रलये क्रमश्चिन्तनीयः, स एव नास्तीति केचित् , तान्प्रत्याह -  
+**त्रयोऽपीति ।**
+
+उपक्रममात्रेण पूर्वपक्षमाह -  
+**तत्रेति ।**
+
+श्रुतोत्पत्तिक्रमादेव नियमे सत्यनियमो न युक्तिमानित्याशङ्क्य पक्षान्तरमाह -  
+**अथवेति ।**
+
+महाभूतप्रलयोऽपि क्रममपेक्षते, तदुत्पत्तिप्रलययोरन्यतरत्वात् , तदुत्पत्तिवदित्यभिप्रेत्याह -  
+**क्रमाकाङ्क्षिण इति ।**  
+तथाचासौ श्रौतसंनिहितक्रमवान्न स्मार्तं व्यवहितं क्रममवलम्बते । तस्य बहिरङ्गत्वादिति भावः ।
+
+महाभूतानामुत्पत्तिक्रमेण प्रलये क्रमवति सति सर्वप्रलयाधारे ब्रह्मणि समन्वयो न्यायानुगृहीतसृष्टिक्रमश्रुतिविरुद्धो न सिध्यतीत्युपसंहरति -  
+**एवमिति ।**
+
+सिद्धान्तसूत्रमवतार्य व्याकरोति -  
+**तत इति ।**
 </details>
 </details>
 
@@ -305,6 +302,11 @@ To this we reply that the order of retractation must be viewed as the reverse of
 एवं प्राप्तं ततो ब्रूमः — विपर्ययेण तु प्रलयक्रमः, अतः उत्पत्तिक्रमात् , भवितुमर्हति। तथा हि लोके दृश्यते — येन क्रमेण सोपानमारूढः, ततो विपरीतेन क्रमेणावरोहतीति। अपि च दृश्यते — मृदो जातं घटशरावादि अप्ययकाले मृद्भावमप्येति, अद्भ्यश्च जातं हिमकरकादि अब्भावमप्येतीति। अतश्चोपपद्यत एतत् — यत्पृथिवी अद्भ्यो जाता सती स्थितिकालव्यतिक्रान्तौ अपः अपीयात्। आपश्च तेजसो जाताः सत्यः तेजः अपीयुः। एवं क्रमेण सूक्ष्मं सूक्ष्मतरं च अनन्तरमनन्तरं कारणमपीत्य सर्वं कार्यजातं परमकारणं परमसूक्ष्मं च ब्रह्माप्येतीति वेदितव्यम् ।
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+सित्तान्दम् : इव्विदम् एऱ्पडुम्बोदु अदऱ्कागच् चॊल्गिऱोम्। "इदिलिरुन्दु” उत्पत्तिक् किरमत्तिलिरुन्दु “माऱुदलागत्ताऩ्” पिरळयक्किरमम् इरुप्पदु न्यायम् ऎऩ्ऱु अप्पडियेयल्लवा उलगत्तिल् काणप्पडुगिऱदु। ऎन्द वरिसैयाग पडिक्कट्टै एऱिऩाऩो। अदऱ्कु नेर्माऱाऩ वरिसैयाग इऱङ्गुगिऱाऩ् ऎऩ्ऱु। मेलुम् मण्णिलिरुन्दु उण्डाऩ कुडम् सरावम् मुदलियदु लयगालत्तिल् मण् तऩ्मैयै अडैगिऱदु। जलत्तिलिरुन्दु उण्डाऩ पऩि आलङ्गट्टि मुदलियदु जलत्तऩ्मैयै अडैगिऱदु ऎऩ्ऱुम् पार्क्कप्पडुगिऱदु। आगैयिऩालुम् इदु पॊरुन्दुगिऱदु। ऎदिऩाल् पिरुदिवी जलत्तिलिरुन्दु उण्डाऩदागविरुक्किऱदो अदिऩाल् इरुप्पुक्कालम् ताण्डियदुम् जलत्तिल् लयिक्कुम् तेजसिलिरुन्दु उण्डाऩ जलमुम् तेजसै अडैयुम्। इव्विदम् वरिसैयाग सूक्ष्ममायुम् मिगवुम् सूक्ष्ममायुमुळ्ळ अडुत्तडुत्तुळ्ळ कारणत्तै अडैन्दु, ऎल्ला कार्य समूहमुम् परम कारणमायुम् परम सूक्ष्ममायुमुळ्ळ पिरह्मत्तै अडैगिऱदु ऎऩ्ऱु अऱिय वेण्डुम्।
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 न हि स्व-रूप-नाशे कार्यस्य क्षणम् अपि स्थितिर् युक्ता तस्माद् अयोग्य उत्पत्ति-क्रमो लयस्य न ग्राह्यः लौकिक-क्रमावरोधेन निराकाङ्क्षात्वादिति सिद्धान्तयति -  
@@ -313,35 +315,21 @@ To this we reply that the order of retractation must be viewed as the reverse of
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**एवम् इति ।**  
-महाभूतानाम् उत्पत्ति-क्रमेण प्रलये क्रमवति सति सर्व-प्रलयाधारे ब्रह्मणि समन्वयो न्यायानुगृहीत-सृष्टि-क्रम-श्रुति-विरुद्धो न सिध्यतीत्युपसंहरति -  
-एवम् इति ।
+लोकदृष्टपदार्थबोधाधीना हि श्रुतिः । अतः श्रुतिसंनिहितादपि लौकिकक्रमस्य संनिहिततरत्वात्तेन तद्बाधनं युक्तमित्युपपद्यत इति सूत्रावयवं व्याचष्टे -  
+**तथाहीति ।**
 
-**तत इति ।**  
-सिद्धान्त-सूत्रम् अवतार्य व्याकरोति -  
-तत इति ।
+चकारसूचितमुपपत्त्यन्तरमाह -  
+**अपिचेति ।**
 
-**तथाहीति ।**  
-लोक-दृष्ट-पदार्थ-बोधाधीना हि श्रुतिः ।  
-अतः श्रुति-संनिहिताद् अपि लौकिक-क्रमस्य संनिहिततरत्वात् तेन तद् बाधनं युक्तमित्य् उपपद्यत इति सूत्रावयवं व्याचष्टे -  
-तथाहीति ।
+सत्यपीत्थं लौकिके दर्शने प्रकृते किमायातमित्याशङ्क्य फलपरत्वेनापि सूत्रावयवं योजयति -  
+**अतश्चेति ।**
 
-**अपि चेति ।**  
-चकार-सूचितमुपपत्त्य्-अन्तरम् आह -  
-अपि चेति ।
+पृथिव्यादीनामबादौ लयश्चेद्ब्रह्मणः सर्वकार्यलयाधारत्वं कथमित्याशङ्क्य तत्तत्कारणात्मके ब्रह्मणि तत्तत्कार्यलयाभ्युपगमात्तत्रैव पर्यवसानमिति मत्वाऽऽह -  
+**एवं क्रमेणेति ।**
 
-**अतश् चेति ।**  
-सत्य् अपीत्थं लौकिके दर्शने प्रकृते किमायातमित्याशङ्क्य फलपरत्वेनापि सूत्रावयवं योजयति -  
-अतश् चेति ।
-
-**एवं क्रमेणेति ।**  
-पृथिव्यादीनामबादौ लयश् चेद् ब्रह्मणः सर्व-कार्यलयाधारत्वं कथम् इत्य् आशङ्क्य तत् तत्-कारणात्मके ब्रह्मणि तत् तत्-कार्यलयाभ्युपगमात्तत्रैव पर्यवसानम् इति मत्वाऽऽह -  
-एवं क्रमेणेति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-सित्तान्दम् : इव्विदम् एऱ्पडुम्बोदु अदऱ्कागच् चॊल्गिऱोम्। "इदिलिरुन्दु” उत्पत्तिक् किरमत्तिलिरुन्दु “माऱुदलागत्ताऩ्” पिरळयक्किरमम् इरुप्पदु न्यायम् ऎऩ्ऱु अप्पडियेयल्लवा उलगत्तिल् काणप्पडुगिऱदु। ऎन्द वरिसैयाग पडिक्कट्टै एऱिऩाऩो। अदऱ्कु नेर्माऱाऩ वरिसैयाग इऱङ्गुगिऱाऩ् ऎऩ्ऱु। मेलुम् मण्णिलिरुन्दु उण्डाऩ कुडम् सरावम् मुदलियदु लयगालत्तिल् मण् तऩ्मैयै अडैगिऱदु। जलत्तिलिरुन्दु उण्डाऩ पऩि आलङ्गट्टि मुदलियदु जलत्तऩ्मैयै अडैगिऱदु ऎऩ्ऱुम् पार्क्कप्पडुगिऱदु। आगैयिऩालुम् इदु पॊरुन्दुगिऱदु। ऎदिऩाल् पिरुदिवी जलत्तिलिरुन्दु उण्डाऩदागविरुक्किऱदो अदिऩाल् इरुप्पुक्कालम् ताण्डियदुम् जलत्तिल् लयिक्कुम् तेजसिलिरुन्दु उण्डाऩ जलमुम् तेजसै अडैयुम्। इव्विदम् वरिसैयाग सूक्ष्ममायुम् मिगवुम् सूक्ष्ममायुमुळ्ळ अडुत्तडुत्तुळ्ळ कारणत्तै अडैन्दु, ऎल्ला कार्य समूहमुम् परम कारणमायुम् परम सूक्ष्ममायुमुळ्ळ पिरह्मत्तै अडैगिऱदु ऎऩ्ऱु अऱिय वेण्डुम्।
+पारम्पर्यं परित्यज्य साक्षाद्ब्रह्मणि सर्वकार्यलयाभ्युपगमो बलीयानित्याशङ्क्याह -  
+**नहीति ।**  
+घटादेर्मृत्कार्यस्य परमाणुषु लयानभ्युपगमात् । अन्यथा घटादिनाशे परमाणूनामतीन्द्रियत्वान्न किञ्चिदुपलभ्येतेति भावः ।
 </details>
 </details>
 
@@ -363,9 +351,26 @@ To this we reply that the order of retractation must be viewed as the reverse of
 It certainly would be irrational to assume that an effect, passing over its immediate cause, should at once refund itself into the cause of the cause. Smr̥ti also declares that the order of retractation is the order of origination inverted, 'The earth, the basis of the world, is dissolved into water, O divine R̥shi, the water into fire, the fire into air.' The order of creation is indeed stated in the sacred texts, but that statement refers to creation only, and can therefore not be extended to retractation. We, moreover, cannot even desire to apply the order in which the elements are created to their retractation also since it is clearly unsuitable in the latter case. For, as long as an effect subsists, it is impossible to assume the dissolution of the cause, since on the dissolution of the latter the effect also cannot exist. On the other hand, we may assume a continued existence of the cause although the effect be destroyed; for that is actually observed in the case of clay (and the things made of it).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Now then, with regard to this, the conclusion is that there is no set order, as no specification is made; or if anyone should search for an order after hearing of a sequence stated in the Upaniṣads with regard to creation, then dissolution too may have the same sequence. This is what it comes to.
+
+Vedāntin: Hence we say: As compared with this order of creation, dissolution ought to have a reverse order. For the common experience is that the order in which a man ascends a staircase, is reversed when he comes down. Besides, it is seen that pots, plates, etc., which originate from earth, are reduced to earth again when they disintegrate; and ice, hail, etc. formed from water return to water. Hence also this is logical that earth which originates from water, should at the end of its period of continuance as earth, return to water; and water which is born out of fire, should merge in fire. It is also to be understood that the whole creation enters thus in this order successively into the finer and finer causes, and ultimately merges into Brahman which is the supreme cause and the acme of fineness. For it is not proper that a product should merge into the cause of its cause by skipping over its own cause. In the various places in the Smṛti also, dissolution is shown as occurring in the order opposite to that in which creation occurs, as for instance in such texts as, "The end of the world comes about thus, O divine saint: Earth, the basis of this world, is dissolved in water; water dissolves in fire; fire gets absorbed in air; (air dissolves in space, and space in the Unmanifested)" (Mbh. XII. 339. 29). The order of creation is mentioned in connection with dissolution. Moreover, that order is not expected in the case of dissolution, it being irrelevant there; because so long as the effect persists, the cause cannot logically dissolve, for when the cause gets dissolved, the effect cannot continue; but it is quite logical that the cause can persist even after the dissolution of the effect; for this is what is observed in the case of clay etc.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न हि स्वकारणव्यतिक्रमेण कारणकारणे कार्याप्ययो न्याय्यः। स्मृतावप्युत्पत्तिक्रमविपर्ययेणैवाप्ययक्रमस्तत्र तत्र दर्शितः — ‘जगत्प्रतिष्ठा देवर्षे पृथिव्यप्सु प्रलीयते। ज्योतिष्यापः प्रलीयन्ते ज्योतिर्वायौ प्रलीयते’ इत्येवमादौ। उत्पत्तिक्रमस्तु उत्पत्तावेव श्रुतत्वान्नाप्यये भवितुमर्हति; न च असौ अयोग्यत्वादप्ययेनाकाङ्क्ष्यते। न हि कार्ये ध्रियमाणे कारणस्याप्ययो युक्तः, कारणाप्यये कार्यस्यावस्थानानुपपत्तेः। कार्याप्यये तु कारणस्यावस्थानं युक्तम् — मृदादिष्वेवं दृष्टत्वात् ॥ १४ ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+तऩ्ऩुडैय कारणत्तैत् ताण्डि कारणत् तिऱ्कुम् कारणमायिरुप्पदिल्' कार्यत्तिऱ्कु लयम् ऎऩ्बदु न्यायमिल्लैयल्लवा! स्मिरुदियिलुम्गूड उत्पत्तिक् किरमत्तिऱ्कु विबरीदमागत्ताऩ् लयक्किरमम्। अङ्गङ्गु काट्टप्पट्टिरुक्किऱदु; "हे तेवरिषिये उलगम् निलैत्तिरुक्कुमिडमाऩ पिरुदिवी जलत्तिल् लयिक्किऱदु। जलम् ज्योदिसिल् लयिक्किऱदु, ज्योदिस् वायुविल् लयिक्किऱदु” ऎऩ्बदु मुदलियदिल्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+उत्पत्तिक्किरमम् उत्पत्तियिलेये सॊल्लप् पट्टिरुप्पदाल्, लयत्तिल् इरुप्पदु न्यायमिल्लै। इदु तगुदियऱ्ऱदालुम् लयत्तिऩाल् विरुम्बप्पडविल्लै। कार्यम् इरुक्कुम् पोदु कारणत्तिऱ्कु लयम् ऎऩ्बदु युक्तमिल्लैयल्लवा! कारणम् लयित्तुविट्टाल् कार्यम् इरुप्पदे पॊरुन्दाददिऩाल् कार्यम् लयमडैन्दु विट्टालो कारणमिरुप्पदु युक्तम्, मण् मुदलिय वैगळिल् इव्विदम् काणप्पडुवदाल्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -387,52 +392,27 @@ It certainly would be irrational to assume that an effect, passing over its imme
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**नहीति ।**  
-पारम्पर्यं परित्यज्य साक्षाद् ब्रह्मणि सर्व-कार्यलयाभ्युपगमो बलीयानित्याशङ्क्याह -  
-नहीति ।  
-घटादेर् मृत्-कार्यस्य परमाणुषु लयानभ्युपगमात् ।  
-अन्यथा घटादि-नाशे परमाणूनाम् अतीन्द्रियत्वान्न किञ्चिद् उपलभ्येतेति भावः ।
-
+लौकिकन्यायवशादुत्पत्तिक्रमविपरीतं प्रलयक्रमं प्रदर्श्य तत्रैव स्मृतिं संवादयति -  
 **स्मृतावपीति ।**  
-लौकिक-न्याय-वशाद् उत्पत्ति-क्रम-विपरीतं प्रलय-क्रमं प्रदर्श्य तत्रैव स्मृतिं संवादयति -  
-स्मृतावपीति ।
+‘वायुश्च लीयते व्योम्नि तच्चाव्यक्ते प्रलीयते । अव्यक्तं पुरुषे ब्रह्मन्निष्कले सम्प्रलीयते’ इति वाक्यमादिशब्दार्थः ।
 
-> ‘वायुश् च लीयते व्योम्नि तच्चाव्यक्ते प्रलीयते ।  
-> अव्यक्तं पुरुषे ब्रह्मन्निष्कले सम्प्रलीयते’
+स्मार्तकमाल्लौकिकन्यायाच्च श्रौतक्रमस्य संनिकृष्टत्वादाकाङ्क्षासंनिधिभ्यां तस्यैवोपादेयत्वमित्याशङ्क्य योग्यत्वाभावान्मैवमित्याह -  
+**उत्पत्तीति ।**
 
-इति वाक्यम् आदि-शब्दार्थः ।
-
-**उत्पत्तीति ।**  
-स्मार्तकमाल्लौकिक-न्यायाच् च श्रौत-क्रमस्य संनिकृष्टत्वाद् आकाङ्क्षा-संनिधिभ्यां तस्यैवोपादेयत्वम् इत्याशङ्क्य योग्यत्वाभावान् मैवम् इत्याह -  
-उत्पत्तीति ।
-
-**नचेति ।**  
 आकाङ्क्षापि तत्र नास्तीत्याह -  
-नचेति ।  
-अयोग्य-विषयाभ्याम् आकाङ्क्षा-संनिधिभ्यां विप्रकृष्ट-विषयेऽप्याकाङ्क्षा-योग्यत्वे बलवत्तरे सम्बन्धस्य योग्यतानिमित्तत्वाद् इति भावः ।
+**नचेति ।**  
+अयोग्यविषयाभ्यामाकाङ्क्षासंनिधिभ्यां विप्रकृष्टविषयेऽप्याकाङ्क्षायोग्यत्वे बलवत्तरे सम्बन्धस्य योग्यतानिमित्तत्वादिति भावः ।
 
-**नहीति ।**  
-अयोग्यत्वाद् इत्य् उक्तं साधयति -  
-नहीति ।
+अयोग्यत्वादित्युक्तं साधयति -  
+**नहीति ।**
 
+कार्यकारणयोरभेदे कार्याभावे कारणवत्तदभावेऽपि कार्यं स्यादित्याशङ्क्याह -  
 **कार्येति ।**  
-कार्य-कारणयोर् अभेदे कार्याभावे कारणवत् तद् अभावे ऽपि कार्यं स्याद् इत्य् आशङ्क्याह -  
-कार्येति ।  
-तद् एवं ब्रह्मणः सर्व-प्रलयाधारत्वात् तत्र समन्वयस्य ‘कारण-नाशात् कार्य-नाश’ इति न्यायानुगृहीत-सृष्टि-क्रम-श्रुत्या न विरोधो ऽस्तीति सिद्धम् इति भावः ॥ १४ ॥
+तदेवं ब्रह्मणः सर्वप्रलयाधारत्वात्तत्र समन्वयस्य ‘कारणनाशात्कार्यनाश’ इति न्यायानुगृहीतसृष्टिक्रमश्रुत्या न विरोधोऽस्तीति सिद्धमिति भावः ॥ १४ ॥
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 प्रकटार्थविवरणम् क्रमेणोपपद्यते, निवृत्तित्वात् , संप्रतिपन्ननिवृत्तिवदित्यर्थः। किञ्च विमतं कार्यं स्वोपादाने प्रलीयते, कार्यत्वात् घटवदित्याह-अपि चेति ॥ नन्वन्ततो गत्वा ब्रह्मण्येव चेत्प्रलयः, तर्हि किं क्रमेणेत्याशङ्कयाह-न हि स्वकारणेति ॥ चशब्दात् स्मृतिक्रममाह-स्मृतावपीति ॥ ननूत्पत्तौ तावत् श्रौतः[श्रुतः] क्रमः; तं श्रौतं क्रमं सन्निहितं परित्यज्य किमिति व्यवहितः स्मार्तः क्रमोऽङ्गीक्रियत इत्याशङ्कयाह-उत्पत्तिक्रमस्त्विति ॥ यच्चोक्तं प्रलयस्य क्रमाकाङ्क्षायां स एव संबध्यत इति तत्राह-न चासाविति ॥ ननु कार्यकारणयोः परस्परप्रतियोगित्वात् कार्याभावे कारणं वा कथं तिष्ठतीत्याशङ्कयाह-कार्याप्यये त्विति ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-तऩ्ऩुडैय कारणत्तैत् ताण्डि कारणत् तिऱ्कुम् कारणमायिरुप्पदिल्' कार्यत्तिऱ्कु लयम् ऎऩ्बदु न्यायमिल्लैयल्लवा! स्मिरुदियिलुम्गूड उत्पत्तिक् किरमत्तिऱ्कु विबरीदमागत्ताऩ् लयक्किरमम्। अङ्गङ्गु काट्टप्पट्टिरुक्किऱदु; "हे तेवरिषिये उलगम् निलैत्तिरुक्कुमिडमाऩ पिरुदिवी जलत्तिल् लयिक्किऱदु। जलम् ज्योदिसिल् लयिक्किऱदु, ज्योदिस् वायुविल् लयिक्किऱदु” ऎऩ्बदु मुदलियदिल्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-उत्पत्तिक्किरमम् उत्पत्तियिलेये सॊल्लप् पट्टिरुप्पदाल्, लयत्तिल् इरुप्पदु न्यायमिल्लै। इदु तगुदियऱ्ऱदालुम् लयत्तिऩाल् विरुम्बप्पडविल्लै। कार्यम् इरुक्कुम् पोदु कारणत्तिऱ्कु लयम् ऎऩ्बदु युक्तमिल्लैयल्लवा! कारणम् लयित्तुविट्टाल् कार्यम् इरुप्पदे पॊरुन्दाददिऩाल् कार्यम् लयमडैन्दु विट्टालो कारणमिरुप्पदु युक्तम्, मण् मुदलिय वैगळिल् इव्विदम् काणप्पडुवदाल्।
 </details>
 </details>

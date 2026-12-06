@@ -15,53 +15,6 @@ title = "०५ अभावाधिकरणम्"
 28. The non-existence (of external things) cannot be maintained, on account of (our) consciousness (of them).
 </details>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-Vijñānavāda: The defects, such as the impossibility of formation of aggregates that arise against the views of those Buddhists who believe in external things, having been pointed out, the Vijñānavādin (Buddhist Idealist believing in momentary consciousness) now stands up in opposition. (He asserts): This (earlier) viewpoint, based on the belief that external things exist, was taught (by Buddha) as a concession to some of those followers who were noticed to have a predilection for external things. But that was not the view of Buddha himself, whose real sanction was for the doctrine of the group constituted by consciousness (subjective cognition) alone. According to this Vijñānavāda, all dealings concerned with means of knowledge, objects of knowledge, and ends of knowledge become possible as subjective occurrences superimposed on consciousness;footnote{Consciousness itself appearing as the imaginary blue colour becomes the perceived object; as awareness it becomes knowledge; as the power} for even though an external object may exist, there can be no activity of the means of knowledge etc., unless it be through a superimposition of that object on consciousness (i.e. unless the mind or intellect is aware of it). If it be asked, "How, again, can it be known that all these processes are subjective, and that nothing but subjective cognition exists?"—the answer he (the Buddhist) gives is that, this is so because no external thing can possibly exist. When external objects are assumed, they must either be the individual atoms or an aggregate of them—a pillar for instance. Of these the knowledge of the atoms cannot be acquired through a perception of the pillar etc., for the atoms are not objects of perception.footnote{of that revelation it becomes the means of knowledge; and as the repository of that knowledge it becomes the knower. Are not perceived as possessed of the qualities of a pillar, e.g. unity, solidity, etc.} And a pillar etc. cannot be a conglomeration of atoms, since the (aggregates like) pillar etc. cannot be ascertained to be either different from or identical with the atoms. Thus also are to be rejected genus, (quality, action), etc. Moreover, knowledge, as it arises, has the common feature of being a mere awareness; but it displays a selective bias for individual forms, such as the knowledge of a pillar, the knowledge of a wall, the knowledge of a pot, the knowledge of a cloth, and so on. This particularization cannot be possible unless there be some peculiarity in each individual cognition itself. And so in this way it has to be admitted that knowledge has a tendency to have the same form as its content. And once this is admitted, the objective appearances become explicable from the standpoint of consciousness alone (they being included within the knowledge itself), and it becomes useless to assume external objects. Moreover, from the fact of the simultaneous awareness of the knowledge and its object, it follows that the object and its knowledge are identical. For neither of them can be known without the other. This simultaneity would not have been possible if knowledge and its object were naturally different;footnote{For momentary consciousness would not then be reasonably associated with an object that is different from it.} for there would be nothing to cause a hindrance (to the cognition of one even when the other is not cognized). For this reason also there is no external object.
-
-This is to be understood as analogous to dream etc. Even as the cognitions in a dream, a magic, water in a mirage, a phantom city in the sky, etc. have stamped on them the perceptions of the knowledge and the known, though there are no objects, so also it is to be understood that the perceptions of a pillar etc. in the waking state are of a similar nature, for as perceptions they do not differ. If it be asked, "Were there no external objects how could there be a diversity in knowledge?" then the Vijñānavādin says that this is possible owing to a diversity of mental impressions.footnote{The previous knowledge occurring in a beginningless chain creates the impression (or tendency). Through its force, a variety of cognitions, in the form of blueness etc., can occur even after the interval of several moments.} For it is nothing contradictory in this beginningless state of transmigration that cognitions and mental impressions should have a variety, acting as they do alternately as the causes and effects of one another like the seed and the sprout. Moreover, it is known through a process of agreement and difference (i.e. from positive and negative instances) that variety in knowledge occurs from past impressions; for by both of us it is admitted that even in the absence of objects, a variety in cognition, caused by past impressions, takes place in dream etc. But it is not admitted by me that even without such mental impression, knowledge can have a variety in conformity with external objects. Hence also external objects do not exist.
-
-Vedāntin: This being the position we say:
-
-It cannot be asserted that external things do not exist.
-
-Why?
-
-"Because they are perceived." As a matter of fact such things as a pillar, a wall, a pot, a cloth, are perceived along with each act of cognition. And it cannot be that the very thing perceived is non-existent. How can a man's words be acceptable who while himself perceiving an external object through sense-contacts still says, "I do not perceive, and that object does not exist", just as much as a man while eating and himself experiencing the satisfaction arising from that act might say, "Neither do I eat, nor do I get any satisfaction"?
-
-Vijñānavādin: Well, I do not say that I do not perceive any object, but all that I hold is that I do not perceive anything apart from the perception.
-
-Vedāntin: Yes, you do speak like that, since you have no curb to your mouth; but you do not speak logically, for something other than the perception has to be admitted perforce, just because it is perceived. Not that anybody cognizes a perception to be a pillar, a wall, etc., rather all people cognize a pillar, a wall, etc. as objects of perception. And it is for this reason that all people understand those others (viz the Buddhists) as really assuming the existence of an external thing even while they deny it by saying, "That which is the content of an internal awareness appears as though external". For they use the phrase "as though" in the clause "as though external" just because they too become aware of a cognition appearing externally in the same way as is well known to all people, and yet they want to deny any external object.footnote{What people understand from the Buddhist teaching is that to the Buddhist the internal awareness of an object appears as occurring outside That understanding itself is a proof of their awareness of externality.} Else why should they say, "as though external"? For nobody speaks thus: "Viṣṇumitra appears like the son of a barren woman". Accordingly, those who accept truth to be just what it is actually perceived to be, should accept a thing as it actually reveals itself externally, and not "as though appearing outside".
-
-Buddhist: Since no object can possibly exist externally, I come to the conclusion that it appears as though it is outside.
-
-Vedāntin: This conclusion is not honest, since the possibility or impossibility of the existence of a thing is determined in accordance with the applicability or non-applicability of the means of knowledge to it, but the applicability or non-applicability of the means of knowledge is not ascertained in accordance with the possibility or impossibility (of the thing). What is known through anyone of the means of knowledge, such as direct perception etc., is possible, and what cannot be known through any one of these means of knowledge is impossible. In the case under discussion, the external things are known individually by the respective means of knowledge; so how can they be declared to be impossible by raising such alternatives as different, non-different, etc.?footnote{The Buddhists argue that external objects cannot logically exist because a pillar, for instance, cannot be proved to be either different or non-different from the atoms constituting it. But the Buddhist view is illogical; for according to them, consciousness alone exists, and it is not gross. So it cannot have for its content things that are many and gross; hence there can be no idea of external things according to their theory.} For external things are perceived as a matter of fact. It is wrong to say that external things do not exist merely on the ground that cognition is seen to have the likeness of an object, because the very likeness of an object is not possible unless the object itself be there, and also because the object is cognized outside. So also it has to be admitted that the regularity in the simultaneous appearance of the cognition and its object is owing to the relation of causality between them and not owing to their identity. Again, in (such forms of awareness as) "knowledge of a pot", "knowledge of a cloth", the difference is seen in the two qualifying parts, pot and cloth, but not in the substantive part knowledge, even as in the cases of "a white cow" and "a black cow" we find that whiteness and blackness alone differ, but not so the cowhood. And the difference of the one (viz cowhood) from the two (whiteness, blackness) stands out clearly, as also the difference of the two from the one. Therefore an object and its knowledge differ. Similar should be our comprehension in the cases of the seeing of a pot and the remembrance of a pot. Here also the substantives, viz seeing and remembering differ, but not so the adjectival portion, viz pot; this is just as in the cases of the cognitions, "the smell of milk", and "the taste of milk", where the substantives smell and taste alone differ, but not so the adjectival part milk.
-
-Moreover, as regards two cognitions occurring successively, which vanish after self-revelation, there can be no logical apprehension of the one by the other. And in that case will be nullified all the assertions made in the Buddhist scriptures themselves about the difference among cognitions, momentariness and other attributes, individual characteristics, common characteristics, bequeathing of tendency by one cognition to the other, true, false, or mixed attributes arising from contact with nescience, as also about bondage, liberation, and so on.
-
-Again, if one admits a distinction between knowledge and knowledge, why should not one admit external objects such as a pillar, a wall, and so on?
-
-Buddhist: A cognition is actually perceived.
-
-Vedāntin: External things too are perceived, and so they too should be admitted.
-
-Buddhist: Since cognition is a luminous thing it stands self-revealed like a lamp, but an external object is not like that.
-
-Vedāntin: Then like assuming that fire burns itself, you assume that something can act on itself by itself, which is absolutely opposed to reason; yet you do not admit the well-known fact, bearing no contradiction, that an external object is known through a cognition which is different from the object. What a great display of erudition you make! It cannot be asserted that consciousness is known to itself as something apart from objects for the simple reason that there can be no action on oneself.
-
-Buddhist: If a cognition has to be known by some entity other than itself, that second one will have to be known by another, and that one again by another. This will lead to an infinite regress. Moreover, since cognition is an illuminator like a lamp, if you should imagine a second cognition (to know it), then since both the cognitions are similar there will be no revelation of the one by the other, so that this whole assumption will fall to the ground.
-
-Vedāntin: Both these arguments are wrong, for once an awareness of the cognition occurs, no further desire to apprehend the witness of the cognition can arise; and so there is no possibility of infinite regress.footnote{As soon as a mode (vṛtti) occurs in the mind as a result of contact between the senses and objects, the object and this mental cognition (vṛtti-jñāna) become revealed by the witnessing Self. An object cannot reveal itself, it being inert; the mental apprehension also cannot reveal itself, being equally inert. But when the existence of the witness gets revealed on that mental apprehension, there can be no further question of revealing the witness. This witness is different from the mental cognition. Thus there is no infinite regress.} And since the witness and the cognition are different by nature, there can be a relationship of the perceiver and the perceived among them. Besides, the self-evident witness cannot be denied.footnote{To substantiate the difference among your momentary cognitions you have to admit the witness which stands aloof to see this difference.} There is another consideration. When you assert that cognition shines by itself like a lamp without requiring some other cognition, you virtually say that a cognition is not apprehended by any other means of knowledge or by anything else, which would be like saying that a thousand lamps shine (unknown) within a massive boulder.
-
-Buddhist: Exactly so; for cognition being of the nature of an awareness (suggested by you), you have only approved the view that we hold.
-
-Vedāntin: No, for it is seen that some other perceiver having the eye etc. as his instrument, perceives a lamp etc. So it is understood that since cognition has equally to be revealed by some one else, it can be perceived like a lamp only when a distinct perceiver is present.
-
-Buddhist: By upholding the theory that the perceiving witness is self-effulgent, you only accept under a different garb of words my own view that cognition shines by itself.
-
-Vedāntin: Not so, for you admit many such distinctions for cognition as origin, destruction, multiplicity, and so on. And hence it is that we establish the apprehension of that cognition by some entity outside it, as in the case of a lamp.
-</details>
-
 <details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
 
 Non-existence (of things external) is not (true), on account of their being experienced.
@@ -107,6 +60,12 @@ According to them the external world is nonexistent. Does it mean that the objec
 तथा हि— न तावज्ज्ञानाकारत्वमर्थस्य, तन्निरासात् । न च तद्वाह्योऽर्थः, तस्य परमाणुत्तत्समूहत्वविकल्पासहत्वस्योक्तत्वात्। तथा च न ज्ञानमपि, निर्विषयज्ञानायोगात् । नापि साक्षी, तस्मिन्प्रमाणाभावात् । मेयत्वे तस्यापि बाह्यमेयवत् सत्त्वायोगात् । एवं च विश्वं न सत्; नाप्यसत्, अपरोक्षत्वात्; न सद्सत्, सत्त्वासत्त्वयोरेकत्र विरोधात् । नाप्यनुभयम्, एकनिषेधस्येतरविधाननान्तरीयकत्वात् । तस्मान्निस्तत्त्वतैव तत्त्वं वस्तूनामिति प्राप्ते, अभिधीयते— बाधितोऽपीह वो मानैर्व्यावहारिकमानता । मानानां तात्त्विकं किंचिद्वस्त्वनाश्रित्य दुर्भणा ॥
 
 प्रमाणैर्हि यथाभूतस्योपलब्धेर्न तस्याभावः । इदमुक्तं ‘नाभाव उपलब्धेः’ इति । अथ विचारेण प्रागुक्तेन प्रमाणानां तात्त्विकं प्रामाण्यं व्युदस्यते; न सांव्यवहारिकम् ; तथा च भिन्नविषयत्वाद्विरोध इति, तन्न; तथा सति हि समस्तप्रमाणगम्यार्थविपरीतं परमार्थवस्तु गोचरयता बाधकप्रमाणेण इतरप्रमाणप्रमेयेषु तत्त्वमपहृत्य सांव्यवहारिकत्वं व्यवस्थापनीयम् । तच्च परमार्थं वस्तु नास्ति । तस्य प्रमाणतोऽनुपलब्धेः । उपलब्धौ वा शून्यवाह्दानात् । तदिदमुक्तम्— ‘नाभाव उपलब्धेः’ इति । अथ विचारासहत्वेन निस्तत्त्वतैव वस्तूनां तत्त्वं व्यवस्थापयत् बाधकं प्रत्यक्षादेः सांव्यवहारिकत्वं व्यवस्थापयतीति ; केयं निस्तत्त्वता ? तत्त्वरूपाभावश्चेत्, सापि विचारासहैव ; असतो विचारासहत्वस्य त्वयैवोक्तेः । नाप्यन्या, तस्या अभावात् । अन्यस्याः भावत्वात्, भावस्यापि तव विचारासहत्वात् । एवं निस्तत्त्वताया विचारासहत्वे तत्त्वरूपतैव सर्वस्येति । तस्मात् सद्ब्रह्म तत्त्वं व्यवस्थाप्य बाधकं प्रत्यक्षादेः सांव्यवहारिकत्वं व्यवस्थापयतीति युक्तम् । वैधर्म्यसूत्रं तु पूर्ववदेव मरीच्युदकदृष्टान्ते बाध्यत्वोपाधिपरत्वेन योज्यम् । ‘क्षणिकत्वाच्च’ इति सूत्रे अभ्युपगमादिति शेषः । अतश्च क्षणिकत्वस्याभ्युपगमात् सर्वशून्यत्वस्याभ्युपगमाच्च व्याहतवादी सुगत इत्यर्थः ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+फलं पूर्ववत् । विज्ञानातिरिक्तबाह्यपदार्थस्याभाव इति विज्ञानवादिनः सिद्धान्तोऽत्र विषयः । स किं प्रमाणमूलो भ्रान्तिमूलो वेति सन्देहे प्रमाणमूल इति पूर्वः पक्षः । सिद्धान्तस्तु विज्ञानव्यतिरिक्तानामभावो न सम्भवति, कुतः, उपलब्धेः, विज्ञानव्यतिरिक्तानामर्थानां घटः पट इत्याद्यनुभवसिद्धत्वादित्यर्थः ।
+ननु जाग्रद्दशायामुत्पन्नाः सर्वे प्रत्यया निरालम्बनाः प्रत्ययत्वात् स्वप्नगन्धर्वनगरादिप्रत्ययवदित्याशङ्क्य बाधितविषयत्वमुपाधिरित्याह–
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -178,7 +137,7 @@ According to them the external world is nonexistent. Does it mean that the objec
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 विज्ञानस्य क्षणिकेनार्थेन सालम्बनत्वं निराकृत्य निरालम्बनत्वं निराकर्तुंमारभते -  
-नाभाव इति ।
+**नाभाव इति ।**
 </details>
 </details>
 
@@ -192,33 +151,12 @@ According to them the external world is nonexistent. Does it mean that the objec
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
-
-Also because of contradictions (the Sânkhyan theory) is inconsistent.
-
-विप्रतिषेधात् Because of contradictions च also असमञ्जसम् inconsistent.
-
-There are various contradictions in the Sânkhya philosophy, as, for example, sometimes the senses are said to be eleven and again they are said to be seven, again the Tanmâtras are said to be produced from Mahat in one place and in another place from Ahaṅkâra (Ego), and so on. Its differences with Sruti and Smriti are well known. Hence the doctrine of the Pradhâna of the Sânkhyas cannot be accepted.
-</details>
-
 <details><summary>मूलम्</summary>
 
 विज्ञानस्कन्धमात्रत्वं युज्यते वा न युज्यते ॥  
 युज्यते स्वप्नदृष्टान्ताद्बुद्ध्यैव व्यवहारतः ॥ ९ ॥  
 अबाधात्स्वप्नवैषम्यं बाह्यार्थस्तूपलभ्यते ॥  
 बहिर्वदिति तेऽप्युक्तिर्नातो धीरर्थरूपभाक् ॥ १० ॥
-</details>
-
-<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
-
-फलं पूर्ववत् । विज्ञानातिरिक्तबाह्यपदार्थस्याभाव इति विज्ञानवादिनः सिद्धान्तोऽत्र विषयः । स किं प्रमाणमूलो भ्रान्तिमूलो वेति सन्देहे प्रमाणमूल इति पूर्वः पक्षः । सिद्धान्तस्तु विज्ञानव्यतिरिक्तानामभावो न सम्भवति, कुतः, उपलब्धेः, विज्ञानव्यतिरिक्तानामर्थानां घटः पट इत्याद्यनुभवसिद्धत्वादित्यर्थः ।
-ननु जाग्रद्दशायामुत्पन्नाः सर्वे प्रत्यया निरालम्बनाः प्रत्ययत्वात् स्वप्नगन्धर्वनगरादिप्रत्ययवदित्याशङ्क्य बाधितविषयत्वमुपाधिरित्याह–
-</details>
-
-<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
-
-किञ्च जाग्रद्-विज्ञानं न बाह्यालम्बनम् , विज्ञानत्वात् , स्वप्नादि-ज्ञानवद् इत्याह -  
-स्वप्नेति ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -234,6 +172,12 @@ There are various contradictions in the Sânkhya philosophy, as, for example, so
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 (स्वप्ऩम् विऴित्तुक् कॊण्डवुडऩ्) पादिक्कप्पडु वदाल् स्वप्ऩत्तिलिरुन्दु विऴिप्पु निलै वेऱुबट्टुळ्ळदु। वॆळि पदार्त्तमो पार्क्कप्पडुगिऱदु। मेलुम् "वॆळियि लुळ्ळदु पोल" ऎऩ्ऱु नी सॊल्वदुमे (अदु इरुप्पदऱ्कुम् पिरमाणम्)। आगैयाल् विषयङ्गळिऩ् रूबत्तै तरिप्पदु पुत्तियल्ल।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
+
+किञ्च जाग्रद्-विज्ञानं न बाह्यालम्बनम् , विज्ञानत्वात् , स्वप्नादि-ज्ञानवद् इत्याह -  
+स्वप्नेति ।
 </details>
 </details>
 
@@ -257,9 +201,39 @@ According to this latter doctrine the process, whose constituting members are th
 [^fn_2_2_p418_1]: According to the vijñānavādin the cognition specialised by its various contents, such as, for instance, the idea of blue colour is the object of knowledge ; the cognition in so far as it is consciousness (avabhasa) is the result of knowledge ; the cognition in so far as it is power is māna, knowledge ; in so far as it is the abode of that power it is pramātr̥, knowing subject.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vijñānavāda: The defects, such as the impossibility of formation of aggregates that arise against the views of those Buddhists who believe in external things, having been pointed out, the Vijñānavādin (Buddhist Idealist believing in momentary consciousness) now stands up in opposition. (He asserts): This (earlier) viewpoint, based on the belief that external things exist, was taught (by Buddha) as a concession to some of those followers who were noticed to have a predilection for external things. But that was not the view of Buddha himself, whose real sanction was for the doctrine of the group constituted by consciousness (subjective cognition) alone. According to this Vijñānavāda, all dealings concerned with means of knowledge, objects of knowledge, and ends of knowledge become possible as subjective occurrences superimposed on consciousness;footnote{Consciousness itself appearing as the imaginary blue colour becomes the perceived object; as awareness it becomes knowledge; as the power} for even though an external object may exist, there can be no activity of the means of knowledge etc., unless it be through a superimposition of that object on consciousness (i.e. unless the mind or intellect is aware of it). If it be asked, "How, again, can it be known that all these processes are subjective, and that nothing but subjective cognition exists?"—the answer he (the Buddhist) gives is that, this is so because no external thing can possibly exist. When external objects are assumed, they must either be the individual atoms or an aggregate of them—a pillar for instance. Of these the knowledge of the atoms cannot be acquired through a perception of the pillar etc., for the atoms are not objects of perception.footnote{of that revelation it becomes the means of knowledge; and as the repository of that knowledge it becomes the knower. Are not perceived as possessed of the qualities of a pillar, e.g. unity, solidity, etc.} And a pillar etc. cannot be a conglomeration of atoms, since the (aggregates like) pillar etc. cannot be ascertained to be either different from or identical with the atoms. Thus also are to be rejected genus, (quality, action), etc. Moreover, knowledge, as it arises, has the common feature of being a mere awareness; but it displays a selective bias for individual forms, such as the knowledge of a pillar, the knowledge of a wall, the knowledge of a pot, the knowledge of a cloth, and so on. This particularization cannot be possible unless there be some peculiarity in each individual cognition itself. And so in this way it has to be admitted that knowledge has a tendency to have the same form as its content. And once this is admitted, the objective appearances become explicable from the standpoint of consciousness alone (they being included within the knowledge itself), and it becomes useless to assume external objects. Moreover, from the fact of the simultaneous awareness of the knowledge and its object, it follows that the object and its knowledge are identical. For neither of them can be known without the other. This simultaneity would not have been possible if knowledge and its object were naturally different;footnote{For momentary consciousness would not then be reasonably associated with an object that is different from it.} for there would be nothing to cause a hindrance (to the cognition of one even when the other is not cognized). For this reason also there is no external object.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं बाह्यार्थवादमाश्रित्य समुदायाप्राप्त्यादिषु दूषणेषूद्भावितेषु विज्ञानवादी बौद्ध इदानीं प्रत्यवतिष्ठते — केषाञ्चित्किल विनेयानां बाह्ये वस्तुन्यभिनिवेशमालक्ष्य तदनुरोधेन बाह्यार्थवादप्रक्रियेयं विरचिता। नासौ सुगताभिप्रायः। तस्य तु विज्ञानैकस्कन्धवाद एवाभिप्रेतः। तस्मिंश्च विज्ञानवादे बुद्ध्यारूढेन रूपेणान्तस्थ एव प्रमाणप्रमेयफलव्यवहारः सर्व उपपद्यते, सत्यपि बाह्येऽर्थे बुद्ध्यारोहमन्तरेण प्रमाणादिव्यवहारानवतारात् ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+\[पौत्तर्गळिल् क्षणिगमाऩ समुदाय रूबमाऩ पाह्य वस्तुक्कळै ऒप्पुक्कॊळ्गिऱ सौत्रान्दिग- वैबाषिगर्गळिऩ् मदम् मुऩ् अदिगरणत्तिल् निरागरिक् कप्पट्टदु। इन्दअदिगरणत्तिल् मऱ्ऱॊरु पिरिविऩराऩ योगासारऩ् ऎऩ्ऱ विज्ञानवादियिऩ् मदम् कण्डिक्कप् पडुगिऱदु। अवर्गळ् सॊल्वदु: "वास्तवत्तिल् वॆळियिल् पदार्त्तम् ऒऩ्ऱुमे किडैयादु ऎल्लाम् उळ्ळेयुळ्ळ क्षणिगमाऩ विज्ञानम्दाऩ्। अदुवे वॆळियिलुळ्ळ वस्तुबोल् तोऱ्ऱमळिक्किऱदु। स्वप्ऩावस्तैयिल् वॆळि वस्तुक्कळ् इल्लामले ञाऩत्तालेये व्यवहारम् नडैबॆऱुवदुबोल् जाक्रत् कालत्तिलुम् नडैबॆऱलाम्। आगैयाल् विज्ञानम् तविर वेऱु ऒऩ्ऱुमिल्लै अदु क्षणिगम्”।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इन्द मदम् सरियल्ल स्वप्ऩत्तिल् कण्ड पदार्त्तङ्गळुक्कु विऴित्तुक् कॊण्डवुडऩ् पादम् एऱ्पडुवदाल् अङ्गु वस्तुक्कळ् इल्लै, तोऱ्ऱम् ताऩ् ऎऩ्गिऱोम्। आऩाल् जाक्रत् कालत्तिल् कण्ड पदार्त्तङ्गळुक्कु पादम् एऱ्पडुवदिल्लैये अदै ऎप्पडि इल्लै ऎऩ्ऱु सॊल्ल मुडियुम्? आगवे स्वप्ऩ तिरुष्टान्दम् इङ्गु पॊरुन्दादु। इन्दिरियङ्गळाल् वॆळियिल् नेरिल् काण्बदे वॆळि वस्तुक्कळ् उण्डु ऎऩ्बदऱ्कु पिरमाणम्। मेलुम् "वॆळियिल् पोल ऎऩ्ऱु नी उबमाऩमागच् चॊल्वदालेये वॆळिप्पॊरुळ् इरुक्कवेण्डुम् पिरसित्तमाग इल्लाद पॊरुळै ऎव्विदम् उबमाऩ मागच् चॊल्ल मुडियुम्? आगैयाल् विज्ञान वादम् सरियल्ल ऎऩ्बदु सित्तान्दम्।\]
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इव्विदम् (इदुवरै) वॆळि पदार्त्तम् उण्डु ऎऩ्ऱ वादत्तै आसिरयित्तु समुदायमेऱ्पडादॆऩ्बदु मुदलाऩ तूषणङ्गळै ऎडुत्तुक्काट्टुम्बोदु, विज्ञान वादियाऩ पौत्तऩ् इप्पॊऴुदु किळम्बुगिऱाऩ्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+सिल शिष्यर्गळुक्कु वॆळियिलुळ्ळ वस्तुविल् इरुक्कुम् पऱ्ऱुदलैक् करुदि अल्लवा, अदैयऩु सरित्तु इन्द वॆळि पदार्त्त वादमुऱैयाऩदु एऱ्पट्टदु? अदु सुगदरुडैय (पुत्तरुडैय) अबिप्रा यमिल्लै। अवरुक्को विज्ञानम् (अऱिवु) ऎऩ्ऱ ऒरे स्कन्दत्तैच् चॊल्लुम् वादम्दाऩ् सम्मदमाऩदु।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अन्द विज्ञान वादत्तिल्, पिरमाणम् पिरमेयम् पलऩ् ऎऩ्ऱ ऎल्ला व्यवहारमुम् पुत्तियिल् एऱियुळ्ळ उरुवत्तुडऩ्, उळ्ळेयिरुप्पदागवे एऱ्पडुवदाल् पॊरुन्दुगिऱदु। वॆळि पदार्त्तमिरुन्दालुङ्गूड, पुत्तियिल् एऱुदल् इल्लामल्, पिरमाणम् मुदलाऩ व्यवहारम् एऱ्पडाददिऩाल्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -387,157 +361,27 @@ According to this latter doctrine the process, whose constituting members are th
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**एवम् इति ।**  
-रूपादि-हीनं ब्रह्म जगद्-उपादानम् इति वदतः समन्वयस्य क्षणिकं ज्ञानं नीलाद्याकारम् इति योगाचार-मत-विरोधो ऽस्ति न वेति तत्-प्रामाणिकत्व-भ्रान्तत्वाभ्यां सन्देहे सङ्गति-गर्भं पूर्व-पक्षम् अवतारयति -  
-एवम् इति ।
+रूपादिहीनं ब्रह्म जगदुपादानमिति वदतः समन्वयस्य क्षणिकं ज्ञानं नीलाद्याकारमिति योगाचारमतविरोधोऽस्ति न वेति तत्प्रामाणिकत्वभ्रान्तत्वाभ्यां सन्देहे सङ्गतिगर्भं पूर्वपक्षमवतारयति -  
+**एवमिति ।**
 
+विज्ञानवादस्य भ्रान्तिमूलतया समन्वयस्य तदविरोधोक्तेः सङ्गतयः । पूर्वपक्षे विज्ञानवादस्य प्रामाणिकत्वात्तद्विरोधे समन्वयासिद्धिः, सिद्धान्तेऽस्य भ्रान्तत्वात्तद्विरोधस्याभासत्वात्तत्सिद्धिरिति फलभेदः । बाह्यार्थवादिषु प्रत्युक्तेषु समानन्यायतया विज्ञानवादिनोऽपि प्रत्युक्तिसम्भवात्कथं पृथगुत्थानमित्याशङ्क्य तेभ्यो विज्ञानमात्रवादिनः सुगताभिप्रायत्वेन विशेषमाह -  
 **केषाञ्चिदिति ।**  
-विज्ञान-वादस्य भ्रान्ति-मूलतया समन्वयस्य तदविरोधोक्तेः सङ्गतयः । पूर्व-पक्षे विज्ञान-वादस्य प्रामाणिकत्वात् तद् विरोधे समन्वयासिद्धिः, सिद्धान्ते ऽस्य भ्रान्तत्वात् तद् विरोधस्याभासत्वात् तत्-सिद्धिर् इति फल-भेदः । बाह्यार्थवादिषु प्रत्युक्तेषु समान-न्यायतया विज्ञान-वादिनो ऽपि प्रत्युक्ति-सम्भवात् कथं पृथग् उत्थानमित्याशङ्क्य तेभ्यो विज्ञान-मात्र-वादिनः सुगताभिप्रायत्वेन विशेषम् आह -  
-केषाञ्चिदिति ।  
-हीनधियाम् इति यावत् ।
+हीनधियामिति यावत् ।
 
-**तद् इति ।**  
-बाह्ये ऽर्थे सुगतस्यानिच्छायां किल-कारः । ‘देशना लोकनाथानां सत्त्वाशय-वशानुगाः’ इति न्यायेनाह -  
-तद् इति ।
+बाह्येऽर्थे सुगतस्यानिच्छायां किलकारः । ‘देशना लोकनाथानां सत्त्वाशयवशानुगाः’ इति न्यायेनाह -  
+**तदिति ।**
 
-**तस्येति ।**  
-कस् तर्हि तस्याभिप्रायः, तत्राह -  
-तस्येति ।
+कस्तर्हि तस्याभिप्रायः, तत्राह -  
+**तस्येति ।**
 
+ननु मानमेयादिभेदोपगमे कथं विज्ञानमात्रवादोऽन्यथा कथं व्यवहारसिद्धिः, तत्राह -  
 **तस्मिन्निति ।**  
-ननु मान-मेयादि-भेदोपगमे कथं विज्ञान-मात्र-वादो ऽन्यथा कथं व्यवहार-सिद्धिः, तत्राह -  
-तस्मिन्निति ।  
-ज्ञानम् एव कल्पित-नीलाद्याकारतया मेयम् अवभासात्मतया फलं तच्छक्त्य्-आत्मना मानं तद् आश्रयतया मातेति विज्ञान-वादे ऽपि कल्पित-मानादि-भेदम् उपेत्य सर्व-व्यवहार-सिद्धिर् इत्य् अर्थः ।
-
-**सतीति ।**  
-किञ्चार्थ-सारूप्यात्मना मानम् अवभासात्मना फलम् इति सौत्रान्तिकाः । अनवभास-व्यावृत्त्या फलं तच्छक्त्या मानम् इति वैभाषिकाः । तेन तयोर् बाह्यम् अर्थम् इच्छतोर् अपि कल्पितो भेदः क्षणिकस्यात्मनो द्वय-कालानवस्थानात् । तद् युक्तं विज्ञान-वादे कल्पितभेदेनैव सर्व-व्यवहार-साधनमित्याह -  
-सतीति ।
-
-**कथम् इति ।**  
-उक्तम् अर्थं युक्त्या द्रढयितुं पृच्छति -  
-कथम् इति ।
-
-**तद् इति ।**  
-विमतं न ज्ञानातिरिक्तं, तद् अतिरेकेणानिरूप्यत्वात् , नर-विषाण-वद् इत्याह -  
-तद् इति ।
-
-**स हीति ।**  
-तत्रासिद्धिमुद्धर्तुं विकल्पयति -  
-स हीति ।
-
-**तत्रेति ।**  
-एक-स्थूल-नीलाभास-ज्ञानस्य तद् विपरीत-परमाणु-गोचरता-योगान् न परमाणवस्तावत् तद् आलम्बनमित्याह -  
-तत्रेति ।
-
-**नापीति ।**  
-द्वितीयं प्रत्याह -  
-नापीति ।
-
-**तेषामिति ।**  
-स्तम्भाद्य्-अवयविनां परमाणुभ्यो भेदे गवाश्ववद् अत्यन्त-वैलक्षण्यम् , अभेदे परमाणु-मात्रतया स्थूल-रूपेणावभासासिद्धिः, परमाणूनाम् अतथात्वाद् इत्याह -  
-तेषामिति ।
-
-**एवम् इति ।**  
-अवय-वावय-विरूपो बाह्यार्थो नास्ति चेन्मा भूत् , जाति-व्यक्त्यादि-रूपस्तु स्यादित्याशङ्क्याह -  
-एवम् इति ।  
-जात्यादीनां व्यक्त्यादीनां चात्यन्त-भिन्नत्वे स्वातन्त्र्य-प्रसङ्गाद् अत्यन्ताभिन्नत्वे तद्वदेवातद्-भावाद् भिन्नाभिन्नत्वस्य विरुद्धत्वादवयवावयविभेदवज्जातिव्यक्त्यादिेभेदोऽपि नास्तीत्यर्थः ।
-
-**अपि चेति ।**  
-दृष्टस्य सर्वस्य विचारासहत्वाद् अदृष्ट-सत्त्वे मानाभावान्न बाह्यालम्बनाः प्रत्यया इत्य् उक्तम् । सम्प्रति तेषां बाह्यानालम्बनत्वे हेत्वन्तरम् आह -  
-अपि चेति ।  
-ज्ञान-गत-विशेष-दृष्ट्य्-अनुपपत्त्या नीलाद्याकारता तस्य सिद्धा, तथा च ज्ञानाकारस्यैव विषयत्वाद् व्यर्था बाह्यार्थ-कल्पना गौरवादित्यर्थः ।
-
-**अपि चेति ।**  
-इतश् च ज्ञेयं ज्ञानान्नान्यदित्याह -  
-अपि चेति ।  
-यद्येन नियत-सहोपलम्भनं तत्तेनाभिन्नं, यथैकेन चन्द्रमसा द्वितीयश् चन्द्रमाः, नियत-सहोपलम्भनं च ज्ञेयं ज्ञानेनेत्य् अर्थः ।
-
-**न हीति ।**  
-सहोपलम्भ-नियमम् एव स्फोरयति -  
-न हीति ।
-
-**न चेति ।**  
-ज्ञान-ज्ञेययोः स्वभाव-भेदे ऽपि ग्राह्य-ग्रहकत्वान्नियमः स्याद् इत्याशङ्क्याह -  
-न चेति ।  
-क्षणिकस्य ज्ञानस्य ज्ञेय-सम्बन्धे हेत्व्-अभावाद् ग्राह्य-ग्राहकत्वेनोक्त-नियमासिद्धिर् इत्यर्थः ।
-
-**तस्माद् इति ।**  
-‘सहोपलम्भ-नियमाद् अभेदो नील तद् धियोः । भेदश् च भ्रान्ति-विज्ञानैर् दृश्येतेन्दाविवाद्वये ‘ इत्युक्तमुपसंहरति -  
-तस्माद् इति ।
-
-**स्वप्नेति ।**  
-यो यः प्रत्ययः स सर्वो बाह्यान् आलम्बनः, यथा स्वप्नादि-प्रत्ययः तथा चैष विमतः प्रत्यय इत्याह -  
-स्वप्नेति ।
-
-**यथेति ।**  
-दृष्टान्तस्य साध्य-वैकल्यं परिहरति -  
-यथेति ।
-
-**एवम् इति ।**  
-निर्देशम् अनुमानं निगमयति -  
-एवम् इति ।
-
-**कथम् इति ।**  
-प्रत्यय-वैचित्र्यानुपपत्ति-रूपार्थापत्ति-बाधितम् अनुमानम् इति शङ्कते -  
-कथम् इति ।
-
-**वासनेति ।**  
-अनादिसन्ततिपतितम-संविदित-रूपं ज्ञानम् एव वासना तद् वशाद् अनेक-व्यवधानेनापि नीलादि-वासितम् एव ज्ञानम् उत्पद्यते कार्पासरक्ततावद् इत्य् अन्यथोपपत्तिमाह -  
-वासनेति ।
-
-**अनादौ हीति ।**  
-वासना-वैचित्र्याज् ज्ञान-वैचित्र्यं ततश् च तद् वैचित्र्यमित्यन्योन्याश्रयत्वमाशङ्क्याह -  
-अनादौ हीति ।
-
-**अपि चेति ।**  
-अन्वय-व्यतिरेकाभ्याम् अपि वासना-वैचित्र्यम् एव ज्ञान-वैचित्र्य-हेतुर्नार्थवैचित्र्यमित्याह -  
-अपि चेति ।
-
-**स्वप्नेति ।**  
-पूर्वानुभव-वासनाभावेऽप्य-पूर्वार्थ-संनिधाने ज्ञान-वैचित्र्य-दर्शनाद् अन्वय-व्यतिरेकासिद्धिर् इत्य् आशङ्क्याह -  
-स्वप्नेति ।
-
-**अन्तरेणेति ।**  
-अन्वयम् उक्त्वा व्यतिरेकम् आह -  
-अन्तरेणेति ।
-
-**तस्माद् इति ।**  
-ज्ञानातिरिक्त-ज्ञेयस्योक्त-रीत्या विचारासहत्वात् क्षणिक-ज्ञान-मात्र-वादस्य प्रामाणिकत्वाद् अर्थान् नित्य-ज्ञानाद्ब्रह्यणो जगत्-सर्ग-वादिनः समन्वयस्य विरोधोऽस्तीत्युपसंहरति -  
-तस्माद् इति ।
-
-**एवम् इति ।**  
-पूर्व-पक्षमनूद्य सिद्धान्तयति -  
-एवम् इति ।
+ज्ञानमेव कल्पितनीलाद्याकारतया मेयमवभासात्मतया फलं तच्छक्त्यात्मना मानं तदाश्रयतया मातेति विज्ञानवादेऽपि कल्पितमानादिभेदमुपेत्य सर्वव्यवहारसिद्धिरित्यर्थः ।
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 सिद्धान्त्युद्भावितक्षणिकबाह्यार्थनिराकरणयुक्तीरुपजीव्य प्रवृत्तत्वादेतदधिकरणपूर्वपक्षस्य पूर्वेण सङ्गतिरिति दर्शयति-एवं बाह्यार्थेत्यादिना । विज्ञानैकस्कन्ध इति । क्षणिकं साकारं विज्ञानमेव परमार्थः, तदतिरिक्तं तुच्छम् । स्कन्धपदं पदार्थपरम् । ननु, ज्ञानातिरिक्तपदार्थानङ्गीकारे प्रमातृप्रमाप्रमाणप्रमेयरूपानेकपदार्थालम्बनो लोकव्यवहारः कथं सिध्येदित्याशङ्कयाह-तस्मिंश्च विज्ञानवाद इति । ज्ञानाकारो घटपटादिः प्रमेयम्, तदेव ज्ञानं प्रमा । पूर्वज्ञानं तज्जनकत्या प्रमाणम् । आन्तरस्यैव ज्ञानाकारस्य घटादेर्बाह्यत्वं तु कल्पितम् । एवं तस्यैव ज्ञानभेदोऽपि कल्पितः । एवं तस्यैव ज्ञानस्य भेदेनाश्रयाश्रयिभावकल्पनात् प्रमातृता । तथा चैकस्यैव चन्द्रस्य द्वित्वादिवत् प्रमातृप्रमेयभावेन भेदव्यवहारोपपत्तौ न तस्य तात्त्विकत्वमास्थेयमिति तदभिमानः । ननु, घटपटादिरूपं प्रमेयं बाह्यमवगम्यते । कथं तदान्तरमित्युच्यते, अत आह- सत्यपीति । बाह्यार्थसत्त्ववादेऽपि विषयासम्बद्धस्य ज्ञानस्य विषयव्यवहारजनकत्या सम्बन्धे वक्तव्ये संयोगसमवाययोरनभ्युपगमादभेद एव बलादङ्गीकर्तव्यः । तथा चान्तरज्ञानाभिन्नस्य तस्यान्तरत्वमाभाति । यथा चान्तराणामपि स्वाप्निकपदार्थानां बाह्यत्वं प्रतीयते दोषवशात्, एवं जाग्रत्पदार्थानामपि भविष्यति । ननु, यथात्मधर्मस्य ज्ञानस्य विषयेण समवायो नोपपद्यते, यथा च गुणत्वादेव संयोगो नोपपद्यते, एवं बाह्यान्तरत्वरूपविरुद्धधर्मसमवायाद्भेदोऽपि नोपपद्यते ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-\[पौत्तर्गळिल् क्षणिगमाऩ समुदाय रूबमाऩ पाह्य वस्तुक्कळै ऒप्पुक्कॊळ्गिऱ सौत्रान्दिग- वैबाषिगर्गळिऩ् मदम् मुऩ् अदिगरणत्तिल् निरागरिक् कप्पट्टदु। इन्दअदिगरणत्तिल् मऱ्ऱॊरु पिरिविऩराऩ योगासारऩ् ऎऩ्ऱ विज्ञानवादियिऩ् मदम् कण्डिक्कप् पडुगिऱदु। अवर्गळ् सॊल्वदु: "वास्तवत्तिल् वॆळियिल् पदार्त्तम् ऒऩ्ऱुमे किडैयादु ऎल्लाम् उळ्ळेयुळ्ळ क्षणिगमाऩ विज्ञानम्दाऩ्। अदुवे वॆळियिलुळ्ळ वस्तुबोल् तोऱ्ऱमळिक्किऱदु। स्वप्ऩावस्तैयिल् वॆळि वस्तुक्कळ् इल्लामले ञाऩत्तालेये व्यवहारम् नडैबॆऱुवदुबोल् जाक्रत् कालत्तिलुम् नडैबॆऱलाम्। आगैयाल् विज्ञानम् तविर वेऱु ऒऩ्ऱुमिल्लै अदु क्षणिगम्”।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इन्द मदम् सरियल्ल स्वप्ऩत्तिल् कण्ड पदार्त्तङ्गळुक्कु विऴित्तुक् कॊण्डवुडऩ् पादम् एऱ्पडुवदाल् अङ्गु वस्तुक्कळ् इल्लै, तोऱ्ऱम् ताऩ् ऎऩ्गिऱोम्। आऩाल् जाक्रत् कालत्तिल् कण्ड पदार्त्तङ्गळुक्कु पादम् एऱ्पडुवदिल्लैये अदै ऎप्पडि इल्लै ऎऩ्ऱु सॊल्ल मुडियुम्? आगवे स्वप्ऩ तिरुष्टान्दम् इङ्गु पॊरुन्दादु। इन्दिरियङ्गळाल् वॆळियिल् नेरिल् काण्बदे वॆळि वस्तुक्कळ् उण्डु ऎऩ्बदऱ्कु पिरमाणम्। मेलुम् "वॆळियिल् पोल ऎऩ्ऱु नी उबमाऩमागच् चॊल्वदालेये वॆळिप्पॊरुळ् इरुक्कवेण्डुम् पिरसित्तमाग इल्लाद पॊरुळै ऎव्विदम् उबमाऩ मागच् चॊल्ल मुडियुम्? आगैयाल् विज्ञान वादम् सरियल्ल ऎऩ्बदु सित्तान्दम्।\]
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इव्विदम् (इदुवरै) वॆळि पदार्त्तम् उण्डु ऎऩ्ऱ वादत्तै आसिरयित्तु समुदायमेऱ्पडादॆऩ्बदु मुदलाऩ तूषणङ्गळै ऎडुत्तुक्काट्टुम्बोदु, विज्ञान वादियाऩ पौत्तऩ् इप्पॊऴुदु किळम्बुगिऱाऩ्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-सिल शिष्यर्गळुक्कु वॆळियिलुळ्ळ वस्तुविल् इरुक्कुम् पऱ्ऱुदलैक् करुदि अल्लवा, अदैयऩु सरित्तु इन्द वॆळि पदार्त्त वादमुऱैयाऩदु एऱ्पट्टदु? अदु सुगदरुडैय (पुत्तरुडैय) अबिप्रा यमिल्लै। अवरुक्को विज्ञानम् (अऱिवु) ऎऩ्ऱ ऒरे स्कन्दत्तैच् चॊल्लुम् वादम्दाऩ् सम्मदमाऩदु।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अन्द विज्ञान वादत्तिल्, पिरमाणम् पिरमेयम् पलऩ् ऎऩ्ऱ ऎल्ला व्यवहारमुम् पुत्तियिल् एऱियुळ्ळ उरुवत्तुडऩ्, उळ्ळेयिरुप्पदागवे एऱ्पडुवदाल् पॊरुन्दुगिऱदु। वॆळि पदार्त्तमिरुन्दालुङ्गूड, पुत्तियिल् एऱुदल् इल्लामल्, पिरमाणम् मुदलाऩ व्यवहारम् एऱ्पडाददिऩाल्।
 </details>
 </details>
 
@@ -562,14 +406,14 @@ If, the Bauddhas say, you ask how it is known that that entire process is intern
 [^fn_2_2_p419_2]: Avayavavayavirupo bāhyo 'rtho nāsti ken ma, bhud jātivyaktyādirūpas tu syad ity āśaṅkyāha evam iti. Jātyādīnāṁ vyaktyadinam nātyantabhinnatve svātantryaprasaṅgād atyantabhinnatve tadvad evātadbhāvād bhinnābhinnatvasya viruddhatvād avayavāvayavibhedavaj jātivyaktyādibhedo 'pi nāstīty arthaḥ.
 </details>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-And this thesis of the Sāṁkhyas is self-contradictory. For sometimes they enumerate seven organs and sometimes eleven; similarly sometimes they teach about the origin of the subtle elements from mahat, and sometimes from the ego; so also sometimes they mention three internal organs, and sometimes one. And their opposition to the Upaniṣads, speaking of God as the cause, as also to the Smṛtis which follow the Upaniṣads, is a patent fact. For these reasons also the philosophy of the Sāṁkhyas is incoherent.
-</details>
-
 <details><summary>मूलम्</summary>
 
 कथं पुनरवगम्यते — अन्तस्थ एवायं सर्वव्यवहारः, न विज्ञानव्यतिरिक्तो बाह्योऽर्थोऽस्तीति ? तदसम्भवादित्याह — स हि बाह्योऽर्थोऽभ्युपगम्यमानः परमाणवो वा स्युः, तत्समूहा वा स्तम्भादयः स्युः। तत्र न तावत्परमाणवः स्तम्भादिप्रत्ययपरिच्छेद्या भवितुमर्हन्ति, परमाण्वाभासज्ञानानुपपत्तेः। नापि तत्समूहाः स्तम्भादयः, तेषां परमाणुभ्योऽन्यत्वानन्यत्वाभ्यां निरूपयितुमशक्यत्वात्। एवं जात्यादीनपि प्रत्याचक्षीत ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इन्द ऎल्ला व्यवहारमुम् उळ्ळेयुळ्ळदुदाऩ्। विज्ञानत्तिऱ्कु वेऱाग वॆळि पदार्त्तम् किडैयादु ऎऩ्ऱु ऎप्पडि अऱियप्पडुगिऱदु ऎऩ्ऱाल्, अदु सम्बविक्काददिऩाल् ऎऩ्ऱु सॊल्गिऱाऩ्। ऒप्पुक् कॊळ्ळप्पडुगिऱ अन्द वॆळि पदार्त्तम् ऎऩ्बदु परमाणुक्कळाग इरुक्कुमा अल्लदु, अवैगळिऩ् समूहङ्गळागिय तूण् मुदलियदाग इरुक्कुमा? अदिल् परमाणुक्कळो स्तम्बम् (तूण्) मुदलाऩ अऱिविऩ् विषयमाग इरुक्कमुडियादु (स्तूलमाऩ ऒरु तूण् ऎऩ्ऱ ञाऩम् एऱ्पडमुडियादु) तूण् मुदलियवै अवैगळुडैय (परमाणुक्कळिऩ्) समूहङ्गळ् ऎऩ्ऱु सॊल्लमुडियादु। अवै परमाणुक्कळिलिरुन्दु वेऱा वेऱिल्लैया ऎऩ्ऱु निरूबिक्कमुडियाददिऩाल् इव्विदमे जादि (इऩम्) मुदलियवैगळैयुम् इल्लै ऎऩ्ऱु सॊल्लिविडलाम्। \[जादि, कुणम्, कर्मा इवै इवैगळैयुडैयदिलिरुन्दु वेऱा वेऱिल्लैया ऎऩ्ऱु निरूबिक्क मुडियाददिऩाल्\]
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -604,16 +448,35 @@ And this thesis of the Sāṁkhyas is self-contradictory. For sometimes they enu
 तत्र प्रत्ययगतार्थाकारभानमेव बाह्यार्थं कल्पयतीति प्रत्ययतिष्ठते इत्याह –
 </details>
 
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+किञ्चार्थसारूप्यात्मना मानमवभासात्मना फलमिति सौत्रान्तिकाः । अनवभासव्यावृत्त्या फलं तच्छक्त्या मानमिति वैभाषिकाः । तेन तयोर्बाह्यमर्थमिच्छतोरपि कल्पितो भेदः क्षणिकस्यात्मनो द्वयकालानवस्थानात् । तद्युक्तं विज्ञानवादे कल्पितभेदेनैव सर्वव्यवहारसाधनमित्याह -  
+**सतीति ।**
+
+उक्तमर्थं युक्त्या द्रढयितुं पृच्छति -  
+**कथमिति ।**
+
+विमतं न ज्ञानातिरिक्तं, तदतिरेकेणानिरूप्यत्वात् , नरविषाणवदित्याह -  
+**तदिति ।**
+
+तत्रासिद्धिमुद्धर्तुं विकल्पयति -  
+**स हीति ।**
+
+एकस्थूलनीलाभासज्ञानस्य तद्विपरीतपरमाणुगोचरतायोगान्न परमाणवस्तावत्तदालम्बनमित्याह -  
+**तत्रेति ।**
+
+द्वितीयं प्रत्याह -  
+**नापीति ।**
+
+स्तम्भाद्यवयविनां परमाणुभ्यो भेदे गवाश्ववदत्यन्तवैलक्षण्यम् , अभेदे परमाणुमात्रतया स्थूलरूपेणावभासासिद्धिः, परमाणूनामतथात्वादित्याह -  
+**तेषामिति ।**
+</details>
+
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 तथा च अबाधितप्रतीतिसिद्धस्य बाह्यस्य सत्तामुपेत्य ज्ञानेन तस्य विषयविषयिभाव एव सम्बन्ध उपेय इत्यभिप्रेत्य शङ्कते—कथं पुनरवगम्यत इति । युक्तिबाधितस्य विषयस्य अबाधितत्वं तावद्वक्तुं न शक्यत इत्याह—तदसम्भवादित्याहेति । स्तम्भादिप्रत्ययेति । स्तम्भाद्याकारस्य प्रत्ययस्य स्तम्भादिरूपः स्थूल एवार्थः परिच्छेद्यः, न त्वतिसूक्ष्मः परमाणुः । स तु परमाण्वाकारज्ञानपरिच्छेद्य एव । न चायं परमाणुरित्येवं लौकिकानां ज्ञानमस्तीति भावः । एवं जात्यादीन्यपीति । जातिः किं कात्स्न्येन व्यक्तिषु वर्तते , उतैकदेशेन । नाद्यः । घटान्तरे जात्यनुपलम्भप्रसङ्गात् । न द्वितीयः । जातेर्निरवयवत्वात् । आदिपदेन स्तम्भादिः न परमाणुसमूहः , अपि तु तदारब्धोऽवयवीत्येवंविधाः कल्पनाः समवायादयश्च विवक्षिताः । तेषां निराकरणं तार्किकाधिकरणे सिद्धान्तिनैव दर्शितम् । यच्चोक्तं ज्ञानविषययोस्स्वरूपमेव सम्बन्धो भविष्यतीति, तत्राह—अपि चेति । विषयविषयिभाव एव नियामकं विना नोपपद्यते । तथा चास्य ज्ञानस्यायमेव विषय इति नियमाय ज्ञानाकारता अर्थस्योपेयेति भावः । ज्ञानगतं विषयसारूप्यरूपं विशेषमन्तरेणेत्यन्वयः । ननु, तर्हि ज्ञानाकारोऽपि विषयोऽस्तु, बाह्यश्च तथैवाङ्गीकृतः सौत्रान्तिकवैभाषिकाभ्यामित्यत आह-अङ्गीकृते चेति । अर्थसद्भावेति । बाह्यार्थसद्भावेत्यर्थः । अपि च सहोपलम्भेति । ननु, साहित्यस्य भेदापेक्षत्वात् ज्ञानेन सहोपलभ्यमानो विषयो ज्ञानभिन्न एवेति चेत्, न। एकोपलम्भनियमादित्यस्य विवक्षितत्वात् ।
 
 एकोपलम्भविषयत्वादित्युक्ते समूहलम्बन रूपै कोपलम्भविषयत्वमस्ति घटपटयोः , न च तयोरभेद इति व्यभिचारवारणाय नियमपदम् । तथा च यत्रैकोपलम्भनियमः, तत्राभेदः । यथा द्वयोश्चन्द्रयोः कल्पितभेदयोरिति व्याप्तिसिद्धिः । यो यः प्रत्ययः, स बाह्यविषयरहितः । यथा स्वप्नादिप्रत्यय इति व्याप्त्यन्तरमाह—स्वप्नादिवच्चेति । ननु, बाह्यार्थानुपगमे एकस्मिन्नेव देवदत्तसन्ताने कदाचित् नीलाकारं, कदाचित् पीताकारमिति प्रत्ययवैचित्र्यं कथमुपपद्यते । बाह्यार्थाभ्युपगमे हि ज्ञानकारणीभूतविषयवैचित्र्यात् प्रत्यक्षज्ञानवैचित्र्यमुपपद्यते । अनुमितौ तु परामर्शवैचित्र्यात् शाब्दे त्वाकाङ्क्षावैचित्र्यात् । सर्वथापि साक्षात् परम्परया वा ज्ञानवैचित्र्यं बाह्यार्थवैचित्र्यकृतमेवेत्यभिप्रेत्य शङ्कते—कथं पुनरिति । वासनावैचित्र्यादित्याहेति । अयं भावः—पूर्वज्ञानं वासना, उत्तरज्ञानं वास्यम् । तत्र पूर्वज्ञानं यदाकारं भवति, तदाकारमेव उत्तरज्ञानमिति नोपेयते । तथासति प्रत्ययवैचित्र्यानुपपत्तेः, किं तु नीलाकारादपि पूर्वज्ञानात् पीताकारज्ञानमित्यनियम एव । परं तु पीताकारमुत्तरज्ञानमुपलभ्य पूर्वज्ञानस्य तथाविधसामर्थ्यमुन्नीयते । न च तावता सर्वं नीलाकारं पीताकारज्ञानजनकं स्यादित्यापादयितुं शक्यम् । व्यक्तिभेदेन सामर्थ्यवैचित्र्यस्य फलबलेन कल्पनात् सर्वत्रापि कार्यकारणभावस्य फलबलकल्प्यत्वादिति । न च प्रवाहरूपेण सन्तन्यमानानां तत्तद्व्यवहितपूर्वज्ञानानां वासनारूपाणां नीलपीताद्याकाराणां विचित्रतया नीलाकारादौ ज्ञाने अनुगतरूपं किञ्चित्कारणं न सम्पन्नमेवेति वाच्यम् ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इन्द ऎल्ला व्यवहारमुम् उळ्ळेयुळ्ळदुदाऩ्। विज्ञानत्तिऱ्कु वेऱाग वॆळि पदार्त्तम् किडैयादु ऎऩ्ऱु ऎप्पडि अऱियप्पडुगिऱदु ऎऩ्ऱाल्, अदु सम्बविक्काददिऩाल् ऎऩ्ऱु सॊल्गिऱाऩ्। ऒप्पुक् कॊळ्ळप्पडुगिऱ अन्द वॆळि पदार्त्तम् ऎऩ्बदु परमाणुक्कळाग इरुक्कुमा अल्लदु, अवैगळिऩ् समूहङ्गळागिय तूण् मुदलियदाग इरुक्कुमा? अदिल् परमाणुक्कळो स्तम्बम् (तूण्) मुदलाऩ अऱिविऩ् विषयमाग इरुक्कमुडियादु (स्तूलमाऩ ऒरु तूण् ऎऩ्ऱ ञाऩम् एऱ्पडमुडियादु) तूण् मुदलियवै अवैगळुडैय (परमाणुक्कळिऩ्) समूहङ्गळ् ऎऩ्ऱु सॊल्लमुडियादु। अवै परमाणुक्कळिलिरुन्दु वेऱा वेऱिल्लैया ऎऩ्ऱु निरूबिक्कमुडियाददिऩाल् इव्विदमे जादि (इऩम्) मुदलियवैगळैयुम् इल्लै ऎऩ्ऱु सॊल्लिविडलाम्। \[जादि, कुणम्, कर्मा इवै इवैगळैयुडैयदिलिरुन्दु वेऱा वेऱिल्लैया ऎऩ्ऱु निरूबिक्क मुडियाददिऩाल्\]
 </details>
 </details>
 
@@ -641,6 +504,17 @@ Moreover, the cognitions — which are of a uniform nature only in so far as the
 
 मेलुम्, अऩुबवमात्तिरत्तिऩाल् पॊदुवायुळ्ळ तऩ्मैयुडैयदाय् एऱ्पडुम् ञाऩत्तिऱ्कु ऒव्वॊरु विषयमाग तूण् ञाऩम्, सुवर्ञाऩम्, कुडञाऩम्, वस्तिरञाऩम् ऎऩ्ऱ इन्द पक्षबादम् (तऩित्तऩियाय् कुऱिप्पिडुदल्) ऎदु उण्डो, अदु ञाऩत्तिलुळ्ळ वित्यासमऩ्ऩियिल् पॊरुन्दादु ऎऩ्ऱु ञाऩत्तिऱ्कु विषयत्तुडऩ् सारूप्यम् (समाऩ रूबत्तुडऩिरुक्कुम् तऩ्मै) अवसियम् अङ्गीगरिक्कवेण्डुम्। अदु अङ्गीगरिक्कप्पट्टाल्, विषयत्तिऩ् आगारम् (उरुवम्) ञाऩत्तिऩालेये सित्तित्तुविडुगिऱबडियाल्, वॆळि पदार्त्तत्तिऱ्कु इरुप्पै कल्बिप्पदु पिरयोजऩमऱ्ऱदु।
 </details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+अवयवावयविरूपो बाह्यार्थो नास्ति चेन्मा भूत् , जातिव्यक्त्यादिरूपस्तु स्यादित्याशङ्क्याह -  
+**एवमिति ।**  
+जात्यादीनां व्यक्त्यादीनां चात्यन्तभिन्नत्वे स्वातन्त्र्यप्रसङ्गादत्यन्ताभिन्नत्वे तद्वदेवातद्भावाद्भिन्नाभिन्नत्वस्य विरुद्धत्वादवयवावयविभेदवज्जातिव्यक्त्यादिेभेदोऽपि नास्तीत्यर्थः ।
+
+दृष्टस्य सर्वस्य विचारासहत्वाददृष्टसत्त्वे मानाभावान्न बाह्यालम्बनाः प्रत्यया इत्युक्तम् । सम्प्रति तेषां बाह्यानालम्बनत्वे हेत्वन्तरमाह -  
+**अपि चेति ।**  
+ज्ञानगतविशेषदृष्ट्यनुपपत्त्या नीलाद्याकारता तस्य सिद्धा, तथा च ज्ञानाकारस्यैव विषयत्वाद्व्यर्था बाह्यार्थकल्पना गौरवादित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -665,6 +539,16 @@ Perception is to be considered as similar to a dream and the like. The ideas pre
 <details><summary>मूलम्</summary>
 
 अपि च सहोपलम्भनियमादभेदो विषयविज्ञानयोरापतति। न ह्यनयोरेकस्यानुपलम्भेऽन्यस्योपलम्भोऽस्ति। न चैतत्स्वभावविवेके युक्तम् , प्रतिबन्धकारणाभावात्। तस्मादप्यर्थाभावः। स्वप्नादिवच्चेदं द्रष्टव्यम् — यथा हि स्वप्नमायामरीच्युदकगन्धर्वनगरादिप्रत्यया विनैव बाह्येनार्थेन ग्राह्यग्राहकाकारा भवन्ति। एवं जागरितगोचरा अपि स्तम्भादिप्रत्यया भवितुमर्हन्तीत्यवगम्यते, प्रत्ययत्वाविशेषात् ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम्, सेर्न्देयऱिप्पडुगिऱदॆऩ्ऱ नियमत्ति ऩाल्, , विषयत्तिऱ्कुम्, विज्ञानत्तिऱ्कुम् ‘अबेदम् (वेऱिल्लात् तऩ्मै) एऱ्पडुगिऩ्ऱदु। एऩॆऩ्ऱाल् इवैगळिल् ऒऩ्ऱु अऱियप्पडविल्लैयाऩाल् मऱ्ऱॊऩ्ऱुम् अऱियप्पडुवदिल्लै। इदुवो स्वबावत्तिल् वॆव्वेऱायिरुन्दाल् युक्तमागादु, तडै सॆय्यक्कूडिय कारणमिल्लाददिऩाल्। अदिऩालेयुम् कूड, वॆळिप्पदार्त्तत्तिऱ्कु इल्लामै।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+स्वप्ऩम् मुदलियदैप् पोलवुम् इदु अऱियप् पड वेण्डुम्। ऎप्पडि स्वप्ऩम्, मायै, काऩल् जलम्, कन्दर्व नगरम् मुदलिय अऱिवुगळ् वॆळि पदार्त्तम् इल्लामले । किरहिक्कप्पडुवदु किरहिप्पदु ऎऩ्ऱ वडिवमाग ‘आगिऩ्ऱऩवो अव्विदमे विऴिप्पि लुण्डागुम् तूण् मुदलिय 'अऱिवुगळुम् इरुप्पदु न्यायम् ऎऩ्ऱु तॆरिगिऱदु। पिरत्ययम् ऎऩ्ऱ तऩ्मैयिल् विसेषमिल्लाददिऩाल्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -811,14 +695,21 @@ Perception is to be considered as similar to a dream and the like. The ideas pre
 अमुमेव टीकाग्रन्थमवयविवादिनं प्रत्युक्ता दोषाः समुदायवादिनं प्रत्यपि स्युरिति प्रासङ्गिकसौत्रान्तिकमतनिराकरणार्थत्वेनापि योजयति-
 </details>
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-मेलुम्, सेर्न्देयऱिप्पडुगिऱदॆऩ्ऱ नियमत्ति ऩाल्, , विषयत्तिऱ्कुम्, विज्ञानत्तिऱ्कुम् ‘अबेदम् (वेऱिल्लात् तऩ्मै) एऱ्पडुगिऩ्ऱदु। एऩॆऩ्ऱाल् इवैगळिल् ऒऩ्ऱु अऱियप्पडविल्लैयाऩाल् मऱ्ऱॊऩ्ऱुम् अऱियप्पडुवदिल्लै। इदुवो स्वबावत्तिल् वॆव्वेऱायिरुन्दाल् युक्तमागादु, तडै सॆय्यक्कूडिय कारणमिल्लाददिऩाल्। अदिऩालेयुम् कूड, वॆळिप्पदार्त्तत्तिऱ्कु इल्लामै।
-</details>
+इतश्च ज्ञेयं ज्ञानान्नान्यदित्याह -  
+**अपि चेति ।**  
+यद्येन नियतसहोपलम्भनं तत्तेनाभिन्नं, यथैकेन चन्द्रमसा द्वितीयश्चन्द्रमाः, नियतसहोपलम्भनं च ज्ञेयं ज्ञानेनेत्यर्थः ।
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+सहोपलम्भनियममेव स्फोरयति -  
+**न हीति ।**
 
-स्वप्ऩम् मुदलियदैप् पोलवुम् इदु अऱियप् पड वेण्डुम्। ऎप्पडि स्वप्ऩम्, मायै, काऩल् जलम्, कन्दर्व नगरम् मुदलिय अऱिवुगळ् वॆळि पदार्त्तम् इल्लामले । किरहिक्कप्पडुवदु किरहिप्पदु ऎऩ्ऱ वडिवमाग ‘आगिऩ्ऱऩवो अव्विदमे विऴिप्पि लुण्डागुम् तूण् मुदलिय 'अऱिवुगळुम् इरुप्पदु न्यायम् ऎऩ्ऱु तॆरिगिऱदु। पिरत्ययम् ऎऩ्ऱ तऩ्मैयिल् विसेषमिल्लाददिऩाल्।
+ज्ञानज्ञेययोः स्वभावभेदेऽपि ग्राह्यग्रहकत्वान्नियमः स्यादित्याशङ्क्याह -  
+**न चेति ।**  
+क्षणिकस्य ज्ञानस्य ज्ञेयसम्बन्धे हेत्वभावाद्ग्राह्यग्राहकत्वेनोक्तनियमासिद्धिरित्यर्थः ।
+
+‘सहोपलम्भनियमादभेदो नीलतद्धियोः । भेदश्च भ्रान्तिविज्ञानैर्दृश्येतेन्दाविवाद्वये ‘ इत्युक्तमुपसंहरति -  
+**तस्मादिति ।**
 </details>
 </details>
 
@@ -841,9 +732,24 @@ If we be asked how, in the absence of external things, we account for the actual
 [^fn_2_2_p420_1]: Vāsanā, above translated by mental impression, strictly means any member of the infinite series of ideas which precedes the present actual idea.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+This is to be understood as analogous to dream etc. Even as the cognitions in a dream, a magic, water in a mirage, a phantom city in the sky, etc. have stamped on them the perceptions of the knowledge and the known, though there are no objects, so also it is to be understood that the perceptions of a pillar etc. in the waking state are of a similar nature, for as perceptions they do not differ. If it be asked, "Were there no external objects how could there be a diversity in knowledge?" then the Vijñānavādin says that this is possible owing to a diversity of mental impressions.footnote{The previous knowledge occurring in a beginningless chain creates the impression (or tendency). Through its force, a variety of cognitions, in the form of blueness etc., can occur even after the interval of several moments.} For it is nothing contradictory in this beginningless state of transmigration that cognitions and mental impressions should have a variety, acting as they do alternately as the causes and effects of one another like the seed and the sprout. Moreover, it is known through a process of agreement and difference (i.e. from positive and negative instances) that variety in knowledge occurs from past impressions; for by both of us it is admitted that even in the absence of objects, a variety in cognition, caused by past impressions, takes place in dream etc. But it is not admitted by me that even without such mental impression, knowledge can have a variety in conformity with external objects. Hence also external objects do not exist.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कथं पुनरसति बाह्यार्थे प्रत्ययवैचित्र्यमुपपद्यते ? वासनावैचित्र्यादित्याह — अनादौ हि संसारे बीजाङ्कुरवद्विज्ञानानां वासनानां चान्योन्यनिमित्तनैमित्तिकभावेन वैचित्र्यं न विप्रतिषिध्यते। अपि च अन्वयव्यतिरेकाभ्यां वासनानिमित्तमेव ज्ञानवैचित्र्यमित्यवगम्यते, स्वप्नादिष्वन्तरेणाप्यर्थं वासनानिमित्तस्य ज्ञानवैचित्र्यस्य उभाभ्यामप्यावाभ्यामभ्युपगम्यमानत्वात् , अन्तरेण तु वासनामर्थनिमित्तस्य ज्ञानवैचित्र्यस्य मया अनभ्युपगम्यमानत्वात्। तस्मादप्यभावो बाह्यार्थस्येति ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+वॆळिप्पदार्त्तम् इल्लैयाऩाल् अऱिविल् वैसित्र्यम् (पलविदमाऩ तऩ्मै) ऎप्पडि पॊरुत्त मागुम्? ऎऩ्ऱाल्, वासऩैगळिऩ् वैसित्र्यत्तिऩाल् ऎऩ्ऱु सॊल्गिऱार् अनादियायुळ्ळ संसारत्तिल्, विदैयुम् मुळैयुम्बोल, विज्ञानङ्गळुक्कुम् वासऩैगळुक्कुम् ऒऩ्ऱुक्कॊऩ्ऱु निमित्तमायुम् नैमित्तिगमायुमुळ्ळ तऩ्मैयिऩाल् वैसित्र्यम् इरुप्पदाग सॊल्वदु विरोदप्पडादु।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम्, अऩ्वयत्तिऩालुम् वियदिरेगत्तिऩालुम् वासऩैगळै निमित्तमायुडैयदुदाऩ् ञाऩत्तिलुळ्ळ वैसित्र्यम् ऎऩ्ऱु अऱियप्पडुगिऱदु; स्वप्ऩम् मुदलियवैगळिल् पदार्त्तम् इल्लादबोदिलुम् वासऩैगळै निमित्तमायुडैयदु ञाऩत्तिलुळ्ळ वैसिदर्यम् ऎऩ्ऱु नम् इरुवर्गळालुमे ऒप्पुक् कॊळ्ळप्पडुवदाल्। वासऩैयिल्लामल्, पदार्त्तत्तै निमित्तमायुडैयदाऩ ञाऩ वैसित्र्यम् ऎऩ्ऩाल् ऒप्पुक्कॊळ्ळप्पडाददिऩाल्, आगैयालुम् वॆळि पदार्त्तत्तिऱ्कु इल्लामै (सित्तिक्किऱदु) ऎऩ्ऱु।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -855,19 +761,61 @@ If we be asked how, in the absence of external things, we account for the actual
 विज्ञान-वादी । इदम् अत्राकूतम् स्व-सन्तान-मात्र-प्रभवत्वेऽपि प्रत्यय-कादाचित्कत्वोपपत्तौ सन्दिग्ध-विपक्ष-व्यावृत्तिकत्वेन हेतुर् अनैकान्तिकः । तथाहि बाह्य-निमित्तकत्वेऽपि कथं कदाचित्नील-संवेदनं कदाचित् पीत-संवेदनम् । बाह्य-नील-पीत-संनिधानासंनिधानाभ्याम् इति चेत् । अथ पीत-संनिधाने ऽपि किम् इति नील-ज्ञानं न भवति, पीत-ज्ञानं भवति । तत्र तस्य सामर्थ्यादसामर्थ्याच्चेतरस्मिन्निति चेत् । कुतः पुनर् अयं सामर्थ्या-सामर्थ्य-भेदः । हेतु-भेदाद् इति चेत् । एवं तर्हि क्षणानाम् अपि स्व-कारण-भेद-निबन्धः शक्ति-भेदो भविष्यति । सन्तानिनो हि क्षणाः कार्य-भेदहेतवस्ते च प्रतिकार्यं भिद्यन्ते च । न च सन्तानो नाम कश्चिद् एक उत्पादकः क्षणानां यदभेदात् क्षणा न भिद्येरन् । न नूक्तं न क्षणभेदाभेदाभ्यां शक्ति-भेदाभेदौ, भिन्नानाम् अपि क्षणानाम् एक-सामर्थ्योपलब्धेः । अन्यथैक एव क्षणे नील-ज्ञान-जनन-सामर्थ्यम् इति न भूयो नील-ज्ञानानि जायेरन् । तत्-समर्थस्यातीतत्वात् , क्षणान्तराणां चासामर्थ्यात् । तस्मात् क्षण-भेदे ऽपि न सामर्थ्य-भेदः, सन्तान-भेदे तु सामर्थ्यं भिद्यत इति । तन् न । यदि भिन्नानां सन्तानानां नैकं सामर्थ्यं, हन्त तर्हि नील-सन्तानानाम् अपि मिथो भिन्नानां नैकम् अस्ति नीलाकाराधान-सामर्थ्यम् इति संनिधाने ऽपि नील-सन्तानान्तरस्य न नील-ज्ञानम् उपजायेत । तस्मात् सन्तानान्तराणाम् इव क्षणान्तराणाम् अपि स्व-कारणभेदाधीनोपजनानां केषाञ्चिदेव सामर्थ्य-भेदः केषाञ्चिन्नेति वक्तव्यम् । तथा चैकालय-ज्ञान-सन्तान-पतितेषु कस्यचिद् एव ज्ञान-क्षणस्य स तादृशः सामर्थ्यातिशयो वासनापर-नामा स्व-प्रत्ययासादितः । यतो नीलाकारं प्रवृत्ति-विज्ञानं जायते न पीताकारम् । कस्यचित् तु स तादृशो यतः पीताकारं ज्ञानं न नीलाकारम् इति वासना-वैचित्र्याद् एव स्व-प्रत्ययासादिताज् ज्ञान-वैचित्र्य-सिद्धेर् न तद् अतिरिक्तार्थ-सद्भावे किञ्चनास्ति प्रमाणम् इति पश्यामः । आलय-विज्ञान-सन्तान-पतितमेवासंविदितं ज्ञानं वासना तद्वैचित्र्यान्नीलाद्य्-अनुभव-वैचित्र्यं, पूर्व-नीलाद्य्-अनुभव-वैचित्र्याच् च वासना-वैचित्र्यमित्य् अनादितानयोर् विज्ञान-वासनयोः । तस्मान्न परस्पराश्रय-दोष-सम्भवो बीजाङ्कुर-सन्तानवदिति । अन्वय-व्यतिरेकाभ्याम् अपि वासना-वैचित्र्यस्यैव ज्ञान-वैचित्र्य-हेतुता नार्थवैचित्र्यस्येत्याह
 </details>
 
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+यो यः प्रत्ययः स सर्वो बाह्यानालम्बनः, यथा स्वप्नादिप्रत्ययः तथा चैष विमतः प्रत्यय इत्याह -  
+**स्वप्नेति ।**
+
+दृष्टान्तस्य साध्यवैकल्यं परिहरति -  
+**यथेति ।**
+
+निर्देशमनुमानं निगमयति -  
+**एवमिति ।**
+
+प्रत्ययवैचित्र्यानुपपत्तिरूपार्थापत्तिबाधितमनुमानमिति शङ्कते -  
+**कथमिति ।**
+
+अनादिसन्ततिपतितमसंविदितरूपं ज्ञानमेव वासना तद्वशादनेकव्यवधानेनापि नीलादिवासितमेव ज्ञानमुत्पद्यते कार्पासरक्ततावदित्यन्यथोपपत्तिमाह -  
+**वासनेति ।**
+
+वासनावैचित्र्याज्ज्ञानवैचित्र्यं ततश्च तद्वैचित्र्यमित्यन्योन्याश्रयत्वमाशङ्क्याह -  
+**अनादौ हीति ।**
+
+अन्वयव्यतिरेकाभ्यामपि वासनावैचित्र्यमेव ज्ञानवैचित्र्यहेतुर्नार्थवैचित्र्यमित्याह -  
+**अपि चेति ।**
+
+पूर्वानुभववासनाभावेऽप्यपूर्वार्थसंनिधाने ज्ञानवैचित्र्यदर्शनादन्वयव्यतिरेकासिद्धिरित्याशङ्क्याह -  
+**स्वप्नेति ।**
+
+अन्वयमुक्त्वा व्यतिरेकमाह -  
+**अन्तरेणेति ।**
+
+ज्ञानातिरिक्तज्ञेयस्योक्तरीत्या विचारासहत्वात्क्षणिकज्ञानमात्रवादस्य प्रामाणिकत्वादर्थान्नित्यज्ञानाद्ब्रह्यणो जगत्सर्गवादिनः समन्वयस्य विरोधोऽस्तीत्युपसंहरति -  
+**तस्मादिति ।**
+
+पूर्वपक्षमनूद्य सिद्धान्तयति -  
+**एवमिति ।**
+
+सूत्राक्षराणि व्याचष्टे -  
+**नेति ।**
+
+उपलभ्यमानमपि शुक्तिरजतादिवन्मिथ्येत्याशङ्क्याबाधान्मैवमित्याह -  
+**न चेति ।**
+
+उपलब्धिरेवासिद्धेत्याशङ्क्य सर्वथाऽनुपलब्धिर्वा ज्ञानातिरिक्तत्वेन वेति विकल्प्याद्ये दोषमाह -  
+**यथेति ।**
+
+द्वितीयमवलम्बते -  
+**नन्विति ।**
+
+प्रकाश्यप्रकाशकयोर्द्रवकठिनवद्विरुद्धयोर्भेदस्याध्यक्षत्वात्तद्बाधितमभेदवचनमित्याह -  
+**बाढमिति ।**  
+निरङ्कुशत्वं नियामकराहित्यम् ।
+</details>
+
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 तत्सन्तानान्तर्गतं यदा कदाचित् पूर्वोत्पन्नं नीलाकारज्ञानम् उत्तरनीलाकारज्ञाने हेतुरित्यभ्युपगम्यते, तदेव च वासनापरिपाकहेतुरुच्यते । तथा च वासनाय। एवं समानाकारत्वानियमः । परिपाकहेतोस्तु समानाकारत्वं नियतमेव । न च परिपाकहेतोर्यदाकदाचित् पूर्वोत्पन्नस्याव्यवधानेन पूर्ववर्तित्वासम्भवात् कथं कारणतेति वाच्यम् । मध्यवर्तिनां ज्ञानानां तज्जन्यसन्तनान्तर्गततया व्यापारतोपपत्तेः व्यवधायकत्वासम्भवात् । ज्ञानवैचित्र्यं वासनावैचित्र्यादर्थवैचित्र्याद्वेति सन्देहे वासनावैचित्र्यादेवेति भवतोच्यते । तत्र किं विनिगमकमित्याशङ्कायामुभयसम्मत्या क्वचित् क्लृप्तत्वमित्याह - अपि चान्वयेति । तेऽपि हि सर्वलोकप्रसिद्धामिति । प्रमातृप्रमाणप्रमेयफलानां भेदेनावभासमुपेत्यैव तद्वभासस्य भ्रमत्वं हि वत्करणेन विवक्षितम् । असति प्रत्यये कस्य भ्रमत्वं प्रसाध्येत । अतो बाह्याभ्यन्तरप्रत्ययस्सर्वसम्प्रतिपन्नः । तस्य भ्रमत्वं परं बलवद्बाधकादवसेयम् । नच तदस्ति । अतः प्रमाणभूतात् प्रत्ययात् यद्यथावगम्यते, तत् तथैवेति अवधर्तव्यमिति न बाह्यास्यार्थस्य तुच्छतोपेयेति भावः । नन्वभिहितं - बाह्यार्थप्रत्यये किं बाह्योऽर्थः परमाणुः, उत तत्समूह इत्यादिविकल्पासहत्वं बाधकमिति शङ्कते - नन्विति । एतादृशबाधकोपन्यासो ज्ञानाकारत्वपक्षेऽपि वक्तुं शक्यत एव । ज्ञानाकारोऽप्यर्थः किं परमाणुरूपः, उत तत्समूह इति विकल्पासहत्वात् । तथा च यत्किञ्चित् कुतर्कमात्रेण सर्वस्याप्यपलपितुं शक्यतया ज्ञानाकारतापि न सिध्येत् ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-वॆळिप्पदार्त्तम् इल्लैयाऩाल् अऱिविल् वैसित्र्यम् (पलविदमाऩ तऩ्मै) ऎप्पडि पॊरुत्त मागुम्? ऎऩ्ऱाल्, वासऩैगळिऩ् वैसित्र्यत्तिऩाल् ऎऩ्ऱु सॊल्गिऱार् अनादियायुळ्ळ संसारत्तिल्, विदैयुम् मुळैयुम्बोल, विज्ञानङ्गळुक्कुम् वासऩैगळुक्कुम् ऒऩ्ऱुक्कॊऩ्ऱु निमित्तमायुम् नैमित्तिगमायुमुळ्ळ तऩ्मैयिऩाल् वैसित्र्यम् इरुप्पदाग सॊल्वदु विरोदप्पडादु।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-मेलुम्, अऩ्वयत्तिऩालुम् वियदिरेगत्तिऩालुम् वासऩैगळै निमित्तमायुडैयदुदाऩ् ञाऩत्तिलुळ्ळ वैसित्र्यम् ऎऩ्ऱु अऱियप्पडुगिऱदु; स्वप्ऩम् मुदलियवैगळिल् पदार्त्तम् इल्लादबोदिलुम् वासऩैगळै निमित्तमायुडैयदु ञाऩत्तिलुळ्ळ वैसिदर्यम् ऎऩ्ऱु नम् इरुवर्गळालुमे ऒप्पुक् कॊळ्ळप्पडुवदाल्। वासऩैयिल्लामल्, पदार्त्तत्तै निमित्तमायुडैयदाऩ ञाऩ वैसित्र्यम् ऎऩ्ऩाल् ऒप्पुक्कॊळ्ळप्पडाददिऩाल्, आगैयालुम् वॆळि पदार्त्तत्तिऱ्कु इल्लामै (सित्तिक्किऱदु) ऎऩ्ऱु।
 </details>
 </details>
 
@@ -888,9 +836,25 @@ If we be asked how, in the absence of external things, we account for the actual
 To all this we (the Vedāntins) make the following reply. — The non-existence of external things cannot be maintained because we are conscious of external things. In every act of perception we are conscious of some external thing corresponding to the idea, whether it be a post or a wall or a piece of cloth or a jar, and that of which we are conscious cannot but exist. Why should we pay attention to the words of a man who, while conscious of an outward thing through its approximation to his senses, affirms that he is conscious of no outward thing, and that no such thing exists, any more than we listen to a man who while he is eating and experiencing the feeling of satisfaction avers that he does not eat and does not feel satisfied? —
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: This being the position we say:
+
+It cannot be asserted that external things do not exist.
+
+Why?
+
+"Because they are perceived." As a matter of fact such things as a pillar, a wall, a pot, a cloth, are perceived along with each act of cognition. And it cannot be that the very thing perceived is non-existent. How can a man's words be acceptable who while himself perceiving an external object through sense-contacts still says, "I do not perceive, and that object does not exist", just as much as a man while eating and himself experiencing the satisfaction arising from that act might say, "Neither do I eat, nor do I get any satisfaction"?
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं प्राप्ते ब्रूमः —‘नाभाव उपलब्धेरि’ ति। न खल्वभावो बाह्यस्यार्थस्याध्यवसातुं शक्यते। कस्मात् ? उपलब्धेः — उपलभ्यते हि प्रतिप्रत्ययं बाह्योऽर्थः — स्तम्भः कुड्यं घटः पट इति। न चोपलभ्यमानस्यैवाभावो भवितुमर्हति। यथा हि कश्चिद्भुञ्जानो भुजिसाध्यायां तृप्तौ स्वयमनुभूयमानायामेवं ब्रूयात् — ‘नाहं भुञ्जे न वा तृप्यामि’ इति — तद्वदिन्द्रियसन्निकर्षेण स्वयमुपलभमान एव बाह्यमर्थम् , ‘नाहमुपलभे न च सोऽस्ति’ इति ब्रुवन् , कथमुपादेयवचनः स्यात् ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+सित्तान्दम्: इव्विदम् एऱ्पडुम्बोदु सॊल् किऱोम्: “इल्लैयॆऩ्बदिल्लै, अऱियप्पडुवदाल्” ऎऩ्ऱु। वॆळि पदार्त्तत्तिऱ्कु अबावम्, इल्लामै तीर्माऩिक्कमुडियादु। एऩ्? 'अऱियप्पडुवदाल्" ऒव्वॊरु अऱिविलुम् वॆळिप्पदार्त्तम् - तूण्, सुवर्, कुडम्, वस्तिरम् ऎऩ्ऱु अऱियप्पडुगिऱदिल्लैया? अऱियप्पडुम् वस्तुविऱ्के इल्लामै इरुप्पदु न्यायमागादु साप्पिट्टुक् कॊण्डिरुक्किऱ ऒरुवऩ् साप्पिडुवदिऩाल् एऱ्पडुम् तिरुप्ति तऩ्ऩाल् अऩुबविक् कप्पट्टुक् कॊण्डिरुक्कुम्बोदु, “नाऩ् साप्पिड विल्लै, नाऩ् तिरुप्तियडैयविल्लै” ऎऩ्ऱु इव्वाऱु सॊऩ्ऩाऩेयाऩाल् ऎप्पडियो, अप्पडियेदाऩ् इन्दिरियत्तिऩुडैय सेर्क्कैयिऩाल् वॆळिप्पदार् त्तत्तै ताऩ् अऱिन्दुगॊण्डे “नाऩ् अऱियविल्लै, अदुवुम् इल्लै” ऎऩ्ऱु सॊल्बवऩ् ऒप्पुक्कॊळ्ळक् कूडिय पेच्चुळ्ळवऩाग ऎप्पडियावाऩ्?
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -1033,276 +997,11 @@ To all this we (the Vedāntins) make the following reply. — The non-existence 
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**नेति ।**  
-सूत्राक्षराणि व्याचष्टे -  
-नेति ।
-
-**न चेति ।**  
-उपलभ्यमानम् अपि शुक्ति-रजतादिवन् मिथ्येत्याशङ्क्या-बाधान्मैवमित्याह -  
-न चेति ।
-
-**यथेति ।**  
-उपलब्धिरेवासिद्धेत्याशङ्क्य सर्वथा ऽनुपलब्धिर् वा ज्ञानातिरिक्तत्वेन वेति विकल्प्याद्ये दोषम् आह -  
-यथेति ।
-
-**नन्व् इति ।**  
-द्वितीयम् अवलम्बते -  
-नन्व् इति ।
-
-**बाढम् इति ।**  
-प्रकाश्य-प्रकाशकयोर्द्रवकठिनवद् विरुद्धयोर् भेदस्याध्यक्षत्वात् तद् बाधितम् अभेदवचनमित्याह -  
-बाढम् इति ।  
-निरङ्कुशत्वं नियामकराहित्यम् ।
-
-**यत इति ।**  
-परोक्तेर् अयुक्तत्वम् एव साधयति -  
-यत इति ।
-
-**उपलब्धेर् इति ।**  
-किं तद् बलं व्यतिरिक्तोपलब्धिर् इत्य् आह -  
-उपलब्धेर् इति ।
-
-**न हीति ।**  
-हेतुम् एव स्फुटयति -  
-न हीति ।  
-उपलब्धिर् हि साक्षिणा बाह्य-विषयत्वेनैव गृह्यते नोपलब्धि-मात्रत्वेनेत्य् अर्थः ।
-
-**अतश् चेति ।**  
-भवद्-वचनाद् अपि बाह्यम् अर्थं लौकिका भेदेनैव प्रतियन्तीत्याह -  
-अतश् चेति ।
-
-**ते ऽपीति ।**  
-कथं यथोक्तं वाक्यं व्यतिरेकोपलब्धि-साधकमित्याशङ्‌क्याह -  
-ते ऽपीति ।
-
-**इतरथेति ।**  
-सर्व-लोक-प्रसिद्ध-बाह्यार्थधी-प्रतिलम्भे हेतुम् आह -  
-इतरथेति ।
-
-**न हीति ।**  
-अत्यन्तासतो ऽपि बाह्यार्थस्य दृष्टान्तत्वमाशङ्क्याह -  
-न हीति ।
-
-**तस्माद् इति ।**  
-अबाधितव्यतिरेकोपलब्धौ वत्-करणम् अयुक्तम् इति फलितम् आह -  
-तस्माद् इति ।
-
-**नन्व् इति ।**  
-अनुमानतो बाधाद् युक्तं वत्करणम् इति शङ्कते -  
-नन्व् इति ।
-
-**नायम् इति ।**  
-अनुमानस्याबाधित-विषयतापि हेतुः, प्रत्यक्ष-विरोधे तद् अभावान्न तस्य बाधकतेत्याह -  
-नायम् इति ।  
-प्रमाण-पूर्वकः सम्भवो ऽर्थज्ञाने तद् अभाव-पूर्वकश् चासम्भवो नर-विषाणे निश्चितः । बाह्यर्थे च प्रत्यक्षादि-सम्भवादसम्भवाधीनस् तदसत्त्वाध्यवसायो न युक्त इत्य् अर्थः ।
-
-**नेति ।**  
-सम्भव-पूर्विका प्रमाण-प्रवृत्तिर् असम्भव-पूर्विका तदप्रवृत्तिर् इति वैपरीत्यम् आशङ्क्यान्योन्याश्रयत्वान्मैवमित्याह -  
-नेति ।
-
-**यद्धीति ।**  
-सम्भाविते प्रमाणमित्य्-उपगमस् तर्हि कथम् इत्य्-आशङ्क्यात्र सम्भवासम्भवयोर् निश्चय तद् अभावत्वाद् अन्यत्र सम्भावनायाः सन्देहत्वान्नानुपपत्तिर् इत्याह -  
-यद्धीति ।
-
-**इहेति ।**  
-बाह्य्-अर्थस्याध्यक्षादि-सिद्धत्वे ऽपि तस्यावय-वादिभ्यो व्यतिरेकादि-विकल्पासहत्वान्न सम्भावनेत्याशङ्क्याह -  
-इहेति ।  
-बाह्यार्थस्यायुक्तत्वमदृष्टत्वं वा । नाद्यो ऽङ्गीकारात् । नेतरो दृष्टि-विरोधात् । तस्माद् इदन्तास्पदं ज्ञानाद् भिन्नं बाह्यं वस्तु सिद्धम् इत्यर्थः ।
-
-**न चेति ।**  
-यत् तु प्रत्यर्थं ज्ञानस्य व्यवस्थायै विषय-सारूप्ये तेनैव विषया-कारस्यावरुद्धत्वान्न पृथग्-अर्थ-कल्पनेति, तत्राह -  
-न चेति ।
-
-**बहिरिति ।**  
-यत् तु कल्पना गौरवम् इति, तत्राह -  
-बहिरिति ।  
-प्रामाणिकी कल्पना न दुष्यतीत्यर्थः ।
-
-**अत इति ।**  
-यत् तु ‘सहोपलम्भ-नियमाद् अभेदो नील तद् धियोः’ इति, तत्र सहोपलम्भः साहित्येनोपलम्भो वा स्यादेकोपलभ्भो वा । प्रथमे साध्य-साधनयोर् व्याघातः, साहित्यस्य भेद-व्याप्तत्वात् । द्वितीये त्वेकत्वेनोपलब्धिर् वा स्यादेकैवोपलब्धिर् वा । नाद्यः, असिद्धेः । नहि बहिर्-उपलभ्यमानस्यार्थस्योपलब्ध्या सहैकत्वेनोपलब्धिः । न द्वितीयः, साक्षि-वेद्यत्वाद् धटाद्य्-उपलब्धेर् घटादेश् च तद् विषयत्वादसिद्धितादवस्थ्यादित्याशयेनान्यथा-सिद्धिम् आह -  
-अत इति ।  
-भेदस्य प्रत्यक्षत्वाद् इति यावत् ।
-
-**अपि चेति ।**  
-परकीयानुमानानां प्रत्यनुमान-विरोधम् आह -  
-अपि चेति ।
-
-**न विशेष्यस्येति ।**  
-प्रत्यभिज्ञानाद् ऐक्य-सिद्धेर् इत्य् अर्थः ।
-
-**यथेति ।**  
-विशेषण-भेदे ऽपि विशेष्य-भेदो नेत्य्-अत्र दृष्टान्तम् आह -  
-यथेति ।
-
-**द्वाभ्याम् इति ।**  
-तथापि कथं ज्ञानार्थ-भेदः, तत्राह -  
-द्वाभ्याम् इति ।  
-विमतमनेकस्माद् भिन्नम् , एकत्वात् , गोत्ववद् इत्यर्थः ।
-
-**एकस्माच् चेति ।**  
-विमतमेकस्माद् अन्यत् , अनेकत्वात् , संमतवद् इत्याह -  
-एकस्माच् चेति ।
-
-**तस्माद् इति ।**  
-अनुमान-द्वय-फलं परानुमाने साध्या-सिद्धिम् आह -  
-तस्माद् इति ।
-
-**तथेति ।**  
-अर्थ-भेदे ऽपि ज्ञानाभेदात्तयोर् भेदम् उक्त्वा ज्ञेयाभेदे ऽपि विज्ञान-भेद-दृष्टेश् च तयोर् भिन्नतेत्याह -  
-तथेति ।  
-यथा घट-ज्ञानं पट-ज्ञानमित्यत्र ज्ञेय-भेदे ऽपि ज्ञानाभेदात्तयोर् भिन्नत्वं तथाऽत्रापि ज्ञान-भेदे ज्ञेयैक्य-दृष्ट्या तद् भिन्नत्वधीर् इत्यर्थः ।
-
-**अत्रापीति ।**  
-तद् एव प्रकटयति -  
-अत्रापीति ।  
-अनुमान-द्वयं पूर्ववत् ।
-
-**अपि चेति ।**  
-स्वरूपापेक्षया ज्ञानस्याभेदेन नित्यत्वं वृत्त्य्-उपधानापेक्षया चानित्यत्वमित्य् अविरोधः । इतश् च ज्ञानातिरिक्तो ऽर्थोऽस्तीत्याह -  
-अपि चेति ।
-
-**द्वयोर् इति ।**  
-हेत्वन्तरम् एव वक्तुं स्व-रूप-मात्र-निष्ठं ज्ञानं त्वन्-मते ज्ञानान्तर-वार्तानभिज्ञमित्याह -  
-द्वयोर् इति ।
-
-**ततश् चेति ।**  
-ज्ञानयोर् अन्योन्य-ग्राहकत्वाभावे ऽपि कथमतिरिक्तार्थधीरित्याशङ्क्याह -  
-ततश् चेति ।  
-इदम् अस्माद् भिन्नम् इति धर्मिप्रतियोग्य्-अवच्छिन्नो भेदो भाति, ज्ञानस्यैव धर्मित्वे प्रतियोगित्वे च तेन द्वयोर् अग्रहाद् भेद-प्रतिज्ञा ते न युक्ता । तेन तद् उपपत्तये ज्ञानार्थयोर् भिन्नतेत्यर्थः ।
-
-**क्षणिकत्वादीति ।**  
-किञ्च क्षणिकत्वं शून्यत्वमनात्मत्वमित्यादि-धर्म-प्रतिज्ञापि ते हीयेत, अनेक-प्रतिज्ञा-हेतु-दृष्टान्त-ज्ञान-भेद-साध्यत्वात् , तस्य च मिथो-वार्तानभिज्ञत्वात्ततो भिन्नं ज्ञेयम् इत्य् आह -  
-क्षणिकत्वादीति ।
-
-**स्वलक्षणेति ।**  
-स्वम् असाधारणं सर्वतो व्यावृत्तं लक्षणं स्व-लक्षणं तद् अपि येभ्यो व्यावृत्तं यच् च व्यावृत्तं तद् अनेक-ज्ञानापेक्षं, ज्ञानं च ज्ञानान्तर-वार्तानभिज्ञम् उक्तम् अतः स्व-लक्षण-प्रतिज्ञार्थम् अपि ज्ञानाद् भिन्नं ज्ञेयम् इत्याह -  
-स्वलक्षणेति ।
-
-**सामान्येति ।**  
-सामान्य-लक्षणम् अपि विधि-रूपम् अन्यापोह-रूपं वा भवत्य् अनेकधीसाध्यं, नहि गोत्वं धर्मिणीनां प्रतियोगिनीनां वा व्यक्तीनाम् अग्रहे गृह्यते, तेन तत्-प्रतिज्ञार्थम् अपि ज्ञान-ज्ञेययोर् अन्यत्वमित्याह -  
-सामान्येति ।
-
-**वास्येति ।**  
-पूर्व-ज्ञानम् उत्तर-ज्ञानस्य नीलाद्याकारेण वासकं, तच् च वास्य-वासकत्वं त्वन्-मते ऽनेकधीसाध्यम् , अतस् तत्-प्रतिज्ञार्थम् अपि ज्ञान-ज्ञेययोर् अन्यत्वमित्याह -  
-वास्येति ।
-
-**अविद्येति ।**  
-अविद्योपप्लवो ऽविद्या-संसर्गस् तेन नीलम् इति सद्-धर्मो नरविषाणमित्यसद्-धर्मो ऽमूर्तमित्युभयधर्मस्तत्-प्रतिज्ञापि बहु-ज्ञान-साध्यत्वाद् उक्तभेदावेदिकेत्याह -  
-अविद्येति ।
-
-**बन्धेति ।**  
-बन्ध-प्रतिज्ञा च यो बध्यते यतश् च बध्यते तद् अनेकधीसाध्यत्वाद् उक्त-भेद-हेतुर् इत्याह -  
-बन्धेति ।
-
-**मोक्षेति ।**  
-मोक्ष-प्रतिज्ञा च यो मुच्यते यतश् च मुच्यते तद् अनेक-ज्ञान-साध्यत्वाद् भेद-साधनमित्याह -  
-मोक्षेति ।  
-यच् च किञ्चित् प्रतिपादयितुं प्रत्याख्यातुं वा प्रतिज्ञायते तत्-प्रतिज्ञापि प्रतिपादयितृ-प्रतिपाद्याद्य्-अनेकधीसाध्यत्वाद् इष्ट-भेद-हेतुर् इत्यादि-पदम् ।
-
-**प्रतिज्ञाश् चेति ।**  
-एता हि प्रतिज्ञाः सौगत-मते दृष्टा ज्ञान-ज्ञेयभेदानुपगमे विहताः स्युः, तस्मात् तद् अर्थं ज्ञान-ज्ञेयान्यत्वमावश्यकमित्याह -  
-प्रतिज्ञाश् चेति ।
-
-**किञ्चेति ।**  
-ज्ञानातिरिक्तं ज्ञेयम् आवश्यकम् इत्यत्रान्यच् च कारणमस्तीत्याह -  
-किञ्चेति ।
-
-**विज्ञानम् इति ।**  
-तद् एव वदन्विज्ञानेन तुल्यत्वं विज्ञेयस्य कथयति -  
-विज्ञानम् इति ।
-
-**विज्ञानम् इति ।**  
-व्यवहार-दशायामबाधितासन्दिग्ध-भानत्वाज् ज्ञानं शक्यम् उपगन्तुम् इति शङ्कते -  
-विज्ञानम् इति ।
-
-**बाह्यो ऽपीति ।**  
-तथा भानस्यार्थे ऽपि तुल्यत्वात् तद् उपगमो बलाद् आपततीत्याह -  
-बाह्यो ऽपीति ।
-
-**अथेति ।**  
-स्व-संवेद्यत्वाद् विज्ञानम् इष्यते बाह्यर्थस्तु नैवमित्याह -  
-अथेति ।
-
-**अत्यन्तेति ।**  
-अविरुद्धं लोक-सिद्धं च हित्वा विरुद्धमलौकिकं चाभ्युपयता मौढ्यमेवात्मनो दर्शितं स्याद् इत्य् आह -  
-अत्यन्तेति ।
-
-**न चेति ।**  
-ज्ञानं स्व-संवेद्यमर्थो नैवम् इति भेदम् उपेत्योक्तम् । इदानीं ज्ञानस्य न स्व-संवेद्यतेत्याह -  
-न चेति ।  
-स्वात्मनि कर्तरि कर्मत्वं गृहीत्वा क्रियास्वीकारे कर्तृत्वेन गुणत्वं कर्मत्वेन प्राधान्यमित्यपर्यायमेकस्यां क्रियायामेकस्यैव गुणत्वं प्राधान्यं चेति विरुद्धमापद्येत । तन्नार्थवज् ज्ञानम् अपि स्व-संवेद्यमित्य् अर्थः ।
-
-**नन्व् इति ।**  
-कथं ते ज्ञान-सिद्धिः कर्मत्वातिरेकेण कर्मतया वा । नाद्यः, धीकर्मतया सिद्धस्यैव सिद्धत्वाभिधानात् । न द्वितीयः, ज्ञानान्तर-कर्मत्वे ऽनवस्थानात् तत्-परिहारार्थं स्व-कर्मतयैव तत्-सिद्धि-ध्रौव्याद् इति शङ्कते -  
-नन्व् इति ।
-
-**अपि चेति ।**  
-इतश् च ज्ञानस्य न ज्ञानान्तरकर्मत्वमित्याह -  
-अपि चेति ।
-
-**प्रदीपवदिति ।**  
-विमतं न स्वावान्तर-जातीय-प्रकाश्यं, प्रकाशत्वात् , दीपवद् इत्याह -  
-प्रदीपवदिति ।
-
-**समत्वाद् इति ।**  
-ज्ञानान्तरं कल्पयतः कल्पनानर्थक्यम् इति सम्बन्धः । तत्र हेतुः -  
-समत्वाद् इति ।
-
-**तद् इति ।**  
-अनवस्था-प्रसक्तिर् अनुमानं चेत्य् उभयम् अपि न साधकम् इति दूषयति -  
-तद् इति ।
-
-**विज्ञानेति ।**  
-तत्रानवस्था-प्रसक्तेर् असत्त्वं साधयति -  
-विज्ञानेति ।  
-यदि बुद्धि-वृत्ति-ग्रहावस्थायाम् एव तत्साक्षिणो ग्रहाकाङ्क्षा तद् आनवस्था, न तु सास्ति साक्षिणः स्वयं-सिद्धत्वादित्यर्थः ।
-
-**साक्षीति ।**  
-अनुमानं सिद्ध-साध्यत्वेन निरस्यति -  
-साक्षीति ।
-
-**स्वयम् इति ।**  
-यत् प्रकाशते तद् अन्येन प्रकाशते, यथा ज्ञानार्थौ, प्रकाशते च साक्षीति न धीसाक्षिणोर् वैलक्षण्यम् इत्याशङ्क्याह -  
-स्वयम् इति ।  
-सदैवासन्दिग्धा-विपर्यस् तस्य साक्षिणो नित्य-साक्षात्-कारत्वम् अनागन्तुक-प्रकाशत्वे सिध्यति, तेन तत्-प्रत्याख्यानायोगाद् अनुमानस्य सिद्धा सिद्ध-साध्यतेत्यर्थः ।
-
-**किञ्चेति ।**  
-इतश् च साक्षिणो न प्रत्याख्यानम् इत्याह -  
-किञ्चेति ।
-
-**प्रदीपवदिति ।**  
-यथा दीपो दीपान्तरं नापेक्षते तथा ज्ञानम् अपि ज्ञानान्तरानपेक्षम् इति वदता मानागम्यं तद् उक्तं स्यात् , स्व-संवेद्यत्वे कर्म-कर्तृत्व-विरोधाद् अन्यवेद्यत्वस्यानिष्टत्वात् । स्वयम् एव प्रथते तद् इति ब्रुवता निःसाक्षिकं तद् उक्तं स्यात् । तथाचोत्पन्नस्यापि तस्यानुत्पन्न-समत्वात् तत्-प्रकाशक-साक्षी न शक्यो ऽपह्नोतुमित्याह -  
-प्रदीपवदिति ।
-
-**शिलेति ।**  
-प्रकाशमानस्याप्रामाणिकत्वमनवगन्तृकत्वं वा दूषणमित्याशङ्क्य दृष्टान्तम् आह -  
-शिलेति ।
-
-**बाढम् इति ।**  
-ज्ञानस्यैवावगन्तृकत्वान्नान्यापेक्षेति शङ्कते -  
-बाढम् इति ।
-
-**नेति ।**  
-ज्ञानं स्वातिरिक्त-वेद्यं, वेद्यत्वात् , दीपवद् इत्य् अनुमानान्न तस्य प्रमातृतेत्याह -  
-नेति ।  
-दर्शनादित्यन्तं व्याप्ति-वचनम् । अतो विज्ञानस्येत्याद्य्-अनुमानोक्तिर् इति भेदः ।
-
-**साक्षिण इति ।**  
-साक्षि-स्थाने मदिष्टं ज्ञानम् एवास्तु ततो नास्ति विमतिर् इति शङ्कते -  
-साक्षिण इति ।
-
-**नेति ।**  
-ज्ञानस्योत्पत्त्यादिमत्त्वात् तत्-साधकेन भाव्यं, क्रियात्वाच् च छिदिवत्कर्त्राश्रयत्वमित्य्-अतिरिक्त-ज्ञातृत्व-सिद्धिर् इत्य् आह -  
-नेति ।
-
-**अत इति ॥ २८ ॥**  
-साक्षिज्ञानयोर् वैलक्षण्ये फलितम् आह -  
-अत इति ॥ २८ ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-सित्तान्दम्: इव्विदम् एऱ्पडुम्बोदु सॊल् किऱोम्: “इल्लैयॆऩ्बदिल्लै, अऱियप्पडुवदाल्” ऎऩ्ऱु। वॆळि पदार्त्तत्तिऱ्कु अबावम्, इल्लामै तीर्माऩिक्कमुडियादु। एऩ्? 'अऱियप्पडुवदाल्" ऒव्वॊरु अऱिविलुम् वॆळिप्पदार्त्तम् - तूण्, सुवर्, कुडम्, वस्तिरम् ऎऩ्ऱु अऱियप्पडुगिऱदिल्लैया? अऱियप्पडुम् वस्तुविऱ्के इल्लामै इरुप्पदु न्यायमागादु साप्पिट्टुक् कॊण्डिरुक्किऱ ऒरुवऩ् साप्पिडुवदिऩाल् एऱ्पडुम् तिरुप्ति तऩ्ऩाल् अऩुबविक् कप्पट्टुक् कॊण्डिरुक्कुम्बोदु, “नाऩ् साप्पिड विल्लै, नाऩ् तिरुप्तियडैयविल्लै” ऎऩ्ऱु इव्वाऱु सॊऩ्ऩाऩेयाऩाल् ऎप्पडियो, अप्पडियेदाऩ् इन्दिरियत्तिऩुडैय सेर्क्कैयिऩाल् वॆळिप्पदार् त्तत्तै ताऩ् अऱिन्दुगॊण्डे “नाऩ् अऱियविल्लै, अदुवुम् इल्लै” ऎऩ्ऱु सॊल्बवऩ् ऒप्पुक्कॊळ्ळक् कूडिय पेच्चुळ्ळवऩाग ऎप्पडियावाऩ्?
+परोक्तेरयुक्तत्वमेव साधयति -  
+**यत इति ।**
+
+किं तद्बलं व्यतिरिक्तोपलब्धिरित्याह -  
+**उपलब्धेरिति ।**
 </details>
 </details>
 
@@ -1328,9 +1027,21 @@ To all this we (the Vedāntins) make the following reply. — The non-existence 
 If the Bauddha should reply that he does not affirm that he is conscious of no object but only that he is conscious of no object apart from the act of consciousness, we answer that he may indeed make any arbitrary statement he likes, but that he has no arguments to prove what he says. That the outward thing exists apart from consciousness, has necessarily to be accepted on the ground of the nature of consciousness itself. Nobody when perceiving a post or a wall is conscious of his perception only, but all men are conscious of posts and walls and the like as objects of their perceptions. That such is the consciousness of all men, appears also from the fact that even those who contest the existence of external things bear witness to their existence when they say that what is an internal object of cognition appears like something external. For they practically accept the general consciousness which testifies to the existence of an external world, and being at the same time anxious to refute it they speak of the external things as 'like something external' If they did not themselves at the bottom acknowledge the existence of the external world, how could they use the expression 'like something external ? 'No one says, 'Viṣṇumitra appears like the son of a barren mother.' If we accept the truth as it is given to us in our consciousness, we must admit that the object of perception appears to us as something external, not like something external. —
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vijñānavādin: Well, I do not say that I do not perceive any object, but all that I hold is that I do not perceive anything apart from the perception.
+
+Vedāntin: Yes, you do speak like that, since you have no curb to your mouth; but you do not speak logically, for something other than the perception has to be admitted perforce, just because it is perceived. Not that anybody cognizes a perception to be a pillar, a wall, etc., rather all people cognize a pillar, a wall, etc. as objects of perception. And it is for this reason that all people understand those others (viz the Buddhists) as really assuming the existence of an external thing even while they deny it by saying, "That which is the content of an internal awareness appears as though external". For they use the phrase "as though" in the clause "as though external" just because they too become aware of a cognition appearing externally in the same way as is well known to all people, and yet they want to deny any external object.footnote{What people understand from the Buddhist teaching is that to the Buddhist the internal awareness of an object appears as occurring outside That understanding itself is a proof of their awareness of externality.} Else why should they say, "as though external"? For nobody speaks thus: "Viṣṇumitra appears like the son of a barren woman". Accordingly, those who accept truth to be just what it is actually perceived to be, should accept a thing as it actually reveals itself externally, and not "as though appearing outside".
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु नाहमेवं ब्रवीमि — ‘न कञ्चिदर्थमुपलभे’ इति। किं तु ‘उपलब्धिव्यतिरिक्तं नोपलभे’ इति ब्रवीमि। बाढमेवं ब्रवीषि निरङ्कुशत्वात्ते तुण्डस्य, न तु युक्त्युपेतं ब्रवीषि, यत उपलब्धिव्यतिरेकोऽपि बलादर्थस्याभ्युपगन्तव्यः, उपलब्धेरेव। न हि कश्चिदुपलब्धिमेव स्तम्भः कुड्यं चेत्युपलभते। उपलब्धिविषयत्वेनैव तु स्तम्भकुड्यादीन्सर्वे लौकिका उपलभन्ते। अतश्च एवमेव सर्वे लौकिका उपलभन्ते, यत् प्रत्याचक्षाणा अपि बाह्यमर्थम् एवमाचक्षते — ‘यदन्तर्ज्ञेयरूपं तद्बहिर्वदवभासते’ इति — तेऽपि हि सर्वलोकप्रसिद्धां बहिरवभासमानां संविदं प्रतिलभमानाः, प्रत्याख्यातुकामाश्च बाह्यमर्थम् , ‘बहिर्वत्’ इति वत्कारं कुर्वन्ति। इतरथा हि कस्मात् ‘बहिर्वत्’ इति ब्रूयुः। न हि ‘विष्णुमित्रो वन्ध्यापुत्रवदवभासते’ इति कश्चिदाचक्षीत। तस्मात् यथानुभवं तत्त्वम् अभ्युपगच्छद्भिः बहिरेवावभासते इति युक्तम् अभ्युपगन्तुम् , न तु बहिर्वत् अवभासत इति ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+"ऒरु पदार्त्तत्तैयुम् नाऩ् अऱियविल्लै ऎऩ्ऱु इव्विदम् सॊल्लविल्लै। अऱिविऱ्कु वेऱाग ऎदैयुम् अऱियविल्लै ऎऩ्ऱुदाऩ् सॊल्गिऱेऩ्" ऎऩ्ऱाल्, वास्तवम्। अव्विदम्दाऩ् सॊल्गिऱाय्, उऩ् वाय्क्कुत् तडैयिल्लाददिऩाल् पेसुवदिल् कट्टुप्पाडु इल्लाददिऩाल्); आऩाल्, पॊरुत्तत् तुडऩ् कूडिऩदागच् चॊल्लविल्लै। एऩॆऩ्ऱाल्, अऱिवदिऩालेये अऱिविऱ्कु वेऱायिरुक्कुम् तऩ्मैयुम्गूड पदार्त्तत् तिऱ्कु "पलात्" कट्टायमाग ऒप्पुक्कॊळ्ळवेण्डियदे यागुम्। ऎवऩुम् अऱिवैये तूण्, सुवर् ऎऩ्ऱु अऱिवदु किडैयादु। उलगत्तिलुळ्ळ यावरुम् तूण्, सुवर् मुदलियवैगळै अऱिविऱ्कु विषयमागवेदाऩ् अऱिगिऱार्गळ्। वॆळिप्पदार्त् तत्तैये मऱुप्पवर्गळुम् कूड, “ऎदु उळ्ळे अऱियप्पडुम् रूबत्तुडऩ् इरुक्किऱदो, अदु वॆळियिल् इरुप्पदु । पोलत् तोऩ्ऱुगिऱदु”। ऎऩ्ऱु ऎदिऩाल् ़ सॊल्गिऱार्गळो, अदिऩालुम्गूड ऎल्ला उलगत्तारुम् इव्विदमागवे (अऱिविऱ्कु विषयमागवे) अऱिगिऱार्गळ्। 'अवर्गळुम् (वॆळिप्पॊरुळै मऱुप्पवरुम्) कूड ऎल्ला उलगत्तारुक्कुम् पिरसित्तमाय् वॆळियिल् तोऩ्ऱुम् ञाऩत्तै अऱिन्दुगॊण्डे, वॆळियिलुळ्ळ पदार्त् तत्तै मऱुक्क ऎण्णम् कॊण्डु “वॆळियिल् पोल” ऎऩ्ऱु “पोल” ऎऩ्ऱ सप्तत्तै उबयोगिक्किऱार्गळ्। वेऱुविदमाऩाल् (वॆळियिल् पॊरुळे इल्लै याऩाल्) 'वॆळियिल् पोल" ऎऩ्ऱु ऎप्पडि सॊल्लुवार्गळ्? "विष्णुमित्रऩ् मलडिमगऩ् पोल तोऩ्ऱुगिऱाऩ्” ऎऩ्ऱु यारुम् सॊल्वदु किडैया तल्लवा? आगैयाल् अऩुबवप्पडि तत्वत्तै ऒप्पुक् कॊळ्बवर्गळाल् "वॆळियिल्दाऩ् तोऩ्ऱुगिऱदु” ऎऩ्ऱु ऒप्पुक्कॊळ्वदुदाऩ् न्यायम्; "वॆळियिल् पोल तोऩ्ऱुगिऱदु” ऎऩ्बदु न्यायमागादु।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -1345,9 +1056,29 @@ If the Bauddha should reply that he does not affirm that he is conscious of no o
 उपलब्धि-ग्राहिणा हि साक्षिणोपलब्धिर् गृह्यमाणा बाह्य-विषयत्वेनैव गृह्यते नोपलब्धि-मात्रम् इत्यर्थः । अतश् च इति वक्ष्यमाणोपपत्ति-परामर्शः । तृतीयं पक्षमालम्बते
 </details>
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-"ऒरु पदार्त्तत्तैयुम् नाऩ् अऱियविल्लै ऎऩ्ऱु इव्विदम् सॊल्लविल्लै। अऱिविऱ्कु वेऱाग ऎदैयुम् अऱियविल्लै ऎऩ्ऱुदाऩ् सॊल्गिऱेऩ्" ऎऩ्ऱाल्, वास्तवम्। अव्विदम्दाऩ् सॊल्गिऱाय्, उऩ् वाय्क्कुत् तडैयिल्लाददिऩाल् पेसुवदिल् कट्टुप्पाडु इल्लाददिऩाल्); आऩाल्, पॊरुत्तत् तुडऩ् कूडिऩदागच् चॊल्लविल्लै। एऩॆऩ्ऱाल्, अऱिवदिऩालेये अऱिविऱ्कु वेऱायिरुक्कुम् तऩ्मैयुम्गूड पदार्त्तत् तिऱ्कु "पलात्" कट्टायमाग ऒप्पुक्कॊळ्ळवेण्डियदे यागुम्। ऎवऩुम् अऱिवैये तूण्, सुवर् ऎऩ्ऱु अऱिवदु किडैयादु। उलगत्तिलुळ्ळ यावरुम् तूण्, सुवर् मुदलियवैगळै अऱिविऱ्कु विषयमागवेदाऩ् अऱिगिऱार्गळ्। वॆळिप्पदार्त् तत्तैये मऱुप्पवर्गळुम् कूड, “ऎदु उळ्ळे अऱियप्पडुम् रूबत्तुडऩ् इरुक्किऱदो, अदु वॆळियिल् इरुप्पदु । पोलत् तोऩ्ऱुगिऱदु”। ऎऩ्ऱु ऎदिऩाल् ़ सॊल्गिऱार्गळो, अदिऩालुम्गूड ऎल्ला उलगत्तारुम् इव्विदमागवे (अऱिविऱ्कु विषयमागवे) अऱिगिऱार्गळ्। 'अवर्गळुम् (वॆळिप्पॊरुळै मऱुप्पवरुम्) कूड ऎल्ला उलगत्तारुक्कुम् पिरसित्तमाय् वॆळियिल् तोऩ्ऱुम् ञाऩत्तै अऱिन्दुगॊण्डे, वॆळियिलुळ्ळ पदार्त् तत्तै मऱुक्क ऎण्णम् कॊण्डु “वॆळियिल् पोल” ऎऩ्ऱु “पोल” ऎऩ्ऱ सप्तत्तै उबयोगिक्किऱार्गळ्। वेऱुविदमाऩाल् (वॆळियिल् पॊरुळे इल्लै याऩाल्) 'वॆळियिल् पोल" ऎऩ्ऱु ऎप्पडि सॊल्लुवार्गळ्? "विष्णुमित्रऩ् मलडिमगऩ् पोल तोऩ्ऱुगिऱाऩ्” ऎऩ्ऱु यारुम् सॊल्वदु किडैया तल्लवा? आगैयाल् अऩुबवप्पडि तत्वत्तै ऒप्पुक् कॊळ्बवर्गळाल् "वॆळियिल्दाऩ् तोऩ्ऱुगिऱदु” ऎऩ्ऱु ऒप्पुक्कॊळ्वदुदाऩ् न्यायम्; "वॆळियिल् पोल तोऩ्ऱुगिऱदु” ऎऩ्बदु न्यायमागादु।
+हेतुमेव स्फुटयति -  
+**न हीति ।**  
+उपलब्धिर्हि साक्षिणा बाह्यविषयत्वेनैव गृह्यते नोपलब्धिमात्रत्वेनेत्यर्थः ।
+
+भवद्वचनादपि बाह्यमर्थं लौकिका भेदेनैव प्रतियन्तीत्याह -  
+**अतश्चेति ।**
+
+कथं यथोक्तं वाक्यं व्यतिरेकोपलब्धिसाधकमित्याशङ्‌क्याह -  
+**तेऽपीति ।**
+
+सर्वलोकप्रसिद्धबाह्यार्थधीप्रतिलम्भे हेतुमाह -  
+**इतरथेति ।**
+
+अत्यन्तासतोऽपि बाह्यार्थस्य दृष्टान्तत्वमाशङ्क्याह -  
+**न हीति ।**
+
+अबाधितव्यतिरेकोपलब्धौ वत्करणमयुक्तमिति फलितमाह -  
+**तस्मादिति ।**
+
+अनुमानतो बाधाद्युक्तं वत्करणमिति शङ्कते -  
+**नन्विति ।**
 </details>
 </details>
 
@@ -1369,9 +1100,23 @@ If the Bauddha should reply that he does not affirm that he is conscious of no o
 But — the Bauddha may reply — we conclude that the object of perception is only like something external because external things are impossible. — This conclusion we rejoin is improper, since the possibility or impossibility of things is to be determined only on the ground of the operation or non-operation of the means of right knowledge ; while, on the other hand, the operation and non-operation of the means of right knowledge are not to be made dependent on preconceived possibilities or impossibilities. Possible is whatever is apprehended by perception or some other means of proof; impossible is what is not so apprehended. Now the external things are, according to their nature, apprehended by all the instruments of knowledge ; how then can you maintain that they are not possible, on the ground of such idle dilemmas as that about their difference or non-difference from atoms ? — ■
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Buddhist: Since no object can possibly exist externally, I come to the conclusion that it appears as though it is outside.
+
+Vedāntin: This conclusion is not honest, since the possibility or impossibility of the existence of a thing is determined in accordance with the applicability or non-applicability of the means of knowledge to it, but the applicability or non-applicability of the means of knowledge is not ascertained in accordance with the possibility or impossibility (of the thing). What is known through anyone of the means of knowledge, such as direct perception etc., is possible, and what cannot be known through any one of these means of knowledge is impossible. In the case under discussion, the external things are known individually by the respective means of knowledge; so how can they be declared to be impossible by raising such alternatives as different, non-different, etc.?footnote{The Buddhists argue that external objects cannot logically exist because a pillar, for instance, cannot be proved to be either different or non-different from the atoms constituting it. But the Buddhist view is illogical; for according to them, consciousness alone exists, and it is not gross. So it cannot have for its content things that are many and gross; hence there can be no idea of external things according to their theory.} For external things are perceived as a matter of fact. It is wrong to say that external things do not exist merely on the ground that cognition is seen to have the likeness of an object, because the very likeness of an object is not possible unless the object itself be there, and also because the object is cognized outside. So also it has to be admitted that the regularity in the simultaneous appearance of the cognition and its object is owing to the relation of causality between them and not owing to their identity. Again, in (such forms of awareness as) "knowledge of a pot", "knowledge of a cloth", the difference is seen in the two qualifying parts, pot and cloth, but not in the substantive part knowledge, even as in the cases of "a white cow" and "a black cow" we find that whiteness and blackness alone differ, but not so the cowhood. And the difference of the one (viz cowhood) from the two (whiteness, blackness) stands out clearly, as also the difference of the two from the one. Therefore an object and its knowledge differ. Similar should be our comprehension in the cases of the seeing of a pot and the remembrance of a pot. Here also the substantives, viz seeing and remembering differ, but not so the adjectival portion, viz pot; this is just as in the cases of the cognitions, "the smell of milk", and "the taste of milk", where the substantives smell and taste alone differ, but not so the adjectival part milk.
+
+Moreover, as regards two cognitions occurring successively, which vanish after self-revelation, there can be no logical apprehension of the one by the other. And in that case will be nullified all the assertions made in the Buddhist scriptures themselves about the difference among cognitions, momentariness and other attributes, individual characteristics, common characteristics, bequeathing of tendency by one cognition to the other, true, false, or mixed attributes arising from contact with nescience, as also about bondage, liberation, and so on.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु बाह्यस्यार्थस्यासम्भवात् बहिर्वदवभासते इत्यध्यवसितम्। नायं साधुरध्यवसायः, यतः प्रमाणप्रवृत्त्यप्रवृत्तिपूर्वकौ सम्भवासम्भवाववधार्येते, न पुनः सम्भवासम्भवपूर्विके प्रमाणप्रवृत्त्यप्रवृत्ती। यद्धि प्रत्यक्षादीनामन्यतमेनापि प्रमाणेनोपलभ्यते, तत्सम्भवति। यत्तु न केनचिदपि प्रमाणेनोपलभ्यते, तन्न सम्भवति। इह तु यथास्वं सर्वैरेव प्रमाणैर्बाह्योऽर्थ उपलभ्यमानः कथं व्यतिरेकाव्यतिरेकादिविकल्पैर्न सम्भवतीत्युच्येत — उपलब्धेरेव ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+वॆळिप्पदार्त्तम् सम्बविक्काददिऩाल् अल्लवा वॆळियिल्बोल तोऩ्ऱुगिऱदु” ऎऩ्ऱु मुडिवु कट्टप्पट्टदु!” ऎऩ्ऱाल्, इन्दत् तीर्माऩम् ऒऴुङ्गाऩ तल्ल। एऩॆऩ्ऱाल्, सम्बविक्कुम् सम्बविक्कादु ऎऩ्ऱ इरण्डुम् पिरमाणम् पिरविरुत्तिक्किऱदा पिरविरुत्तिक्क विल्लैया ऎऩ्बदै मुऩ्ऩिट्टे तीर्माऩिक्कप्पडु किऩ्ऱऩ; सम्बविक्कुम् सम्बविक्कादु ऎऩ्बदै मुऩ्ऩिट्टु पिरमाणत्तिऩ् पिरविरुत्तियुम् पिरविरुत् तियिऩ् इल्लामैयुम् तीर्माऩिक्कप् पडुवदिल्लै। पिरत्यक्षम् मुदलाऩवैगळिल् एदेऩुम् ऒरु पिरमाणत्तिऩालावदु ऎदु अऱियप्पडुगिऱदो, अदु सम्बविक्किऱदु; ऎदु ऒरुविद पिरमाणत्तिऩालुम् अऱियप् पडविल्लैयो, अदु सम्बविक्कादु। इङ्गेयो, अदऱ्कुत्तक्कबडि ऎल्ला पिरमाणङ्गळालेयुमे अऱियप् पडुगिऱ वॆळिप्पदार्त्तम्, वेऱा वेऱिल्लैया ऎऩ्बदु मुदलाऩ विगल्बङ्गळिऩाल्, सम्बविक्कादु ऎऩ्ऱु ऎप्पडि सॊल्लमुडियुम्? अऱियप्पडुगिऱदु ऎऩ्ऱ कारणत् तिऩालेये।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -1445,14 +1190,26 @@ But — the Bauddha may reply — we conclude that the object of perception is o
 कुम्भस्योत्पत्तौ सत्यां तस्य या वियत्संपूर्णता सा वियद्वस्तुस्वभावानुरोधात्सर्वत्र व्यापकस्य वियतोऽयं स्वभावो यदवच्छेदकस्य कुम्भादेहत्पत्तौ सत्यां तेनावच्छिद्यत इति। एवंभूततत्स्वभावानुरोधादेव न तु कारणान्तरात्सा संपूर्णता । एवं धियां दशा संपूर्णतापि दृग्वस्तुस्वभावादेवेति श्लोकार्थः ।
 </details>
 
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+अनुमानस्याबाधितविषयतापि हेतुः, प्रत्यक्षविरोधे तदभावान्न तस्य बाधकतेत्याह -  
+**नायमिति ।**  
+प्रमाणपूर्वकः सम्भवोऽर्थज्ञाने तदभावपूर्वकश्चासम्भवो नरविषाणे निश्चितः । बाह्यर्थे च प्रत्यक्षादिसम्भवादसम्भवाधीनस्तदसत्त्वाध्यवसायो न युक्त इत्यर्थः ।
+
+सम्भवपूर्विका प्रमाणप्रवृत्तिरसम्भवपूर्विका तदप्रवृत्तिरिति वैपरीत्यमाशङ्क्यान्योन्याश्रयत्वान्मैवमित्याह -  
+**नेति ।**
+
+सम्भाविते प्रमाणमित्युपगमस्तर्हि कथमित्याशङ्क्यात्र सम्भवासम्भवयोर्निश्चयतदभावत्वादन्यत्र सम्भावनायाः सन्देहत्वान्नानुपपत्तिरित्याह -  
+**यद्धीति ।**
+
+बाह्यर्थस्याध्यक्षादिसिद्धत्वेऽपि तस्यावयवादिभ्यो व्यतिरेकादिविकल्पासहत्वान्न सम्भावनेत्याशङ्क्याह -  
+**इहेति ।**  
+बाह्यार्थस्यायुक्तत्वमदृष्टत्वं वा । नाद्योऽङ्गीकारात् । नेतरो दृष्टिविरोधात् । तस्मादिदन्तास्पदं ज्ञानाद्भिन्नं बाह्यं वस्तु सिद्धमित्यर्थः ।
+</details>
+
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 अतस्तत्तद्वादिकल्पितपरिभाषाणां तर्कपराहततया इदमित्थमिति निर्वचनासामर्थ्येऽपि शुक्तिरजतमिव्यात्वापादकनेदंरजतमितिप्रत्ययवत् बाह्यार्थासत्त्वापादकबलवद्बाधकप्रत्ययाभावे कथं तस्य लोकप्रसिद्धस्यासत्त्वमुपेत्य ज्ञानाकारता अप्रसिद्धा कल्पयितुं शक्येति परिहरति - नायं साधुरध्यवसाय इति । कथं व्यतिरेकाव्यतिरेकेति । समूहपक्षेऽपि स समूहः परमाणुव्यतिरिक्तः, उताव्यतिरिक्त इति विकल्पैरित्यर्थः । ननु, विषयविषयिभावव्यवस्थासिद्धये ज्ञानाकारता विषयस्योपेया । न च घटद्वयमुपलभ्यते । विषयविशिष्टोपलम्भश्च स्वाकारमादायोपपन्नः । अतो न बाह्यार्थकल्पने प्रमाणं किंचिदस्तीति पूर्वपक्ष्युक्तमनूद्य दूषयति–न चेति । विनाशोऽसत्त्वम् । असति विषय इति । न च वासनावैचित्र्यादेव तत्तद्विषयाकारतोपपन्नेत्युक्तमिति वाच्यम् । स्वप्रवृत्तिव्याघातात् । नीलाकारज्ञानस्यानुकूलतामवगम्य बाह्यनीलपदार्थस्य सम्पादने हि पुरुषः प्रवर्तते, तत् नीलाकारतायां बाह्यार्थानुपयोगे व्याहन्यत इति भावः । ज्ञानस्य साकारत्वमुपेत्येदमुदितं, तदेव नास्तीत्याह—बहिरुपलब्धेश्चेति । तथा च घटादिविषयितैव ज्ञानस्य घटाकारता, न तु घटाद्यभेद इति भावः । न च विषयविषयिभाव एव किं नियामकभिति शङ्कनीयम् । प्रत्यक्षे ज्ञानजनकेन्द्रियसन्निकृष्टत्वं, अनुमितौ परामर्शविषयलिङ्गव्यापकत्वं, शाब्दे शक्तिलक्षणान्यतरसम्बन्धेन प्रत्यासन्नत्वमित्येवंरूपेण व्यवहाराविसंवादिनो नियामकस्य सम्भवात् । उपायोपेयभावहेतुक इति । विषयविषयिभावहेतुक इत्यर्थः । अपि चेति । समूहालम्बनस्थले विषया बहवः । ज्ञानमेकम् ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-वॆळिप्पदार्त्तम् सम्बविक्काददिऩाल् अल्लवा वॆळियिल्बोल तोऩ्ऱुगिऱदु” ऎऩ्ऱु मुडिवु कट्टप्पट्टदु!” ऎऩ्ऱाल्, इन्दत् तीर्माऩम् ऒऴुङ्गाऩ तल्ल। एऩॆऩ्ऱाल्, सम्बविक्कुम् सम्बविक्कादु ऎऩ्ऱ इरण्डुम् पिरमाणम् पिरविरुत्तिक्किऱदा पिरविरुत्तिक्क विल्लैया ऎऩ्बदै मुऩ्ऩिट्टे तीर्माऩिक्कप्पडु किऩ्ऱऩ; सम्बविक्कुम् सम्बविक्कादु ऎऩ्बदै मुऩ्ऩिट्टु पिरमाणत्तिऩ् पिरविरुत्तियुम् पिरविरुत् तियिऩ् इल्लामैयुम् तीर्माऩिक्कप् पडुवदिल्लै। पिरत्यक्षम् मुदलाऩवैगळिल् एदेऩुम् ऒरु पिरमाणत्तिऩालावदु ऎदु अऱियप्पडुगिऱदो, अदु सम्बविक्किऱदु; ऎदु ऒरुविद पिरमाणत्तिऩालुम् अऱियप् पडविल्लैयो, अदु सम्बविक्कादु। इङ्गेयो, अदऱ्कुत्तक्कबडि ऎल्ला पिरमाणङ्गळालेयुमे अऱियप् पडुगिऱ वॆळिप्पदार्त्तम्, वेऱा वेऱिल्लैया ऎऩ्बदु मुदलाऩ विगल्बङ्गळिऩाल्, सम्बविक्कादु ऎऩ्ऱु ऎप्पडि सॊल्लमुडियुम्? अऱियप्पडुगिऱदु ऎऩ्ऱ कारणत् तिऩालेये।
 </details>
 </details>
 
@@ -1472,9 +1229,26 @@ But — the Bauddha may reply — we conclude that the object of perception is o
 Nor, again, does the non-existence of objects follow from the fact of the ideas having the same form as the objects ; for if there were no objects the ideas could not have the forms of the objects, and the objects are actually apprehended as external. — For the same reason (i. e. because the distinction of thing and idea is given in consciousness) the invariable concomitance of idea and thing has to be considered as proving only that the thing constitutes the means of the idea, not that the two are identical. Moreover, when we are conscious first of a pot and then of a piece of cloth, consciousness remains the same in the two acts while what varies are merely the distinctive attributes of consciousness ; just as when we see at first a black and then a white cow, the distinction of the two perceptions is due to the varying blackness and whiteness while the generic character of the cow remains the same.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Again, if one admits a distinction between knowledge and knowledge, why should not one admit external objects such as a pillar, a wall, and so on?
+
+Buddhist: A cognition is actually perceived.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न च ज्ञानस्य विषयसारूप्याद्विषयनाशो भवति, असति विषये विषयसारूप्यानुपपत्तेः, बहिरुपलब्धेश्च विषयस्य। अत एव सहोपलम्भनियमोऽपि प्रत्ययविषययोरुपायोपेयभावहेतुकः, न अभेदहेतुकः — इत्यभ्युपगन्तव्यम्। अपि च घटज्ञानं पटज्ञानमिति विशेषणयोरेव घटपटयोर्भेदः, न विशेष्यस्य ज्ञानस्य — यथा शुक्लो गौः कृष्णो गौरिति शौक्ल्यकार्ष्ण्ययोरेव भेदः, न गोत्वस्य ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम्, अऱिविऱ्कु विषयत्तिऩ् सारूप्यम् इरुप्पदिऩाल् विषयत्तिऱ्कु इल्लामै एऱ्पडादु, विषयमेयिल्लैयाऩाल् विषयत्तिऩ् सारूप्यम् ऎऩ्बदु पॊरुन्दादिऩाल्; विषयमुम् वॆळियिल् तॆरिवदाल्। इदिऩालेये सेर्न्दाप्पोल् तॆरिगिऱ तॆऩ्ऱ नियममुम् पिरत्ययत्तिऱ्कुम् (उळ्ञाऩत्तिऱ्कुम्) विषयत्तिऱ्कुम् उबायम् (सादऩम्) उबेयम् (सात्यम्) ऎऩ्ऱ तऩ्मैयै कारणमाग उडैयदु, अबेदत्तै (वेऱाग इल्लामैयै) कारणमागवु टैयदल्ल ऎऩ्ऱु ऒप्पुक्कॊळ्ळवेण्डुम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम्, कुडञाऩम्, वस्तिरञाऩम् ऎऩ्बदिल् विसेषणमायिरुक्कुम् कुडम्, वस्तिरम् इवैगळुक् कुळ्दाऩ् पेदम् (वेऱ्ऱुमै), विसेषिक्कप्पडुम् ञाऩत्तिऱ्कु अल्ल; “वॆळुप्पाऩ पसु, करुप्पाऩ पसु” ऎऩ्बदिल् वॆळुप्पुत् तऩ्मैक्कुम् करुप्पुत् तऩ्मैक्कुम् पेदमे तविर, पसुत् तऩ्मैक्कु अल्ल, ऎऩ्बदु पोल।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -1488,14 +1262,21 @@ Nor, again, does the non-existence of objects follow from the fact of the ideas 
 यथा हि सर्वं चाक्षुषं प्रभारूपानुविद्धं बुद्धि-बोध्यं नियमेन मनुजैर् उपलभ्यते, न चैतावता घटादि-रूपं प्रभात्मकं भवति, किन्तु प्रभोपायत्वान् नियमः, एवमिहाप्यात्म-साक्षिकानुभवोपायत्वाद् अर्थस्यैकोपलम्भ-नियम इति । अपि च यत्रैक-विज्ञान-गोचरौ घट-पटौ तत्रार्थ-भेदं विज्ञान-भेदं चाद्य्-अवस्यन्ति प्रतिपत्तारः । न चैतदैकात्म्येऽवकल्पत इत्याह
 </details>
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-मेलुम्, अऱिविऱ्कु विषयत्तिऩ् सारूप्यम् इरुप्पदिऩाल् विषयत्तिऱ्कु इल्लामै एऱ्पडादु, विषयमेयिल्लैयाऩाल् विषयत्तिऩ् सारूप्यम् ऎऩ्बदु पॊरुन्दादिऩाल्; विषयमुम् वॆळियिल् तॆरिवदाल्। इदिऩालेये सेर्न्दाप्पोल् तॆरिगिऱ तॆऩ्ऱ नियममुम् पिरत्ययत्तिऱ्कुम् (उळ्ञाऩत्तिऱ्कुम्) विषयत्तिऱ्कुम् उबायम् (सादऩम्) उबेयम् (सात्यम्) ऎऩ्ऱ तऩ्मैयै कारणमाग उडैयदु, अबेदत्तै (वेऱाग इल्लामैयै) कारणमागवु टैयदल्ल ऎऩ्ऱु ऒप्पुक्कॊळ्ळवेण्डुम्।
-</details>
+यत्तु प्रत्यर्थं ज्ञानस्य व्यवस्थायै विषयसारूप्ये तेनैव विषयाकारस्यावरुद्धत्वान्न पृथगर्थकल्पनेति, तत्राह -  
+**न चेति ।**
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+यत्तु कल्पनागौरवमिति, तत्राह -  
+**बहिरिति ।**  
+प्रामाणिकी कल्पना न दुष्यतीत्यर्थः ।
 
-मेलुम्, कुडञाऩम्, वस्तिरञाऩम् ऎऩ्बदिल् विसेषणमायिरुक्कुम् कुडम्, वस्तिरम् इवैगळुक् कुळ्दाऩ् पेदम् (वेऱ्ऱुमै), विसेषिक्कप्पडुम् ञाऩत्तिऱ्कु अल्ल; “वॆळुप्पाऩ पसु, करुप्पाऩ पसु” ऎऩ्बदिल् वॆळुप्पुत् तऩ्मैक्कुम् करुप्पुत् तऩ्मैक्कुम् पेदमे तविर, पसुत् तऩ्मैक्कु अल्ल, ऎऩ्बदु पोल।
+यत्तु ‘सहोपलम्भनियमादभेदो नीलतद्धियोः’ इति, तत्र सहोपलम्भः साहित्येनोपलम्भो वा स्यादेकोपलभ्भो वा । प्रथमे साध्यसाधनयोर्व्याघातः, साहित्यस्य भेदव्याप्तत्वात् । द्वितीये त्वेकत्वेनोपलब्धिर्वा स्यादेकैवोपलब्धिर्वा । नाद्यः, असिद्धेः । नहि बहिरुपलभ्यमानस्यार्थस्योपलब्ध्या सहैकत्वेनोपलब्धिः । न द्वितीयः, साक्षिवेद्यत्वाद्धटाद्युपलब्धेर्घटादेश्च तद्विषयत्वादसिद्धितादवस्थ्यादित्याशयेनान्यथासिद्धिमाह -  
+**अत इति ।**  
+भेदस्य प्रत्यक्षत्वादिति यावत् ।
+
+परकीयानुमानानां प्रत्यनुमानविरोधमाह -  
+**अपि चेति ।**
 </details>
 </details>
 
@@ -1514,9 +1295,19 @@ Nor, again, does the non-existence of objects follow from the fact of the ideas 
 The difference of the one permanent factor (from the two — or more — varying factors) is proved throughout by the two varying factors, and vice versa the difference of the latter (from the permanent factor) by the presence of the one (permanent factor). Therefore thing and idea are distinct. The same view is to be held with regard to the perception and the remembrance of a jar ; there also the perception and the remembrance only are distinct while the jar is one and the same ; in the same wTay as when conscious of the smell of milk and the taste of milk we are conscious of the smell and taste as different things but of the milk itself as one only.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: External things too are perceived, and so they too should be admitted.
+</details>
+
 <details><summary>मूलम्</summary>
 
 द्वाभ्यां च भेद एकस्य सिद्धो भवति, एकस्माच्च द्वयोः। तस्मादर्थज्ञानयोर्भेदः। तथा घटदर्शनं घटस्मरणमित्यत्रापि प्रतिपत्तव्यम्। अत्रापि हि विशेष्ययोरेव दर्शनस्मरणयोर्भेदः, न विशेषणस्य घटस्य — यथा क्षीरगन्धः क्षीररस इति विशेष्ययोरेव गन्धरसयोर्भेदः, न विशेषणस्य क्षीरस्य, तद्वत् ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इरण्डायिरुप्पवैगळिलिरुन्दु ऒऩ्ऱायिरुप्प तऱ्कु पेदम् सित्तिक्कुम्; ऒऩ्ऱायिरुप्पदिलिरुन्दु इरण्डायिरुप्पवैगळुक्कुम् (पेदम् सित्तिक्कुम्)। आगैयाल् विषयम् ञाऩम् इवैगळुक्कुळ् पेदम्। अप्पडिये कुडत्तिऩ् तर्सऩम्, कुडत्तिऩ् स्मरणम् ऎऩ्ऱ इन्दविडत्तिलुम् अऱिय वेण्डुम्। इङ्गेयुम् विसेषिक् कप्पडुगिऱ तर्सऩम्, स्मरणम् इवैगळुक्कुत्ताऩ् पेदम्, विसेषणमाऩ कुडत्तिऱ्कु इल्लै। पालिऩ् कन्दम् पालिऩ् रसम् ऎऩ्बदिल् विसेषिक्कप्पडुगिऱ कन्दम्, रसम् इवैगळुक्कुत्ताऩ् पेदमे तविर विसेषणमाऩ पालुक्कु इल्लै ऎऩ्बदु ऎप्पडियो अदैप्पोल।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -1526,14 +1317,39 @@ The difference of the one permanent factor (from the two — or more — varying
 अपि च स्व-रूप-मात्र-पर्यवसितं ज्ञानं ज्ञानान्तर-वार्तानभिज्ञम् इति ययोर् भेदस् ते द्वे न गृहीते इति भेदो ऽपि तद् गतो न गृहीत इति । एवं क्षणिक-शून्यानात्मत्वादयोऽप्यनेक-प्रतिज्ञा-हेतु-दृष्टान्त-ज्ञान-भेद-साध्याः । एवं स्वम् असाधारणम् अन्यतो व्यावृत्तं लक्षणं यस्य तद् अपि यद् व्यावर्तते यतश् च व्यावर्तते तद् अनेक-ज्ञान-साध्यम् । एवं सामान्य-लक्षणम् अपि विधि-रूपम् अन्यापोह-रूपं वानेक-ज्ञान-गम्यम् । एवं वास्य-वासक-भावो ऽनेकज्ञान-साध्यः । एवम् अविद्योपप्लववशेन यत्-सदसद्-धर्मत्वं यथा नीलम् इति सद्-धर्मः, नर-विषाणमित्य् असद्धर्मः, अमूर्तम् इति सदसद्-धर्मः । शक्यं हि शश-विषाणम् अमूर्तं वक्तुम् । शक्यं च विज्ञानम् अमूर्तं वक्तुम् । यथोक्तम् “अनादि-वासनोद्भूत-विकल्प-परिनिष्ठितः । शब्दार्थस् त्रि-विधो धर्मो भावाभावोभयाश्रयः ॥”(प्रमाण-वार्तिकम् ३-२०४) इति । एवं मोक्ष-प्रतिज्ञा च यो मुच्यते यतश् च मुच्यते येन मुच्यते तद् अनेक-ज्ञान-साध्या । एवं विप्रतिपन्नं प्रतिपादयितुं प्रतिज्ञेति यत् प्रतिपादयति येन प्रतिपादयति यश् च पुरुषः प्रतिपाद्यते यश् च प्रतिपादयति तद् अनेक-ज्ञान-साध्येत्यसत्य् एकस्मिन्ननेकार्थ-ज्ञान-प्रतिसन्धातरि नोपपद्यते । तत् सर्वं विज्ञानस्य स्वांशालम्बने ऽनुपपन्नमित्याह
 </details>
 
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+**न विशेष्यस्येति ।**  
+प्रत्यभिज्ञानादैक्यसिद्धेरित्यर्थः ।
+
+विशेषणभेदेऽपि विशेष्यभेदो नेत्यत्र दृष्टान्तमाह -  
+**यथेति ।**
+
+तथापि कथं ज्ञानार्थभेदः, तत्राह -  
+**द्वाभ्यामिति ।**  
+विमतमनेकस्माद्भिन्नम् , एकत्वात् , गोत्ववदित्यर्थः ।
+
+विमतमेकस्मादन्यत् , अनेकत्वात् , संमतवदित्याह -  
+**एकस्माच्चेति ।**
+
+अनुमानद्वयफलं परानुमाने साध्यासिद्धिमाह -  
+**तस्मादिति ।**
+
+अर्थभेदेऽपि ज्ञानाभेदात्तयोर्भेदमुक्त्वा ज्ञेयाभेदेऽपि विज्ञानभेददृष्टेश्च तयोर्भिन्नतेत्याह -  
+**तथेति ।**  
+यथा घटज्ञानं पटज्ञानमित्यत्र ज्ञेयभेदेऽपि ज्ञानाभेदात्तयोर्भिन्नत्वं तथाऽत्रापि ज्ञानभेदे ज्ञेयैक्यदृष्ट्या तद्भिन्नत्वधीरित्यर्थः ।
+
+तदेव प्रकटयति -  
+**अत्रापीति ।**  
+अनुमानद्वयं पूर्ववत् ।
+
+स्वरूपापेक्षया ज्ञानस्याभेदेन नित्यत्वं वृत्त्युपधानापेक्षया चानित्यत्वमित्यविरोधः । इतश्च ज्ञानातिरिक्तोऽर्थोऽस्तीत्याह -  
+**अपि चेति ।**
+</details>
+
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 तथा च बहुभिरेकस्याभेदो नोपपद्यत इत्युक्तं भवति । तथा घटदर्शनमिति । दर्शनत्वस्मरणत्वरूपविरुद्धधर्माक्रान्ततया ज्ञानयोर्भेदः । घटश्च विषय एक इति नाभेदो विषयज्ञानयोः । अपि च द्वयोर्विज्ञानयोरिति । विज्ञानवादिनो हि न स्थिरोऽनेकज्ञानावगाह्येक आत्मास्ति । क्षणिकानां च विज्ञानानां न परस्परविषयत्वम् । तथा चानेकज्ञानग्रहणजन्यज्ञानप्रमाणकानां विषयाणामसिद्धिः । तानेव विषयानाह—ततश्च विज्ञानभेदः ज्ञानं धर्मिप्रतियोगिभूतानेकविज्ञानग्रहणसाध्यम् । विज्ञानभेदग्रहाधीना च तत्प्रतिज्ञा । सर्वेषां ज्ञानानां क्षणिकत्वं सर्वाणि ज्ञानान्यगृहीत्वा न ज्ञातुं शक्यम् । आदिपदेन सर्वेषां ज्ञानानां साकारत्वं गृह्यते । स्वलक्षणमसाधारणो धर्मः । यथा नीलज्ञानस्य नीलाकारत्वमसाधारणत्वं च तस्य ज्ञानान्तराद्व्यावृत्तत्वे सति तज्ज्ञानवृत्तित्वं, तदपि नानेकज्ञानग्रहणं विना ज्ञातुं शक्यम् । सामान्यलक्षणं सर्वज्ञानानुगतो ज्ञानत्वधर्मः, तज्ज्ञानमप्यनेकज्ञानग्रहणसाध्यम् । पूर्वज्ञानं, वासना, उत्तरं वास्यम्, अविद्यारूप उपप्लवः अविद्योपप्लवः सविकल्पकज्ञानं, सद्धर्मो ज्ञानत्वम्, असद्धर्मो नरविषाणत्वादि, साकारज्ञानसन्ततिः बन्धः, निराकारज्ञानसन्ततिर्मोक्षः । एतेषां च प्रतिज्ञाः परं प्रति कर्तव्याः । ताश्च पक्षसाध्यहेत्वादिज्ञानवता पुरुषेण कर्तुं शक्याः । न च तव मते तादृशः स्थिरः पुरुषोऽस्तीत्यसङ्गता एताः प्रतिज्ञाः । स्वयमेवानुभूयत इति । स्वस्य स्वयमेव विषयो भवतीत्यर्थः । अत्यन्तविरुद्धं स्वात्मनि क्रियामिति । विषयविषयिभावो हि लोके भेदघटित एव दृष्टः ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इरण्डायिरुप्पवैगळिलिरुन्दु ऒऩ्ऱायिरुप्प तऱ्कु पेदम् सित्तिक्कुम्; ऒऩ्ऱायिरुप्पदिलिरुन्दु इरण्डायिरुप्पवैगळुक्कुम् (पेदम् सित्तिक्कुम्)। आगैयाल् विषयम् ञाऩम् इवैगळुक्कुळ् पेदम्। अप्पडिये कुडत्तिऩ् तर्सऩम्, कुडत्तिऩ् स्मरणम् ऎऩ्ऱ इन्दविडत्तिलुम् अऱिय वेण्डुम्। इङ्गेयुम् विसेषिक् कप्पडुगिऱ तर्सऩम्, स्मरणम् इवैगळुक्कुत्ताऩ् पेदम्, विसेषणमाऩ कुडत्तिऱ्कु इल्लै। पालिऩ् कन्दम् पालिऩ् रसम् ऎऩ्बदिल् विसेषिक्कप्पडुगिऱ कन्दम्, रसम् इवैगळुक्कुत्ताऩ् पेदमे तविर विसेषणमाऩ पालुक्कु इल्लै ऎऩ्बदु ऎप्पडियो अदैप्पोल।
 </details>
 </details>
 
@@ -1559,14 +1375,49 @@ Further, two ideas which occupy different moments of time and pass away as soon 
 अपि च द्वयोर्विज्ञानयोः पूर्वोत्तरकालयोः स्वसंवेदनेनैव उपक्षीणयोः इतरेतरग्राह्यग्राहकत्वानुपपत्तिः। ततश्च — विज्ञानभेदप्रतिज्ञा क्षणिकत्वादिधर्मप्रतिज्ञा स्वलक्षणसामान्यलक्षणवास्यवासकत्वाविद्योपप्लवसदसद्धर्मबन्धमोक्षादिप्रतिज्ञाश्च स्वशास्त्रगताः — ता हीयेरन् ।
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम्, मुऩ्बिऩ् कालङ्गळिलुळ्ळ इरण्डु अऱिवुगळुम् तम् तम् अऱिविऩुडऩेये नासमागि विडुगिऱबडियाल्, ऒऩ्ऱुक्कॊऩ्ऱु किरहिक्कप्पडुवदु, किरहिप्पदु ऎऩ्ऱ तऩ्मै पॊरुन्दादु। (इरण्डुम् क्षणिगमायिरुप्पदालुम्, इरण्डैयुम् किरहिप् पदऱ्कुळ्ळ स्तिरमाऩ वेऱु अऱिवै ऒप्पुक् कॊळ्ळाददिऩालुम्) अदिऩालेये, विज्ञानङ् गळुक्कुळ् पेदम् ऎऩ्ऱ पिरदिक्ञै, क्षणिगत्तऩ्मै मुदलाऩ तर्म विषयमाऩ पिरदिक्ञै, तऩिप्पट्टदु, पॊदुवाऩदु वास्य वासगत्तऩ्मै (पिऩ् वरुम् ञाऩम् मुऩ् उळ्ळ ञाऩम्) अवित्या सम्बन्दत्ताल् एऱ्पडुम् सत् तर्मम् असत् तर्मम् सदसत् तर्मम्, पन्दम्, मोक्षम्, मुदलाऩ अन्द पिरदिक्ञैगळुम् तऩ् सास्तिरत्तिलुळ्ळवै कॆट्टुविडुम्।
+</details>
+
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अपि च भेदाश्रयः कर्म-फल-भावो नाभिन्ने ज्ञाने भवितुम् अर्हति । नो खलु छिदा छिद्यते किन्तु दारु । नापि पाकः पच्यते ऽपि तु तण्डुलाः । तद् इहापि न ज्ञानं स्वांशेन ज्ञेयमात्मनि वृत्ति-विरोधाद् अपि तु तद् अतिरिक्तो ऽर्थः, पाच्या इव तण्डुलाः पाकातिरिक्ता इति । भूमिर् अचनापूर्वकम् आह
 </details>
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-मेलुम्, मुऩ्बिऩ् कालङ्गळिलुळ्ळ इरण्डु अऱिवुगळुम् तम् तम् अऱिविऩुडऩेये नासमागि विडुगिऱबडियाल्, ऒऩ्ऱुक्कॊऩ्ऱु किरहिक्कप्पडुवदु, किरहिप्पदु ऎऩ्ऱ तऩ्मै पॊरुन्दादु। (इरण्डुम् क्षणिगमायिरुप्पदालुम्, इरण्डैयुम् किरहिप् पदऱ्कुळ्ळ स्तिरमाऩ वेऱु अऱिवै ऒप्पुक् कॊळ्ळाददिऩालुम्) अदिऩालेये, विज्ञानङ् गळुक्कुळ् पेदम् ऎऩ्ऱ पिरदिक्ञै, क्षणिगत्तऩ्मै मुदलाऩ तर्म विषयमाऩ पिरदिक्ञै, तऩिप्पट्टदु, पॊदुवाऩदु वास्य वासगत्तऩ्मै (पिऩ् वरुम् ञाऩम् मुऩ् उळ्ळ ञाऩम्) अवित्या सम्बन्दत्ताल् एऱ्पडुम् सत् तर्मम् असत् तर्मम् सदसत् तर्मम्, पन्दम्, मोक्षम्, मुदलाऩ अन्द पिरदिक्ञैगळुम् तऩ् सास्तिरत्तिलुळ्ळवै कॆट्टुविडुम्।
+हेत्वन्तरमेव वक्तुं स्वरूपमात्रनिष्ठं ज्ञानं त्वन्मते ज्ञानान्तरवार्तानभिज्ञमित्याह -  
+**द्वयोरिति ।**
+
+ज्ञानयोरन्योन्यग्राहकत्वाभावेऽपि कथमतिरिक्तार्थधीरित्याशङ्क्याह -  
+**ततश्चेति ।**  
+इदमस्माद्भिन्नमिति धर्मिप्रतियोग्यवच्छिन्नो भेदो भाति, ज्ञानस्यैव धर्मित्वे प्रतियोगित्वे च तेन द्वयोरग्रहाद्भेदप्रतिज्ञा ते न युक्ता । तेन तदुपपत्तये ज्ञानार्थयोर्भिन्नतेत्यर्थः ।
+
+किञ्च क्षणिकत्वं शून्यत्वमनात्मत्वमित्यादिधर्मप्रतिज्ञापि ते हीयेत, अनेकप्रतिज्ञाहेतुदृष्टान्तज्ञानभेदसाध्यत्वात् , तस्य च मिथोवार्तानभिज्ञत्वात्ततो भिन्नं ज्ञेयमित्याह -  
+**क्षणिकत्वादीति ।**
+
+स्वमसाधारणं सर्वतो व्यावृत्तं लक्षणं स्वलक्षणं तदपि येभ्यो व्यावृत्तं यच्च व्यावृत्तं तदनेकज्ञानापेक्षं, ज्ञानं च ज्ञानान्तरवार्तानभिज्ञमुक्तमतः स्वलक्षणप्रतिज्ञार्थमपि ज्ञानाद्भिन्नं ज्ञेयमित्याह -  
+**स्वलक्षणेति ।**
+
+सामान्यलक्षणमपि विधिरूपमन्यापोहरूपं वा भवत्यनेकधीसाध्यं, नहि गोत्वं धर्मिणीनां प्रतियोगिनीनां वा व्यक्तीनामग्रहे गृह्यते, तेन तत्प्रतिज्ञार्थमपि ज्ञानज्ञेययोरन्यत्वमित्याह -  
+**सामान्येति ।**
+
+पूर्वज्ञानमुत्तरज्ञानस्य नीलाद्याकारेण वासकं, तच्च वास्यवासकत्वं त्वन्मतेऽनेकधीसाध्यम् , अतस्तत्प्रतिज्ञार्थमपि ज्ञानज्ञेययोरन्यत्वमित्याह -  
+**वास्येति ।**
+
+अविद्योपप्लवोऽविद्यासंसर्गस्तेन नीलमिति सद्धर्मो नरविषाणमित्यसद्धर्मोऽमूर्तमित्युभयधर्मस्तत्प्रतिज्ञापि बहुज्ञानसाध्यत्वादुक्तभेदावेदिकेत्याह -  
+**अविद्येति ।**
+
+बन्धप्रतिज्ञा च यो बध्यते यतश्च बध्यते तदनेकधीसाध्यत्वादुक्तभेदहेतुरित्याह -  
+**बन्धेति ।**
+
+मोक्षप्रतिज्ञा च यो मुच्यते यतश्च मुच्यते तदनेकज्ञानसाध्यत्वाद्भेदसाधनमित्याह -  
+**मोक्षेति ।**  
+यच्च किञ्चित्प्रतिपादयितुं प्रत्याख्यातुं वा प्रतिज्ञायते तत्प्रतिज्ञापि प्रतिपादयितृप्रतिपाद्याद्यनेकधीसाध्यत्वादिष्टभेदहेतुरित्यादिपदम् ।
+
+एता हि प्रतिज्ञाः सौगतमते दृष्टा ज्ञानज्ञेयभेदानुपगमे विहताः स्युः, तस्मात्तदर्थं ज्ञानज्ञेयान्यत्वमावश्यकमित्याह -  
+**प्रतिज्ञाश्चेति ।**
 </details>
 </details>
 
@@ -1589,14 +1440,16 @@ Further, two ideas which occupy different moments of time and pass away as soon 
 Further, if you say that we are conscious of the idea, you must admit that we are also conscious of the external thing. And if you rejoin that we are conscious of the idea on its own account because it is of a luminous nature like a lamp, while the external thing is not so ; we reply that by maintaining the idea to be illuminated by itself you make yourself guilty of an absurdity no less than if you said that fire burns itself. And at the same time you refuse to accept the common and altogether rational opinion that we are conscious of the external thing by means of the idea different from the thing ! Indeed a proof of extraordinary philosophic insight! — It cannot, moreover, be asserted in any way that the idea apart from the thing is the object of our consciousness ; for it is absurd to speak of a thing as the object of its own activity.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Buddhist: Since cognition is a luminous thing it stands self-revealed like a lamp, but an external object is not like that.
+
+Vedāntin: Then like assuming that fire burns itself, you assume that something can act on itself by itself, which is absolutely opposed to reason; yet you do not admit the well-known fact, bearing no contradiction, that an external object is known through a cognition which is different from the object. What a great display of erudition you make! It cannot be asserted that consciousness is known to itself as something apart from objects for the simple reason that there can be no action on oneself.
+</details>
+
 <details><summary>मूलम्</summary>
 
 किञ्चान्यत् — विज्ञानं विज्ञानमित्यभ्युपगच्छता बाह्योऽर्थः स्तम्भः कुड्यमित्येवंजातीयकः कस्मान्नाभ्युपगम्यत इति वक्तव्यम्। विज्ञानमनुभूयत इति चेत् , बाह्योऽप्यर्थोऽनुभूयत एवेति युक्तमभ्युपगन्तुम्। अथ विज्ञानं प्रकाशात्मकत्वात्प्रदीपवत्स्वयमेवानुभूयते, न तथा बाह्योऽप्यर्थ इति चेत् — अत्यन्तविरुद्धां स्वात्मनि क्रियामभ्युपगच्छसि — अग्निरात्मानं दहतीतिवत्। अविरुद्धं तु लोकप्रसिद्धम् — स्वात्मव्यतिरिक्तेन विज्ञानेन बाह्योऽर्थोऽनुभूयत इति नेच्छसि; अहो पाण्डित्यं महद्दर्शितम्। न चार्थाव्यतिरिक्तमपि विज्ञानं स्वयमेवानुभूयते, स्वात्मनि क्रियाविरोधादेव ।
-</details>
-
-<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
-
-अतः स्वं प्रत्येव स्वस्य विषयत्वं विरुद्धम् । न च सर्वं ज्ञानं प्रमेयमितिज्ञाने स्वस्यापि विषयत्वमस्तीति वाच्यम् । तत्रापि तज्ज्ञानव्यक्तित्वाकारेण विषयित्वं, प्रमेयत्वादिना विषयत्वमित्यस्ति रूपभेदोऽवच्छेदकः । इह तु सैव व्यक्तिर्विषयीणी, विषयश्चेति विरोधः । एतेन बाह्यार्थाम्युपगमेऽपि ज्ञानस्य स्वविषयत्वलक्षणं स्वप्रकाशत्वं निरस्तमित्याह—न चार्थव्यतिरिक्तमिति । ननु, विज्ञानस्य स्वविषयत्वं नाभ्युपगम्यते चेत्, ज्ञानान्तरवेद्यत्वमुपेयम् । तथासत्यनवस्था भवेत् । न चेयमनवस्था तदा दोषाय भवेत्, यद्यनवरतं विज्ञानधारैव प्रसक्ता भवेत्, न तु तदस्ति । यदा ज्ञानविषयकं ज्ञानमुत्पन्नं, तदा तत् प्रकाशते । अन्यदा त्वप्रकाशमानमेव तन्नश्यतीत्युपगमोपपत्तेरिति वाच्यम् । आन्तराणां हि ज्ञानसुखादीनां ज्ञानसुखत्वाकारेण निर्णीततैव सदा वक्तव्या । कदाचित् ज्ञातताभ्युपगमे हि घटादिवत् ज्ञानत्त्वादिना कदाचित् संशयोऽपि स्यात् । सुखस्याज्ञातस्यैव नाशसम्भावनया भोगापर्यवसानात् सुखसाधने निश्शङ्कं प्रवृत्तिश्च न स्यात् । तथा चोत्पन्नस्य ज्ञानादेरवश्यज्ञेयतया अनवस्थापरिहाराय ज्ञानसुखादीनां स्वप्रकाशत्वमास्थेयम् । एवंसत्येवैतावन्तं कालं ध्यायन्नेवासमिति अनुसन्धानं च सङ्गच्छत इत्यभिप्रेत्य शङ्कते—ननु विज्ञानस्येति । परिहरति—तदुभयमिति । भवेदेष दोषः । येषामनुव्यवसायगम्यं विज्ञानं, न तु स्वप्रकाश नित्यसाक्षिचैतन्याभ्युपगन्तॄणाम् । उत्पन्नानां ज्ञानादीनामनावृतसाक्षितादात्म्येनैवोत्पन्नतया सन्ततावभासोपपत्तेः ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1612,6 +1465,39 @@ Further, if you say that we are conscious of the idea, you must admit that we ar
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 मेलुम्, पदार्त्तत्तिऱ्कु वेऱायुळ्ळ विज्ञानम् कूड ताऩागवे अऱियप्पडुवदिल्लै, तऩ्ऩिडत्तिल् तऩक्कु किरियै विरोदप्पडुवदिऩालेये।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+ज्ञानातिरिक्तं ज्ञेयमावश्यकमित्यत्रान्यच्च कारणमस्तीत्याह -  
+**किञ्चेति ।**
+
+तदेव वदन्विज्ञानेन तुल्यत्वं विज्ञेयस्य कथयति -  
+**विज्ञानमिति ।**
+
+व्यवहारदशायामबाधितासन्दिग्धभानत्वाज्ज्ञानं शक्यमुपगन्तुमिति शङ्कते -  
+**विज्ञानमिति ।**
+
+तथा भानस्यार्थेऽपि तुल्यत्वात्तदुपगमो बलादापततीत्याह -  
+**बाह्योऽपीति ।**
+
+स्वसंवेद्यत्वाद्विज्ञानमिष्यते बाह्यर्थस्तु नैवमित्याह -  
+**अथेति ।**
+
+अविरुद्धं लोकसिद्धं च हित्वा विरुद्धमलौकिकं चाभ्युपयता मौढ्यमेवात्मनो दर्शितं स्यादित्याह -  
+**अत्यन्तेति ।**
+
+ज्ञानं स्वसंवेद्यमर्थो नैवमिति भेदमुपेत्योक्तम् । इदानीं ज्ञानस्य न स्वसंवेद्यतेत्याह -  
+**न चेति ।**  
+स्वात्मनि कर्तरि कर्मत्वं गृहीत्वा क्रियास्वीकारे कर्तृत्वेन गुणत्वं कर्मत्वेन प्राधान्यमित्यपर्यायमेकस्यां क्रियायामेकस्यैव गुणत्वं प्राधान्यं चेति विरुद्धमापद्येत । तन्नार्थवज्ज्ञानमपि स्वसंवेद्यमित्यर्थः ।
+
+कथं ते ज्ञानसिद्धिः कर्मत्वातिरेकेण कर्मतया वा । नाद्यः, धीकर्मतया सिद्धस्यैव सिद्धत्वाभिधानात् । न द्वितीयः, ज्ञानान्तरकर्मत्वेऽनवस्थानात्तत्परिहारार्थं स्वकर्मतयैव तत्सिद्धिध्रौव्यादिति शङ्कते -  
+**नन्विति ।**
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+अतः स्वं प्रत्येव स्वस्य विषयत्वं विरुद्धम् । न च सर्वं ज्ञानं प्रमेयमितिज्ञाने स्वस्यापि विषयत्वमस्तीति वाच्यम् । तत्रापि तज्ज्ञानव्यक्तित्वाकारेण विषयित्वं, प्रमेयत्वादिना विषयत्वमित्यस्ति रूपभेदोऽवच्छेदकः । इह तु सैव व्यक्तिर्विषयीणी, विषयश्चेति विरोधः । एतेन बाह्यार्थाम्युपगमेऽपि ज्ञानस्य स्वविषयत्वलक्षणं स्वप्रकाशत्वं निरस्तमित्याह—न चार्थव्यतिरिक्तमिति । ननु, विज्ञानस्य स्वविषयत्वं नाभ्युपगम्यते चेत्, ज्ञानान्तरवेद्यत्वमुपेयम् । तथासत्यनवस्था भवेत् । न चेयमनवस्था तदा दोषाय भवेत्, यद्यनवरतं विज्ञानधारैव प्रसक्ता भवेत्, न तु तदस्ति । यदा ज्ञानविषयकं ज्ञानमुत्पन्नं, तदा तत् प्रकाशते । अन्यदा त्वप्रकाशमानमेव तन्नश्यतीत्युपगमोपपत्तेरिति वाच्यम् । आन्तराणां हि ज्ञानसुखादीनां ज्ञानसुखत्वाकारेण निर्णीततैव सदा वक्तव्या । कदाचित् ज्ञातताभ्युपगमे हि घटादिवत् ज्ञानत्त्वादिना कदाचित् संशयोऽपि स्यात् । सुखस्याज्ञातस्यैव नाशसम्भावनया भोगापर्यवसानात् सुखसाधने निश्शङ्कं प्रवृत्तिश्च न स्यात् । तथा चोत्पन्नस्य ज्ञानादेरवश्यज्ञेयतया अनवस्थापरिहाराय ज्ञानसुखादीनां स्वप्रकाशत्वमास्थेयम् । एवंसत्येवैतावन्तं कालं ध्यायन्नेवासमिति अनुसन्धानं च सङ्गच्छत इत्यभिप्रेत्य शङ्कते—ननु विज्ञानस्येति । परिहरति—तदुभयमिति । भवेदेष दोषः । येषामनुव्यवसायगम्यं विज्ञानं, न तु स्वप्रकाश नित्यसाक्षिचैतन्याभ्युपगन्तॄणाम् । उत्पन्नानां ज्ञानादीनामनावृतसाक्षितादात्म्येनैवोत्पन्नतया सन्ततावभासोपपत्तेः ।
 </details>
 </details>
 
@@ -1637,24 +1523,26 @@ Possibly you (the Bauddha) will rejoin that, if the idea is to be apprehended by
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-To this the Sāṁkhya says: Is not the philosophy of the followers of the Upaniṣads equally incoherent, since in this it is denied that the tormented (individual being) and the tormentor (world) belong to distinct categories? For when they postulate that the one Brahman, which is the Self of all, is the cause of the entire world-appearance, they have necessarily to admit that the afflicted and the afflicter are but two aspects of one and the same Self, and that they do not belong to different categories. If these two, the tormentor and the tormented, be but two aspects of the same Self, then that Self will never get freed from those two, so that the scripture teaching about right knowledge for the sake of getting rid of affliction will become useless. For a lamp possessed of the properties of heat and light cannot reasonably get freed from heat and light so long as it continues to be a lamp. As for the illustration of water, ripple, wave, foam, etc., even there, the same single water has the appearances of ripple etc. which merge and emerge for ever, so that in the case of the water as well, there can be no getting rid of these ripple etc. Moreover the tormentor and the tormented are well known in this world to belong to distinct categories. Thus it is that the seeker (who is afflicted by the desire) and the thing sought (which afflicts), are seen to be entirely different. If the thing sought did not differ in substance from the seeker, then the thing sought by any seeker being ever an accomplished fact for that seeker, he should have no desire for that thing, just as a lamp, that is nothing but light, has got its light ever present in itself so that it has no desire (i.e. need) for it; for a seeker desires something that is still unattained. And so also an object (of desire) will cease to be an object (unless there be a difference between the man and his object). And should it be ever coveted, the desire will be only about itself. But this does not accord with facts; for the terms seeker and the sought are relative expressions, they being mutually determined. A relation can subsist between two (mutually) related things, but not in a thing standing singly. Hence these seeker and the thing sought must be different and so also must be the detester and the thing detested. That which is favourable to the seeker is the desirable thing and that which is unfavourable is the undesirable thing. And a person becomes related to the desirable and the undesirable by turns. Since the desirable things are few, while the undesirable things are many, both the desirable and the undesirable are in effect a source of evil, and are hence called a source of torment. The tormented is the person who, though one, gets connected with each of these two by turns. If these afflicter and afflicted be identical, no liberation will be possible. But if they belong to different categories, then liberation may perchance be possible at times as a result of the removal of the causefootnote{Non-discrimination between the soul and the intellect. Bondage arises from this error of identity, and liberation from a knowledge of their difference. Bondage and liberation really belong to the intellect; but just like the figurative ascription of victory and defeat of the army to the king, bondage and liberation are asserted about the soul.} of their coming into contact.
+Buddhist: If a cognition has to be known by some entity other than itself, that second one will have to be known by another, and that one again by another. This will lead to an infinite regress. Moreover, since cognition is an illuminator like a lamp, if you should imagine a second cognition (to know it), then since both the cognitions are similar there will be no revelation of the one by the other, so that this whole assumption will fall to the ground.
 
-Vedāntin: With regard to this the answer is: There is no defect, since the relation of the tormentor and tormented cannot exist in the face of this very fact of unity (of the Self). This defect would have existed if even within the unity of the Self, the tormentor and the tormented could be related by way of being the subject and the object of each other. But this cannot be so precisely because of this unity. For fire does not either burn or illuminate itself precisely because it is one even though possessed of the different attributes of heat and light and subject to transformation. Need it be said that the relation of the tormentor and the tormented cannot be possible in the changeless Brahman which is one?
+Vedāntin: Both these arguments are wrong, for once an awareness of the cognition occurs, no further desire to apprehend the witness of the cognition can arise; and so there is no possibility of infinite regress.footnote{As soon as a mode (vṛtti) occurs in the mind as a result of contact between the senses and objects, the object and this mental cognition (vṛtti-jñāna) become revealed by the witnessing Self. An object cannot reveal itself, it being inert; the mental apprehension also cannot reveal itself, being equally inert. But when the existence of the witness gets revealed on that mental apprehension, there can be no further question of revealing the witness. This witness is different from the mental cognition. Thus there is no infinite regress.} And since the witness and the cognition are different by nature, there can be a relationship of the perceiver and the perceived among them. Besides, the self-evident witness cannot be denied.footnote{To substantiate the difference among your momentary cognitions you have to admit the witness which stands aloof to see this difference.} There is another consideration. When you assert that cognition shines by itself like a lamp without requiring some other cognition, you virtually say that a cognition is not apprehended by any other means of knowledge or by anything else, which would be like saying that a thousand lamps shine (unknown) within a massive boulder.
 
-Where will then this relation of the tormentor and the tormented exist? The answer is: Do you not see that the living body which stands as the object (of the act of scorching) is the tormented and the sun is the tormentor?
-
-Opponent: Torment means pain and that can affect a sentient being, but not the insentient body. Should affliction belong to the body, it will cease with the death of the body, so that no spiritual practice need be found out for the removal of that affliction.
-
-Vedāntin: The answer is: A sentient being, when unassociated with a body, is not seen to suffer. Even you do not uphold the view that a change, called affliction, comes over the sentient being in its isolation; and the body and the sentient (soul) cannot get mixed up, since that would give rise to impurity etc. (in the soul). Nor do you admit that torment can torment itself. So even from your point of view how can there be a state where one becomes the tormentor and the other the tormented?
-
-Opponent: The attribute sattva is the tormented and the attribute rajas is the tormentor.
-
-Vedāntin: No, since the sentient (soul) cannot enter into any combination with these two.footnote{If sattva and rajas be the afflicted and the afflicter, the soul need not strive for liberation. And this affliction cannot pass on to the soul by reason of its non-discrimination from the afflicted sattva, for the soul being unattached, cannot get attached to sattva etc. at all.}
+Buddhist: Exactly so; for cognition being of the nature of an awareness (suggested by you), you have only approved the view that we hold.
 </details>
 
 <details><summary>मूलम्</summary>
 
 ननु विज्ञानस्य स्वरूपव्यतिरिक्तग्राह्यत्वे, तदप्यन्येन ग्राह्यं तदप्यन्येन — इत्यनवस्था प्राप्नोति। अपि च प्रदीपवदवभासात्मकत्वाज्ज्ञानस्य ज्ञानान्तरं कल्पयतः समत्वादवभास्यावभासकभावानुपपत्तेः कल्पनानर्थक्यमिति तदुभयमप्यसत्। विज्ञानग्रहणमात्र एव विज्ञानसाक्षिणो ग्रहणाकाङ्क्षानुत्पादादनवस्थाशङ्कानुपपत्तेः, साक्षिप्रत्यययोश्च स्वभाववैषम्यादुपलब्ध्रुपलभ्यभावोपपत्तेः, स्वयंसिद्धस्य च साक्षिणोऽप्रत्याख्येयत्वात्। किञ्चान्यत् — प्रदीपवद्विज्ञानमवभासकान्तरनिरपेक्षं स्वयमेव प्रथते इति ब्रुवता अप्रमाणगम्यं विज्ञानमनवगन्तृकमित्युक्तं स्यात् — शिलाघनमध्यस्थप्रदीपसहस्रप्रथनवत् ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+“विज्ञानत्तिऱ्कु, तऩ् स्वरूबत्तिऱ्कु वेऱा युळ्ळदाल् किरहिक्कप्पडुम् तऩ्मैयॆऩ्ऱाल्, अदुवुम् वेऱॊऩ्ऱाल् किरहिक्कप्पडवेण्डुम्। अदुवुम् मऱ्ऱॊऩ्ऱिऩाल् किरहिक्कप्पडवेण्डुम्। ऎऩ्ऱु अऩवस्तै (मुडिवु इल्लात्तऩ्मै) एऱ्पडुगिऱदु। मेलुम् ञाऩम् तीबम्बोल पिरगास स्वरूबमा यिरुप्पदाल् अदऱ्कु (अदै किरहिक्कक् कूडियदाय्) वेऱु ञाऩम् कल्बिप्पवऩुक्कु, इरण्डुम् सममायिरुप्पदाल् पिरगासप्पडुत्तप्पडुवदु पिरगासप् पडुत्तुवदु ऎऩ्ऱ तऩ्मै पॊरुन्दाददिऩाल् (अन्द) कल्बऩैक्कुप् पिरयोजऩ मऱ्ऱ तऩ्मैये" ऎऩ्ऱाल्, अन्द इरण्डुमे सरियल्ल। विज्ञानत्तै किरहित्त मात्तिरत्तिलेये विज्ञानत् तिऱ्कु साक्षियायिरुप्पदै किरहिप्पदऱ्कु, आगाङ्ग्षै (वेऱॊऩ्ऱु वेण्डुमॆऩ्ऱ ऎण्णम्) एऱ्पडाद तिऩाल्, अऩवस्तै विषयमाऩ सन्देहम् पॊरुन्दादु।' साक्षिक्कुम् पिरत्ययत्तिऱ्कुम् स्वबावत् तिलेये वित्यासमिरुप्पदिऩाल्, अऱिगिऱदु अऱियप् पडुवदु ऎऩ्ऱ तऩ्मै पॊरुन्दुवदाल् ताऩागवे सित्तमायुळ्ळ साक्षियै मऱुक्क मुडियाददिऩालुम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+वेऱॊरु विषयम्-विज्ञानमाऩदु तीबम्बोल, पिरगासप्पडुत्तुगिऱ वेऱु ऎदैयुम् अबेक्षिक्कामल् ताऩागवे सित्तिक्किऱदु ऎऩ्ऱु सॊल्बवराल्, विज्ञानम् पिरमाणङ्गळाल् अऱियप्पडुवदिल्लै, अदै अऱिबवऩुम् किडैयादु, ऎऩ्ऱु सॊऩ्ऩदाग आगिऱदु। इदु कॆट्टियाऩ पाऱैक्कुळ् इरुक्कुम् आयिरम् विळक्कुगळ् सित्तिप्पदु पोल।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -1781,19 +1669,15 @@ Vedāntin: No, since the sentient (soul) cannot enter into any combination with 
 न । विज्ञानस्येति ॥२८॥
 </details>
 
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+इतश्च ज्ञानस्य न ज्ञानान्तरकर्मत्वमित्याह -  
+**अपि चेति ।**
+</details>
+
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 ननु, यदि साक्षिरूपं ज्ञानं नित्यसिद्धमुपेयते, तर्हि तेनैवान्तराणां सुखादीनामिव बाह्यानां घटादीनामपि अवभाससम्भवेनान्तःकरणवृत्तिरूपं जन्यज्ञानं किमर्थमुपेयत इति चेत्, उच्यते—सत्यपि साक्षिरूपज्ञाने बाह्यपदार्थव्यवहारस्यादर्शनेन तस्याप्यपेक्षितत्वात् । अथापि ‘येन रूपं रसं गन्धं शब्दांस्पर्शांश्च मैथुनान् । एतेनैव विजानाति किमत्र परिशिष्यते ॥ तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाती’ति श्रुतिपर्यालोचनया नित्यचैतन्यावभास्ये विषये वृत्तेः क उपयोग इति वक्तव्यं, स उच्यते—यद्यपि नित्यचैतन्यावभास्यं विषयजातं तत्राध्यस्तं, तथापि जीवेश्वररूपेण तस्य विभागः कल्पितः । तत्र जीवत्वावच्छेदेनैवावरणं, नेश्वरस्वरूपेणेति ईश्वरः स्वरूपज्ञानेनैव नित्यसिद्धेन सर्वान्विषयानवगाहते । जीवस्य तु यत्रान्तःकरणं संसृज्यते, स एव विषयः तस्यानावृतो भवति । तथा च घटादिष्वन्तःकरणसंसर्गार्थं चक्षुरादिद्वारा निर्गतस्यान्तःकरणस्य दीर्घीभावोऽपेक्ष्यते । चक्षुरादिद्वारको योऽन्तःकरणस्य दीर्घतारूपो विकारः, सैव वृत्तिरित्युच्यते । तथा च चाक्षुषादिवृत्त्युद्गवात् प्रागप्यज्ञानोपहितस्य विज्ञानस्य घटादिविषयसम्बन्धे सत्यपि न घटावभासकता । स्वं प्रति घटस्यावृतत्वात् । वृत्त्या त्वावरणनाशे भवति घ- टावभासकता । घटादिभिश्च वृत्तेः सम्बन्धः संयोगः, संयुक्ततादात्म्यमित्येवंरूपो यथासम्भवमूहनीयः ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-“विज्ञानत्तिऱ्कु, तऩ् स्वरूबत्तिऱ्कु वेऱा युळ्ळदाल् किरहिक्कप्पडुम् तऩ्मैयॆऩ्ऱाल्, अदुवुम् वेऱॊऩ्ऱाल् किरहिक्कप्पडवेण्डुम्। अदुवुम् मऱ्ऱॊऩ्ऱिऩाल् किरहिक्कप्पडवेण्डुम्। ऎऩ्ऱु अऩवस्तै (मुडिवु इल्लात्तऩ्मै) एऱ्पडुगिऱदु। मेलुम् ञाऩम् तीबम्बोल पिरगास स्वरूबमा यिरुप्पदाल् अदऱ्कु (अदै किरहिक्कक् कूडियदाय्) वेऱु ञाऩम् कल्बिप्पवऩुक्कु, इरण्डुम् सममायिरुप्पदाल् पिरगासप्पडुत्तप्पडुवदु पिरगासप् पडुत्तुवदु ऎऩ्ऱ तऩ्मै पॊरुन्दाददिऩाल् (अन्द) कल्बऩैक्कुप् पिरयोजऩ मऱ्ऱ तऩ्मैये" ऎऩ्ऱाल्, अन्द इरण्डुमे सरियल्ल। विज्ञानत्तै किरहित्त मात्तिरत्तिलेये विज्ञानत् तिऱ्कु साक्षियायिरुप्पदै किरहिप्पदऱ्कु, आगाङ्ग्षै (वेऱॊऩ्ऱु वेण्डुमॆऩ्ऱ ऎण्णम्) एऱ्पडाद तिऩाल्, अऩवस्तै विषयमाऩ सन्देहम् पॊरुन्दादु।' साक्षिक्कुम् पिरत्ययत्तिऱ्कुम् स्वबावत् तिलेये वित्यासमिरुप्पदिऩाल्, अऱिगिऱदु अऱियप् पडुवदु ऎऩ्ऱ तऩ्मै पॊरुन्दुवदाल् ताऩागवे सित्तमायुळ्ळ साक्षियै मऱुक्क मुडियाददिऩालुम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-वेऱॊरु विषयम्-विज्ञानमाऩदु तीबम्बोल, पिरगासप्पडुत्तुगिऱ वेऱु ऎदैयुम् अबेक्षिक्कामल् ताऩागवे सित्तिक्किऱदु ऎऩ्ऱु सॊल्बवराल्, विज्ञानम् पिरमाणङ्गळाल् अऱियप्पडुवदिल्लै, अदै अऱिबवऩुम् किडैयादु, ऎऩ्ऱु सॊऩ्ऩदाग आगिऱदु। इदु कॆट्टियाऩ पाऱैक्कुळ् इरुक्कुम् आयिरम् विळक्कुगळ् सित्तिप्पदु पोल।
 </details>
 </details>
 
@@ -1817,18 +1701,26 @@ And if you should maintain that thereby we admit your doctrine, since it follows
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Opponent: Since sentience conforms to (i.e. becomes reflected on) sattva, it seems to be afflicted.
+Vedāntin: No, for it is seen that some other perceiver having the eye etc. as his instrument, perceives a lamp etc. So it is understood that since cognition has equally to be revealed by some one else, it can be perceived like a lamp only when a distinct perceiver is present.
 
-Vedāntin: Then it comes to this that in reality it (i.e. the soul) is not afflicted at all, for you use the word "seems". And if it is not afflicted, then the word "seems" is not misplaced. For if somebody says, "A (non-poisonous) dundubha (snake) is like a (poisonous) snake", the dundubha does not thereby become poisonous; or if one says "A snake is like a dundubha," the snake does not thereby become non-poisonous. So it has to be understood that this state of one being the afflicted and the other the afflicter is a creation of ignorance; it does not exist in the truest sense. If such be your position, I too lose nothing. On the contrary if you understand that the sentient soul is afflicted in a real sense, then since you uphold that the tormentor (rajas) is eternal, there will be all the less possibility of liberation from your side.
+Buddhist: By upholding the theory that the perceiving witness is self-effulgent, you only accept under a different garb of words my own view that cognition shines by itself.
 
-Opponent: Although the power to afflict and the capacity of being afflicted be everlasting, still affliction being dependent on the contact coexisting with the cause,footnote{The "cause" is ignorance consisting in the non-perception of the distinction between Nature and soul; it is tamas. The "contact"—i.e. the union between Nature and soul, which means "the idea that the soul has the attributes of sattva, rajas, tamas"—coexists with that "non-perception" or tamas.} an absolute cessation of contact follows from the cessation of non-perception (tamas) which is the cause of the contact. Absolute liberation becomes a logical outcome of this.
-
-Vedāntin: It cannot be so, since you hold that tamas, which is of the nature of non-perception, is eternal. And since there is no fixed rule about the appearance or disappearance of the guṇas, the cessation of the cause (i.e. non-perception) of the contact (between Nature and soul) is not subject to any fixed law. Thus the separation between the two (soul and Nature) being also unpredictable the absence of liberation follows as an inevitable result of the Sāṁkhya view itself. But from the Upaniṣadic point of view, one cannot doubt even in dream of there being no liberation, because here it is admitted that the Self is one, that the one cannot be both the subject and object, and that all the different modifications are mentioned in the Upaniṣad to be based on mere speech. Yet within the range of empirical experiences, the state of one being the tormentor and another the tormented is to be accepted for the time being just for what it is worth. And (since its eradication follows as a matter of course from right knowledge) it is not either an object to be questioned about or avoided (in the state of knowledge).
+Vedāntin: Not so, for you admit many such distinctions for cognition as origin, destruction, multiplicity, and so on. And hence it is that we establish the apprehension of that cognition by some entity outside it, as in the case of a lamp.
 </details>
 
 <details><summary>मूलम्</summary>
 
 बाढमेवम् — अनुभवरूपत्वात्तु विज्ञानस्येष्टो नः पक्षस्त्वया अनुज्ञायत इति चेत् , न; अन्यस्यावगन्तुश्चक्षुःसाधनस्य प्रदीपादिप्रथनदर्शनात्। अतो विज्ञानस्याप्यवभास्यत्वाविशेषात्सत्येवान्यस्मिन्नवगन्तरि प्रथनं प्रदीपवदित्यवगम्यते। साक्षिणोऽवगन्तुः स्वयंसिद्धतामुपक्षिपता स्वयं प्रथते विज्ञानम् इत्येष एव मम पक्षस्त्वया वाचोयुक्त्यन्तरेणाश्रित इति चेत् , न; विज्ञानस्योत्पत्तिप्रध्वंसानेकत्वादिविशेषवत्त्वाभ्युपगमात्। अतः प्रदीपवद्विज्ञानस्यापि व्यतिरिक्तावगम्यत्वमस्माभिः प्रसाधितम् ॥ २८ ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+“वास्तवम्, अप्पडियेदाऩ् आऩाल् विज्ञानत् तिऱ्कु अऩुबवरूबत् तऩ्मैयिरुप्पदाल् ऎङ्गळुक्कु इष्टमायुळ्ळ पक्षम्दाऩ् उम्माल् अऩुमदिक्कप् पडुगिऱदु” ऎऩ्ऱाल्, अप्पडियल्ल, कण् मुदलियदै सादऩमायुडैय, वेऱायुळ्ळ, अऱिबवऩुक्कु तीबम् मुदलियदु सित्तिप्पदागक् काण्बदाल्। आगैयाल्, पिरगासप्पडुत्तप्पडुम् तऩ्मैयिल् वित्यासम् इल्लाद तिऩाल् विज्ञानत्तिऱ्कुम् कूड वेऱाय् अऱिबवऩ् इरुन्दाल् ताऩ् तीबत्तैप्पोल, सित्ति एऱ्पडुम् ऎऩ्ऱु अऱियप्पडुगिऱदु।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अऱिगिऱवऩागिय साक्षिक्कु ताऩागवे सित्तिक् कुम् तऩ्मै ऎऩ्ऱु सॊल्लुम् उम्माल् "विज्ञानम् ताऩागवे सित्तिक्किऱदु ऎऩ्ऱ इन्द ऎऩ् पक्षम्दाऩ् वेऱु वार्त्तैगळै उबयोगित्तु, आसिरयिक्कप्पट्टि रुक्किऱदु” ऎऩ्ऱाल्, अप्पडियल्ल, (नी सॊल्लुम् विक्ञा ऩत्तिऱ्कु) उत्पत्ति, नासम्, पलवाऱायिरुत्तल्, मुदलिय विसेषङ्गळुडऩ् कूडियिरुक्कुम् तऩ्मै ऒप्पुक्कॊळ् वदाल्। आगैयाल् तीबम्बोल विज्ञानत्तिऱ्कुम् कूड वेऱॊऩ्ऱिऩाल् अऱियप्पडुम् तऩ्मै (उण्डॆऩ्ऱु) नम्माल् ऎडुत्तुक्काट्टि तीर्माऩिक्कप्पट्टदु। (२८)
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -1847,21 +1739,59 @@ Vedāntin: It cannot be so, since you hold that tamas, which is of the nature of
 भवन्ति हि विज्ञानस्योत्पादादयो धर्मा अभ्युपेतास् तथा चास्य फलतया नावगन्तृत्वं, कर्तृ-फल-भावस्यैकत्र विरोधात् । किन्तु प्रदीपादि-तुल्यतेत्यर्थः ॥ २८ ॥
 </details>
 
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+विमतं न स्वावान्तरजातीयप्रकाश्यं, प्रकाशत्वात् , दीपवदित्याह -  
+**प्रदीपवदिति ।**
+
+ज्ञानान्तरं कल्पयतः कल्पनानर्थक्यमिति सम्बन्धः । तत्र हेतुः -  
+**समत्वादिति ।**
+
+अनवस्थाप्रसक्तिरनुमानं चेत्युभयमपि न साधकमिति दूषयति -  
+**तदिति ।**
+
+तत्रानवस्थाप्रसक्तेरसत्त्वं साधयति -  
+**विज्ञानेति ।**  
+यदि बुद्धिवृत्तिग्रहावस्थायामेव तत्साक्षिणो ग्रहाकाङ्क्षा तदानवस्था, नतु सास्ति साक्षिणः स्वयंसिद्धत्वादित्यर्थः ।
+
+अनुमानं सिद्धसाध्यत्वेन निरस्यति -  
+**साक्षीति ।**
+
+यत्प्रकाशते तदन्येन प्रकाशते, यथा ज्ञानार्थौ, प्रकाशते च साक्षीति न धीसाक्षिणोर्वैलक्षण्यमित्याशङ्क्याह -  
+**स्वयमिति ।**  
+सदैवासन्दिग्धाविपर्यस्तस्य साक्षिणो नित्यसाक्षात्कारत्वमनागन्तुकप्रकाशत्वे सिध्यति, तेन तत्प्रत्याख्यानायोगादनुमानस्य सिद्धा सिद्धसाध्यतेत्यर्थः ।
+
+इतश्च साक्षिणो न प्रत्याख्यानमित्याह -  
+**किञ्चेति ।**
+
+यथा दीपो दीपान्तरं नापेक्षते तथा ज्ञानमपि ज्ञानान्तरानपेक्षमिति वदता मानागम्यं तदुक्तं स्यात् , स्वसंवेद्यत्वे कर्मकर्तृत्वविरोधादन्यवेद्यत्वस्यानिष्टत्वात् । स्वयमेव प्रथते तदिति ब्रुवता निःसाक्षिकं तदुक्तं स्यात् । तथाचोत्पन्नस्यापि तस्यानुत्पन्नसमत्वात्तत्प्रकाशकसाक्षी न शक्योऽपह्नोतुमित्याह -  
+**प्रदीपवदिति ।**
+
+प्रकाशमानस्याप्रामाणिकत्वमनवगन्तृकत्वं वा दूषणमित्याशङ्क्य दृष्टान्तमाह -  
+**शिलेति ।**
+
+ज्ञानस्यैवावगन्तृकत्वान्नान्यापेक्षेति शङ्कते -  
+**बाढमिति ।**
+
+ज्ञानं स्वातिरिक्तवेद्यं, वेद्यत्वात् , दीपवदित्यनुमानान्न तस्य प्रमातृतेत्याह -  
+**नेति ।**  
+दर्शनादित्यन्तं व्याप्तिवचनम् । अतो विज्ञानस्येत्याद्यनुमानोक्तिरिति भेदः ।
+
+साक्षिस्थाने मदिष्टं ज्ञानमेवास्तु ततो नास्ति विमतिरिति शङ्कते -  
+**साक्षिण इति ।**
+
+ज्ञानस्योत्पत्त्यादिमत्त्वात्तत्साधकेन भाव्यं, क्रियात्वाच्च छिदिवत्कर्त्राश्रयत्वमित्यतिरिक्तज्ञातृत्वसिद्धिरित्याह -  
+**नेति ।**
+
+साक्षिज्ञानयोर्वैलक्षण्ये फलितमाह -  
+**अत इति ॥ २८ ॥**
+</details>
+
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 न हि तार्किकमते ज्ञानस्य गुणत्वमिव सिद्धान्ते ज्ञानस्य वृत्तिरूपस्य गुणत्वमुपेयते, येन संयोगो न भवेत्, अपि तु कुल्यातो निर्गतं दीर्घतापन्नं जलं यथा जलद्रव्यमेव भवति, एवं चक्षुरादिरश्मिद्वारेण निर्गतमन्तःकरणमेव द्रव्यं ज्ञानं, तस्य यथा संयोगाद्युपपत्तिः, एवम् आवरणं चाज्ञानकार्यं घटादिविषयं प्रमातृनिष्ठज्ञानोत्पत्तौ नश्यति । ज्ञाननाशे पुनरुत्पद्यते । परोक्षस्थले तु वृत्तिज्ञानस्य विषयेण संसर्गाभावात् नावरणनिवृत्तिः । अत एव रसादिमाधुर्ये शब्दतोऽवगतेऽपि न तत्र प्राकट्यं, जिह्वयास्वादने तु प्राकट्यमिति । तथा च बाह्येष्वर्थेषु आवरणतिरस्काराय वृत्तिनिर्गमोऽपेक्षितः । आन्तरेषु तु सुखादिष्वन्तःकरणविकारेष्वन्तःकरणोपहितसाक्षिसंसर्गस्य स्वतःप्रसिद्धतया न तदवभासाय वृत्तिरपेक्षिता । अतः आभ्यन्तराणामर्थानां साक्षिणैव केवलेनावभासः । तदाह-विज्ञानग्रहणेति । घटादिगोचरे विज्ञानरूपे ग्रहणे उत्पन्ने सति बाह्यविज्ञानस्य यः साक्षी वर्तते, तदाश्रितं बाह्यविज्ञानगोचरं यत् ग्रहणं, तन्नापेक्षितम् । सुखादिवत् वृत्तिरूपस्य ग्रहणस्यापि साक्षिणैव भानोपपत्तेरित्यर्थः । स्वभाववैषम्यादिति । धर्मिग्राहकमानेन आन्तरज्ञानादितदभावावभासकतयैव साक्षिसिद्धेः तस्योपलब्धृत्वमवभासकत्वम् । तद्विषयव्यवहारादिजनकत्वं स्वाभाविकमिति भावः । ननु, यदि जन्यं ज्ञानमुपेयते, तर्हि तदेव स्वप्रकाशमस्तु, किमतिरिक्तस्साक्षी कल्प्यत इत्यत आह- स्वयं सिद्धस्येति । प्रत्यभिज्ञादिप्रामाण्यात् नित्य आत्मावश्यमुपेयः ।
 
 ततश्च तस्यैवैकस्य ज्ञानादिव्यवहारप्रयोजकता आस्थेया, न तु प्रत्येकं ज्ञानादीनां स्वप्रकाशत्वमास्थेयं, गौरवात् । स च घटपटादिगोचरज्ञानाद्यभावदशायामपि अवभासमानतया स्वप्रकाश इत्यप्युपेयम् । विस्तरेण चैतत् ऽअपरोक्षत्वाच्च प्रत्यगात्मप्रसिद्धेऽरिति भाष्यव्याख्यानावसर एव प्रपञ्चितम् । अपि च लोके जन्यं ज्ञानं स्वार्थतया पुरुषेण सम्पाद्यमानमुपलभ्यते । तदुद्देशेनेन्द्रियादिप्रेरणदर्शनात् । अतो यथा बाह्यो दीपादिः पुरुषशेषभूतः, एवं ज्ञानादिकमपि पुरुषशेषभूतमेव । तच्च विज्ञानवादिमते नोपपद्यत इत्याह- किं चान्यदिति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-“वास्तवम्, अप्पडियेदाऩ् आऩाल् विज्ञानत् तिऱ्कु अऩुबवरूबत् तऩ्मैयिरुप्पदाल् ऎङ्गळुक्कु इष्टमायुळ्ळ पक्षम्दाऩ् उम्माल् अऩुमदिक्कप् पडुगिऱदु” ऎऩ्ऱाल्, अप्पडियल्ल, कण् मुदलियदै सादऩमायुडैय, वेऱायुळ्ळ, अऱिबवऩुक्कु तीबम् मुदलियदु सित्तिप्पदागक् काण्बदाल्। आगैयाल्, पिरगासप्पडुत्तप्पडुम् तऩ्मैयिल् वित्यासम् इल्लाद तिऩाल् विज्ञानत्तिऱ्कुम् कूड वेऱाय् अऱिबवऩ् इरुन्दाल् ताऩ् तीबत्तैप्पोल, सित्ति एऱ्पडुम् ऎऩ्ऱु अऱियप्पडुगिऱदु।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अऱिगिऱवऩागिय साक्षिक्कु ताऩागवे सित्तिक् कुम् तऩ्मै ऎऩ्ऱु सॊल्लुम् उम्माल् "विज्ञानम् ताऩागवे सित्तिक्किऱदु ऎऩ्ऱ इन्द ऎऩ् पक्षम्दाऩ् वेऱु वार्त्तैगळै उबयोगित्तु, आसिरयिक्कप्पट्टि रुक्किऱदु” ऎऩ्ऱाल्, अप्पडियल्ल, (नी सॊल्लुम् विक्ञा ऩत्तिऱ्कु) उत्पत्ति, नासम्, पलवाऱायिरुत्तल्, मुदलिय विसेषङ्गळुडऩ् कूडियिरुक्कुम् तऩ्मै ऒप्पुक्कॊळ् वदाल्। आगैयाल् तीबम्बोल विज्ञानत्तिऱ्कुम् कूड वेऱॊऩ्ऱिऩाल् अऱियप्पडुम् तऩ्मै (उण्डॆऩ्ऱु) नम्माल् ऎडुत्तुक्काट्टि तीर्माऩिक्कप्पट्टदु। (२८)
 </details>
 </details>
 
@@ -1922,8 +1852,8 @@ This Sutra refutes the alternative view given in the previous Sutra. The Bauddha
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-ज्ञानस्यापि ज्ञेयवद् अन्यवेद्यत्वाज् ज्ञान-सत्ता चेज्ज्ञेय-सत्तापि दुर्वारेत्युक्तम् । इदानीं निरालम्बनत्वानुमानं-प्रत्याह -  
-वैधर्म्याच् चेति ।
+ज्ञानस्यापि ज्ञेयवदन्यवेद्यत्वाज्ज्ञानसत्ता चेज्ज्ञेयसत्तापि दुर्वारेत्युक्तम् । इदानीं निरालम्बनत्वानुमानंप्रत्याह -  
+**वैधर्म्याच्चेति ।**
 </details>
 </details>
 
@@ -1951,6 +1881,11 @@ We now apply ourselves to the refutation of the averment made by the Bauddha, th
 <details><summary>मूलम्</summary>
 
 यदुक्तं बाह्यार्थापलापिना — स्वप्नादिप्रत्ययवज्जागरितगोचरा अपि स्तम्भादिप्रत्यया विनैव बाह्येनार्थेन भवेयुः, प्रत्ययत्वाविशेषादिति, तत्प्रतिवक्तव्यम्। अत्रोच्यते — न स्वप्नादिप्रत्ययवज्जाग्रत्प्रत्यया भवितुमर्हन्ति। कस्मात् ? वैधर्म्यात् — वैधर्म्यं हि भवति स्वप्नजागरितयोः। किं पुनर्वैधर्म्यम् ? बाधाबाधाविति ब्रूमः — बाध्यते हि स्वप्नोपलब्धं वस्तु प्रतिबुद्धस्य — मिथ्या मयोपलब्धो महाजनसमागम इति, न ह्यस्ति मम महाजनसमागमः, निद्राग्लानं तु मे मनो बभूव, तेनैषा भ्रान्तिरुद्बभूवेति। एवं मायादिष्वपि भवति यथायथं बाधः। नैवं जागरितोपलब्धं वस्तु स्तम्भादिकं कस्याञ्चिदप्यवस्थायां बाध्यते ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+“स्वप्ऩम् मुदलाऩदिलुळ्ळ अऱिवुगळ् पोल विऴिप्पु तसैयिल् विषयमागिऱ तूण् मुदलिय पिरत्य यङ्गळुम्गूड वॆळिप्पदार्त्तमिल्लामले इरुक्कलाम्, पिरत्ययम् ऎऩ्ऱ तऩ्मैयिल् वित्यासमिल्लाददिऩाल्” ऎऩ्ऱु वॆळिप्पदार्त्तत्तै मऱुक्किऱवऩाल् ऎदु सॊल्लप्पट्टदो, अदऱ्कु पदिल् सॊल्ल वेण्डुम्। इङ्गु सॊल्लप्पडुगिऱदु - स्वप्ऩम् मुदलाऩदिलुळ्ळ अऱिवुगळ् पोल जागिरत् पिरत्ययङ्गळ् इरुप्पदु न्यायमिल्लै। एऩ्? “वैदर्म्यम् इरुप्पदिऩाल्" स्वप्ऩत्तिऱ्कुम्, जागिरत्तिऱ्कुम् वैदर्म्यम् (तर्मत्तिल् वेऱुबाडु) अल्लवा इरुक्किऱदु! ऎऩ्ऩ वैदर्म्यम्? पादिक्कप्पडुवदु पादिक्कप्पडाददु ऎऩ्ऱु सॊल्गिऱोम्। स्वप्ऩत्तिल् अऱियप्पट्ट वस्तुवाऩदु विऴित्तुक् कॊण्डवऩुक्कु “ऎऩ्ऩाल् अऱियप्पट्ट महाजऩङ् गळिऩ् सेर्क्कैयाऩदु मित्यै (वास्तवमिल्लै) ऎऩक्कु (वास्तवत्तिल्) महाजऩङ्गळुडैय समागमम् किडैयादुदाऩ्; ऎऩ्। मऩस् तूक्कत्तिऩाल् सोर्न्दि रुन्ददु। अदिऩाल् इन्द पिरान्दि एऱ्पट्टदु" ऎऩ्ऱु पादिक्कप्पडुगिऱदॆऩ्बदु पिरसित्तम्। इव्विदमे मायै मुदलियवैगळिलुम्गूड 'अप्पडियप्पडि पादिक्कप्पडुवदु इरुक्किऱदु। इदुबोल ऎन्द निलैयिलुम् कूड जागिरत्तिल् अऩुबविक्कप्पडुम् तूण् मुदलिय वस्तुवो पादिक्कप्पडुवदिल्लै।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -2021,97 +1956,41 @@ We now apply ourselves to the refutation of the averment made by the Bauddha, th
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**यद् इति ।**  
-तद् व्याख्यातुं व्यावर्त्यमनुवदति -  
-यद् इति ।
+तद्व्याख्यातुं व्यावर्त्यमनुवदति -  
+**यदिति ।**
 
-**तद् इति ।**  
-तस्य निरास-योग्यत्वम् आह -  
-तद् इति ।
+तस्य निरासयोग्यत्वमाह -  
+**तदिति ।**
 
-**अत्रेति ।**  
-कथं तर्हि तन्-निराकरणं, तत्र सूत्रम् आदाय व्याकरोति -  
-अत्रेति ।
+कथं तर्हि तन्निराकरणं, तत्र सूत्रमादाय व्याकरोति -  
+**अत्रेति ।**
 
-**किमिति ।**  
 मिथ्यात्वाविशेषादसिद्धं वैधर्म्यमित्याह -  
-किमिति ।
+**किमिति ।**
 
-**बाधेति ।**  
-तत्र साध्यं निरालम्बनत्वं सर्वथैवालम्बन-शून्यत्वं वा वास्तवसद्-आलम्बन-वैधुर्यं वा व्यावहारिक-सदालम्बन-हीनत्वं वा । आद्ये दृष्टान्तस्य साध्य-विकलता, तत्रापि काल्पनिकालम्बनवत्त्वोपगमात् । द्वितीये सिद्ध-साध्यता । तृतीये बाध्यत्वस्य प्रयोजकत्वात् प्रत्ययत्वमप्रयोजकमित्याह -  
-बाधेति ।
+तत्र साध्यं निरालम्बनत्वं सर्वथैवालम्बनशून्यत्वं वा वास्तवसदालम्बनवैधुर्यं वा व्यावहारिकसदालम्बनहीनत्वं वा । आद्ये दृष्टान्तस्य साध्यविकलता, तत्रापि काल्पनिकालम्बनवत्त्वोपगमात् । द्वितीये सिद्धसाध्यता । तृतीये बाध्यत्वस्य प्रयोजकत्वात्प्रत्ययत्वमप्रयोजकमित्याह -  
+**बाधेति ।**
 
-**बाध्यते हीति ।**  
-स्वप्नादि-धियां व्यावहारिक-सद्-आलम्बन-हीनत्वे बाध्यत्वं प्रयोजकमित्य् उक्तं प्रकटयति -  
-बाध्यते हीति ।
+स्वप्नादिधियां व्यावहारिकसदालम्बनहीनत्वे बाध्यत्वं प्रयोजकमित्युक्तं प्रकटयति -  
+**बाध्यते हीति ।**
 
-**मिथ्येति ।**  
 बाधमेवाभिनयति -  
-मिथ्येति ।
+**मिथ्येति ।**
 
-**न हीति ।**  
 तस्य मिथ्यात्वे कथं प्रथेत्याशङ्क्याह -  
-न हीति ।  
-निद्रा-ग्लानम् इति करण-दोषोक्तिः ।
-
-**एवम् इति ।**  
-मायादिषु बाध्यत्वाभावे ऽपि व्यावहारिक-सद्-आलम्बन-शून्यत्वाद् उपाधेः साध्या-व्याप्तिर् इत्य् आशङ्क्याह -  
-एवम् इति ।
-
-**नैवम् इति ।**  
-साधनव्याप्तिं निराह -  
-नैवम् इति ।
-
-**अपि चेति ।**  
-परमतेन स्वप्नस्य स्मृतित्वम् उपेत्य सूत्रं विधान्तरेण योजयति -  
-अपि चेति ।
-
-**स्मृतीति ।**  
-तथापि कथं वैधर्म्यं, तद् आह -  
-स्मृतीति ।
-
-**अर्थेति ।**  
-किं तद् वैलक्षण्यं, तद् आह -  
-अर्थेति ।
-
-**इष्टम् इति ।**  
-स्मृतेर् अर्थ-विप्रयोगमुदाहरति -  
-इष्टम् इति ।
-
-**तत्रेति ।**  
-स्वप्न-जागरयोर् एवं वैधर्म्ये ऽपि किम् अनुमानस्येत्याशङ्क्याह -  
-तत्रेति ।  
-उक्त-नीत्या तस्मिन् वैधर्म्ये स्थिते सतीति यावत् । अप्रमाकरणजत्वोपाधेर् न निरालम्बनत्वानुमानमित्य् अर्थः ।
-
-**न चेति ।**  
-उभयोर् अन्तरमसिद्धमित्याशङ्क्यानुभवविरोधान्मैवमित्याह -  
-न चेति ।
-
-**अपि चेति ।**  
-इतश् च न निरालम्बनत्वानुमानमित्याह -  
-अपि चेति ।
-
-**अनुभवेति ।**  
-स्वतो जागरित-धियां निरालम्बनत्वोक्तौ दृष्टि-विरोधे तन्-निरासार्थमनुमानमुच्यते, तस्मिन् नक्ते ऽपि तद् विरोधतादवस्थ्यमिति कालात्ययापदिष्टत्वम् आह -  
-अनुभवेति ।
-
-**न चेति ।**  
-तद् विरोधेन स्वतो निरालम्बनत्वाभावे ऽपि स्वप्न-साधर्म्यात् तद् भविष्यतीत्याशङ्क्याह -  
-न चेति ।
-
 **न हीति ।**  
-स्वतो ऽसतो धर्मस्य न्य-साधर्म्याद् अपि सत्त्वाभावे दृष्टान्तम् आह -  
-न हीति ।
+निद्राग्लानमिति करणदोषोक्तिः ।
+
+मायादिषु बाध्यत्वाभावेऽपि व्यावहारिकसदालम्बनशून्यत्वादुपाधेः साध्याव्याप्तिरित्याशङ्क्याह -  
+**एवमिति ।**
+
+साधनव्याप्तिं निराह -  
+**नैवमिति ।**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 नचैवं जागरितोपलब्धमिति । यद्यपि ऽअथात आदेशो नेति नेतीऽत्यागमेन विद्वदनुभवेन च जाग्रदवस्थमपि बाध्यत एव, तथापि यथा स्वप्नस्य निस्स्वरूपतापत्तिरूपो बाधो विद्यमान एव प्रमातरि भवति, नैवं जाग्रत्प्रपञ्चस्य निस्स्वरूपतापत्तिरूपो बाधो विद्यमान एव प्रमातरि भवति, अपि तु प्रमात्रा सहैव भवतीति विशेषः । अपि च स्मृतिरेषेति । यद्यपि सिद्धान्ते शुक्तिरजतादितुल्यतात्कालिकस्वाप्नपदार्थगोचरं ज्ञानं साक्षिरूपमनुभवः, न तु तत्कालासततः स्वाप्नस्य पदार्थस्य ज्ञानं स्मृतिः, तथापि यथा प्रत्यक्षादिप्रमाणाजन्यत्वे सति संस्कारजन्यत्वं स्मृतेर्वर्तते, एवं स्वाप्नज्ञानस्यापीति स्मृतिपदं तत्रैव गौणं द्रष्टव्यम् । उपलब्धिपदं तु षट्प्रमाणजनितज्ञानपरम् । स्वप्नेऽर्थविसंवादस्तु व्यावहारिकार्थाभावात् द्रष्टव्यः । अपि चानुभवविरोधप्रसङ्गादिति । तथा च स्वप्नदृष्टान्तेन जाग्रत्प्रत्ययस्य निरालम्बनत्वसाधनं प्रत्यक्षादिप्रतिविबाधितमिति भावः ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-“स्वप्ऩम् मुदलाऩदिलुळ्ळ अऱिवुगळ् पोल विऴिप्पु तसैयिल् विषयमागिऱ तूण् मुदलिय पिरत्य यङ्गळुम्गूड वॆळिप्पदार्त्तमिल्लामले इरुक्कलाम्, पिरत्ययम् ऎऩ्ऱ तऩ्मैयिल् वित्यासमिल्लाददिऩाल्” ऎऩ्ऱु वॆळिप्पदार्त्तत्तै मऱुक्किऱवऩाल् ऎदु सॊल्लप्पट्टदो, अदऱ्कु पदिल् सॊल्ल वेण्डुम्। इङ्गु सॊल्लप्पडुगिऱदु - स्वप्ऩम् मुदलाऩदिलुळ्ळ अऱिवुगळ् पोल जागिरत् पिरत्ययङ्गळ् इरुप्पदु न्यायमिल्लै। एऩ्? “वैदर्म्यम् इरुप्पदिऩाल्" स्वप्ऩत्तिऱ्कुम्, जागिरत्तिऱ्कुम् वैदर्म्यम् (तर्मत्तिल् वेऱुबाडु) अल्लवा इरुक्किऱदु! ऎऩ्ऩ वैदर्म्यम्? पादिक्कप्पडुवदु पादिक्कप्पडाददु ऎऩ्ऱु सॊल्गिऱोम्। स्वप्ऩत्तिल् अऱियप्पट्ट वस्तुवाऩदु विऴित्तुक् कॊण्डवऩुक्कु “ऎऩ्ऩाल् अऱियप्पट्ट महाजऩङ् गळिऩ् सेर्क्कैयाऩदु मित्यै (वास्तवमिल्लै) ऎऩक्कु (वास्तवत्तिल्) महाजऩङ्गळुडैय समागमम् किडैयादुदाऩ्; ऎऩ्। मऩस् तूक्कत्तिऩाल् सोर्न्दि रुन्ददु। अदिऩाल् इन्द पिरान्दि एऱ्पट्टदु" ऎऩ्ऱु पादिक्कप्पडुगिऱदॆऩ्बदु पिरसित्तम्। इव्विदमे मायै मुदलियवैगळिलुम्गूड 'अप्पडियप्पडि पादिक्कप्पडुवदु इरुक्किऱदु। इदुबोल ऎन्द निलैयिलुम् कूड जागिरत्तिल् अऩुबविक्कप्पडुम् तूण् मुदलिय वस्तुवो पादिक्कप्पडुवदिल्लै।
 </details>
 </details>
 
@@ -2139,6 +2018,11 @@ We say that it consists in being subject to sublation or not. To a man, arisen f
 <details><summary>मूलम्</summary>
 
 अपि च स्मृतिरेषा, यत्स्वप्नदर्शनम्। उपलब्धिस्तु जागरितदर्शनम्। स्मृत्युपलब्ध्योश्च प्रत्यक्षमन्तरं स्वयमनुभूयते अर्थविप्रयोगसम्प्रयोगात्मकम् — इष्टं पुत्रं स्मरामि, नोपलभे, उपलब्धुमिच्छामीति। तत्रैवं सति न शक्यते वक्तुम् — मिथ्या जागरितोपलब्धिः, उपलब्धित्वात् , स्वप्नोपलब्धिवदिति — उभयोरन्तरं स्वयमनुभवता। न च स्वानुभवापलापः प्राज्ञमानिभिर्युक्तः कर्तुम् ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम्, स्वप्ऩम् काण्बदु ऎऩ्बदु ऎदुवो अदु स्मिरुदि (निऩैवु); जागिरत्तिल् काण्बदो अऱिवु (अऩुबवम्)। स्मिरुदिक्कुम् अऱिदलुक्कुम् उळ्ळ वित्यासम्, विषयत्तिऩ् पिरिवु सेर्क्कै ऎऩ्ऱ तऩ्मै युळ्ळदाग तऩ्ऩाल् नेरिल् अऩुबविक्कप्पडुगिऱदु। “ऎऩ् पिरियमाऩ पुत्तिरऩै निऩैक्किऱेऩ्, काणविल्लै, काण विरुम्बुगिऱेऩ्" ऎऩ्ऱु। अङ्गु इव्विदमिरुप्पदाल्, जागिरत्तिल् काण्बदु मित्यै, स्वप्ऩत्तिलुळ्ळ अऱिवु पोल अऱिवाय् इरुप्पदाल् ऎऩ्ऱु इरण्डिऱ्कुमुळ्ळ वित्यासत्तै ताऩे अऩुबविक्किऱवऩाल् सॊल्ल मुडियादु। पुत्तिसालि ऎऩ्ऱु तऩ्ऩै निऩैत्तुक्कॊण्डि रुक्कुम् ऎवर्गळालुम् तङ्गळ् सॊन्द अऩुबवत्तै मऱैप्पदु युक्तमिल्लै।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -2204,9 +2088,26 @@ We say that it consists in being subject to sublation or not. To a man, arisen f
 इति पञ्चममभावाधिकरणम् ॥
 </details>
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-मेलुम्, स्वप्ऩम् काण्बदु ऎऩ्बदु ऎदुवो अदु स्मिरुदि (निऩैवु); जागिरत्तिल् काण्बदो अऱिवु (अऩुबवम्)। स्मिरुदिक्कुम् अऱिदलुक्कुम् उळ्ळ वित्यासम्, विषयत्तिऩ् पिरिवु सेर्क्कै ऎऩ्ऱ तऩ्मै युळ्ळदाग तऩ्ऩाल् नेरिल् अऩुबविक्कप्पडुगिऱदु। “ऎऩ् पिरियमाऩ पुत्तिरऩै निऩैक्किऱेऩ्, काणविल्लै, काण विरुम्बुगिऱेऩ्" ऎऩ्ऱु। अङ्गु इव्विदमिरुप्पदाल्, जागिरत्तिल् काण्बदु मित्यै, स्वप्ऩत्तिलुळ्ळ अऱिवु पोल अऱिवाय् इरुप्पदाल् ऎऩ्ऱु इरण्डिऱ्कुमुळ्ळ वित्यासत्तै ताऩे अऩुबविक्किऱवऩाल् सॊल्ल मुडियादु। पुत्तिसालि ऎऩ्ऱु तऩ्ऩै निऩैत्तुक्कॊण्डि रुक्कुम् ऎवर्गळालुम् तङ्गळ् सॊन्द अऩुबवत्तै मऱैप्पदु युक्तमिल्लै।
+परमतेन स्वप्नस्य स्मृतित्वमुपेत्य सूत्रं विधान्तरेण योजयति -  
+**अपि चेति ।**
+
+तथापि कथं वैधर्म्यं, तदाह -  
+**स्मृतीति ।**
+
+किं तद्वैलक्षण्यं, तदाह -  
+**अर्थेति ।**
+
+स्मृतेरर्थविप्रयोगमुदाहरति -  
+**इष्टमिति ।**
+
+स्वप्नजागरयोरेवं वैधर्म्येऽपि किमनुमानस्येत्याशङ्क्याह -  
+**तत्रेति ।**  
+उक्तनीत्या तस्मिन्वैधर्म्ये स्थिते सतीति यावत् । अप्रमाकरणजत्वोपाधेर्न निरालम्बनत्वानुमानमित्यर्थः ।
+
+उभयोरन्तरमसिद्धमित्याशङ्क्यानुभवविरोधान्मैवमित्याह -  
+**न चेति ।**
 </details>
 </details>
 
@@ -2230,6 +2131,11 @@ Just because they feel the absurdity of denying what is evident to themselves, a
 अपि च अनुभवविरोधप्रसङ्गाज्जागरितप्रत्ययानां स्वतो निरालम्बनतां वक्तुमशक्नुवता स्वप्नप्रत्ययसाधर्म्याद्वक्तुमिष्यते। न च यो यस्य स्वतो धर्मो न सम्भवति सोऽन्यस्य साधर्म्यात्तस्य सम्भविष्यति। न ह्यग्निरुष्णोऽनुभूयमान उदकसाधर्म्याच्छीतो भविष्यति। दर्शितं तु वैधर्म्यं स्वप्नजागरितयोः ॥ २९ ॥
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+तविरवुम्, अऩुबवत्तिऱ्कु विरोदम् एऱ्पडु माऩदाल् जागिरत् पिरत्ययङ्गळुक्कु विषयमऱ्ऱ तऩ्मैयै सॊन्दमागच् चॊल्ल सक्तियऱ्ऱवऩाय् स्वप्ऩ पिरत्ययङ्गळुडऩ् सादर्म्यत्तिऩाल् सॊल्ल उत्तेसिक्कप्पडुगिऱदु। आऩाल्, ऎदऱ्कु ऎन्द तर्मम् सॊन्दमाग सम्बविक्कादो, अदु मऱ्ऱॊऩ्ऱिऩ् सादर्म्यत्तऩाल् अदऱ्कु सम्बवित्तुविडादल्लवा! उष्णमॆऩ्ऱु अऩुबविक्कप्पडुगिऱ अक्ऩि जलत्तिऩ् सादर्म्यत्तऩाल् (इरण्डु, पूदम् ऎऩ्ऱसमाऩ तर्मत्तैयुडैयवैयादलाल्) कुळिर्न्ददाग आगिविडा तल्लवा! स्वप्ऩत्तिऱ्कुम् जागिरत्तिऱ्कुम् वैदर्म्यमो मुऩ्गाट्टप्पट्टुविट्टदु।
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 उक्तोपाधिरपि न विस्मर्तव्य इत्याह -  
@@ -2238,13 +2144,20 @@ Just because they feel the absurdity of denying what is evident to themselves, a
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-वैधर्म्यम् उक्त्वा साधर्म्यं वदतो विरोधमाशङ्क्याह -  
-दर्शितं त्विति ॥ २९ ॥
-</details>
+इतश्च न निरालम्बनत्वानुमानमित्याह -  
+**अपि चेति ।**
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+स्वतो जागरितधियां निरालम्बनत्वोक्तौ दृष्टिविरोधे तन्निरासार्थमनुमानमुच्यते, तस्मिन्नक्तेऽपि तद्विरोधतादवस्थ्यमिति कालात्ययापदिष्टत्वमाह -  
+**अनुभवेति ।**
 
-तविरवुम्, अऩुबवत्तिऱ्कु विरोदम् एऱ्पडु माऩदाल् जागिरत् पिरत्ययङ्गळुक्कु विषयमऱ्ऱ तऩ्मैयै सॊन्दमागच् चॊल्ल सक्तियऱ्ऱवऩाय् स्वप्ऩ पिरत्ययङ्गळुडऩ् सादर्म्यत्तिऩाल् सॊल्ल उत्तेसिक्कप्पडुगिऱदु। आऩाल्, ऎदऱ्कु ऎन्द तर्मम् सॊन्दमाग सम्बविक्कादो, अदु मऱ्ऱॊऩ्ऱिऩ् सादर्म्यत्तऩाल् अदऱ्कु सम्बवित्तुविडादल्लवा! उष्णमॆऩ्ऱु अऩुबविक्कप्पडुगिऱ अक्ऩि जलत्तिऩ् सादर्म्यत्तऩाल् (इरण्डु, पूदम् ऎऩ्ऱसमाऩ तर्मत्तैयुडैयवैयादलाल्) कुळिर्न्ददाग आगिविडा तल्लवा! स्वप्ऩत्तिऱ्कुम् जागिरत्तिऱ्कुम् वैदर्म्यमो मुऩ्गाट्टप्पट्टुविट्टदु।
+तद्विरोधेन स्वतो निरालम्बनत्वाभावेऽपि स्वप्नसाधर्म्यात्तद्भविष्यतीत्याशङ्क्याह -  
+**न चेति ।**
+
+स्वतोऽसतो धर्मस्यन्यसाधर्म्यादपि सत्त्वाभावे दृष्टान्तमाह -  
+**न हीति ।**
+
+वैधर्म्यमुक्त्वा साधर्म्यं वदतो विरोधमाशङ्क्याह -  
+**दर्शितं त्विति ॥ २९ ॥**
 </details>
 </details>
 
@@ -2299,13 +2212,8 @@ The Bauddhas say that though external things do not exist, yet the actual variet
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**न भाव इति ।**  
 चोद्यान्तरं निरसितुं सूत्रम् -  
-न भाव इति ।
-
-**यद् अपीति ।**  
-तद्याकर्तुं चोद्यम् अनूद्य तस्य निरास-योग्यत्वम् आह -  
-यद् अपीति ।
+**न भाव इति ।**
 </details>
 </details>
 
@@ -2329,6 +2237,16 @@ We now proceed to that theory of yours, according to which the variety of ideas 
 <details><summary>मूलम्</summary>
 
 यदप्युक्तम् — विनाप्यर्थेन ज्ञानवैचित्र्यं वासनावैचित्र्यादेवावकल्पत इति, तत्प्रतिवक्तव्यम्। अत्रोच्यते — न भावो वासनानामुपपद्यते, त्वत्पक्षेऽनुपलब्धेर्बाह्यानामर्थानाम्। अर्थोपलब्धिनिमित्ता हि प्रत्यर्थं नानारूपा वासना भवन्ति। अनुपलभ्यमानेषु त्वर्थेषु किंनिमित्ता विचित्रा वासना भवेयुः ? अनादित्वेऽप्यन्धपरम्परान्यायेनाप्रतिष्ठैवानवस्था व्यवहारविलोपिनी स्यात् , नाभिप्रायसिद्धिः ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+पदार्त्तम् इल्लामले वासऩैगळिलुळ्ळ वैसित्र्यत्तिऩालेये ञाऩत्तिल् वैसित्र्यम् सम्बविक्कुम् ऎऩ्ऱु ऎदु सॊल्लप्पट्टदो, अदऱ्कुम् पदिल् सॊल्ल वेण्डुम्। इङ्गु सॊल्लप्पडुगिऱदु। वासऩैगळुक्कु इरुप्पु पॊरुन्दादु, उऩ् पक्षत्तिल् वॆळिप्पदार्त्तङ्गळिऩ् अऱिदल् इल्लाददिऩाल्। पदार्त् तङ्गळै अऱिवदैक् कारणमाय्क् कॊण्डल्लवा, ऒव्वॊरु पदार्त्त विषयमायुम् पलविद वासऩैगळ् एऱ्पडुगिऩ्ऱऩ! विषयङ्गळ् अऱियप्पडामलिरुन्दालो ऎन्दक् कारणत्तैक् कॊण्डु विसित्रमाऩ वासऩैगळ् एऱ्पडमुडियुम्?
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अनादि ऎऩ्ऱालुम् कुरुट्टुप् परम्बरैयॆऩ्ऱ मुऱैयाग निलैबॆऱाददाय् व्यवहारत्तैक् कॆडुक् कक्कूडिदायुळ्ळ अऩवस्तै (मुडिविल्लात् तऩ्मै) ताऩ् एऱ्पडुमे तविर, अबिप्पिरायम् सित्तिक्कादु।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -2364,65 +2282,32 @@ We now proceed to that theory of yours, according to which the variety of ideas 
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**अत्रेति ।**  
-तन्-निरासम् एव सूत्रम् अवतार्य तद् अक्षर-योजनया दर्शयति -  
-अत्रेति ।
+तद्याकर्तुं चोद्यमनूद्य तस्य निरासयोग्यत्वमाह -  
+**यदपीति ।**
 
-**अर्थेति ।**  
+तन्निरासमेव सूत्रमवतार्य तदक्षरयोजनया दर्शयति -  
+**अत्रेति ।**
+
 तेषामनुपलब्धावपि वासनानां भावे काऽनुपपत्तिः, तत्राह -  
-अर्थेति ।
+**अर्थेति ।**
 
-**अनुपलभ्येति ।**  
-निमित्तान्तराद् अपि तासां योगाद् अलम्-अर्थोपलब्ध्येत्याशङ्क्याह -  
-अनुपलभ्येति ।
+निमित्तान्तरादपि तासां योगादलमर्थोपलब्ध्येत्याशङ्क्याह -  
+**अनुपलभ्येति ।**
 
-**अनादित्वे ऽपीति ।**  
-पूर्व-पूर्व-ज्ञानं तत्-सन्तानो वा वासना, तेनानादित्वान्न निमित्तापेक्षेत्याशङ्क्याह -  
-अनादित्वे ऽपीति ।  
-पूर्वस्मद्बीजादिदानीमुत्पद्यमानमङ्कुरं दृष्टमित्य् अदृष्टे ऽपि तज्-जातीययोर् एव कार्य-कारणत्वं युक्तं, प्रकृते त्वर्थोपलब्धि-निरपेक्ष-वासनोदया-दृष्टेर् आदावेव तस्य कल्प्यत्वाद् अनवस्थानान्नाभीष्टधीवैचित्र्यधीर् इत्यर्थः ।
+पूर्वपूर्वज्ञानं तत्सन्तानो वा वासना, तेनानादित्वान्न निमित्तापेक्षेत्याशङ्क्याह -  
+**अनादित्वेऽपीति ।**  
+पूर्वस्मद्बीजादिदानीमुत्पद्यमानमङ्कुरं दृष्टमित्यदृष्टेऽपि तज्जातीययोरेव कार्यकारणत्वं युक्तं, प्रकृते त्वर्थोपलब्धिनिरपेक्षवासनोदयादृष्टेरादावेव तस्य कल्प्यत्वादनवस्थानान्नाभीष्टधीवैचित्र्यधीरित्यर्थः ।
 
-**याविति ।**  
-स्वप्नादावर्थ-धियं विनापि वासनाकृतं धीवैचित्र्यं दृष्टमित्य् उक्तम् आशङ्क्यानुवदति -  
-याविति ।
+स्वप्नादावर्थधियं विनापि वासनाकृतं धीवैचित्र्यं दृष्टमित्युक्तमाशङ्क्यानुवदति -  
+**याविति ।**
 
-**ताविति ।**  
-तत्रापि बाह्यार्थधी-निमित्तत्वम् अस्ति वासनानामित्य्-उक्त-न्यायेन स्थिते नान्वयादि-सिद्धिर् इत्याह -  
-ताविति ।
-
-**विनेति ।**  
-प्रत्युक्ति-प्रकारं सूचयति -  
-विनेति ।
-
-**अपि चेति ।**  
-इतश्चान्वयाद्य्-असिद्धिर् इत्याह -  
-अपि चेति ।
-
-**विनापीति ।**  
-अपूर्वार्थ-दृष्टाव् ऋते ऽपि वासनां धीवैचित्र्य-दृष्टेर् न क्वापि वासना-वैचित्र्य-कृतं धीवैचित्र्य-मतो ऽन्वय-व्यतिरेकावस्मद्-अनुगुणावित्याह -  
-विनापीति ।
-
-**अपि चेति ।**  
-वासनासत्त्वम् उपेत्य तद् वैचित्र्यान्न धीवैचित्र्यमित्य् उक्तम् । इदानीं त्वन्-मते न तत्-सत्त्वमेवेत्याह -  
-अपि चेति ।
-
-**वासनेति ।**  
-तद् एव दर्शयितुं वासना-स्वरूपम् आह -  
-वासनेति ।
+तत्रापि बाह्यार्थधीनिमित्तत्वमस्ति वासनानामित्युक्तन्यायेन स्थिते नान्वयादिसिद्धिरित्याह -  
+**ताविति ।**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 अनादित्वेऽप्यन्धपरम्परेति । यत्र हि द्वयोर्व्यक्त्योः कार्यकारणभावो गृहीतः, यथा बीजाङ्कुरयोः, तत्रान्योन्याश्रयपरिहाराय प्रवाहानादिताकल्पनं प्रमाणमूलम् । इह तु वास्यवासकयोः पूर्वोत्तरज्ञानयोः न लोकसिद्धः कार्यकारणभाव इति प्रवाहानादितया पूर्वपूर्वज्ञानवैचित्र्याधीनमुत्तरोत्तरज्ञानवैचित्र्यम् । यथा एकेन नीलं पय इत्युपदिष्टे कथं त्वया पयोनील्यमवगतमिति पृष्टे ममान्त्वान्तरेणोपदिष्टं, तं प्रति पृष्टे तेनाप्यन्थान्तरेणैवोपदिष्टमित्यन्धपरम्परायामुपदिश्यमानायां नैल्यं नावास्थितं भवति पयसः, एवं भवेदित्यर्थः । यत् स्वप्नज्ञानवैचित्र्यं वासनानिमित्तमेवेति प्रतिपादितं, तदनूद्य दूषयति —यावपीत्यादिना । विनार्थोपलब्ध्येति । जाग्रत्प्रत्ययनिमित्ता हि स्वप्नवासना । जाग्रत्प्रत्ययाश्च बाह्यार्थवैचित्र्यादेव विचित्रा इति वासनावैचित्र्येऽपि बाह्यार्थ एव प्रयोजक इति भावः । अपि च विनापि वासनाभिरिति । अपूर्वार्थोपलम्भे हि न परिपाकहेतुसहिता वासना सम्भवतीति भावः । अपि च वासना नाम संस्कारविशेषा इति । स्वमतमर्यादयेदं द्रष्टव्यम् । परमते पूर्वविज्ञानस्यैव वासनात्वोपगमात् अहं जानामीति प्रतीतिबलेन ज्ञानस्यैवाश्रयता व्युत्पादनीया ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-पदार्त्तम् इल्लामले वासऩैगळिलुळ्ळ वैसित्र्यत्तिऩालेये ञाऩत्तिल् वैसित्र्यम् सम्बविक्कुम् ऎऩ्ऱु ऎदु सॊल्लप्पट्टदो, अदऱ्कुम् पदिल् सॊल्ल वेण्डुम्। इङ्गु सॊल्लप्पडुगिऱदु। वासऩैगळुक्कु इरुप्पु पॊरुन्दादु, उऩ् पक्षत्तिल् वॆळिप्पदार्त्तङ्गळिऩ् अऱिदल् इल्लाददिऩाल्। पदार्त् तङ्गळै अऱिवदैक् कारणमाय्क् कॊण्डल्लवा, ऒव्वॊरु पदार्त्त विषयमायुम् पलविद वासऩैगळ् एऱ्पडुगिऩ्ऱऩ! विषयङ्गळ् अऱियप्पडामलिरुन्दालो ऎन्दक् कारणत्तैक् कॊण्डु विसित्रमाऩ वासऩैगळ् एऱ्पडमुडियुम्?
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अनादि ऎऩ्ऱालुम् कुरुट्टुप् परम्बरैयॆऩ्ऱ मुऱैयाग निलैबॆऱाददाय् व्यवहारत्तैक् कॆडुक् कक्कूडिदायुळ्ळ अऩवस्तै (मुडिविल्लात् तऩ्मै) ताऩ् एऱ्पडुमे तविर, अबिप्पिरायम् सित्तिक्कादु।
 </details>
 </details>
 
@@ -2454,22 +2339,6 @@ And the assertion has to be refuted that even in the absence of objects, the div
 यावप्यन्वयव्यतिरेकावर्थापलापिनोपन्यस्तौ — वासनानिमित्तमेवेदं ज्ञानजातं नार्थनिमित्तमिति, तावप्येवं सति प्रत्युक्तौ द्रष्टव्यौ; विना अर्थोपलब्ध्या वासनानुपपत्तेः। अपि च विनापि वासनाभिरर्थोपलब्ध्युपगमात् , विना त्वर्थोपलब्ध्या वासनोत्पत्त्यनभ्युपगमात् अर्थसद्भावमेवान्वयव्यतिरेकावपि प्रतिष्ठापयतः। अपि च वासना नाम संस्कारविशेषाः। संस्काराश्च नाश्रयमन्तरेणावकल्पन्ते; एवं लोके दृष्टत्वात्। न च तव वासनाश्रयः कश्चिदस्ति, प्रमाणतोऽनुपलब्धेः ॥ ३० ॥
 </details>
 
-<details><summary>वाचस्पति-मिश्रः - भामती</summary>
-
-शेषम् अतिरोहितार्थम् ॥ ३० ॥
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**संस्काराश् चेति ।**  
-उक्त-लक्षणानाम् अपि वासनानाम् अस्मत्-पक्षे कानुपपत्तिः, तत्राह -  
-संस्काराश् चेति ।
-
-**न चेति ॥ ३० ॥**  
-तेषां कश्चिद् आश्रयो ऽपि स्याद् इत्याशङ्क्य विधान्तरेण सूत्रं योजयति -  
-न चेति ॥ ३० ॥
-</details>
-
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 वस्तुक्कळै मऱुप्पवऩाल्, 'वासऩैगळैनिमित्तमायुडैयदुदाऩ् इन्द ञाऩक्कूट्टम्, पॊरुळ्गळै निमित्तमायुडैयदल्ल' ऎऩ्ऱु अऩ्वयम् व्यदिरेगम् ऎऩ्ऱु ऎदु सॊल्लप्पट्टदो, अदुवुम् इव्विदमिरुप्पदाल् पदिल् सॊल्लिविट्टदाग अऱिय वेण्डुम्, विषयत्तिऩ् अऱिवु इल्लामल् वासऩै उण्डागाददिऩाल्, मेलुम्, वासऩैगळ् इल्लामलुम् कूड पदार्त्तत्तिऩ् अऱिवु एऱ्पडला मॆऩ्ऱु ऒप्पुक् कॊळ्वदालुम्, आऩाल् पदार्त्तत्तिऩ् अऱिवु इल्लामल् वासऩैगळुक्कु उत्पत्तियै ऒप्पुक्कॊळ्ळाद तिऩालुम्, अऩ्वय व्यदिरेगङ्गळ् कूड पदार्त्तत्तिऩ् इरुक्कुम् तऩ्मैयैये स्ताबिक्किऩ्ऱऩ।
@@ -2478,6 +2347,35 @@ And the assertion has to be refuted that even in the absence of objects, the div
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 मेलुम्, वासऩैगळ् ऎऩ्बदु ऒरुविद संस्कारङ्गळ् (पदिवुगळ्) संस्कारङ्गळो आसिरय मऩ्ऩियिल् इरुक्क मुडियादु, उलगत्तिल् इप्पडिये काणप्पडुवदाल्। उऩक्को वासऩैगळुक्कु आसिरयमाग ऎदुवुम् किडैयादु, पिरमाणत्तिऩाल् अऱियप्पडाददिऩाल्।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
+
+शेषम् अतिरोहितार्थम् ॥ ३० ॥
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+प्रत्युक्तिप्रकारं सूचयति -  
+**विनेति ।**
+
+इतश्चान्वयाद्यसिद्धिरित्याह -  
+**अपि चेति ।**
+
+अपूर्वार्थदृष्टावृतेऽपि वासनां धीवैचित्र्यदृष्टेर्न क्वापि वासनावैचित्र्यकृतं धीवैचित्र्यमतोऽन्वयव्यतिरेकावस्मदनुगुणावित्याह -  
+**विनापीति ।**
+
+वासनासत्त्वमुपेत्य तद्वैचित्र्यान्न धीवैचित्र्यमित्युक्तम् । इदानीं त्वन्मते न तत्सत्त्वमेवेत्याह -  
+**अपि चेति ।**
+
+तदेव दर्शयितुं वासनास्वरूपमाह -  
+**वासनेति ।**
+
+उक्तलक्षणानामपि वासनानामस्मत्पक्षे कानुपपत्तिः, तत्राह -  
+**संस्काराश्चेति ।**
+
+तेषां कश्चिदाश्रयोऽपि स्यादित्याशङ्क्य विधान्तरेण सूत्रं योजयति -  
+**न चेति ॥ ३० ॥**
 </details>
 </details>
 
@@ -2567,14 +2465,8 @@ The mental impressions must have an abode. Without that they cannot exist. But t
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**क्षणिकत्वाच् चेति ।**  
-आलयज्ञानं वासनाधारः स्याद् इत्याशङ्क्याह -  
-क्षणिकत्वाच् चेति ।
-
-**यद् अपीति ।**  
-सूत्रं व्याचष्टे -  
-यद् अपीति ।  
-विमतं न वासना-धारत्व-योग्यं, क्षणिकत्वात् रूपादिधीवद् इत्य्-अर्थः ।
+आलयज्ञानं वासनाधारः स्यादित्याशङ्क्याह -  
+**क्षणिकत्वाच्चेति ।**
 </details>
 </details>
 
@@ -2601,39 +2493,20 @@ If you maintain that the so-called internal cognition (ālayavijñāna[^fn_2_2_p
 यदप्यालयविज्ञानं नाम वासनाश्रयत्वेन परिकल्पितम् , तदपि क्षणिकत्वाभ्युपगमादनवस्थितस्वरूपं सत् प्रवृत्तिविज्ञानवन्न वासनानामधिकरणं भवितुमर्हति। न हि कालत्रयसम्बन्धिन्येकस्मिन्नन्वयिन्यसति कूटस्थे वा सर्वार्थदर्शिनि देशकालनिमित्तापेक्षवासनाधानस्मृतिप्रतिसन्धानादिव्यवहारः सम्भवति ।
 </details>
 
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**न हीति ।**  
-क्षणिकत्वे ऽपि सन्तत्या स्थिरम् आलय-ज्ञानं सर्व-व्यवहारास्पदं स्याद् इत्याशङ्क्याह -  
-न हीति ।  
-यद्य् एकः स्थायी कूटस्थो वा सर्वार्थदर्शी नेष्यते तदा देशाद्य्-अपेक्षया वासनाधानं तद् अधीने स्मृति-प्रत्यभिज्ञे प्रत्यक्षादि-व्यवहारश् च न सम्भवति, सन्तानस्यावस्तुनो वासनाद्याश्रयत्वायोगादित्यर्थः ।
-
-**स्थिरेति ।**  
-व्यवहार-निर्वाहार्थम् आलय-ज्ञानस्य स्थायित्वं चेत् , तत्राह -  
-स्थिरेति ।
-
-**अपि चेति ।**  
-क्षणिकत्व-सूत्रस्य व्याख्यानान्तरम् आह -  
-अपि चेति ।
-
-**एवम् इति ।**  
-मत-द्वय-निरासमुपसंहरति -  
-एवम् इति ।
-
-**शून्येति ।**  
-ज्ञान-ज्ञेययोः सत्त्वेनानिरूपणात् प्रतीतस्यासत्त्वायोगाद् विरोधाद् एव सदसत्त्वयोर् एकत्रासिद्धेरनिर्वाच्यत्वस्य चैकनिषेधे ऽन्यतर-विधि-ध्रौव्याद-सम्भवाद् विचारासहत्वमेवास्तु वस्तूनां तत्त्वमित्याशङ्क्याह -  
-शून्येति ।  
-नादरः क्रियते सूत्रान्तराणि न रच्यन्त एतान्येवावृत्त्या योज्यन्ते तन्-निरासायेति यावत ।
-
-**न हीति ।**  
-तत्र ज्ञानार्थयोरभावः शून्यत्वं न युक्तं, प्रमाणैस् तयोर् उपलब्धेर् इत्याद्य्-असूत्रार्थ उक्तः । इदानीमतात्त्विकत्वं द्वैतस्य स्थापयितुम् अधिष्ठाने वस्तुनि वाच्ये तस्य त्वन्-मते न भावो मानतो ऽनुपलब्धेस् तन् न शून्यतेति च वदन् ‘न भावो ऽनुपलब्धेः’ इति सूत्रं योजयति -  
-न हीति ।  
-न च स्वप्नादाविव जागरे ऽपि ज्ञानार्थयोर् असत्त्वं, वस्तुतस् तद् असत्त्वे ऽपि व्यवहारतस् तद् अयोगाद् बाधाबाधाभ्यां वैधर्म्यात् प्रतीतिस् तद् असत्त्वस्य दृष्टान्तेऽप्यसंमतेर् इति वैधर्म्य-सूत्रं नेयम् । ‘क्षणिकत्वाच् च’ इति सूत्रम् ‘उपदेशाच् च’ इत्य् उपस्कृत्य क्षणिकत्व-शून्यत्वोपदेशाद् व्याहत-व्यवहारता सुगतस्येति योज्यम् ॥ ३१ ॥
-</details>
-
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 वासऩैगळुक्कु आसिरयमाग “आलयविक् ञाऩम्” ऎऩ्ऱु ऎदु कल्बिक्कप्पडुगिऱदो, अदुवुम् क्षणिगमॆऩ्ऱु ऒप्पुक्कॊळ्वदाल् निलैयऱ्ऱ स्वरूब मुळ्ळदाय्, पिरविरुत्ति विज्ञानम् पोलवे, वासऩै कळुक्कु अदिगरणमाय् (आसिरयमाय्) इरुक्कमुडियादु। मूऩ्ऱु कालङ्गळिलुम् सम्बन्दिप्पदाय्, कूडवे वरुवदाय्, (माऱुदलडैयुम्) ऒरु वस्तुवो, अल्लदु कूडस्तमाऩ (माऱुदलडैयाद) आत्मावो ऎल्ला वऱ्ऱैयुम् पार्त्तुक् कॊण्डिरुक्कुम् ऒरु वस्तु इल्लामल् पोऩाल् तेसम्, कालम्, निमित्तम् इवैगळै अबेक्षित्तु । उण्डागुम् वासऩैगळिऩ् इरुप्पु अदैयॊट्टिऩ स्मिरुदि (निऩैवु) पिरदिसन्दाऩम् (पिरत्यबिक्ञै, अदुदाऩ् इदु ऎऩ्ऱु अऱिदल्) मुदलाऩ व्यवहारम् सम्बविक्कादु।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+सूत्रं व्याचष्टे -  
+**यदपीति ।**  
+विमतं न वासनाधारत्वयोग्यं, क्षणिकत्वात् रूपादिधीवदित्यर्थः ।
+
+क्षणिकत्वेऽपि सन्तत्या स्थिरमालयज्ञानं सर्वव्यवहारास्पदं स्यादित्याशङ्क्याह -  
+**न हीति ।**  
+यद्येकः स्थायी कूटस्थो वा सर्वार्थदर्शी नेष्यते तदा देशाद्यपेक्षया वासनाधानं तदधीने स्मृतिप्रत्यभिज्ञे प्रत्यक्षादिव्यवहारश्च न सम्भवति, सन्तानस्यावस्तुनो वासनाद्याश्रयत्वायोगादित्यर्थः ।
 </details>
 </details>
 
@@ -2666,6 +2539,15 @@ If, on the other hand, you declare your ālayavijñāna to be something permanen
 
 मेलुम्, विज्ञान वादत्तिलुम्गूड क्षणिगत् तऩ्मैयै ऒप्पुक्कॊळ्वदु समाऩमायिरुप्पदाल्, क्षणिगत्तऩ्मैयैयॊट्टि वॆळिप्पदार्त्तमुण् डॆऩ्ऱ वादत्तिल् ऎन्द तूषणङ्गळ् "पिऩ्ऩुळ्ळदु उत्पत्तियागुम्बोदु मुऩ्ऩुळ्ळदु तडैबडुवदालुम्” (सूत्रम् २०) ऎऩ्बदु मुदलाऩवैगळ् ऎडुत्तुक्काट्टप् पट्टऩवो, अवैगळ् इङ्गेयुम् सेर्त्तुक्कॊळ्ळ वेण्डियवैगळ्।
 </details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+व्यवहारनिर्वाहार्थमालयज्ञानस्य स्थायित्वं चेत् , तत्राह -  
+**स्थिरेति ।**
+
+क्षणिकत्वसूत्रस्य व्याख्यानान्तरमाह -  
+**अपि चेति ।**
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2693,6 +2575,16 @@ As for the ego-consciousness that is assumed to be the abode of disposition (or 
 एवमेतौ द्वावपि वैनाशिकपक्षौ निराकृतौ — बाह्यार्थवादिपक्षो विज्ञानवादिपक्षश्च। शून्यवादिपक्षस्तु सर्वप्रमाणविप्रतिषिद्ध इति तन्निराकरणाय नादरः क्रियते। न ह्ययं सर्वप्रमाणसिद्धो लोकव्यवहारोऽन्यत्तत्त्वमनधिगम्य शक्यतेऽपह्नोतुम् , अपवादाभावे उत्सर्गप्रसिद्धेः ॥ ३१ ॥
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इव्विदमाग परह्यार्त्तवादियिऩ् पक्षम् विज्ञानवादियिऩ् पक्षम् आगिय इन्द इरण्डु वैनासिग पक्षङ्गळुम् निरागरिक्कप्पट्टुविट्टऩ। सूऩ्यवादियिऩ् पक्षमो ऎल्ला पिरमाणङ्गळुक्कुम् विरुत्तमायिरुक्किऱदु (ऎल्ला पिरमाणङ्गळिऩालुम् नऩ्गु मऱुक्कप्पडुगिऱदु) ऎऩ्ऱ कारणत्तिऩाल् अदै निरागरणम् सॆय्वदिल् आदरवु काट्टप्पडविल्लै।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+सर्व पिरमाणङ्गळालुम् पिरसित्तमायिरुक्किऱ इन्द उलग व्यवहारत्तै वेऱु तत्वत्तै अऱियामल् मऱैत्तु विड मुडियादल्लवा! अबवादम्(मऱुप्पु, तडै) इल्लामल् पोऩाल् उत्सर्क्कम् (पॊदुवायुळ्ळदु) सित्तिक्कुमाऩदाल्।
+</details>
+
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **शून्य-वादि-पक्षस् तु सर्व-प्रमाण-विप्रतिषिद्ध इति तन्-निराकरणाय नादरः क्रियते ।**  
@@ -2709,19 +2601,23 @@ As for the ego-consciousness that is assumed to be the abode of disposition (or 
 यद् भाति तन्नासदित्य्-उत्सर्गतः प्रपञ्चस्य न शून्यत्वम् । बाधाभावादित्यर्थः । न च सत्त्वासत्त्वाभ्यां विचारासहत्वाच् छून्यत्वम् । मिथ्यात्व-सम्भवाद् इति भावः । 'क्षणिकत्वाच् च' इति सूत्रं 'क्षणिकत्वोपदेशाच् च' इति पठनीयम् । शून्यत्व-विरुद्ध-क्षणिकत्वोपदेशाद् असङ्गतप्रलापी सुगत इत्य्-अर्थः ॥३१॥
 </details>
 
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+मतद्वयनिरासमुपसंहरति -  
+**एवमिति ।**
+
+ज्ञानज्ञेययोः सत्त्वेनानिरूपणात्प्रतीतस्यासत्त्वायोगाद्विरोधादेव सदसत्त्वयोरेकत्रासिद्धेरनिर्वाच्यत्वस्य चैकनिषेधेऽन्यतरविधिध्रौव्यादसम्भवाद्विचारासहत्वमेवास्तु वस्तूनां तत्त्वमित्याशङ्क्याह -  
+**शून्येति ।**  
+नादरः क्रियते सूत्रान्तराणि न रच्यन्त एतान्येवावृत्त्या योज्यन्ते तन्निरासायेति यावत ।
+
+तत्र ज्ञानार्थयोरभावः शून्यत्वं न युक्तं, प्रमाणैस्तयोरुपलब्धेरित्याद्यसूत्रार्थ उक्तः । इदानीमतात्त्विकत्वं द्वैतस्य स्थापयितुमधिष्ठाने वस्तुनि वाच्ये तस्य त्वन्मते न भावो मानतोऽनुपलब्धेस्तन्न शून्यतेति च वदन् ‘न भावोऽनुपलब्धेः’ इति सूत्रं योजयति -  
+**न हीति ।**  
+नच स्वप्नादाविव जागरेऽपि ज्ञानार्थयोरसत्त्वं, वस्तुतस्तदसत्त्वेऽपि व्यवहारतस्तदयोगाद्बाधाबाधाभ्यां वैधर्म्यात्प्रतीतिस्तदसत्त्वस्य दृष्टान्तेऽप्यसंमतेरिति वैधर्म्यसूत्रं नेयम् । ‘क्षणिकत्वाच्च’ इति सूत्रम् ‘उपदेशाच्च’ इत्युपस्कृत्य क्षणिकत्वशून्यत्वोपदेशाद्व्याहतव्यवहारता सुगतस्येति योज्यम् ॥ ३१ ॥
+</details>
+
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 आलयविज्ञानमिति । अहमित्येवमाकारं ज्ञानमालयविज्ञानम् । प्रवृत्तिविज्ञानवदिति । नीलपीताद्याकारं ज्ञानं प्रवृत्तिजनकत्वात् प्रवृत्तिविज्ञानम् । शून्यवादिपक्षस्त्विति । ते हीत्थं वर्णयन्ति-बाह्यार्थः परमाणुर्वा, तत्समूहो वे-
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इव्विदमाग परह्यार्त्तवादियिऩ् पक्षम् विज्ञानवादियिऩ् पक्षम् आगिय इन्द इरण्डु वैनासिग पक्षङ्गळुम् निरागरिक्कप्पट्टुविट्टऩ। सूऩ्यवादियिऩ् पक्षमो ऎल्ला पिरमाणङ्गळुक्कुम् विरुत्तमायिरुक्किऱदु (ऎल्ला पिरमाणङ्गळिऩालुम् नऩ्गु मऱुक्कप्पडुगिऱदु) ऎऩ्ऱ कारणत्तिऩाल् अदै निरागरणम् सॆय्वदिल् आदरवु काट्टप्पडविल्लै।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-सर्व पिरमाणङ्गळालुम् पिरसित्तमायिरुक्किऱ इन्द उलग व्यवहारत्तै वेऱु तत्वत्तै अऱियामल् मऱैत्तु विड मुडियादल्लवा! अबवादम्(मऱुप्पु, तडै) इल्लामल् पोऩाल् उत्सर्क्कम् (पॊदुवायुळ्ळदु) सित्तिक्कुमाऩदाल्।
 </details>
 </details>
 
@@ -2765,8 +2661,11 @@ This Sutra can also be interpreted as refuting the Nihilists: The translation wo
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-वर्णक-द्वयार्थमुपसंहरति -  
-सर्वथेति ।
+वर्णकद्वयार्थमुपसंहरति -  
+**सर्वथेति ।**
+
+उपसंहारसूत्रं विभजते -  
+**किमिति ।**
 </details>
 </details>
 
@@ -2797,6 +2696,21 @@ To be brief, from every point of view that this Buddhist doctrine may be examine
 किं बहुना ? सर्वप्रकारेण — यथा यथायं वैनाशिकसमय उपपत्तिमत्त्वाय परीक्ष्यते तथा तथा — सिकताकूपवद्विदीर्यत एव। न काञ्चिदप्यत्रोपपत्तिं पश्यामः। अतश्चानुपपन्नो वैनाशिकतन्त्रव्यवहारः। अपि च बाह्यार्थविज्ञानशून्यवादत्रयमितरेतरविरुद्धमुपदिशता सुगतेन स्पष्टीकृतमात्मनोऽसम्बद्धप्रलापित्वम्। प्रद्वेषो वा प्रजासु — विरुद्धार्थप्रतिपत्त्या विमुह्येयुरिमाः प्रजा इति। सर्वथाप्यनादरणीयोऽयं सुगतसमयः श्रेयस्कामैरित्यभिप्रायः ॥ ३२ ॥
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अदिगम् सॊल्वाऩेऩ्? ऎल्ला मुऱैयागवुम् ऎप्पडियॆप्पडियो उबबत्तियुळ्ळदाग (पॊरुत्त मुळ्ळदाग) सॆय्वदऱ्कु इन्द वैनासिग समयम् (कॊळ्गै) परीक्षिक्कप्पडुगिऱदो, अप्पडियप्पडिये, मणलिल् किणऱु तोण्डुवदु पोल्, सरिन्दु विडुगिऱदे तविर, इङ्गु ऒरु उब पत्तियैयुम् कूड नाम् काणविल्लै। अदिऩालुम् वैनासिगदन्दिर (मद) व्यवहारम् पॊरुत्तमऱ्ऱदु।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम्, ऒऩ्ऱुक्कॊऩ्ऱु विरुत्तमायिरुक्किऱ पाह्यार्त्त वादम् विज्ञान वादम् सूऩ्य वादम् ऎऩ्ऱ मूऩ्ऱैयुम् उबदेसित्त सुगदराल् (पुत्तराल्) तऩ्ऩुडैय सम्बन्दमिल्लामल् पिदऱ्ऱुम् तऩ्मै तॆळिवाय् काट्टप्पट्टदु। अल्लदु “इन्द पिरजैगळ् विरुत्तमाऩ विषयङ्गळै तॆरिन्दु कॊळ्वदु मूलमाय् नऩ्गु मोहत्तैयडैयट्टुम्”, ऎऩ्ऱु पिरजै कळिडत्तिल् अवरुक्कुळ्ळ तीविरमाऩ त्वेषम् (काट्टप्पडुगिऱदु)।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+ऎव्विदत्तिलुम् इन्द सुगद समयम् (पुत्तरिऩ् कॊळ्गै) सिरेयस्सै विरुम्बुगिऱवर्गळाल् आदरिक्कत् तक्कदिल्लैयॆऩ्ऱु अबिप्पिरायम्।
+</details>
+
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 विभजते  
@@ -2823,48 +2737,25 @@ To be brief, from every point of view that this Buddhist doctrine may be examine
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**किमिति ।**  
-उपसंहार-सूत्रं विभजते -  
-किमिति ।
+**यथायथेति ।**  
+ग्रन्थतोऽर्थतश्चेत्यर्थः ।
 
-**यथा-यथेति ।**  
-ग्रन्थतोऽर्थतश् चेत्यर्थः ।
+दर्शनमिति वा स्थानमिति वा वाच्ये पश्यनातिष्ठनेत्यलक्षणपदप्रयोगाद्ग्रन्थतस्तावन्नोपपत्तिः । अर्थतश्च नैरात्म्यमुपेत्यालयज्ञानं सर्वव्यवहारास्पदमित्युपगमात्प्रसिद्धैवानुपपत्तिरित्युपेत्य फलितमाह -  
+**अतश्चेति ।**
 
-**अतश् चेति ।**  
-दर्शनम् इति वा स्थानम् इति वा वाच्ये पश्यनातिष्ठनेत्य् अलक्षण-पद-प्रयोगाद् ग्रन्थतस्तावन्नोपपत्तिः । अर्थतश् च नैरात्म्यमुपेत्यालय-ज्ञानं सर्व-व्यवहारास्पदमित्य् उपगमात् प्रसिद्धैवानुपपत्तिर् इत्य् उपेत्य फलितम् आह -  
-अतश् चेति ।
+सौगतमतस्यानुपपन्नत्वे हेत्वन्तरं चकारसूचितमाह -  
+**अपि चेति ।**
 
-**अपि चेति ।**  
-सौगतमतस्यानुपपन्नत्वे हेत्वन्तरं चकार-सूचितम् आह -  
-अपि चेति ।
-
+वस्तुनि विकल्पानुपपत्तेर्विरोधाच्च समुच्चयासिद्धिरिति वक्तुमितरेतरविरुद्धमित्युक्तम् । सर्वज्ञस्य भगवतो वासुदेवस्येतिहासपुराणयोर्बुद्धत्वप्रसिद्धेस्तस्यासम्बद्धप्रलापित्वमयुक्तमित्याशङ्क्याह -  
 **प्रद्वेषो वेति ।**  
-वस्तुनि विकल्पानुपपत्तेर् विरोधाच् च समुच्चया-सिद्धिर् इति वक्तुम् इतरेतरविरुद्धमित्युक्तम् । सर्वज्ञस्य भगवतो वासुदेवस्येतिहास-पुराणयोर् बुद्धत्व-प्रसिद्धेस् तस्यासम्बद्ध-प्रलापित्वमयुक्तमित्याशङ्क्याह -  
-प्रद्वेषो वेति ।  
-वैदिक-पथ-विरुद्ध-जन्तूपलक्षणार्थं प्रजाग्रहणम् ।
+वैदिकपथविरुद्धजन्तूपलक्षणार्थं प्रजाग्रहणम् ।
 
-**सर्वथापीति ॥ ३२ ॥**  
-चतुर्धापि सुगत-मतस्य वैदिकैर् अनादरणीयत्वान्न तद् विरोधो नित्यसच्चिद्-आत्मनो ब्रह्मणो जगत्-सर्ग-वादिनः समन्वयस्येति निगमयति -  
-सर्वथापीति ॥ ३२ ॥
+चतुर्धापि सुगतमतस्य वैदिकैरनादरणीयत्वान्न तद्विरोधो नित्यसच्चिदात्मनो ब्रह्मणो जगत्सर्गवादिनः समन्वयस्येति निगमयति -  
+**सर्वथापीति ॥ ३२ ॥**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 कृत्स्नसौगतपक्षनिराकरणपरतया सूत्रं योजयति - किं बहुनेति । ननु, सर्वज्ञस्य सुगतस्य नासम्बद्धप्रलापित्वं सम्भवति । तत्राह - प्रद्वेषो वेति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अदिगम् सॊल्वाऩेऩ्? ऎल्ला मुऱैयागवुम् ऎप्पडियॆप्पडियो उबबत्तियुळ्ळदाग (पॊरुत्त मुळ्ळदाग) सॆय्वदऱ्कु इन्द वैनासिग समयम् (कॊळ्गै) परीक्षिक्कप्पडुगिऱदो, अप्पडियप्पडिये, मणलिल् किणऱु तोण्डुवदु पोल्, सरिन्दु विडुगिऱदे तविर, इङ्गु ऒरु उब पत्तियैयुम् कूड नाम् काणविल्लै। अदिऩालुम् वैनासिगदन्दिर (मद) व्यवहारम् पॊरुत्तमऱ्ऱदु।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-मेलुम्, ऒऩ्ऱुक्कॊऩ्ऱु विरुत्तमायिरुक्किऱ पाह्यार्त्त वादम् विज्ञान वादम् सूऩ्य वादम् ऎऩ्ऱ मूऩ्ऱैयुम् उबदेसित्त सुगदराल् (पुत्तराल्) तऩ्ऩुडैय सम्बन्दमिल्लामल् पिदऱ्ऱुम् तऩ्मै तॆळिवाय् काट्टप्पट्टदु। अल्लदु “इन्द पिरजैगळ् विरुत्तमाऩ विषयङ्गळै तॆरिन्दु कॊळ्वदु मूलमाय् नऩ्गु मोहत्तैयडैयट्टुम्”, ऎऩ्ऱु पिरजै कळिडत्तिल् अवरुक्कुळ्ळ तीविरमाऩ त्वेषम् (काट्टप्पडुगिऱदु)।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-ऎव्विदत्तिलुम् इन्द सुगद समयम् (पुत्तरिऩ् कॊळ्गै) सिरेयस्सै विरुम्बुगिऱवर्गळाल् आदरिक्कत् तक्कदिल्लैयॆऩ्ऱु अबिप्पिरायम्।
 </details>
 </details>

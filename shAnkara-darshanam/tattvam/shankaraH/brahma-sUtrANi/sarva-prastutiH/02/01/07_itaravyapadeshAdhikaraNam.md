@@ -15,15 +15,6 @@ title = "०७ इतरव्यपदेशाधिकरणम्"
 21. On account of the other (i.e. the individual soul) being designated (as non-different from Brahman) there would attach (to Brahman) various faults, as, for instance, not doing what is beneficial.
 </details>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-Opponent: Consciousness as the cause is being challenged again in another way. By depending on a conscious entity as the originator of the process of creation, the door will be left open for such defects as non-performance of good.
-
-Why?
-
-“On account of the mention of the other”—for the Upaniṣad mentions the identity of the other, viz the embodied being, with Brahman, for the state of enlightenment is declared thus: “That is the Self; That thou art, O Śvetaketu” (Ch. VI. viii. 7). Or the meaning may be this: The Upaniṣad mentions the identity of the other, viz Brahman, with the embodied being in the text, “Having created that, He entered into that” (Tai. II. vi), where it is said that Brahman, the creator, entered into the body without undergoing any modification, thereby showing that Brahman became one with the embodied being. And in the text, “Let me manifest name and form by Myself entering as the individual soul” (Ch. VI. iii. 2), the supreme Deity alludes to the individual being as His Self, thereby showing that the embodied being is not different from Brahman. Therefore the creatorship that is declared about Brahman belongs really to the embodied being. Accordingly, being an independent agent, the soul should create such beneficial things as it likes, and not bring about death, old age, disease, and such other hosts of evil states which are harmful. For nobody creates a prison house for himself and enters into it unless it be under duress. No one who is absolutely holy would accept this extremely unholy body as himself. And even if he had done something causing pain, he would voluntarily eschew it and accept what is pleasant. Besides, he would have remembered thus: “This wonderful sphere, that the universe is, has been created by me.” For all people clearly remember after accomplishing a notable act, “This has been done by me”. As a juggler withdraws at will and without effort the magic spread out by himself, so the embodied being also would be able to withdraw this creation at will. But as a matter of fact, the embodied being cannot easily do away even with his own body. Thus from the fact of non-perception of the performance of beneficial works and so on, it follows that the theory of tracing the world process to some conscious entity is unjustifiable. This is how the opponent thinks.
-</details>
-
 <details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
 
 defects of not doing what is beneficial and the like would arise.
@@ -38,6 +29,19 @@ In the previous topic the oneness of the world with its cause, Brahman, has been
 <details><summary>मूलम्</summary>
 
 इतरव्यपदेशाद्धिताकरणादिदोषप्रसक्तिः ॥ २१ ॥
+</details>
+
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+
+**७. इतरव्यपदेशाधिकरण (सू. २१-२३) — (ब्रह्मक्कॆ हिताकरणवे मुंताद दोषविल्ल)**
+
+२१. पूर्वपक्षसूत्र : इतरव्यपदेशविरुवदरिंद हिता करणवे मुंताद दोषगळ प्रसक्ति(यागुवदु).
+
+**अधिकरणद सार — ७. इतरव्यपदेशाधिकरण पूर्वपक्ष : ब्रह्मकारणवादवु तर्कविरुद्ध. एकॆंदरॆ श्रुतियल्लि शारीरने ब्रह्मवॆंदु हेळिरुवदरिंदलू ब्रह्मवे शारीररूपदिंद जगत्तिनल्लि प्रवेशिसु तानंदु हेळिरुवदरिंदलू जीवने तनगॆ अहितवाद बंधवन्नु सृष्टिसिकॊंडिद्दा नंदागुत्तदॆ. जीवने ग्रष्टवादरॆ तनगॆ अहितवाद सृष्टियन्नु ताने सृजिसिरुवनॆंदु स्मरिसबेकु, अदन्नु तप्पिसिकॊळ्ळुवदक्कॆ शक्तनागिरबेकु. आदरॆ हागिल्ल.**
+
+सिद्धांत : जगत्कारणवु जीवनॆंबुदु सिद्धांतवल्ल ; जीवनिगिंत विलक्षण वागिरुव ब्रह्मवे जगत्कारणवु. ब्रह्मवु सर्वज्ञवू सर्वशक्तियुतवू
+
+नित्यशुद्धबुद्धमुक्तस्वरूपवुळ्ळद्दू आगिरुवदरिंद अदरल्लि याव हिताकरणादि दोषगळू इरुवदिल्ल. जीवब्रह्मरुगळिगॆ अभेदवन्ने श्रुतियल्लि हेळिरुव दादरू घटाकाशवु उपाधिवशदिंद भिन्नवागिरुवंत जीवनु ब्रह्मक्किंत भिन्ननू आगिरुत्तान.श्रुतियिंद अभेदवु गॊत्तादरब्रह्मवु स्पष्टवे आगिरुवदिल्ल वाद्दरिंद सृष्टियागलि अहिताकरणादिदोषगळागलि आग प्रसक्तवागुवदे इल्ल. ब्रह्मवु ऒंदे आदरू अदरल्लि जीवप्राज्ञरंब भेदवू कार्यवैचित्र्यवू इरबहुदागिदॆ. ऒंदे कल्लिनल्लि वज्रवैडूर्यादिगळु, सूर्यकांतादिगळु, साधारणवाद कल्लुगळु - ऎंदु भेदविरुवंतॆयू ऒंदे पृथिवियल्लि हाकिद बीजगळिंद बगॆबगॆय ऎलॆ, हू, हण्णु, वासन, सवि - मुंताद भेदवुळ्ळ गिडमरगळु उंटागुवंतॆयू ई भेदवु इरबहुदॆंदु ऊहिसबेकु. आद्दरिंद श्रुतिबोधितवाद ब्रह्मकारणवाददल्लि तर्कनिमित्तवाद दोषक्कॆ अवकाशविल्ल.
 </details>
 
 <details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
@@ -74,9 +78,12 @@ In the previous topic the oneness of the world with its cause, Brahman, has been
 
 तुशब्दः पूर्वपक्षव्यावृत्त्यर्थः। यतः शारीरादधिकं सर्वज्ञं सर्वशक्ति ब्रह्म जगदुपादानं स्रष्टृ चेति ब्रूमस्ततो न हिताकरणादिदोषप्रसक्तिः, कुतः, भेदनिर्देशात् ऽआत्मा वा अरे द्रष्टव्यःऽ (बृ. २. ४. ५) इत्यादिना कल्पितभेदस्य व्यपदेशात्। न हि ब्रह्मणो नित्यमुक्तस्य हितमहितं वा किञ्चित् समस्ति येन हिताकरणादिदोषः प्रसज्येत। अतः कल्पितभेदमादायैव सर्वस्यासाङ्क्र्येओपपत्तेरिति तात्पर्यम् ।
 नन्वेकरूपब्रह्मणो जगत्कारणत्वे कार्यवैचित्र्यं न स्यादिति दोषं दृष्टान्तेन परिहरति—
+</details>
 
-एकपृथिवीजन्यानां यथाश्मनां वज्रवैदूर्यादिभेदेन वैचित्र्यं, तथा ब्रह्मकार्याणां स्वरूपवैचित्र्यं युज्यते। अतस्तदनुपपत्तिः। तस्माज्जीवाभिन्नब्रह्मवादिसमन्वयो न विरुध्यत इति सिद्धम् ।
-पूर्वमौपाधिकजीवभेदाद्धिताकरणादिदोषो नास्तीत्युक्तम्। सम्प्रत्युपाधितोऽपि ब्रह्मणो विभक्तं कारणादिकं नास्ति ब्रह्मनानात्वाभावादिति प्रत्युदाहरणसङ्गत्येदमाह—
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+मायारूपेण प्राक्प्रपञ्चस्य स्थितावपि न तदानीमर्थक्रियाकारित्वम् । यथा संकुचितस्य पटस्य न प्रावरणादिकार्यकारित्वम् । चकारात्परेषा-
+मपि तदानीमर्थक्रियाया दुर्वारत्वात्तदसाधारणकारणोत्पत्तेरप्यापाद्यत्वात् ।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -113,21 +120,8 @@ In the previous topic the oneness of the world with its cause, Brahman, has been
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-एक-विज्ञानेन सर्व-विज्ञान-प्रतिज्ञा-सिद्धये कार्यस्य कारणाद् अनन्यत्वं वदता तेनैव न्यायेन जीवस्यापि ततो ऽनन्यत्वमुक्तं, तर्हि जीव-धर्मा हिताकरणादयो ब्रह्मणि प्रसज्येरन्निति शङ्कते -  
-इतर-व्यपदेशाद् इति ।
-</details>
-
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
-
-**೭. ಇತರವ್ಯಪದೇಶಾಧಿಕರಣ (ಸೂ. ೨೧-೨೩) — (ಬ್ರಹ್ಮಕ್ಕೆ ಹಿತಾಕರಣವೇ ಮುಂತಾದ ದೋಷವಿಲ್ಲ)**
-
-೨೧. ಪೂರ್ವಪಕ್ಷಸೂತ್ರ : ಇತರವ್ಯಪದೇಶವಿರುವದರಿಂದ ಹಿತಾ ಕರಣವೇ ಮುಂತಾದ ದೋಷಗಳ ಪ್ರಸಕ್ತಿ(ಯಾಗುವದು).
-
-**ಅಧಿಕರಣದ ಸಾರ — ೭. ಇತರವ್ಯಪದೇಶಾಧಿಕರಣ ಪೂರ್ವಪಕ್ಷ : ಬ್ರಹ್ಮಕಾರಣವಾದವು ತರ್ಕವಿರುದ್ಧ. ಏಕೆಂದರೆ ಶ್ರುತಿಯಲ್ಲಿ ಶಾರೀರನೇ ಬ್ರಹ್ಮವೆಂದು ಹೇಳಿರುವದರಿಂದಲೂ ಬ್ರಹ್ಮವೇ ಶಾರೀರರೂಪದಿಂದ ಜಗತ್ತಿನಲ್ಲಿ ಪ್ರವೇಶಿಸು ತಾನಂದು ಹೇಳಿರುವದರಿಂದಲೂ ಜೀವನೇ ತನಗೆ ಅಹಿತವಾದ ಬಂಧವನ್ನು ಸೃಷ್ಟಿಸಿಕೊಂಡಿದ್ದಾ ನಂದಾಗುತ್ತದೆ. ಜೀವನೇ ಗ್ರಷ್ಟವಾದರೆ ತನಗೆ ಅಹಿತವಾದ ಸೃಷ್ಟಿಯನ್ನು ತಾನೇ ಸೃಜಿಸಿರುವನೆಂದು ಸ್ಮರಿಸಬೇಕು, ಅದನ್ನು ತಪ್ಪಿಸಿಕೊಳ್ಳುವದಕ್ಕೆ ಶಕ್ತನಾಗಿರಬೇಕು. ಆದರೆ ಹಾಗಿಲ್ಲ.**
-
-ಸಿದ್ಧಾಂತ : ಜಗತ್ಕಾರಣವು ಜೀವನೆಂಬುದು ಸಿದ್ಧಾಂತವಲ್ಲ ; ಜೀವನಿಗಿಂತ ವಿಲಕ್ಷಣ ವಾಗಿರುವ ಬ್ರಹ್ಮವೇ ಜಗತ್ಕಾರಣವು. ಬ್ರಹ್ಮವು ಸರ್ವಜ್ಞವೂ ಸರ್ವಶಕ್ತಿಯುತವೂ
-
-ನಿತ್ಯಶುದ್ಧಬುದ್ಧಮುಕ್ತಸ್ವರೂಪವುಳ್ಳದ್ದೂ ಆಗಿರುವದರಿಂದ ಅದರಲ್ಲಿ ಯಾವ ಹಿತಾಕರಣಾದಿ ದೋಷಗಳೂ ಇರುವದಿಲ್ಲ. ಜೀವಬ್ರಹ್ಮರುಗಳಿಗೆ ಅಭೇದವನ್ನೇ ಶ್ರುತಿಯಲ್ಲಿ ಹೇಳಿರುವ ದಾದರೂ ಘಟಾಕಾಶವು ಉಪಾಧಿವಶದಿಂದ ಭಿನ್ನವಾಗಿರುವಂತ ಜೀವನು ಬ್ರಹ್ಮಕ್ಕಿಂತ ಭಿನ್ನನೂ ಆಗಿರುತ್ತಾನ.ಶ್ರುತಿಯಿಂದ ಅಭೇದವು ಗೊತ್ತಾದರಬ್ರಹ್ಮವು ಸ್ಪಷ್ಟವೇ ಆಗಿರುವದಿಲ್ಲ ವಾದ್ದರಿಂದ ಸೃಷ್ಟಿಯಾಗಲಿ ಅಹಿತಾಕರಣಾದಿದೋಷಗಳಾಗಲಿ ಆಗ ಪ್ರಸಕ್ತವಾಗುವದೇ ಇಲ್ಲ. ಬ್ರಹ್ಮವು ಒಂದೇ ಆದರೂ ಅದರಲ್ಲಿ ಜೀವಪ್ರಾಜ್ಞರಂಬ ಭೇದವೂ ಕಾರ್ಯವೈಚಿತ್ರ್ಯವೂ ಇರಬಹುದಾಗಿದೆ. ಒಂದೇ ಕಲ್ಲಿನಲ್ಲಿ ವಜ್ರವೈಡೂರ್ಯಾದಿಗಳು, ಸೂರ್ಯಕಾಂತಾದಿಗಳು, ಸಾಧಾರಣವಾದ ಕಲ್ಲುಗಳು - ಎಂದು ಭೇದವಿರುವಂತೆಯೂ ಒಂದೇ ಪೃಥಿವಿಯಲ್ಲಿ ಹಾಕಿದ ಬೀಜಗಳಿಂದ ಬಗೆಬಗೆಯ ಎಲೆ, ಹೂ, ಹಣ್ಣು, ವಾಸನ, ಸವಿ - ಮುಂತಾದ ಭೇದವುಳ್ಳ ಗಿಡಮರಗಳು ಉಂಟಾಗುವಂತೆಯೂ ಈ ಭೇದವು ಇರಬಹುದೆಂದು ಊಹಿಸಬೇಕು. ಆದ್ದರಿಂದ ಶ್ರುತಿಬೋಧಿತವಾದ ಬ್ರಹ್ಮಕಾರಣವಾದದಲ್ಲಿ ತರ್ಕನಿಮಿತ್ತವಾದ ದೋಷಕ್ಕೆ ಅವಕಾಶವಿಲ್ಲ.
+एकविज्ञानेन सर्वविज्ञानप्रतिज्ञासिद्धये कार्यस्य कारणादनन्यत्वं वदता तेनैव न्यायेन जीवस्यापि ततोऽनन्यत्वमुक्तं, तर्हि जीवधर्मा हिताकरणादयो ब्रह्मणि प्रसज्येरन्निति शङ्कते -  
+**इतरव्यपदेशादिति ।**
 </details>
 </details>
 
@@ -141,34 +135,12 @@ In the previous topic the oneness of the world with its cause, Brahman, has been
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-Assuming, for the sake of argument, an empirical difference between the experiencer and the things experienced, the refutation (under the previous aphorism) was advanced by holding that “the distinction can well exist as observed in common experience”. But in reality, this difference does not exist, since a non-difference between those cause and effect is recognized. The effect is the universe, diversified as space etc. and the cause is the supreme Brahman. In reality it is known that the effect has non-difference from, i.e. non-existence in isolation from, that cause.
-
-How so?
-</details>
-
-<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
-
-Its (of the effect) non-difference (from the cause results) from words like 'origin' etc.
-
-तदनन्यत्वम् Its non-difference आरम्भण-शब्दादिभ्यः from words like 'origin' etc.
-
-In the last Sutra the objection against Brahman being the material cause, that it contradicts perception, was answered from the standpoint of Pariṇâmavâda or the theory of Brahman actually undergoing modification. Now the same objection is refuted from the standpoint of Vivartavâda or apparent modification, which is the standpoint of Advaita. The objection is : Texts like "There is no manifoldness whatever here (in Brahman)" (Kath. 2. 4. 11) contradict perception. Reason also says that among things which get transformed into each other there cannot be difference and non-difference at the same time. Hence the doubt. In a single moon we cannot see two moons. What was spoken of in the last Sutra, viz. that the difference between them is one of name and form, even that is unreal, for in a thing which is one without a second, which is non-duality, even the difference due to name and form is impossible. The example of the sea is not apt, for here both the sea and its modifications, waves and foam, are objects of the senses, but Brahman is not. It is realized only through the scriptures and in Samâdhi. What then is the truth? It is oneness, non-duality. As the effect is non-different from the cause, the latter alone is real. The Sruti also establishes this by the example of clay etc. in the Chhândogya Upanishad. "Just as, by the knowledge of one lump of earth, my dear, everything made of earth is known, the modification being only a name arising from speech, but the truth being that all is earth, . . . thus, my dear, is that instruction" (Chh. 6. 1. 4-6). Here the Sruti by using the word 'modification' tries to prove that there is no separate reality of the pots etc., which are mere modifications of the lump of earth. They are not separate things but merely different conditions, just as the boyhood, youth, etc. of Devadatta are mere conditions, and not real. So by knowing the lump of earth the real nature of the pots etc. is known. It matters little that the various forms are not known, for they are not worth knowing, being unreal. Even though these pots etc. are objects of the senses, yet discrimination tells us that besides earth nothing real is found in these. They are merely names arising out of speech and nothing more. They are cognized through ignorance, hence they are unreal. The clay, on the other hand, is realized even apart from name and form and is therefore real. Similarly Brahman alone is real and this world is unreal. The world being non-different from its cause, Brahman, the truth is oneness, non-duality, Brahman, the one without a second. To people who through want of experience have not this insight into things, there will always be difference and non-difference, even as in the case of the sea and its waves, but in reality these differences are relative and not true.
-</details>
-
 <details><summary>मूलम्</summary>
 
 हिताक्रियादि स्यान्नो वा जीवाभेदं प्रपश्यतः ॥  
 जीवाहितक्रिया स्वार्था स्यादेषा नहि युज्यते ॥ १३ ॥  
 अवस्तु जीवसंसारस्तेन नास्ति मम क्षतिः ॥  
 इति पश्यत ईशस्य न हिताहितभागिता ॥ १४ ॥
-</details>
-
-<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
-
-मायारूपेण प्राक्प्रपञ्चस्य स्थितावपि न तदानीमर्थक्रियाकारित्वम् । यथा संकुचितस्य पटस्य न प्रावरणादिकार्यकारित्वम् । चकारात्परेषा-
-मपि तदानीमर्थक्रियाया दुर्वारत्वात्तदसाधारणकारणोत्पत्तेरप्यापाद्यत्वात् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -219,9 +191,9 @@ Or else (if we interpret 'the other' of the Sūtra in a different way) Scripture
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-“On account of the texts about origin etc.” (in the Upaniṣad). As for the word “origin”, it occurs by way of citing an illustration, called for by the assertion that the knowledge of all follows from the knowledge of one: “As, O amiable one, all things made of clay are known when a lump of clay is known, since a modification has speech as its origin and exists only in name; as clay alone it is true” (Ch. VI. i. 4). The idea implied is this: When a lump of clay is known as nothing but clay in reality, all things made of clay, for instance pot, plate, jar, etc., become known, since they are non-different as clay, because of which fact it is said, “A modification has speech as its origin and exists only in name”. A modification, e.g. a pot, plate, or jar, etc. originates from speech alone that makes it current by announcing, “It exists”. But speaking from the standpoint of the basic substance, no modification exists as such (apart from the clay). It has existence only in name and it is unreal. As clay alone it is real. This is an illustration about Brahman cited in the Upaniṣad. From the use of the phrase, “speech as its origin”, in connection with the illustration, it can be understood that even from the standpoint of the thing illustrated (viz Brahman), no modification has any existence separately from Brahman. Again, after stating that fire, water, and food (earth) are the effects of Brahman, the Upaniṣad says that the products of fire, water, and food have no existence in isolation from fire, water, and food themselves: “The firehood of the (gross) fire is gone, since a modification has speech as its origin and exists only in name. The three colours are alone true”footnote{The gross fire is a mixture of the subtle elements—fire, water, and earth, which are red, white, and black in colour respectively. The gross fire gets all these colours from its constituents, and when analysed back, it is seen as nothing but those subtle elements with their own characteristics. ‘Food’ here means earth.} (Ch. VI. iv. 1). Because of the use of the word “etc.” in “on account of texts about origin etc.”, are to be cited the many texts establishing the oneness of the Self, such as, “All this has That as its essence; That is the Reality; That is the Self; That thou art” (Ch. VI. viii. 7), “… and this all are the Self” (Bṛ. II. iv. 6), “All this is but Brahman” (Mu. II. ii. 11), “All this is but the Self” (Ch. VII. xxv. 2), “There is no difference whatever in It” (Bṛ. IV. iv. 19), etc. Moreover, the knowledge of all cannot be brought about by the knowledge of one in any other way. As the spaces within pots or jars are non-different from the cosmic space or as water in a mirage
+Opponent: Consciousness as the cause is being challenged again in another way. By depending on a conscious entity as the originator of the process of creation, the door will be left open for such defects as non-performance of good.
 
-Vedāntin: As to this, the reply is: That is no defect; for earlier than the realization of the identity of the Self with Brahman, all activities can justly be true like the activities in dream before waking up. So long as the oneness of the true Self is not realized, nobody entertains the idea of unreality when dealing with the means of knowledge, objects of knowledge, and the results; rather, as a matter of fact, all creatures discard their natural oneness with Brahman to accept through ignorance the modifications themselves as "I and mine"—that is to say, as one's Self or as belonging to oneself. Hence all common human dealings or Vedic observances are logical (and valid) prior to the realization of the identity of the Self and Brahman, just as much as knowledge with the stamp of conviction, supposed to be attained through direct perception, does occur, before waking up, to an ordinary man when he is asleep and dreams of things high and low. The idea that these are semblances of perceived things does not occur to him during that dream.
+Why?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -229,39 +201,22 @@ Vedāntin: As to this, the reply is: That is no defect; for earlier than the rea
 अन्यथा पुनश्चेतनकारणवाद आक्षिप्यते — चेतनाद्धि जगत्प्रक्रियायामाश्रीयमाणायां हिताकरणादयो दोषाः प्रसज्यन्ते। कुतः ? इतरव्यपदेशात्। इतरस्य शारीरस्य ब्रह्मात्मत्वं व्यपदिशति श्रुतिः — ‘स आत्मा तत्त्वमसि श्वेतकेतो’ (छा. उ. ६। ८। ७) इति प्रतिबोधनात्। यद्वा — इतरस्य च ब्रह्मणः शारीरात्मत्वं व्यपदिशति — ‘तत्सृष्ट्वा तदेवानुप्राविशत्’ (तै. उ. २। ६। १) इति स्रष्टुरेवाविकृतस्य ब्रह्मणः कार्यानुप्रवेशेन शारीरात्मत्वदर्शनात्; ‘अनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणि’ (छा. उ. ६। ३। २) इति च परा देवता जीवमात्मशब्देन व्यपदिशन्ती, न ब्रह्मणो भिन्नः शारीर इति दर्शयति। तस्माद्यद्ब्रह्मणः स्रष्टृत्वं तच्छारीरस्यैवेति ।
 </details>
 
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
 
-**अन्यथेति ।**  
-जीवाभिन्नं ब्रह्म जगद्-उपादानं वदन्समन्वयो विषयः । स किं यदि तादृग्ब्रह्म जगज्-जनयेत् तर्हि स्वानिष्टं न जनयेद् इति न्यायेन विरुध्यते न वेति तद् अनाभासत्वाभासत्वाभ्यां सन्देहे पूर्व-पक्ष-सूत्र-तात्पर्यम् आह -  
-अन्यथेति ।
+**आक्षेप : ब्रह्मकारणवाददल्लि दोषगळिवॆ**
 
-**चेतनाद्धीति ।**  
-समन्वयस्य न्याय-विरोध-समाधानात् पादादि-सङ्गतीर् अभिप्रेत्य फलं च पूर्ववत् पूर्वोत्तर-पक्षयोर् विवक्षित्वाक्षेपं विवृण्वन्प्रतिज्ञा-भागं विभजते -  
-चेतनाद्धीति ।
+चेतनवे (जगत्तिगॆ) कारणवॆंब वादवन्नु मत्तॊंदु बगॆयिंद
 
-**कुत इति ।**  
-यस्य ब्रह्मणः स्रष्टृत्वं न तस्य हितादिसम्बन्धः, यस्य च जीवस्य हितादिसम्बन्धो न तस्य स्रष्टृत्वमित्याक्षिपति -  
-कुत इति ।
+आक्षेपिसलागुत्तदॆ. हेगॆंदरॆ, चेतनदिंद जगत्तु उंटागुवदंदु इट्टुकॊंडरॆ हिताकरणवे मुंताद दोषगळु अंटिकॊळ्ळुत्तवॆ. एकॆ ? ऎंदरॆ इतरव्यपदेशविरुवदरिंद. (इदर विवर) : इतर (इन्नॊब्ब) नाद शारीरनिगॆ ब्रह्मस्वरूपवन्नु श्रुतियु हेळुत्तदॆ. हेगॆंदरॆ “अदे आत्मनु, श्वेतकेतुवॆ, अदे नीनागिरुवॆ" (छां. ६-८-७) ऎंदु तिळिसि कॊट्टिरुत्तदॆ. अथवा इतरवाद (इन्नॊंदाद) ब्रह्मक्कॆ शारीरात्मत्व वन्नु हेळुत्तदॆ ; हेगॆंदरॆ अदन्नु सृष्टिसि अदन्ने ऒळहॊक्कितु' (तै. २ ६) ऎंदु सृष्टिमाडिद ब्रह्मवे (याव) विकारवन्नू पडॆयद कार्य वन्नु ऒळहॊक्किरुवदरिंद शारीरात्म (नागिरुवदंदु) तिळिसिरुत्तदॆ.? मत्तु “ई जीवनॆंब आत्मरूपदिंद ऒळहॊक्कु नामरूपगळन्नु विंगडिसुवॆनु' (छां. ६-३-२) ऎंदु परदेवतॆयाद परमेश्वरनु जीवनन्नु आत्म (तानु) ऎंब शब्ददिंद तिळिसिरुवदरिंद शारीरनुब्रह्मक्किंत बेरॆयल्ल ऎंदु तिळिसुत्तदॆ.
 
-**इतरेति ।**  
-सूत्रावयवेन परिहरति -  
-इतरेति ।
+आद्दरिंद ब्रह्मद सृष्टत्ववॆंबुदिदॆयल्ल, अदु शारीरनदे. आद्दरिंद अवनु स्वतंत्रनाद कर्तवागिद्दुकॊंडु तनगॆ सुम्मानव न्नुंटु माडुव हितवन्ने माडिकॊंडाने हॊरतु अहितवाद हुट्टु, हॊंदु, मुप्पु, रोग - मुंताद अनेक अनर्थगळ बलॆयन्नु (कट्टि) कॊळ्ळलारनु. परतंत्रनल्लदवनु यावनॊब्बनू तनगोस्कर बंदिय मनॆयन्नु माडिकॊंडु ऒळहॊगलारनष्टॆ ; तानु अत्यंतनिर्मल नागिद्दुकॊंडु अत्यंतमलिनवाद देहवन्नु तानॆंदु ऒप्पिकॊळ्ळलू आरनु. हेगो (अंथद्दन्नु) माडिकॊंडरू दुःखकरवागिरुवदॆंदु अदन्नु (तन्न) इच्छॆयिंद बिट्टुबिडुवनु, मत्तु सुखकरवादद्दन्नु स्वीकरिसु वनु. मत्तु (अवनु) 'ई विचित्रवाद जगद्विंबवन्नु नानु माडिरु वॆनु' ऎंदु नॆनपिगॆ तंदुकॊळ्ळलू बल्लवनागिरबेकु. एकॆंदरॆ याव
 
-**इतरस्य चेति ।**  
-इतर-शब्दो जीव-विषय इति व्याख्याय परमात्म-विषय इति व्याख्यान्तरम् आह -  
-इतरस्य चेति ।
+मनुष्यनादरू कार्यवन्नु माडिदरॆ नानु इदन्नु माडिदनु' ऎंदु स्पष्टवागि स्मरिसिकॊळ्ळुत्तानॆ. मत्तु हेगॆ मायावियादवनु ताने हरडिरुव माययन्नु (तन्न ) इच्छॆयिंद (याव) आयासवू इल्लद ऒळगॆळॆदुकॊळ्ळबल्लनो हागॆये शारीरनू ई सृष्टियन्नु उपसंहार माडिकॊळ्ळलु शक्तनागिरबेकागित्तु. (आदरॆ) मॊदलनॆयदागि तन्न शरीर वन्ने शारीरनु (याव) आयासवू इल्लद उपसंहारमाडिकॊळ्ळलारनु. हीगॆ हितवादद्दन्नु माडिकॊळ्ळुवदे मुंतादद्दु काणदॆ इरुवदरिंद चेतनदिंद जगत्तु उंटागिदॆ ऎंबुदु न्यायवल्ल ऎंदु तिळियबेकु.
 
-**अविकृतस्येति ।**  
-परिणामि-ब्रह्मणो ऽनुप्रवेश-पक्षं प्रतिक्षिपति -  
-अविकृतस्येति ।
-
-**अनेनेति ।**  
-ब्रह्म-कर्तृको व्यपदेश इतर-व्यपदेश इति व्याख्यानान्तरम् आह -  
-अनेनेति ।
-
-**तस्माद् इति ।**  
-जीव-ब्रह्मणोर् अभेदे श्रुति-सिद्धे फलितम् आह -  
-तस्माद् इति ।
+1. इदु सूत्रक्कॆ इन्नॊंदर्थ.
+2. शारीरनु परमार्थवाद ब्रह्मवे ऎंदु वेदांतदल्लि हेळिरुवदु निज. आदरॆ ब्रह्मवु शारीरने, संसारिये - ऎंदु हेळिरुवदिल्ल. पूर्वपक्षियु इदन्नु लॆक्कक्कॆ तॆगॆदुकॊंडिरुवदिल्ल.
+3. “हिताकरणवे मुंताद दोषगळु' ऎंबल्लि मुंताद ऎंदु हेळिद्द दोषगळन्नु ईग हेळुत्तारॆ.
+1. हिंद माडिद्दल्लवू ईग स्मरणॆयुंटागबेकॆंब नियमविल्ल ; आदरू स्पष्टवागिदॊड्ड कार्यवन्नु माडिदवनिगॆ अदर नॆनपु आवश्यवागिरबेकु. सर्वज्ञनाद ईश्वरनिगॆ स्मरणॆयिदॆयल्ल ! ऎंदरॆ अवनिगिंत अभिन्ननाद जीवनिगू स्मरणॆ बरबेकु ऎंदु भाव. न्या. नि.
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -279,22 +234,31 @@ Vedāntin: As to this, the reply is: That is no defect; for earlier than the rea
 सेदऩऩै (जगत्तिऱ्कु) कारणमाग सॊल्लुम् वादम् मऱुबडियुम् वेऱु विदमाग आक्षेबिक् कप्पडुगिऱदु। सेदऩऩिडमिरुन्दु जगत् सिरुष्टि आसिरयिक्कप् पडुमाऩाल्, हिदत्तै सॆय्याददु मुदलाऩ तोषङ्गळ् एऱ्पडुम्। ऎदिऩाल्? "मऱ्ऱॊऩ्ऱुक्कु कुऱिप्पिडप् पडुवदाल्" मऱ्ऱॊऩ्ऱाऩ सारीरऩुक्कु (जीवऩुक्कु) पिरह्म स्वरूबमायिरुक्कुम् तऩ्मैयै सुरुदि कुऱिप्पिडुगिऱदु, 'अदु आत्मा, हे सुवेदगेदो, अदुवाय् नी इरुक्किऱाय्" (सान्।६-८-७) ऎऩ्ऱु उबदेसिप् पदिऩाल्। अल्लदु मऱ्ऱॊऩ्ऱाऩ पिरह्मत्तिऱ्कु सारीर (जीव) स्वरूबमायिरुक्कुम् तऩ्मैयै कुऱिप्पिडुगिऱदु। “अदु स्रुष्टित्तुविट्टु अदुवे उळ्ळे पुगुन्ददु” (तैत्तिरीय। २-६) ऎऩ्ऱु स्रुष्टि सॆय्गिऱ विगार मडैयाद पिरह्मत्तिऱ्के कार्यत्तिऱ्कुळ् पुगुवदिऩाल् सारीर (जीव) स्वरूबमाय् इरुक्कुम् तऩ्मै काट्टप् पडुवदाल् "इन्द जीव स्वरूबमाग उळ्ळे पुगुन्दु नामरूबङ्गळै वियागरणम् सॆय्वेऩ् (स्तूलमाक् कुवेऩ्)” (सान्।६-३-२) ऎऩ्ऱु परदेवदै (पिरुह्मम्) जीवऩै आत्मा ऎऩ्ऱ सप्तत्तिऩाल् कुऱिप्पिडुगिऱदाय् पिरह्मत्तैविड सारीरऩ् वेऱिल्लैयॆऩ्बदैक् काट्टुगिऱदु। आगैयाल् पिरह्मत्तिऩ् स्रुष्टिक्कुम् तऩ्मै ऎदुवो अदु सारीरऩुडैयदेयॆऩ्ऱु।
 </details>
 
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**ಆಕ್ಷೇಪ : ಬ್ರಹ್ಮಕಾರಣವಾದದಲ್ಲಿ ದೋಷಗಳಿವೆ**
+जीवाभिन्नं ब्रह्म जगदुपादानं वदन्समन्वयो विषयः । स किं यदि तादृग्ब्रह्म जगज्जनयेत्तर्हि स्वानिष्टं न जनयेदिति न्यायेन विरुध्यते न वेति तदनाभासत्वाभासत्वाभ्यां सन्देहे पूर्वपक्षसूत्रतात्पर्यमाह -  
+**अन्यथेति ।**
 
-ಚೇತನವೇ (ಜಗತ್ತಿಗೆ) ಕಾರಣವೆಂಬ ವಾದವನ್ನು ಮತ್ತೊಂದು ಬಗೆಯಿಂದ
+समन्वयस्य न्यायविरोधसमाधानात्पादादिसङ्गतीरभिप्रेत्य फलं च पूर्ववत्पूर्वोत्तरपक्षयोर्विवक्षित्वाक्षेपं विवृण्वन्प्रतिज्ञाभागं विभजते -  
+**चेतनाद्धीति ।**
 
-ಆಕ್ಷೇಪಿಸಲಾಗುತ್ತದೆ. ಹೇಗೆಂದರೆ, ಚೇತನದಿಂದ ಜಗತ್ತು ಉಂಟಾಗುವದಂದು ಇಟ್ಟುಕೊಂಡರೆ ಹಿತಾಕರಣವೇ ಮುಂತಾದ ದೋಷಗಳು ಅಂಟಿಕೊಳ್ಳುತ್ತವೆ. ಏಕೆ ? ಎಂದರೆ ಇತರವ್ಯಪದೇಶವಿರುವದರಿಂದ. (ಇದರ ವಿವರ) : ಇತರ (ಇನ್ನೊಬ್ಬ) ನಾದ ಶಾರೀರನಿಗೆ ಬ್ರಹ್ಮಸ್ವರೂಪವನ್ನು ಶ್ರುತಿಯು ಹೇಳುತ್ತದೆ. ಹೇಗೆಂದರೆ “ಅದೇ ಆತ್ಮನು, ಶ್ವೇತಕೇತುವೆ, ಅದೇ ನೀನಾಗಿರುವೆ" (ಛಾಂ. ೬-೮-೭) ಎಂದು ತಿಳಿಸಿ ಕೊಟ್ಟಿರುತ್ತದೆ. ಅಥವಾ ಇತರವಾದ (ಇನ್ನೊಂದಾದ) ಬ್ರಹ್ಮಕ್ಕೆ ಶಾರೀರಾತ್ಮತ್ವ ವನ್ನು ಹೇಳುತ್ತದೆ ; ಹೇಗೆಂದರೆ ಅದನ್ನು ಸೃಷ್ಟಿಸಿ ಅದನ್ನೇ ಒಳಹೊಕ್ಕಿತು' (ತೈ. ೨ ೬) ಎಂದು ಸೃಷ್ಟಿಮಾಡಿದ ಬ್ರಹ್ಮವೇ (ಯಾವ) ವಿಕಾರವನ್ನೂ ಪಡೆಯದ ಕಾರ್ಯ ವನ್ನು ಒಳಹೊಕ್ಕಿರುವದರಿಂದ ಶಾರೀರಾತ್ಮ (ನಾಗಿರುವದಂದು) ತಿಳಿಸಿರುತ್ತದೆ.? ಮತ್ತು “ಈ ಜೀವನೆಂಬ ಆತ್ಮರೂಪದಿಂದ ಒಳಹೊಕ್ಕು ನಾಮರೂಪಗಳನ್ನು ವಿಂಗಡಿಸುವೆನು' (ಛಾಂ. ೬-೩-೨) ಎಂದು ಪರದೇವತೆಯಾದ ಪರಮೇಶ್ವರನು ಜೀವನನ್ನು ಆತ್ಮ (ತಾನು) ಎಂಬ ಶಬ್ದದಿಂದ ತಿಳಿಸಿರುವದರಿಂದ ಶಾರೀರನುಬ್ರಹ್ಮಕ್ಕಿಂತ ಬೇರೆಯಲ್ಲ ಎಂದು ತಿಳಿಸುತ್ತದೆ.
+यस्य ब्रह्मणः स्रष्टृत्वं न तस्य हितादिसम्बन्धः, यस्य च जीवस्य हितादिसम्बन्धो न तस्य स्रष्टृत्वमित्याक्षिपति -  
+**कुत इति ।**
 
-ಆದ್ದರಿಂದ ಬ್ರಹ್ಮದ ಸೃಷ್ಟತ್ವವೆಂಬುದಿದೆಯಲ್ಲ, ಅದು ಶಾರೀರನದೇ. ಆದ್ದರಿಂದ ಅವನು ಸ್ವತಂತ್ರನಾದ ಕರ್ತವಾಗಿದ್ದುಕೊಂಡು ತನಗೆ ಸುಮ್ಮಾನವ ನ್ನುಂಟು ಮಾಡುವ ಹಿತವನ್ನೇ ಮಾಡಿಕೊಂಡಾನೇ ಹೊರತು ಅಹಿತವಾದ ಹುಟ್ಟು, ಹೊಂದು, ಮುಪ್ಪು, ರೋಗ - ಮುಂತಾದ ಅನೇಕ ಅನರ್ಥಗಳ ಬಲೆಯನ್ನು (ಕಟ್ಟಿ) ಕೊಳ್ಳಲಾರನು. ಪರತಂತ್ರನಲ್ಲದವನು ಯಾವನೊಬ್ಬನೂ ತನಗೋಸ್ಕರ ಬಂದಿಯ ಮನೆಯನ್ನು ಮಾಡಿಕೊಂಡು ಒಳಹೊಗಲಾರನಷ್ಟೆ ; ತಾನು ಅತ್ಯಂತನಿರ್ಮಲ ನಾಗಿದ್ದುಕೊಂಡು ಅತ್ಯಂತಮಲಿನವಾದ ದೇಹವನ್ನು ತಾನೆಂದು ಒಪ್ಪಿಕೊಳ್ಳಲೂ ಆರನು. ಹೇಗೋ (ಅಂಥದ್ದನ್ನು) ಮಾಡಿಕೊಂಡರೂ ದುಃಖಕರವಾಗಿರುವದೆಂದು ಅದನ್ನು (ತನ್ನ) ಇಚ್ಛೆಯಿಂದ ಬಿಟ್ಟುಬಿಡುವನು, ಮತ್ತು ಸುಖಕರವಾದದ್ದನ್ನು ಸ್ವೀಕರಿಸು ವನು. ಮತ್ತು (ಅವನು) 'ಈ ವಿಚಿತ್ರವಾದ ಜಗದ್ವಿಂಬವನ್ನು ನಾನು ಮಾಡಿರು ವೆನು' ಎಂದು ನೆನಪಿಗೆ ತಂದುಕೊಳ್ಳಲೂ ಬಲ್ಲವನಾಗಿರಬೇಕು. ಏಕೆಂದರೆ ಯಾವ
+सूत्रावयवेन परिहरति -  
+**इतरेति ।**
 
-ಮನುಷ್ಯನಾದರೂ ಕಾರ್ಯವನ್ನು ಮಾಡಿದರೆ ನಾನು ಇದನ್ನು ಮಾಡಿದನು' ಎಂದು ಸ್ಪಷ್ಟವಾಗಿ ಸ್ಮರಿಸಿಕೊಳ್ಳುತ್ತಾನೆ. ಮತ್ತು ಹೇಗೆ ಮಾಯಾವಿಯಾದವನು ತಾನೇ ಹರಡಿರುವ ಮಾಯಯನ್ನು (ತನ್ನ ) ಇಚ್ಛೆಯಿಂದ (ಯಾವ) ಆಯಾಸವೂ ಇಲ್ಲದ ಒಳಗೆಳೆದುಕೊಳ್ಳಬಲ್ಲನೋ ಹಾಗೆಯೇ ಶಾರೀರನೂ ಈ ಸೃಷ್ಟಿಯನ್ನು ಉಪಸಂಹಾರ ಮಾಡಿಕೊಳ್ಳಲು ಶಕ್ತನಾಗಿರಬೇಕಾಗಿತ್ತು. (ಆದರೆ) ಮೊದಲನೆಯದಾಗಿ ತನ್ನ ಶರೀರ ವನ್ನೇ ಶಾರೀರನು (ಯಾವ) ಆಯಾಸವೂ ಇಲ್ಲದ ಉಪಸಂಹಾರಮಾಡಿಕೊಳ್ಳಲಾರನು. ಹೀಗೆ ಹಿತವಾದದ್ದನ್ನು ಮಾಡಿಕೊಳ್ಳುವದೇ ಮುಂತಾದದ್ದು ಕಾಣದೆ ಇರುವದರಿಂದ ಚೇತನದಿಂದ ಜಗತ್ತು ಉಂಟಾಗಿದೆ ಎಂಬುದು ನ್ಯಾಯವಲ್ಲ ಎಂದು ತಿಳಿಯಬೇಕು.
+इतरशब्दो जीवविषय इति व्याख्याय परमात्मविषय इति व्याख्यान्तरमाह -  
+**इतरस्य चेति ।**
 
-1. ಇದು ಸೂತ್ರಕ್ಕೆ ಇನ್ನೊಂದರ್ಥ.
-2. ಶಾರೀರನು ಪರಮಾರ್ಥವಾದ ಬ್ರಹ್ಮವೇ ಎಂದು ವೇದಾಂತದಲ್ಲಿ ಹೇಳಿರುವದು ನಿಜ. ಆದರೆ ಬ್ರಹ್ಮವು ಶಾರೀರನೇ, ಸಂಸಾರಿಯೇ - ಎಂದು ಹೇಳಿರುವದಿಲ್ಲ. ಪೂರ್ವಪಕ್ಷಿಯು ಇದನ್ನು ಲೆಕ್ಕಕ್ಕೆ ತೆಗೆದುಕೊಂಡಿರುವದಿಲ್ಲ.
-3. “ಹಿತಾಕರಣವೇ ಮುಂತಾದ ದೋಷಗಳು' ಎಂಬಲ್ಲಿ ಮುಂತಾದ ಎಂದು ಹೇಳಿದ್ದ ದೋಷಗಳನ್ನು ಈಗ ಹೇಳುತ್ತಾರೆ.
-1. ಹಿಂದ ಮಾಡಿದ್ದಲ್ಲವೂ ಈಗ ಸ್ಮರಣೆಯುಂಟಾಗಬೇಕೆಂಬ ನಿಯಮವಿಲ್ಲ ; ಆದರೂ ಸ್ಪಷ್ಟವಾಗಿದೊಡ್ಡ ಕಾರ್ಯವನ್ನು ಮಾಡಿದವನಿಗೆ ಅದರ ನೆನಪು ಆವಶ್ಯವಾಗಿರಬೇಕು. ಸರ್ವಜ್ಞನಾದ ಈಶ್ವರನಿಗೆ ಸ್ಮರಣೆಯಿದೆಯಲ್ಲ ! ಎಂದರೆ ಅವನಿಗಿಂತ ಅಭಿನ್ನನಾದ ಜೀವನಿಗೂ ಸ್ಮರಣೆ ಬರಬೇಕು ಎಂದು ಭಾವ. ನ್ಯಾ. ನಿ.
+परिणामिब्रह्मणोऽनुप्रवेशपक्षं प्रतिक्षिपति -  
+**अविकृतस्येति ।**
+
+ब्रह्मकर्तृको व्यपदेश इतरव्यपदेश इति व्याख्यानान्तरमाह -  
+**अनेनेति ।**
+
+जीवब्रह्मणोरभेदे श्रुतिसिद्धे फलितमाह -  
+**तस्मादिति ।**
 </details>
 </details>
 
@@ -325,32 +289,17 @@ Therefore the creative power of Brahman belongs to the embodied Self also, and t
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Opponent: But how can the true knowledge of the identity of the Self with Brahman arise from the unreal Upaniṣadic texts? For a man does not die when bitten by a snake superimposed (by him) on a rope, nor are such needs as drinking and bathing fulfilled by the water in a mirage.
-
-Vedāntin: That creates no difficulty, for death etc. are seen to result from the suspicion of poison etc., and in the case of a man in a state of dream even such acts as being bitten by a snake and bathing in water do happen. Should one argue that such an act too is false, we would say that though the snake-bite and bathing in water in the case of a dreamer be false, still the knowledge resulting from those acts is true, since that knowledge is not sublated even when he wakes up. For even when a man knows after waking that the acts of snake-bite and bathing in water etc., experienced by him in dream, were false, he does not surely consider the knowledge of those acts to be false as well. By this—this non-sublation of the knowledge acquired by a dreamer—it is to be understood that the doctrine of the identity of the Self with the mere body is also discarded.footnote{After seeing oneself in a dream as possessed of a grotesque body, one wakes up to see oneself in another body, but even then one remembers,} In support of this (true result arising from an unreal basis) is the Vedic text: "If in the course of performing some rite with a view to obtaining results, one sees a woman in a dream, one should conclude from that dream that the rite will be successful" (Ch. V. ii. 8), which shows the true fulfilment of a desire from the seeing of a false dream. So also, after declaring that when some evil omens come within the range of one's direct perception, one should conclude, "Methinks I shall not live long", it is said, "Then again, a black man with black teeth, if seen in a dream, causes the death of the dreamer", which text shows that true death is indicated by that false dream itself. Moreover, it is a well-known fact in this world, that to people, well versed in the method of inferring from agreement and difference, a dream of a particular type prognosticates something, while a dream of another type foreshadows something else. Similarly from the false perception of the presence of letters in some lines (drawn on paper) the true letters like a etc. are grasped.footnote{The letters of the alphabet are known from the spoken languages, though they are represented by symbolical lines on paper. These scribblings are not the real letters.} Furthermore, the Upaniṣads are the ultimate (conclusive) means of valid knowledge, establishing the truth of the oneness of the Self,footnote{So unity and diversity cannot coexist. The Upaniṣads are an independent means of a unique knowledge of non-duality, which cannot be sublated by other means of knowledge, whereas this ultimate knowledge eradicates all ideas of duality.} after which nothing else remains to be sought after for knowledge. Unlike the curiosity arising in common life to know "what, with what, and how" on hearing the injunction "one should sacrifice", there remains nothing more to be sought for after one is taught, "That thou art" (Ch. VI. viii. 7). or "I am Brahman" (Bṛ. IV. iv. 5), for that knowledge has for its content the Self which is all. A curiosity can arise only when something is left over, but nothing remains there beyond the oneness of the Self about which one may become curious. Besides, it cannot be said that such a knowledge does not arise, since there are the
-
-"I dreamt thus". This recognition of oneself in different bodies would not have been possible if the cognizing Self did not exist as the changeless witness in all the states, and different from the bodies. Upaniṣadic texts like, "That reality of the Self he knew from him" (Ch. VI. xvi. 3). And this conclusion also follows from the enjoining of hearing etc., and study etc. of the Vedas as (direct and indirect) means to realization. It cannot be said that this realization is useless or erroneous, since it is seen to lead to the eradication of ignorance, and since there is no other knowledge to override it. We said earlier that before the realization of the oneness of the Self, all ideas of true and false involved in human and Vedic dealings remain intact. Hence when all the old ideas of multiplicity become uprooted after the establishment of the oneness of the Self by the ultimate means of valid knowledge, there can be no fancying of Brahman as a composite thing.
-
-Opponent: From the citation of the analogy of clay etc., does it not follow that, according to the scriptures, Brahman is capable of transformation? For things like clay etc. are known in the world to be changeful.
-
-Vedāntin: We say, no, since Brahman is known to be changeless from the Upaniṣadic texts denying all kinds of change, such as, "That great birthless Self is undecaying, immortal, undying, fearless, and Brahman" (Bṛ. IV. iv. 25), "This Self is that which has been described as 'Not this, not this' " (Bṛ. IV. iv. 22), "Neither gross nor minute" (Bṛ. III. viii. 8) etc. For one cannot comprehend that the same Brahman can be possessed of the attributes of change and changelessness.
-
-Opponent: It can be like motion and motionlessness.
-
-Vedāntin: No, for Brahman has been qualified as changeless; for the changeless Brahman cannot be possessed of diverse attributes like motion and motionlessness. And we said earlier that Brahman is changeless and eternal, it having been denied that Brahman can undergo any modification whatsoever. It cannot be argued that just as the knowledge of Brahman as the one (non-dual) Self brings about liberation, so also Its knowledge as an entity transforming Itself into the world is intended to lead to some independent result; for there is no evidence in support. The scripture reveals only the result arising from the realization of the unchanging Brahman as the Self; for instance, the commencement is made with, "This Self is that which has been described as 'Not this, not this' " (Bṛ. IV. ii. 4), and then it is said, "You have attained that which is free from fear" (ibid.); there are also other texts of this kind. That being so, the conclusion to be drawn is this: Since in a context speaking of Brahman, it stands proved that the result (i.e. liberation) accrues only from the realization of Brahman, devoid of all distinctions created by attributes, therefore when in that context some other fact is heard of that has no result, as for instance, the modification of Brahman into the world, that fact has to be interpreted as a means leading to that realization. And this has to be done on the strength of the adage, "Any act enjoined without mentioning a result, closely on the heels of some other act having a result, has to be accepted as forming a part of the latter"; but it is not imagined to bear a separate result. It is not reasonable to say that from a knowledge of Brahman as capable of transformation, one will get that capacity of transforming one's own Self;footnote{According to the declaration that one becomes just what one meditates Brahman to be.} for liberation is changelessly eternal.
-
-Opponent: Since the believers in a changeless Brahman have a predilection for absolute unity, there will be no ruler and the ruled, so that the assertion that God is the cause (of the universe) will be contradicted.
-
-Vedāntin: No, since that omniscience (of God) is contingent on the manifestation of name and form which are creations of ignorance and which constitute the seeds of the world. In accordance with the texts like, "From that Self which is such, originated space" (Tai. II. i. 2), it was asserted under the aphorism, "That from which this world has its birth etc." (B. S. I. i. 2), that the origin, continuance, and dissolution of the world result not from the insentient Pradhāna or anything else, but from God who is by nature eternal, pure, intelligent, and free, as also omniscient and omnipotent. That assertion remains intact. Nothing contradictory to that is stated here again.
-
-Opponent: How is it not stated by one who speaks of the absolute oneness and non-duality of the Self?
-
-Vedāntin: Listen, how it is not stated. Name and form which constitute the seeds of the entire expanse of phenomenal existence, and which are conjured up by nescience, are, as it were, non-different from the omniscient God, and they are non-determinable either as real or unreal, and are mentioned in the Vedas and the Smṛtis as the power, called Māyā, of omniscient God, or as prakṛti (primordial Nature). But omniscient God is different from them, as is known from the Upaniṣadic text, “That which is Space (Brahman) is the accomplisher of name and form. That in which they subsist is Brahman” (Ch. VIII. xiv. 1). And there are also in evidence texts like, “Let me manifest name and form” (Ch. VI. iii. 2), “The omniscient Being who creates all forms, gives them names, (and entering into them) goes on uttering these” etc. (Tai. Ā. III. xii. 7), “He who diversifies the single seed” (Śv. VI. 12). Thus like space conforming to the conditioning factors like pot, jar, etc., God conforms to the limiting adjuncts—name and form—created by nescience. And within the domain of empirical existence, He rules it over the selves which identify themselves with the (individual) intellects and are called creatures, and which though identical with Himself, conform, like the spaces in pots etc., to the assemblages of bodies and senses created by name and form that are called up by nescience. Thus God’s rulership, omniscience, and omnipotence are contingent on the limiting adjuncts conjured up by nescience; but not so in reality can such terms as “the ruler”, “the ruled”, “omniscience”, etc., be used with regard to the Self shining in Its own nature after the removal of all limiting adjuncts through illumination. Hence it has been said, “That is infinity where one does not see anything else, does not hear anything else, does not know anything else” (Ch. VII. xxiv. 1), as also, “But when to the knower of Brahman everything has become the Self, then what should one see and through what?” (Bṛ. II. iv. 14, IV. v. 15), and so on. Thus all the Upaniṣads speak of the cessation of all empirical dealings in the state of the Highest Reality. So also in the Song Divine: “Neither agency, nor actions does the Lord create for the world, nor (does He bring about the union with the fruit of action. It is universal ignorance that does it all). The Omnipresent takes note of the merit and demerit of none. Knowledge is enveloped in ignorance, hence do beings get deluded” (Gītā, V. 14-15). In this text it is shown that in the state of the highest Reality, all transactions as between an ordainer and things ordained cease to exist. But within the state of phenomenal existence, even the Upaniṣads mention such behaviour as divine rulership, as in the text, “He is the Lord of all. He is the ruler of all beings, He is the protector of all beings. He is the embankment serving as the boundary to keep the different worlds apart” (Bṛ. IV. iv. 22). So also in the Song Divine : “The Lord, O Arjuna, dwells in the hearts of all beings, causing all beings by His Māyā, to revolve (as if) mounted on a machine” (Gītā, XVIII. 61). The aphorist (Vyāsa) also has the supreme Reality in mind when he writes the aphorism, “It has non-difference from That (Brahman)” etc. (II. i. 14); but when he has the empirical standpoint in view, he says, “Such distinction can exist as observed in common experience” (II. i. 13), where he speaks of Brahman as comparable to a vast ocean. Again, without denying the vast phenomenal creation, he resorts to the process of transformation, in so far as this can be made use of in the worship of the qualified Brahman.
+“On account of the mention of the other”—for the Upaniṣad mentions the identity of the other, viz the embodied being, with Brahman, for the state of enlightenment is declared thus: “That is the Self; That thou art, O Śvetaketu” (Ch. VI. viii. 7). Or the meaning may be this: The Upaniṣad mentions the identity of the other, viz Brahman, with the embodied being in the text, “Having created that, He entered into that” (Tai. II. vi), where it is said that Brahman, the creator, entered into the body without undergoing any modification, thereby showing that Brahman became one with the embodied being. And in the text, “Let me manifest name and form by Myself entering as the individual soul” (Ch. VI. iii. 2), the supreme Deity alludes to the individual being as His Self, thereby showing that the embodied being is not different from Brahman. Therefore the creatorship that is declared about Brahman belongs really to the embodied being. Accordingly, being an independent agent, the soul should create such beneficial things as it likes, and not bring about death, old age, disease, and such other hosts of evil states which are harmful. For nobody creates a prison house for himself and enters into it unless it be under duress. No one who is absolutely holy would accept this extremely unholy body as himself. And even if he had done something causing pain, he would voluntarily eschew it and accept what is pleasant. Besides, he would have remembered thus: “This wonderful sphere, that the universe is, has been created by me.” For all people clearly remember after accomplishing a notable act, “This has been done by me”. As a juggler withdraws at will and without effort the magic spread out by himself, so the embodied being also would be able to withdraw this creation at will. But as a matter of fact, the embodied being cannot easily do away even with his own body. Thus from the fact of non-perception of the performance of beneficial works and so on, it follows that the theory of tracing the world process to some conscious entity is unjustifiable. This is how the opponent thinks.
 </details>
 
 <details><summary>मूलम्</summary>
 
 अतस्सः स्वतन्त्रः कर्ता सन् हितमेवात्मनः सौमनस्यकरं कुर्यात् , नाहितं जन्ममरणजरारोगाद्यनेकानर्थजालम्। न हि कश्चिदपरतन्त्रो बन्धनागारमात्मनः कृत्वानुप्रविशति। न च स्वयमत्यन्तनिर्मलः सन् अत्यन्तमलिनं देहमात्मत्वेनोपेयात्। कृतमपि कथञ्चिद्यद्दुःखकरं तदिच्छया जह्यात्। सुखकरं चोपाददीत। स्मरेच्च — मयेदं जगद्बिम्बं विचित्रं विरचितमिति। सर्वो हि लोकः स्पष्टं कार्यं कृत्वा स्मरति — मयेदं कृतमिति। यथा च मायावी स्वयं प्रसारितां मायामिच्छया अनायासेनैवोपसंहरति, एवं शारीरोऽपीमां सृष्टिमुपसंहरेत्। स्वकीयमपि तावच्छरीरं शारीरो न शक्नोत्यनायासेनोपसंहर्तुम्। एवं हितक्रियाद्यदर्शनादन्याय्या चेतनाज्जगत्प्रक्रियेति गम्यते ॥ २१ ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अदिऩाल् अवऩ् स्वदन्दिरऩाग सॆय्गिऱवऩाग इरुन्दुगॊण्डु तऩक्कु हिदमाय् मऩसिऱ्कुप्पिडित्त तैये सॆय्दुगॊळ्वाऩे तविर, पिऱप्पु इऱप्पु मूप्पु पिणि मुदलिय अनेग अऩर्त्तक् कूट्टमाऩ अहिदत्तै सॆय्दुगॊळ्ळमाट्टाऩ्। परदन्दिरऩायिल्लाद ऎवऩुम् तऩक्कु सिऱैक्कट्टिडम् कट्टिक्कॊण्डु अदिल् पुगुन्दु कॊळ्वदिल्लैयल्लवा? ताऩ् वॆगु निर्मलमायिरुन्दु कॊण्डु वॆगु मलत्तोडु कूडिऩ तेहत्तै ताऩ् ऎऩ्ऱु ऎण्णवुम् माट्टाऩ्। एदोवॊरु कारणत्ताल् ऎण्णि विट्टालुम्, ऎदु तुक्कत्तैक् कॊडुक्किऱदो अदै ऎप्पडियावदु तऩ् इच्चैप्पडि विट्टुविडुवाऩ्। सुगत्तैक् कॊडुप्पदै ऎडुत्तुक् कॊळ्वाऩ्। इन्द विसित्तिरमायिरुक्कुम् जगत्तागिय पिम्बम् ऎऩ्ऩाल् उण्डाक्कप्पट्टदॆऩ्ऱु स्मरिप्पाऩ्; ऎल्ला जऩङ्ग ळुम् ऒरु कार्यत्तै सॆय्दुविट्टु इदु ऎऩ्ऩाल् सॆय्यप्पट्टदु ऎऩ्ऱु स्मरिक्किऱार् कळल्लवा? मायावि तऩ्ऩाल् काट्टप्पडुम् मायैयै तऩ् इच्चैयिऩा लेये ऎव्विद सिरममुमऩ्ऩियिल् ऎप्पडि उबसम्हारम् सॆय्दुविडुगिऱाऩो, अप्पडिये सारीरऩुम् इन्द स्रुष्टियै उबसम्हरिक्कवेण्डुम्। आऩाल् सारीरऩ् (जीवऩ्) तऩ् सरीरत्तैक्कूड सिरममऩ्ऩियिल् उबसम् हरिक्क मुडियविल्लै। इव्विदम् हिदत्तै सॆय्दु कॊळ्वदु मुदलियदु काणप्पडाददिऩाल् सेदऩऩिड मिरुन्दु जगत् उण्डाऩदु ऎऩ्बदु न्यायमिल्लै, ऎऩ्ऱु अऱियप्पडुगिऱदु।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -366,57 +315,41 @@ Vedāntin: Listen, how it is not stated. Name and form which constitute the seed
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
+भृत्यो राजादिना नियुक्तः स्वयमेव स्वस्यानर्थं कुर्वन्दृश्यते ततो विशिनष्टि -  
 **स्वतन्त्र इति ।**  
-भृत्यो राजादिना नियुक्तः स्वयम् एव स्वस्यानर्थं कुर्वन्दृश्यते ततो विशिनष्टि -  
-स्वतन्त्र इति ।  
-स्व-तन्त्रस्याप्यज्ञस्य स्वानर्थ-कारित्वं सम्भवति । ब्रह्मणस् तु सर्वज्ञस्य नैवम् इति भावः ।
+स्वतन्त्रस्याप्यज्ञस्य स्वानर्थकारित्वं सम्भवति । ब्रह्मणस्तु सर्वज्ञस्य नैवमिति भावः ।
 
-**आत्मन इति ।**  
-हितम् एव विभजते -  
-आत्मन इति ।
+हितमेव विभजते -  
+**आत्मन इति ।**
 
-**जन्मेति ।**  
 अहितं विशिनष्टि -  
-जन्मेति ।
+**जन्मेति ।**
 
-**नहीति ।**  
-जीवस्योपाध्य-विवेकात् परमात्माभेदमपश्यतो युक्तमनर्थ-कारित्वमित्याशङ्क्य तस्य परमात्मताननुभवे ऽपि परमात्मा जीवमात्माभिन्नमनुभवन्न तं बध्नीयाद् इत्याह -  
-नहीति ।
+जीवस्योपाध्यविवेकात्परमात्माभेदमपश्यतो युक्तमनर्थकारित्वमित्याशङ्क्य तस्य परमात्मताननुभवेऽपि परमात्मा जीवमात्माभिन्नमनुभवन्न तं बध्नीयादित्याह -  
+**नहीति ।**
 
-**नचेति ।**  
-मिथ्या-ज्ञानम् उक्त्वा तात्त्विको ऽनुप्रवेशो ऽपि नास्तीत्याशङ्क्यातात्त्विको ऽपि न स्याद् इत्याह -  
-नचेति ।
+मिथ्याज्ञानमुक्त्वा तात्त्विकोऽनुप्रवेशोऽपि नास्तीत्याशङ्क्यातात्त्विकोऽपि न स्यादित्याह -  
+**नचेति ।**
 
-**कृतम् अपीति ।**  
 लीलया परस्यात्मनो जगत्कर्तृत्वमित्याशङ्क्याह -  
-कृतम् अपीति ।
+**कृतमपीति ।**
 
-**स्मरेच् चेति ।**  
-स्मर्तृत्वम् अपि प्रसज्येत सर्वज्ञत्वाद् इत्याह -  
-स्मरेच् चेति ।
+स्मर्तृत्वमपि प्रसज्येत सर्वज्ञत्वादित्याह -  
+**स्मरेच्चेति ।**
 
+अनुभूते स्मृतिनियमाभावान्मैवमित्याशङ्क्य स्पष्टत्वेन स्मृतियोग्यमेतदतित्याह -  
 **सर्वो हीति ।**  
-अनुभूते स्मृति-नियमाभावान्मैवमित्याशङ्क्य स्पष्टत्वेन स्मृति-योग्यम् एतद् अतित्याह -  
-सर्वो हीति ।  
-न चेश्वरस्यास्त्येव स्मर्तृत्वं जीवे ऽपि तद् अभिन्ने तत्-प्रसङ्गाद् इति भावः ।
+न चेश्वरस्यास्त्येव स्मर्तृत्वं जीवेऽपि तदभिन्ने तत्प्रसङ्गादिति भावः ।
 
-**यथा चेति ।**  
-जगतो मायामयत्वाद् उक्त-दोषानवकाशात् तत्-परिहारार्थमधिकरणमनारभ्यमित्याशङ्क्याह -  
-यथा चेति ।
+जगतो मायामयत्वादुक्तदोषानवकाशात्तत्परिहारार्थमधिकरणमनारभ्यमित्याशङ्क्याह -  
+**यथा चेति ।**
 
-**स्वम् अपीति ।**  
-शारीरस्यापि क्वचिद् उपसंहर्तृत्वं दृष्टमित्यनिष्टापत्तिराहित्यमाशङ्‌क्याह -  
-स्वम् अपीति ।
+शारीरस्यापि क्वचिदुपसंहर्तृत्वं दृष्टमित्यनिष्टापत्तिराहित्यमाशङ्‌क्याह -  
+**स्वमपीति ।**
 
-**एवम् इति ।**  
-बुद्धि-पूर्व-कारी हितम् एवात्मनः सृजतीति न्यायविरोधाज्जीवाभिन्नाद् ब्रह्मणो विश्व-सृष्टि-वादिनः समन्वयस्यासिद्धिरित्युपसंहरति -  
-एवम् इति ।  
-ब्रह्मानिष्टस्य कार्य-प्रपञ्चस्य न कारणं, चेतनत्वे सति स्व-तन्त्रत्वात् , विवक्षितपुरुषवदिति भावः ॥ २१ ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अदिऩाल् अवऩ् स्वदन्दिरऩाग सॆय्गिऱवऩाग इरुन्दुगॊण्डु तऩक्कु हिदमाय् मऩसिऱ्कुप्पिडित्त तैये सॆय्दुगॊळ्वाऩे तविर, पिऱप्पु इऱप्पु मूप्पु पिणि मुदलिय अनेग अऩर्त्तक् कूट्टमाऩ अहिदत्तै सॆय्दुगॊळ्ळमाट्टाऩ्। परदन्दिरऩायिल्लाद ऎवऩुम् तऩक्कु सिऱैक्कट्टिडम् कट्टिक्कॊण्डु अदिल् पुगुन्दु कॊळ्वदिल्लैयल्लवा? ताऩ् वॆगु निर्मलमायिरुन्दु कॊण्डु वॆगु मलत्तोडु कूडिऩ तेहत्तै ताऩ् ऎऩ्ऱु ऎण्णवुम् माट्टाऩ्। एदोवॊरु कारणत्ताल् ऎण्णि विट्टालुम्, ऎदु तुक्कत्तैक् कॊडुक्किऱदो अदै ऎप्पडियावदु तऩ् इच्चैप्पडि विट्टुविडुवाऩ्। सुगत्तैक् कॊडुप्पदै ऎडुत्तुक् कॊळ्वाऩ्। इन्द विसित्तिरमायिरुक्कुम् जगत्तागिय पिम्बम् ऎऩ्ऩाल् उण्डाक्कप्पट्टदॆऩ्ऱु स्मरिप्पाऩ्; ऎल्ला जऩङ्ग ळुम् ऒरु कार्यत्तै सॆय्दुविट्टु इदु ऎऩ्ऩाल् सॆय्यप्पट्टदु ऎऩ्ऱु स्मरिक्किऱार् कळल्लवा? मायावि तऩ्ऩाल् काट्टप्पडुम् मायैयै तऩ् इच्चैयिऩा लेये ऎव्विद सिरममुमऩ्ऩियिल् ऎप्पडि उबसम्हारम् सॆय्दुविडुगिऱाऩो, अप्पडिये सारीरऩुम् इन्द स्रुष्टियै उबसम्हरिक्कवेण्डुम्। आऩाल् सारीरऩ् (जीवऩ्) तऩ् सरीरत्तैक्कूड सिरममऩ्ऩियिल् उबसम् हरिक्क मुडियविल्लै। इव्विदम् हिदत्तै सॆय्दु कॊळ्वदु मुदलियदु काणप्पडाददिऩाल् सेदऩऩिड मिरुन्दु जगत् उण्डाऩदु ऎऩ्बदु न्यायमिल्लै, ऎऩ्ऱु अऱियप्पडुगिऱदु।
+बुद्धिपूर्वकारी हितमेवात्मनः सृजतीति न्यायविरोधाज्जीवाभिन्नाद्ब्रह्मणो विश्वसृष्टिवादिनः समन्वयस्यासिद्धिरित्युपसंहरति -  
+**एवमिति ।**  
+ब्रह्मानिष्टस्य कार्यप्रपञ्चस्य न कारणं, चेतनत्वे सति स्वतन्त्रत्वात् , विवक्षितपुरुषवदिति भावः ॥ २१ ॥
 </details>
 </details>
 
@@ -432,9 +365,25 @@ Vedāntin: Listen, how it is not stated. Name and form which constitute the seed
 22. But the separate (Brahman, i.e. the Brahman separate from the individual souls) (is the creator); (the existence of which separate Brahman we learn) from the declaration of difference.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+But on account of the statement (in the Srutis) of difference (between the individual soul and Brahman) (Brahman the Creator is) something more (than the individual soul).
+
+अधिकं Something more तु but भेद-निर्देशात् on account of the statement of difference.
+
+‘But’ refutes the objection of the last Sutra.
+
+The Creator of the world is omniscient and omnipotent. As such He knows the unreality of the Jivahood and the world, and also His own non-attachment to them, being a mere witness. He has neither good nor evil. So his creating a world of good and evil is not objectionable. For the individual soul, however, there is good and evil so long as it is in ignorance. The Srutis clearly point out the difference between the individual soul and the Creator in texts like “The Âtman is to be realized” etc. (Brih. 2. 4. 5). All these differences, however, are based on imaginary distinctions due to ignorance. It is only when Knowledge dawns that the individual soul realizes its identity with Brahman. Then all plurality vanishes, and there is neither the individual soul nor the Creator. Thus the individual soul not being the creator of the world, the objection raised does not hold good.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अधिकं तु भेदनिर्देशात् ॥ २२ ॥
+</details>
+
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+
+२२. आदरॆ अधिकवाद (ब्रह्मवु स्पष्टवागिरुत्तदॆ). एकॆंदरॆ भेदनिर्दशविरुत्तदॆ.
 </details>
 
 <details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
@@ -464,13 +413,8 @@ Vedāntin: Listen, how it is not stated. Name and form which constitute the seed
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-सिद्धान्त-सूत्रम् अवतारयति -  
-अधिकं त्विति ।
-</details>
-
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
-
-೨೨. ಆದರೆ ಅಧಿಕವಾದ (ಬ್ರಹ್ಮವು ಸ್ಪಷ್ಟವಾಗಿರುತ್ತದೆ). ಏಕೆಂದರೆ ಭೇದನಿರ್ದಶವಿರುತ್ತದೆ.
+सिद्धान्तसूत्रमवतारयति -  
+**अधिकं त्विति ।**
 </details>
 </details>
 
@@ -498,9 +442,32 @@ The word 'but' discards the pūrvapaksha.
 We rather declare that that omniscient, omnipotent Brahman, whose essence is eternal pure cognition and freedom, and which is additional to, i. e. different from the embodied Self, is the creative principle of the world. The faults specified above, such as doing what is not beneficial, and the like, do not attach to that Brahman; for as eternal freedom is its characteristic nature, there is nothing either beneficial to be done by it or non-beneficial to be avoided by it. Nor is there any impediment to its knowledge and power; for it is omniscient and omnipotent. The embodied Self, on the other hand, is of a different nature, and to it the mentioned faults adhere. But then we do not declare it to be the creator of the world,
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: The word "but" rules out the opposite point of view. We speak of that entity as the creator of the universe which is by nature eternal, pure, intelligent, and which is something greater than, that is to say, different from the embodied being. With regard to that Brahman, the faults of not doing what is beneficial and the like cannot arise, for there is nothing beneficial to be achieved or harmful to be eschewed by that Brahman which is by nature eternally free. Nor is there anything to debar Its knowledge or power, since It is omniscient and omnipotent. But the embodied being is not of that kind. With regard to him can arise the fault of not doing what is beneficial and the like. But we do not call him the creator of the world.
+
+How can it be so?
+</details>
+
 <details><summary>मूलम्</summary>
 
 तुशब्दः पक्षं व्यावर्तयति। यत्सर्वज्ञं सर्वशक्ति ब्रह्म नित्यशुद्धबुद्धमुक्तस्वभावं शारीरादधिकमन्यत् , तत् वयं जगतः स्रष्टृ ब्रूमः। न तस्मिन्हिताकरणादयो दोषाः प्रसज्यन्ते। न हि तस्य हितं किञ्चित्कर्तव्यमस्ति, अहितं वा परिहर्तव्यम् , नित्यमुक्तस्वभावत्वात्। न च तस्य ज्ञानप्रतिबन्धः शक्तिप्रतिबन्धो वा क्वचिदप्यस्ति, सर्वज्ञत्वात्सर्वशक्तित्वाच्च। शारीरस्त्वनेवंविधः। तस्मिन्प्रसज्यन्ते हिताकरणादयो दोषाः। न तु तं वयं जगतः स्रष्टारं ब्रूमः ।
+</details>
+
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+
+**ब्रह्मवु जीवनिगिंत बेरॆ**
+
+तु ऎंब शब्दवु (ई पूर्व पक्षवन्नु तळ्ळिहाकुत्तदॆ. सर्वज्ञ सर्वशक्तियू नित्यशुद्ध बुद्धमुक्तस्वभाववुळ्ळद्दू आगिरुव, शारीरनि गिंत अधिकवाद ऎंदरॆ बेरॆयाद ब्रह्मविदॆयल्ल, अदन्नु नावु जगत्तिन सृष्ट ऎंदु हेळुत्तेवॆ. अदरल्लि हितवन्नु माडिकॊळ्ळदिरुवदे मुंताद दोषगळु अंटुवदिल्ल, एकॆंदरॆ अदक्कॆ माडिकॊळ्ळबेकाद यावदूंदु हितवू इरुवदिल्ल, तोलगिसिकॊळ्ळबेकाद यावदॊंदु अहितवू (इरुव) दिल्ल ; एकॆंदरॆ (अदु) नित्यमुक्तवाद स्वभाववुळ्ळद्दागिदॆ. अदक्कॆ ज्ञान प्रतिबद्धवागलि शक्तिप्रतिबद्धवागलि ऎल्लियू इरुवदिल्ल ; एकॆंदरॆ (अदु) सर्वज्ञवू सर्वशक्तिगळुळ्ळद्दू (आगिदॆ).
+
+आदरॆ शारीरनु इंथवनल्ल ; अवनिगॆ हिताकरणवे मुंताद दोष गळु अंटबहुदु. आदरॆ अवनु जगत्तिन श्रेष्टवॆंदु नावु हेळुवदिल्ल. इदु हेगॆ ? ऎंदरॆ भेदनिर्दशविरुवदरिंद, “ऎलॆ, आत्मनन्नु कंडु कॊळ्ळबेकु, श्रवणमाडबेकु, मननमाडबेकु, निदिध्यासनमाडबेकु' (बृ. २-४-५), “अवनन्ने हुडुकबेकु, अवनन्ने अरितुकॊळ्ळबेकु' (छां. ८-७-१), “आग, सोम्मनॆ, सत्तिनॊडनॆ सेरिकॊंडवनागुत्तानॆ" (छां.६-८-१), 'शारीर आत्मनु प्राज्ञनाद आत्मनिंद अन्सारूढनागि...." (बृ. ४-३-३५) - ऎंबी जातिय कर्तकर्मत्ववे मुंताद भेदनिर्दशवु जीवनिगिंत ब्रह्मवु अधिकवु ऎंदु तिळिसुत्तदॆ.
+
+1. श्रवणादिगळ कर्त जीवनु, कर्मवु परमात्मनु ; सायुवाग शरीरवन्नु बिट्टगलुववनु जीवनु, अवन मेलिद्दु नोडिकॊळ्ळुववनु परमात्मनु - हीगॆ ब्रह्मवु जीवनिगिंत बेरॆ ऎंदु श्रुतियल्लि तिळिसिद.
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+आऩाल् ऎऩ्ऱ सप्तम् (पूर्व) पक्षत्तै विलक्कुगिऱदु। सर्वक्ञमाय् सर्व सक्तियुळ्ळदाय् नित्यमाय् सुत्तमाय् अऱिवाय् विडुबट्ट स्वबाव मुळ्ळदाय् ऎन्द पिरह्मम् सारीरऩुक्कु अदिगमाय्-वेऱाग इरुक्किऱदो, अदै नाङ्गळ् जगत्तै स्रुष्टि सॆय्ददु ऎऩ्ऱु सॊल्गिऱोम्। अदऩिडत्तिल् हिदत्तै सॆय्याददु मुदलिय तोषङ्गळ् एऱ्पडादु। अदऱ्कु सॆय्दुगॊळ्ळ वेण्डियदाग हिदमो, विलक्क वेण्डियदाग अहिदमो, ऒऩ्ऱुम् किडैयादल्लवा, ऎप्पॊऴुदुम् विडुबट्ट स्वबावमुळ्ळदाल्। अदऱ्कु ञाऩत्तिऱ्कु इडैयूऱो, सक्तिक्कु इडैयूऱो ऒरु कालत्तिलुम् किडैयादु, सर्वक्ञमाऩदिऩालुम् सर्व सक्तियुळ्ळदिऩालुम्। सारीरऩो अव्विदमिल्लै; अवऩिडम् हिदत्तै सॆय्दु कॊळ्ळाददु मुदलिय तोषङ्गळ् एऱ्पडुम्। अवऩैयो नाङ्गळ् जगत्तिऩ् स्रुष्टिगर्त्तावाग सॊल्लविल्लै।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -512,59 +479,35 @@ We rather declare that that omniscient, omnipotent Brahman, whose essence is ete
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**तुशब्द इति ।**  
-तद् व्याचष्टे -  
-तुशब्द इति ।
+तद्व्याचष्टे -  
+**तुशब्द इति ।**
 
-**यत्सर्वज्ञम् इति ।**  
-यद् उक्तं हिताकरणादयो दोषा ब्रह्मणि प्रादुःष्युरिति, तत्राह -  
-यत्सर्वज्ञम् इति ।
+यदुक्तं हिताकरणादयो दोषा ब्रह्मणि प्रादुःष्युरिति, तत्राह -  
+**यत्सर्वज्ञमिति ।**
 
+तत्र हेतुमाह -  
 **नहीति ।**  
-तत्र हेतुम् आह -  
-नहीति ।  
-नित्य-मुक्तस्यापि ब्रह्मणो माया-शक्ति-योगाद् विश्व-निर्मातृत्वमविरुद्धम् इति भावः ।
+नित्यमुक्तस्यापि ब्रह्मणो मायाशक्तियोगाद्विश्वनिर्मातृत्वमविरुद्धमिति भावः ।
 
-**नचेति ।**  
-यत् तु कर्तृत्वेन स्मर्तृत्वेन च भवितव्यं स्वयम् एव चोपसंहर्तव्यम् इति, तत्राह -  
-नचेति ।
+यत्तु कर्तृत्वेन स्मर्तृत्वेन च भवितव्यं स्वयमेव चोपसंहर्तव्यमिति, तत्राह -  
+**नचेति ।**
 
-**सर्व-ज्ञात्वाद् इति ।**  
-क्वचिद् अपि ज्ञान-प्रतिबन्धो नेत्य्-अत्र हेतुम् आह -  
-सर्व-ज्ञात्वाद् इति ।
+क्वचिदपि ज्ञानप्रतिबन्धो नेत्यत्र हेतुमाह -  
+**सर्वज्ञात्वादिति ।**
 
-**सर्व-शक्तित्वाच् चेति ।**  
-क्वचिद् अपि शक्ति-प्रतिबन्धो नास्तीत्य्-अत्रापि हेतुम् आह -  
-सर्व-शक्तित्वाच् चेति ।
+क्वचिदपि शक्तिप्रतिबन्धो नास्तीत्यत्रापि हेतुमाह -  
+**सर्वशक्तित्वाच्चेति ।**
 
-**शारीरस्त्व् इति ।**  
-तर्हि क्वचिद् अपि ज्ञान-प्रतिबन्धाद्य्-अभावाद् अस्मद्-आदिष्वपि स्मरणादि-प्रसक्तिर् इत्य् आशङ्क्याह -  
-शारीरस्त्व् इति ।
+तर्हि क्वचिदपि ज्ञानप्रतिबन्धाद्यभावादस्मदादिष्वपि स्मरणादिप्रसक्तिरित्याशङ्क्याह -  
+**शारीरस्त्विति ।**
 
-**न त्विति ।**  
 तदभेदात्परस्मिन्नपि स्रष्टरि तेषां प्रसक्तिमाशङ्क्योक्तम् -  
-न त्विति ।
+**न त्विति ।**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 तदनन्यत्वमित्यनेन जीवब्रह्मणोर्भेदस्य मिथ्यात्वसूचनेन स्वरूपैक्यं विवक्षितम् । तदाक्षिप्यत इति सङ्गतिः । जीवब्रह्मणोरैक्ये हि हिताहितादिकं जीवगतम् ईश्वरस्यैवेति सर्वज्ञः सर्वशक्तिरीश्वरो जीवाहिलं न सृजेत् । न च प्रमादकृता स्वाहितसृष्टीरीश्वरस्य सम्भवति । स सर्वज्ञत्वात् सृष्टमप्यहितं सर्वशक्तित्वादेवोपसंहरेत, हितमेव च सृजेत् । न चेष्टापत्तिः । प्रपञ्चवैचित्र्यानुपलम्भप्रसङ्गादित्येवमादिदोषाः जीवब्रह्मणोर्धर्माणामैक्यापादितं साङ्कर्यमुपजीव्य प्रवर्तन्ते । तथा चोक्तदोषापत्तिरूपतर्कवाध्यो भवति वा न वा वेदान्तानां प्रत्यग्ब्रह्मैक्यसमन्वय इति सन्देहे उक्तदोषपरिहारासम्भवात् बाध्य एवेति पूर्वपक्षमाह—चेतनाद्धीति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-आऩाल् ऎऩ्ऱ सप्तम् (पूर्व) पक्षत्तै विलक्कुगिऱदु। सर्वक्ञमाय् सर्व सक्तियुळ्ळदाय् नित्यमाय् सुत्तमाय् अऱिवाय् विडुबट्ट स्वबाव मुळ्ळदाय् ऎन्द पिरह्मम् सारीरऩुक्कु अदिगमाय्-वेऱाग इरुक्किऱदो, अदै नाङ्गळ् जगत्तै स्रुष्टि सॆय्ददु ऎऩ्ऱु सॊल्गिऱोम्। अदऩिडत्तिल् हिदत्तै सॆय्याददु मुदलिय तोषङ्गळ् एऱ्पडादु। अदऱ्कु सॆय्दुगॊळ्ळ वेण्डियदाग हिदमो, विलक्क वेण्डियदाग अहिदमो, ऒऩ्ऱुम् किडैयादल्लवा, ऎप्पॊऴुदुम् विडुबट्ट स्वबावमुळ्ळदाल्। अदऱ्कु ञाऩत्तिऱ्कु इडैयूऱो, सक्तिक्कु इडैयूऱो ऒरु कालत्तिलुम् किडैयादु, सर्वक्ञमाऩदिऩालुम् सर्व सक्तियुळ्ळदिऩालुम्। सारीरऩो अव्विदमिल्लै; अवऩिडम् हिदत्तै सॆय्दु कॊळ्ळाददु मुदलिय तोषङ्गळ् एऱ्पडुम्। अवऩैयो नाङ्गळ् जगत्तिऩ् स्रुष्टिगर्त्तावाग सॊल्लविल्लै।
-</details>
-
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
-
-**ಬ್ರಹ್ಮವು ಜೀವನಿಗಿಂತ ಬೇರೆ**
-
-ತು ಎಂಬ ಶಬ್ದವು (ಈ ಪೂರ್ವ ಪಕ್ಷವನ್ನು ತಳ್ಳಿಹಾಕುತ್ತದೆ. ಸರ್ವಜ್ಞ ಸರ್ವಶಕ್ತಿಯೂ ನಿತ್ಯಶುದ್ಧ ಬುದ್ಧಮುಕ್ತಸ್ವಭಾವವುಳ್ಳದ್ದೂ ಆಗಿರುವ, ಶಾರೀರನಿ ಗಿಂತ ಅಧಿಕವಾದ ಎಂದರೆ ಬೇರೆಯಾದ ಬ್ರಹ್ಮವಿದೆಯಲ್ಲ, ಅದನ್ನು ನಾವು ಜಗತ್ತಿನ ಸೃಷ್ಟ ಎಂದು ಹೇಳುತ್ತೇವೆ. ಅದರಲ್ಲಿ ಹಿತವನ್ನು ಮಾಡಿಕೊಳ್ಳದಿರುವದೇ ಮುಂತಾದ ದೋಷಗಳು ಅಂಟುವದಿಲ್ಲ, ಏಕೆಂದರೆ ಅದಕ್ಕೆ ಮಾಡಿಕೊಳ್ಳಬೇಕಾದ ಯಾವದೂಂದು ಹಿತವೂ ಇರುವದಿಲ್ಲ, ತೋಲಗಿಸಿಕೊಳ್ಳಬೇಕಾದ ಯಾವದೊಂದು ಅಹಿತವೂ (ಇರುವ) ದಿಲ್ಲ ; ಏಕೆಂದರೆ (ಅದು) ನಿತ್ಯಮುಕ್ತವಾದ ಸ್ವಭಾವವುಳ್ಳದ್ದಾಗಿದೆ. ಅದಕ್ಕೆ ಜ್ಞಾನ ಪ್ರತಿಬದ್ಧವಾಗಲಿ ಶಕ್ತಿಪ್ರತಿಬದ್ಧವಾಗಲಿ ಎಲ್ಲಿಯೂ ಇರುವದಿಲ್ಲ ; ಏಕೆಂದರೆ (ಅದು) ಸರ್ವಜ್ಞವೂ ಸರ್ವಶಕ್ತಿಗಳುಳ್ಳದ್ದೂ (ಆಗಿದೆ).
-
-ಆದರೆ ಶಾರೀರನು ಇಂಥವನಲ್ಲ ; ಅವನಿಗೆ ಹಿತಾಕರಣವೇ ಮುಂತಾದ ದೋಷ ಗಳು ಅಂಟಬಹುದು. ಆದರೆ ಅವನು ಜಗತ್ತಿನ ಶ್ರೇಷ್ಟವೆಂದು ನಾವು ಹೇಳುವದಿಲ್ಲ. ಇದು ಹೇಗೆ ? ಎಂದರೆ ಭೇದನಿರ್ದಶವಿರುವದರಿಂದ, “ಎಲೆ, ಆತ್ಮನನ್ನು ಕಂಡು ಕೊಳ್ಳಬೇಕು, ಶ್ರವಣಮಾಡಬೇಕು, ಮನನಮಾಡಬೇಕು, ನಿದಿಧ್ಯಾಸನಮಾಡಬೇಕು' (ಬೃ. ೨-೪-೫), “ಅವನನ್ನೇ ಹುಡುಕಬೇಕು, ಅವನನ್ನೇ ಅರಿತುಕೊಳ್ಳಬೇಕು' (ಛಾಂ. ೮-೭-೧), “ಆಗ, ಸೋಮ್ಮನೆ, ಸತ್ತಿನೊಡನೆ ಸೇರಿಕೊಂಡವನಾಗುತ್ತಾನೆ" (ಛಾಂ.೬-೮-೧), 'ಶಾರೀರ ಆತ್ಮನು ಪ್ರಾಜ್ಞನಾದ ಆತ್ಮನಿಂದ ಅನ್ಸಾರೂಢನಾಗಿ...." (ಬೃ. ೪-೩-೩೫) - ಎಂಬೀ ಜಾತಿಯ ಕರ್ತಕರ್ಮತ್ವವೇ ಮುಂತಾದ ಭೇದನಿರ್ದಶವು ಜೀವನಿಗಿಂತ ಬ್ರಹ್ಮವು ಅಧಿಕವು ಎಂದು ತಿಳಿಸುತ್ತದೆ.
-
-1. ಶ್ರವಣಾದಿಗಳ ಕರ್ತ ಜೀವನು, ಕರ್ಮವು ಪರಮಾತ್ಮನು ; ಸಾಯುವಾಗ ಶರೀರವನ್ನು ಬಿಟ್ಟಗಲುವವನು ಜೀವನು, ಅವನ ಮೇಲಿದ್ದು ನೋಡಿಕೊಳ್ಳುವವನು ಪರಮಾತ್ಮನು - ಹೀಗೆ ಬ್ರಹ್ಮವು ಜೀವನಿಗಿಂತ ಬೇರೆ ಎಂದು ಶ್ರುತಿಯಲ್ಲಿ ತಿಳಿಸಿದ.
 </details>
 </details>
 
@@ -595,26 +538,16 @@ on account of 'the declaration of difference.' For scriptural passages (such as,
 And if it be objected that there are other passages declaratory of non-difference (for instance, 'That art thou'), and that difference and non-difference cannot co-exist because contradictory, we reply that the possibility of the co-existence of the two is shown by the parallel instance of the universal ether and the ether limited by a jar.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+"On account of the declaration of difference" in, "The Self, my dear, is to be realized—to be heard of, reflected on, and profoundly meditated upon" (Bṛ. II. iv. 5), "He is to be searched for, He is to be inquired into" (Ch. VIII. vii. 1), "O amiable one, he then becomes unified with Existence" (Ch. VI. viii. 1), "the Self that is in the body, being presided over by the Supreme Self" (Bṛ. IV. iii. 35). Such statements, mentioning the differences of the agent, object, etc., show that Brahman is greater than the individual soul.
+
+Opponent: Has not the declaration of non-difference also been cited as in, "That thou art" (Ch. VI. viii. 7) and similar texts? How can both difference and non-difference be possible, they being contradictory?
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुत एतत् ? भेदनिर्देशात् — ‘आत्मा वा अरे द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यः’ (बृ. उ. २। ४। ५) ‘सोऽन्वेष्टव्यः स विजिज्ञासितव्यः’ (छा. उ. ८। ७। १) ‘सता सोम्य तदा सम्पन्नो भवति’ (छा. उ. ६। ८। १) ‘शारीर आत्मा प्राज्ञेनात्मनान्वारूढः’ (बृ. उ. ४। ३। ३५) इत्येवंजातीयकः कर्तृकर्मादिभेदनिर्देशो जीवादधिकं ब्रह्म दर्शयति। नन्वभेदनिर्देशोऽपि दर्शितः — ‘तत्त्वमसि’ इत्येवंजातीयकः। कथं भेदाभेदौ विरुद्धौ सम्भवेताम् ? नैष दोषः, आकाशघटाकाशन्यायेनोभयसम्भवस्य तत्र तत्र प्रतिष्ठापितत्वात् ।
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**कुत इति ।**  
-सत्यभेदे दर्शित-व्यवस्थानुपपत्तिर् इति शङ्कते -  
-कुत इति ।
-
-**भेद-निर्देशाद् इति ।**  
-सूत्रावयवं हेतुमवतार्थ व्याचष्टे -  
-भेद-निर्देशाद् इति ।  
-कर्तृ-कर्मादीत्यादि-शब्दो व्यक्ति-भेद-विषयः । सर्वस्यापि जीव-ब्रह्मणोर् भेद-निर्देशस्य कर्तृ-कर्मान्तर्भावात् ।
-</details>
-
-<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
-
-भवेयुरेते दोषाः, यदि जीवब्रह्मणोरैक्येऽपि साङ्कर्यमपरिहार्यं भवेत्, न तु तदस्ति । यथा ह्येकस्यैवाकाशस्य घटाद्युपाधिकल्पितभेदात् धर्माणामल्पत्वमहत्त्वादीनां व्यवस्था । यथा वकस्यैव मुखस्य दर्पणाद्युपाधिकृतबिम्बप्रतिबिम्बभावेन भेदात् मलिनत्वावदातत्वादिधर्मव्यवस्था, तथैकस्यैव चैतन्यस्याविद्यकजीवेश्वरभावेन भेदस्यानादिसिद्धतया संसारित्वसर्वस्रष्टृत्वादिवर्माः व्यवस्थिता एव । तथा च हिताहितप्राप्त्यादिरूपः संसारो जीवस्यैव, सर्वज्ञत्वं सर्वस्रष्टृत्वमित्येवमादयो धर्मा ईश्वरस्यैवेति स्वाहितकारित्वादेरीश्वरे अप्रसङ्गानोक्तदोषः । अमुमेव चाविद्यकभेदमभिप्रेत्य ऽआत्मा वा अरे द्रष्टव्यऽ इत्यादौ कर्तृकर्मभावादिनिर्देशः नाहं सर्वज्ञ इत्यादिलौकिकव्यवहारश्च । ननु, चायं जीवेश्वरविभागः पारमार्थिक एव किं न स्यादत आह—अपि चेति । उपक्रमाद्यनेकतातपर्यलिङ्गोपेतैस्तत्त्वमसीत्यादिवाक्यैरभेदे अवधारिते क्वचिदन्यपरेभ्यो वाक्येभ्यः प्रतीयमानो भेदो लौकिकप्रमाणावगत एवाविद्यको भविष्यति । दर्शयति च श्रुतिर्मायाममयत्वं भेदस्य ऽजीवेशावाभासेन करोतिऽ ऽमाया चाविद्या च स्वयमेव भवति । अस्मान्मायी सृजते विश्वमेतम् तस्मिश्चान्यो मायया सन्निरुद्धऽ इति ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -625,6 +558,30 @@ And if it be objected that there are other passages declaratory of non-differenc
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 "तत् त्वम् असि" (अदुवाय् नी इरुक्किऱाय्) ऎऩ्बदु पोलुळ्ळ पेदमिल्लाददै कुऱिप्पिडुवदुम् काट्टप्पट्टिरुक्किऱदे? ( ऒऩ्ऱुक्कॊऩ्ऱु) विरोदमाऩ पेदम्, अबेदम् इरण्डुम् ऎप्पडि सम्बविक्क मुडियुम्? इदु तोषमल्ल, (पॆरिय) आगासम्, कुडत्तिल् आगासम् ऎऩ्ऱ नियायप्पडि इरण्डुम् सम्बविक्कुमॆऩ्ऱु आङ्गाङ्गु उऱुदिप्पडुत्तियिरुप्पदाल्।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+सत्यभेदे दर्शितव्यवस्थानुपपत्तिरिति शङ्कते -  
+**कुत इति ।**
+
+सूत्रावयवं हेतुमवतार्थ व्याचष्टे -  
+**भेदनिर्देशादिति ।**  
+कर्तृकर्मादीत्यादिशब्दो व्यक्तिभेदविषयः । सर्वस्यापि जीवब्रह्मणोर्भेदनिर्देशस्य कर्तृकर्मान्तर्भावात् ।
+
+इदानीं पूर्ववादी पूर्वोक्तं स्मारयन्भेदनिर्देशस्यासाधकत्वमाशङ्कते -  
+**नन्विति ।**
+
+तुल्यबलतया द्वयोरपि निर्देशयोः साधकत्वमाशङ्क्याह -  
+**कथमिति ।**
+
+वास्तवमेकत्वमौपाधिकं नानात्वमित्युभयनिर्देशोपपत्तिरिति परिहरति -  
+**नैष दोष इति ।**
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+भवेयुरेते दोषाः, यदि जीवब्रह्मणोरैक्येऽपि साङ्कर्यमपरिहार्यं भवेत्, न तु तदस्ति । यथा ह्येकस्यैवाकाशस्य घटाद्युपाधिकल्पितभेदात् धर्माणामल्पत्वमहत्त्वादीनां व्यवस्था । यथा वकस्यैव मुखस्य दर्पणाद्युपाधिकृतबिम्बप्रतिबिम्बभावेन भेदात् मलिनत्वावदातत्वादिधर्मव्यवस्था, तथैकस्यैव चैतन्यस्याविद्यकजीवेश्वरभावेन भेदस्यानादिसिद्धतया संसारित्वसर्वस्रष्टृत्वादिवर्माः व्यवस्थिता एव । तथा च हिताहितप्राप्त्यादिरूपः संसारो जीवस्यैव, सर्वज्ञत्वं सर्वस्रष्टृत्वमित्येवमादयो धर्मा ईश्वरस्यैवेति स्वाहितकारित्वादेरीश्वरे अप्रसङ्गानोक्तदोषः । अमुमेव चाविद्यकभेदमभिप्रेत्य ऽआत्मा वा अरे द्रष्टव्यऽ इत्यादौ कर्तृकर्मभावादिनिर्देशः नाहं सर्वज्ञ इत्यादिलौकिकव्यवहारश्च । ननु, चायं जीवेश्वरविभागः पारमार्थिक एव किं न स्यादत आह—अपि चेति । उपक्रमाद्यनेकतातपर्यलिङ्गोपेतैस्तत्त्वमसीत्यादिवाक्यैरभेदे अवधारिते क्वचिदन्यपरेभ्यो वाक्येभ्यः प्रतीयमानो भेदो लौकिकप्रमाणावगत एवाविद्यको भविष्यति । दर्शयति च श्रुतिर्मायाममयत्वं भेदस्य ऽजीवेशावाभासेन करोतिऽ ऽमाया चाविद्या च स्वयमेव भवति । अस्मान्मायी सृजते विश्वमेतम् तस्मिश्चान्यो मायया सन्निरुद्धऽ इति ।
 </details>
 </details>
 
@@ -647,9 +604,34 @@ And if it be objected that there are other passages declaratory of non-differenc
 Moreover, as soon as, in consequence of the declaration of non-difference contained in such passages as 'that art thou.' the consciousness of non-difference arises in us, the transmigratory state of the individual soul and the creative quality of Brahman vanish at once, the whole phenomenon of plurality, which springs from wrong knowledge, being sublated by perfect knowledge, and what becomes then of the creation and the faults of not doing what is beneficial, and the like? For that this entire apparent world, in which good and evil actions are done, &c., is a mere illusion, owing to the non-discrimination of (the Self's) limiting adjuncts, viz. a body, and so on, which spring from name and form the presentations of Nescience, and does in reality not exist at all, we have explained more than once. The illusion is analogous to the mistaken notion we entertain as to the dying, being born, being hurt, &c. of ourselves (our Selfs; while in reality the body only dies, is born, &c.). And with regard to the state in which the appearance of plurality is not yet sublated, it follows from passages declaratory of such difference (as, for instance, 'That we must search for,' &c.) that Brahman is superior to the individual soul; whereby the possibility of faults adhering to it is excluded.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: That is no defect; for we have established the possibility of this in the relevant places on the analogy of the cosmic space and the little bits of space in pots etc. Moreover, when the idea of non-difference is generated by such declaration of identity as "That thou art", then the transmigratoriness of the individual is removed as also the creatorship of Brahman; for all dualistic dealings, brought about by unreal ignorance, get sublated by right knowledge. Then in that state where can creation come from, and from where the defects like non-accomplishment of beneficial results? We have stated more than once that the mundane existence, characterized by the non-accomplishment of beneficial results etc., is an error arising from the non-recognition of the difference (from the soul) of the limiting adjunct constituted by the assemblage of body and senses which are a creation of name and form called up by ignorance. It does not exist in reality. This (false notion) is of a piece with the notions that one has birth, death, injury, wound, etc. But so long as the dualistic dealings persist, the superiority of Brahman (to the individual) known from texts like, "He is to be sought for, He is to be inquired into" (Ch. VIII. vii. 1) rules out the presumption of such faults attaching to Brahman as the non-accomplishment of beneficial results etc.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च यदा ‘तत्त्वमसि’ इत्येवंजातीयकेनाभेदनिर्देशेनाभेदः प्रतिबोधितो भवति; अपगतं भवति तदा जीवस्य संसारित्वं ब्रह्मणश्च स्रष्टृत्वम्। समस्तस्य मिथ्याज्ञानविजृम्भितस्य भेदव्यवहारस्य सम्यग्ज्ञानेन बाधितत्वात्। तत्र कुत एव सृष्टिः कुतो वा हिताकरणादयो दोषाः। अविद्याप्रत्युपस्थापितनामरूपकृतकार्यकरणसङ्घातोपाध्यविवेककृता हि भ्रान्तिर्हिताकरणादिलक्षणः संसारः, न तु परमार्थतोऽस्तीत्यसकृदवोचाम — जन्ममरणच्छेदनभेदनाद्यभिमानवत्। अबाधिते तु भेदव्यवहारे ‘सोऽन्वेष्टव्यः स विजिज्ञासितव्यः’ इत्येवंजातीयकेन भेदनिर्देशेनावगम्यमानं ब्रह्मणोऽधिकत्वं हिताकरणादिदोषप्रसक्तिं निरुणद्धि ॥ २२ ॥
+</details>
+
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+
+**भेदाभेदव्यवहारवु विरुद्धवल्ल**
+
+(आक्षेप) :- 'अदे नीनु” (छां. ६-८-७) ऎंबी जातिय अभेदनिर्दॆशनवन्नू (नावु) तोरिसिद्धवल्ल ! (ऒंदक्कॊंदु) विरुद्द वाद भेदाभेदगळु हेगॆ (ऒंदे कडॆयल्लि ) इद्दावु ?
+
+(परिहार) :- इदु दोषवल्ल. एकॆंदरॆ आकाश, घटाकाश - इवु गळ दृष्टांतदिंद (भेद, अभेद) ऎरडू इरबहुदॆंबुदन्नू, अल्लल्लि साधिसिकॊट्टिरुत्तेवॆ. इदल्लदॆ यावाग 'अदे नीनु' ऎंबी जातिय अभेदनिर्दॆशदिंद अभेदवन्नु तिळिसलागुवदो आग जीवन संसारित्ववू ब्रह्मद स्पष्टत्ववू होगिबिट्टिरुत्तदॆ. एकॆंदरॆ मिथ्याज्ञानदिंद हरडि कॊंडिरुव ऎल्ला भेदव्यवहारवू (आग) सम्यग्ज्ञानदिंद बाधितवागि बिट्टिरुत्तदॆ. आग सृष्टियल्लियदु ? हिताकरणवे मुंताद दोषगळु दरू ऎल्लि ?” अविद्यॆयु तंदॊड्डिरुव नामरूपगळिंदाद कार्यकरण संघातवॆंब उपाधियिंद विंगडिसिकॊळ्ळदॆ इरुवदरिंद आद भ्रांतिये
+
+हिताकरणादिरूपद संसारवे हॊरतु (अदु) परमार्थवागिरुवदिल्ल ऎंदु हलवु बारि हेळिरुत्तेवॆ. हुट्टुवदु, सायुवदु, कत्तरिसल्पडु वदु, सीळल्पडुवदु - मुंताद अभिमानगळंतॆये इदु.' आदरॆ भेद व्यवहारवु बाधितवल्लदॆ इरुवाग अवनन्नु हुडुकबेकु, अवनन्ने अरितुकॊळ्ळबेकु' (छां. ८-७-१) ऎंबी जातिय भेदनिर्दॆशनदिंद ब्रह्मवु बेरॆ ऎंदु गॊत्तागुवदरिंद (आ भेदवु) हिताकरणादिदोषगळु अंटदंतॆ तडॆगट्टुत्तदॆ.
+
+1. भेदवु अपरमार्थवागिरुवदरिंद भेदाभेदविरोधविल्ल. पीठिकॆयन्नु नोडि.
+2. भेदव्यवहारवे बाधितवागिरुवाग संसारित्व, हिताकरण - मुंताद भेदगळु इरुवदक्कॆ कारणविल्ल ऎंदु भाव.
+1. देहाभिमानदिंद जननमरणादिगळ व्यवहारवागुवंतॆ कार्यकरण संघाताभिमानदिंदले सृष्टि, हिताकरण - मुंताद व्यवहारवागुवदु - ऎंदु अभिप्राय. मॊदलनॆयदु भ्रांतिजन्यवॆंबुदन्नु पूर्वपक्षियु ऒप्पुत्तान. अदरंतॆये सृष्मादिव्यवहारवू भ्रांतियागबहुदागिदॆ ऎंदु भाव.७६२
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम् "तत्त्वम् असि" ऎऩ्बदु पोलुळ्ळ अबेदम् कुऱिप्पिडुवदिऩाल् ऎप्पॊऴुदु अबेदम् अऱिविक्कप्पट्टुविडुगिऱदो, अप्पॊऴुदु जीवऩुक्कु संसारित्तऩ्मैयुम् पिरह्मत्तिऱ्कु स्रुष्टि सॆय्युम् तऩ्मैयुम् विलगिविडुगिऩ्ऱऩ। मित्यैयाऩ अक्ञाऩत् तिऩाल् पादिक्कप्पट्टुविट्टबडियाल् अन्द निलैयिल् ऎङ्गिरुन्दुदाऩ् स्रुष्टियो ऎङ्गिरुन्दु ताऩ् हिदत्तै सॆय्दुगॊळ्ळाददु मुदलिय तोषङ्गळो एऱ्पड मुडियुम्? अवित्यैयिऩाल् एऱ्पट्ट नाम रूबङ्गळाल् सॆय्यप्पट्टिरुक्किऱ कार्यम् (सरीरम्) करणम् (इन्दिरि यङ्गळ्) इवैगळिऩ् कूट्टमागिऱ उबादियिलिरुन्दु पिरित्तऱियाददिऩाल् एऱ्पट्ट पिरान्दियल्लवा हिदत्तै सॆय्दु कॊळ्ळाददु मुदलियदै लक्षणमायुळ्ळ संसारम् ऎऩ्बदु; वास्तवत्तिलो अदु किडैयादु ऎऩ्ऱु अडिक्कडि सॊल्लियिरुक्किऱोम्। पिऱप्पु इऱप्पु वॆट्टु पिळप्पु मुदलियदिल् अबिमाऩम् पोल पेद व्यवहारम् पादिक्कप्पडामलिरुक्कैयिलो, अवर् तेड वेण्डियवर्, अवर् नऩ्गु अऱिय वेण्डियवर्” ऎऩ्बदु पोलुळ्ळ पेदत्तैक् कुऱिप्पिडुवदाल् अऱियप्पडुगिऱ पिरह्मत्तिऩ् अदिगत् (वेऱाग इरुक्कुम्) तऩ्मै हिदत्तै सॆय्दु कॊळ्ळाददु मुदलिय तोषम् एऱ्पडुवदैत् तडुत्तुविडुगिऱदु। (२२)
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -679,57 +661,20 @@ Moreover, as soon as, in consequence of the declaration of non-difference contai
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**नन्व् इति ।**  
-इदानीं पूर्व-वादी पूर्वोक्तं स्मारयन्भेद-निर्देशस्यासाधकत्वमाशङ्कते -  
-नन्व् इति ।
+इतश्च ब्रह्मगतं स्रष्टृत्वं जीवगतं वा हिताकरणादि परस्परं न सम्भवतीत्याह -  
+**अपि चेति ।**
 
-**कथम् इति ।**  
-तुल्य-बलतया द्वयोर् अपि निर्देशयोः साधकत्वमाशङ्क्याह -  
-कथम् इति ।
+तत्त्वमसीति वाक्यार्थज्ञानादूर्ध्वमभेदावगमाद्ब्रह्मणः स्वष्टृत्वं जीवस्य तस्य हिताकरणादि ब्रह्मणः स्यादिति वा प्रागेव वा तदवगमादिति विकल्प्याद्ये दोषमाह -  
+**यदेति ।**
 
-**नैष दोष इति ।**  
-वास्तवमेकत्वमौपाधिकं नानात्वमित्य् उभय-निर्देशोपपत्तिर् इति परिहरति -  
-नैष दोष इति ।
+भेदव्यवहारस्य भिथ्याज्ञानविजृम्भितत्वमसिद्धमित्याशङ्क्याह -  
+**अविद्येति ।**
 
-**अपि चेति ।**  
-इतश् च ब्रह्म-गतं स्रष्टृत्वं जीव-गतं वा हिताकरणादि परस्परं न सम्भवतीत्याह -  
-अपि चेति ।
+कार्यकरणाविवेककृता भ्रान्तिरित्यत्र दृष्टान्तमाह -  
+**जन्मेति ।**
 
-**यद् एति ।**  
-तत्त्वम् असीति वाक्यार्थ-ज्ञानाद् ऊर्ध्वमभेदावगमाद् ब्रह्मणः स्वष्टृत्वं जीवस्य तस्य हिता-करणादि ब्रह्मणः स्याद् इति वा प्राग् एव वा तद् अवगमाद् इति विकल्प्याद्ये दोषम् आह -  
-यद् एति ।
-
-**अविद्येति ।**  
-भेद-व्यवहारस्य भिथ्याज्ञानविजृम्भितत्वमसिद्धमित्याशङ्क्याह -  
-अविद्येति ।
-
-**जन्मेति ।**  
-कार्य-करणाविवेक-कृता भ्रान्तिरित्यत्र दृष्टान्तम् आह -  
-जन्मेति ।
-
-**अबाधिते त्विति ॥ २२ ॥**  
 द्वितीयं प्रत्याह -  
-अबाधिते त्विति ॥ २२ ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-मेलुम् "तत्त्वम् असि" ऎऩ्बदु पोलुळ्ळ अबेदम् कुऱिप्पिडुवदिऩाल् ऎप्पॊऴुदु अबेदम् अऱिविक्कप्पट्टुविडुगिऱदो, अप्पॊऴुदु जीवऩुक्कु संसारित्तऩ्मैयुम् पिरह्मत्तिऱ्कु स्रुष्टि सॆय्युम् तऩ्मैयुम् विलगिविडुगिऩ्ऱऩ। मित्यैयाऩ अक्ञाऩत् तिऩाल् पादिक्कप्पट्टुविट्टबडियाल् अन्द निलैयिल् ऎङ्गिरुन्दुदाऩ् स्रुष्टियो ऎङ्गिरुन्दु ताऩ् हिदत्तै सॆय्दुगॊळ्ळाददु मुदलिय तोषङ्गळो एऱ्पड मुडियुम्? अवित्यैयिऩाल् एऱ्पट्ट नाम रूबङ्गळाल् सॆय्यप्पट्टिरुक्किऱ कार्यम् (सरीरम्) करणम् (इन्दिरि यङ्गळ्) इवैगळिऩ् कूट्टमागिऱ उबादियिलिरुन्दु पिरित्तऱियाददिऩाल् एऱ्पट्ट पिरान्दियल्लवा हिदत्तै सॆय्दु कॊळ्ळाददु मुदलियदै लक्षणमायुळ्ळ संसारम् ऎऩ्बदु; वास्तवत्तिलो अदु किडैयादु ऎऩ्ऱु अडिक्कडि सॊल्लियिरुक्किऱोम्। पिऱप्पु इऱप्पु वॆट्टु पिळप्पु मुदलियदिल् अबिमाऩम् पोल पेद व्यवहारम् पादिक्कप्पडामलिरुक्कैयिलो, अवर् तेड वेण्डियवर्, अवर् नऩ्गु अऱिय वेण्डियवर्” ऎऩ्बदु पोलुळ्ळ पेदत्तैक् कुऱिप्पिडुवदाल् अऱियप्पडुगिऱ पिरह्मत्तिऩ् अदिगत् (वेऱाग इरुक्कुम्) तऩ्मै हिदत्तै सॆय्दु कॊळ्ळाददु मुदलिय तोषम् एऱ्पडुवदैत् तडुत्तुविडुगिऱदु। (२२)
-</details>
-
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
-
-**ಭೇದಾಭೇದವ್ಯವಹಾರವು ವಿರುದ್ಧವಲ್ಲ**
-
-(ಆಕ್ಷೇಪ) :- 'ಅದೇ ನೀನು” (ಛಾಂ. ೬-೮-೭) ಎಂಬೀ ಜಾತಿಯ ಅಭೇದನಿರ್ದೆಶನವನ್ನೂ (ನಾವು) ತೋರಿಸಿದ್ಧವಲ್ಲ ! (ಒಂದಕ್ಕೊಂದು) ವಿರುದ್ದ ವಾದ ಭೇದಾಭೇದಗಳು ಹೇಗೆ (ಒಂದೇ ಕಡೆಯಲ್ಲಿ ) ಇದ್ದಾವು ?
-
-(ಪರಿಹಾರ) :- ಇದು ದೋಷವಲ್ಲ. ಏಕೆಂದರೆ ಆಕಾಶ, ಘಟಾಕಾಶ - ಇವು ಗಳ ದೃಷ್ಟಾಂತದಿಂದ (ಭೇದ, ಅಭೇದ) ಎರಡೂ ಇರಬಹುದೆಂಬುದನ್ನೂ, ಅಲ್ಲಲ್ಲಿ ಸಾಧಿಸಿಕೊಟ್ಟಿರುತ್ತೇವೆ. ಇದಲ್ಲದೆ ಯಾವಾಗ 'ಅದೇ ನೀನು' ಎಂಬೀ ಜಾತಿಯ ಅಭೇದನಿರ್ದೆಶದಿಂದ ಅಭೇದವನ್ನು ತಿಳಿಸಲಾಗುವದೋ ಆಗ ಜೀವನ ಸಂಸಾರಿತ್ವವೂ ಬ್ರಹ್ಮದ ಸ್ಪಷ್ಟತ್ವವೂ ಹೋಗಿಬಿಟ್ಟಿರುತ್ತದೆ. ಏಕೆಂದರೆ ಮಿಥ್ಯಾಜ್ಞಾನದಿಂದ ಹರಡಿ ಕೊಂಡಿರುವ ಎಲ್ಲಾ ಭೇದವ್ಯವಹಾರವೂ (ಆಗ) ಸಮ್ಯಗ್ಜ್ಞಾನದಿಂದ ಬಾಧಿತವಾಗಿ ಬಿಟ್ಟಿರುತ್ತದೆ. ಆಗ ಸೃಷ್ಟಿಯಲ್ಲಿಯದು ? ಹಿತಾಕರಣವೇ ಮುಂತಾದ ದೋಷಗಳು ದರೂ ಎಲ್ಲಿ ?” ಅವಿದ್ಯೆಯು ತಂದೊಡ್ಡಿರುವ ನಾಮರೂಪಗಳಿಂದಾದ ಕಾರ್ಯಕರಣ ಸಂಘಾತವೆಂಬ ಉಪಾಧಿಯಿಂದ ವಿಂಗಡಿಸಿಕೊಳ್ಳದೆ ಇರುವದರಿಂದ ಆದ ಭ್ರಾಂತಿಯೇ
-
-ಹಿತಾಕರಣಾದಿರೂಪದ ಸಂಸಾರವೇ ಹೊರತು (ಅದು) ಪರಮಾರ್ಥವಾಗಿರುವದಿಲ್ಲ ಎಂದು ಹಲವು ಬಾರಿ ಹೇಳಿರುತ್ತೇವೆ. ಹುಟ್ಟುವದು, ಸಾಯುವದು, ಕತ್ತರಿಸಲ್ಪಡು ವದು, ಸೀಳಲ್ಪಡುವದು - ಮುಂತಾದ ಅಭಿಮಾನಗಳಂತೆಯೇ ಇದು.' ಆದರೆ ಭೇದ ವ್ಯವಹಾರವು ಬಾಧಿತವಲ್ಲದೆ ಇರುವಾಗ ಅವನನ್ನು ಹುಡುಕಬೇಕು, ಅವನನ್ನೇ ಅರಿತುಕೊಳ್ಳಬೇಕು' (ಛಾಂ. ೮-೭-೧) ಎಂಬೀ ಜಾತಿಯ ಭೇದನಿರ್ದೆಶನದಿಂದ ಬ್ರಹ್ಮವು ಬೇರೆ ಎಂದು ಗೊತ್ತಾಗುವದರಿಂದ (ಆ ಭೇದವು) ಹಿತಾಕರಣಾದಿದೋಷಗಳು ಅಂಟದಂತೆ ತಡೆಗಟ್ಟುತ್ತದೆ.
-
-1. ಭೇದವು ಅಪರಮಾರ್ಥವಾಗಿರುವದರಿಂದ ಭೇದಾಭೇದವಿರೋಧವಿಲ್ಲ. ಪೀಠಿಕೆಯನ್ನು ನೋಡಿ.
-2. ಭೇದವ್ಯವಹಾರವೇ ಬಾಧಿತವಾಗಿರುವಾಗ ಸಂಸಾರಿತ್ವ, ಹಿತಾಕರಣ - ಮುಂತಾದ ಭೇದಗಳು ಇರುವದಕ್ಕೆ ಕಾರಣವಿಲ್ಲ ಎಂದು ಭಾವ.
-1. ದೇಹಾಭಿಮಾನದಿಂದ ಜನನಮರಣಾದಿಗಳ ವ್ಯವಹಾರವಾಗುವಂತೆ ಕಾರ್ಯಕರಣ ಸಂಘಾತಾಭಿಮಾನದಿಂದಲೇ ಸೃಷ್ಟಿ, ಹಿತಾಕರಣ - ಮುಂತಾದ ವ್ಯವಹಾರವಾಗುವದು - ಎಂದು ಅಭಿಪ್ರಾಯ. ಮೊದಲನೆಯದು ಭ್ರಾಂತಿಜನ್ಯವೆಂಬುದನ್ನು ಪೂರ್ವಪಕ್ಷಿಯು ಒಪ್ಪುತ್ತಾನ. ಅದರಂತೆಯೇ ಸೃಷ್ಮಾದಿವ್ಯವಹಾರವೂ ಭ್ರಾಂತಿಯಾಗಬಹುದಾಗಿದೆ ಎಂದು ಭಾವ.೭೬೨
+**अबाधिते त्विति ॥ २२ ॥**
 </details>
 </details>
 
@@ -759,6 +704,17 @@ An objection may be raised that Brahman, which is Knowledge, Bliss, and unchange
 अश्मादिवच्च तदनुपपत्तिः ॥ २३ ॥
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+
+२३. (इदु) कल्लु मुंतादवुगळंतॆ ; (आद्दरिंद)लू अदु हॊंदुवदिल्ल.
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+एकपृथिवीजन्यानां यथाश्मनां वज्रवैदूर्यादिभेदेन वैचित्र्यं, तथा ब्रह्मकार्याणां स्वरूपवैचित्र्यं युज्यते। अतस्तदनुपपत्तिः। तस्माज्जीवाभिन्नब्रह्मवादिसमन्वयो न विरुध्यत इति सिद्धम् ।
+पूर्वमौपाधिकजीवभेदाद्धिताकरणादिदोषो नास्तीत्युक्तम्। सम्प्रत्युपाधितोऽपि ब्रह्मणो विभक्तं कारणादिकं नास्ति ब्रह्मनानात्वाभावादिति प्रत्युदाहरणसङ्गत्येदमाह—
+</details>
+
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 स्याद् एतत् । यदि ब्रह्म-विवर्तो जगत् , हन्त सर्वस्यैव जीववच् चैतन्य-प्रसङ्ग इत्यत आह  
@@ -775,13 +731,8 @@ An objection may be raised that Brahman, which is Knowledge, Bliss, and unchange
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-परस्यैवाविद्या-कृतावच्छेदस्य जीव-शब्दितस्य सुख-दुःखादि-सम्बन्धो न तु तत्त्वतो जीवो वा तन्-निष्ठ-दुःखादि वाऽस्तीति पश्यतो हिताकरणादि-दोषासंस्पर्शाद् युक्तं तस्य जगत्-कारणत्वमित्य् उक्तम् । इदानीं चिद्-आत्मकत्वेनैकरूपस्य ब्रह्मणो जगत्-कार्यं चेत् तद् अपि चेतनम् एव स्याद् इत्याशङ्क्याह -  
-अश्मादिवच्चेति ।
-</details>
-
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
-
-೨೩. (ಇದು) ಕಲ್ಲು ಮುಂತಾದವುಗಳಂತೆ ; (ಆದ್ದರಿಂದ)ಲೂ ಅದು ಹೊಂದುವದಿಲ್ಲ.
+परस्यैवाविद्याकृतावच्छेदस्य जीवशब्दितस्य सुखदुःखादिसम्बन्धो नतु तत्त्वतो जीवो वा तन्निष्ठदुःखादि वाऽस्तीति पश्यतो हिताकरणादिदोषासंस्पर्शाद्युक्तं तस्य जगत्कारणत्वमित्युक्तम् । इदानीं चिदात्मकत्वेनैकरूपस्य ब्रह्मणो जगत्कार्यं चेत्तदपि चेतनमेव स्यादित्याशङ्क्याह -  
+**अश्मादिवच्चेति ।**
 </details>
 </details>
 
@@ -820,52 +771,16 @@ Moreover, as it is found in the world that, though stones possess the common att
 यथा च लोके पृथिवीत्वसामान्यान्वितानामप्यश्मनां केचिन्महार्हा मणयो वज्रवैडूर्यादयः, अन्ये मध्यमवीर्याः सूर्यकान्तादयः, अन्ये प्रहीणाः श्ववायसप्रक्षेपणार्हाः पाषाणाः — इत्यनेकविधं वैचित्र्यं दृश्यते। यथा चैकपृथिवीव्यपाश्रयाणामपि बीजानां बहुविधं पत्रपुष्पफलगन्धरसादिवैचित्र्यं चन्दनकिंपाकादिषूपलक्ष्यते। यथा चैकस्याप्यन्नरसस्य लोहितादीनि केशलोमादीनि च विचित्राणि कार्याणि भवन्ति — एवमेकस्यापि ब्रह्मणो जीवप्राज्ञपृथक्त्वं कार्यवैचित्र्यं चोपपद्यत इत्यतः तदनुपपत्तिः, परपरिकल्पितदोषानुपपत्तिरित्यर्थः। श्रुतेश्च प्रामाण्यात् , विकारस्य च वाचारम्भणमात्रत्वात् स्वप्नदृश्यभाववैचित्र्यवच्च — इत्यभ्युच्चयः ॥ २३ ॥
 </details>
 
-<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
 
-सूत्र-स्थ-चकारार्थम् आह -  
-श्रुतेश् चेति ।  
-ब्रह्म जीव-गत-दोषवत् , जीवाभिन्नत्वात् , जीववद् इत्याद्य्-अनुमानं स्वतः-प्रमाण-निरवद्यत्वादि-श्रुति-बाधितम् । किञ्च कर्तृत्व-भोक्तृत्वादि-विकारस्य मिथ्यात्वाज्जीवस्यैव तावद्दोषो नास्ति कुतो बिम्ब-स्थानीयस्याशेष-विशेष-दर्शिनः परमेश्वरस्य दोष-प्रसक्तिः । यत् तु ब्रह्म न विचित्र-कार्य-प्रकृति, एक-रूपात्वात् , व्यतिरेकेण मृत्तन्त्वादिवदिति । तन् न । एक-रूपे स्वप्न-दृशीव विचित्र-दृश्यवस्तु-वैचित्र्य-दर्शनेन व्यभिचारादित्यर्थः । तस्मात् प्रत्यगभिन्ने ब्रह्मणि समन्वयस्याविरोध इति सिद्धम् ॥२३॥
-</details>
+**ऒंदे ब्रह्मदल्लि भेदविरबहुदु**
 
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+मत्तु हेगॆ लोकदल्लि कल्लुगळल्लि पृथिवीत्वसामान्यवु अनुगत वागिद्दरू (अवुगळल्लि) कॆलवु बहळ बॆलॆयुळ्ळ वज्र, वैडूर्य मुंताद रत्नगळु ; इन्नु कॆलवु सूर्यकांतवे मुंताद मध्यम योग्यत युळ्ळवु ; मत्तू कॆलवु नायि, कागॆ - मुंतादवन्नु (हॊडॆयुवदक्कागि) ऎसॆय तक्क कीळरद कल्लुगळु - ऎंदु अनेक विधवाद वैचित्र्यवु कंडु बरुत्तदॆयो ; मत्तु हेगॆ बीजगळॆल्ल ऒंदे भूमियन्नु आश्रयिसि कॊंडिरुववादरू चंदन, किंपाक - मुंतादवुगळल्लि ऎलॆ, हू, हण्णु, वासनॆ, सवि - मुंताद बहुविधवागिरुव वैचित्र्यवु काणुत्तिरुवदो ; मत्तु हेगॆ ऒंदे अन्नरसक्कॆ रक्तवे मुंताद मत्तु तलॆगूदलु, मैगूदलु मुंताद विचित्रवाद कार्यगळु आगुववो, अदरंतॆ ऒंदे ब्रह्मदल्लि जीव, प्राज्ञ - ऎंब विंगडवू कार्यवैचित्र्यवू आगबहुदागिदॆ. आद्दरिंद अदु हॊंदुवदिल्ल ; ऎंदरॆ बेरॆय वादियु कल्पिसिद दोषवु हॊंदुवदिल्ल ऎंदर्थ. श्रुतियु प्रमाणवागिरु वदरिंदलू विकारवु वाचरंभणमात्रवागिरुवदरिंदलू स्वप्नदल्लि काणुव (पदार्थगळ) वैचित्र्यदंत (इदू इरबहुदाद्दरिंदलू दोषवु हॊंदुवदिल्ल) ऎंदु अभ्युच्चयवु.
 
-**यथा चेति ।**  
-तत्र स्वरूप-वैचित्र्य-परमश्म-दृष्टान्तं व्याचष्टे -  
-यथा चेति ।
-
-**यथा चैकेति ।**  
-धर्म-वैचित्र्य-दृष्टान्तम् आह -  
-यथा चैकेति ।
-
-**यथा चैकस्येति ।**  
-अर्थ-क्रिया-वैचित्र्यमुदाहरति -  
-यथा चैकस्येति ।
-
-**एवम् इति ।**  
-दृष्टान्त-त्रयस्य दार्ष्टन्तिकं दर्शयति -  
-एवम् इति ।  
-ब्रह्मणश् चेतनत्वात् तत्-कार्यत्वे जगतो ऽपि तथात्वं स्यात् तद् अभावान्न ब्रह्म जगत्-कारणम् इति पर-परिकल्पितो दोषः ।
-
-**श्रुतेश् चेति ।**  
-सौत्रस्य चकारस्यार्थम् आह -  
-श्रुतेश् चेति ।  
-ब्रह्म-कारण-वादिन्याः श्रुतेरप्रामाण्ये हेत्व्-अभावात् पूर्व-पक्षानुमानं तद्बिरोधाद् अप्रमाणमित्वर्थः ।
-
-**विकारस्येति ।**  
-ब्रह्म स्वाभिन्नं जीवं न पश्यति चेदसर्वज्ञं स्यात् , पश्यति चेद् आत्मन्येव संसारं पश्येद् इत्याशङ्क्याह -  
-विकारस्येति ।  
-यथा दर्पणादौ मलिनम् आत्मानं पश्यन्नपि मैत्रस् तस्य मिथ्यात्वं जानन्न तेनात्मानं शोचति । तथा स्वाभिन्नं जीवं पश्यद् अपि ब्रह्म तद् गतत्वेन भात-संसारस्य वाचारम्भण-मात्रत्वान्न तेनात्मानं शोचितुमर्हतीत्यर्थः ।
-
-**स्वप्नेति ।**  
-यत्तु जगत्य्-एक-रूप-ब्रह्मकार्ये कुतो वैचित्र्यम् इति, तत्राह -  
-स्वप्नेति ।  
-यथा स्व-प्रदृश्यानां भावानाम् एकस्वप्नदृग्-अधिष्ठानत्वेऽपि पण्डित-मूर्खादि-वैचित्र्यं दृष्टम् एवम् एकचिदात्माधिष्ठानत्वेऽपि जीवेश्वरादि-वैचित्र्याविरोधाज्जगतश् चेतन-कारणत्वमविरुद्धम् इति भावः ॥ २३ ॥
-</details>
-
-<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
-
-सूत्रे आदिशब्दगृहीतान् दृष्टान्तानाह—यथा चैका पृथिवीति । मायामये जीवेश्वरविभागे मन्दमतिसमाधानाय उपपादनप्रक्रिया आश्रिता । वस्तुतस्तु अनुपपत्तिः प्रपञ्चस्य स्वाप्निकपदार्थवत् मायामयत्वमुपोद्बलयतीत्यभिप्रेत्याह- श्रुतेश्च प्रामाण्यादिति । वैचित्र्यवच्चेति । अनुपपत्तिर्न दोषायेति शेषः ।
-॥ इति इतरव्यपदेशाधिकरणम् ।
+1. श्रुतिविरुद्धवाद तर्कवु सरियाद तर्कवल्लवॆंदु २-१-१ रल्लि तोरिसिकॊट्टिदॆ.
+- 2, कार्यवु बरिय मातिनिंद हेळिद्दे हॊरतु, निजवागि कारणक्किंत बेरॆयागिरुव वस्तुवल्लवॆंदु २-१-१४ रल्लि हेळिदॆ.
+3. कनसिन वैचित्र्यदंत इदु मिथ्ययागिरुवदरिंद इदरल्लि याव अनुपपत्ति यन्नू हेळुवदक्कॆ बरुवदिल्ल.
+4. सूत्रद चकारक्कॆ अर्थवागि ई हॆच्चिन युक्तियन्नू सेरिसिकॊळ्ळबेकु ऎंदु अभिप्राय.
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -878,15 +793,44 @@ Moreover, as it is found in the world that, though stones possess the common att
 “उम्” ऎऩ्बदिऩाल्, सुरुदि पिरमाणमायिरुप्प तिऩालुम्, विगारम् वाक्किऩाल् मात्तिरम् आरम्बिक्कप् पडुवदायिरुप्पदिऩालुम्, स्वप्ऩत्तिल् पार्क्कप्पडुम् वस्तुक्कळुडैय विसित्तिरत् तऩ्मैयैप्पोल् ऎऩ्ऱु सेर्त्तुक्कॊळ्ळ वेण्डियदु।
 </details>
 
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
-**ಒಂದೇ ಬ್ರಹ್ಮದಲ್ಲಿ ಭೇದವಿರಬಹುದು**
+सूत्र-स्थ-चकारार्थम् आह -  
+श्रुतेश् चेति ।  
+ब्रह्म जीव-गत-दोषवत् , जीवाभिन्नत्वात् , जीववद् इत्याद्य्-अनुमानं स्वतः-प्रमाण-निरवद्यत्वादि-श्रुति-बाधितम् । किञ्च कर्तृत्व-भोक्तृत्वादि-विकारस्य मिथ्यात्वाज्जीवस्यैव तावद्दोषो नास्ति कुतो बिम्ब-स्थानीयस्याशेष-विशेष-दर्शिनः परमेश्वरस्य दोष-प्रसक्तिः । यत् तु ब्रह्म न विचित्र-कार्य-प्रकृति, एक-रूपात्वात् , व्यतिरेकेण मृत्तन्त्वादिवदिति । तन् न । एक-रूपे स्वप्न-दृशीव विचित्र-दृश्यवस्तु-वैचित्र्य-दर्शनेन व्यभिचारादित्यर्थः । तस्मात् प्रत्यगभिन्ने ब्रह्मणि समन्वयस्याविरोध इति सिद्धम् ॥२३॥
+</details>
 
-ಮತ್ತು ಹೇಗೆ ಲೋಕದಲ್ಲಿ ಕಲ್ಲುಗಳಲ್ಲಿ ಪೃಥಿವೀತ್ವಸಾಮಾನ್ಯವು ಅನುಗತ ವಾಗಿದ್ದರೂ (ಅವುಗಳಲ್ಲಿ) ಕೆಲವು ಬಹಳ ಬೆಲೆಯುಳ್ಳ ವಜ್ರ, ವೈಡೂರ್ಯ ಮುಂತಾದ ರತ್ನಗಳು ; ಇನ್ನು ಕೆಲವು ಸೂರ್ಯಕಾಂತವೇ ಮುಂತಾದ ಮಧ್ಯಮ ಯೋಗ್ಯತ ಯುಳ್ಳವು ; ಮತ್ತೂ ಕೆಲವು ನಾಯಿ, ಕಾಗೆ - ಮುಂತಾದವನ್ನು (ಹೊಡೆಯುವದಕ್ಕಾಗಿ) ಎಸೆಯ ತಕ್ಕ ಕೀಳರದ ಕಲ್ಲುಗಳು - ಎಂದು ಅನೇಕ ವಿಧವಾದ ವೈಚಿತ್ರ್ಯವು ಕಂಡು ಬರುತ್ತದೆಯೋ ; ಮತ್ತು ಹೇಗೆ ಬೀಜಗಳೆಲ್ಲ ಒಂದೇ ಭೂಮಿಯನ್ನು ಆಶ್ರಯಿಸಿ ಕೊಂಡಿರುವವಾದರೂ ಚಂದನ, ಕಿಂಪಾಕ - ಮುಂತಾದವುಗಳಲ್ಲಿ ಎಲೆ, ಹೂ, ಹಣ್ಣು, ವಾಸನೆ, ಸವಿ - ಮುಂತಾದ ಬಹುವಿಧವಾಗಿರುವ ವೈಚಿತ್ರ್ಯವು ಕಾಣುತ್ತಿರುವದೋ ; ಮತ್ತು ಹೇಗೆ ಒಂದೇ ಅನ್ನರಸಕ್ಕೆ ರಕ್ತವೇ ಮುಂತಾದ ಮತ್ತು ತಲೆಗೂದಲು, ಮೈಗೂದಲು ಮುಂತಾದ ವಿಚಿತ್ರವಾದ ಕಾರ್ಯಗಳು ಆಗುವವೋ, ಅದರಂತೆ ಒಂದೇ ಬ್ರಹ್ಮದಲ್ಲಿ ಜೀವ, ಪ್ರಾಜ್ಞ - ಎಂಬ ವಿಂಗಡವೂ ಕಾರ್ಯವೈಚಿತ್ರ್ಯವೂ ಆಗಬಹುದಾಗಿದೆ. ಆದ್ದರಿಂದ ಅದು ಹೊಂದುವದಿಲ್ಲ ; ಎಂದರೆ ಬೇರೆಯ ವಾದಿಯು ಕಲ್ಪಿಸಿದ ದೋಷವು ಹೊಂದುವದಿಲ್ಲ ಎಂದರ್ಥ. ಶ್ರುತಿಯು ಪ್ರಮಾಣವಾಗಿರು ವದರಿಂದಲೂ ವಿಕಾರವು ವಾಚರಂಭಣಮಾತ್ರವಾಗಿರುವದರಿಂದಲೂ ಸ್ವಪ್ನದಲ್ಲಿ ಕಾಣುವ (ಪದಾರ್ಥಗಳ) ವೈಚಿತ್ರ್ಯದಂತ (ಇದೂ ಇರಬಹುದಾದ್ದರಿಂದಲೂ ದೋಷವು ಹೊಂದುವದಿಲ್ಲ) ಎಂದು ಅಭ್ಯುಚ್ಚಯವು.
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-1. ಶ್ರುತಿವಿರುದ್ಧವಾದ ತರ್ಕವು ಸರಿಯಾದ ತರ್ಕವಲ್ಲವೆಂದು ೨-೧-೧ ರಲ್ಲಿ ತೋರಿಸಿಕೊಟ್ಟಿದೆ.
-- 2, ಕಾರ್ಯವು ಬರಿಯ ಮಾತಿನಿಂದ ಹೇಳಿದ್ದೇ ಹೊರತು, ನಿಜವಾಗಿ ಕಾರಣಕ್ಕಿಂತ ಬೇರೆಯಾಗಿರುವ ವಸ್ತುವಲ್ಲವೆಂದು ೨-೧-೧೪ ರಲ್ಲಿ ಹೇಳಿದೆ.
-3. ಕನಸಿನ ವೈಚಿತ್ರ್ಯದಂತ ಇದು ಮಿಥ್ಯಯಾಗಿರುವದರಿಂದ ಇದರಲ್ಲಿ ಯಾವ ಅನುಪಪತ್ತಿ ಯನ್ನೂ ಹೇಳುವದಕ್ಕೆ ಬರುವದಿಲ್ಲ.
-4. ಸೂತ್ರದ ಚಕಾರಕ್ಕೆ ಅರ್ಥವಾಗಿ ಈ ಹೆಚ್ಚಿನ ಯುಕ್ತಿಯನ್ನೂ ಸೇರಿಸಿಕೊಳ್ಳಬೇಕು ಎಂದು ಅಭಿಪ್ರಾಯ.
+तत्र स्वरूपवैचित्र्यपरमश्मदृष्टान्तं व्याचष्टे -  
+**यथा चेति ।**
+
+धर्मवैचित्र्यदृष्टान्तमाह -  
+**यथा चैकेति ।**
+
+अर्थक्रियावैचित्र्यमुदाहरति -  
+**यथा चैकस्येति ।**
+
+दृष्टान्तत्रयस्य दार्ष्टन्तिकं दर्शयति -  
+**एवमिति ।**  
+ब्रह्मणश्चेतनत्वात्तत्कार्यत्वे जगतोऽपि तथात्वं स्यात्तदभावान्न ब्रह्म जगत्कारणमिति परपरिकल्पितो दोषः ।
+
+सौत्रस्य चकारस्यार्थमाह -  
+**श्रुतेश्चेति ।**  
+ब्रह्मकारणवादिन्याः श्रुतेरप्रामाण्ये हेत्वभावात्पूर्वपक्षानुमानं तद्बिरोधादप्रमाणमित्वर्थः ।
+
+ब्रह्म स्वाभिन्नं जीवं न पश्यति चेदसर्वज्ञं स्यात् , पश्यति चेदात्मन्येव संसारं पश्येदित्याशङ्क्याह -  
+**विकारस्येति ।**  
+यथा दर्पणादौ मलिनमात्मानं पश्यन्नपि मैत्रस्तस्य मिथ्यात्वं जानन्न तेनात्मानं शोचति । तथा स्वाभिन्नं जीवं पश्यदपि ब्रह्म तद्गतत्वेन भातसंसारस्य वाचारम्भणमात्रत्वान्न तेनात्मानं शोचितुमर्हतीत्यर्थः ।
+
+यत्तु जगत्येकरूपब्रह्मकार्ये कुतो वैचित्र्यमिति, तत्राह -  
+**स्वप्नेति ।**  
+यथा स्वप्रदृश्यानां भावानामेकस्वप्नदृगधिष्ठानत्वेऽपि पण्डितमूर्खादिवैचित्र्यं दृष्टमेवमेकचिदात्माधिष्ठानत्वेऽपि जीवेश्वरादिवैचित्र्याविरोधाज्जगतश्चेतनकारणत्वमविरुद्धमिति भावः ॥ २३ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+सूत्रे आदिशब्दगृहीतान् दृष्टान्तानाह—यथा चैका पृथिवीति । मायामये जीवेश्वरविभागे मन्दमतिसमाधानाय उपपादनप्रक्रिया आश्रिता । वस्तुतस्तु अनुपपत्तिः प्रपञ्चस्य स्वाप्निकपदार्थवत् मायामयत्वमुपोद्बलयतीत्यभिप्रेत्याह- श्रुतेश्च प्रामाण्यादिति । वैचित्र्यवच्चेति । अनुपपत्तिर्न दोषायेति शेषः ।
+॥ इति इतरव्यपदेशाधिकरणम् ।
 </details>
 </details>

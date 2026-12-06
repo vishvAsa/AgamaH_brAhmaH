@@ -15,35 +15,6 @@ title = "०१ स्मृत्यधिकरणम्"
 1. If it be objected that (from the doctrine expounded hitherto) there would result the fault of there being no room for (certain) Smr̥tis; we do not admit that objection, because (from the rejection of our doctrine) there would result the fault of want of room for other Smr̥tis.
 </details>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-In the course of showing how all the Upaniṣadic texts are in agreement in presenting Brahman (as the cause of the universe), it was proved in the First Chapter that the omniscient Lord of all is the source of the origin of the universe, just as clay, gold, etc. are of pots, necklaces, etc.; that by virtue of His being the ordainer of the created universe, like the magician of his magic, He is the cause of the continuance of the universe; that He is the cause of the withdrawal of the manifested universe into Himself, like the earth withdrawing the four kinds of creatures; and that He is the Self of us all. Moreover, the theories that Pradhāna and other things are the causes were demolished on the ground of being un-Vedic. Now the Second Chapter is begun for showing that the Smṛtis and logic are not antagonistic to our own point of view; that the theories of Pradhāna and the rest as the causes are based only on a semblance of logic; and that the processes of creation etc. are not at variance in the different Upaniṣads. Of these the contradiction with the Smṛtis is presented and refuted first.
-
-Opponent: The assertion made that the omniscient Brahman is the cause of the universe is untenable.
-
-Why?
-
-Because that is tantamount to leaving no scope for the Smṛtis. The Smṛtis are the scriptural text called Tantra, written by the great seer (Kapila) and accepted by the good people, and also the other Smṛtis that are in accord with them. These will lose their scope on the acceptance of this view. For in them the insentient Pradhāna is upheld as an independent cause. As for the Smṛtis of Manu and others, they retain their scope in so far as they present the accessories postulated by religious rites and ceremonies like the Agnihotra sacrifice etc., comprised within the domain of injunctions and prohibitions, as for instance, such and such a caste should have the ceremony of investiture with the sacred thread at such a time, in such a manner, and such should be the mode of conduct, such the study of the Vedas, such the returning from the teacher's house after the completion of the study, and such the marriage with a woman who will perform the religious rites conjointly. So also they enjoin many kinds of human objectives and rites and duties of the four castes and four stages of life. But the Smṛtis of Kapila and others have no such preoccupation with things to be performed; for they are composed from the standpoint of the fullest insight leading to liberation. If they are left without scope even there, they will surely become useless. Accordingly, the Upaniṣads have to be explained without contradicting them.
-
-Objection: As it has already been established on the strength of such reasons as "seeing (or reflecting)" that the purport of the Upaniṣads is that the omniscient Brahman is the cause of the universe, why is it again called into question under the apprehension of the defect of the Smṛtis being left without any scope?
-
-An Explanation: This kind of acceptance of Vedānta without any question may be quite possible for people of independent intellect; but people generally depend for their enlightenment on the scriptures written by others. Being unable to comprehend the meaning of the Upaniṣads independently, they will turn to the Smṛtis that have well-known authors, and they will comprehend the meaning of the Upaniṣads with their help; but they will not rely on our explanation, since the authors of the Smṛtis command great respect. Besides, the Smṛtis mention that Kapila and others had the (unobstructed prophetic) vision of seers. And there is the Upaniṣadic text, "(One should realize that God) who saw the seer Kapila emerging out in the beginning of creation and filled him with knowledge after his birth" (Śv. V. 2). Therefore it is not possible to make their view appear false. Moreover, they establish their interpretation with the help of logic. Hence from this point of view also, the Upaniṣads have to be explained with the help of the Smṛtis. Hence this objection is raised again.
-
-Vedāntin: The solution of that difficulty is this: "No, because that will leave other Smṛtis without scope." If by arguing under the fear of some Smṛtis being left without scope, the theory of God as the cause be set at naught, then other Smṛtis speaking of God as the cause will be left without any scope. We shall quote them: After commencing about the supreme Brahman with the words, "That which is that subtle, inscrutable entity", and stating, "for He is called the indwelling Self of all beings, and the witness of the bodies", it is declared, "from that arose, O best among the Brāhmaṇas, the Unmanifested, possessed of the three guṇas". Similarly, it is said elsewhere, "O Brāhmaṇa, the Unmanifested gets merged in the attributeless Puruṣa", and "Therefore hear this again in brief: The eternal Nārāyaṇa is all this. At the time of creation, He projects everything, and eats it up again at the time of dissolution." These are statements in the Purāṇas. In the Gītā also occurs this: "I am the origin and dissolution of the whole universe" (VII. 6). And Āpastamba has this with regard to the supreme Self: "All things, counting from space, originate from Him; He is changeless and He is eternal" (Dharmasūtra. I. viii. 23.2). Thus in the Smṛtis also, God is revealed in quite a number of places as both the material and efficient cause. The reason for presenting the defect of other Smṛtis being left without scope is this: "With the help of the Smṛtis, we shall meet the arguments of those who take their stand on the Smṛtis." It was shown earlier that the Upaniṣads have for their purport God as the cause. In a case of conflict among the Smṛtis themselves, when it become incumbent to accept some and reject others, the Smṛtis agreeing with the Upaniṣads are to be accepted as valid, while the others are not to be relied on. Thus it has been said in the course of determining the validity of the means of knowledge: "When a Smṛti contradicts a Vedic text, it is not to be relied on (and ought to be rejected); for a Vedic text can be inferred to exist as the basis of a Smṛti passage only when there is no such contradiction" (Jai. Sū. I. iii. 3). And one cannot surmise the possibility of perceiving supersensuous things without the help of the Vedas, for there is no ground for this.
-
-Opponent: It is possible for Kapila and others who have attained perfection in their practices; for their knowledge is unobstructed.
-
-Vedāntin: No, for even perfection is dependent on other things, it being contingent on the practice of virtue etc. And virtue (and vice) are indicated by injunction (and prohibition). Hence the meaning of an injunction, existing even earlier (than anybody's perfection), cannot be overridden on the authority of somebody's words who attains perfection subsequently. Besides, even if it be fancied that we have to rely on the adepts, still in the face of the fact that perfected beings are many, in a case of conflict among their Smṛtis, there is no other means of ascertaining their meanings unless it be by an appeal to the Vedas. And even for people whose intellects are dominated by the scriptures of others, it is not proper to entertain a bias for any particular Smṛti without question. For if anybody has any bias for any point of view, then since the power of understanding differs from man to man, there will be no definiteness in the matter of the ascertainment of Reality. Accordingly, even the intellect of such a man has to be won back to the proper course through a presentation of the conflict among the Smṛtis and a consideration of their agreement or disagreement with the Vedas.
-
-As for the allusion to the Upaniṣadic text showing the excellence of the wisdom of Kapila, one cannot on that score put faith on any view of Kapila even when it contradicts the Vedas, because that conclusion has for its basis only a similarity of the name Kapila, and because another Kapila, called Vāsudeva, is mentioned in the Smṛti, who burnt away the sons of Sagara. Moreover, a passage meant for imparting knowledge of one thing cannot prove the existence of something else (mentioned casually), unless the latter has some independent basis.footnote{The text, "(One should realize that God) who saw the seer Kapila emerging out" etc. (Śv. V. 2), enjoins the realization of the supreme Self, so that the mention of the perception of the omniscience of Kapila is only by way of restating a fact known otherwise. Now, if that fact cannot be proved on some independent ground, the present text, which is a mere reiteration (Anuvāda), cannot prove it either.} Besides, there is a Vedic text declaring the greatness of Manu: "Whatever has been spoken by Manu is a curative medicine" (Tai. Sa. II. ii. 10.2). And Manu says, "That sacrificer to the Self, who sees his own Self equally in all beings, and all beings in his own Self, attains independent sovereignty" (XII. 91), where we understand that he eulogizes the vision of everything as the Self and thereby condemns the (dualistic) view of Kapila.
-
-For Kapila does not approve the realization of everything as the Self, since he admits a multiplicity of souls. The passage, "O Brāhmaṇa, are the souls many or one?" in the Mahābhārata, raises a discussion, the opponent's point of view being stated in "O king, the souls are many according to those who base their discussion on Sāṁkhya and Yoga". Then by way of demolishing that theory, the start is made with the passage, "Just as the same earth is spoken of as the source of many human forms, so also I shall tell you of that cosmic Person endowed with transcendental qualities". And lastly omnipresence itself is established in the passage: "He is my indwelling Self as well as yours; He is the witness of all others who are spoken of as associated with bodies; but He is not perceived by anybody anywhere. All heads are His, all hands are His; all legs, all eyes, all noses are His. He is one, but moves through all beings at His will. He is blissful and free from sorrow". There are also Vedic passages about the Self of all, as for instance, "When (at the time of realization), all beings become the Self of the enlightened man, then (during that state) what sorrow can there be and what delusion to that seer of non-duality?" (Īś. 7). Hence both to the Vedas and the teachings of Manu which follow the Vedas, the scripture of Kapila is antagonistic not only so far as it assumes an independent Prakṛti (primordial Nature), but also because of its assumption of a multiplicity of souls.
-
-For the Vedas have an independent authority with regard to what they reveal (within their own province), just as much as the sun has with regard to its colour, whereas the authority of any human being is remote, since it depends on some other source of knowledge and since the memory of the speaker intervenes. Hence it is nothing damaging if the Smṛtis are left without any application in matters contradictory to the Vedas.
-
-Why, again, it constitutes no defect to leave the Smṛtis without any scope?
-</details>
-
 <details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
 
 If it be said that (from the doctrine of Brahman being the cause of the world) there would result the defect of leaving no scope for certain Smritis, (we say) no ; because (by the rejection of that doctrine) there would result the defect of leaving no scope for some other Smritis.
@@ -60,6 +31,21 @@ If the doctrine of the Pradhâna is rejected, then the Sânkhya Smriti, propound
 <details><summary>मूलम्</summary>
 
 स्मृत्यनवकाशदोषप्रसङ्ग इति चेन्नान्यस्मृत्यनवकाशदोषप्रसङ्गात् ॥ १ ॥
+</details>
+
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+
+**१. स्मृत्यधिकरण (सू. १-२) (वेदांतवु सांख्यस्मृतिगॆ विरुद्धवल्ल)**
+
+१. स्मृतिगॆ अवकाशविल्लदॆहोगुव दोषवु बरुवदल्ल ! - ऎंदरॆ हागल्ल, एकॆंदरॆ बेरॆ स्मृतिगळिगॆ अवकाशविल्लदॆ होगुव दोषवुंटागुवदु.
+
+ऒंदनॆय अध्यायद कॊनॆय पाददल्लि सांख्यादिदर्शनगळु अवैदिकवॆंबुदन्नु तोरिसिकॊट्टिदॆ. ऎरडनॆय अध्यायद ई मॊदलनॆय पाददल्लि वेदांतदर्शनवु सांख्यादिस्मृतिगळिगू अवर न्यायगळिगू विरुद्धवागिदॆ ऎंब आक्षेपवन्नु परिहरिसलागिरुत्तदॆ.
+
+**अधिकरणद सार — १. स्मृत्यधिकरण**
+
+संशयवू पूर्वपक्षवू : ब्रह्मकारणवादवु स्मृतिविरुद्धवॆ, अल्लवॆ ? ऎंब संशयवु बरलागि पूर्वपक्षवेनॆंदरॆ, कपिलप्रणीतवाद तंत्रवॆंब स्मृतिगू अदक्कनुगुणवागिरुव स्मृतिगळिगू ई वादवु विरुद्धवागिरुत्तदॆ. मन्वादिस्मृतिगळु ई वादक्कॆ अनुगुणवागिरुवदु निज ; आदर अवक्कॆ कर्मवू विषयवागिदॆ. आद्दरिंद अवुगळल्लिरुव जगत्कारणवादवन्नु तळ्ळिहाकिदरू कर्मविषयदल्लि अवु प्रमाण वागुवदक्कॆ अवकाशविदॆ. कपिलारिस्मृतिगळिगॆ मोक्षसाधनवन्नु तिळिसुवदॊंदे कलसवाद्दरिंद अवुगळन्नु अप्रमाणवागिमाडद ब्रह्मवादवन्नु ऒप्पुवदक्कॆ आगुवदे इल्ल. आद्दरिंद आ स्मृतिगळु निरवकाशवागद इरुवदक्कागि परमर्षिगळाद कपिलादिगळु माडिरुव श्रुत्यर्थवु तर्कयुक्तवू आगिरुवदरिंद आ स्मृतिगळिगॆ अनुगुणवागिये श्रुतिगळिगॆ अर्थवन्नु माडबेकु. ब्रह्मवु जगत्कारणवॆंब वादवन्नु बिडबेकु.
+
+सिद्धांत : ब्रह्मवु जगत्कारणवॆंब वादवु स्मृतिविरुद्धवल्ल. एकॆंदरॆ महाभारत, पुराणगळु, भगवद्गीत, आपस्तंबाडिस्मृतिगळु - इवॆल्लवू ईश्वरने जगत्कारणवॆंदु हेळुत्तिवॆ. श्रुतियिंद सिद्धवागिरुव सिद्धांतवन्नु श्रुतिविरुद्धवाद स्मृतिगळिंद तळ्ळिहाकुवदु सरियल्ल. श्रुतियिंदले धर्मवू सर्वज्ञत्यादिगळ सिद्धियू सिक्कबेकागिरुवदरिंद श्रुतिविरुद्धवागि हेळुव यावनू प्रमाण वागलारनु. आद्दरिंद श्रुतिप्रसिद्ध महात्मराद मन्वादिगळ मतक्कॆ विरुद्धवागि अनेकात्मरन्नू स्वतंत्रवाद प्रधानवॆंब जगत्कारणवन्नू कल्पिसुव कापिलतंत्रवु वेदविरुद्धवॆंब कारणदिंद तिरस्करिसतक्कद्दु. अदरल्लि हेळिरुव महदादिगळू श्रुतिस्मृतिगळल्लि कंडुबरुवदिल्ल. आद्दरिंद सांख्यस्मृतियु प्रमाणाभासवागिदॆ. आद्दरिंद ब्रह्मकारणावादवु अदक्कॆ विरुद्धवागिदॆ ऎंबुदु दोषवल्ल.
 </details>
 
 <details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
@@ -97,55 +83,6 @@ If the doctrine of the Pradhâna is rejected, then the Sânkhya Smriti, propound
 अङ्गीकृत्य भेदग्राहिप्रत्यक्षादेः प्रामाण्यं भेदाभेदयोः कार्यकरणात्मरूपभेदेन विरोधो वेदान्तानां परिहृतः । इदानीं तु स्वीकृतं तत्प्रामाण्यं तत्त्वावेदकत्वपर्यन्तम् उत्सृष्टम्; अतः तदपवादेन व्यावहारिकत्वे व्यवस्थाप्यते । तत्त्वावेदकत्वे च प्रत्यक्षादेः, तद्गम्यप्रपञ्चस्य सत्यत्वात् ब्रह्माद्वैतविरोधः, व्यावहारिकत्वे तु नेति । तत्र प्रत्यक्षादि तत्त्वावेदकं न वा इति प्रत्यक्षादिप्रामाण्यात् वेदान्तप्रामाण्याच्च संशयः । तत्र पूर्वाधिकरणे भेदाभेदसमाश्रयणेन यद्विरोधसमाधानं कृतम् एकदेशिना, तदेव पूर्वपक्षीकृत्य इह निरस्यते । तथा हिवेदान्तैर्मानतायां समतुलिततया कर्मकाण्डाक्षजादेः सत्याच्छ्रुत्याद्युपायाद्वितथपरमब्रह्मधीसंभवाच्च । सत्यत्वादीशतायाः श्रुतिषु परिणतोदाहृतेर्वेदगीतेरद्वैतस्याप्यभिन्नं भवति च परमं ब्रह्म भिन्नं प्रमाणात् ॥ यदि हि एकमेव वस्तु, ततो नानात्वाभावात् वैदिकः कर्मकाण्डविषयो विधेयनिषेध्यादिभेदो बाध्येत; लौकिकश्च भेदः प्रत्यक्षादिप्राप्त उच्छिद्येत । न च तद्युक्तम्, अबाधितानधिगतासंदिग्धविज्ञानसाधनत्वस्य प्रमाणसामान्यलक्षणस्य प्रत्यक्षादीनां कर्मकाण्डस्य च वेदान्तैरविशेषात् । इतरथा वेदैकदेशकर्मकाण्डवत् वेदान्तानामपि अप्रामाण्यप्रसङ्गात् । ऐकान्तिकाद्वैते च वर्णपदवाक्यप्रकरणादीनाम् अलीकत्वात् तत्प्रभवमद्वैतज्ञानम् असमीचीनं भवेत्— धूमाभासजन्यवह्निबुद्धिवत् । जन्मादिसूत्रोक्तेश्वरत्वस्य सत्यत्वात् सत्यमीशितव्यमन्तरेण तदनुपपत्तेः ।
 </details>
 
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-अतिदेशाधिकरणे प्रधान-वद् अशब्दत्वं परमाण्व्-आदीनाम् अपीत्य् उक्तम् । सम्प्रति प्रधानस्य वैदिक-शब्दवत्त्वाभावे ऽपि स्मृति-रूप-शब्दवत्त्वम् आशङ्क्य परिहरति -  
-स्मृतीति ।
-</details>
-
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
-
-**೧. ಸ್ಮೃತ್ಯಧಿಕರಣ (ಸೂ. ೧-೨) (ವೇದಾಂತವು ಸಾಂಖ್ಯಸ್ಮೃತಿಗೆ ವಿರುದ್ಧವಲ್ಲ)**
-
-೧. ಸ್ಮೃತಿಗೆ ಅವಕಾಶವಿಲ್ಲದೆಹೋಗುವ ದೋಷವು ಬರುವದಲ್ಲ ! - ಎಂದರೆ ಹಾಗಲ್ಲ, ಏಕೆಂದರೆ ಬೇರೆ ಸ್ಮೃತಿಗಳಿಗೆ ಅವಕಾಶವಿಲ್ಲದೆ ಹೋಗುವ ದೋಷವುಂಟಾಗುವದು.
-
-ಒಂದನೆಯ ಅಧ್ಯಾಯದ ಕೊನೆಯ ಪಾದದಲ್ಲಿ ಸಾಂಖ್ಯಾದಿದರ್ಶನಗಳು ಅವೈದಿಕವೆಂಬುದನ್ನು ತೋರಿಸಿಕೊಟ್ಟಿದೆ. ಎರಡನೆಯ ಅಧ್ಯಾಯದ ಈ ಮೊದಲನೆಯ ಪಾದದಲ್ಲಿ ವೇದಾಂತದರ್ಶನವು ಸಾಂಖ್ಯಾದಿಸ್ಮೃತಿಗಳಿಗೂ ಅವರ ನ್ಯಾಯಗಳಿಗೂ ವಿರುದ್ಧವಾಗಿದೆ ಎಂಬ ಆಕ್ಷೇಪವನ್ನು ಪರಿಹರಿಸಲಾಗಿರುತ್ತದೆ.
-
-**ಅಧಿಕರಣದ ಸಾರ — ೧. ಸ್ಮೃತ್ಯಧಿಕರಣ**
-
-ಸಂಶಯವೂ ಪೂರ್ವಪಕ್ಷವೂ : ಬ್ರಹ್ಮಕಾರಣವಾದವು ಸ್ಮೃತಿವಿರುದ್ಧವೆ, ಅಲ್ಲವೆ ? ಎಂಬ ಸಂಶಯವು ಬರಲಾಗಿ ಪೂರ್ವಪಕ್ಷವೇನೆಂದರೆ, ಕಪಿಲಪ್ರಣೀತವಾದ ತಂತ್ರವೆಂಬ ಸ್ಮೃತಿಗೂ ಅದಕ್ಕನುಗುಣವಾಗಿರುವ ಸ್ಮೃತಿಗಳಿಗೂ ಈ ವಾದವು ವಿರುದ್ಧವಾಗಿರುತ್ತದೆ. ಮನ್ವಾದಿಸ್ಮೃತಿಗಳು ಈ ವಾದಕ್ಕೆ ಅನುಗುಣವಾಗಿರುವದು ನಿಜ ; ಆದರ ಅವಕ್ಕೆ ಕರ್ಮವೂ ವಿಷಯವಾಗಿದೆ. ಆದ್ದರಿಂದ ಅವುಗಳಲ್ಲಿರುವ ಜಗತ್ಕಾರಣವಾದವನ್ನು ತಳ್ಳಿಹಾಕಿದರೂ ಕರ್ಮವಿಷಯದಲ್ಲಿ ಅವು ಪ್ರಮಾಣ ವಾಗುವದಕ್ಕೆ ಅವಕಾಶವಿದೆ. ಕಪಿಲಾರಿಸ್ಮೃತಿಗಳಿಗೆ ಮೋಕ್ಷಸಾಧನವನ್ನು ತಿಳಿಸುವದೊಂದೇ ಕಲಸವಾದ್ದರಿಂದ ಅವುಗಳನ್ನು ಅಪ್ರಮಾಣವಾಗಿಮಾಡದ ಬ್ರಹ್ಮವಾದವನ್ನು ಒಪ್ಪುವದಕ್ಕೆ ಆಗುವದೇ ಇಲ್ಲ. ಆದ್ದರಿಂದ ಆ ಸ್ಮೃತಿಗಳು ನಿರವಕಾಶವಾಗದ ಇರುವದಕ್ಕಾಗಿ ಪರಮರ್ಷಿಗಳಾದ ಕಪಿಲಾದಿಗಳು ಮಾಡಿರುವ ಶ್ರುತ್ಯರ್ಥವು ತರ್ಕಯುಕ್ತವೂ ಆಗಿರುವದರಿಂದ ಆ ಸ್ಮೃತಿಗಳಿಗೆ ಅನುಗುಣವಾಗಿಯೇ ಶ್ರುತಿಗಳಿಗೆ ಅರ್ಥವನ್ನು ಮಾಡಬೇಕು. ಬ್ರಹ್ಮವು ಜಗತ್ಕಾರಣವೆಂಬ ವಾದವನ್ನು ಬಿಡಬೇಕು.
-
-ಸಿದ್ಧಾಂತ : ಬ್ರಹ್ಮವು ಜಗತ್ಕಾರಣವೆಂಬ ವಾದವು ಸ್ಮೃತಿವಿರುದ್ಧವಲ್ಲ. ಏಕೆಂದರೆ ಮಹಾಭಾರತ, ಪುರಾಣಗಳು, ಭಗವದ್ಗೀತ, ಆಪಸ್ತಂಬಾಡಿಸ್ಮೃತಿಗಳು - ಇವೆಲ್ಲವೂ ಈಶ್ವರನೇ ಜಗತ್ಕಾರಣವೆಂದು ಹೇಳುತ್ತಿವೆ. ಶ್ರುತಿಯಿಂದ ಸಿದ್ಧವಾಗಿರುವ ಸಿದ್ಧಾಂತವನ್ನು ಶ್ರುತಿವಿರುದ್ಧವಾದ ಸ್ಮೃತಿಗಳಿಂದ ತಳ್ಳಿಹಾಕುವದು ಸರಿಯಲ್ಲ. ಶ್ರುತಿಯಿಂದಲೇ ಧರ್ಮವೂ ಸರ್ವಜ್ಞತ್ಯಾದಿಗಳ ಸಿದ್ಧಿಯೂ ಸಿಕ್ಕಬೇಕಾಗಿರುವದರಿಂದ ಶ್ರುತಿವಿರುದ್ಧವಾಗಿ ಹೇಳುವ ಯಾವನೂ ಪ್ರಮಾಣ ವಾಗಲಾರನು. ಆದ್ದರಿಂದ ಶ್ರುತಿಪ್ರಸಿದ್ಧ ಮಹಾತ್ಮರಾದ ಮನ್ವಾದಿಗಳ ಮತಕ್ಕೆ ವಿರುದ್ಧವಾಗಿ ಅನೇಕಾತ್ಮರನ್ನೂ ಸ್ವತಂತ್ರವಾದ ಪ್ರಧಾನವೆಂಬ ಜಗತ್ಕಾರಣವನ್ನೂ ಕಲ್ಪಿಸುವ ಕಾಪಿಲತಂತ್ರವು ವೇದವಿರುದ್ಧವೆಂಬ ಕಾರಣದಿಂದ ತಿರಸ್ಕರಿಸತಕ್ಕದ್ದು. ಅದರಲ್ಲಿ ಹೇಳಿರುವ ಮಹದಾದಿಗಳೂ ಶ್ರುತಿಸ್ಮೃತಿಗಳಲ್ಲಿ ಕಂಡುಬರುವದಿಲ್ಲ. ಆದ್ದರಿಂದ ಸಾಂಖ್ಯಸ್ಮೃತಿಯು ಪ್ರಮಾಣಾಭಾಸವಾಗಿದೆ. ಆದ್ದರಿಂದ ಬ್ರಹ್ಮಕಾರಣಾವಾದವು ಅದಕ್ಕೆ ವಿರುದ್ಧವಾಗಿದೆ ಎಂಬುದು ದೋಷವಲ್ಲ.
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-साङ्ख्य-स्मृत्या ऽस्ति सङ्कोचो न वा वेद-समन्वये ॥  
-धर्मे वेदः सावकाशः सङ्कोचो ऽनवकाशया ॥ १ ॥  
-प्रत्यक्ष-श्रुति-मूलाभिर्मन्वादि-स्मृतिभिः स्मृतिः ॥  
-अमूला कापिली बाध्या न सङ्कोचो ऽनया ततः ॥ २ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
-
-And there being no mention (in the scriptures) of the other entities, (i.e. the categories beside the Pradhâna), (the Sânkhya system cannot be authoritative).
-
-इतरेषां Of the others च and अनुपलब्धेः there being no mention.
-
-Even accepting the Pradhâna of the Sânkhyas for argument's sake—for the Vedântins also recognize Mâyâ as the cause of the world, the difference between the two being that the Pradhâna according to the Sânkhyas is an independent entity, whereas Mâyâ is a dependent entity, being a power of Brahman—yet there is no mention of the other categories of the Sânkhyas anywhere in the Vedas. Hence the Sânkhya philosophy cannot be authoritative.
-</details>
-
-<details><summary>मूलम्</summary>
-
-साङ्ख्यस्मृत्याऽस्ति सङ्कोचो न वा वेदसमन्वये ॥  
-धर्मे वेदः सावकाशः सङ्कोचोऽनवकाशया ॥ १ ॥  
-प्रत्यक्षश्रुतिमूलाभिर्मन्वादिस्मृतिभिः स्मृतिः ॥  
-अमूला कापिली बाध्या न सङ्कोचोऽनया ततः ॥ २ ॥
-</details>
-
 <details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
 
 इत्थं प्रथमेऽध्यायेऽभिहितसमन्वयस्य स्मृत्यादिविरोधे तन्निरसनमनेन क्रियत इति विषयविषयिभावसङ्गत्यायं द्वितीयोऽध्याय आरभ्यते । अत्र पूर्वमतिदेशाधिकरणे प्रधानवदशब्दत्वमण्वादीनामप्यभिहितम् । अधुना प्रधानस्य वैदिकशब्दत्वाभावेऽपि स्मृतिरूपशब्दवत्त्वमाक्षिप्य परिहियत इत्याक्षेपसङ्गत्येदमाह—
@@ -162,6 +99,25 @@ Even accepting the Pradhâna of the Sânkhyas for argument's sake—for the Ved�
 १०।२] इत्यादिश्रुत्या मन्वादिस्मृतीनामेव प्रामाण्योक्तेः । यद्यपि प्रत्यक्षाद्वैतश्रुतिविरोधोऽप्यस्ति तथाऽपि स्मृत्या प्रत्यवस्थाने स्मृत्यैव समाहितम् ।
 ४ ] ऽएवं सोम्य स आदेशःऽ [ छा० ६।
 ६ ] इत्याद्यारम्भणशब्दोपलक्षितश्रुत्यादिभ्यः । आदिना दृग्दृश्यसंबन्धानिरूपणयुक्तिभ्यः । उक्तश्रुतौ हि यथा घटादिविकारो वाचारम्भणहेतुर्नामधेयमात्रं मृदादिकारणेभ्यो भिन्नाभिन्नत्वाभ्यामनिर्वचनीयत्वात् । भिन्नत्वे सति सत्कार्यवादहान्यापत्तेरभिन्नत्वे कारणव्यापारवैयर्थ्यात् । उत्पत्तेः पश्चात्कार्यं ब्रह्मवत्सत्स्वभावं पूर्वं चासत्स्वभावं नरविषाणवदित्यस्य वक्तुमशक्यत्वात् । नीलरूपस्य पीतरूपत्व इव सत्स्वभावस्यासत्स्वभावत्वे विरोधात् । सत्त्वासत्त्वयोर्धर्मत्वे घटानाधिकरणकालावच्छेदेन च घटेऽसत्त्ववैशिष्ट्यासंभवात् । अधिकरणासंबद्धस्यानवच्छेदकत्वात् । घटाधिकरणकालावच्छेदेन च घटे सत्त्वासत्त्ववैशिष्ट्यविरोधात् । तस्मान्मृत्तिकेत्येव सत्यं घटादिविकारोऽसत्यः । तथा च यथा घटाद्यनुगतमृदादिज्ञानाद्वटादेर्मृज्जातीयत्वाज्ञाननिवृत्त्या मृदभिन्नतया तत्त्वतो ज्ञाततया च ज्ञातत्वं तथा कार्यमात्रस्य ब्रह्मणो भेदाभेदाभ्यामनिर्वाच्यस्य ब्रह्मस्वरूपाधिष्ठानज्ञानात्सर्वाज्ञाननिवृत्त्या ब्रह्माभिन्नतया च तत्त्वतो ज्ञाततया च विज्ञातत्वमुच्यत इति ब्रह्मवि-
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+साङ्ख्य-स्मृत्या ऽस्ति सङ्कोचो न वा वेद-समन्वये ॥  
+धर्मे वेदः सावकाशः सङ्कोचो ऽनवकाशया ॥ १ ॥  
+प्रत्यक्ष-श्रुति-मूलाभिर्मन्वादि-स्मृतिभिः स्मृतिः ॥  
+अमूला कापिली बाध्या न सङ्कोचो ऽनया ततः ॥ २ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+साङ्ख्यस्मृत्याऽस्ति सङ्कोचो न वा वेदसमन्वये ॥  
+धर्मे वेदः सावकाशः सङ्कोचोऽनवकाशया ॥ १ ॥  
+प्रत्यक्षश्रुतिमूलाभिर्मन्वादिस्मृतिभिः स्मृतिः ॥  
+अमूला कापिली बाध्या न सङ्कोचोऽनया ततः ॥ २ ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -205,14 +161,23 @@ The purport of the second adhyāya, which we now begin, is to refute the objecti
 The first point is to refute the objections based on Smr̥ti.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+In the course of showing how all the Upaniṣadic texts are in agreement in presenting Brahman (as the cause of the universe), it was proved in the First Chapter that the omniscient Lord of all is the source of the origin of the universe, just as clay, gold, etc. are of pots, necklaces, etc.; that by virtue of His being the ordainer of the created universe, like the magician of his magic, He is the cause of the continuance of the universe; that He is the cause of the withdrawal of the manifested universe into Himself, like the earth withdrawing the four kinds of creatures; and that He is the Self of us all. Moreover, the theories that Pradhāna and other things are the causes were demolished on the ground of being un-Vedic. Now the Second Chapter is begun for showing that the Smṛtis and logic are not antagonistic to our own point of view; that the theories of Pradhāna and the rest as the causes are based only on a semblance of logic; and that the processes of creation etc. are not at variance in the different Upaniṣads. Of these the contradiction with the Smṛtis is presented and refuted first.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रथमेऽध्याये — सर्वज्ञः सर्वेश्वरो जगतः उत्पत्तिकारणम् , मृत्सुवर्णादय इव घटरुचकादीनाम्। उत्पन्नस्य जगतो नियन्तृत्वेन स्थितिकारणम् , मायावीव मायायाः। प्रसारितस्य जगतः पुनः स्वात्मन्येवोपसंहारकारणम् , अवनिरिव चतुर्विधस्य भूतग्रामस्य। स एव च सर्वेषां न आत्मा — इत्येतद्वेदान्तवाक्यसमन्वयप्रतिपादनेन प्रतिपादितम्। प्रधानादिकारणवादाश्चाशब्दत्वेन निराकृताः। इदानीं स्वपक्षे स्मृतिन्यायविरोधपरिहारः प्रधानादिवादानां च न्यायाभासोपबृंहितत्वं प्रतिवेदान्तं च सृष्ट्यादिप्रक्रियाया अविगीतत्वमित्यस्यार्थजातस्य प्रतिपादनाय द्वितीयोऽध्याय आरभ्यते। तत्र प्रथमं तावत्स्मृतिविरोधमुपन्यस्य परिहरति —
 </details>
 
-<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
 
-वृत्तानुवादपूर्वकं समन्वय निरूपणानन्तरमविरोधनिरूपणे विषयविषयिभावं सम्बन्धं प्रयोजकमाह-प्रथमेऽध्याय इत्यादिना द्वितीयोऽध्याय आरभ्यत इत्यन्तेन । पूर्वाध्याये अध्यारोपापवादाभ्यां निष्प्रपञ्चं प्रत्यगभिन्नं ब्रह्म वेदान्तैः प्रतिपाद्यत इति सप्रपञ्चं निरूपितम् । तदिह स्मृत्यादिविरोधोद्भावनेनासङ्गतमित्याशङ्क्य समर्थ्यते । अतस्समन्वयाध्यायर्थिस्याविरोधाध्यायर्थ प्रति विषयत्वम् । न च विषयपरिज्ञानं विना साङ्गत्येन आक्षेपः समाधानं वा सम्भवतीति पूर्वापरीभावो द्रष्टव्यः । तदाह-इदानीं स्वपक्ष इति । स्मृतिन्यायविरोधपरिहार इति प्रथमपादार्थो दर्शितः । प्रधानादिवादानामित्यनेन द्वितीयपादार्थः । प्रतिवेदान्तं चेति तृतीयतुरीयपादार्थः । युक्त्यपेक्षया स्मृतीनामभ्यर्हितत्वात् तद्विरोध एव प्रथमं परिह्रियत इत्याह-तत्र प्रथमं तावदिति । चोदनादिलक्षणेनेति । चोदना विधिः । आदिपदेन मन्त्रार्थवादौ गृह्येते । स्मृतीनां चोदनापेक्षितार्थसमर्पकत्वं च विप्रकीर्णानामस्फुटार्थानां चोदनानामर्थमाकलय्य स्फुटतया समर्पणमेव । न हि तथाविधार्थसङ्ग्रहं विना आधुनिकानमनुष्ठानं पर्यवस्यति । कथं पुनरीक्षत्यादिभ्यो हेतुभ्य इति । अयं भावः-श्रुत्या हि ब्रह्मोपादानं प्रतिपाद्यते । न च तत् साङ्ख्यस्मृत्या बाधितुं युक्तम् । स्मृतयो हि पुरुषवचनरूपा अलौकिकेऽर्थे न स्वयमेव प्रमाणम्, अपि तु श्रुतिमूलकतया । तत्र च श्रुतिस्मृत्योर्विरोधे उपजीव्यतया श्रुतेस्स्मृत्यप्रामाण्यमेव युक्तम् । न च वाच्यं दुर्बलाया अपि स्मृतेर्बलवदाश्रयलाभे श्रुतिबाधकत्वम् । यथा ऽक्षुते आचामेऽ दित्यादिस्मृतेः प-
+**ऎरडनॆय अध्याय - ऒंदनॆय पाद** (वेदांतवु सांख्यादिस्मृतियुक्तिगळिगॆ विरुद्धवॆंब शंकॆय परिहार) — **ऎरडनॆय अध्यायद संबंध**
+
+ऒंदनॆय अध्यायदल्लि सर्वज्ञनाद सर्वेश्वरनु जगत्तिगॆ मण्णु, चिन्न - मुंतादवुगळु गडिगॆ, आभरण मुंतादवुगळिगॆ (कारणवागिरु)वंतॆ उत्पत्तिकारणवु; हुट्टिद जगत्तन्नु कट्टिनल्लिट्टिरुवदरिंद मायावियु मायॆगॆ (कारणवागिरु)वंतॆ स्थितिकारणवु; मत्तु हरडिरुव जगत्तिगॆ भूमियु नाल्कु बगॆय भूतसमूहक्कॆ (कारणवागिरु)वंतॆ तन्नल्लिये अडगिसिकॊळ्ळुव कारणवु; आतने नम्मगळॆल्लर आत्मनु - ऎंदु वेदांतवाक्यगळ समन्वयवन्नु तोरिसुवदर मूलक तिळिसिकॊट्टायितु. प्रधानवे मुंतादवु (जगत्तिगॆ) कारणवॆंब वादगळु अशब्द(वागिवॆ) ऎंदु निराकरिसिद्दू आयितु.
+
+> *टिप्पणि:* 'जन्माद्यस्य यतः' ऎंब सूत्रदिंद हिडिदु जगज्जन्मादिकारणवु ब्रह्मवे ऎंदु तिळिसलायितु. गतिसामान्यवन्नु तोरिसुव सूत्रगळू चेतनकारणवादवे श्रुतिसिद्धवॆंदु तिळिसिकॊट्टिवॆ. बेरॆबेरॆय अधिकरणगळल्लि अल्लल्लि 'आत्मा' ऎंब ब्रह्मविशेषणवन्नु तोरिसिदॆ. शास्त्रदृष्टियिंद ब्रह्मवे नम्म आत्मनॆंदु प्रतर्दनाधिकरणदल्लि स्पष्टवागि हेळिदॆ.
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -230,13 +195,38 @@ The first point is to refute the objections based on Smr̥ti.
 मुदल् अत्यायत्तिल् सर्वक्ञरायुळ्ळ सर्वेसु वरऩ् कुडम्, नगै मुदलियवैगळुक्कु मण्, तङ्गम् मुदलियवै पोल जगत्तिऩ् उत्पत्तिक्कुक् कारणम्। मायैक्कु मायावि पोल् उत्पत्तियाऩ जगत्तिऩ् नियन्दा ऎऩ्ऱ मुऱैयिल् स्तिदिक्कुक् कारणम्। नाऩ्गुविद पिराणिगळिऩ् कूट्टत्तिऱ्कु पूमिबोल विस्तरिक्कप्पट्ट जगत्तु मऱुबडियुम् तऩ्ऩिडत्तिलेये लयमडैवदऱ्कुम् कारणम्। अवरे ताऩ् नम् ऎल्लोरुक्कुम् आत्मा ऎऩ्ऱ इदु उबनिषत् वाक्यङ्गळिऩ् ऒऱ्ऱुमैयै ऎडुत्तुक् काट्टुवदु मूलमाय् विवरिक्कप्पट्टदु। पिरदाऩम् मुदलाऩदैक् कारणमाय्च् चॊल्लुम् वादङ्गळुम् वेदसप्तमऱ्ऱदाय् इरुप्पदाल् निरागरिक्कप्पट्टऩ। इप्पॊऴुदु तऩ् पक्षत्तिल् स्मिरुदि, न्यायम् इवैगळाल् एऱ्पडुम् विरोदत्तिऱ्कुप् परिहारम्, पिरदाऩम् मुदलाऩ वादङ्गळुक्कु नियाय ‘आबासङ्ग ळालेये पलमुळ्ळ तऩ्मै, ऒव्वॊरु उबनिषत्तिलुम् सिरुष्टि मुदलियदैच् चॊल्वदिल् वित्यासमिल्लात् तऩ्मै आगिय इन्द विषय समूहत्तै ऎडुत्तुच् चॊल्वदऱ्काग इरण्डावदु अत्यायम् आरम्बिक्कप् पडुगिऱदु। अङ्गु मुदलावदाग, स्मिरुदि विरोदत्तैच् चॊल्लिप्परिहरिक्किऱार्:-
 </details>
 
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**ಎರಡನೆಯ ಅಧ್ಯಾಯ - ಒಂದನೆಯ ಪಾದ** (ವೇದಾಂತವು ಸಾಂಖ್ಯಾದಿಸ್ಮೃತಿಯುಕ್ತಿಗಳಿಗೆ ವಿರುದ್ಧವೆಂಬ ಶಂಕೆಯ ಪರಿಹಾರ) — **ಎರಡನೆಯ ಅಧ್ಯಾಯದ ಸಂಬಂಧ**
+अतिदेशाधिकरणे प्रधानवदशब्दत्वं परमाण्वादीनामपीत्युक्तम् । सम्प्रति प्रधानस्य वैदिकशब्दवत्त्वाभावेऽपि स्मृतिरूपशब्दवत्त्वमाशङ्क्य परिहरति -  
+**स्मृतीति ।**
 
-ಒಂದನೆಯ ಅಧ್ಯಾಯದಲ್ಲಿ ಸರ್ವಜ್ಞನಾದ ಸರ್ವೇಶ್ವರನು ಜಗತ್ತಿಗೆ ಮಣ್ಣು, ಚಿನ್ನ - ಮುಂತಾದವುಗಳು ಗಡಿಗೆ, ಆಭರಣ ಮುಂತಾದವುಗಳಿಗೆ (ಕಾರಣವಾಗಿರು)ವಂತೆ ಉತ್ಪತ್ತಿಕಾರಣವು; ಹುಟ್ಟಿದ ಜಗತ್ತನ್ನು ಕಟ್ಟಿನಲ್ಲಿಟ್ಟಿರುವದರಿಂದ ಮಾಯಾವಿಯು ಮಾಯೆಗೆ (ಕಾರಣವಾಗಿರು)ವಂತೆ ಸ್ಥಿತಿಕಾರಣವು; ಮತ್ತು ಹರಡಿರುವ ಜಗತ್ತಿಗೆ ಭೂಮಿಯು ನಾಲ್ಕು ಬಗೆಯ ಭೂತಸಮೂಹಕ್ಕೆ (ಕಾರಣವಾಗಿರು)ವಂತೆ ತನ್ನಲ್ಲಿಯೇ ಅಡಗಿಸಿಕೊಳ್ಳುವ ಕಾರಣವು; ಆತನೇ ನಮ್ಮಗಳೆಲ್ಲರ ಆತ್ಮನು - ಎಂದು ವೇದಾಂತವಾಕ್ಯಗಳ ಸಮನ್ವಯವನ್ನು ತೋರಿಸುವದರ ಮೂಲಕ ತಿಳಿಸಿಕೊಟ್ಟಾಯಿತು. ಪ್ರಧಾನವೇ ಮುಂತಾದವು (ಜಗತ್ತಿಗೆ) ಕಾರಣವೆಂಬ ವಾದಗಳು ಅಶಬ್ದ(ವಾಗಿವೆ) ಎಂದು ನಿರಾಕರಿಸಿದ್ದೂ ಆಯಿತು.
+पूर्वोत्तराध्याययोर्विषयविषयिभावसम्बन्धं वक्तुं पूर्वाध्यायार्थं सङ्क्षेपतोऽनुवदति -  
+**प्रथम इति ।**
 
-> *ಟಿಪ್ಪಣಿ:* 'ಜನ್ಮಾದ್ಯಸ್ಯ ಯತಃ' ಎಂಬ ಸೂತ್ರದಿಂದ ಹಿಡಿದು ಜಗಜ್ಜನ್ಮಾದಿಕಾರಣವು ಬ್ರಹ್ಮವೇ ಎಂದು ತಿಳಿಸಲಾಯಿತು. ಗತಿಸಾಮಾನ್ಯವನ್ನು ತೋರಿಸುವ ಸೂತ್ರಗಳೂ ಚೇತನಕಾರಣವಾದವೇ ಶ್ರುತಿಸಿದ್ಧವೆಂದು ತಿಳಿಸಿಕೊಟ್ಟಿವೆ. ಬೇರೆಬೇರೆಯ ಅಧಿಕರಣಗಳಲ್ಲಿ ಅಲ್ಲಲ್ಲಿ 'ಆತ್ಮಾ' ಎಂಬ ಬ್ರಹ್ಮವಿಶೇಷಣವನ್ನು ತೋರಿಸಿದೆ. ಶಾಸ್ತ್ರದೃಷ್ಟಿಯಿಂದ ಬ್ರಹ್ಮವೇ ನಮ್ಮ ಆತ್ಮನೆಂದು ಪ್ರತರ್ದನಾಧಿಕರಣದಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಹೇಳಿದೆ.
+जन्मादिसूत्रमारभ्योत्पत्त्यादिकारणं ब्रह्मेति तत्र तत्रोक्तं पूर्वाध्यायार्थमनुभाष्यात्मभेदवादिसाङ्ख्यस्मृतिविरोधोद्भावनानुकूलत्वेन ‘शास्त्रदृष्ट्या’ इत्यादिप्रदेशेषु दर्शितमद्वितीयत्वमनुवदति -  
+**स एवेति ।**
+
+किम्प्रमाणकमेतदित्याशङ्क्योक्तम् -  
+**एतदिति ।**
+
+चतुर्थपादार्थमुत्तरार्थमनुद्रवति  
+**- प्रधानादीति ।**
+
+वृत्तमनुभाष्योत्तराध्यायार्थं पादशः सङ्गृह्णाति -  
+**इदानीमिति ।**
+
+न्यायाभासोपबृंहितत्वं भ्रान्तिमूलत्वम् । तृतीयचतुर्थपादयोरर्थमाह -  
+**प्रतिवेदान्तं चेति ।**  
+सृष्ट्यादीत्यादिशब्दः सङ्ख्याक्रमसङ्ग्रहार्थः । तत्र तृतीये भूतभोक्तृविषयसृष्ट्यादिवाक्यानामविगानं, चतुर्थे प्राणादिविषयसृष्ट्यादिवाक्यानामिति विभागः । उक्तसमन्वयस्याध्यक्षादिविरोधे तन्निरसनमनेनेति विषयविषयित्वं सम्बन्धः । तत्र पूर्वस्य विषयत्वादस्य विषयित्वान्निर्विषयविचारायोगाद्विषयसिद्ध्युत्तरकालत्वात्तद्विषयविचारस्येति पूर्वोत्तरत्वमनयोरुचितमिति भावः ।
+
+अध्यायमवतार्य तदवयवमाद्याधिकरणमवतारयति -  
+**तत्रेति ।**  
+समन्वये स्मृतिविरोधसमाधानार्थत्वादधिकरणस्य श्रुत्यादिसङ्गतयः । पूर्वपक्षे स्मृतिविरोधे समन्वयासिद्धिः सिद्धान्ते तदविरोधे तत्सिद्धिः ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+वृत्तानुवादपूर्वकं समन्वय निरूपणानन्तरमविरोधनिरूपणे विषयविषयिभावं सम्बन्धं प्रयोजकमाह-प्रथमेऽध्याय इत्यादिना द्वितीयोऽध्याय आरभ्यत इत्यन्तेन । पूर्वाध्याये अध्यारोपापवादाभ्यां निष्प्रपञ्चं प्रत्यगभिन्नं ब्रह्म वेदान्तैः प्रतिपाद्यत इति सप्रपञ्चं निरूपितम् । तदिह स्मृत्यादिविरोधोद्भावनेनासङ्गतमित्याशङ्क्य समर्थ्यते । अतस्समन्वयाध्यायर्थिस्याविरोधाध्यायर्थ प्रति विषयत्वम् । न च विषयपरिज्ञानं विना साङ्गत्येन आक्षेपः समाधानं वा सम्भवतीति पूर्वापरीभावो द्रष्टव्यः । तदाह-इदानीं स्वपक्ष इति । स्मृतिन्यायविरोधपरिहार इति प्रथमपादार्थो दर्शितः । प्रधानादिवादानामित्यनेन द्वितीयपादार्थः । प्रतिवेदान्तं चेति तृतीयतुरीयपादार्थः । युक्त्यपेक्षया स्मृतीनामभ्यर्हितत्वात् तद्विरोध एव प्रथमं परिह्रियत इत्याह-तत्र प्रथमं तावदिति । चोदनादिलक्षणेनेति । चोदना विधिः । आदिपदेन मन्त्रार्थवादौ गृह्येते । स्मृतीनां चोदनापेक्षितार्थसमर्पकत्वं च विप्रकीर्णानामस्फुटार्थानां चोदनानामर्थमाकलय्य स्फुटतया समर्पणमेव । न हि तथाविधार्थसङ्ग्रहं विना आधुनिकानमनुष्ठानं पर्यवस्यति । कथं पुनरीक्षत्यादिभ्यो हेतुभ्य इति । अयं भावः-श्रुत्या हि ब्रह्मोपादानं प्रतिपाद्यते । न च तत् साङ्ख्यस्मृत्या बाधितुं युक्तम् । स्मृतयो हि पुरुषवचनरूपा अलौकिकेऽर्थे न स्वयमेव प्रमाणम्, अपि तु श्रुतिमूलकतया । तत्र च श्रुतिस्मृत्योर्विरोधे उपजीव्यतया श्रुतेस्स्मृत्यप्रामाण्यमेव युक्तम् । न च वाच्यं दुर्बलाया अपि स्मृतेर्बलवदाश्रयलाभे श्रुतिबाधकत्वम् । यथा ऽक्षुते आचामेऽ दित्यादिस्मृतेः प-
 </details>
 </details>
 
@@ -274,9 +264,43 @@ Your doctrine (the pūrvapakshin says) that the omniscient Brahman only is the c
 [^fn_260]: 291:4 It having been decided by the Pūrvā Mīmāṁsā already that Smr̥tis contradicted by Śruti are to be disregarded.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: The assertion made that the omniscient Brahman is the cause of the universe is untenable.
+
+Why?
+
+Because that is tantamount to leaving no scope for the Smṛtis. The Smṛtis are the scriptural text called Tantra, written by the great seer (Kapila) and accepted by the good people, and also the other Smṛtis that are in accord with them. These will lose their scope on the acceptance of this view. For in them the insentient Pradhāna is upheld as an independent cause. As for the Smṛtis of Manu and others, they retain their scope in so far as they present the accessories postulated by religious rites and ceremonies like the Agnihotra sacrifice etc., comprised within the domain of injunctions and prohibitions, as for instance, such and such a caste should have the ceremony of investiture with the sacred thread at such a time, in such a manner, and such should be the mode of conduct, such the study of the Vedas, such the returning from the teacher's house after the completion of the study, and such the marriage with a woman who will perform the religious rites conjointly. So also they enjoin many kinds of human objectives and rites and duties of the four castes and four stages of life. But the Smṛtis of Kapila and others have no such preoccupation with things to be performed; for they are composed from the standpoint of the fullest insight leading to liberation. If they are left without scope even there, they will surely become useless. Accordingly, the Upaniṣads have to be explained without contradicting them.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदुक्तं ब्रह्मैव सर्वज्ञं जगतः कारणम् इति, तदयुक्तम्। कुतः ? स्मृत्यनवकाशदोषप्रसङ्गात् — स्मृतिश्च तन्त्राख्या परमर्षिप्रणीता शिष्टपरिगृहीता अन्याश्च तदनुसारिण्यः स्मृतयः, ता एवं सत्यनवकाशाः प्रसज्येरन्। तासु ह्यचेतनं प्रधानं स्वतन्त्रं जगतः कारणमुपनिबध्यते। मन्वादिस्मृतयस्तावच्चोदनालक्षणेनाग्निहोत्रादिना धर्मजातेनापेक्षितमर्थं समर्पयन्त्यः सावकाशा भवन्ति — अस्य वर्णस्यास्मिन्कालेऽनेन विधानेनोपनयनम् , ईदृशश्चाचारः, इत्थं वेदाध्ययनम् , इत्थं समावर्तनम् , इत्थं सहधर्मचारिणीसंयोग इति। तथा पुरुषार्थांश्च वर्णाश्रमधर्मान्नानाविधान्विदधति। नैवं कपिलादिस्मृतीनामनुष्ठेये विषये अवकाशोऽस्ति। मोक्षसाधनमेव हि सम्यग्दर्शनमधिकृत्य ताः प्रणीताः। यदि तत्राप्यनवकाशाः स्युः, आनर्थक्यमेवासां प्रसज्येत। तस्मात्तदविरोधेन वेदान्ता व्याख्यातव्याः ।
+</details>
+
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+
+**पूर्वपक्ष : वेदांतवु सांख्यस्मृतिविरुद्ध**
+
+इल्लि मॊदलनॆयदागि स्मृतिय विरोधवन्नु हेळि अदन्नु परिहरिसुत्तदॆ, सर्वज्ञवाद ब्रह्मवे जगत्तिगॆ कारणवादद्दु ऎंदु (सिद्धांतदल्लि) हेळित्तल्ल, अदु युक्तवल्ल. एकॆ ? ऎंदरॆ स्मृतिगॆ अवकाशविल्लदॆहोगुवदरिंद, स्मृतियु ऎंदरॆ तंत्रवॆंब हॆसरुळ्ळद्दागि परमर्षि(याद कपिलनिंद) रचितवागिरुवदू शिष्टरु परिग्रहिसिरुवदू आगिरुव (सांख्यस्मृतियू), मत्तु अदन्ननुसरिसुव बेरॆय स्मृतिगळू.! (इवुगळॆल्ल) हीगादरॆ अवकाशविल्लदवुगळागुत्तवॆ. एकॆंदरॆ अवुगळल्लि अचेतनवाद प्रधानवु स्वतंत्रवागिये जगत्तिगॆ कारणवॆंदु हेळिरुत्तदॆ.
+
+मॊदलनॆयदागि मन्वादिस्मृतिगळु ई वर्णदवनिगॆ ई कालदल्लि ई प्रकारदिंद उपनयन(वागबेकु), हीगॆ आचार(विरबेकु), हीगॆ वेद वन्नु अध्ययनमाडबेकु, हीगॆ समावर्तनवागबेकु, हीगॆ तन्नॊडनॆ धर्मवन्नाचरिसुव हॆंडतियॊडनॆ बॆरॆयबेकु - ऎंदु चोदनालक्षण वाद अग्निहोत्रवे मुंताद धर्मसमूहक्कॆ बेकागिरुव विषयवन्नु
+
+समर्पिसुवदरिंद सावकाशवागिरुत्तवॆ. हीगॆये पुरुषरिगॆ बेकागिरुव बगबगॆय वर्णाश्रमधर्मगळन्नू विधिसुत्तवॆ. (आदरॆ) हीगॆ कपिलादि स्मृतिगळिगॆ अनुषेयवाद (कर्मद) विषयदल्लि अवकाशविरुवदिल्ल. एकॆंदरॆ मोक्षसाधनवागिरुव सम्यग्दर्शनवन्नु कुरिते अवुगळन्नु रचिसलागिरुत्तदॆ. आ (विषयदल्लि )यू (अवक्कॆ) अवकाशविल्लदॆ होदरॆ अवक्कॆ आनर्थक्यवे उंटादीतु. आद्दरिंद अवुगळिगॆ विरोधवागदंतॆ उपनिषत्तुगळिगॆ व्याख्यानवन्नु माडबेकु.
+
+श्रुत्यर्थवन्नु स्मत्याश्रयदिंद आक्षेपिसिरुवदक्कॆ कारण
+
+1. 'जन्माद्यस्य यतः' ऎंब सूत्रदिंद हिडिदु जगज्जन्मादिकारणवु ब्रह्मवे ऎंदु तिळिसलायितु. गतिसामान्यवन्नु तोरिसुव सूत्रगळू चेतनकारणवादवे श्रुतिसिद्धवॆंदु तिळिसिकॊट्टिवॆ. बेरॆबेरॆय अधिकरणगळल्लि अल्लल्लि 'आत्मा' ऎंब ब्रह्मविशेषणवन्नु तोरिसिद. शास्त्रदृष्टियिंद ब्रह्मवे नम्म आत्मनॆंदु प्रतर्दनाधिकरणदल्लि स्पष्टवागि हेळिदॆ.
+1. कपिलरु तंत्रवॆंब सांख्यस्मृतियन्नु रचिसिरुत्तारॆ. अवरन्ननुसरिसि आसुरिये मुंतादवरु ग्रंथगळन्नु रचिसिरुत्तारॆ. तंत्रवॆंब ग्रंथवु याव दंबुदु स्पष्टवागिल्ल. पीठिकॆयन्नु नोडि.
+2. श्रुतिप्रमाणदिंद तिळियबरुव शास्त्रवु कर्मवन्ने तिळिसुत्तदॆ ऎंब मीमांसकर मतवन्नु अनुसरिसि हेळिद मातिदु.
+1. अवक्कॆ कर्मवु विषयवागिरुवदरिंद अवुगळल्लि हेळिरुव ज्ञानविचार वन्नु तिरस्करिसिदरू अवुगळ प्रामाण्यक्कॆ हानियिल्ल ऎंदर्थ.
+2. क्रत्वर्थवाद धर्मगळन्नल्लद पुरुषार्थगळन्नू हेळुत्तवॆ ऎंदर्थ. इल्लि पुरुषरॆंदरॆ कर्मक्कॆ अधिकारिगळु.
+3. अवू उपनिषत्तिनंत भूतवस्तुवन्ने उपदेशिसुत्तवॆ ; कर्मगळन्नु कुरितु हेळुवदे इल्ल.
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+पूर्वबक्षम्: सर्वक्ञमाऩ पिरह्मम्दाऩ् जगत्तिऱ्कुक् कारणमॆऩ्ऱु ऎदु सॊल्लप्पट्टदो, अदु युक्तमिल्लै। एऩ्? स्मिरुदिक्कु इडमिल्लै ऎऩ्ऱ तोषमेऱ्पडुमाऩदाल्, तन्द्रम् ऎऩ्ऱु सॊल्लप्पडुम् स्मिरुदियो, उत्तमराऩ रिषियिऩाल् सॆय्यप्पट्टु सिष्टर्गळाल् एऱ्ऱुक्कॊळ्ळप् पट्टिरुक्किऱदु। अदैय ऩुसरित्तु मऱ्ऱ स्मिरुदिगळुम् इरुक्किऩ्ऱऩ। इव्विद मिरुन्दाल्, अवै इडमऱ्ऱवैगळाग एऱ्पट्टु विडुम्। अवैगळिलो असेदऩमाय् स्वदन्दिरमाय् उळ्ळ पिरदाऩम् जगत्तिऱ्कुक् कारणमॆऩ्ऱु सॊल्लप्पट्टि रुक्किऱदु। मऩु मुदलाऩ स्मिरुदिगळ्, कट्टळैयै लक्षणमायुळ्ळ अक्ऩिहोत्रम् मुदलाऩ तर्म समूहत्तिऩाल् अबेक्षिक्कप्पडुम् विषयत्तैक् कॊडुप्पदाल्, इडमुळ्ळवैगळायिरुक्किऩ्ऱऩ। इन्द वर्णत्तारुक्कु इन्द समयत्तिल् इन्द मुऱैप्पडि उबनयऩम्, इव्विदम् आसारम्। इव्विदम् वेदात्ययऩम्, इव्विदम् समावर्त्तऩम्, इव्विदम् कूड तर्मत्तै अऩुष्टिप्पवळुडऩ् सेर्क्कै, (विवाहम्) ऎऩ्ऱु। अप्पडिये पुरुषार्त्तङ्गळैयुम्, पलविदमाऩ वर्णा च्रम तर्मङ्गळैयुम् विदिक्किऩ्ऱऩ। इदु मादिरि कबिलर् मुदलाऩवर्गळुडैय स्मिरुदिगळुक्कु अऩुष्टिक्क वेण्डिय विषयत्तिल् इडमिल्लै। मोक्षत्तिऱ्कु सादऩमायुळ्ळ सम्यक् तरिसऩत्तैये (सरियाऩ ञाऩत्तैये) कुऱित्तु अवै एऱ्पट्टिरुक्किऩ्ऱऩ। अदिलुम्गूड अवैगळुक्कु पिरयोजऩमऱ्ऱ तऩ्मै यॆऩ्ऱे एऱ्पडुम्। आगैयाल् अवैगळुक्कु विरोदप्पडामल्, उबनिषत्तुक्कळ् वियाक्याऩम् सॆय्यप्पड वेण्डुम्।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -288,73 +312,54 @@ Your doctrine (the pūrvapakshin says) that the omniscient Brahman only is the c
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**यद् उक्तम् इति ।**  
-उक्तश्चेतने जगदुपादाने समन्वयो विषयः स किं साङ्ख्य-स्मृत्या विरुध्यते न वेति तत्प्रामाण्याप्रामाण्याभ्यां सन्देहे पूर्वपक्षम् आह -  
-यद् उक्तम् इति ।
+उक्तश्चेतने जगदुपादाने समन्वयो विषयः स किं साङ्ख्यस्मृत्या विरुध्यते न वेति तत्प्रामाण्याप्रामाण्याभ्यां सन्देहे पूर्वपक्षमाह -  
+**यदुक्तमिति ।**
 
-**कुत इति ।**  
-हेतुत्वेन सूत्र-पदम् अवतारयितुं पृच्छति -  
-कुत इति ।
+हेतुत्वेन सूत्रपदमवतारयितुं पृच्छति -  
+**कुत इति ।**
 
+सूत्रपदं हेतुमादाय व्याचष्टे -  
 **स्मृतीति ।**  
-सूत्र-पदं हेतुम् आदाय व्याचष्टे -  
-स्मृतीति ।  
-तन्त्र्यन्ते व्युत्पाद्यन्ते तत्त्वान्य्-अनेनेति तन्त्रं शास्त्रम् , तन्त्रमित्य्-आख्या यस्याः सा तथेति यावत् ।
+तन्त्र्यन्ते व्युत्पाद्यन्ते तत्त्वान्यनेनेति तन्त्रं शास्त्रम् , तन्त्रमित्याख्या यस्याः सा तथेति यावत् ।
 
-**परमर्षीति ।**  
-आप्त-प्रणीतत्वेन प्रामाण्यं तस्याः सूचयति -  
-परमर्षीति ।
+आप्तप्रणीतत्वेन प्रामाण्यं तस्याः सूचयति -  
+**परमर्षीति ।**
 
-**शिष्टेति ।**  
-बौद्धादि-स्मृति-साम्य-व्यावृत्त्यर्थं विशिनष्टि -  
-शिष्टेति ।
+बौद्धादिस्मृतिसाम्यव्यावृत्त्यर्थं विशिनष्टि -  
+**शिष्टेति ।**
 
-**अन्याश् चेति ।**  
-आसुरि-पञ्च-शिखादि-प्रणीताः ।
+**अन्याश्चेति ।**  
+आसुरिपञ्चशिखादिप्रणीताः ।
 
 **एवं सतीति ।**  
-ब्रह्म सर्वज्ञत्वादि-विशेषणं जगत्-कारणमित्युपगमे सतीत्यर्थः ।
+ब्रह्म सर्वज्ञत्वादिविशेषणं जगत्कारणमित्युपगमे सतीत्यर्थः ।
 
-**तासु हीति ।**  
-सति विरोधे निरवकाशत्वाशङ्का, विरोधस् तु कथमित्याशङ्क्याह -  
-तासु हीति ।
+सति विरोधे निरवकाशत्वाशङ्का, विरोधस्तु कथमित्याशङ्क्याह -  
+**तासु हीति ।**
 
-**स्व-तन्त्रम् इति ।**  
-उक्त-रूपाया माया-शक्तेर् जगत्-कारणत्वेन सिद्धान्ते ऽपि स्वीकृतत्वान् नास्ति विरोधाशङ्केत्याशङ्क्याह -  
-स्व-तन्त्रम् इति ।
+उक्तरूपाया मायाशक्तेर्जगत्कारणत्वेन सिद्धान्तेऽपि स्वीकृतत्वान्नास्ति विरोधाशङ्केत्याशङ्क्याह -  
+**स्वतन्त्रमिति ।**
 
-**मन्व्-आदीति ।**  
-साङ्ख्य-स्मृतीनां सावकाशत्वाय प्रधानवादोपादाने मन्व्-आदि-स्मृतीनां निरवकाशतेत्याशङ्क्य तात्पर्य-विषयस्यानुष्ठेयस्याबाधात् तस्मिन् विषये तासामस्ति सावकाशत्वमित्याह -  
-मन्व्-आदीति ।
+साङ्ख्यस्मृतीनां सावकाशत्वाय प्रधानवादोपादाने मन्वादिस्मृतीनां निरवकाशतेत्याशङ्क्य तात्पर्यविषयस्यानुष्ठेयस्याबाधात्तस्मिन्विषये तासामस्ति सावकाशत्वमित्याह -  
+**मन्वादीति ।**
 
-**अस्येति ।**  
-क्रत्व्-अर्थ-समर्पकत्वेन मन्व्-आदि-स्मृतीनां सावकाशत्वमभिनयति -  
-अस्येति ।
-</details>
+क्रत्वर्थसमर्पकत्वेन मन्वादिस्मृतीनां सावकाशत्वमभिनयति -  
+**अस्येति ।**
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+न केवलं क्रत्वर्थप्रतिपादकतया सावकाशत्वं किन्तु पुरुषार्थप्रतिपादकतयापीत्याह -  
+**तथेति ।**
 
-पूर्वबक्षम्: सर्वक्ञमाऩ पिरह्मम्दाऩ् जगत्तिऱ्कुक् कारणमॆऩ्ऱु ऎदु सॊल्लप्पट्टदो, अदु युक्तमिल्लै। एऩ्? स्मिरुदिक्कु इडमिल्लै ऎऩ्ऱ तोषमेऱ्पडुमाऩदाल्, तन्द्रम् ऎऩ्ऱु सॊल्लप्पडुम् स्मिरुदियो, उत्तमराऩ रिषियिऩाल् सॆय्यप्पट्टु सिष्टर्गळाल् एऱ्ऱुक्कॊळ्ळप् पट्टिरुक्किऱदु। अदैय ऩुसरित्तु मऱ्ऱ स्मिरुदिगळुम् इरुक्किऩ्ऱऩ। इव्विद मिरुन्दाल्, अवै इडमऱ्ऱवैगळाग एऱ्पट्टु विडुम्। अवैगळिलो असेदऩमाय् स्वदन्दिरमाय् उळ्ळ पिरदाऩम् जगत्तिऱ्कुक् कारणमॆऩ्ऱु सॊल्लप्पट्टि रुक्किऱदु। मऩु मुदलाऩ स्मिरुदिगळ्, कट्टळैयै लक्षणमायुळ्ळ अक्ऩिहोत्रम् मुदलाऩ तर्म समूहत्तिऩाल् अबेक्षिक्कप्पडुम् विषयत्तैक् कॊडुप्पदाल्, इडमुळ्ळवैगळायिरुक्किऩ्ऱऩ। इन्द वर्णत्तारुक्कु इन्द समयत्तिल् इन्द मुऱैप्पडि उबनयऩम्, इव्विदम् आसारम्। इव्विदम् वेदात्ययऩम्, इव्विदम् समावर्त्तऩम्, इव्विदम् कूड तर्मत्तै अऩुष्टिप्पवळुडऩ् सेर्क्कै, (विवाहम्) ऎऩ्ऱु। अप्पडिये पुरुषार्त्तङ्गळैयुम्, पलविदमाऩ वर्णा च्रम तर्मङ्गळैयुम् विदिक्किऩ्ऱऩ। इदु मादिरि कबिलर् मुदलाऩवर्गळुडैय स्मिरुदिगळुक्कु अऩुष्टिक्क वेण्डिय विषयत्तिल् इडमिल्लै। मोक्षत्तिऱ्कु सादऩमायुळ्ळ सम्यक् तरिसऩत्तैये (सरियाऩ ञाऩत्तैये) कुऱित्तु अवै एऱ्पट्टिरुक्किऩ्ऱऩ। अदिलुम्गूड अवैगळुक्कु पिरयोजऩमऱ्ऱ तऩ्मै यॆऩ्ऱे एऱ्पडुम्। आगैयाल् अवैगळुक्कु विरोदप्पडामल्, उबनिषत्तुक्कळ् वियाक्याऩम् सॆय्यप्पड वेण्डुम्।
-</details>
+नन्वनुष्ठेये विषये कपिलादिस्मृतयोऽपि सावकाशाः सत्यो ब्रह्मकारणवादेऽपि न निरवकाशा भविष्यन्ति, नेत्याह -  
+**नैवमिति ।**
 
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+तत्र हेतुमाह -  
+**मोक्षेति ।**
 
-**ಪೂರ್ವಪಕ್ಷ : ವೇದಾಂತವು ಸಾಂಖ್ಯಸ್ಮೃತಿವಿರುದ್ಧ**
+परिशेषायातं फलितमाह -  
+**यदीति ।**
 
-ಇಲ್ಲಿ ಮೊದಲನೆಯದಾಗಿ ಸ್ಮೃತಿಯ ವಿರೋಧವನ್ನು ಹೇಳಿ ಅದನ್ನು ಪರಿಹರಿಸುತ್ತದೆ, ಸರ್ವಜ್ಞವಾದ ಬ್ರಹ್ಮವೇ ಜಗತ್ತಿಗೆ ಕಾರಣವಾದದ್ದು ಎಂದು (ಸಿದ್ಧಾಂತದಲ್ಲಿ) ಹೇಳಿತ್ತಲ್ಲ, ಅದು ಯುಕ್ತವಲ್ಲ. ಏಕೆ ? ಎಂದರೆ ಸ್ಮೃತಿಗೆ ಅವಕಾಶವಿಲ್ಲದೆಹೋಗುವದರಿಂದ, ಸ್ಮೃತಿಯು ಎಂದರೆ ತಂತ್ರವೆಂಬ ಹೆಸರುಳ್ಳದ್ದಾಗಿ ಪರಮರ್ಷಿ(ಯಾದ ಕಪಿಲನಿಂದ) ರಚಿತವಾಗಿರುವದೂ ಶಿಷ್ಟರು ಪರಿಗ್ರಹಿಸಿರುವದೂ ಆಗಿರುವ (ಸಾಂಖ್ಯಸ್ಮೃತಿಯೂ), ಮತ್ತು ಅದನ್ನನುಸರಿಸುವ ಬೇರೆಯ ಸ್ಮೃತಿಗಳೂ.! (ಇವುಗಳೆಲ್ಲ) ಹೀಗಾದರೆ ಅವಕಾಶವಿಲ್ಲದವುಗಳಾಗುತ್ತವೆ. ಏಕೆಂದರೆ ಅವುಗಳಲ್ಲಿ ಅಚೇತನವಾದ ಪ್ರಧಾನವು ಸ್ವತಂತ್ರವಾಗಿಯೇ ಜಗತ್ತಿಗೆ ಕಾರಣವೆಂದು ಹೇಳಿರುತ್ತದೆ.
-
-ಮೊದಲನೆಯದಾಗಿ ಮನ್ವಾದಿಸ್ಮೃತಿಗಳು ಈ ವರ್ಣದವನಿಗೆ ಈ ಕಾಲದಲ್ಲಿ ಈ ಪ್ರಕಾರದಿಂದ ಉಪನಯನ(ವಾಗಬೇಕು), ಹೀಗೆ ಆಚಾರ(ವಿರಬೇಕು), ಹೀಗೆ ವೇದ ವನ್ನು ಅಧ್ಯಯನಮಾಡಬೇಕು, ಹೀಗೆ ಸಮಾವರ್ತನವಾಗಬೇಕು, ಹೀಗೆ ತನ್ನೊಡನೆ ಧರ್ಮವನ್ನಾಚರಿಸುವ ಹೆಂಡತಿಯೊಡನೆ ಬೆರೆಯಬೇಕು - ಎಂದು ಚೋದನಾಲಕ್ಷಣ ವಾದ ಅಗ್ನಿಹೋತ್ರವೇ ಮುಂತಾದ ಧರ್ಮಸಮೂಹಕ್ಕೆ ಬೇಕಾಗಿರುವ ವಿಷಯವನ್ನು
-
-ಸಮರ್ಪಿಸುವದರಿಂದ ಸಾವಕಾಶವಾಗಿರುತ್ತವೆ. ಹೀಗೆಯೇ ಪುರುಷರಿಗೆ ಬೇಕಾಗಿರುವ ಬಗಬಗೆಯ ವರ್ಣಾಶ್ರಮಧರ್ಮಗಳನ್ನೂ ವಿಧಿಸುತ್ತವೆ. (ಆದರೆ) ಹೀಗೆ ಕಪಿಲಾದಿ ಸ್ಮೃತಿಗಳಿಗೆ ಅನುಷೇಯವಾದ (ಕರ್ಮದ) ವಿಷಯದಲ್ಲಿ ಅವಕಾಶವಿರುವದಿಲ್ಲ. ಏಕೆಂದರೆ ಮೋಕ್ಷಸಾಧನವಾಗಿರುವ ಸಮ್ಯಗ್ದರ್ಶನವನ್ನು ಕುರಿತೇ ಅವುಗಳನ್ನು ರಚಿಸಲಾಗಿರುತ್ತದೆ. ಆ (ವಿಷಯದಲ್ಲಿ )ಯೂ (ಅವಕ್ಕೆ) ಅವಕಾಶವಿಲ್ಲದೆ ಹೋದರೆ ಅವಕ್ಕೆ ಆನರ್ಥಕ್ಯವೇ ಉಂಟಾದೀತು. ಆದ್ದರಿಂದ ಅವುಗಳಿಗೆ ವಿರೋಧವಾಗದಂತೆ ಉಪನಿಷತ್ತುಗಳಿಗೆ ವ್ಯಾಖ್ಯಾನವನ್ನು ಮಾಡಬೇಕು.
-
-ಶ್ರುತ್ಯರ್ಥವನ್ನು ಸ್ಮತ್ಯಾಶ್ರಯದಿಂದ ಆಕ್ಷೇಪಿಸಿರುವದಕ್ಕೆ ಕಾರಣ
-
-1. 'ಜನ್ಮಾದ್ಯಸ್ಯ ಯತಃ' ಎಂಬ ಸೂತ್ರದಿಂದ ಹಿಡಿದು ಜಗಜ್ಜನ್ಮಾದಿಕಾರಣವು ಬ್ರಹ್ಮವೇ ಎಂದು ತಿಳಿಸಲಾಯಿತು. ಗತಿಸಾಮಾನ್ಯವನ್ನು ತೋರಿಸುವ ಸೂತ್ರಗಳೂ ಚೇತನಕಾರಣವಾದವೇ ಶ್ರುತಿಸಿದ್ಧವೆಂದು ತಿಳಿಸಿಕೊಟ್ಟಿವೆ. ಬೇರೆಬೇರೆಯ ಅಧಿಕರಣಗಳಲ್ಲಿ ಅಲ್ಲಲ್ಲಿ 'ಆತ್ಮಾ' ಎಂಬ ಬ್ರಹ್ಮವಿಶೇಷಣವನ್ನು ತೋರಿಸಿದ. ಶಾಸ್ತ್ರದೃಷ್ಟಿಯಿಂದ ಬ್ರಹ್ಮವೇ ನಮ್ಮ ಆತ್ಮನೆಂದು ಪ್ರತರ್ದನಾಧಿಕರಣದಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಹೇಳಿದೆ.
-1. ಕಪಿಲರು ತಂತ್ರವೆಂಬ ಸಾಂಖ್ಯಸ್ಮೃತಿಯನ್ನು ರಚಿಸಿರುತ್ತಾರೆ. ಅವರನ್ನನುಸರಿಸಿ ಆಸುರಿಯೇ ಮುಂತಾದವರು ಗ್ರಂಥಗಳನ್ನು ರಚಿಸಿರುತ್ತಾರೆ. ತಂತ್ರವೆಂಬ ಗ್ರಂಥವು ಯಾವ ದಂಬುದು ಸ್ಪಷ್ಟವಾಗಿಲ್ಲ. ಪೀಠಿಕೆಯನ್ನು ನೋಡಿ.
-2. ಶ್ರುತಿಪ್ರಮಾಣದಿಂದ ತಿಳಿಯಬರುವ ಶಾಸ್ತ್ರವು ಕರ್ಮವನ್ನೇ ತಿಳಿಸುತ್ತದೆ ಎಂಬ ಮೀಮಾಂಸಕರ ಮತವನ್ನು ಅನುಸರಿಸಿ ಹೇಳಿದ ಮಾತಿದು.
-1. ಅವಕ್ಕೆ ಕರ್ಮವು ವಿಷಯವಾಗಿರುವದರಿಂದ ಅವುಗಳಲ್ಲಿ ಹೇಳಿರುವ ಜ್ಞಾನವಿಚಾರ ವನ್ನು ತಿರಸ್ಕರಿಸಿದರೂ ಅವುಗಳ ಪ್ರಾಮಾಣ್ಯಕ್ಕೆ ಹಾನಿಯಿಲ್ಲ ಎಂದರ್ಥ.
-2. ಕ್ರತ್ವರ್ಥವಾದ ಧರ್ಮಗಳನ್ನಲ್ಲದ ಪುರುಷಾರ್ಥಗಳನ್ನೂ ಹೇಳುತ್ತವೆ ಎಂದರ್ಥ. ಇಲ್ಲಿ ಪುರುಷರೆಂದರೆ ಕರ್ಮಕ್ಕೆ ಅಧಿಕಾರಿಗಳು.
-3. ಅವೂ ಉಪನಿಷತ್ತಿನಂತ ಭೂತವಸ್ತುವನ್ನೇ ಉಪದೇಶಿಸುತ್ತವೆ ; ಕರ್ಮಗಳನ್ನು ಕುರಿತು ಹೇಳುವದೇ ಇಲ್ಲ.
+सावकाशनिरवकाशयोर्निरवकाशं बलवदिति न्यायसिद्धमर्थं कथयति -  
+**तस्मादिति ।**
 </details>
 </details>
 
@@ -387,9 +392,39 @@ Our objection, the pūrvapakshin replies, will perhaps not appear valid to perso
 [^fn_261]: 292:1 On the meaning of 'kapila' in the above passage, compare the Introduction to the Upanishads, translated by Max Müller, vol. ii, p. xxxviii ff. As will be seen later on, Śankara, in this bhāshya, takes the Kapila referred to to be some r̥shi.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: As it has already been established on the strength of such reasons as "seeing (or reflecting)" that the purport of the Upaniṣads is that the omniscient Brahman is the cause of the universe, why is it again called into question under the apprehension of the defect of the Smṛtis being left without any scope?
+
+An Explanation: This kind of acceptance of Vedānta without any question may be quite possible for people of independent intellect; but people generally depend for their enlightenment on the scriptures written by others. Being unable to comprehend the meaning of the Upaniṣads independently, they will turn to the Smṛtis that have well-known authors, and they will comprehend the meaning of the Upaniṣads with their help; but they will not rely on our explanation, since the authors of the Smṛtis command great respect. Besides, the Smṛtis mention that Kapila and others had the (unobstructed prophetic) vision of seers. And there is the Upaniṣadic text, "(One should realize that God) who saw the seer Kapila emerging out in the beginning of creation and filled him with knowledge after his birth" (Śv. V. 2). Therefore it is not possible to make their view appear false. Moreover, they establish their interpretation with the help of logic. Hence from this point of view also, the Upaniṣads have to be explained with the help of the Smṛtis. Hence this objection is raised again.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कथं पुनरीक्षत्यादिभ्यो हेतुभ्यो ब्रह्मैव सर्वज्ञं जगतः कारणमित्यवधारितः श्रुत्यर्थः स्मृत्यनवकाशदोषप्रसङ्गेन पुनराक्षिप्यते ? भवेदयमनाक्षेपः स्वतन्त्रप्रज्ञानाम्; परतन्त्रप्रज्ञास्तु प्रायेण जनाः स्वातन्त्र्येण श्रुत्यर्थमवधारयितुमशक्नुवन्तः प्रख्यातप्रणेतृकासु स्मृतिष्ववलम्बेरन्; तद्बलेन च श्रुत्यर्थं प्रतिपित्सेरन्। अस्मत्कृते च व्याख्याने न विश्वस्युः, बहुमानात्स्मृतीनां प्रणेतृषु। कपिलप्रभृतीनां चार्षं ज्ञानमप्रतिहतं स्मर्यते। श्रुतिश्च भवति ‘ऋषिं प्रसूतं कपिलं यस्तमग्रे ज्ञानैर्बिभर्ति जायमानं च पश्येत्’ (श्वे. उ. ५। २) इति। तस्मान्नैषां मतमयथार्थं शक्यं सम्भावयितुम्। तर्कावष्टम्भेन चैतेऽर्थं प्रतिष्ठापयन्ति। तस्मादपि स्मृतिबलेन वेदान्ता व्याख्येया इति पुनराक्षेपः ॥
+</details>
+
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+
+(आक्षेप) :- (आलोचिसि) नोडुवदु मुंताद कारणगळिंद सर्वज्ञवाद ब्रह्मवे जगत्तिगॆ कारणवॆंदु निश्चयिसिरुव श्रुत्यर्थ वन्नु स्मत्यनवकाशवॆंब दोषवु बंदीतॆंदु मत्तॆ आक्षेपिसुवदु हेगॆ' (सरि) ?
+
+(परिहार) :- स्वतंत्रवाद तिळिवळिकॆयुळ्ळवरिगॆ इदु आक्षेप वॆनिसलारदु. आदरॆ बहुमट्टिगॆ जनरु मत्तॊब्बर वशदल्लिद्दुकॊंडे तिळियुववराद्दरिंद) स्वतंत्रवागि श्रुतिय अर्थवन्नु गॊत्तुपडिसि कॊळ्ळलारराद्दरिंद प्रख्यातराद ग्रंथकर्तगळु माडिरुव स्मृतिगळन्नु आश्रयिसबहुदु ; अवुगळ बलदिंद श्रुत्यर्थवन्नु तिळिदुकॊळ्ळुवद किच्चिसलूबहुदु. स्मृतिगळन्नु माडिदवरल्लिरुव गौरवदिंद नावु माडिरुव (श्रुतिय) व्याख्यानदल्लि विश्वासविडदॆहोगलूबहुदु.? कपिलने मॊदलादवर आर्षज्ञानवु याव अड्डियू इल्लद्दु ऎंदु स्मृतिगळल्लि हेळिरुत्तदॆ. “यावनु मॊदलु हुट्टिद आ ऋषियाद कपिलनन्नु ज्ञानगळिंद पोषिसुवनो, मत्तु (अवनु) हुट्टुवदन्नु काणुवनो'' (श्वे.५-२) ऎंदुश्रुतियू (इदॆ). आद्दरिंद इवर मतवु अयथार्थवागिरबेकॆंदु तिळियुवदु आगलारदु. इदल्लदॆ इवरु तर्कवन्नु आश्रयिसिकॊंडु विषयवन्नु निल्लिसुत्तारॆ. आद्दरिंदलू (सांख्य)स्मृतिय बलदिंद वेदांतगळिगॆ व्याख्यानवन्नु माडबेकु - ऎंदु मत्तॆ आक्षेप(वन्नु ऒड्डिरुत्तदॆ).
+
+1. श्रुतिविरुद्धवाद स्मृतिये त्याज्यवॆंदु एतक्कॆ ऎणिसबारदु ? ऎंदु आक्षेप.
+2. कपिलारिस्मृतिगळल्लिरुवदे वेदार्थवॆंदु नंबुववरु सूत्रकारर सिद्धांतवन्नु नंबलारदॆ होगबहुदु. एकंदर कपिलरु दॊड्ड ऋषिगळंदु प्रख्यातरागिरुत्तार.
+3. सांख्यर ग्रंथगळल्लि ऎंदर्थ.
+4. परमेश्वरने कपिलनन्नु मॊदलु सृष्टिसुत्तानॆ. आ कपिलनिगॆ ऎल्ला ज्ञानगळन्नू कॊडुत्तानॆ ऎंदु अभिप्रायवॆंदु तोरुत्तदॆ. व्याख्यानगळल्लि ई वाक्यद योजनॆयु बेरॆय प्रकारदल्लिरुत्तदॆ.
+5. युक्तियु श्रुतिगिंतलू हॆच्चिनदंदु पूर्वपक्षिय भाव.
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+‘पार्प्पदु' मुदलाऩ कारणङ्गळाल्, सर्वक्ञ माऩ पिरह्मम्दाऩ् जगत्तिऩ् कारणमॆऩ्ऱु तीर्माऩिक् कप्पट्टिरुक्किऱ सुरुदियिऩ् तात्पर्यम्, मऱुबडियुम् स्मिरुदिक्कु इडमिल्लामल् पोय् विडुमेयॆऩ्ऱ तोषम् एऱ्पडुवदाल्, ऎप्पडि आक्षेबिक्कप्पडुगिऱदु? स्वदन्द्रमायुळ्ळ अऱिवुळ्ळ वर्गळुक्कु इन्द आक्षेबणै एऱ्पडादुदाऩ्। आऩाल् जऩङ्गळ् अनेगमाय् परदन्द्रमाऩ अऱिवैये उडैयवर्गळाग (पिऱर् सॊल्वदैक् केट्टु अऱिबवर्गळाग) इरुन्दु कॊण्डु, सुरुदियिऩ् तात्पर्यत्तै स्वदन्द्रमाग (ताऩागवे) तीर्माऩम् सॆय्दुगॊळ्ळ सक्तियऱ्ऱ वर्गळाग, पिरसित्तमाऩ किरन्द कर्त्ताक्कळैयुडैय स्मिरुदिगळिल् पिडिमाऩ मुळ्ळवर्गळाग आगलाम्। अदऩ् पलत्तैक्कॊण्डु वेदत्तिऩ् तात्पर्यत्तै अऱिय विरुम्बलाम्। । स्मिरुदिगळैच् चॆय्दवर्गळिडमुळ्ळ वॆगुमाऩत् तिऩाल्, नाम् सॆय्युम् वियाक्याऩत्तिल् नम्बिक्कै इल्लामल् इरुक्कलाम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+कबिलर् मुदलाऩवर्गळुडैय आर्षमाऩ (रिषिगळुक्कुरिय) ञाऩम् तडैयऱ्ऱदॆऩ्ऱु स्मरिक्कप् पडुगिऱदु। ‘ऎवर् आदियिल् उण्डाऩ कबिलमहरिषियै वॆळिप्पडुत्तिऩारो, (ऎवर्) पिऱन्द कबिलरै ञाऩङ्गळाल् वळर्त्तारो (सर्वक्ञरागच् चॆय्दारो) अन्द ईसुवरऩैप् पार्क्क वेण्डुम्’ (सुवेदा ५-२) ऎऩ्ऱु सुरुदियुमिरुक्किऱदु। आगैयाल् इवर्गळुडैय मदम् वास्तवमिल्लैयॆऩ्ऱु निऩैक्कमुडियादु। इवर्गळ् तर्क्क पलत्तैक्कॊण्डुम् विषबत्तै स्ताबिक्किऱार्गळ्। आगैयालुम् स्मिरुदियिऩ् पलत्तै वैत्तुक्कॊण्डु, उब निषत्तुक्कळ् वियाक्याऩम् सॆय्यप्पडवेण्डियवै ऎऩ्ऱु मऱुबडियुम् आक्षेबम्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -496,75 +531,44 @@ Our objection, the pūrvapakshin replies, will perhaps not appear valid to perso
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**तथेति ।**  
-न केवलं क्रत्व्-अर्थ-प्रतिपादकतया सावकाशत्वं किन्तु पुरुषार्थ-प्रतिपादकतयापीत्याह -  
-तथेति ।
-
-**नैवम् इति ।**  
-नन्व् अनुष्ठेये विषये कपिलादि-स्मृतयो ऽपि सावकाशाः सत्यो ब्रह्म-कारण-वादे ऽपि न निरवकाशा भविष्यन्ति, नेत्याह -  
-नैवम् इति ।
-
-**मोक्षेति ।**  
-तत्र हेतुम् आह -  
-मोक्षेति ।
-
-**यदीति ।**  
-परिशेषायातं फलितम् आह -  
-यदीति ।
-
-**तस्माद् इति ।**  
-सावकाश-निरवकाशयोर् निरवकाशं बलवद् इति न्याय-सिद्धम् अर्थं कथयति -  
-तस्माद् इति ।
-
-**कथम् इति ।**  
 पूर्वपक्षमाक्षिपति -  
-कथम् इति ।  
-मानान्तर-निरपेक्षया श्रुत्या ब्रह्मणि जगत्-कारणे ऽवधारिते तद् अपेक्ष-स्मृत्य्-अवष्टम्भेन तद् आक्षेपो न युक्तः । सापेक्ष-निरपेक्षयोर् निरपेक्षस्य बलवत्त्वादित्यर्थः ।
+**कथमिति ।**  
+मानान्तरनिरपेक्षया श्रुत्या ब्रह्मणि जगत्कारणेऽवधारिते तदपेक्षस्मृत्यवष्टम्भेन तदाक्षेपो न युक्तः । सापेक्षनिरपेक्षयोर्निरपेक्षस्य बलवत्त्वादित्यर्थः ।
 
-**भवेद् इति ।**  
-स्व-तन्त्र-प्रज्ञानां पर-तन्त्र-प्रज्ञानां वा यथोक्ताक्षेपानुपपत्तिर् इति विकल्प्याद्यमङ्गीकरोति -  
-भवेद् इति ।  
-स्मृत्य्-अपेक्षाम् अन्तरेण पौर्वापर्यालोचनया श्रुति-वशाद् एव तद् अर्थ-प्रतिपत्ति-सामर्थ्यं स्व-तन्त्र-प्रज्ञत्वम् । नहि तान्प्रति स्मृत्य्-अवष्टम्भेनाक्षेप्तुं युक्तम् , श्रुत्यैव तेषां तद् अर्थ-प्रतिपत्तेर् उपपत्तेर् इत्य् अर्थः ।
+स्वतन्त्रप्रज्ञानां परतन्त्रप्रज्ञानां वा यथोक्ताक्षेपानुपपत्तिरिति विकल्प्याद्यमङ्गीकरोति -  
+**भवेदिति ।**  
+स्मृत्यपेक्षामन्तरेण पौर्वापर्यालोचनया श्रुतिवशादेव तदर्थप्रतिपत्तिसामर्थ्यं स्वतन्त्रप्रज्ञत्वम् । नहि तान्प्रति स्मृत्यवष्टम्भेनाक्षेप्तुं युक्तम् , श्रुत्यैव तेषां तदर्थप्रतिपत्तेरुपपत्तेरित्यर्थः ।
 
-**पर-तन्त्रेति ।**  
 द्वितीयं प्रत्याह -  
-पर-तन्त्रेति ।  
-अस्मद्-आदीनां विना स्मृत्य्-अपेक्षां स्वातन्त्र्येण वेदार्थ-निर्णये सामर्थ्याभावात् तद् अर्थम् अवश्यम्-भाविन्यपूर्व-सिद्ध-स्मृत्य्-अपेक्षायां सर्व-ज्ञक-पिलादि-प्रणीत-स्मृति-विरोधेन श्रुत्य्-अर्थ-निश्चयायोगात् तद् अर्थस्योपचारितत्वोपपत्तौ स्मृत्य्-अवष्टम्भेनाक्षेपः सम्भवतीत्यर्थः ।
+**परतन्त्रेति ।**  
+अस्मदादीनां विना स्मृत्यपेक्षां स्वातन्त्र्येण वेदार्थनिर्णये सामर्थ्याभावात्तदर्थमवश्यम्भाविन्यपूर्वसिद्धस्मृत्यपेक्षायां सर्वज्ञकपिलादिप्रणीतस्मृतिविरोधेन श्रुत्यर्थनिश्चयायोगात्तदर्थस्योपचारितत्वोपपत्तौ स्मृत्यवष्टम्भेनाक्षेपः सम्भवतीत्यर्थः ।
 
-**तद् बलेनेति ।**  
-स्मृत्य्-अवष्टम्भमन्तरेणापि केषाञ्चिद्-वेदार्थ-निर्णयः सिध्यति । नहि स्मृति-कर्तारः स्मृत्य्-अन्तरापेक्षया तदर्थं निर्धारयन्तीत्यभिप्रायेण प्रायेणेत्युक्तम् । बौद्धादि-स्मृत्य्-अवष्टम्भ-व्यासेधार्थं प्रख्यात-पदम् । तद् अवलम्बन-फलम् आह -  
-तद् बलेनेति ।  
-श्रुत्य्-अर्थं प्रतिपित्सेरन्निति । उपचरितं तदर्थं प्रतिपद्येरन्नित्यर्थः ।
+स्मृत्यवष्टम्भमन्तरेणापि केषाञ्चिद्वेदार्थनिर्णयः सिध्यति । नहि स्मृतिकर्तारः स्मृत्यन्तरापेक्षया तदर्थं निर्धारयन्तीत्यभिप्रायेण प्रायेणेत्युक्तम् । बौद्धादिस्मृत्यवष्टम्भव्यासेधार्थं प्रख्यातपदम् । तदवलम्बनफलमाह -  
+**तद्बलेनेति ।**  
+श्रुत्यर्थं प्रतिपित्सेरन्निति । उपचरितं तदर्थं प्रतिपद्येरन्नित्यर्थः ।
 
-**अस्मत्-कृते चेति ।**  
-श्रुतीनाम् उपचरितार्थ-प्रतिपित्सा न युक्ता, मुख्ये ऽर्थे तासां शक्ति-तात्पर्ययोर् व्याख्यातत्वाद् इत्याशङ्क्याह -  
-अस्मत्-कृते चेति ।
+श्रुतीनामुपचरितार्थप्रतिपित्सा न युक्ता, मुख्येऽर्थे तासां शक्तितात्पर्ययोर्व्याख्यातत्वादित्याशङ्क्याह -  
+**अस्मत्कृते चेति ।**
 
-**बहुमानाद् इति ।**  
-तत्राविश्वासे हेतुम् आह -  
-बहुमानाद् इति ।
+तत्राविश्वासे हेतुमाह -  
+**बहुमानादिति ।**
 
-**कपिलेति ।**  
-अस्मद्-आदिष्विव तेष्वपि बहु-मानानुपपत्तिमाशङ्क्याह -  
-कपिलेति ।
+अस्मदादिष्विव तेष्वपि बहुमानानुपपत्तिमाशङ्क्याह -  
+**कपिलेति ।**
 
-**श्रुतिश् चेति ।**  
-तेषामप्रतिहत-ज्ञानत्व-प्रतिपादिका स्मृतिः साङ्ख्य-स्मृति वद-निर्णीत-प्रामाण्येत्याशङ्क्याह -  
-श्रुतिश् चेति ।  
-यस्तावद् अग्रे सर्गादौ जायमानं कपिल-नामानमृषिं स्थिति-काले च प्रसूतं भूत-भविष्यद्वर्तमानार्थ-ज्ञानैर् बिभर्ति पुष्णाति तमीश्वरं पश्येद् इति योजना ।
+तेषामप्रतिहतज्ञानत्वप्रतिपादिका स्मृतिः साङ्ख्यस्मृतिवदनिर्णीतप्रामाण्येत्याशङ्क्याह -  
+**श्रुतिश्चेति ।**  
+यस्तावदग्रे सर्गादौ जायमानं कपिलनामानमृषिं स्थितिकाले च प्रसूतं भूतभविष्यद्वर्तमानार्थज्ञानैर्बिभर्ति पुष्णाति तमीश्वरं पश्येदिति योजना ।
 
-**तस्माद् इति ।**  
-योगि-प्रत्यक्ष-मूलतया साङ्ख्य-स्मृतीनां श्रुत्य्-अनपेक्षत्वात् तद् विरोधे ऽपि नाप्रामाण्यम् इति फलितम् आह -  
-तस्माद् इति ।
+योगिप्रत्यक्षमूलतया साङ्ख्यस्मृतीनां श्रुत्यनपेक्षत्वात्तद्विरोधेऽपि नाप्रामाण्यमिति फलितमाह -  
+**तस्मादिति ।**
 
-**तर्केति ।**  
-तर्क-मूलत्वाच् च कपिलादि-स्मृतीनां प्राबल्यम् इत्याह -  
-तर्केति ।
+तर्कमूलत्वाच्च कपिलादिस्मृतीनां प्राबल्यमित्याह -  
+**तर्केति ।**
 
-**तस्माद् इति ।**  
-‘प्रत्यक्षम् अनुमानं च शास्त्रं च विविधागमम्’ इत्य्-आदिना ‘यस्तर्केणानुसन्धत्ते स धर्मं वेद नेतरः’ इत्य्-अन्तेन तर्कस्य निर्णायकत्वावगमात् तद् बल-प्रवृत्तक-पिलादि-स्मृतीनां प्राबल्ये सिद्धे सिद्धम् अर्थम् आह -  
-तस्माद् इति ।  
-मूल-द्वय-साहित्येन बलवत्त्व-सम्भावनार्थो ऽपिशब्दः ।
+‘प्रत्यक्षमनुमानं च शास्त्रं च विविधागमम्’ इत्यादिना ‘यस्तर्केणानुसन्धत्ते स धर्मं वेद नेतरः’ इत्यन्तेन तर्कस्य निर्णायकत्वावगमात्तद्बलप्रवृत्तकपिलादिस्मृतीनां प्राबल्ये सिद्धे सिद्धमर्थमाह -  
+**तस्मादिति ।**  
+मूलद्वयसाहित्येन बलवत्त्वसम्भावनार्थोऽपिशब्दः ।
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -572,29 +576,6 @@ Our objection, the pūrvapakshin replies, will perhaps not appear valid to perso
 दार्थायतत्वात् श्रुतिप्रतिपन्नपदार्थधर्मभूतक्रमबाधकत्वम्, एवं प्रकृते दुर्बलाया अपि स्मृतेर्निरवकाशत्वरूपं बलमाश्रितायाः श्रुतिबाधकता भविष्यति । दृष्टं च लोकेऽपि निर्धनतया दुर्बलोऽपि धार्मिकं राजानमाश्रितो न शक्यतेऽन्यैः धनिकैः प्रबलैः बाधितुमिऽति । यत्र द्वयोः प्रामाण्येन विप्रतिपत्तिः, तत्रैव सावकाशस्य निरवकाशेन बाधः । न हि निरवकाशेनापि वञ्चकवचनेन सावकाशमपि प्रामाणिकपुरुषवचनमन्यथा नीयते । न च ऽक्षुते आचामेदिऽ त्यादावपि स्मृतिवशेन श्रौतार्थबाधः । तत्र विरोधाभावात् । क्रमो हि श्रौतस्मार्त्तनित्यनैमित्तिकसकलपदार्थपर्यालोचनयैव कल्प्यते । तत्र स्मृत्या मध्ये क्षुते निमित्ते विधीयमानमाचमनमनुसन्धायेत्थं कल्प्यते—वेद्यादीनां यथाश्रुतक्रमो योऽवगतः, स निमित्ताभावदशायां, निमित्ते तु सति तद्धटित एव । सर्वपदार्थप्राप्त्यनुसारेणैव क्रमस्य कल्पनीयत्वात् । ऽभिन्ने जुहोति, स्कन्ने जुहोतीऽ त्यादिश्रौतनैमित्तिकपदार्यस्थलेऽपीयमेव गतिः। ततश्च स्मार्तपदार्थप्राप्त्यनुसन्धानात् प्राक् कस्य चित् क्रमस्याक्लृप्तत्वात् न तत्र क्रमविरोधः । इह तु साङ्ख्यस्मृतेः प्रामाण्यं प्रत्येव विप्रतिपत्तेः कथं निरवकाशयापि तया श्रुतेरन्यथानयनम् । साङ्ख्यस्मृतिप्रामाण्यं संरक्षणीयमिति निर्बन्धकारणाभावात् । न च साङ्ख्यस्मृतेरपि वेदवदपौरुषेयत्वमिति वाच्यम् । स्पष्टपौरुषेयत्वस्मरणेन तथाकल्पनाया एवाप्रसरात् साङ्ख्यैस्तथानभ्युपगमाच्च । अतः कथं साङ्ख्यस्मृत्यनुसारेण श्रुतेरन्यथानयनमिति पूर्वपक्षः क्रियत इति । भवेदयमनाक्षेप इति ।
 
 अयमर्थः—न वयं साङ्ख्यस्मृत्यनुसारेण वेदार्थो बाधनीय इति वदामः । अपि तु गहनो वेदार्थो न युष्मदुपन्यस्ताभिरीक्षतेर्नाशब्दमित्येवमादिभिर्युक्तिभिर्निर्णेतव्यः, अपि तु महर्षिप्रणीतस्मृत्यनुसारेणैव निर्णेतव्यः । ऽवेदार्थो यस्स्वयं ज्ञातस्तत्राज्ञानं भवेदपि । ऋषिभिः कथिते तस्मिन् का शङ्का स्यान्महात्मभिः ॥ऽ इति वचनात् । यद्यपि गहनो वेदार्थोऽनादिमीमांसक सम्प्रदायागतैर्न्यायैरवधारयितुं शक्यत एव । कथमन्यथा साङ्ख्यस्मृतिप्रणेत्रापि वेदार्थोऽवगतः । गहना अपि न्याया अविच्छिन्नसम्प्रदायाचार्यादवगन्तुं शक्या एव । कथमन्यथा साङ्ख्यप्रणीतस्मृत्यर्थावगतिः । न्यायाश्च श्रुतिस्वारस्यानुरोधिनो भवन्ति, न साङ्ख्यस्मृतिः । अतः कथं साङ्ख्यस्मृत्यनुसारी वेदार्थो भवेदित्याशङ्क्योक्तं—परतन्त्रप्रज्ञास्त्विति । तथा च मन्दमतिसमाधानाय उपबृंहणानुसारेण वेदार्थे वक्तव्ये किं साङ्ख्यस्मृत्यनुसारेण वेदार्थो ग्राह्यः, उत मन्वादिस्मृत्यनुसारेणेति विचारोऽत्र क्रियते । अत एव भाष्ये प्राङ्मन्वादिस्मृतीनामेव सावकाशत्वं प्रतिपादितम् । सूत्रकृता सिद्धान्ते स्मृत्यन्तरानवकाश एवोद्भावितः । ऋषि प्रसूतमिति । यः तं प्रसिद्धं ज्ञानैर्बिभर्ति पूरयति जायमानं च पश्येत् अनुग्रहदृष्ट्या अनुग्रहेण ज्ञानिनं करोतीत्यर्थः । यः परमेश्वरः । यत्पदस्य ऽएकैकं जालं बहुधा विकुर्वन् यस्मिन् क्षेत्रे संहरत्येष देवऽ इति उत्तरमन्त्रे एतत्पदेन प्रतिनिर्देशो द्रष्टव्यः । एवमन्या इति । अत्र बहुवचनेन मन्वादिस्मृतीनां भूयसीनां बाधो भवेत् साङ्ख्यस्मृत्यनुसारेणोपबृंहणे क्रियमाणे । तथा च भूयोऽनुग्रह्न्यायात् मन्वादिस्मृतीनामेवादरः कर्तव्य इति सूचितम् ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-‘पार्प्पदु' मुदलाऩ कारणङ्गळाल्, सर्वक्ञ माऩ पिरह्मम्दाऩ् जगत्तिऩ् कारणमॆऩ्ऱु तीर्माऩिक् कप्पट्टिरुक्किऱ सुरुदियिऩ् तात्पर्यम्, मऱुबडियुम् स्मिरुदिक्कु इडमिल्लामल् पोय् विडुमेयॆऩ्ऱ तोषम् एऱ्पडुवदाल्, ऎप्पडि आक्षेबिक्कप्पडुगिऱदु? स्वदन्द्रमायुळ्ळ अऱिवुळ्ळ वर्गळुक्कु इन्द आक्षेबणै एऱ्पडादुदाऩ्। आऩाल् जऩङ्गळ् अनेगमाय् परदन्द्रमाऩ अऱिवैये उडैयवर्गळाग (पिऱर् सॊल्वदैक् केट्टु अऱिबवर्गळाग) इरुन्दु कॊण्डु, सुरुदियिऩ् तात्पर्यत्तै स्वदन्द्रमाग (ताऩागवे) तीर्माऩम् सॆय्दुगॊळ्ळ सक्तियऱ्ऱ वर्गळाग, पिरसित्तमाऩ किरन्द कर्त्ताक्कळैयुडैय स्मिरुदिगळिल् पिडिमाऩ मुळ्ळवर्गळाग आगलाम्। अदऩ् पलत्तैक्कॊण्डु वेदत्तिऩ् तात्पर्यत्तै अऱिय विरुम्बलाम्। । स्मिरुदिगळैच् चॆय्दवर्गळिडमुळ्ळ वॆगुमाऩत् तिऩाल्, नाम् सॆय्युम् वियाक्याऩत्तिल् नम्बिक्कै इल्लामल् इरुक्कलाम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-कबिलर् मुदलाऩवर्गळुडैय आर्षमाऩ (रिषिगळुक्कुरिय) ञाऩम् तडैयऱ्ऱदॆऩ्ऱु स्मरिक्कप् पडुगिऱदु। ‘ऎवर् आदियिल् उण्डाऩ कबिलमहरिषियै वॆळिप्पडुत्तिऩारो, (ऎवर्) पिऱन्द कबिलरै ञाऩङ्गळाल् वळर्त्तारो (सर्वक्ञरागच् चॆय्दारो) अन्द ईसुवरऩैप् पार्क्क वेण्डुम्’ (सुवेदा ५-२) ऎऩ्ऱु सुरुदियुमिरुक्किऱदु। आगैयाल् इवर्गळुडैय मदम् वास्तवमिल्लैयॆऩ्ऱु निऩैक्कमुडियादु। इवर्गळ् तर्क्क पलत्तैक्कॊण्डुम् विषबत्तै स्ताबिक्किऱार्गळ्। आगैयालुम् स्मिरुदियिऩ् पलत्तै वैत्तुक्कॊण्डु, उब निषत्तुक्कळ् वियाक्याऩम् सॆय्यप्पडवेण्डियवै ऎऩ्ऱु मऱुबडियुम् आक्षेबम्।
-</details>
-
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
-
-(ಆಕ್ಷೇಪ) :- (ಆಲೋಚಿಸಿ) ನೋಡುವದು ಮುಂತಾದ ಕಾರಣಗಳಿಂದ ಸರ್ವಜ್ಞವಾದ ಬ್ರಹ್ಮವೇ ಜಗತ್ತಿಗೆ ಕಾರಣವೆಂದು ನಿಶ್ಚಯಿಸಿರುವ ಶ್ರುತ್ಯರ್ಥ ವನ್ನು ಸ್ಮತ್ಯನವಕಾಶವೆಂಬ ದೋಷವು ಬಂದೀತೆಂದು ಮತ್ತೆ ಆಕ್ಷೇಪಿಸುವದು ಹೇಗೆ' (ಸರಿ) ?
-
-(ಪರಿಹಾರ) :- ಸ್ವತಂತ್ರವಾದ ತಿಳಿವಳಿಕೆಯುಳ್ಳವರಿಗೆ ಇದು ಆಕ್ಷೇಪ ವೆನಿಸಲಾರದು. ಆದರೆ ಬಹುಮಟ್ಟಿಗೆ ಜನರು ಮತ್ತೊಬ್ಬರ ವಶದಲ್ಲಿದ್ದುಕೊಂಡೇ ತಿಳಿಯುವವರಾದ್ದರಿಂದ) ಸ್ವತಂತ್ರವಾಗಿ ಶ್ರುತಿಯ ಅರ್ಥವನ್ನು ಗೊತ್ತುಪಡಿಸಿ ಕೊಳ್ಳಲಾರರಾದ್ದರಿಂದ ಪ್ರಖ್ಯಾತರಾದ ಗ್ರಂಥಕರ್ತಗಳು ಮಾಡಿರುವ ಸ್ಮೃತಿಗಳನ್ನು ಆಶ್ರಯಿಸಬಹುದು ; ಅವುಗಳ ಬಲದಿಂದ ಶ್ರುತ್ಯರ್ಥವನ್ನು ತಿಳಿದುಕೊಳ್ಳುವದ ಕಿಚ್ಚಿಸಲೂಬಹುದು. ಸ್ಮೃತಿಗಳನ್ನು ಮಾಡಿದವರಲ್ಲಿರುವ ಗೌರವದಿಂದ ನಾವು ಮಾಡಿರುವ (ಶ್ರುತಿಯ) ವ್ಯಾಖ್ಯಾನದಲ್ಲಿ ವಿಶ್ವಾಸವಿಡದೆಹೋಗಲೂಬಹುದು.? ಕಪಿಲನೇ ಮೊದಲಾದವರ ಆರ್ಷಜ್ಞಾನವು ಯಾವ ಅಡ್ಡಿಯೂ ಇಲ್ಲದ್ದು ಎಂದು ಸ್ಮೃತಿಗಳಲ್ಲಿ ಹೇಳಿರುತ್ತದೆ. “ಯಾವನು ಮೊದಲು ಹುಟ್ಟಿದ ಆ ಋಷಿಯಾದ ಕಪಿಲನನ್ನು ಜ್ಞಾನಗಳಿಂದ ಪೋಷಿಸುವನೋ, ಮತ್ತು (ಅವನು) ಹುಟ್ಟುವದನ್ನು ಕಾಣುವನೋ'' (ಶ್ವೇ.೫-೨) ಎಂದುಶ್ರುತಿಯೂ (ಇದೆ). ಆದ್ದರಿಂದ ಇವರ ಮತವು ಅಯಥಾರ್ಥವಾಗಿರಬೇಕೆಂದು ತಿಳಿಯುವದು ಆಗಲಾರದು. ಇದಲ್ಲದೆ ಇವರು ತರ್ಕವನ್ನು ಆಶ್ರಯಿಸಿಕೊಂಡು ವಿಷಯವನ್ನು ನಿಲ್ಲಿಸುತ್ತಾರೆ. ಆದ್ದರಿಂದಲೂ (ಸಾಂಖ್ಯ)ಸ್ಮೃತಿಯ ಬಲದಿಂದ ವೇದಾಂತಗಳಿಗೆ ವ್ಯಾಖ್ಯಾನವನ್ನು ಮಾಡಬೇಕು - ಎಂದು ಮತ್ತೆ ಆಕ್ಷೇಪ(ವನ್ನು ಒಡ್ಡಿರುತ್ತದೆ).
-
-1. ಶ್ರುತಿವಿರುದ್ಧವಾದ ಸ್ಮೃತಿಯೇ ತ್ಯಾಜ್ಯವೆಂದು ಏತಕ್ಕೆ ಎಣಿಸಬಾರದು ? ಎಂದು ಆಕ್ಷೇಪ.
-2. ಕಪಿಲಾರಿಸ್ಮೃತಿಗಳಲ್ಲಿರುವದೇ ವೇದಾರ್ಥವೆಂದು ನಂಬುವವರು ಸೂತ್ರಕಾರರ ಸಿದ್ಧಾಂತವನ್ನು ನಂಬಲಾರದೆ ಹೋಗಬಹುದು. ಏಕಂದರ ಕಪಿಲರು ದೊಡ್ಡ ಋಷಿಗಳಂದು ಪ್ರಖ್ಯಾತರಾಗಿರುತ್ತಾರ.
-3. ಸಾಂಖ್ಯರ ಗ್ರಂಥಗಳಲ್ಲಿ ಎಂದರ್ಥ.
-4. ಪರಮೇಶ್ವರನೇ ಕಪಿಲನನ್ನು ಮೊದಲು ಸೃಷ್ಟಿಸುತ್ತಾನೆ. ಆ ಕಪಿಲನಿಗೆ ಎಲ್ಲಾ ಜ್ಞಾನಗಳನ್ನೂ ಕೊಡುತ್ತಾನೆ ಎಂದು ಅಭಿಪ್ರಾಯವೆಂದು ತೋರುತ್ತದೆ. ವ್ಯಾಖ್ಯಾನಗಳಲ್ಲಿ ಈ ವಾಕ್ಯದ ಯೋಜನೆಯು ಬೇರೆಯ ಪ್ರಕಾರದಲ್ಲಿರುತ್ತದೆ.
-5. ಯುಕ್ತಿಯು ಶ್ರುತಿಗಿಂತಲೂ ಹೆಚ್ಚಿನದಂದು ಪೂರ್ವಪಕ್ಷಿಯ ಭಾವ.
 </details>
 </details>
 
@@ -644,9 +625,40 @@ If you object to the doctrine of the Lord being the cause of the world on the gr
 Thus we read also in the Purāṇa, 'Hear thence this short statement: The ancient Nārāyaṇa is all this; he produces the creation at the due time, and at the time of reabsorption he consumes it again.' And so in the Bhagavadgītā also (VII, 6), 'I am the origin and the place of reabsorption of the whole world.' And Āpastamba too says with reference to the highest Self, 'From him spring all bodies; he is the primary cause, he is eternal, he is unchangeable' (Dharma Sūtra I, 8, 23, 2). In this way Smr̥ti, in many places, declares the Lord to be the efficient as well as the material cause of the world.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: The solution of that difficulty is this: "No, because that will leave other Smṛtis without scope." If by arguing under the fear of some Smṛtis being left without scope, the theory of God as the cause be set at naught, then other Smṛtis speaking of God as the cause will be left without any scope. We shall quote them: After commencing about the supreme Brahman with the words, "That which is that subtle, inscrutable entity", and stating, "for He is called the indwelling Self of all beings, and the witness of the bodies", it is declared, "from that arose, O best among the Brāhmaṇas, the Unmanifested, possessed of the three guṇas". Similarly, it is said elsewhere, "O Brāhmaṇa, the Unmanifested gets merged in the attributeless Puruṣa", and "Therefore hear this again in brief: The eternal Nārāyaṇa is all this. At the time of creation, He projects everything, and eats it up again at the time of dissolution." These are statements in the Purāṇas. In the Gītā also occurs this: "I am the origin and dissolution of the whole universe" (VII. 6). And Āpastamba has this with regard to the supreme Self: "All things, counting from space, originate from Him; He is changeless and He is eternal" (Dharmasūtra. I. viii. 23.2). Thus in the Smṛtis also, God is revealed in quite a number of places as both the material and efficient cause. The reason for presenting the defect of other Smṛtis being left without scope is this: "With the help of the Smṛtis, we shall meet the arguments of those who take their stand on the Smṛtis." It was shown earlier that the Upaniṣads have for their purport God as the cause. In a case of conflict among the Smṛtis themselves, when it become incumbent to accept some and reject others, the Smṛtis agreeing with the Upaniṣads are to be accepted as valid, while the others are not to be relied on. Thus it has been said in the course of determining the validity of the means of knowledge: "When a Smṛti contradicts a Vedic text, it is not to be relied on (and ought to be rejected); for a Vedic text can be inferred to exist as the basis of a Smṛti passage only when there is no such contradiction" (Jai. Sū. I. iii. 3). And one cannot surmise the possibility of perceiving supersensuous things without the help of the Vedas, for there is no ground for this.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्य समाधिः — ‘नान्यस्मृत्यनवकाशदोषप्रसङ्गात्’ इति। यदि स्मृत्यनवकाशदोषप्रसङ्गेनेश्वरकारणवाद आक्षिप्येत, एवमप्यन्या ईश्वरकारणवादिन्यः स्मृतयोऽनवकाशाः प्रसज्येरन्। ता उदाहरिष्यामः — ‘यत्तत्सूक्ष्ममविज्ञेयम्’ इति परं ब्रह्म प्रकृत्य, ‘स ह्यन्तरात्मा भूतानां क्षेत्रज्ञश्चेति कथ्यते’ इति चोक्त्वा, ‘तस्मादव्यक्तमुत्पन्नं त्रिगुणं द्विजसत्तम’(म॰भा॰ १२-३३४-२९,३०,३१) इत्याह। तथान्यत्रापि ‘अव्यक्तं पुरुषे ब्रह्मन्निर्गुणे सम्प्रलीयते’(म॰भा॰ १२-३३९-३१) इत्याह । ‘अतश्च संक्षेपमिमं शृणुध्वं नारायणः सर्वमिदं पुराणः। स सर्गकाले च करोति सर्वं संहारकाले च तदत्ति भूयः’(ब्र॰पु॰ १-१-१७४) इति पुराणे। भगवद्गीतासु च — ‘अहं कृत्स्नस्य जगतः प्रभवः प्रलयस्तथा’ (भ. गी. ७। ६) इति। परमात्मानमेव च प्रकृत्यापस्तम्बः पठति — ‘तस्मात्कायाः प्रभवन्ति सर्वे स मूलं शाश्वतिकः स नित्यः’ (आ. ध. सू. १। ८। २३। २) इति। एवमनेकशः स्मृतिष्वपीश्वरः कारणत्वेनोपादानत्वेन च प्रकाश्यते ।
+</details>
+
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+
+**सिद्धांत : सांस्मृतियु बेरॆय स्मृतिगळिगॆ विरुद्धवागिदॆ**
+
+ई (आक्षेपक्कॆ) समाधानवेनॆंदरॆ, ''हागिल्ल, एकॆंदरॆ बेरॆय स्मृतिगळिगॆ अवकाशविल्लदॆ होगुवदॆंब दोषवु प्रसक्तवागुवदु.” (सांख्य)स्मृतिगॆ अवकाशविल्लदॆ होगुवदॆंब (कारण)दिंद ईश्वर कारणवादवन्नु आक्षेपिसुवदादरॆ, हीगू ईश्वरकारणवन्नु हेळुव बेरॆय स्मृतिगळिगॆ अवकाशविल्लदॆ होगुवदु. अवुगळन्नु इल्लि उदा हरिसुववु : ''सूक्ष्मवू अरियुवदक्कॆ आगद्दू इरुव आ (तम्म) विदॆयल्ल,” ऎंदु परब्रह्मवन्नु (हेळुवदक्कॆ) प्रारंभिसि “अवने भूत गळिगॆ अंतरात्मनॆंदू क्षेत्रज्ञनॆंदू हेळुवरु' ऎंदु हेळि 'ऎलै द्विजोत्तमनॆ, अवनिंद त्रिगुणवाद अव्यक्तवु उत्पन्नवायितु'' (मो. ३३४- २९, ३०,३१) ऎंदु हेळिरुत्तदॆ. हीगॆये मत्तॊंदु कड यल्लियू “ऎलै ब्राह्मणनॆ, अव्यक्तवु निर्गुणनाद पुरुषनल्लि अडगु इदॆ' (मो. ध. ३३८-३१) ऎंदु हेळिरुत्तदॆ. आद्दरिंद ई संग्रह (वाक्यवन्नु ) केळिरि : “पुराणनाद नारायणने इदल्लवू आगिरुत्तानॆ. आतनु सृष्टिकालदल्लि ऎल्लवन्नू माडुत्तानॆ ; संहारकालदल्लि मत्तॆ अदन्नु तिंदुबिडुत्तानॆ'' (?) ऎंदु पुराणदल्लिदॆ. भगवद्गीतगळल्लियू “नानु इडिय जगत्तिगॆ हुट्टुव मत्तु अडगुव (कारणवु)' (गी, ७-६) ऎंदिदॆ. परमात्मनन्ने (कुरितु हेळुवदक्कॆ) प्रारंभिसि आपस्तंबनु अवनिंद ऎल्ला शरीरगळू उंटागुत्तवॆ ; अवने मूलवु, शाश्वतनु, अवने
+
+नित्यनु” (आ. ध. सू. ८-२३-२) ऎंदु हेळिरुत्तानॆ. हीगॆ अनेकवागि स्मृतिगळल्लियू ईश्वरनन्नु कारणवॆंदू उपादान(कारण)वॆंदू तिळिसिरुत्तदॆ.
+
+1. अच्चाद मोक्षधर्मदल्लि ई श्लोकगळु हीगिवॆ :
+यत्तत् सूक्षमविजेयमव्यक्तमजलु ध्रुवम् | आय्कॆरियार्थश्च सर्वभूतृ वर्जितम् ||२९|
+स हरात्मा भूतानां क्षेत्रज्ञति कथ्यते | त्रिगुणव्यतिरिक्रो वै पुरुषश्चति कल्पितु
+llaoll तस्मादव्यक्तमुत्तन्नं त्रिगुणं द्विजसत्तम | अव्यक्त व्यक्तभावस्था या ना प्रकृतिरव्यया 2. मोक्षधर्मदल्लि ऒंदु श्लोकवु हीगॆ इदॆ : एतन्मयोक्तं नरदेव तत्यं नारायणो विश्वमिदं पुराणम् | स सर्गकाले च करोति सर्वं संहारकारे च तद भूयः | (३०२-१२)
+1. इल्लि त्रिगुणात्मकवाद अव्यक्तवु ऎंदु प्रधानवन्ने हेळिदंतागलिल्लवॆ ? - ऎंदुशंकिसबारदु. परमात्मनिंद अव्यक्तवु हुट्टुत्तदॆ ऎंदु हेळिरुवदरिंद इदु प्रधानकारणवादक्कॆ विरुद्धवागिरुत्तदॆ. अव्याहृतवु व्याकृतवागिरुव अवस्थॆगॆ सिद्धवागुवदन्ने इल्लि अव्यक्तद उत्पत्ति ऎंदु हेळिदॆ ऎंदु भाविसिदरॆ सिद्धांतक्कॆ सम्मतवागुत्तदॆ. मुं. भा. १-१-८ (भा. भा. २३) नोडि. त्रिगुणात्मकतत्त्ववन्नु खंडिसुवदरल्लि अष्टु तात्पर्यविल्ल, स्वतंत्रवागि प्रधानवु ताने जगद्रूपवागि परिणमिसुवदॆंब अनीश्वरवादवन्नु खंडिसुवदरल्लि मुख्यतात्पर्यविद. गी, भा. १८-१९ (भा. भा. १०४१)रन्नू सू.भा. १-४-३र भाष्यवन्नू नोडि.
+2. भगवद्गीतॆयन्नु भाष्यदल्लि एकवचनदिंद करॆदिरुवदु ऎल्लियू कंडुबरुवदिल्ल. अदरल्लिरुव एळुनूरु श्लोकगळिग गीतगळु ऎंदे हॆसरंदु आचार्यरु भाविसिरुत्तार. गी, भा. अवतरणिकॆयन्नु नोडि.६६२
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+सित्तान्दम्: अदऱ्कु समादाऩम्: 'इल्लै, मऱ्ऱ स्मिरुदिक्कु इडमिल्लैयॆऩ्ऱ तोषम् एऱ्पडुमाऩ तिऩाल्' ऎऩ्ऱु कबिलादि स्मिरुदिगळुक्कु इडमिल्लै यॆऩ्ऱ तोषम् एऱ्पडुमॆऩ्बदाल्, ईसुवरऩ्दाऩ् कारणमॆऩ्ऱ वादम् आक्षेबिक्कप् पडुमाऩाल्, इप्पडिये ईसुवरऩैक् कारणमाय्च् चॊल्लुगिऱ मऱ्ऱ स्मिरुदिगळ् इडमऱ्ऱवैगळाग एऱ्पट्टुविडुम्। अवऱ्ऱै ऎडुत्तुच् चॊल्गिऱोम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+‘ऎन्द अदु सूक्ष्ममाय् अऱियत्तगाददाय्' ऎऩ्ऱु परप्रह्मत्तैक् कुऱित्तु, 'अवरे पूदङ्गळुक्कुळ्ळे उळ्ळ आत्मा, क्षेत्रक्ञऩॆऩ्ऱुम् सॊल्लप्पडुगिऱार्' ऎऩ्ऱु सॊल्लिविट्टु, 'अवरिडमिरुन्दु मुक्कुणमुळ्ळ अव्यक्तम् एऱ्पट्टदु। हे! पिराह्मण सिरेष्टरे' ऎऩ्गिऱदु। अप्पडिये वेऱु इडत्तिलुम्, ‘हे पिराह्मणरे! अव्यक्तम् निर्क्कुणमाऩ पिरह्मत्तिल् लयिक्किऱदु' ऎऩ्गिऱदु। 'आगैयाल् इन्द सुरुक्कमाऩ उबदेसत्तैक् केळुङ्गळ्। इदॆल्लाम् पुराणराऩ नारायणर् अवर् सिरुष्टि कालत्तिल् ऎल्लावऱ्ऱैयुम् उण्डु पण्णुगिऱार्, सम्हार कालत्तिल् अदै मऱुबडियुम् सम्हरिक्किऱार्' ऎऩ्ऱु पुराणत्तिल् इरुक्किऱदु। 'नाऩ् ऎल्ला जगत्तिऱ्कुम् उत्पत्तिक्कुम् लयत्तिऱ्कुम् कारणम्' ऎऩ्ऱु पगवत्कीदैयिल् (अत् ७, सु।६)। परमात्मावैये कुऱित्तु आबस्तम्बरुम् सॊल्गिऱार्। 'अवरिडयिरुन्दु ऎल्ला सरीरङ्गळुम् एऱ्पडुगिऩ्ऱऩ। अवर् मूलम् अवर् ऎप्पॊऴुदुम् ऒरे मादिरियाय् नित्यमायिरुप्पवर् ऎऩ्ऱु (त।सू १-८-२३-२) इव्वाऱु पलविदमाग स्मिरुदिगळिलुम्, ईसुवरऩ् कारणमागवुम्, उबादाऩमागवुम् विळक्कप्पट्टिरुक्किऱार्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -669,86 +681,53 @@ Thus we read also in the Purāṇa, 'Hear thence this short statement: The ancie
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**तस्येति ।**  
-साङ्ख्य-स्मृति-विरोधं समन्वयस्य पूर्व-पक्षम् उक्त्वा सिद्धान्तयति -  
-तस्येति ।
+साङ्ख्यस्मृतिविरोधं समन्वयस्य पूर्वपक्षमुक्त्वा सिद्धान्तयति -  
+**तस्येति ।**
 
-**यदीति ।**  
-ब्रह्म-कारण-वादे साङ्ख्य-स्मृति-विरोधवत् प्रधान-कारण-वादे ऽपि स्मृत्यन्तर-विरोधान्न ब्रह्म-वादिनं प्रत्येतद् उद्भावनम् उचितम् इति व्याचष्टे -  
-यदीति ।
+ब्रह्मकारणवादे साङ्ख्यस्मृतिविरोधवत्प्रधानकारणवादेऽपि स्मृत्यन्तरविरोधान्न ब्रह्मवादिनं प्रत्येतदुद्भावनमुचितमिति व्याचष्टे -  
+**यदीति ।**
 
-**एवम् अपीति ।**  
-श्रुत्य्-अर्थे स्मृत्य्-अबष्टम्भेनाक्षेपस्यावकाशो नास्तीत्यरुचिं सूचयति -  
-एवम् अपीति ।
+श्रुत्यर्थे स्मृत्यबष्टम्भेनाक्षेपस्यावकाशो नास्तीत्यरुचिं सूचयति -  
+**एवमपीति ।**
 
-**ता इति ।**  
-यासां स्मृतीनां प्रधान-वादे निरवकाशत्वं ता दर्शयति -  
-ता इति ।
+यासां स्मृतीनां प्रधानवादे निरवकाशत्वं ता दर्शयति -  
+**ता इति ।**
 
-**यत् तद् इति ।**  
-‘तस्माद् अव्यक्तम्’ इत्य्-अत्र तच्छब्देन चेतनम् एव कारणं परामृष्टमित्य् उपदेष्टुं चेतनस्य प्रकृतित्वम् आह -  
-यत् तद् इति ।
+‘तस्मादव्यक्तम्’ इत्यत्र तच्छब्देन चेतनमेव कारणं परामृष्टमित्युपदेष्टुं चेतनस्य प्रकृतित्वमाह -  
+**यत्तदिति ।**
 
-**स हीति ।**  
-सूक्ष्मत्वमतीन्द्रियत्वम् । अविज्ञेयत्वं प्रमाणान्तरावगाह्यत्वम् । तर्हि सर्व-प्रमाणागोचरत्वान्नास्त्य् एव तदित्याशङ्क्य सर्व-भूतानां सत्तास्फूर्ति-प्रदत्वेन स्वतः-सिद्धस्य दुरपह्नवत्वं मन्वानो ब्रूते -  
-स हीति ।
+सूक्ष्मत्वमतीन्द्रियत्वम् । अविज्ञेयत्वं प्रमाणान्तरावगाह्यत्वम् । तर्हि सर्वप्रमाणागोचरत्वान्नास्त्येव तदित्याशङ्क्य सर्वभूतानां सत्तास्फूर्तिप्रदत्वेन स्वतःसिद्धस्य दुरपह्नवत्वं मन्वानो ब्रूते -  
+**स हीति ।**
 
-**तस्माद् इति ।**  
-कार्य-लिङ्गकम् अनुमानम् अपि तत्र सम्भावना-हेतुर् इत्य्-आशयवानाह -  
-तस्माद् इति ।  
-अव्यक्त-शब्देनाव्याकृत-कार्यं भूत-सूक्ष्मम् अत्र विवक्षितम् , अव्याकृतस्यानादित्वेनोत्पत्त्य्-अनभ्युपगमान् निमित्त-कारणत्वमेवात्र चेतनस्योक्तमिति सेश्वर-साङ्ख्यमतम् ।
+कार्यलिङ्गकमनुमानमपि तत्र सम्भावनाहेतुरित्याशयवानाह -  
+**तस्मादिति ।**  
+अव्यक्तशब्देनाव्याकृतकार्यं भूतसूक्ष्ममत्र विवक्षितम् , अव्याकृतस्यानादित्वेनोत्पत्त्यनभ्युपगमान्निमित्तकारणत्वमेवात्र चेतनस्योक्तमिति सेश्वरसाङ्ख्यमतम् ।
 
-**तथान्यत्रेति ।**  
-अनादिनो ऽपि चाव्यक्तस्य सम्भवत्येवेश्वराधीनत्वमित्याशङ्क्याह -  
-तथान्यत्रेति ।
+अनादिनोऽपि चाव्यक्तस्य सम्भवत्येवेश्वराधीनत्वमित्याशङ्क्याह -  
+**तथान्यत्रेति ।**
 
-**अतश् चेति ।**  
-अत्र त्वव्यक्तम् इति भूत-सूक्ष्मलयाधिकरणमव्याकृतं गृहीतम् । इतिहास-समर्पिते ऽर्थे पौराणिकीं संमतिम् आह -  
-अतश् चेति ।  
-अन्तर्यामि-व्यतिरिक्तवस्तुनो दुर्वचनत्वम् अतः-शब्दार्थः ।
+अत्र त्वव्यक्तमिति भूतसूक्ष्मलयाधिकरणमव्याकृतं गृहीतम् । इतिहाससमर्पितेऽर्थे पौराणिकीं संमतिमाह -  
+**अतश्चेति ।**  
+अन्तर्यामिव्यतिरिक्तवस्तुनो दुर्वचनत्वमतःशब्दार्थः ।
 
-**पुराण इति ।**  
-सर्वात्मत्वे कथम् अस्य नापक्षयः, सर्वत्रापक्षयोपलम्भाद् इत्याशङ्क्याह -  
-पुराण इति ।
+सर्वात्मत्वे कथमस्य नापक्षयः, सर्वत्रापक्षयोपलम्भादित्याशङ्क्याह -  
+**पुराण इति ।**
 
-**स सर्गेति ।**  
-सर्वस्य तद् अन्तर्भावे ऽपि तस्य सर्वस्मिन्ननन्तर्भावाद् इति हेतुम् अभिप्रेत्य सर्वात्मत्वं साधयति -  
-स सर्गेति ।
+सर्वस्य तदन्तर्भावेऽपि तस्य सर्वस्मिन्ननन्तर्भावादिति हेतुमभिप्रेत्य सर्वात्मत्वं साधयति -  
+**स सर्गेति ।**
 
-**भगवद्-गीतास्व् इति ।**  
-उक्ते ऽर्थे भागवतीं स्मृतिं संवादयति -  
-भगवद्-गीतास्व् इति ।
+उक्तेऽर्थे भागवतीं स्मृतिं संवादयति -  
+**भगवद्गीतास्विति ।**
 
-**परमात्मानम् इति ।**  
-प्रभवत्य् अस्माद् इति प्रभवो जन्म-हेतुः । प्रलीयतेऽस्मिन्निति प्रलयस् तद् धेतुः । तत्रैव कल्प-सूत्र-कार-संमतिम् आह -  
-परमात्मानम् इति ।  
-तस्माद् इत्यात्म-लाभान्न परमित्यादौ प्रकृतं परमात्मानं परामृशति । सर्वे काया ब्रह्मादयः स्तम्ब-पर्यन्ता देहास् तस्मात् प्रभवन्तीति निमित्तत्वम् उक्तम् । स मूलमित्य् उपादानत्वं विपरीतं वा । शश्वद्-भवः शाश्वतिको ऽनादिः । स नित्यो नाश-शून्य इत्य् अर्थः ।
-</details>
+प्रभवत्यस्मादिति प्रभवो जन्महेतुः । प्रलीयतेऽस्मिन्निति प्रलयस्तद्धेतुः । तत्रैव कल्पसूत्रकारसंमतिमाह -  
+**परमात्मानमिति ।**  
+तस्मादित्यात्मलाभान्न परमित्यादौ प्रकृतं परमात्मानं परामृशति । सर्वे काया ब्रह्मादयः स्तम्बपर्यन्ता देहास्तस्मात्प्रभवन्तीति निमित्तत्वमुक्तम् । स मूलमित्युपादानत्वं विपरीतं वा । शश्वद्भवः शाश्वतिकोऽनादिः । स नित्यो नाशशून्य इत्यर्थः ।
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+उदाहृतस्मृतीनां तात्पर्यमाह -  
+**एवमिति ।**
 
-सित्तान्दम्: अदऱ्कु समादाऩम्: 'इल्लै, मऱ्ऱ स्मिरुदिक्कु इडमिल्लैयॆऩ्ऱ तोषम् एऱ्पडुमाऩ तिऩाल्' ऎऩ्ऱु कबिलादि स्मिरुदिगळुक्कु इडमिल्लै यॆऩ्ऱ तोषम् एऱ्पडुमॆऩ्बदाल्, ईसुवरऩ्दाऩ् कारणमॆऩ्ऱ वादम् आक्षेबिक्कप् पडुमाऩाल्, इप्पडिये ईसुवरऩैक् कारणमाय्च् चॊल्लुगिऱ मऱ्ऱ स्मिरुदिगळ् इडमऱ्ऱवैगळाग एऱ्पट्टुविडुम्। अवऱ्ऱै ऎडुत्तुच् चॊल्गिऱोम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-‘ऎन्द अदु सूक्ष्ममाय् अऱियत्तगाददाय्' ऎऩ्ऱु परप्रह्मत्तैक् कुऱित्तु, 'अवरे पूदङ्गळुक्कुळ्ळे उळ्ळ आत्मा, क्षेत्रक्ञऩॆऩ्ऱुम् सॊल्लप्पडुगिऱार्' ऎऩ्ऱु सॊल्लिविट्टु, 'अवरिडमिरुन्दु मुक्कुणमुळ्ळ अव्यक्तम् एऱ्पट्टदु। हे! पिराह्मण सिरेष्टरे' ऎऩ्गिऱदु। अप्पडिये वेऱु इडत्तिलुम्, ‘हे पिराह्मणरे! अव्यक्तम् निर्क्कुणमाऩ पिरह्मत्तिल् लयिक्किऱदु' ऎऩ्गिऱदु। 'आगैयाल् इन्द सुरुक्कमाऩ उबदेसत्तैक् केळुङ्गळ्। इदॆल्लाम् पुराणराऩ नारायणर् अवर् सिरुष्टि कालत्तिल् ऎल्लावऱ्ऱैयुम् उण्डु पण्णुगिऱार्, सम्हार कालत्तिल् अदै मऱुबडियुम् सम्हरिक्किऱार्' ऎऩ्ऱु पुराणत्तिल् इरुक्किऱदु। 'नाऩ् ऎल्ला जगत्तिऱ्कुम् उत्पत्तिक्कुम् लयत्तिऱ्कुम् कारणम्' ऎऩ्ऱु पगवत्कीदैयिल् (अत् ७, सु।६)। परमात्मावैये कुऱित्तु आबस्तम्बरुम् सॊल्गिऱार्। 'अवरिडयिरुन्दु ऎल्ला सरीरङ्गळुम् एऱ्पडुगिऩ्ऱऩ। अवर् मूलम् अवर् ऎप्पॊऴुदुम् ऒरे मादिरियाय् नित्यमायिरुप्पवर् ऎऩ्ऱु (त।सू १-८-२३-२) इव्वाऱु पलविदमाग स्मिरुदिगळिलुम्, ईसुवरऩ् कारणमागवुम्, उबादाऩमागवुम् विळक्कप्पट्टिरुक्किऱार्।
-</details>
-
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
-
-**ಸಿದ್ಧಾಂತ : ಸಾಂಸ್ಮೃತಿಯು ಬೇರೆಯ ಸ್ಮೃತಿಗಳಿಗೆ ವಿರುದ್ಧವಾಗಿದೆ**
-
-ಈ (ಆಕ್ಷೇಪಕ್ಕೆ) ಸಮಾಧಾನವೇನೆಂದರೆ, ''ಹಾಗಿಲ್ಲ, ಏಕೆಂದರೆ ಬೇರೆಯ ಸ್ಮೃತಿಗಳಿಗೆ ಅವಕಾಶವಿಲ್ಲದೆ ಹೋಗುವದೆಂಬ ದೋಷವು ಪ್ರಸಕ್ತವಾಗುವದು.” (ಸಾಂಖ್ಯ)ಸ್ಮೃತಿಗೆ ಅವಕಾಶವಿಲ್ಲದೆ ಹೋಗುವದೆಂಬ (ಕಾರಣ)ದಿಂದ ಈಶ್ವರ ಕಾರಣವಾದವನ್ನು ಆಕ್ಷೇಪಿಸುವದಾದರೆ, ಹೀಗೂ ಈಶ್ವರಕಾರಣವನ್ನು ಹೇಳುವ ಬೇರೆಯ ಸ್ಮೃತಿಗಳಿಗೆ ಅವಕಾಶವಿಲ್ಲದೆ ಹೋಗುವದು. ಅವುಗಳನ್ನು ಇಲ್ಲಿ ಉದಾ ಹರಿಸುವವು : ''ಸೂಕ್ಷ್ಮವೂ ಅರಿಯುವದಕ್ಕೆ ಆಗದ್ದೂ ಇರುವ ಆ (ತಮ್ಮ) ವಿದೆಯಲ್ಲ,” ಎಂದು ಪರಬ್ರಹ್ಮವನ್ನು (ಹೇಳುವದಕ್ಕೆ) ಪ್ರಾರಂಭಿಸಿ “ಅವನೇ ಭೂತ ಗಳಿಗೆ ಅಂತರಾತ್ಮನೆಂದೂ ಕ್ಷೇತ್ರಜ್ಞನೆಂದೂ ಹೇಳುವರು' ಎಂದು ಹೇಳಿ 'ಎಲೈ ದ್ವಿಜೋತ್ತಮನೆ, ಅವನಿಂದ ತ್ರಿಗುಣವಾದ ಅವ್ಯಕ್ತವು ಉತ್ಪನ್ನವಾಯಿತು'' (ಮೋ. ೩೩೪- ೨೯, ೩೦,೩೧) ಎಂದು ಹೇಳಿರುತ್ತದೆ. ಹೀಗೆಯೇ ಮತ್ತೊಂದು ಕಡ ಯಲ್ಲಿಯೂ “ಎಲೈ ಬ್ರಾಹ್ಮಣನೆ, ಅವ್ಯಕ್ತವು ನಿರ್ಗುಣನಾದ ಪುರುಷನಲ್ಲಿ ಅಡಗು ಇದೆ' (ಮೋ. ಧ. ೩೩೮-೩೧) ಎಂದು ಹೇಳಿರುತ್ತದೆ. ಆದ್ದರಿಂದ ಈ ಸಂಗ್ರಹ (ವಾಕ್ಯವನ್ನು ) ಕೇಳಿರಿ : “ಪುರಾಣನಾದ ನಾರಾಯಣನೇ ಇದಲ್ಲವೂ ಆಗಿರುತ್ತಾನೆ. ಆತನು ಸೃಷ್ಟಿಕಾಲದಲ್ಲಿ ಎಲ್ಲವನ್ನೂ ಮಾಡುತ್ತಾನೆ ; ಸಂಹಾರಕಾಲದಲ್ಲಿ ಮತ್ತೆ ಅದನ್ನು ತಿಂದುಬಿಡುತ್ತಾನೆ'' (?) ಎಂದು ಪುರಾಣದಲ್ಲಿದೆ. ಭಗವದ್ಗೀತಗಳಲ್ಲಿಯೂ “ನಾನು ಇಡಿಯ ಜಗತ್ತಿಗೆ ಹುಟ್ಟುವ ಮತ್ತು ಅಡಗುವ (ಕಾರಣವು)' (ಗೀ, ೭-೬) ಎಂದಿದೆ. ಪರಮಾತ್ಮನನ್ನೇ (ಕುರಿತು ಹೇಳುವದಕ್ಕೆ) ಪ್ರಾರಂಭಿಸಿ ಆಪಸ್ತಂಬನು ಅವನಿಂದ ಎಲ್ಲಾ ಶರೀರಗಳೂ ಉಂಟಾಗುತ್ತವೆ ; ಅವನೇ ಮೂಲವು, ಶಾಶ್ವತನು, ಅವನೇ
-
-ನಿತ್ಯನು” (ಆ. ಧ. ಸೂ. ೮-೨೩-೨) ಎಂದು ಹೇಳಿರುತ್ತಾನೆ. ಹೀಗೆ ಅನೇಕವಾಗಿ ಸ್ಮೃತಿಗಳಲ್ಲಿಯೂ ಈಶ್ವರನನ್ನು ಕಾರಣವೆಂದೂ ಉಪಾದಾನ(ಕಾರಣ)ವೆಂದೂ ತಿಳಿಸಿರುತ್ತದೆ.
-
-1. ಅಚ್ಚಾದ ಮೋಕ್ಷಧರ್ಮದಲ್ಲಿ ಈ ಶ್ಲೋಕಗಳು ಹೀಗಿವೆ :
-ಯತ್ತತ್ ಸೂಕ್ಷಮವಿಜೇಯಮವ್ಯಕ್ತಮಜಲು ಧ್ರುವಮ್ | ಆಯ್ಕೆರಿಯಾರ್ಥಶ್ಚ ಸರ್ವಭೂತೃ ವರ್ಜಿತಮ್ ||೨೯|
-ಸ ಹರಾತ್ಮಾ ಭೂತಾನಾಂ ಕ್ಷೇತ್ರಜ್ಞತಿ ಕಥ್ಯತೇ | ತ್ರಿಗುಣವ್ಯತಿರಿಕ್ರೋ ವೈ ಪುರುಷಶ್ಚತಿ ಕಲ್ಪಿತು
-llaoll ತಸ್ಮಾದವ್ಯಕ್ತಮುತ್ತನ್ನಂ ತ್ರಿಗುಣಂ ದ್ವಿಜಸತ್ತಮ | ಅವ್ಯಕ್ತ ವ್ಯಕ್ತಭಾವಸ್ಥಾ ಯಾ ನಾ ಪ್ರಕೃತಿರವ್ಯಯಾ 2. ಮೋಕ್ಷಧರ್ಮದಲ್ಲಿ ಒಂದು ಶ್ಲೋಕವು ಹೀಗೆ ಇದೆ : ಏತನ್ಮಯೋಕ್ತಂ ನರದೇವ ತತ್ಯಂ ನಾರಾಯಣೋ ವಿಶ್ವಮಿದಂ ಪುರಾಣಮ್ | ಸ ಸರ್ಗಕಾಲೇ ಚ ಕರೋತಿ ಸರ್ವಂ ಸಂಹಾರಕಾರೇ ಚ ತದ ಭೂಯಃ | (೩೦೨-೧೨)
-1. ಇಲ್ಲಿ ತ್ರಿಗುಣಾತ್ಮಕವಾದ ಅವ್ಯಕ್ತವು ಎಂದು ಪ್ರಧಾನವನ್ನೇ ಹೇಳಿದಂತಾಗಲಿಲ್ಲವೆ ? - ಎಂದುಶಂಕಿಸಬಾರದು. ಪರಮಾತ್ಮನಿಂದ ಅವ್ಯಕ್ತವು ಹುಟ್ಟುತ್ತದೆ ಎಂದು ಹೇಳಿರುವದರಿಂದ ಇದು ಪ್ರಧಾನಕಾರಣವಾದಕ್ಕೆ ವಿರುದ್ಧವಾಗಿರುತ್ತದೆ. ಅವ್ಯಾಹೃತವು ವ್ಯಾಕೃತವಾಗಿರುವ ಅವಸ್ಥೆಗೆ ಸಿದ್ಧವಾಗುವದನ್ನೇ ಇಲ್ಲಿ ಅವ್ಯಕ್ತದ ಉತ್ಪತ್ತಿ ಎಂದು ಹೇಳಿದೆ ಎಂದು ಭಾವಿಸಿದರೆ ಸಿದ್ಧಾಂತಕ್ಕೆ ಸಮ್ಮತವಾಗುತ್ತದೆ. ಮುಂ. ಭಾ. ೧-೧-೮ (ಭಾ. ಭಾ. ೨೩) ನೋಡಿ. ತ್ರಿಗುಣಾತ್ಮಕತತ್ತ್ವವನ್ನು ಖಂಡಿಸುವದರಲ್ಲಿ ಅಷ್ಟು ತಾತ್ಪರ್ಯವಿಲ್ಲ, ಸ್ವತಂತ್ರವಾಗಿ ಪ್ರಧಾನವು ತಾನೇ ಜಗದ್ರೂಪವಾಗಿ ಪರಿಣಮಿಸುವದೆಂಬ ಅನೀಶ್ವರವಾದವನ್ನು ಖಂಡಿಸುವದರಲ್ಲಿ ಮುಖ್ಯತಾತ್ಪರ್ಯವಿದ. ಗೀ, ಭಾ. ೧೮-೧೯ (ಭಾ. ಭಾ. ೧೦೪೧)ರನ್ನೂ ಸೂ.ಭಾ. ೧-೪-೩ರ ಭಾಷ್ಯವನ್ನೂ ನೋಡಿ.
-2. ಭಗವದ್ಗೀತೆಯನ್ನು ಭಾಷ್ಯದಲ್ಲಿ ಏಕವಚನದಿಂದ ಕರೆದಿರುವದು ಎಲ್ಲಿಯೂ ಕಂಡುಬರುವದಿಲ್ಲ. ಅದರಲ್ಲಿರುವ ಏಳುನೂರು ಶ್ಲೋಕಗಳಿಗ ಗೀತಗಳು ಎಂದೇ ಹೆಸರಂದು ಆಚಾರ್ಯರು ಭಾವಿಸಿರುತ್ತಾರ. ಗೀ, ಭಾ. ಅವತರಣಿಕೆಯನ್ನು ನೋಡಿ.೬೬೨
+तात्पर्यलिङ्गमभ्यासं दर्शयति -  
+**अनेकश इति ।**
 </details>
 </details>
 
@@ -772,6 +751,33 @@ As the pūrvapakshin opposes us on the ground of Smr̥ti, we reply to him on the
 <details><summary>मूलम्</summary>
 
 स्मृतिबलेन प्रत्यवतिष्ठमानस्य स्मृतिबलेनैवोत्तरं वक्ष्यामीत्यतोऽयमन्यस्मृत्यनवकाशदोषोपन्यासः। दर्शितं तु श्रुतीनामीश्वरकारणवादं प्रति तात्पर्यम्। विप्रतिपत्तौ च स्मृतीनामवश्यकर्तव्येऽन्यतरपरिग्रहेऽन्यतरपरित्यागे च श्रुत्यनुसारिण्यः स्मृतयः प्रमाणम्। अनपेक्ष्या इतराः। तदुक्तं प्रमाणलक्षणे — ‘विरोधे त्वनपेक्षं स्यादसति ह्यनुमानम्’ (जै. सू. १। ३। ३) इति ।
+</details>
+
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+
+**ईश्वरकारणस्मृतिगळन्नु उदाहरिसिरुवदर उद्देश**
+
+स्मृतिबलदिंद ऎदुरिसुवातनिगॆ स्मृतिबलदिंदले उत्तरवन्नु हेळोणवॆंदु ई अन्यस्मत्यनवकाशदोषवन्नु हेळिरुत्तदॆ. आदरॆ (हिंद) श्रुतिगळिगॆ ' ईश्वरकारणवाददल्लिये तात्पर्यविदॆ ऎंबुदन्नु तोरिसिकॊट्टद्दागिदॆ. स्मृतिगळिगॆ (ऒंदक्कॊंदक्कॆ) विरुद्धाभिप्रायविरु
+
+वल्लि ऎरडरल्लॊंदन्नु तॆगॆदुकॊंडु मत्तॊंदन्नु बिडलेबेकागुवदरिंद श्रुत्यनुसारियाद स्मृतिगळु प्रमाण(वागुववु), मिक्कवन्नु बिड बेकागुवदु. इदन्नु प्रमाणलक्षणदल्लि (श्रुति) विरोधवागुवल्लि (स्मृतियु) बेडदॆ होगुवदु ; एकॆंदरॆ (विरोध)विल्लदिद्दरे (मूलश्रुतियन्नु स्मृतियिंद) अनुमानिसबहुदु'' (जै.सू.१-३-३) ऎंदु हेळिदॆ. अतींद्रियवाद विषयगळन्नु श्रुतियिल्लद यावनू अरितुकॊळ्ळबल्लनॆंदु हेळुवदक्कॆ आगुवदिल्ल ; एकॆंदरॆ (हागॆ अरितु कॊळ्ळुवदक्कॆ) निमित्तविरुवदिल्ल. कपिलादिसिद्धरिगॆ अड्डियिल्लद ज्ञानविरु वदरिंद (अवरिगॆ इदु) शक्यवागिरुत्तदॆ ऎंदरॆ हागल्ल ; एकॆंदरॆ सिद्धियू सापेक्षवागिरुत्तदॆ. धर्मवन्नु अनुष्ठानमाडुवदरिंदल्लवॆ, सिद्धियु आगतक्कद्दु ? आ धर्मवु चोदना (रूपवाद वेद) प्रमाण (दिंद तिळियबरतक्कद्दु). आद्दरिंद मॊदलु सिद्धवागिरुव चोदनॆय अर्थवन्नु आमेलॆ सिद्धवागुव पुरुषन वचनद वशदिंद मीरि शंकिसुवदक्कॆ आगुवदिल्ल. सिद्धरन्नु आश्रयिसुत्तवॆंदु कल्पिसिदरू सिद्धरु बहळवागिरुवदरिंद, (नावु) तोरिसिकॊट्टिरुव प्रकारदिंद स्मृतिगळिगॆ विरुद्धाभिप्रायविरुवदरिंद श्रुतियन्नु आश्रयिसुवदक्किंत बेरॆयाद
+
+(अर्थ) निर्णयप्रकारविरुवदिल्ल. (इदल्लद) परतंत्रप्रज्ञनादवनिगॆ अकस्मात्तागि (ऒंदानॊंदु) गॊत्ताद स्मृतियल्लि पक्षपातविरुवदु सरियल्ल. एकॆंदरॆ ऒब्बॊब्बरिगॆ ऒंदॊंदरल्लि पक्षपातवुंटादरॆ पुरुषर मतियु ऎल्ला बगॆयदू आगिरुवदरिंद तत्त्ववु निलुगडॆगॆ बारद इरबेकादीतु. आद्दरिंद अवनू स्मृतिगळ विरुद्धाभिप्रायगळन्नु मुंदिडुवदरिंदलू श्रुतिगॆ अनुसारवादद्दु, अननुसारवादद्दु - ऎंब विषयगळन्नु विंगडिसुवदरिंदलू सरियाद मार्गदल्लिये तिळिवळिकॆ यन्नु संपादिसिकॊळ्ळबेकु.
+
+कापिलमतवु आत्मभेदवन्नु हेळुवदरिंद
+
+1. पूर्वमीमांसाशास्त्रक्कॆ इदॊंदु भाग. श्रुतिप्रमाणवन्नु कुरितु विचारमाडुवदरिंद ई हॆसरु बंदिरबहुदॆंदु तोरुत्तदॆ.
+2. स्मृतियु श्रुतिय आधारदिंदले हुट्टिरुवदरिंद स्मृतिवचनक्कॆ अनुगुणवागि प्रत्यक्षश्रुतियिल्लदिद्दरू अदन्नु अनुमानदिंद कल्पिसबेकु ऎंबुदु ऒंदु न्याय. आदरॆ श्रुतिविरुद्धवाद स्मृतिवचनक्कॆ इदु अन्वयिसुवदिल्ल ; आग स्मृतियु अप्रमाणवे आगुत्तदॆ - ऎंबुदु ई सूत्रद तात्पर्य.
+3. वेदवे अतींद्रियज्ञानक्कॆ निमित्तवु ; वेदविरुद्धवादद्दु निजवाद अतींद्रियज्ञानवागलारदु - ऎंदर्थ.
+4. योगिप्रत्यक्षदिंद अतींद्रियज्ञानवागबहुदु - ऎंदु भाव.
+5. ई जन्मदल्लि अथवा हिंदिन जन्मदल्लि वेदोकधर्मानुष्ठानवन्नु माडिद्दरिंदले यारिगादरू सिद्धियागबेकु ; आद्दरिंद सिद्धियन्नु आश्रयिसि वेदविरुद्धवागि शंकिसुवदु सरियल्ल ऎंदर्थ.
+1. कपिल, कणाद - मुंतादवर अनुयायिगळु अवरन्नु सिद्धरॆंदे ऎणिसुत्तारॆ. आदरॆ आ सिद्धर मतगळु परस्परविरुद्धवागिरुवदरिंद यारु निजवागि सिद्धरु, यारु अल्ल ? - ऎंबुदन्नु निर्णयिसुवदक्कॆ वेदानुसारियाद अभिप्राय दवरे निजवाद सिद्धरॆंदु हेळबेकागुत्तदॆ ऎंदर्थ.
+2. ताने वेदद अर्थवन्नु नेरागि निर्णयिसलारदवनु इंथवनॊब्बन पक्षवु - उदाहरणॆगॆ कपिलन पक्षवु - सरि ऎन्नुवदक्कॆ कारणविल्ल.
+3. ऒब्बॊब्बरू तम्म तम्म मतवे सरि ऎंदु पट्टु हिडिदरॆ तत्यनिर्णयवे आगुवदिल्ल.
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+स्मिरुदियिऩ् पलत्तैक्कॊण्डु आक्षेषबिक्किऱ \\वऩुक्कु स्मिरुदियिऩ् पलत्तैक्कॊण्डे पदिल् सॊल्गिऱेऩॆऩ्ऱु इन्द मऱ्ऱ स्मिरुदिक्कु इडमऱ्ऱ तोषमॆऩ्ऱु ऎडुत्तुक्काट्टिऩदु। सुरुदिगळुक्को ईसुवरऩैक् कारणमाय्च् चॊल्वदिल्दाऩ् तात्पर्य मॆऩ्ऱु काट्टप्पट्टुविट्टदु। स्मिरुदिगळुक्कुळ् वित्यासमिरुन्दु, एदेऩुमॊऩ्ऱै ऎडुत्तुक्कॊळ्ळ वेण्डुम्। मऱ्ऱदै विट्टुविडवेण्डुमॆऩ्ऱु अवसियमेऱ्पडुम्बोदु, सुरुदियै अऩुसरित्तुळ्ळ स्मिरुदिगळ्दाऩ् पिरमाणम्; मऱ्ऱवै अबेक्षिक्कत् तक्कवैयल्ल। अव्विषयम् पिरमाण लक्षणत्तिल् ‘विरोदमिरुन्दालो, अबेक्षिक्कत्तक्कदिल्लै, इल्लै याऩाल् (सुरुदियिरुक्कुमॆऩ्ऱु) अऩुमाऩम् सॆय्यलाम्' (जैमिनि। १-३-३) ऎऩ्ऱु सॊल्लप् पट्टिरुक्किऱदु।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -806,77 +812,28 @@ As the pūrvapakshin opposes us on the ground of Smr̥ti, we reply to him on the
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**एवम् इति ।**  
-उदाहृत-स्मृतीनां तात्पर्यम् आह -  
-एवम् इति ।
+ननु श्रुतिविरोधोपन्यासे सम्भाविते किमिति स्मृतिविरोधः सिद्धान्तिनोपन्यस्यते, तत्राह -  
+**स्मृतीति ।**
 
-**अनेकश इति ।**  
-तात्पर्य-लिङ्गमभ्यासं दर्शयति -  
-अनेकश इति ।
-
-**स्मृतीति ।**  
-ननु श्रुति-विरोधोपन्यासे सम्भाविते किम् इति स्मृति-विरोधः सिद्धान्तिनोपन्यस्यते, तत्राह -  
-स्मृतीति ।
-
+तर्हि स्मृतीनां परस्परविरोधे तत्त्वनिर्णयानुपपत्तिरित्याशङ्क्याह -  
 **दर्शितं त्विति ।**  
-तर्हि स्मृतीनां परस्पर-विरोधे तत्त्व-निर्णयानुपपत्तिर् इत्य् आशङ्क्याह -  
-दर्शितं त्विति ।  
-ततश् च मन्व्-आदि-स्मृतीनां श्रुति-मूलत्वेन प्राबल्यात् तद् अनुसारेण तत्त्व-निर्णय-सिद्धिर् इत्यर्थः ।
+ततश्च मन्वादिस्मृतीनां श्रुतिमूलत्वेन प्राबल्यात्तदनुसारेण तत्त्वनिर्णयसिद्धिरित्यर्थः ।
 
+नन्वनुमितश्रुतिमूलतया कपिलादिस्मृतीनामपि मन्वादिस्मृतिभिः समानबलत्वादनिर्णयतादवस्थ्ये विकल्पः स्यादिति, नेत्याह -  
 **विप्रतिपत्तौ चेति ।**  
-नन्व् अनुमित-श्रुति-मूलतया कपिलादि-स्मृतीनाम् अपि मन्व्-आदि-स्मृतिभिः समान-बलत्वाद् अनिर्णयतादवस्थ्ये विकल्पः स्याद् इति, नेत्याह -  
-विप्रतिपत्तौ चेति ।  
-क्रियायाम् इव वस्तुनि विकल्पायोगाद् विरुद्ध-स्मृत्य्-उपलब्धाव् अन्यतरत्यागेनान्यतर-स्वीकार-ध्रौव्ये क्लृप्त-श्रुति-मूलाः स्मृतयो मानत्वेनापेक्ष्यन्ते, कल्प्यश्रुति-मूलास् तु दुर्बलत्वाद् उपेक्ष्यन्ते, तथाच तत्त्व-निर्णयोपपत्तिर् इत्यर्थः ।
+क्रियायामिव वस्तुनि विकल्पायोगाद्विरुद्धस्मृत्युपलब्धावन्यतरत्यागेनान्यतरस्वीकारध्रौव्ये क्लृप्तश्रुतिमूलाः स्मृतयो मानत्वेनापेक्ष्यन्ते, कल्प्यश्रुतिमूलास्तु दुर्बलत्वादुपेक्ष्यन्ते, तथाच तत्त्वनिर्णयोपपत्तिरित्यर्थः ।
 
-**तद् उक्तम् इति ।**  
-ननु यत्र स्मृत्योर् विरोधस् तत्र तन्-मूलयोः श्रुत्योर् विरोध-पर्यवसानात्तयोश् च तुल्य-बलतया व्यवस्था-स्थेयेति, तत्राह -  
-तद् उक्तम् इति ।
+ननु यत्र स्मृत्योर्विरोधस्तत्र तन्मूलयोः श्रुत्योर्विरोधपर्यवसानात्तयोश्च तुल्यबलतया व्यवस्थास्थेयेति, तत्राह -  
+**तदुक्तमिति ।**
 
+‘औदुम्बरीं स्पृष्ट्वोद्गायेत् ‘ इति प्रत्यक्षश्रुतिविरुद्धा ‘सर्वा वेष्टयितव्या’ इति स्मृतिर्मानं न वेति सन्देहे, वेदार्थानुष्ठातॄणां स्मृतिभिर्मूलश्रुत्यनुमानात्प्रत्यक्षानुमितश्रुत्योश्च तुल्यबलत्वादुदितानुदितहोमवद्विकल्पसम्भवान्मानमिति प्राप्ते प्रत्याह -  
 **विरोधे त्विति ।**  
-‘औदुम्बरीं स्पृष्ट्वोद्गायेत् ‘ इति प्रत्यक्ष-श्रुति-विरुद्धा ‘सर्वा वेष्टयितव्या’ इति स्मृतिर् मानं न वेति सन्देहे, वेदार्थानुष्ठातॄणां स्मृतिभिर् मूल-श्रुत्य्-अनुमानात् प्रत्यक्षानुमित-श्रुत्योश् च तुल्य-बलत्वाद् उदितानुदित-होमवद् विकल्प-सम्भवान् मानम् इति प्राप्ते प्रत्याह -  
-विरोधे त्विति ।  
-श्रुति-विरोधे स्मृतीनां प्रामाण्यम् अनपेक्षम् अपेक्षा-वर्जितम् । हेयम् इति यावत् । यतो ऽसति विरोधे मूल-श्रुत्य्-अनुमानं, प्रत्यक्ष-श्रुति-विरुद्धे त्वर्थे कुतः स्मृत्या श्रुत्य्-अनुमानं, अर्थापहारेण मानस्याप्यपहारात् । अतो मूलाभावाद् अप्रमाणं सर्व-वेष्टन-स्मृतिः । तथा कपिलादि-स्मृतिर् अपीत्य्-अर्थः ।
-
-**न चेति ।**  
-ननु कपिलादि-स्मृतेर् न श्रुति-मूलत्वेन प्रामाण्यम् इष्यते किन्तु प्रत्यक्ष-मूलत्वेनेत्याशङ्क्या-योगि-प्रत्यक्षं योगि-प्रत्यक्षं वा तन्-मूलम् इति विकल्प्याद्यं दूषयति -  
-न चेति ।
-
-**शक्यम् इति ।**  
-द्वितीयं शङ्कते -  
-शक्यम् इति ।  
-अतीन्द्रियार्थोपलम्भनं सम्भावयितुम् इति शेषः ।
+श्रुतिविरोधे स्मृतीनां प्रामाण्यमनपेक्षमपेक्षावर्जितम् । हेयमिति यावत् । यतोऽसति विरोधे मूलश्रुत्यनुमानं, प्रत्यक्षश्रुतिविरुद्धे त्वर्थे कुतः स्मृत्या श्रुत्यनुमानं, अर्थापहारेण मानस्याप्यपहारात् । अतो मूलाभावादप्रमाणं सर्ववेष्टनस्मृतिः । तथा कपिलादिस्मृतिरपीत्यर्थः ।
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 तस्मादव्यक्तमुत्पन्नमिति । अव्यक्तस्यानादित्वेऽपि वियदादिकार्याकारेण तदुत्पत्तिर्द्रष्टव्या । निष्कले परमात्मनि प्रलीयत इति । स्थौल्यावस्थापरित्यागेनेति शेषः । प्रभवत्यस्मादिति प्रभवः, प्रलीयतेऽस्मिन्निति प्रलयः । स परमात्मा मूलं कारणं शाश्वतिकः अनादिः । श्रुत्यनुसारिण्य इति । अनेन मन्वादिस्मृतीनां बहुत्ववत् श्रुत्यनुसारित्वमन्यत् प्राबल्यकारणमुक्तम् । विरोधे ह्यनपेक्षं स्यादिति । ऽऔदुम्बरीं स्पृष्ट्वोद्गायेऽदिति श्रुत्या सर्वौदुम्बरी वेष्टयितव्येति स्मृतिर्विरुद्धा । सा किं प्रमाणमप्रमाणं वेति संशये अष्टकादिस्मृतिवन्मूलभूतश्रुत्यनुमानसम्भवात् प्रमाणम् । न च वेष्टने सति स्पर्शासम्भवात् विरुद्धयोः श्रौतस्मार्तार्थयोः कथमन्ष्ठानमिति वाच्यम् । व्रीहियववद्विकल्पसम्भवादिति पूर्वपक्षे स्मृतिवचनस्य श्रुतिविरोधे सति प्रमाष्ततया स्मृतिवचनम् अनपेक्षं विरुद्धार्थक श्रुतिवचनानुसन्धाने सति मूलभूतश्रुत्यनुमानप्रतिबन्धात् असत्येव विरोधे मूलतया श्रुत्यनुमानात् । ततश्च वेष्टनस्मृतिवत् श्रुतिकिरुद्धा कापिलस्मृतिरपि अप्रमाणम् । वासुदेवनाम्नस्स्मरणादिति । न च तावतापि कपिलशब्दार्थसंन्देह एव भवेदिति वाच्यम् । ऽऋर्षि प्रसूतमिऽ ति वचनं श्वेताश्वतरगतम् । तच्चाद्वितीयब्रह्मप्रतिपादनस्वरसमिति चमसाधिकरणे दर्शितम् । तथा च तेनाद्वैतानुयायी वासुदेवांशः कपिल एव प्रतिपाद्यत इति निर्धारयितुं शक्यम् । यद्वै किञ्च मनुरवदत्तद्भेषजमिति । नन्वत्र मनुशब्दो न स्मृतिप्रणेतृमनुपरः, अपि तु समष्टिमनेआऽभिमानिहिरण्यगर्भपरः । ऽमानवी ऋचौ धाय्ये कुर्यादिऽ ति विधेर्ययमर्थवादः ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-स्मिरुदियिऩ् पलत्तैक्कॊण्डु आक्षेषबिक्किऱ \\वऩुक्कु स्मिरुदियिऩ् पलत्तैक्कॊण्डे पदिल् सॊल्गिऱेऩॆऩ्ऱु इन्द मऱ्ऱ स्मिरुदिक्कु इडमऱ्ऱ तोषमॆऩ्ऱु ऎडुत्तुक्काट्टिऩदु। सुरुदिगळुक्को ईसुवरऩैक् कारणमाय्च् चॊल्वदिल्दाऩ् तात्पर्य मॆऩ्ऱु काट्टप्पट्टुविट्टदु। स्मिरुदिगळुक्कुळ् वित्यासमिरुन्दु, एदेऩुमॊऩ्ऱै ऎडुत्तुक्कॊळ्ळ वेण्डुम्। मऱ्ऱदै विट्टुविडवेण्डुमॆऩ्ऱु अवसियमेऱ्पडुम्बोदु, सुरुदियै अऩुसरित्तुळ्ळ स्मिरुदिगळ्दाऩ् पिरमाणम्; मऱ्ऱवै अबेक्षिक्कत् तक्कवैयल्ल। अव्विषयम् पिरमाण लक्षणत्तिल् ‘विरोदमिरुन्दालो, अबेक्षिक्कत्तक्कदिल्लै, इल्लै याऩाल् (सुरुदियिरुक्कुमॆऩ्ऱु) अऩुमाऩम् सॆय्यलाम्' (जैमिनि। १-३-३) ऎऩ्ऱु सॊल्लप् पट्टिरुक्किऱदु।
-</details>
-
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
-
-**ಈಶ್ವರಕಾರಣಸ್ಮೃತಿಗಳನ್ನು ಉದಾಹರಿಸಿರುವದರ ಉದ್ದೇಶ**
-
-ಸ್ಮೃತಿಬಲದಿಂದ ಎದುರಿಸುವಾತನಿಗೆ ಸ್ಮೃತಿಬಲದಿಂದಲೇ ಉತ್ತರವನ್ನು ಹೇಳೋಣವೆಂದು ಈ ಅನ್ಯಸ್ಮತ್ಯನವಕಾಶದೋಷವನ್ನು ಹೇಳಿರುತ್ತದೆ. ಆದರೆ (ಹಿಂದ) ಶ್ರುತಿಗಳಿಗೆ ' ಈಶ್ವರಕಾರಣವಾದದಲ್ಲಿಯೇ ತಾತ್ಪರ್ಯವಿದೆ ಎಂಬುದನ್ನು ತೋರಿಸಿಕೊಟ್ಟದ್ದಾಗಿದೆ. ಸ್ಮೃತಿಗಳಿಗೆ (ಒಂದಕ್ಕೊಂದಕ್ಕೆ) ವಿರುದ್ಧಾಭಿಪ್ರಾಯವಿರು
-
-ವಲ್ಲಿ ಎರಡರಲ್ಲೊಂದನ್ನು ತೆಗೆದುಕೊಂಡು ಮತ್ತೊಂದನ್ನು ಬಿಡಲೇಬೇಕಾಗುವದರಿಂದ ಶ್ರುತ್ಯನುಸಾರಿಯಾದ ಸ್ಮೃತಿಗಳು ಪ್ರಮಾಣ(ವಾಗುವವು), ಮಿಕ್ಕವನ್ನು ಬಿಡ ಬೇಕಾಗುವದು. ಇದನ್ನು ಪ್ರಮಾಣಲಕ್ಷಣದಲ್ಲಿ (ಶ್ರುತಿ) ವಿರೋಧವಾಗುವಲ್ಲಿ (ಸ್ಮೃತಿಯು) ಬೇಡದೆ ಹೋಗುವದು ; ಏಕೆಂದರೆ (ವಿರೋಧ)ವಿಲ್ಲದಿದ್ದರೇ (ಮೂಲಶ್ರುತಿಯನ್ನು ಸ್ಮೃತಿಯಿಂದ) ಅನುಮಾನಿಸಬಹುದು'' (ಜೈ.ಸೂ.೧-೩-೩) ಎಂದು ಹೇಳಿದೆ. ಅತೀಂದ್ರಿಯವಾದ ವಿಷಯಗಳನ್ನು ಶ್ರುತಿಯಿಲ್ಲದ ಯಾವನೂ ಅರಿತುಕೊಳ್ಳಬಲ್ಲನೆಂದು ಹೇಳುವದಕ್ಕೆ ಆಗುವದಿಲ್ಲ ; ಏಕೆಂದರೆ (ಹಾಗೆ ಅರಿತು ಕೊಳ್ಳುವದಕ್ಕೆ) ನಿಮಿತ್ತವಿರುವದಿಲ್ಲ. ಕಪಿಲಾದಿಸಿದ್ಧರಿಗೆ ಅಡ್ಡಿಯಿಲ್ಲದ ಜ್ಞಾನವಿರು ವದರಿಂದ (ಅವರಿಗೆ ಇದು) ಶಕ್ಯವಾಗಿರುತ್ತದೆ ಎಂದರೆ ಹಾಗಲ್ಲ ; ಏಕೆಂದರೆ ಸಿದ್ಧಿಯೂ ಸಾಪೇಕ್ಷವಾಗಿರುತ್ತದೆ. ಧರ್ಮವನ್ನು ಅನುಷ್ಠಾನಮಾಡುವದರಿಂದಲ್ಲವೆ, ಸಿದ್ಧಿಯು ಆಗತಕ್ಕದ್ದು ? ಆ ಧರ್ಮವು ಚೋದನಾ (ರೂಪವಾದ ವೇದ) ಪ್ರಮಾಣ (ದಿಂದ ತಿಳಿಯಬರತಕ್ಕದ್ದು). ಆದ್ದರಿಂದ ಮೊದಲು ಸಿದ್ಧವಾಗಿರುವ ಚೋದನೆಯ ಅರ್ಥವನ್ನು ಆಮೇಲೆ ಸಿದ್ಧವಾಗುವ ಪುರುಷನ ವಚನದ ವಶದಿಂದ ಮೀರಿ ಶಂಕಿಸುವದಕ್ಕೆ ಆಗುವದಿಲ್ಲ. ಸಿದ್ಧರನ್ನು ಆಶ್ರಯಿಸುತ್ತವೆಂದು ಕಲ್ಪಿಸಿದರೂ ಸಿದ್ಧರು ಬಹಳವಾಗಿರುವದರಿಂದ, (ನಾವು) ತೋರಿಸಿಕೊಟ್ಟಿರುವ ಪ್ರಕಾರದಿಂದ ಸ್ಮೃತಿಗಳಿಗೆ ವಿರುದ್ಧಾಭಿಪ್ರಾಯವಿರುವದರಿಂದ ಶ್ರುತಿಯನ್ನು ಆಶ್ರಯಿಸುವದಕ್ಕಿಂತ ಬೇರೆಯಾದ
-
-(ಅರ್ಥ) ನಿರ್ಣಯಪ್ರಕಾರವಿರುವದಿಲ್ಲ. (ಇದಲ್ಲದ) ಪರತಂತ್ರಪ್ರಜ್ಞನಾದವನಿಗೆ ಅಕಸ್ಮಾತ್ತಾಗಿ (ಒಂದಾನೊಂದು) ಗೊತ್ತಾದ ಸ್ಮೃತಿಯಲ್ಲಿ ಪಕ್ಷಪಾತವಿರುವದು ಸರಿಯಲ್ಲ. ಏಕೆಂದರೆ ಒಬ್ಬೊಬ್ಬರಿಗೆ ಒಂದೊಂದರಲ್ಲಿ ಪಕ್ಷಪಾತವುಂಟಾದರೆ ಪುರುಷರ ಮತಿಯು ಎಲ್ಲಾ ಬಗೆಯದೂ ಆಗಿರುವದರಿಂದ ತತ್ತ್ವವು ನಿಲುಗಡೆಗೆ ಬಾರದ ಇರಬೇಕಾದೀತು. ಆದ್ದರಿಂದ ಅವನೂ ಸ್ಮೃತಿಗಳ ವಿರುದ್ಧಾಭಿಪ್ರಾಯಗಳನ್ನು ಮುಂದಿಡುವದರಿಂದಲೂ ಶ್ರುತಿಗೆ ಅನುಸಾರವಾದದ್ದು, ಅನನುಸಾರವಾದದ್ದು - ಎಂಬ ವಿಷಯಗಳನ್ನು ವಿಂಗಡಿಸುವದರಿಂದಲೂ ಸರಿಯಾದ ಮಾರ್ಗದಲ್ಲಿಯೇ ತಿಳಿವಳಿಕೆ ಯನ್ನು ಸಂಪಾದಿಸಿಕೊಳ್ಳಬೇಕು.
-
-ಕಾಪಿಲಮತವು ಆತ್ಮಭೇದವನ್ನು ಹೇಳುವದರಿಂದ
-
-1. ಪೂರ್ವಮೀಮಾಂಸಾಶಾಸ್ತ್ರಕ್ಕೆ ಇದೊಂದು ಭಾಗ. ಶ್ರುತಿಪ್ರಮಾಣವನ್ನು ಕುರಿತು ವಿಚಾರಮಾಡುವದರಿಂದ ಈ ಹೆಸರು ಬಂದಿರಬಹುದೆಂದು ತೋರುತ್ತದೆ.
-2. ಸ್ಮೃತಿಯು ಶ್ರುತಿಯ ಆಧಾರದಿಂದಲೇ ಹುಟ್ಟಿರುವದರಿಂದ ಸ್ಮೃತಿವಚನಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಪ್ರತ್ಯಕ್ಷಶ್ರುತಿಯಿಲ್ಲದಿದ್ದರೂ ಅದನ್ನು ಅನುಮಾನದಿಂದ ಕಲ್ಪಿಸಬೇಕು ಎಂಬುದು ಒಂದು ನ್ಯಾಯ. ಆದರೆ ಶ್ರುತಿವಿರುದ್ಧವಾದ ಸ್ಮೃತಿವಚನಕ್ಕೆ ಇದು ಅನ್ವಯಿಸುವದಿಲ್ಲ ; ಆಗ ಸ್ಮೃತಿಯು ಅಪ್ರಮಾಣವೇ ಆಗುತ್ತದೆ - ಎಂಬುದು ಈ ಸೂತ್ರದ ತಾತ್ಪರ್ಯ.
-3. ವೇದವೇ ಅತೀಂದ್ರಿಯಜ್ಞಾನಕ್ಕೆ ನಿಮಿತ್ತವು ; ವೇದವಿರುದ್ಧವಾದದ್ದು ನಿಜವಾದ ಅತೀಂದ್ರಿಯಜ್ಞಾನವಾಗಲಾರದು - ಎಂದರ್ಥ.
-4. ಯೋಗಿಪ್ರತ್ಯಕ್ಷದಿಂದ ಅತೀಂದ್ರಿಯಜ್ಞಾನವಾಗಬಹುದು - ಎಂದು ಭಾವ.
-5. ಈ ಜನ್ಮದಲ್ಲಿ ಅಥವಾ ಹಿಂದಿನ ಜನ್ಮದಲ್ಲಿ ವೇದೋಕಧರ್ಮಾನುಷ್ಠಾನವನ್ನು ಮಾಡಿದ್ದರಿಂದಲೇ ಯಾರಿಗಾದರೂ ಸಿದ್ಧಿಯಾಗಬೇಕು ; ಆದ್ದರಿಂದ ಸಿದ್ಧಿಯನ್ನು ಆಶ್ರಯಿಸಿ ವೇದವಿರುದ್ಧವಾಗಿ ಶಂಕಿಸುವದು ಸರಿಯಲ್ಲ ಎಂದರ್ಥ.
-1. ಕಪಿಲ, ಕಣಾದ - ಮುಂತಾದವರ ಅನುಯಾಯಿಗಳು ಅವರನ್ನು ಸಿದ್ಧರೆಂದೇ ಎಣಿಸುತ್ತಾರೆ. ಆದರೆ ಆ ಸಿದ್ಧರ ಮತಗಳು ಪರಸ್ಪರವಿರುದ್ಧವಾಗಿರುವದರಿಂದ ಯಾರು ನಿಜವಾಗಿ ಸಿದ್ಧರು, ಯಾರು ಅಲ್ಲ ? - ಎಂಬುದನ್ನು ನಿರ್ಣಯಿಸುವದಕ್ಕೆ ವೇದಾನುಸಾರಿಯಾದ ಅಭಿಪ್ರಾಯ ದವರೇ ನಿಜವಾದ ಸಿದ್ಧರೆಂದು ಹೇಳಬೇಕಾಗುತ್ತದೆ ಎಂದರ್ಥ.
-2. ತಾನೇ ವೇದದ ಅರ್ಥವನ್ನು ನೇರಾಗಿ ನಿರ್ಣಯಿಸಲಾರದವನು ಇಂಥವನೊಬ್ಬನ ಪಕ್ಷವು - ಉದಾಹರಣೆಗೆ ಕಪಿಲನ ಪಕ್ಷವು - ಸರಿ ಎನ್ನುವದಕ್ಕೆ ಕಾರಣವಿಲ್ಲ.
-3. ಒಬ್ಬೊಬ್ಬರೂ ತಮ್ಮ ತಮ್ಮ ಮತವೇ ಸರಿ ಎಂದು ಪಟ್ಟು ಹಿಡಿದರೆ ತತ್ಯನಿರ್ಣಯವೇ ಆಗುವದಿಲ್ಲ.
 </details>
 </details>
 
@@ -900,9 +857,21 @@ Nor can we assume that some persons are able to perceive supersensuous matters w
 [^fn_262]: 293:1 I.e. religious duty is known only from the injunctive passages of the Veda.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: It is possible for Kapila and others who have attained perfection in their practices; for their knowledge is unobstructed.
+
+Vedāntin: No, for even perfection is dependent on other things, it being contingent on the practice of virtue etc. And virtue (and vice) are indicated by injunction (and prohibition). Hence the meaning of an injunction, existing even earlier (than anybody's perfection), cannot be overridden on the authority of somebody's words who attains perfection subsequently. Besides, even if it be fancied that we have to rely on the adepts, still in the face of the fact that perfected beings are many, in a case of conflict among their Smṛtis, there is no other means of ascertaining their meanings unless it be by an appeal to the Vedas. And even for people whose intellects are dominated by the scriptures of others, it is not proper to entertain a bias for any particular Smṛti without question. For if anybody has any bias for any point of view, then since the power of understanding differs from man to man, there will be no definiteness in the matter of the ascertainment of Reality. Accordingly, even the intellect of such a man has to be won back to the proper course through a presentation of the conflict among the Smṛtis and a consideration of their agreement or disagreement with the Vedas.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न चातीन्द्रियानर्थान् श्रुतिमन्तरेण कश्चिदुपलभत इति शक्यं सम्भावयितुम् , निमित्ताभावात्। शक्यं कपिलादीनां सिद्धानामप्रतिहतज्ञानत्वादिति चेत् , न। सिद्धेरपि सापेक्षत्वात्। धर्मानुष्ठानापेक्षा हि सिद्धिः, स च धर्मश्चोदनालक्षणः। ततश्च पूर्वसिद्धायाश्चोदनाया अर्थो न पश्चिमसिद्धपुरुषवचनवशेनातिशङ्कितुं शक्यते। सिद्धव्यपाश्रयकल्पनायामपि बहुत्वात्सिद्धानां प्रदर्शितेन प्रकारेण स्मृतिविप्रतिपत्तौ सत्यां न श्रुतिव्यपाश्रयादन्यन्निर्णयकारणमस्ति ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम् इन्दिरियङ्गळुक्कु ऎट्टाद विषयङ्गळै सुरुदियऩ्ऩियिल् यारुम् अऱिगिऱारॆऩ्ऱॆण्ण मुडियादु, निमित्तमिल्ला तदिऩाल् कबिलर् मुदलाऩ सित्तर्गळुक्कु तडैबडाद ञाऩमिरुप्पदाल् मुडियु मॆऩ्ऱाल्, सरियल्ल, सित्तियुम् वेऱॊऩ्ऱै अबेक्षित्ते एऱ्पडुवदाल् तर्मानुष्टाऩत्तै अबेक्षिक्किऱदल्लवा सित्ति, अन्द तर्ममो (वेदत्तिऩ्) कट्टळैयै लक्षणमायुडैयदु। आगैयाल् मुऩ्ऩालेये इरुन्दु वरुगिऱ कट्टळैयिऩ् अर्त्तम् पिऩ्ऩाल् सित्तराग आगुम् पुरुषऩुडैय वसऩबलत्तिऩाल् एऱ्पडुगिऱदॆऩ्ऱु आसङ्गिक्क मुडियादु। ‘सित्तर्गळै आसरयित्तदॆऩ्ऱु कल्बऩै सॆय्दालुम् कूड सित्तर्गळ् अनेगमिरुप्पदिऩाल्, मुऩ् ऎडुत्तुक्काट्टिऩ पिरगारम्, स्मिरुदिगळुक्कुऩ् वित्तियास मिरुक्कुमेयाऩाल्, सुरुदियैत् तऴुवियिरुप्पदैत् तविर निर्णयम् सॆय्वदऱ्कु वेऱु कारणम् किडैयादु।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -983,34 +952,31 @@ Nor can we assume that some persons are able to perceive supersensuous matters w
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**न । सिद्धेर् अपीति ।**  
-किं तेषां साधन-साध्या सिद्धिराजानतो वेति विकल्प्याद्ये श्रुतिमन्तरेणातीन्द्रियार्थोपलब्धिर् न सिध्यतीत्याह -  
-न । सिद्धेर् अपीति ।
+ननु कपिलादिस्मृतेर्न श्रुतिमूलत्वेन प्रामाण्यमिष्यते किन्तु प्रत्यक्षमूलत्वेनेत्याशङ्क्यायोगिप्रत्यक्षं योगिप्रत्यक्षं वा तन्मूलमिति विकल्प्याद्यं दूषयति -  
+**न चेति ।**
 
-**धर्मेति ।**  
-योग-माहात्म्य-रूपा सिद्धिः, तस्याः साधन-सापेक्षत्ववद् अतीन्द्रियार्थोपलब्धिर् अपि कपिलादीनां श्रुत्य्-अपेक्षति वक्तुम् अपीत्य् उक्तम् । सिद्धेः सापेक्षत्वं स्फुटयति -  
-धर्मेति ।
+द्वितीयं शङ्कते -  
+**शक्यमिति ।**  
+अतीन्द्रियार्थोपलम्भनं सम्भावयितुमिति शेषः ।
 
-**स चेति ।**  
-तथापि कथम् अतीन्द्रियार्थोपलब्धेः श्रुत्य्-अपेक्षेति, तत्राह -  
-स चेति ।
+किं तेषां साधनसाध्या सिद्धिराजानतो वेति विकल्प्याद्ये श्रुतिमन्तरेणातीन्द्रियार्थोपलब्धिर्न सिध्यतीत्याह -  
+**न । सिद्धेरपीति ।**
 
-**ततश् चेति ।**  
-चोदनासूत्र-प्रामाण्याद् धर्मस्य चोदना-लक्षणत्वे ऽपि कपिलादि-वचनानुसारेण श्रुतेर् अर्थ-निर्णये कानुपपत्तिर् इति, तत्राह -  
-ततश् चेति ।  
-कपिलादीनां विनिश्चित-वेद-प्रामाण्यानां तद् अर्थानुष्ठानवतां तत्-प्रभाव-लब्ध-सिद्धीनां तद् विरुद्धार्थाभिधानासम्भवात् तद् वचनात् प्राग् एवावधृत-प्रामाण्यस्य वेदस्य तद् अनुरोधेनोपचरितार्थत्व-कल्पनम् अनुचितम् इति भावः ।
+योगमाहात्म्यरूपा सिद्धिः, तस्याः साधनसापेक्षत्ववदतीन्द्रियार्थोपलब्धिरपि कपिलादीनां श्रुत्यपेक्षति वक्तुमपीत्युक्तम् । सिद्धेः सापेक्षत्वं स्फुटयति -  
+**धर्मेति ।**
+
+तथापि कथमतीन्द्रियार्थोपलब्धेः श्रुत्यपेक्षेति, तत्राह -  
+**स चेति ।**
+
+चोदनासूत्रप्रामाण्याद्धर्मस्य चोदनालक्षणत्वेऽपि कपिलादिवचनानुसारेण श्रुतेरर्थनिर्णये कानुपपत्तिरिति, तत्राह -  
+**ततश्चेति ।**  
+कपिलादीनां विनिश्चितवेदप्रामाण्यानां तदर्थानुष्ठानवतां तत्प्रभावलब्धसिद्धीनां तद्विरुद्धार्थाभिधानासम्भवात्तद्वचनात्प्रागेवावधृतप्रामाण्यस्य वेदस्य तदनुरोधेनोपचरितार्थत्वकल्पनमनुचितमिति भावः ।
 
 **अतिशङ्कितुम् ।**  
-मुख्यां वृत्तिमतीत्योपचरित-वृत्त्या शङ्कितुम् इति यावत् ।
+मुख्यां वृत्तिमतीत्योपचरितवृत्त्या शङ्कितुमिति यावत् ।
 
-**सिद्धेति ।**  
-न द्वितीयः, कपिलादीनामीश्वरवद् आजानसिद्धेरसिद्धत्वात् सिद्धत्वे ऽपि तेषां बहुत्वात् तद् उक्तिम् आश्रित्य श्रुत्य्-अर्थ-कल्पनायां तद् ऐकमत्यस्यामानत्वाद् अन्य-स्मृत्य्-अनवकाश-न्यायेन स्मृतीनाम् एव मिथो विवादे श्रुत्य्-अवष्टम्भं विना तास्वपि विश्वासाभावान्न तद् अनुसारेण श्रुत्य्-अर्थ-निर्धारण-सिद्धिर् इत्याह -  
-सिद्धेति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-मेलुम् इन्दिरियङ्गळुक्कु ऎट्टाद विषयङ्गळै सुरुदियऩ्ऩियिल् यारुम् अऱिगिऱारॆऩ्ऱॆण्ण मुडियादु, निमित्तमिल्ला तदिऩाल् कबिलर् मुदलाऩ सित्तर्गळुक्कु तडैबडाद ञाऩमिरुप्पदाल् मुडियु मॆऩ्ऱाल्, सरियल्ल, सित्तियुम् वेऱॊऩ्ऱै अबेक्षित्ते एऱ्पडुवदाल् तर्मानुष्टाऩत्तै अबेक्षिक्किऱदल्लवा सित्ति, अन्द तर्ममो (वेदत्तिऩ्) कट्टळैयै लक्षणमायुडैयदु। आगैयाल् मुऩ्ऩालेये इरुन्दु वरुगिऱ कट्टळैयिऩ् अर्त्तम् पिऩ्ऩाल् सित्तराग आगुम् पुरुषऩुडैय वसऩबलत्तिऩाल् एऱ्पडुगिऱदॆऩ्ऱु आसङ्गिक्क मुडियादु। ‘सित्तर्गळै आसरयित्तदॆऩ्ऱु कल्बऩै सॆय्दालुम् कूड सित्तर्गळ् अनेगमिरुप्पदिऩाल्, मुऩ् ऎडुत्तुक्काट्टिऩ पिरगारम्, स्मिरुदिगळुक्कुऩ् वित्तियास मिरुक्कुमेयाऩाल्, सुरुदियैत् तऴुवियिरुप्पदैत् तविर निर्णयम् सॆय्वदऱ्कु वेऱु कारणम् किडैयादु।
+न द्वितीयः, कपिलादीनामीश्वरवदाजानसिद्धेरसिद्धत्वात्सिद्धत्वेऽपि तेषां बहुत्वात्तदुक्तिमाश्रित्य श्रुत्यर्थकल्पनायां तदैकमत्यस्यामानत्वादन्यस्मृत्यनवकाशन्यायेन स्मृतीनामेव मिथो विवादे श्रुत्यवष्टम्भं विना तास्वपि विश्वासाभावान्न तदनुसारेण श्रुत्यर्थनिर्धारणसिद्धिरित्याह -  
+**सिद्धेति ।**
 </details>
 </details>
 
@@ -1040,6 +1006,36 @@ The scriptural passage which the pūrvapakshin has quoted as proving the eminenc
 या तु श्रुतिः कपिलस्य ज्ञानातिशयं प्रदर्शयन्ती प्रदर्शिता  
 न तया श्रुतिविरुद्धम् अपि कापिलं मतं श्रद्धातुं शक्यम् , कपिलम् इति श्रुति-सामान्य-मात्रत्वात् ,  
 अन्यस्य च कपिलस्य सगर-पुत्राणां प्रतप्तुर् वासुदेवनाम्नः स्मरणात् , अन्यार्थदर्शनस्य च प्राप्ति-रहितस्यासाधकत्वात् ।
+</details>
+
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+
+**श्रुतिस्मृतिविरुद्ध**
+
+इन्नु कपिलनिगॆ हॆच्चिन ज्ञान(वुंटॆंबुदन्नु ) तिळिसुव श्रुतियन्नु (नीवु) उदाहरिसिदिरष्टॆ, आ (श्रुति)यिंद श्रुतिविरुद्धवाद कापिल मतवन्नु कूड नंबुवदक्कॆ साध्यविल्ल. एकॆंदरॆ (अदरल्लि) 'कपिलनन्नु' ऎंदु श्रुतिसामान्य (वॊंदे इरुत्तदॆ). सगरपुत्ररन्नु सुट्ट वासुदेव नॆंब मत्तॊब्ब कपिलनन्नु स्मृतियल्लि (हेळिरुवदरिंद)लू (हीगॆंदु
+
+तिळियबेकु). (प्रमाणद) प्राप्तियिल्लदिरुव मत्तॊंदक्कागि बंदिरुव श्रुतियु (विशेषवाद विषयक्कॆ) साधकवागलारदु. मनुविन माहात्म वन्नु हॊरपडिसुव 'मनुवु एनेनु हेळिरुवनो अदु वैद्यवु' (तै. सं. २-२-१०-२) ऎंब मत्तॊंदु श्रुतियू इदॆ. आदरॆ मनुवु “सर्व भूतगळल्लि तन्नन्नू तन्नल्लि सर्वभूतगळन्नू कंडुकॊंड आत्मयाजियु स्वाराज्यवन्नु हॊंदुत्तानॆ” (मनु. १२-१९) ऎंदु सर्वात्मत्व (रूपद) दर्शनवन्नु हॊगळुवदरिंद कापिलमतवन्नु निंदिसिरुत्ता नॆंदु गॊत्तागुत्तदॆ. कपिलनु आत्मभेदवन्नु ऒप्पुवदरिंद सर्वात्मत्व दर्शनवन्नु ऒप्पुवदे इल्ल. महाभारतदल्लियू ब्राह्मणनॆ, पुरुषरु अनेकरॊ, अथवा ऒब्बनॊ ? ''3 (मो. ध. ३५०-१) ऎंदु विचारिसि “राजनॆ, सांख्ययोगविचारिगळिगॆ पुरुषरु अनेकरु'4 (मो. ध. ३५०-२) ऎंदु मत्तॊब्बर पक्षवन्नु हेळि अदन्नु तिरस्करिसुवदक्कागि 'बहु पुरुषरिगॆ ऒंदे योनि ऎंदु हेगॆ हेळुवरो हागॆ आ गुणाधिकनाद विश्वपुरुषनन्नु (निनगॆ) हेळुवॆनु' (३५०-३) ऎंदु उपक्रमिसि “ननगू अंतरात्मनु निनगू (अंतरात्मनु). इन्नू यारुयारु देहवुळ्ळवरागिरुवरो (अवरिगॆल्ल अंतरात्मनु). ईतनु ऎल्लरिगू साक्षियु, यारिंदलू ऎंदिगू ग्राह्यनल्ल, विश्वमूर्धनू विश्वभुजनू विश्वपादाक्षिनासिकनू (आगि) तानॊब्बने भूतगळल्लि स्वतंत्रनागि तनगॆ अनुकूलवादंत नडॆयुत्तिरुवनु" - ऎंदु सर्वात्मत्ववन्ने निश्चयिसि
+
+६६७ रुत्तदॆ. सर्वात्मत्वविषयदल्लि ऎल्लि अरितवनिगॆ सर्वभूतगळू आत्मने आयितो, एकत्ववन्नु कंडुकॊंडवनिगॆ अल्लि याव शोकवु, याव मोहवु ?" (ई. ७) ऎंदी परियागि श्रुतियू इदॆ. आद्दरिंदलू कपिलन तंत्रवु, स्वतंत्रप्रकृतियन्नु कल्पिसिरुवदरिंद मात्रवे अल्ल, आत्मभेदवन्नु कल्पिसिरुवदरिंदलू वेदविरुद्ध (वागिरुत्तदॆ), वेदानु सारियाद मनुवचनक्कॆ विरुद्धवू (आगिरुत्तदॆ) ऎंदु सिद्धवायितु. सूर्यनिगॆ हेगॆ रूपद विषयदल्लि (स्वतंत्रप्रामाण्यविदॆयो) हागॆ वेदक्कॆ मत्तॆ यावदॊंदर अपेक्षॆयू इल्लदॆ तन्न अर्थदल्लि प्रामाण्य (विरुत्तदॆ)यल्लवॆ ? आदरॆ पुरुषर वचनगळिगॊ' ऎंदरॆ मत्तॊंदु मूलद अपेक्षॆयिंदलू हेळुववर स्मृतिय व्यवधानदिंदलू (प्रमाणत्ववु बरुवुदु) ; आद्दरिंद अदक्कॆ (प्रामाण्यवु स्वल्प) दूर वागिरुत्तदॆ. आद्दरिंद वेदविरुद्धवाद विषयदल्लि स्मत्यनवकाशवागुव दॆंबुदु दोषवल्ल.
+
+1. ''सांख्ययोगविचारणॆ'' ऎंदु अच्चिन पुस्तकद पाठ. 2. “विश्वं व्याख्यास्यामि' ऎंदु अच्चिन पुस्तकद पाठ. 3. अच्चिन पुस्तकदल्लि 'भूतेषु' ऎंबुदक्कॆ क्षेत्रेषु' ऎंदिदॆ.
+4. रामायण बालकांड २४नॆय सर्गवन्नू भारत वनपर्वद १०२नॆय अध्यायवन्नू नोडि.
+1. १-३-३३र भाष्य (भा.भा. ३०३)दल्लि प्रमाणांतरगोचरवू अल्लद, प्रमाणांतरविरुद्धवू अल्लद, अर्थवादवु इरुव विषयवन्ने अवांतर तात्पर्यदिंद हेळुत्तदॆ ऎंदु तिळिसित्तु. इल्लि सांख्यकापिलनॆंब विशेषणविल्लद्दरिंद ई कपिलनन्नेश्रुतियु हेळुवदंबुदक्कॆ प्रमाणविल्ल.श्रुतियु वासुदेवकपिलनन्नु हेळुत्तदॆ ऎंबुदक्कॆ संभावनायुक्तियू इदॆ ऎंदु हेळिदॆ.
+2. ऎल्लरिगू ऒब्बने आत्मनॆंब दर्शनवन्नु, 3. इदु जनमेजयन प्रश्नॆ. 4. इदु वैशंपायनन उत्तर.
+5. सर्वज्ञत्यादिगुणगळिंद ऎल्लरिगिंतलू अधिकवाद, अथवा उपाधिगळ मूलकवाद अनेक गुणगळुळ्ळवनागि ऎल्लरिगिंतलू मिगिलाद गुणगळिंद कूडिद ऎंदर्थ.
+1. वेदवु नित्यवागि अपौरुषेयवू आगिरुवदरिंद ताने प्रमाणवागिरु तदॆ. परमात्मनु शास्त्रयोनियादरू कपिलादिगळंत अदन्नु रचिसिरुवदिल्ल, इद्द वेदवन्ने हॊरगॆडहिरुत्तानॆ.
+2. कपिलादिगळ वचनक्कॆ मूलवागि वेदविरबेकु ; कपिलादिगळ स्मृतियु वेदक्कू नमगू नडुवॆयिरुवदरिंद अदर प्रामाण्यक्कॆ मत्तॊंदर अव लंबनॆयिदॆ.
+3. कपिलस्मृतियु श्रुतिविरुद्धवू श्रुत्यनुसारिस्मृतिविरुद्धवू आगिरुवदरिंद.
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+परदन्दिरमाऩ पुत्तियुळ्ळवऩुक्कुम्, कारण मिल्लामल् कुऱिप्पिट्ट स्मिरुदि विषयमाग पक्षबाद मेऱ्पड न्यायमिल्लै। ऒरुवऩुक्कु ओरिडत्तिल् पक्षबाद मिरुक्कुमेयाऩाल् पुरुषर्गळुडैय पुत्ति पलविदमा यिरुप्पदाल्, तत्वत्तिल् वियवस्तै इल्लै ऎऩ्ऱे एऱ्पडुमाऩदिऩाल्। आगैयाल् अवऩ् विषयत्तिलुम् कूड स्मिरुदिगळुक्कुळ् इरुक्कुम् वित्यासत्तै ऎडुत्तुक्काट्टि, च्रुदियै अऩुसरित्तदु, अऩुसरिक्काददु ऎऩ्ऱु विषयङ्गळैप् पिरित्तुक्काट्टि अवऩ् पुत्तियै नल्ल मार्क्कत्तिल् कॊण्डुवर वेण्डियदु।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+कबिलरुडैय ञाऩप्पॆरुक्कैक् काट्टुव तऱ्काग ऎन्द सुरुदि काट्टप्पट्टदो, अदऩाल् कबिलरुडैय मदम् सुरुदिक्कु विरोदमायिरुन्दालुम् नम्ब वेण्डुमॆऩ्बदु सात्यमिल्लै। कबिलर् ऎऩ्ऱु पॊदुवागप् पॆयर् मात्तिरमिरुप्पदाल् सगर पुत्तिरर् कळै ऎरित्त वासुदेवरॆऩ्ऱु पॆयरुडैय वेऱॊरु कबिलरुम् स्मरिक्कप्पट्टिरुप्पदाल्। मेलुम् वेऱु विषयत्तैक् काट्टुम् वाक्यत्तिऱ्कु, पिराप्तियऱ्ऱदै सादिक्कुम् तऩ्मै किडैयाददाल्।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -1076,64 +1072,28 @@ The scriptural passage which the pūrvapakshin has quoted as proving the eminenc
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**पर-तन्त्रेति ।**  
-यत् तु पर-तन्त्र-प्रज्ञत्वाद् अस्माकमनिश्चित-वेदार्थानां विरोधेन स्मृतेर् अप्रामाण्य-मनाशङ्कनीयमपि तु स्मृत्य्-अनुसारेण वेदार्थो निश्चयितव्यः, अन्यथा पर-तन्त्र-प्रज्ञानां वेदार्थानिश्चय-प्रसङ्गाद् इति, तत्राह -  
-पर-तन्त्रेति ।
+यत्तु परतन्त्रप्रज्ञत्वादस्माकमनिश्चितवेदार्थानां विरोधेन स्मृतेरप्रामाण्यमनाशङ्कनीयमपि तु स्मृत्यनुसारेण वेदार्थो निश्चयितव्यः, अन्यथा परतन्त्रप्रज्ञानां वेदार्थानिश्चयप्रसङ्गादिति, तत्राह -  
+**परतन्त्रेति ।**
 
-**तस्माद् इति ।**  
 कथं तर्हि परिहृत्याव्यवस्थां तत्त्वं निर्णेतव्यं, तत्राह -  
-तस्माद् इति ।
+**तस्मादिति ।**
 
 **तस्यापीति ।**  
-तेन पर-तन्त्रप्रज्ञेनापीत्यर्थः । सन्मार्गः श्रुत्यनुसारि-स्मृत्युक्तोऽर्थस्तत्र प्रज्ञासङ्ग्रहस्तस्मिन्नेव बुद्धि-स्थैर्यम् इत्यर्थः ।
+तेन परतन्त्रप्रज्ञेनापीत्यर्थः । सन्मार्गः श्रुत्यनुसारिस्मृत्युक्तोऽर्थस्तत्र प्रज्ञासङ्ग्रहस्तस्मिन्नेव बुद्धिस्थैर्यमित्यर्थः ।
 
-**या त्विति ।**  
-ननु कपिलस्याप्रतिहत-ज्ञानत्व-श्रवणात् तद् उक्त-स्मृत्य्-अप्रामाण्याङ्गीकारे श्रुतिर् एव विरुध्येतेत्याशङ्क्याह -  
-या त्विति ।
+ननु कपिलस्याप्रतिहतज्ञानत्वश्रवणात्तदुक्तस्मृत्यप्रामाण्याङ्गीकारे श्रुतिरेव विरुध्येतेत्याशङ्क्याह -  
+**या त्विति ।**
 
-**कपिलम् इतीति ।**  
-कपिल-शब्द-श्रुत्य्-अविरोधाय सावकाशानवकाश-न्यायेन श्रुति-स्मृत्योर् व्यवस्थास्थेयेत्याशङ्क्याह -  
-कपिलम् इतीति ।  
-शब्द-सामान्याद् एव साङ्ख्य-प्रणेता कपिलः श्रौत इति भ्रान्ति-विवेकिनाम् इत्यर्थः ।
+कपिलशब्दश्रुत्यविरोधाय सावकाशानवकाशन्यायेन श्रुतिस्मृत्योर्व्यवस्थास्थेयेत्याशङ्क्याह -  
+**कपिलमितीति ।**  
+शब्दसामान्यादेव साङ्ख्यप्रणेता कपिलः श्रौत इति भ्रान्तिविवेकिनामित्यर्थः ।
 
+श्रुतौ तर्हि कपिलशब्दस्य कोऽर्थः स्यादित्याशङ्क्याह -  
 **अन्यस्येति ।**  
-श्रुतौ तर्हि कपिल-शब्दस्य को ऽर्थः स्याद् इत्याशङ्क्याह -  
-अन्यस्येति ।  
-वैदिको हि कपिलो वासुदेव-नामा पितुरादेशाद् अश्वमेधपशुमन्विष्य परिसरे पश्यताम् इन्द्र-चेष्टितम् अदृष्टवतां षष्टि-सहस्र-सङ्ख्याजुषामात्मोपरोधिना सगर-सुतानां सहसैव भस्मीभाव-हेतुः साङ्ख्य-प्रणेतुरवैदिकाद् अन्यः स्मर्यते । यत्र यत्र वैदिकत्वे सति वासुदेवांशत्वं तत्र तत्र सर्वात्मतोपदेष्ट्टत्वं दृष्टम् इह तु तद् विरुद्धार्थोपदेष्ट्टुस्ततो ऽन्यत्वम् इति भावः । किञ्च परमात्म-प्रतिपत्तिपरम् इदं वाक्यं, यो ज्ञानैर् अग्रे प्रसूतं कपिलं बिभर्ति तं पश्येद् इति दर्शनात् ।
+वैदिको हि कपिलो वासुदेवनामा पितुरादेशादश्वमेधपशुमन्विष्य परिसरे पश्यतामिन्द्रचेष्टितमदृष्टवतां षष्टिसहस्रसङ्ख्याजुषामात्मोपरोधिना सगरसुतानां सहसैव भस्मीभावहेतुः साङ्ख्यप्रणेतुरवैदिकादन्यः स्मर्यते । यत्र यत्र वैदिकत्वे सति वासुदेवांशत्वं तत्र तत्र सर्वात्मतोपदेष्ट्टत्वं दृष्टमिह तु तद्विरुद्धार्थोपदेष्ट्टुस्ततोऽन्यत्वमिति भावः । किञ्च परमात्मप्रतिपत्तिपरमिदं वाक्यं, यो ज्ञानैरग्रे प्रसूतं कपिलं बिभर्ति तं पश्येदिति दर्शनात् ।
 
-**अन्यार्थेति ।**  
-न च तस्यानुग्राहक-न्यायाभावे कपिल-ज्ञानातिशयावेदकत्वमित्याह -  
-अन्यार्थेति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-परदन्दिरमाऩ पुत्तियुळ्ळवऩुक्कुम्, कारण मिल्लामल् कुऱिप्पिट्ट स्मिरुदि विषयमाग पक्षबाद मेऱ्पड न्यायमिल्लै। ऒरुवऩुक्कु ओरिडत्तिल् पक्षबाद मिरुक्कुमेयाऩाल् पुरुषर्गळुडैय पुत्ति पलविदमा यिरुप्पदाल्, तत्वत्तिल् वियवस्तै इल्लै ऎऩ्ऱे एऱ्पडुमाऩदिऩाल्। आगैयाल् अवऩ् विषयत्तिलुम् कूड स्मिरुदिगळुक्कुळ् इरुक्कुम् वित्यासत्तै ऎडुत्तुक्काट्टि, च्रुदियै अऩुसरित्तदु, अऩुसरिक्काददु ऎऩ्ऱु विषयङ्गळैप् पिरित्तुक्काट्टि अवऩ् पुत्तियै नल्ल मार्क्कत्तिल् कॊण्डुवर वेण्डियदु।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-कबिलरुडैय ञाऩप्पॆरुक्कैक् काट्टुव तऱ्काग ऎन्द सुरुदि काट्टप्पट्टदो, अदऩाल् कबिलरुडैय मदम् सुरुदिक्कु विरोदमायिरुन्दालुम् नम्ब वेण्डुमॆऩ्बदु सात्यमिल्लै। कबिलर् ऎऩ्ऱु पॊदुवागप् पॆयर् मात्तिरमिरुप्पदाल् सगर पुत्तिरर् कळै ऎरित्त वासुदेवरॆऩ्ऱु पॆयरुडैय वेऱॊरु कबिलरुम् स्मरिक्कप्पट्टिरुप्पदाल्। मेलुम् वेऱु विषयत्तैक् काट्टुम् वाक्यत्तिऱ्कु, पिराप्तियऱ्ऱदै सादिक्कुम् तऩ्मै किडैयाददाल्।
-</details>
-
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
-
-**ಶ್ರುತಿಸ್ಮೃತಿವಿರುದ್ಧ**
-
-ಇನ್ನು ಕಪಿಲನಿಗೆ ಹೆಚ್ಚಿನ ಜ್ಞಾನ(ವುಂಟೆಂಬುದನ್ನು ) ತಿಳಿಸುವ ಶ್ರುತಿಯನ್ನು (ನೀವು) ಉದಾಹರಿಸಿದಿರಷ್ಟೆ, ಆ (ಶ್ರುತಿ)ಯಿಂದ ಶ್ರುತಿವಿರುದ್ಧವಾದ ಕಾಪಿಲ ಮತವನ್ನು ಕೂಡ ನಂಬುವದಕ್ಕೆ ಸಾಧ್ಯವಿಲ್ಲ. ಏಕೆಂದರೆ (ಅದರಲ್ಲಿ) 'ಕಪಿಲನನ್ನು' ಎಂದು ಶ್ರುತಿಸಾಮಾನ್ಯ (ವೊಂದೇ ಇರುತ್ತದೆ). ಸಗರಪುತ್ರರನ್ನು ಸುಟ್ಟ ವಾಸುದೇವ ನೆಂಬ ಮತ್ತೊಬ್ಬ ಕಪಿಲನನ್ನು ಸ್ಮೃತಿಯಲ್ಲಿ (ಹೇಳಿರುವದರಿಂದ)ಲೂ (ಹೀಗೆಂದು
-
-ತಿಳಿಯಬೇಕು). (ಪ್ರಮಾಣದ) ಪ್ರಾಪ್ತಿಯಿಲ್ಲದಿರುವ ಮತ್ತೊಂದಕ್ಕಾಗಿ ಬಂದಿರುವ ಶ್ರುತಿಯು (ವಿಶೇಷವಾದ ವಿಷಯಕ್ಕೆ) ಸಾಧಕವಾಗಲಾರದು. ಮನುವಿನ ಮಾಹಾತ್ಮ ವನ್ನು ಹೊರಪಡಿಸುವ 'ಮನುವು ಏನೇನು ಹೇಳಿರುವನೋ ಅದು ವೈದ್ಯವು' (ತೈ. ಸಂ. ೨-೨-೧೦-೨) ಎಂಬ ಮತ್ತೊಂದು ಶ್ರುತಿಯೂ ಇದೆ. ಆದರೆ ಮನುವು “ಸರ್ವ ಭೂತಗಳಲ್ಲಿ ತನ್ನನ್ನೂ ತನ್ನಲ್ಲಿ ಸರ್ವಭೂತಗಳನ್ನೂ ಕಂಡುಕೊಂಡ ಆತ್ಮಯಾಜಿಯು ಸ್ವಾರಾಜ್ಯವನ್ನು ಹೊಂದುತ್ತಾನೆ” (ಮನು. ೧೨-೧೯) ಎಂದು ಸರ್ವಾತ್ಮತ್ವ (ರೂಪದ) ದರ್ಶನವನ್ನು ಹೊಗಳುವದರಿಂದ ಕಾಪಿಲಮತವನ್ನು ನಿಂದಿಸಿರುತ್ತಾ ನೆಂದು ಗೊತ್ತಾಗುತ್ತದೆ. ಕಪಿಲನು ಆತ್ಮಭೇದವನ್ನು ಒಪ್ಪುವದರಿಂದ ಸರ್ವಾತ್ಮತ್ವ ದರ್ಶನವನ್ನು ಒಪ್ಪುವದೇ ಇಲ್ಲ. ಮಹಾಭಾರತದಲ್ಲಿಯೂ ಬ್ರಾಹ್ಮಣನೆ, ಪುರುಷರು ಅನೇಕರೊ, ಅಥವಾ ಒಬ್ಬನೊ ? ''3 (ಮೋ. ಧ. ೩೫೦-೧) ಎಂದು ವಿಚಾರಿಸಿ “ರಾಜನೆ, ಸಾಂಖ್ಯಯೋಗವಿಚಾರಿಗಳಿಗೆ ಪುರುಷರು ಅನೇಕರು'4 (ಮೋ. ಧ. ೩೫೦-೨) ಎಂದು ಮತ್ತೊಬ್ಬರ ಪಕ್ಷವನ್ನು ಹೇಳಿ ಅದನ್ನು ತಿರಸ್ಕರಿಸುವದಕ್ಕಾಗಿ 'ಬಹು ಪುರುಷರಿಗೆ ಒಂದೇ ಯೋನಿ ಎಂದು ಹೇಗೆ ಹೇಳುವರೋ ಹಾಗೆ ಆ ಗುಣಾಧಿಕನಾದ ವಿಶ್ವಪುರುಷನನ್ನು (ನಿನಗೆ) ಹೇಳುವೆನು' (೩೫೦-೩) ಎಂದು ಉಪಕ್ರಮಿಸಿ “ನನಗೂ ಅಂತರಾತ್ಮನು ನಿನಗೂ (ಅಂತರಾತ್ಮನು). ಇನ್ನೂ ಯಾರುಯಾರು ದೇಹವುಳ್ಳವರಾಗಿರುವರೋ (ಅವರಿಗೆಲ್ಲ ಅಂತರಾತ್ಮನು). ಈತನು ಎಲ್ಲರಿಗೂ ಸಾಕ್ಷಿಯು, ಯಾರಿಂದಲೂ ಎಂದಿಗೂ ಗ್ರಾಹ್ಯನಲ್ಲ, ವಿಶ್ವಮೂರ್ಧನೂ ವಿಶ್ವಭುಜನೂ ವಿಶ್ವಪಾದಾಕ್ಷಿನಾಸಿಕನೂ (ಆಗಿ) ತಾನೊಬ್ಬನೇ ಭೂತಗಳಲ್ಲಿ ಸ್ವತಂತ್ರನಾಗಿ ತನಗೆ ಅನುಕೂಲವಾದಂತ ನಡೆಯುತ್ತಿರುವನು" - ಎಂದು ಸರ್ವಾತ್ಮತ್ವವನ್ನೇ ನಿಶ್ಚಯಿಸಿ
-
-೬೬೭ ರುತ್ತದೆ. ಸರ್ವಾತ್ಮತ್ವವಿಷಯದಲ್ಲಿ ಎಲ್ಲಿ ಅರಿತವನಿಗೆ ಸರ್ವಭೂತಗಳೂ ಆತ್ಮನೇ ಆಯಿತೋ, ಏಕತ್ವವನ್ನು ಕಂಡುಕೊಂಡವನಿಗೆ ಅಲ್ಲಿ ಯಾವ ಶೋಕವು, ಯಾವ ಮೋಹವು ?" (ಈ. ೭) ಎಂದೀ ಪರಿಯಾಗಿ ಶ್ರುತಿಯೂ ಇದೆ. ಆದ್ದರಿಂದಲೂ ಕಪಿಲನ ತಂತ್ರವು, ಸ್ವತಂತ್ರಪ್ರಕೃತಿಯನ್ನು ಕಲ್ಪಿಸಿರುವದರಿಂದ ಮಾತ್ರವೇ ಅಲ್ಲ, ಆತ್ಮಭೇದವನ್ನು ಕಲ್ಪಿಸಿರುವದರಿಂದಲೂ ವೇದವಿರುದ್ಧ (ವಾಗಿರುತ್ತದೆ), ವೇದಾನು ಸಾರಿಯಾದ ಮನುವಚನಕ್ಕೆ ವಿರುದ್ಧವೂ (ಆಗಿರುತ್ತದೆ) ಎಂದು ಸಿದ್ಧವಾಯಿತು. ಸೂರ್ಯನಿಗೆ ಹೇಗೆ ರೂಪದ ವಿಷಯದಲ್ಲಿ (ಸ್ವತಂತ್ರಪ್ರಾಮಾಣ್ಯವಿದೆಯೋ) ಹಾಗೆ ವೇದಕ್ಕೆ ಮತ್ತೆ ಯಾವದೊಂದರ ಅಪೇಕ್ಷೆಯೂ ಇಲ್ಲದೆ ತನ್ನ ಅರ್ಥದಲ್ಲಿ ಪ್ರಾಮಾಣ್ಯ (ವಿರುತ್ತದೆ)ಯಲ್ಲವೆ ? ಆದರೆ ಪುರುಷರ ವಚನಗಳಿಗೊ' ಎಂದರೆ ಮತ್ತೊಂದು ಮೂಲದ ಅಪೇಕ್ಷೆಯಿಂದಲೂ ಹೇಳುವವರ ಸ್ಮೃತಿಯ ವ್ಯವಧಾನದಿಂದಲೂ (ಪ್ರಮಾಣತ್ವವು ಬರುವುದು) ; ಆದ್ದರಿಂದ ಅದಕ್ಕೆ (ಪ್ರಾಮಾಣ್ಯವು ಸ್ವಲ್ಪ) ದೂರ ವಾಗಿರುತ್ತದೆ. ಆದ್ದರಿಂದ ವೇದವಿರುದ್ಧವಾದ ವಿಷಯದಲ್ಲಿ ಸ್ಮತ್ಯನವಕಾಶವಾಗುವ ದೆಂಬುದು ದೋಷವಲ್ಲ.
-
-1. ''ಸಾಂಖ್ಯಯೋಗವಿಚಾರಣೆ'' ಎಂದು ಅಚ್ಚಿನ ಪುಸ್ತಕದ ಪಾಠ. 2. “ವಿಶ್ವಂ ವ್ಯಾಖ್ಯಾಸ್ಯಾಮಿ' ಎಂದು ಅಚ್ಚಿನ ಪುಸ್ತಕದ ಪಾಠ. 3. ಅಚ್ಚಿನ ಪುಸ್ತಕದಲ್ಲಿ 'ಭೂತೇಷು' ಎಂಬುದಕ್ಕೆ ಕ್ಷೇತ್ರೇಷು' ಎಂದಿದೆ.
-4. ರಾಮಾಯಣ ಬಾಲಕಾಂಡ ೨೪ನೆಯ ಸರ್ಗವನ್ನೂ ಭಾರತ ವನಪರ್ವದ ೧೦೨ನೆಯ ಅಧ್ಯಾಯವನ್ನೂ ನೋಡಿ.
-1. ೧-೩-೩೩ರ ಭಾಷ್ಯ (ಭಾ.ಭಾ. ೩೦೩)ದಲ್ಲಿ ಪ್ರಮಾಣಾಂತರಗೋಚರವೂ ಅಲ್ಲದ, ಪ್ರಮಾಣಾಂತರವಿರುದ್ಧವೂ ಅಲ್ಲದ, ಅರ್ಥವಾದವು ಇರುವ ವಿಷಯವನ್ನೇ ಅವಾಂತರ ತಾತ್ಪರ್ಯದಿಂದ ಹೇಳುತ್ತದೆ ಎಂದು ತಿಳಿಸಿತ್ತು. ಇಲ್ಲಿ ಸಾಂಖ್ಯಕಾಪಿಲನೆಂಬ ವಿಶೇಷಣವಿಲ್ಲದ್ದರಿಂದ ಈ ಕಪಿಲನನ್ನೇಶ್ರುತಿಯು ಹೇಳುವದಂಬುದಕ್ಕೆ ಪ್ರಮಾಣವಿಲ್ಲ.ಶ್ರುತಿಯು ವಾಸುದೇವಕಪಿಲನನ್ನು ಹೇಳುತ್ತದೆ ಎಂಬುದಕ್ಕೆ ಸಂಭಾವನಾಯುಕ್ತಿಯೂ ಇದೆ ಎಂದು ಹೇಳಿದೆ.
-2. ಎಲ್ಲರಿಗೂ ಒಬ್ಬನೇ ಆತ್ಮನೆಂಬ ದರ್ಶನವನ್ನು, 3. ಇದು ಜನಮೇಜಯನ ಪ್ರಶ್ನೆ. 4. ಇದು ವೈಶಂಪಾಯನನ ಉತ್ತರ.
-5. ಸರ್ವಜ್ಞತ್ಯಾದಿಗುಣಗಳಿಂದ ಎಲ್ಲರಿಗಿಂತಲೂ ಅಧಿಕವಾದ, ಅಥವಾ ಉಪಾಧಿಗಳ ಮೂಲಕವಾದ ಅನೇಕ ಗುಣಗಳುಳ್ಳವನಾಗಿ ಎಲ್ಲರಿಗಿಂತಲೂ ಮಿಗಿಲಾದ ಗುಣಗಳಿಂದ ಕೂಡಿದ ಎಂದರ್ಥ.
-1. ವೇದವು ನಿತ್ಯವಾಗಿ ಅಪೌರುಷೇಯವೂ ಆಗಿರುವದರಿಂದ ತಾನೇ ಪ್ರಮಾಣವಾಗಿರು ತದೆ. ಪರಮಾತ್ಮನು ಶಾಸ್ತ್ರಯೋನಿಯಾದರೂ ಕಪಿಲಾದಿಗಳಂತ ಅದನ್ನು ರಚಿಸಿರುವದಿಲ್ಲ, ಇದ್ದ ವೇದವನ್ನೇ ಹೊರಗೆಡಹಿರುತ್ತಾನೆ.
-2. ಕಪಿಲಾದಿಗಳ ವಚನಕ್ಕೆ ಮೂಲವಾಗಿ ವೇದವಿರಬೇಕು ; ಕಪಿಲಾದಿಗಳ ಸ್ಮೃತಿಯು ವೇದಕ್ಕೂ ನಮಗೂ ನಡುವೆಯಿರುವದರಿಂದ ಅದರ ಪ್ರಾಮಾಣ್ಯಕ್ಕೆ ಮತ್ತೊಂದರ ಅವ ಲಂಬನೆಯಿದೆ.
-3. ಕಪಿಲಸ್ಮೃತಿಯು ಶ್ರುತಿವಿರುದ್ಧವೂ ಶ್ರುತ್ಯನುಸಾರಿಸ್ಮೃತಿವಿರುದ್ಧವೂ ಆಗಿರುವದರಿಂದ.
+नच तस्यानुग्राहकन्यायाभावे कपिलज्ञानातिशयावेदकत्वमित्याह -  
+**अन्यार्थेति ।**
 </details>
 </details>
 
@@ -1178,10 +1138,27 @@ On the other hand, we have a Śruti-passage which proclaims the excellence of Ma
 [^fn_263]: 294:1 After it has been shown that Kapila the dvaitavādin is not mentioned in Śruti, it is now shown that Manu the sarvātmavādin is mentioned there.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+As for the allusion to the Upaniṣadic text showing the excellence of the wisdom of Kapila, one cannot on that score put faith on any view of Kapila even when it contradicts the Vedas, because that conclusion has for its basis only a similarity of the name Kapila, and because another Kapila, called Vāsudeva, is mentioned in the Smṛti, who burnt away the sons of Sagara. Moreover, a passage meant for imparting knowledge of one thing cannot prove the existence of something else (mentioned casually), unless the latter has some independent basis.footnote{The text, "(One should realize that God) who saw the seer Kapila emerging out" etc. (Śv. V. 2), enjoins the realization of the supreme Self, so that the mention of the perception of the omniscience of Kapila is only by way of restating a fact known otherwise. Now, if that fact cannot be proved on some independent ground, the present text, which is a mere reiteration (Anuvāda), cannot prove it either.} Besides, there is a Vedic text declaring the greatness of Manu: "Whatever has been spoken by Manu is a curative medicine" (Tai. Sa. II. ii. 10.2). And Manu says, "That sacrificer to the Self, who sees his own Self equally in all beings, and all beings in his own Self, attains independent sovereignty" (XII. 91), where we understand that he eulogizes the vision of everything as the Self and thereby condemns the (dualistic) view of Kapila.
+
+For Kapila does not approve the realization of everything as the Self, since he admits a multiplicity of souls. The passage, "O Brāhmaṇa, are the souls many or one?" in the Mahābhārata, raises a discussion, the opponent's point of view being stated in "O king, the souls are many according to those who base their discussion on Sāṁkhya and Yoga". Then by way of demolishing that theory, the start is made with the passage, "Just as the same earth is spoken of as the source of many human forms, so also I shall tell you of that cosmic Person endowed with transcendental qualities". And lastly omnipresence itself is established in the passage: "He is my indwelling Self as well as yours; He is the witness of all others who are spoken of as associated with bodies; but He is not perceived by anybody anywhere. All heads are His, all hands are His; all legs, all eyes, all noses are His. He is one, but moves through all beings at His will. He is blissful and free from sorrow". There are also Vedic passages about the Self of all, as for instance, "When (at the time of realization), all beings become the Self of the enlightened man, then (during that state) what sorrow can there be and what delusion to that seer of non-duality?" (Īś. 7). Hence both to the Vedas and the teachings of Manu which follow the Vedas, the scripture of Kapila is antagonistic not only so far as it assumes an independent Prakṛti (primordial Nature), but also because of its assumption of a multiplicity of souls.
+</details>
+
 <details><summary>मूलम्</summary>
 
 भवति चान्या मनोर्माहात्म्यं प्रख्यापयन्ती श्रुतिः — ‘यद्वै किञ्च मनुरवदत्तद्भेषजम्’ (तै. सं. २। २। १०। २) इति; मनुना च ‘सर्वभूतेषु चात्मानं सर्वभूतानि चात्मनि। सम्पश्यन्नात्मयाजी वै स्वाराज्यमधिगच्छति’ (मनु. स्मृ. १२। ९१) इति सर्वात्मत्वदर्शनं प्रशंसता कापिलं मतं निन्द्यत इति गम्यते।  
 कपिलो हि न सर्वात्मत्वदर्शनमनुमन्यते, आत्मभेदाभ्युपगमात्। महाभारतेऽपि च — ‘बहवः पुरुषा ब्रह्मन्नुताहो एक एव तु’(म॰भा॰ १२-३५०-१) इति विचार्य, ‘बहवः पुरुषा राजन्साङ्ख्ययोगविचारिणाम्’ इति परपक्षमुपन्यस्य तद्व्युदासेन — ‘बहूनां पुरुषाणां हि यथैका योनिरुच्यते’,‘ तथा तं पुरुषं विश्वमाख्यास्यामि गुणाधिकम्’(म॰भा॰ १२-३५०-२६,२७) इत्युपक्रम्य ‘ममान्तरात्मा तव च ये चान्ये देहसंस्थिताः। सर्वेषां साक्षिभूतोऽसौ न ग्राह्यः केनचित्क्वचित् ॥’
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मऩुविऩुडैय माहात्मियत्तैक्काट्टुगिऱ वेऱु सुरुदियुम् इरुक्किऱदु। 'मनु ऎऩ्ऩ सॊल्लुगिऱारो, अदु मरुन्दु’ (तै।सम्हिदै २-२-१०-२) ऎऩ्ऱु। 'ऎल्लाप् पिराणिगळिडत्तिलुम् आत्मावैयुम्, आत्माविऩिडत्तिल् ऎल्लाप् पिराणिगळैयुम् पार्क्किऱवऩ्, आत्मावैये यजिक्किऱवऩ्, स्वाराज्यत्तैयडैगिऱाऩ्' (मऩु। १२-९१) ऎऩ्ऱु ऎल्लाम् आत्मावॆऩ्ऱु पार्प्पदै स्तुदिक्किऱ मऩुवाल् कबिलरुडैय मदम् निन्दिक्कप् पडुगिऱदॆऩ्ऱु तॆरिगिऱदु, कबिलरो ऎल्लाम् आत्मा वॆऩ्ऱु पार्प्पदै ऒप्पुक्कॊळ्वदिल्लै, आत्माक्क ळुक्कुळ् पेदत्तै ऒप्पुक्कॊळ्वदाल्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+महाबारदत्तिलुम्गूड, 'हे! पिरह्मऩ्, पुरुषर्गळ् पलवा अल्लदु ऒरुवर्दाऩा? ऎऩ्ऱु विसारित्तु 'हे राजऩ्! साङ्ग्यम्, योगम् इवैगळै विसारिप्पवर्गळुक्कु पुरुषर्गळ् पल' ऎऩ्बदै सॊल्लि विट्टु अदऱ्कु माऱाग पलबुरुषर्गळुक्कु कारणम् ऒऩ्ऱेयॆऩ्बदु ऎप्पडि सॊल्लप्पडुगिऱदो, अप्पडि ऎल्लामायुम् कुणङ्गळुक्कु मेलुळ्ळवरायु मिरुक्कुम् अन्दप् पुरुषरैच् चॊल्गिऱेऩ्' ऎऩ्ऱु आरम्बित्तु ‘ऎऩक्कुम् उऩक्कुम् उळ्ळेयुळ्ळ आत्मा, वेऱॆव रॆल्लाम् तेहत्तिलिरुक्किऱार्गळो, अवर्गळुक् कॆल्लाम् साक्षियाय् इरुप्पवर् अवर्; ऎदिऩालुम् ऎप्पॊऴुदुम् अऱियप्पडक्कूडियवरिल्लै;
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -1199,34 +1176,36 @@ On the other hand, we have a Śruti-passage which proclaims the excellence of Ma
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**भवति चेति ।**  
-कपिलस्य द्वैतवादिनः श्रौतत्वं निरस्य सर्वात्मत्व-वादिनो मनोः श्रौतत्वम् आह -  
-भवति चेति ।
+कपिलस्य द्वैतवादिनः श्रौतत्वं निरस्य सर्वात्मत्ववादिनो मनोः श्रौतत्वमाह -  
+**भवति चेति ।**
 
-**मनुना चेति ।**  
-मनोर् अपि कपिलेनैकवाक्यत्वं शङ्कित्वोक्तम् -  
-मनुना चेति ।
+मनोरपि कपिलेनैकवाक्यत्वं शङ्कित्वोक्तम् -  
+**मनुना चेति ।**
 
-**कपिलो हीति ।**  
-सर्वात्मत्व-प्रशंसायाम् अपि कथं कापिलं मतं निन्दितमित्याशङ्क्य तद्दर्शयितुं तदीयं मतम् आह -  
-कपिलो हीति ।
+सर्वात्मत्वप्रशंसायामपि कथं कापिलं मतं निन्दितमित्याशङ्क्य तद्दर्शयितुं तदीयं मतमाह -  
+**कपिलो हीति ।**
 
-**महा-भारते ऽपीति ।**  
-पूर्वं कापिलमतस्य कारण-विषये व्यासादि-वचन-विरोधो दर्शितः । सम्प्रति सर्वात्मत्व-विषये ऽपि व्यास-वचन-विरोधम् आह -  
-महा-भारते ऽपीति ।  
+पूर्वं कापिलमतस्य कारणविषये व्यासादिवचनविरोधो दर्शितः । सम्प्रति सर्वात्मत्वविषयेऽपि व्यासवचनविरोधमाह -  
+**महाभारतेऽपीति ।**  
 सर्वात्मतैव निर्धारितेत्युत्तरत्र सम्बन्धः ।
 
-**बहव इति ।**  
 पुरुषा जीवाः, ते किं स्वभावेनैव बहवः किंवैक एव परमात्मा बहूनां दृश्यानां स्वभाव इति पृच्छति -  
-बहव इति ।
+**बहव इति ।**
 
-**बहव इत्य्-आदिना ।**  
-पूर्व-पक्षम् अनुभाष्य तन्-निरासेन सिद्धान्तम् आह -  
-बहव इत्य्-आदिना ।
+पूर्वपक्षमनुभाष्य तन्निरासेन सिद्धान्तमाह -  
+**बहव इत्यादिना ।**
 
-**बहूनाम् इति ।**  
-यथा पुरुषाणां तदाकाराणां बहूनां देहानाम् एका पृथिवी योनिरधिष्ठानमुच्यते, तथा तम् एकं पुरुषं परमात्मानं बहुलत्वेन प्रतिप्रन्नानां जीवानां वास्तवं स्वभावं विश्वं परिपूर्णं सर्वज्ञत्वादि-गुण-युक्तं कथयिष्यामीत्याह -  
-बहूनाम् इति ।
+यथा पुरुषाणां तदाकाराणां बहूनां देहानामेका पृथिवी योनिरधिष्ठानमुच्यते, तथा तमेकं पुरुषं परमात्मानं बहुलत्वेन प्रतिप्रन्नानां जीवानां वास्तवं स्वभावं विश्वं परिपूर्णं सर्वज्ञत्वादिगुणयुक्तं कथयिष्यामीत्याह -  
+**बहूनामिति ।**
+
+सर्वज्ञत्वादिगुणकस्य तद्विरुद्धप्रत्यगात्मैक्यमयुक्तमित्याशङ्क्य विरोधस्य प्रातीतिकत्वं मत्वोक्तम् -  
+**ममेति ।**
+
+सर्वान्तरात्मत्वे परस्मिन्नपि संसारित्वप्रसक्तिरित्याशङ्क्य वस्तुतस्तदभावमाह -  
+**सर्वेषामिति ।**
+
+किमिति तर्हि प्रत्यात्ममात्मभूतः परमात्मा नोपलभ्यते, तत्राह -  
+**न ग्राह्य इति ।**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -1234,16 +1213,6 @@ On the other hand, we have a Śruti-passage which proclaims the excellence of Ma
 तद्विधेययोश्चर्चोर्ऽदेवानां य इन्मनो यजमान यियक्षतीऽ ति श्रवणात् देवमनोऽभिमानिहिरण्यगर्भप्रकाशकतावगम्यते । तथा च विधिगतस्य मानवी इति पदस्य मनुप्रकाशिके इत्यर्थपरत्वात् मनुपदस्य स्मृतिप्रणेतृमनुपरत्वे तदसम्भवात् । विधिगतस्य मनुपदस्य हिरण्यगर्भपरत्वे सति तदैकार्थ्याय ऽयद्वै किञ्च मनुरवददिऽत्यर्थवादगतस्यापि तस्य हिरण्यगर्भपरत्वमेव स्वीकर्तव्यमिति चेत्, उच्यते-अस्त्वृचो हिरण्यगर्भप्रकाशकता, तथापि विधिगतस्य तद्धितप्रत्ययस्य न प्रकाश्यप्रकाशकभावसम्बन्धपरत्वम् । अपि तु ऽयद्वै किञ्च मनुरवददिऽति वाक्यशेषामুসआरेण मनुना दृष्टे मानवी इत्यर्थ एवाश्रयणीयः । तथा च हिरण्यगर्भप्रकाशकयोरपि मनुसूक्तान्तर्गत्या मनुना दृष्टत्वसम्भवात् न क्लेशेन मनुशब्दो हिरण्यगर्भपरतया व्याख्येयः । नन्वेवमपि कथमेतत् मनूक्तीनां प्रामाण्यप्रतिपादनपरं भवेत् । भेषजत्वमात्रश्रवणात् । न च भेषजपदमेव लक्षणया प्रामाण्यपरमिति वाच्यम् । सन्दर्भविरोधेन लक्षणाश्रयणस्यानुचितत्वात् । ऽयो ब्रह्मवर्चसकामस्स्यात्तस्मा एतं सौमारौद्रं चरुं निर्वपेदिऽति ब्रह्मवर्चसकामस्येष्टिं विधाय तत्राज्यं प्रोक्षणमित्यादीन्यङ्गानि ब्रह्मवर्चसफलार्थवादयुक्ततया विधाय ऽअतिब्रह्मवर्चसं क्रियत इत्याहुरीश्वरो दुश्चर्मा भवितोरिऽति वाक्येन पुनरपि ब्रह्मवर्चसाधिक्यात् ऽयजमानश्श्वित्री भवेऽदिति फलमेव निन्दित्वा मानवी ऋचौ धाय्ये कुर्यादित्याम्नाय तथात्वे दोषनिर्घातो भवेदिति अनेनार्थवादेन प्रतिपाद्यते ।
 
 ऽयद्वै किञ्च मनुरवदत्तद्भेषजऽमित्यत्र दुश्चर्मत्वरोगकीर्तनानुसारेण भेषजपदं यथाश्रुतमेवापेक्षितमिति चेत्, इदं हि यथाश्रुतार्थत्वे अत्यन्तबाधितार्थकं भवेत् । न ह्याज्यादिषु प्रोक्षणत्वेन स्वीकृतेषु यजमानस्य श्वित्रित्वं मनूक्तीनां च रोगनिवर्तकत्वमित्यर्थस्सङ्गच्छते । अतः कृत्स्नोऽप्ययमर्थवादः मानवी ऋचौ धाय्ये कुर्यादिऽति विधेयस्तुत्यर्थः । तत्र च यद्वै किञ्च मनुरिति वचनस्यालम्बनीभूतेऽर्थे अत्यन्तासदर्थता मामूदिति मनूक्तीनां धर्मब्रह्मावबोधकतया यद्धितसाधनत्वं प्रसिद्धं, तदालम्बनीकृत्य अत्र भेषजत्वं कल्पितमिति स्वीकर्तव्यम् । अतो भव्येतन्मनूक्तीनां प्रामाण्ये मूलमिति भावः । सर्वभूतेषु चात्मानं जीवरूपेण अन्तर्यामिरूपेण च सर्वभूतानि चात्मनि आरोपितानि पुरुषाणां शरीराणां यथैका योनिः पृथिवी भवति, सैव तेषां पारमार्थिकं स्वरूपं, तदात्मना च सर्वेषां शरीराणामेकत्वं यथा एवं सर्वेषां भोक्तृरूपाणां जीवानां पारमार्थिकस्वरूपभूतमेकं साक्षिणमाख्यास्यामि तव च मम च शिरः पाण्यादिमतः अन्तरात्मा भोक्ता अन्ये च ये देहिनो भोक्तारः, तेषां सर्वेषामपि साक्षित्वरूपः शुद्धचैतन्यविग्रहः पारमार्थिकजीवः, एवमर्थपरत्वं च साङ्ख्यपक्षे जीवबहुत्वमुपक्षिप्य सिद्धान्ते जीवैकत्वस्यैव वक्तव्यतयोपक्रमात् ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-मऩुविऩुडैय माहात्मियत्तैक्काट्टुगिऱ वेऱु सुरुदियुम् इरुक्किऱदु। 'मनु ऎऩ्ऩ सॊल्लुगिऱारो, अदु मरुन्दु’ (तै।सम्हिदै २-२-१०-२) ऎऩ्ऱु। 'ऎल्लाप् पिराणिगळिडत्तिलुम् आत्मावैयुम्, आत्माविऩिडत्तिल् ऎल्लाप् पिराणिगळैयुम् पार्क्किऱवऩ्, आत्मावैये यजिक्किऱवऩ्, स्वाराज्यत्तैयडैगिऱाऩ्' (मऩु। १२-९१) ऎऩ्ऱु ऎल्लाम् आत्मावॆऩ्ऱु पार्प्पदै स्तुदिक्किऱ मऩुवाल् कबिलरुडैय मदम् निन्दिक्कप् पडुगिऱदॆऩ्ऱु तॆरिगिऱदु, कबिलरो ऎल्लाम् आत्मा वॆऩ्ऱु पार्प्पदै ऒप्पुक्कॊळ्वदिल्लै, आत्माक्क ळुक्कुळ् पेदत्तै ऒप्पुक्कॊळ्वदाल्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-महाबारदत्तिलुम्गूड, 'हे! पिरह्मऩ्, पुरुषर्गळ् पलवा अल्लदु ऒरुवर्दाऩा? ऎऩ्ऱु विसारित्तु 'हे राजऩ्! साङ्ग्यम्, योगम् इवैगळै विसारिप्पवर्गळुक्कु पुरुषर्गळ् पल' ऎऩ्बदै सॊल्लि विट्टु अदऱ्कु माऱाग पलबुरुषर्गळुक्कु कारणम् ऒऩ्ऱेयॆऩ्बदु ऎप्पडि सॊल्लप्पडुगिऱदो, अप्पडि ऎल्लामायुम् कुणङ्गळुक्कु मेलुळ्ळवरायु मिरुक्कुम् अन्दप् पुरुषरैच् चॊल्गिऱेऩ्' ऎऩ्ऱु आरम्बित्तु ‘ऎऩक्कुम् उऩक्कुम् उळ्ळेयुळ्ळ आत्मा, वेऱॆव रॆल्लाम् तेहत्तिलिरुक्किऱार्गळो, अवर्गळुक् कॆल्लाम् साक्षियाय् इरुप्पवर् अवर्; ऎदिऩालुम् ऎप्पॊऴुदुम् अऱियप्पडक्कूडियवरिल्लै;
 </details>
 </details>
 
@@ -1275,9 +1244,26 @@ He the all-headed, all-armed, all-footed, all-eyed, all-nosed one moves through 
 Hence the circumstance that the result (of our doctrine) is want of room for certain Smr̥tis, with regard to matters contradicted by the Veda, furnishes no valid objection.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+For the Vedas have an independent authority with regard to what they reveal (within their own province), just as much as the sun has with regard to its colour, whereas the authority of any human being is remote, since it depends on some other source of knowledge and since the memory of the speaker intervenes. Hence it is nothing damaging if the Smṛtis are left without any application in matters contradictory to the Vedas.
+
+Why, again, it constitutes no defect to leave the Smṛtis without any scope?
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘विश्वमूर्धा विश्वभुजो विश्वपादाक्षिनासिकः। एकश्चरति भूतेषु स्वैरचारी यथासुखम्’(म॰भा॰ १२-३५१-४,५) — इति सर्वात्मतैव निर्धारिता। श्रुतिश्च सर्वात्मतायां भवति — ‘यस्मिन्सर्वाणि भूतान्यात्मैवाभूद्विजानतः। तत्र को मोहः कः शोक एकत्वमनुपश्यतः’ (ई. उ. ७) इत्येवंविधा। अतश्च सिद्धमात्मभेदकल्पनयापि कपिलस्य तन्त्रं वेदविरुद्धं वेदानुसारिमनुवचनविरुद्धं च, न केवलं स्वतन्त्रप्रकृतिकल्पनयैवेति। वेदस्य हि निरपेक्षं स्वार्थे प्रामाण्यम् , रवेरिव रूपविषये। पुरुषवचसां तु मूलान्तरापेक्षं वक्तृस्मृतिव्यवहितं चेति विप्रकर्षः। तस्माद्वेदविरुद्धे विषये स्मृत्यनवकाशप्रसङ्गो न दोषः ॥ १ ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+पल सिरसुळ्ळवर्, पल पुजमुळ्ळवर् पल काल्, कण्, मूक्कु उळ्ळवर् ऎल्लाप् पिराणिगळिलुम् ऒरुवराग वेयिरुन्दु, ऎल्लामऱिन्दु स्वदन्दिरराग तऩ् इष्टप्पडि सञ्जरित्तुक्कॊण्डु सुगमायिरुन्दु वरुगिऱार्' ऎऩ्ऱु ऎल्लाम् आत्मा ऎऩ्बदे तीर्माऩिक्कप्पट्टिरुक्किऱदु। ऎल्लाम् आत्मावॆऩ्ऱ विषयत्तिल् 'ऎन्द निलैयिल् ऎल्लाप् पिराणिगळुम् आत्मावागवे' आयिऱ्ऱो इदै अऱिगिऱवऩुक्कु ऒऩ्ऱायिरुक्कुत् तऩ्मैयैप् पार्क्किऱवऩुक्कु मोहम् एदु सोगम् एदु' (ईसा। ७) ऎऩ्ऱ इदु पोऩ्ऱ सुरुदियुमिरुक्किऱदु।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इदिऩालुम् आत्माक्कळुक्कुळ् पेदत्तैक् कल्बऩै सॆय्वदालुम् कबिलरुडैय तन्द्रम् वेदत्तिऱ्कु विरोदमाऩदु। वेदत्तै अऩुसरिक्किऱ मऩुविऩ् वसऩत्तिऱ्कुम् विरोदम् स्वदन्दिरमागप् पिरगिरुदियैक् कल्बऩै सॆय्वदाल् मात्तिर मिल्लैयॆऩ्ऱु एऱ्पट्टुविट्टदु। वेदत्तिऱ्को तऩ् विषयत्तिल् ऎदैयुम् अबेक्षिक्कामल् पिरामाण्यम्, सूर्यऩुक्कु रूब विषयत्तिऱ्पोल मऩिदर्गळुडैय वाक्किऱ्को (पिरामाण्यम्) वेऱु मूलत्तैय पेक्षित्तु एऱ्पडुगिऱदु। सॊल्लुगिऱवर्गळ् स्मिरुदि (ञाबगम्) मत्तियिलिरुप्पदाल् तळ्ळि विलगि यिरुप्पदा येऱ्पडुगिऱदु। आगैयाल् वेदत्तिऱ्कु विरोदमा यिरुक्किऱ विषयसम्बन्दमाऩ स्मिरुदिक्कु इडमिल्लै यॆऩ्ऱु एऱ्पडुमेयॆऩ्ऱ तोषमिल्लै।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -1319,55 +1305,27 @@ Hence the circumstance that the result (of our doctrine) is want of room for cer
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**ममेति ।**  
-सर्वज्ञत्वादि-गुणकस्य तद् विरुद्ध-प्रत्यग्-आत्मैक्यम् अयुक्तम् इत्याशङ्क्य विरोधस्य प्रातीतिकत्वं मत्वोक्तम् -  
-ममेति ।
-
-**सर्वेषाम् इति ।**  
-सर्वान्तरात्मत्वे परस्मिन्नपि संसारित्व-प्रसक्तिर् इत्य् आशङ्क्य वस्तुतस् तद् अभावम् आह -  
-सर्वेषाम् इति ।
-
-**न ग्राह्य इति ।**  
-किम् इति तर्हि प्रत्यात्ममात्म-भूतः परमात्मा नोपलभ्यते, तत्राह -  
-न ग्राह्य इति ।
-
-**विश्वेति ।**  
 तस्यासत्त्वं शङ्कित्वोक्तम् -  
-विश्वेति ।  
-विश्वे मूर्धानो ऽस्यैव सर्वत्र प्रतिबिम्बितत्वात् । तथा विश्वभुजादौ योज्यम् -
+**विश्वेति ।**  
+विश्वे मूर्धानोऽस्यैव सर्वत्र प्रतिबिम्बितत्वात् । तथा विश्वभुजादौ योज्यम् -
 
-**एक इति ।**  
-परमात्मनः सर्वात्मत्वेनोक्तस्य निरपेक्षतया स्व-तन्त्रस्य परम-सुख-रूपताम् आह -  
-एक इति ।
+परमात्मनः सर्वात्मत्वेनोक्तस्य निरपेक्षतया स्वतन्त्रस्य परमसुखरूपतामाह -  
+**एक इति ।**
 
-**श्रुतिश् चेति ।**  
-कापिलमतस्य वेदानुसारिस्मृति-विरोधम् उक्त्वा साक्षाद् एव वेद-विरोधम् आह -  
-श्रुतिश् चेति ।  
-यस्मिन् काले पुरुषस्य विजानतः स्व-रूप-तयाधिगत-ब्रह्मण एव सर्वत्र प्रतिबिम्बितत्वाद् भूतानि सर्वाण्यात्मैवाभूत्तस्मिन् काले शोक-मोहोपलक्षितः सर्वो ऽपि सकारणः संसारो विदुषो नास्तीति श्रुत्य्-अर्थः ।
+कापिलमतस्य वेदानुसारिस्मृतिविरोधमुक्त्वा साक्षादेव वेदविरोधमाह -  
+**श्रुतिश्चेति ।**  
+यस्मिन्काले पुरुषस्य विजानतः स्वरूपतयाधिगतब्रह्मण एव सर्वत्र प्रतिबिम्बितत्वाद्भूतानि सर्वाण्यात्मैवाभूत्तस्मिन्काले शोकमोहोपलक्षितः सर्वोऽपि सकारणः संसारो विदुषो नास्तीति श्रुत्यर्थः ।
 
-**अतश् चेति ।**  
-श्रुति-स्मृति-विरोधे परमतस्यानादेयत्वं सिद्धमित्युपसंहरति -  
-अतश् चेति ।  
-इति-शब्दः सिद्धमित्य्-अनेन सम्बध्यते ।
+श्रुतिस्मृतिविरोधे परमतस्यानादेयत्वं सिद्धमित्युपसंहरति -  
+**अतश्चेति ।**  
+इतिशब्दः सिद्धमित्यनेन सम्बध्यते ।
 
+वेदविरोधे स्मृतेरेव किमित्यप्रामाण्यं, विपरीतं किं न स्यादित्याशङ्क्याह -  
 **वेदस्येति ।**  
-वेद-विरोधे स्मृतेर् एव किमित्यप्रामाण्यं, विपरीतं किं न स्याद् इत्याशङ्क्याह -  
-वेदस्येति ।  
-ईश्वर-कार्यत्वे ऽपि तद्धीपूर्वकत्वाभावाद् वेदस्यापौरुषेयत्वेनानपेक्षत्वात् , कपिलादि-स्मृतीनां तु तद् अर्थ-स्मृति-पूर्वकत्वात् तद् अर्थ-स्मृतीनां च तद् अर्थानुभव-पूर्वकत्वाद् उक्त-प्रामाण्य-निश्चयाय स्मृत्य्-अनुभवौ यावत् कल्प्येते, तावद् एव स्वतः-सिद्ध-प्रामाण्य-वेद-वाक्यात् तद् अर्थो निश्चित इति झटिति प्रवृत्त-वेद-वाक्योत्थं ज्ञानमसञ्जातविरोधि स्मृति-विरोधे तत्-प्रामाण्यस्य बाधकम् इति भावः । विप्रकर्षो विशेषः । श्रुति-स्मृत्योर् इति यावत् ।
+ईश्वरकार्यत्वेऽपि तद्धीपूर्वकत्वाभावाद्वेदस्यापौरुषेयत्वेनानपेक्षत्वात् , कपिलादिस्मृतीनां तु तदर्थस्मृतिपूर्वकत्वात्तदर्थस्मृतीनां च तदर्थानुभवपूर्वकत्वादुक्तप्रामाण्यनिश्चयाय स्मृत्यनुभवौ यावत्कल्प्येते, तावदेव स्वतःसिद्धप्रामाण्यवेदवाक्यात्तदर्थो निश्चित इति झटिति प्रवृत्तवेदवाक्योत्थं ज्ञानमसञ्जातविरोधि स्मृतिविरोधे तत्प्रामाण्यस्य बाधकमिति भावः । विप्रकर्षो विशेषः । श्रुतिस्मृत्योरिति यावत् ।
 
-**तस्माद् इति ॥ १ ॥**  
-सिद्धे विशेषे फलितम् आह -  
-तस्माद् इति ॥ १ ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-पल सिरसुळ्ळवर्, पल पुजमुळ्ळवर् पल काल्, कण्, मूक्कु उळ्ळवर् ऎल्लाप् पिराणिगळिलुम् ऒरुवराग वेयिरुन्दु, ऎल्लामऱिन्दु स्वदन्दिरराग तऩ् इष्टप्पडि सञ्जरित्तुक्कॊण्डु सुगमायिरुन्दु वरुगिऱार्' ऎऩ्ऱु ऎल्लाम् आत्मा ऎऩ्बदे तीर्माऩिक्कप्पट्टिरुक्किऱदु। ऎल्लाम् आत्मावॆऩ्ऱ विषयत्तिल् 'ऎन्द निलैयिल् ऎल्लाप् पिराणिगळुम् आत्मावागवे' आयिऱ्ऱो इदै अऱिगिऱवऩुक्कु ऒऩ्ऱायिरुक्कुत् तऩ्मैयैप् पार्क्किऱवऩुक्कु मोहम् एदु सोगम् एदु' (ईसा। ७) ऎऩ्ऱ इदु पोऩ्ऱ सुरुदियुमिरुक्किऱदु।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इदिऩालुम् आत्माक्कळुक्कुळ् पेदत्तैक् कल्बऩै सॆय्वदालुम् कबिलरुडैय तन्द्रम् वेदत्तिऱ्कु विरोदमाऩदु। वेदत्तै अऩुसरिक्किऱ मऩुविऩ् वसऩत्तिऱ्कुम् विरोदम् स्वदन्दिरमागप् पिरगिरुदियैक् कल्बऩै सॆय्वदाल् मात्तिर मिल्लैयॆऩ्ऱु एऱ्पट्टुविट्टदु। वेदत्तिऱ्को तऩ् विषयत्तिल् ऎदैयुम् अबेक्षिक्कामल् पिरामाण्यम्, सूर्यऩुक्कु रूब विषयत्तिऱ्पोल मऩिदर्गळुडैय वाक्किऱ्को (पिरामाण्यम्) वेऱु मूलत्तैय पेक्षित्तु एऱ्पडुगिऱदु। सॊल्लुगिऱवर्गळ् स्मिरुदि (ञाबगम्) मत्तियिलिरुप्पदाल् तळ्ळि विलगि यिरुप्पदा येऱ्पडुगिऱदु। आगैयाल् वेदत्तिऱ्कु विरोदमा यिरुक्किऱ विषयसम्बन्दमाऩ स्मिरुदिक्कु इडमिल्लै यॆऩ्ऱु एऱ्पडुमेयॆऩ्ऱ तोषमिल्लै।
+सिद्धे विशेषे फलितमाह -  
+**तस्मादिति ॥ १ ॥**
 </details>
 </details>
 
@@ -1410,15 +1368,15 @@ An additional reason for this our opinion is supplied by the following Sūtra.
 
 <details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
 
-**ಮಹದಾದಿತ್ಯಗಳು ಎಲ್ಲಿಯೂ ಕಾಣಬರುವದಿಲ್ಲ**
+**महदादित्यगळु ऎल्लियू काणबरुवदिल्ल**
 
-(ಸಾಂಖ್ಯ)ಸ್ಮೃತಿಗೆ ಅನವಕಾಶವುಂಟಾಗುವದೆಂಬುದು ಮತ್ತೂ ಏತರಿಂದ ದೋಷವಲ್ಲ ? ಎಂದರೆ (ಮಿಕ್ಕವು ಕಾಣದ ಇರುವದರಿಂದ). ಪ್ರಧಾನಕ್ಕಿಂತ ಬೇರೆಯಾಗಿ ಪ್ರಧಾನದ ಪರಿಣಾಮವೆಂದು (ಸಾಂಖ್ಯ)ಸ್ಮೃತಿಯಲ್ಲಿ ಕಲ್ಪಿಸಿರುವ ಮಹದಾದಿಗಳಿವೆ ಯಲ್ಲ, ಅವು ವೇದದಲ್ಲಾಗಲಿ ಲೋಕದಲ್ಲಾಗಲಿ ಕಾಣುವದಿಲ್ಲ. ಭೂತೇಂದ್ರಿಯ ಗಳೇನೋ ಲೋಕದಲ್ಲಿಯೂ ವೇದದಲ್ಲಿಯೂ ಪ್ರಸಿದ್ಧವಾಗಿರುವದರಿಂದ (ಅವುಗಳನ್ನು ) ಸ್ಮರಿಸಿಕೊಂಡು ಹೇಳುವದು ಆದೀತು. ಆದರೆ ಮಹದಾದಿಗಳುಲೋಕ ದಲ್ಲಾಗಲಿ ವೇದದಲ್ಲಾಗಲಿ ಪ್ರಸಿದ್ಧವಾಗಿಲ್ಲವಾದ್ದರಿಂದ ಆರನೆಯ ಇಂದ್ರಿಯಾರ್ಥ ದಂತ' (ಅವನ್ನು ) ಸ್ಮರಿಸುವದು ಆಗಲಾರದು. ಕೆಲವು (ಶ್ರುತಿವಾಕ್ಯಗಳಲ್ಲಿ) ಅವು ಗಳನ್ನು ತಾತ್ಪರ್ಯದಿಂದ ಹೇಳಿರುವಂತೆ ಕಂಡುಬರುತ್ತದೆಯಲ್ಲ, ಅದೂ ಬೇರೆಯ (ಅರ್ಥದಲ್ಲಿ) ತಾತ್ಪರ್ಯವುಳ್ಳದ್ದೆಂದು 'ಆನುಮಾನಿಕಮಕೇಷಾಮ್' (೧-೪-೧) ಎಂಬಲ್ಲಿ ವಿವರಿಸಿದ್ಧಾಗಿದೆ. (ಹೀಗೆ) ಕಾರ್ಯಸ್ಮರಣವು ಅಪ್ರಮಾಣವಾಗಿರುವದರಿಂದ ಕಾರಣಸ್ಮರಣವೂ ಅಪ್ರಮಾಣವು ಎಂಬುದು ಯುಕ್ತವು ಎಂದು ಅಭಿಪ್ರಾಯ. ಸ್ಮತ್ಯನವಕಾಶವುಂಟಾದೀತು ಎಂಬುದು ಈ (ಕಾರಣ )ದಿಂದಲೂ ದೋಷವಲ್ಲ.
+(सांख्य)स्मृतिगॆ अनवकाशवुंटागुवदॆंबुदु मत्तू एतरिंद दोषवल्ल ? ऎंदरॆ (मिक्कवु काणद इरुवदरिंद). प्रधानक्किंत बेरॆयागि प्रधानद परिणामवॆंदु (सांख्य)स्मृतियल्लि कल्पिसिरुव महदादिगळिवॆ यल्ल, अवु वेददल्लागलि लोकदल्लागलि काणुवदिल्ल. भूतेंद्रिय गळेनो लोकदल्लियू वेददल्लियू प्रसिद्धवागिरुवदरिंद (अवुगळन्नु ) स्मरिसिकॊंडु हेळुवदु आदीतु. आदरॆ महदादिगळुलोक दल्लागलि वेददल्लागलि प्रसिद्धवागिल्लवाद्दरिंद आरनॆय इंद्रियार्थ दंत' (अवन्नु ) स्मरिसुवदु आगलारदु. कॆलवु (श्रुतिवाक्यगळल्लि) अवु गळन्नु तात्पर्यदिंद हेळिरुवंतॆ कंडुबरुत्तदॆयल्ल, अदू बेरॆय (अर्थदल्लि) तात्पर्यवुळ्ळद्दॆंदु 'आनुमानिकमकेषाम्' (१-४-१) ऎंबल्लि विवरिसिद्धागिदॆ. (हीगॆ) कार्यस्मरणवु अप्रमाणवागिरुवदरिंद कारणस्मरणवू अप्रमाणवु ऎंबुदु युक्तवु ऎंदु अभिप्राय. स्मत्यनवकाशवुंटादीतु ऎंबुदु ई (कारण )दिंदलू दोषवल्ल.
 
-ತರ್ಕವನ್ನಾಶ್ರಯಿಸಿ (ಸಾಂಖ್ಯವಾದವನ್ನು ಸಾಧಿಸುವದ)ನ್ನಾದರೋ (ಸೂತ್ರ ಕಾರರು) ನ ವಿಲಕ್ಷಣತ್ವಾತ್'' (೨-೧-೪) ಎಂಬುದರಿಂದ ಹಿಡಿದು ಖಂಡಿಸುತ್ತಾರೆ.'
+तर्कवन्नाश्रयिसि (सांख्यवादवन्नु साधिसुवद)न्नादरो (सूत्र काररु) न विलक्षणत्वात्'' (२-१-४) ऎंबुदरिंद हिडिदु खंडिसुत्तारॆ.'
 
-1. ಜ್ಞಾನೇಂದ್ರಿಯಗಳಿಗೆ ವಿಷಯವಾಗಿರುವ ಶಬ್ದಾದಿಗಳಲ್ಲದ ಆರನೆಯದೊಂದು ಇಂದ್ರಿಯಾರ್ಥವಿರುವದಂದು ಕಲ್ಪಿಸುವದಕ್ಕೂ ಹೇಗೆ ಆಗುವಂತಿಲ್ಲವೋ ಹಾಗೆಯೇ,
-2. ಅತ್ಯಂತ ಅಪ್ರಸಿದ್ಧವಾಗಿರುವ ಮಹದಾದಿಗಳನ್ನು ಕಪಿಲರು ಸರ್ವಜ್ಞರಾದ್ದರಿಂದ ವೇದದಿಂದ ಕಂಡುಹಿಡಿದು ತಮ್ಮ ತಂತ್ರದಲ್ಲಿ ಸೇರಿಸಿದ್ಧಾರೆನ್ನುವದು ಆಗಲಾರದು.
-3. ಕಾರಣವಾದ ಪ್ರಧಾನವನ್ನು ಕಲ್ಪಿಸಿರುವದೂ.
+1. ज्ञानेंद्रियगळिगॆ विषयवागिरुव शब्दादिगळल्लद आरनॆयदॊंदु इंद्रियार्थविरुवदंदु कल्पिसुवदक्कू हेगॆ आगुवंतिल्लवो हागॆये,
+2. अत्यंत अप्रसिद्धवागिरुव महदादिगळन्नु कपिलरु सर्वज्ञराद्दरिंद वेददिंद कंडुहिडिदु तम्म तंत्रदल्लि सेरिसिद्धारॆन्नुवदु आगलारदु.
+3. कारणवाद प्रधानवन्नु कल्पिसिरुवदू.
 </details>
 </details>
 
@@ -1434,9 +1392,23 @@ An additional reason for this our opinion is supplied by the following Sūtra.
 2. And on account of the non-perception of the others (i.e. the effects of the pradhāna, according to the Sānkhya system).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And there being no mention (in the scriptures) of the other entities, (i.e. the categories beside the Pradhâna), (the Sânkhya system cannot be authoritative).
+
+इतरेषां Of the others च and अनुपलब्धेः there being no mention.
+
+Even accepting the Pradhâna of the Sânkhyas for argument's sake—for the Vedântins also recognize Mâyâ as the cause of the world, the difference between the two being that the Pradhâna according to the Sânkhyas is an independent entity, whereas Mâyâ is a dependent entity, being a power of Brahman—yet there is no mention of the other categories of the Sânkhyas anywhere in the Vedas. Hence the Sânkhya philosophy cannot be authoritative.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इतरेषां चानुपलब्धेः ॥ २ ॥
+</details>
+
+<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+
+२. मिक्क (महदादिगळु) काणबरुवदिल्लवाद्दरिंदलू (दोषविल्ल).
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1446,9 +1418,24 @@ An additional reason for this our opinion is supplied by the following Sūtra.
 इतरेषां चानुपलब्धेः ॥ २ ॥
 </details>
 
-<details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
 
-೨. ಮಿಕ್ಕ (ಮಹದಾದಿಗಳು) ಕಾಣಬರುವದಿಲ್ಲವಾದ್ದರಿಂದಲೂ (ದೋಷವಿಲ್ಲ).
+साङ्ख्यस्मृतिप्रसिद्धानामितरेषां महदादितत्त्वानां लोके वेदे चानुपलब्धेश्च साङ्ख्यस्मृतेरप्रामाण्यं न दोषः । तथा च तदेकदेशप्रधानस्मृतेरप्यप्रामाण्यमिति भावः ।
+उक्तन्यायमन्यत्राप्यतिदिशति—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+महदादीनां लोकवेदयोरनुपलब्धेस्तत्कारणत्वेन कल्प्यस्य प्रधानस्याप्रामाणिकत्वात् ।
+(१)
+४ ] इत्यादिना भूतेन्द्रियेष्वभिमानिदेवतानामनुगतिश्रवणाच्च । अत एव ऽ एता ह वै देवता अहंश्रेयसे विवदमानाः ( कौ० २ । ९ ) इति कौषीतकिश्रुतिरह्ं श्रेष्ठ इति निश्चयाय ।
+१ ] ऽसर्वं तं परादाद्योऽन्यत्राऽऽत्मनः सर्वं वेद ऽ ( बृ० २ ।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+उक्तेऽर्थे हेत्वन्तरपरत्वेनोत्तरसूत्रमुत्थापयति -  
+**कुतश्चेति ।**
 </details>
 </details>
 
@@ -1486,6 +1473,11 @@ Categories, other than Pradhāna, such as mahat and the rest, which are assumed 
 प्रधानादितराणि यानि प्रधानपरिणामत्वेन स्मृतौ कल्पितानि महदादीनि, न तानि वेदे लोके वोपलभ्यन्ते। भूतेन्द्रियाणि तावल्लोकवेदप्रसिद्धत्वाच्छक्यन्ते स्मर्तुम्। अलोकवेदप्रसिद्धत्वात्तु महदादीनां षष्ठस्येवेन्द्रियार्थस्य न स्मृतिरवकल्पते। यदपि क्वचित्तत्परमिव श्रवणमवभासते, तदप्यतत्परं व्याख्यातम् — ‘आनुमानिकमप्येकेषाम्’ (ब्र. सू. १। ४। १) इत्यत्र। कार्यस्मृतेरप्रामाण्यात्कारणस्मृतेरप्यप्रामाण्यं युक्तमित्यभिप्रायः। तस्मादपि न स्मृत्यनवकाशप्रसङ्गो दोषः। तर्कावष्टम्भं तु ‘न विलक्षणत्वात्’ (ब्र. सू. २। १। ४) इत्यारभ्योन्मथिष्यति ॥ २ ॥
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+पिरदाऩत्तैत्तविर मऱ्ऱवैगळ् अदावदु पिरदाऩत्तिऩ् परिणाममाग स्मिरुदियिल् कल्बिक्कप् पट्टिरुक्किऱ महत् मुदलाऩवै ऎवैयो, अवैगळ् वेदत्तिलो, उलगत्तिलो काणप्पडविल्लै। पूदङ्गळ् इन्दिरियङ्गळ् इवै उलगत्तिलुम्, वेदत्तिलुम् पिरसित् तमायिरुप्पदाल् स्मरिक्कमुडियुम्; उलगत्तिलुम्, वेदत् तिलुम् पिरसित्तमिल्लाददाल् महत् मुदलाऩवैग ळुक्कु आऱावदु इन्दिरिय विषयत्तुक्कुप्पोल स्मिरुदि पॊरुन्दादु। सिलविडङ्गळिल् अवैगळिल् (महत् मुदलिय वैगळिल्) तात्परियमुळ्ळदु पोल सॊल्लप्पट्टदाग ऎदु तोऩ्ऱुगिऱदो अदुवुम् अन्द तात्परियमुळ्ळ तल्लवॆऩ्ऱु। 'आऩुमाऩिगम् सिलरुक्कु' (सूत्रम् १-४-१) ऎऩ्ऱविडत्तिल् वियाक्याऩम् सॆय्यप्पट्टुविट्टदु। कारियमाऩ महदादिगळै सॊल्लुम् स्मिरुदिक्कु पिरामाण्यमिल्लाददिऩाल्, कारणमाऩ पिरदाऩत्तै सॊल्लुम् स्मिरुदिक्कुम् पिरामाण्यमिल्लैयॆऩ्बदु उसिदमॆऩ्ऱु अबिप्पिरायम् आगैयिऩालुम् स्मिरुदिक्कु इडमिल्लामल् पोवदु ऎऩ्ऱ तोषमिल्लै। तर्क्कबलत्तिऩाल् सॊल्लप्पडु वदैयो 'इल्लै विलक्षणमाऩदाल्' (सूत्र २-१-४) ऎऩ्ऱु आरम्बित्तु कण्डिक्कप्पोगिऱार्।
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **इतरेषां चेति ।**  
@@ -1508,49 +1500,33 @@ Categories, other than Pradhāna, such as mahat and the rest, which are assumed 
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**कुतश् चेति ।**  
-उक्ते ऽर्थे हेत्वन्तर-परत्वेनोत्तर-सूत्रम् उत्थापयति -  
-कुतश् चेति ।
-
-**प्रधानाद् इति ।**  
 सूत्राक्षराणि व्याचष्टे -  
-प्रधानाद् इति ।  
-तथा च मूल-प्रमाणाभावाद् अप्रमाणं महद्-आदि-विषया स्मृतिर् इति शेषः ।
+**प्रधानादिति ।**  
+तथा च मूलप्रमाणाभावादप्रमाणं महदादिविषया स्मृतिरिति शेषः ।
 
-**भूतेति ।**  
-भूतानाम् इन्द्रियाणां च लोक-वेद-प्रसिद्धत्वान्न तद् विषय-स्मृत्य्-अप्रामाण्यमित्याशङ्क्याङ्गीकरोति -  
-भूतेति ।
+भूतानामिन्द्रियाणां च लोकवेदप्रसिद्धत्वान्न तद्विषयस्मृत्यप्रामाण्यमित्याशङ्क्याङ्गीकरोति -  
+**भूतेति ।**
 
-**अलोकेति ।**  
-तथापि महद्-अहङ्कार-पञ्च-तन्मात्राणां मूलाभावान्न स्मृतिः सम्भवतीत्याह -  
-अलोकेति ।
+तथापि महदहङ्कारपञ्चतन्मात्राणां मूलाभावान्न स्मृतिः सम्भवतीत्याह -  
+**अलोकेति ।**
 
-**यद् अपीति ।**  
-महद्-आदीनाम् अपि ‘महतः परम-व्यक्तम्’ इत्यादावस्ति प्रसिद्धिर् इत्य् आशङ्क्याह -  
-यद् अपीति ।
+महदादीनामपि ‘महतः परमव्यक्तम्’ इत्यादावस्ति प्रसिद्धिरित्याशङ्क्याह -  
+**यदपीति ।**
 
-**कार्येति ।**  
-महद्-आदि-स्मृतेर् मूलाभावात् तद् अप्रामाण्ये ऽपि किमायातं प्रधान-स्मृतेर् इत्य् आशङ्क्य सूत्रस्य तात्पर्यम् आह -  
-कार्येति ।
+महदादिस्मृतेर्मूलाभावात्तदप्रामाण्येऽपि किमायातं प्रधानस्मृतेरित्याशङ्क्य सूत्रस्य तात्पर्यमाह -  
+**कार्येति ।**
 
-**तस्माद् इति ।**  
-साङ्ख्य-स्मृत्य्-अप्रामाण्ये सिद्धे फलितमुपसंहरति -  
-तस्माद् इति ।  
-मूल-प्रमाणाभावस्तच्छब्दार्थः । अपिना स्मृत्य्-आदि-विरोधः समुच्चितः ।
+साङ्ख्यस्मृत्यप्रामाण्ये सिद्धे फलितमुपसंहरति -  
+**तस्मादिति ।**  
+मूलप्रमाणाभावस्तच्छब्दार्थः । अपिना स्मृत्यादिविरोधः समुच्चितः ।
 
-**तर्केति ॥ २ ॥**  
-स्मृति-विरोधाभावे ऽपि ब्रह्म-कारण-वादो न्याय-विरोधान्न सिध्यतीत्याशङ्क्याह -  
-तर्केति ॥ २ ॥
+स्मृतिविरोधाभावेऽपि ब्रह्मकारणवादो न्यायविरोधान्न सिध्यतीत्याशङ्क्याह -  
+**तर्केति ॥ २ ॥**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 षष्ठस्यैवेन्द्रियार्थस्येति । इन्द्रियाणां हि शब्दादयः पञ्च विषयाः प्रसिद्धाः । षष्ठस्त्वसन् । एवं साङ्ख्यकल्पितानि महदादीन्यपि लौकिकवैदिकप्रमाणविधुरत्वात् न सन्त्येवेत्यर्थः ।
 इति स्मृत्यधिकरणम् ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-पिरदाऩत्तैत्तविर मऱ्ऱवैगळ् अदावदु पिरदाऩत्तिऩ् परिणाममाग स्मिरुदियिल् कल्बिक्कप् पट्टिरुक्किऱ महत् मुदलाऩवै ऎवैयो, अवैगळ् वेदत्तिलो, उलगत्तिलो काणप्पडविल्लै। पूदङ्गळ् इन्दिरियङ्गळ् इवै उलगत्तिलुम्, वेदत्तिलुम् पिरसित् तमायिरुप्पदाल् स्मरिक्कमुडियुम्; उलगत्तिलुम्, वेदत् तिलुम् पिरसित्तमिल्लाददाल् महत् मुदलाऩवैग ळुक्कु आऱावदु इन्दिरिय विषयत्तुक्कुप्पोल स्मिरुदि पॊरुन्दादु। सिलविडङ्गळिल् अवैगळिल् (महत् मुदलिय वैगळिल्) तात्परियमुळ्ळदु पोल सॊल्लप्पट्टदाग ऎदु तोऩ्ऱुगिऱदो अदुवुम् अन्द तात्परियमुळ्ळ तल्लवॆऩ्ऱु। 'आऩुमाऩिगम् सिलरुक्कु' (सूत्रम् १-४-१) ऎऩ्ऱविडत्तिल् वियाक्याऩम् सॆय्यप्पट्टुविट्टदु। कारियमाऩ महदादिगळै सॊल्लुम् स्मिरुदिक्कु पिरामाण्यमिल्लाददिऩाल्, कारणमाऩ पिरदाऩत्तै सॊल्लुम् स्मिरुदिक्कुम् पिरामाण्यमिल्लैयॆऩ्बदु उसिदमॆऩ्ऱु अबिप्पिरायम् आगैयिऩालुम् स्मिरुदिक्कु इडमिल्लामल् पोवदु ऎऩ्ऱ तोषमिल्लै। तर्क्कबलत्तिऩाल् सॊल्लप्पडु वदैयो 'इल्लै विलक्षणमाऩदाल्' (सूत्र २-१-४) ऎऩ्ऱु आरम्बित्तु कण्डिक्कप्पोगिऱार्।
 </details>
 </details>

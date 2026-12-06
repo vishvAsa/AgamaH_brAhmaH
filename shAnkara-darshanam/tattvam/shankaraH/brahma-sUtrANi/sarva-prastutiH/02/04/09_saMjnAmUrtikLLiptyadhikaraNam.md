@@ -15,29 +15,6 @@ title = "०९ संज्ञामूर्तिकॢप्त्यधि�
 20. But the fashioning of names and forms belongs to him who renders tripartite, on account of the teaching (of scripture).
 </details>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-Doubt: In the course of speaking about Existence-Brahman, the creation of fire, water, and food (earth) is spoken of, and then it is taught, "That Deity, that is such, deliberated, 'Well, let me manifest names and forms by Myself entering into these three gods as their individual souls. Let Me make each of them tripartite' " (a mixture of the three) (Ch. VI. iii. 2). Here the doubt arises: Is this manifestation of names and forms an act of the individual soul or of God?
-
-Opponent: While in this predicament, the conclusion to be arrived at is that this evolving of names and forms is an act of the individual soul.
-
-Why?
-
-Because of the qualifying phrase, "as the individual soul". Just as in common experience it is seen that a king ascribes to himself the act of estimating the enemy's strength by saying, "Let me enter into the enemy's ranks through scouts and estimate their strength", where he uses the first person in, "Let me estimate", because he is the directing agent of the act of counting by the scouts, even so the Deity attributes to Himself the act of evolving names and forms by saying in the first person, "Let Me manifest", because He is the directing agent of the (actual) act of manifestation by the individual soul. Moreover, it is seen that the individual soul is the agent in such manifestations as the coining of names like ḍittha (a wooden elephant), ḍavittha (a wooden deer) and so on, as also the shaping of articles like a pot or a plate. Therefore this manifestation is an act of the individual soul.
-
-Vedāntin: This being the position, the aphorist says, "The arrangement of designation and shape, however" etc. By the word "however" is refuted the opponent's point of view. "The arrangement of designation and shape" means the manifestation of names and forms. And God is referred to in "by Him who made the elements tripartite";footnote{Two-thirds of each of the three subtle elements—fire, water, and} for in the matter of creating the tripartites His agency is stated to be indubitable. This creation of names and this creation of forms such as fire, sun, moon, lightning, etc. (in the divine context), as also the creation of names and forms for every individual and every species like Kuśa grass, Kāśa grass, Palāśa tree etc. (in the material context), and animals, deer, men, and others (in the corporeal context), must be an act of God who created fire, water, and earth.
-
-Why?
-
-"For so it is taught." Thus by opening with the sentence, "That Deity, that was such, deliberated", and then using the first person in the statement, "Let Me manifest names and forms," it is the creatorship of the supreme Brahman Itself that is taught here.
-
-Opponent: On the strength of the use of the qualifying phrase, "as this individual soul", it has been ascertained that the manifestation is an act of the individual soul.
-
-Vedāntin: This is not so. The phrase "as this individual soul" is to be construed with "by Myself entering into" and not with "Let Me manifest", for the former is in immediate proximity. Should the construction be with the latter, the use of the first person, as referring to the Deity, in "Let Me manifest", will have to be imagined to be figurative. Moreover, an individual soul, bereft of divinity as it is, has no power of creatorship with regard to such diverse kinds of names and forms as mountains, rivers, seas, etc. Even in the case of those things, with regard to which the soul has any power, it is only under God's dispensation that it has this. And there is no such thing as an individual soul absolutely different from God, like a scout from the king, for the individual is described as "Myself", the state of individuality being contingent on the conditioning factors alone. From this it follows that even if this revelation of names and forms be an act of the individual, it is really an act of God. Moreover, the conclusion arrived at in all the Upaniṣads is that God alone is the revealer of names and forms, as is evident
-
-earth—are mixed with one-sixth of each of the other two to form the three gross elements perceived by us. This process is technically called trivṛtkaraṇa. from such texts as, "That which is called Space (Brahman) is surely the accomplisher of name and form" (Ch. VIII. xiv. 1). Therefore, the manifestation of names and forms is surely an act of God who brought about the intermixture of the three elements. And it is the intention here to declare that the revelation of names and forms was preceded by the making of each element tripartite, for in the very statement of the origin of fire, water, and earth is implied the manifestation of the name and form of each one of them. That fact of making tripartite is shown by the Upaniṣad in the case of fire, sun, moon, lightning, etc. in "That which is the red glow of (gross) fire is the colour of (the subtle element) fire; that which is the white glow of (gross) fire, is the colour of (the subtle element) water; that which is the dark (i.e. gray) glow of (gross) fire, is the colour of (the subtle element) earth" etc. (Ch. VI. iv. 1). In the case of fire, the form fire is first revealed. And when the form is manifested, an object comes to exist, and then the name fire is revealed for it. This is how it is to be understood in the cases of the sun, moon, lightning, etc. And through this illustration of fire is shown the process of making tripartite all the three kinds of products, earth, water, and fire; for the commencement and conclusion of the topic are common to all the three. To elaborate this: The opening is made from a common standpoint in the passage, "Each of these three deities becomes tripartite" (Ch. VI. iii. 4), and the conclusion is also made from a common standpoint in the passage commencing with, "That which appeared (in the gross product) as though red was the colour of (subtle) fire", and ending with, "And that which appeared as though non-descript was the combination of those alone" (Ch. VI. iv. 6-7).
-</details>
-
 <details><summary>मूलम्</summary>
 
 संज्ञामूर्तिकॢप्तिस्तु त्रिवृत्कुर्वत उपदेशात् ॥ २० ॥
@@ -67,6 +44,25 @@ earth—are mixed with one-sixth of each of the other two to form the three gros
 पपत्तेः । चेतनस्य च प्रधानक्रियोद्देशेन चेतनान्तरप्रयुक्तस्य स्वतन्त्रकर्तृत्वम्, इतरस्य प्रयोजककर्तृत्वमिति चारद्वारकराजसैन्यसंकलने दृष्टत्वाच्च । किं च, अनुप्रवेशे जीवे कर्तरि निश्चिते, समानकर्तृत्ववाचिक्त्वाश्रुतेर्व्याकरणेऽपि जीवः कर्तेति सिध्यति ; तस्माज्जीवकर्तृकमेव नामरूपव्याकरणम्, नेश्वरकर्तृकमिति श्रुतिविरोधे प्राप्ते, अभिधीयते—
 सामान्येनावगतस्य योग्यत्वस्य गिरिनदीसमुद्रादावपवादेन बाधात् न जीवस्य ऽव्याकरवाणिऽ इत्यनेन संबन्धः ; किंतु ऽअनुप्रविश्यऽ इत्यनेन संनिहितेन । न च जीवनिर्देशवैयर्थ्यम् ; त्रिवृत्करणनामरूपनिर्माणयोः जीवभोगार्थत्वेन तन्निर्देशार्थवत्त्वात् । तस्मादनुप्रवेशमात्रे जीवस्य स्वतन्त्रकर्तृत्वम्, परदेवतायाश्च प्रयोजककर्तृत्वम्; नामरूपव्याकरणे तु उत्तमपुरुषश्रुतेः स्वतन्त्रकर्तृत्वम् ; क्त्वाप्रत्ययस्तु जीवब्रह्मणोः स्वरूपैक्यादुपपादयितव्यः इति ॥
 इति मुनिवचनैर्विरोधशान्त्या परपरिकल्पितमानदूषणैश्च ।
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+सुषुप्त्यवस्थायां प्राणस्य स्थितिर्नेन्द्रियाणामित्यादिबहुवैलक्षण्यात् तत्त्वान्तरत्वान्नानयोर्विरोध इति सिद्धम् ।
+९ संज्ञामूर्तिक्लृप्त्यधिकरणम्
+पूर्वे नामरूपभेदात् प्राणेन्द्रिययोर्भेद इत्युक्तम् । तत्प्रसङ्गेन नामरूपव्याकरणं किंकर्तृकमिति विचार्यत इति प्रसङ्गसङ्गत्येदमाह —
+
+उत्पद्यमानव्यापाररूपोत्पत्तिविषयश्रुतिविप्रतिषेधपरिहारानन्तरमुत्पादकव्यापाररूपोत्पादनविषयश्रुतिविप्रतिषेधः परिह्रियते । तत्रात्रित्वृत्कृतानामुत्पादनं परमेश्वरमेव । त्रिवृत्कृतभौतिकोत्पादने तु श्रुतिविप्रतिपत्तिर्दृश्यते । ऽअनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणीतिऽ (छा. ६-३-२) ऽतासां त्रिवृतं त्रिवृतमेकैकां करवाणिऽ (छा. ६-३-३) इति जीवकर्तृकत्वश्रुतेः ऽआकाशो ह वै नामरूपयोर्निर्वहिताऽ (छा. ८-१४-१) इति परमेश्वरकर्तृकत्वश्रुतेश्च मिथो विरोधोऽस्ति न वेति सन्देहे अस्तीति पूर्वः पक्षः । सिद्धान्तस्तु सौत्रतुशब्दः पूर्वपक्षनिरासार्थः । ऽतासां त्रिवृतं त्रिवृतमेकैकां करवाणिऽ इति त्रिवृत्कुर्वतः परमेश्वरस्यैव संज्ञामूर्तिक्लृप्तिर्नामरूपव्याकिया भवितुमर्हति, कस्मात्, ऽसेयं देवताऽ इत्युपक्रम्य, व्याकरवाणिऽ इति व्याकरणस्य परदेवताकर्तृकत्वोपदेशात् । न च ऽअनेन जीवेनऽ इति विशेषणाद् जीवकर्तृकम् अल्पमेधसो जीवस्य महीधरमहोदधिव्याकरणे सामर्थ्याभावाद् ऽअनेन जीवेनऽ इत्यस्य सान्निहितेन ऽअनुप्रविश्यऽ इत्यनेन सम्बन्धाच्च नानयोर्विरोध इति ।
+इत्थं बाह्यं त्रिवृत्करणमभिधायाध्यात्मिकं परं त्रिवृत्करणमभिधातुमाह —
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+सुषुप्तेषु वागादिषु ऽ प्राणाग्नय एवास्मिन्पुरे जाग्रति ऽ ( प्र० ४।३ ) इत्यस्मात् ऽ वागुदक्रामदवदन्नास्ते ऽ इत्यादिना वागाद्युत्क्रान्तावपि देहस्थितिः । ऽप्राण उदक्रामत्प्राण उत्क्रान्तेऽपतत् ऽ इति प्राणोत्क्रान्तौ देहपातः । ऽवाक्प्राविशदशयदेव शरीरम् ऽ इति प्राणोत्क्रान्तौ वागादिप्रवेशेऽपि देहानुत्थानम् । ऽ प्राणः प्राविशत्प्राणे प्रपन्न उदतिष्ठत् ऽ इति प्राणप्रवेशादेवोत्थानमित्यस्माच्च वैलक्षण्यात् ।
+( ८) अत्रिवृत्कृतभूतोत्पादनस्येश्वरत्वेऽपि त्रिवृत्कृततदुत्पादनं जैवम् ऽअनेन जीवेनाऽऽत्मनाऽनुप्रविश्य नामरूपे व्याकरवाणि ऽ [ छा० ६ ।
+
+त्रिवृत्कुर्वत ईशस्यैव नामरूपव्याकरणमुक्तोपदेशात् । अनुप्रवेशे जीवस्य स्वतन्त्रत्वेऽपि व्याकरणे तस्यायोग्यतया तत्रेशस्यैवान्वयात् । क्त्वाश्रुतेरेककर्तृकत्वं तु जीवेशयोर्वास्तवैक्यात् । व्याकरणस्य जीवभोगार्थताप्रदर्शनमेव जीवानुप्रवेशकथनफलमिति तद्वैयर्थ्यात् ।
+त्रिवृत्कृतानामपि पृथिव्यादीनां देहेऽन्तस्त्रिवृत्करणान्तरमुक्तम्‘इमास्तिस्रो देवताः पुरुषं प्राप्य त्रिवृत्त्रिवृदेकैका’[छा० ६ ।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -180,12 +176,8 @@ earth—are mixed with one-sixth of each of the other two to form the three gros
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-उत्पत्तिर् उत्पादनेति व्यापारावुत्पद्यमानोत्पादक-गतौ प्रसिद्धौ ।  
-तत्र जगद्-उत्पत्ति-श्रुति-विरोधो ऽतीतेन सन्दर्भेण निरस्तः ।  
-संप्रत्युत्पादनाविषय-श्रुति-विरोधो निरस्यते ।  
-तत्रापि भूत-सूक्ष्मोत्पादनं पारमेश्वरम् एवेति श्रुतिष्व् अविप्रतिपन्नम् ।  
-भौतिक-निर्माणश्रुतिषु विप्रतिपत्तिर् इति तन्-निरासार्थम् आह -  
-संज्ञेति ।
+उत्पत्तिरुत्पादनेति व्यापारावुत्पद्यमानोत्पादकगतौ प्रसिद्धौ । तत्र जगदुत्पत्तिश्रुतिविरोधोऽतीतेन सन्दर्भेण निरस्तः । संप्रत्युत्पादनाविषयश्रुतिविरोधो निरस्यते । तत्रापि भूतसूक्ष्मोत्पादनं पारमेश्वरमेवेति श्रुतिष्वविप्रतिपन्नम् । भौतिकनिर्माणश्रुतिषु विप्रतिपत्तिरिति तन्निरासार्थमाह -  
+**संज्ञेति ।**
 </details>
 </details>
 
@@ -199,34 +191,12 @@ earth—are mixed with one-sixth of each of the other two to form the three gros
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
-
-On account of differentiating scriptural texts.
-
-In Brih. 1. 3. the organs are treated first in one section, and after concluding it the vital force is treated in a fresh section, which shows that they do not belong to the same category. Hence also the organs are independent principles, and not modes of the vital force.
-</details>
-
 <details><summary>मूलम्</summary>
 
 नामरूपव्याकरणे जीवः कर्ताऽथवेश्वरः ॥  
 अनेन जीवेनेत्युक्तेर्व्याकर्ता जीव इष्यते ॥ १७ ॥  
 जीवान्वयः प्रवेशेन संनिधेः सर्वसर्जने ॥  
 जीवोऽशक्तः शक्त ईश उत्तमोक्तिस्तथेक्षितुः ॥ १८ ॥
-</details>
-
-<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
-
-उत्पद्यमानव्यापाररूपोत्पत्तिविषयश्रुतिविप्रतिषेधपरिहारानन्तरमुत्पादकव्यापाररूपोत्पादनविषयश्रुतिविप्रतिषेधः परिह्रियते । तत्रात्रित्वृत्कृतानामुत्पादनं परमेश्वरमेव । त्रिवृत्कृतभौतिकोत्पादने तु श्रुतिविप्रतिपत्तिर्दृश्यते । ऽअनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणीतिऽ (छा. ६-३-२) ऽतासां त्रिवृतं त्रिवृतमेकैकां करवाणिऽ (छा. ६-३-३) इति जीवकर्तृकत्वश्रुतेः ऽआकाशो ह वै नामरूपयोर्निर्वहिताऽ (छा. ८-१४-१) इति परमेश्वरकर्तृकत्वश्रुतेश्च मिथो विरोधोऽस्ति न वेति सन्देहे अस्तीति पूर्वः पक्षः । सिद्धान्तस्तु सौत्रतुशब्दः पूर्वपक्षनिरासार्थः । ऽतासां त्रिवृतं त्रिवृतमेकैकां करवाणिऽ इति त्रिवृत्कुर्वतः परमेश्वरस्यैव संज्ञामूर्तिक्लृप्तिर्नामरूपव्याकिया भवितुमर्हति, कस्मात्, ऽसेयं देवताऽ इत्युपक्रम्य, व्याकरवाणिऽ इति व्याकरणस्य परदेवताकर्तृकत्वोपदेशात् । न च ऽअनेन जीवेनऽ इति विशेषणाद् जीवकर्तृकम् अल्पमेधसो जीवस्य महीधरमहोदधिव्याकरणे सामर्थ्याभावाद् ऽअनेन जीवेनऽ इत्यस्य सान्निहितेन ऽअनुप्रविश्यऽ इत्यनेन सम्बन्धाच्च नानयोर्विरोध इति ।
-इत्थं बाह्यं त्रिवृत्करणमभिधायाध्यात्मिकं परं त्रिवृत्करणमभिधातुमाह —
-</details>
-
-<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
-
-सुषुप्तेषु वागादिषु ऽ प्राणाग्नय एवास्मिन्पुरे जाग्रति ऽ ( प्र० ४।३ ) इत्यस्मात् ऽ वागुदक्रामदवदन्नास्ते ऽ इत्यादिना वागाद्युत्क्रान्तावपि देहस्थितिः । ऽप्राण उदक्रामत्प्राण उत्क्रान्तेऽपतत् ऽ इति प्राणोत्क्रान्तौ देहपातः । ऽवाक्प्राविशदशयदेव शरीरम् ऽ इति प्राणोत्क्रान्तौ वागादिप्रवेशेऽपि देहानुत्थानम् । ऽ प्राणः प्राविशत्प्राणे प्रपन्न उदतिष्ठत् ऽ इति प्राणप्रवेशादेवोत्थानमित्यस्माच्च वैलक्षण्यात् ।
-( ८) अत्रिवृत्कृतभूतोत्पादनस्येश्वरत्वेऽपि त्रिवृत्कृततदुत्पादनं जैवम् ऽअनेन जीवेनाऽऽत्मनाऽनुप्रविश्य नामरूपे व्याकरवाणि ऽ [ छा० ६ ।
-
-त्रिवृत्कुर्वत ईशस्यैव नामरूपव्याकरणमुक्तोपदेशात् । अनुप्रवेशे जीवस्य स्वतन्त्रत्वेऽपि व्याकरणे तस्यायोग्यतया तत्रेशस्यैवान्वयात् । क्त्वाश्रुतेरेककर्तृकत्वं तु जीवेशयोर्वास्तवैक्यात् । व्याकरणस्य जीवभोगार्थताप्रदर्शनमेव जीवानुप्रवेशकथनफलमिति तद्वैयर्थ्यात् ।
-त्रिवृत्कृतानामपि पृथिव्यादीनां देहेऽन्तस्त्रिवृत्करणान्तरमुक्तम्‘इमास्तिस्रो देवताः पुरुषं प्राप्य त्रिवृत्त्रिवृदेकैका’[छा० ६ ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -269,60 +239,12 @@ Here the doubt arises whether the agent in that evolution of names and forms is 
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-For everywhere in the Upaniṣads (the chief) Prāṇa is mentioned separately from the organs of speech etc. (In the Bṛhadāraṇyaka Upaniṣad) the commencement is made thus: "They (the organs) said to the organ of speech" (Bṛ. I. iii. 2); then the organs of speech etc. are presented as being struck with the evil of the Asuras (demons), and the topic of the organs of speech etc. is concluded; after that the chief Prāṇa, the shatterer of the Asuras, is presented separately in, "Then they said to this chief vital force" (Bṛ. I. iii. 7). So also are to be cited the other texts about difference, such as, "('Three He designed for Himself' means:) The mind, the organ of speech, and Prāṇa (vital force). These He designed for Himself" (Bṛ. I. v. 3). From this also it follows that the other prāṇas (organs) form a category different from the chief Prāṇa. What further reason is there for their being different in category?
+Doubt: In the course of speaking about Existence-Brahman, the creation of fire, water, and food (earth) is spoken of, and then it is taught, "That Deity, that is such, deliberated, 'Well, let me manifest names and forms by Myself entering into these three gods as their individual souls. Let Me make each of them tripartite' " (a mixture of the three) (Ch. VI. iii. 2). Here the doubt arises: Is this manifestation of names and forms an act of the individual soul or of God?
 </details>
 
 <details><summary>मूलम्</summary>
 
 सत्प्रक्रियायां तेजोबन्नानां सृष्टिमभिधायोपदिश्यते — ‘सेयं देवतैक्षत हन्ताहमिमास्तिस्रो देवता अनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणीति ।’ (छा. उ. ६। ३। २) ‘तासां त्रिवृतं त्रिवृतमेकैकां करवाणीति’ (छा. उ. ६। ३। ३) । तत्र संशयः — किं जीवकर्तृकमिदं नामरूपव्याकरणम् , आहोस्वित्परमेश्वरकर्तृकमिति ।
-</details>
-
-<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
-
-**हन्तेत्यादिना ।**  
-ईक्षणम् एवाह -  
-हन्तेत्यादिना ।  
-हन्त इदानीं देवताः सूक्ष्मा अनुप्रविश्येति सम्बन्धः ।  
-तासां तिसृणां देवतानाम् एकैकां देवतां तेजो-बन्नात्मना त्र्यात्मिकां करिष्यामीति श्रुतिः पञ्ची-करणोपलक्षणार्था ।  
-छान्दोग्ये ऽप्य् आकाश-वाय्वोर् उपसंहारस्योक्तत्वात् ।  
-एवं स्थूली-कृतेषु भूतेषु प्राणिनां व्यवहारः सेत्स्यतीति पर-देवतायास् तात्पर्यम् ।
-
-**तत्रेति ।**  
-जीवेनेतिपदस्य व्याकरवाणीत्य् अनेन सम्बन्ध-सम्भवासम्भवाभ्यां संशयम् आह -  
-तत्रेति ।  
-पूर्व-पक्षे जीवस्यैव भौतिक-स्रष्टृत्वाद् ब्रह्मणः सर्व-स्रष्टृत्वासिद्धिः सिद्धान्ते तत्-सिद्धिर् इति फलम् ।
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**सद् इति ।**  
-नाम-रूपाभेदात् करणानां प्राणाभेद-शङ्का-निरास-प्रसङ्गेन नाम-रूप-व्याकरणं किङ्कर्तृकम् इति निरूपयतीति विशेषसङ्गतिं गृहीत्वा ऽधिकरणस्य विषयम् आह -  
-सद् इति ।
-
-**सेयम् इति ।**  
-उपदेशम् एव दर्शयति -  
-सेयम् इति ।  
-ईक्षण-प्रयोजनं यद् बहु-भवनम् उक्तं तद् अद्यापि न सिद्धम् इति पुनरीक्षां कृतवती सदाख्या देवतेत्यर्थः ।
-
-**हन्तेति ।**  
-ईक्षण-प्रकारमभिनयति -  
-हन्तेति ।
-
-**तासाम् इति ।**  
-इदानीम् अहम् इमा यथोक्तास्तेजो-बन्नाख्यास्तिस्त्रो देवता व्यवहारापेक्षायाम् अनेन पूर्व-सृष्टाव् अनुभूतेनाधुना स्मृतेन जीवेनात्मना बुद्ध्यादि-भूत-मात्रायामादर्शे मुखवद् अनुप्रविश्य नाम च रूपं च ते व्याकरवाणीदम् अस्य नामेदं च रूपम् इति स्पष्टं करवाण्य् एवम् ईक्षित्वा पुनर् अपि देवता व्यवहारार्थम् ईक्षां चकारेत्याह -  
-तासाम् इति ।  
-तिसृणां देवतानाम् एकैकां देवतां त्रिवृतं त्रिवृतं तेजो ऽबन्नात्मना त्र्यात्मिकां त्र्यात्मिकां करवाणि ।  
-तथा च स्थूल-भूतेषु व्यवहार-सिद्धिर् इत्यर्थः ।
-</details>
-
-<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
-
-वियदादिसृज्यव्यापारोत्पत्तौ प्राप्तस्य श्रुतिकलहस्य समाधानान्तरं स्रष्टृव्यापारोत्पादनायां प्राप्तस्य श्रुतिकलहस्य समाधानमत्र क्रियत इति सङ्गतिः । सेयं देवतेति। ऽसदेव सोम्येदमग्र आसीदेकमेवाद्वितीयमिऽति प्रकृता परमात्मरूपा देवतेक्षत । ईक्षणमेवाभिनयति-हन्तेति । ऽबहु स्यां प्रजायेयेऽति यत्सङ्कल्पितं बहुभवनं, तत्तेजोऽबन्नेषु सूक्ष्मेषु सृष्टेष्वपि न कार्त्स्न्येन सम्पन्नमिति द्योतयति । तिस्रो देवताः परोक्षत्वात् सूक्ष्माणि तेजोऽबन्नान्येव । नाम सूर्यश्चन्द्र इत्यादि । तत्तत्प्रवृत्तिनिमित्तसंस्था नादियुक्तं रूपम् । व्याकरणवाणि विस्पष्टं करवाणि । त्रिवृतमिति। तेजोऽबन्नानि प्रत्येकं द्वेधा विभज्य द्विधाभूतानामेककमर्धं पुनर्द्विधा विभज्य पुनरपि द्विधाकृतमंशद्वयं तेजसोऽबन्नयोः अपां तेजोऽन्नयोरवस्थाप्यैजसोश्च निक्षिप्यैकैकं भूतं त्रितयरूपं करिष्यामीत्यर्थः । अत्र च जीवेनात्मनानुप्रविश्येति वचनानुसारेण जीवरूपं प्राप्तस्यैव परमात्मनो नामरूपस्रष्टृत्वमवगम्यते । तद्धेदं तर्हि अव्याकृतमासीत्तन्नामरूपाभ्यामेव व्याक्रियेतेत्यत्र तु पारमेश्वररूपेणैवेति विरोधादप्रामाण्ये सद्विद्यागतवाक्यानुसारेण जीवरूपतां प्राप्तस्यैव नामरूपव्याकर्तृत्वम् । तद्धेदमिति तु परम्पराभिप्रायं भविष्यति । तथा च जीव एव नामरूपव्याकर्तेति पर्यवसितम् । नन्वनेन जीवेनेत्यत्र जीवरूपतां प्राप्तस्य कर्तृता कुतोऽवगम्यते । आख्यातेन हि देवतागतमेव कर्तृत्वं प्रतिपाद्यते । हन्ताहमिति प्रस्तुताया देवताया एव व्याकरणवाणीत्युत्तमपुरुषेण सम्बन्धात् । न च अनेन जीवेनेति तृतीया जीवस्य कर्तृतां प्रतिपादयति ।
-</details>
-
-<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
-
-सत्प्रक्रियायां तेजोबन्नानां सृष्टिमाभिधायोपदिश्यते-“सेयं देवतैक्षत हन्ताहमिमास्तिस्रो देवता अनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणीतिं । तासां त्रिवृतं त्रिवृतमेकैकां करवाणि” इति । तत्र प्रकटार्थविवरणम् मित्युक्तम् । अत एव मुख्यप्राणात्मत्वासंभवात् लाक्षणिकत्वमप्यदोष इत्याहअत एवेति ॥ संज्ञामूर्तिक्लृप्तिस्तु त्रिवृत्कुर्वत उपदेशात् ॥ एवं तावत्प्राणानां सृष्ट्यादिश्रुतिविप्रतिषेधं परिहृत्य एतेषां नामरूपव्याकरणमितरनामरूपव्याकरणान्तर्भूतमिति प्रासङ्गिकं प्राणवादे वाक्यान्तरं विचारयितुमुपक्रमते-सत्प्रक्रियायामिति ॥ जीवेनेत्यस्य प्रवेशव्याकरणाभ्यां संबन्धानिरूपणात् संशयमाह-तत्र संशय इति ॥ पूर्वपक्षमाह-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -343,6 +265,49 @@ For everywhere in the Upaniṣads (the chief) Prāṇa is mentioned separately f
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 अङ्गे, इन्द नामरूबङ्गळै स्तूलमाक्कुवदु जीवऩै कर्त्तावाग उडैयदा? अल्लदु परमेसुवरऩै कर्त्तावाग उडैयदा? ऎऩ्ऱु सन्देहम्।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
+
+**हन्तेत्यादिना ।**  
+ईक्षणम् एवाह -  
+हन्तेत्यादिना ।  
+हन्त इदानीं देवताः सूक्ष्मा अनुप्रविश्येति सम्बन्धः ।  
+तासां तिसृणां देवतानाम् एकैकां देवतां तेजो-बन्नात्मना त्र्यात्मिकां करिष्यामीति श्रुतिः पञ्ची-करणोपलक्षणार्था ।  
+छान्दोग्ये ऽप्य् आकाश-वाय्वोर् उपसंहारस्योक्तत्वात् ।  
+एवं स्थूली-कृतेषु भूतेषु प्राणिनां व्यवहारः सेत्स्यतीति पर-देवतायास् तात्पर्यम् ।
+
+**तत्रेति ।**  
+जीवेनेतिपदस्य व्याकरवाणीत्य् अनेन सम्बन्ध-सम्भवासम्भवाभ्यां संशयम् आह -  
+तत्रेति ।  
+पूर्व-पक्षे जीवस्यैव भौतिक-स्रष्टृत्वाद् ब्रह्मणः सर्व-स्रष्टृत्वासिद्धिः सिद्धान्ते तत्-सिद्धिर् इति फलम् ।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+नामरूपाभेदात्करणानां प्राणाभेदशङ्कानिरासप्रसङ्गेन नामरूपव्याकरणं किङ्कर्तृकमिति निरूपयतीति विशेषसङ्गतिं गृहीत्वाऽधिकरणस्य विषयमाह -  
+**सदिति ।**
+
+उपदेशमेव दर्शयति -  
+**सेयमिति ।**  
+ईक्षणप्रयोजनं यद्बहुभवनमुक्तं तदद्यापि न सिद्धमिति पुनरीक्षां कृतवती सदाख्या देवतेत्यर्थः ।
+
+ईक्षणप्रकारमभिनयति -  
+**हन्तेति ।**
+
+इदानीमहमिमा यथोक्तास्तेजोबन्नाख्यास्तिस्त्रो देवता व्यवहारापेक्षायामनेन पूर्वसृष्टावनुभूतेनाधुना स्मृतेन जीवेनात्मना बुद्ध्यादिभूतमात्रायामादर्शे मुखवदनुप्रविश्य नाम च रूपं च ते व्याकरवाणीदमस्य नामेदं च रूपमिति स्पष्टं करवाण्येवमीक्षित्वा पुनरपि देवता व्यवहारार्थमीक्षां चकारेत्याह -  
+**तासामिति ।**  
+तिसृणां देवतानामेकैकां देवतां त्रिवृतं त्रिवृतं तेजोऽबन्नात्मना त्र्यात्मिकां त्र्यात्मिकां करवाणि । तथा च स्थूलभूतेषु व्यवहारसिद्धिरित्यर्थः ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+वियदादिसृज्यव्यापारोत्पत्तौ प्राप्तस्य श्रुतिकलहस्य समाधानान्तरं स्रष्टृव्यापारोत्पादनायां प्राप्तस्य श्रुतिकलहस्य समाधानमत्र क्रियत इति सङ्गतिः । सेयं देवतेति। ऽसदेव सोम्येदमग्र आसीदेकमेवाद्वितीयमिऽति प्रकृता परमात्मरूपा देवतेक्षत । ईक्षणमेवाभिनयति-हन्तेति । ऽबहु स्यां प्रजायेयेऽति यत्सङ्कल्पितं बहुभवनं, तत्तेजोऽबन्नेषु सूक्ष्मेषु सृष्टेष्वपि न कार्त्स्न्येन सम्पन्नमिति द्योतयति । तिस्रो देवताः परोक्षत्वात् सूक्ष्माणि तेजोऽबन्नान्येव । नाम सूर्यश्चन्द्र इत्यादि । तत्तत्प्रवृत्तिनिमित्तसंस्था नादियुक्तं रूपम् । व्याकरणवाणि विस्पष्टं करवाणि । त्रिवृतमिति। तेजोऽबन्नानि प्रत्येकं द्वेधा विभज्य द्विधाभूतानामेककमर्धं पुनर्द्विधा विभज्य पुनरपि द्विधाकृतमंशद्वयं तेजसोऽबन्नयोः अपां तेजोऽन्नयोरवस्थाप्यैजसोश्च निक्षिप्यैकैकं भूतं त्रितयरूपं करिष्यामीत्यर्थः । अत्र च जीवेनात्मनानुप्रविश्येति वचनानुसारेण जीवरूपं प्राप्तस्यैव परमात्मनो नामरूपस्रष्टृत्वमवगम्यते । तद्धेदं तर्हि अव्याकृतमासीत्तन्नामरूपाभ्यामेव व्याक्रियेतेत्यत्र तु पारमेश्वररूपेणैवेति विरोधादप्रामाण्ये सद्विद्यागतवाक्यानुसारेण जीवरूपतां प्राप्तस्यैव नामरूपव्याकर्तृत्वम् । तद्धेदमिति तु परम्पराभिप्रायं भविष्यति । तथा च जीव एव नामरूपव्याकर्तेति पर्यवसितम् । नन्वनेन जीवेनेत्यत्र जीवरूपतां प्राप्तस्य कर्तृता कुतोऽवगम्यते । आख्यातेन हि देवतागतमेव कर्तृत्वं प्रतिपाद्यते । हन्ताहमिति प्रस्तुताया देवताया एव व्याकरणवाणीत्युत्तमपुरुषेण सम्बन्धात् । न च अनेन जीवेनेति तृतीया जीवस्य कर्तृतां प्रतिपादयति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+सत्प्रक्रियायां तेजोबन्नानां सृष्टिमाभिधायोपदिश्यते-“सेयं देवतैक्षत हन्ताहमिमास्तिस्रो देवता अनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणीतिं । तासां त्रिवृतं त्रिवृतमेकैकां करवाणि” इति । तत्र प्रकटार्थविवरणम् मित्युक्तम् । अत एव मुख्यप्राणात्मत्वासंभवात् लाक्षणिकत्वमप्यदोष इत्याहअत एवेति ॥ संज्ञामूर्तिक्लृप्तिस्तु त्रिवृत्कुर्वत उपदेशात् ॥ एवं तावत्प्राणानां सृष्ट्यादिश्रुतिविप्रतिषेधं परिहृत्य एतेषां नामरूपव्याकरणमितरनामरूपव्याकरणान्तर्भूतमिति प्रासङ्गिकं प्राणवादे वाक्यान्तरं विचारयितुमुपक्रमते-सत्प्रक्रियायामिति ॥ जीवेनेत्यस्य प्रवेशव्याकरणाभ्यां संबन्धानिरूपणात् संशयमाह-तत्र संशय इति ॥ पूर्वपक्षमाह-
 </details>
 </details>
 
@@ -368,9 +333,28 @@ Moreover we see in the case of names such as Ḍittha, Ḍavittha, &c., and in t
 [^fn_63]: 97:1 Names being given and vessels being shaped by a class of jīvas, viz. men.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: While in this predicament, the conclusion to be arrived at is that this evolving of names and forms is an act of the individual soul.
+
+Why?
+
+Because of the qualifying phrase, "as the individual soul". Just as in common experience it is seen that a king ascribes to himself the act of estimating the enemy's strength by saying, "Let me enter into the enemy's ranks through scouts and estimate their strength", where he uses the first person in, "Let me estimate", because he is the directing agent of the act of counting by the scouts, even so the Deity attributes to Himself the act of evolving names and forms by saying in the first person, "Let Me manifest", because He is the directing agent of the (actual) act of manifestation by the individual soul. Moreover, it is seen that the individual soul is the agent in such manifestations as the coining of names like ḍittha (a wooden elephant), ḍavittha (a wooden deer) and so on, as also the shaping of articles like a pot or a plate. Therefore this manifestation is an act of the individual soul.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्र प्राप्तं तावत् — जीवकर्तृकमेवेदं नामरूपव्याकरणमिति। कुतः ? ‘अनेन जीवेनात्मना’ इति विशेषणात् — यथा लोके ‘चारेणाहं परसैन्यमनुप्रविश्य सङ्कलयानि’ इत्येवंजातीयके प्रयोगे, चारकर्तृकमेव सत् सैन्यसङ्कलनं हेतुकर्तृत्वात् राजा आत्मन्यध्यारोपयति सङ्कलयानीत्युत्तमपुरुषप्रयोगेण; एवं जीवकर्तृकमेव सत् नामरूपव्याकरणं हेतुकर्तृत्वात् देवता आत्मन्यध्यारोपयति व्याकरवाणीत्युत्तमपुरुषप्रयोगेण। अपि च डित्थडवित्थादिषु नामसु घटशरावादिषु च रूपेषु जीवस्यैव व्याकर्तृत्वं दृष्टम् ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+पूर्वबक्षम्: अङ्गु इन्द नाम रूबङ्गळै एऱ्पडुत्तुवदु जीवऩै कर्त्तावाग उडैयदुदाऩ् ऎऩ्ऱु एऱ्पडुगिऱदु। ऎदऩाल्? “इन्द जीवात्मरूबमाग" ऎऩ्ऱु कुऱिप्पिट्टिरुप्पदाल्। उलगत्तिल् “सारऩ् मूलमाग नाऩ् ऎदिरि सैऩ्यत्तिल् नुऴैन्दु अऱिन्दुगॊळ्वेऩ्” ऎऩ्बदु पोलुळ्ळ पिरयोगत्तिल् सारऩाल् सॆय्यप् पडुवदागवेयिरुक्कुम् सैऩ्य विषयमाऩ अऱिदलै, सॆय्विक्किऱ मुऱैयाल् अरसऩ् अऱिन्दुगॊळ्वेऩ् ऎऩ्ऱु उत्तमबुरुष पिरयोगत्ताल् तऩ्ऩिडत्तिल् ऎप्पडि आरोबित्तुक् कॊळ्गिऱाऩो अव्विदम् जीवऩाल् सॆय्यप्पडुवदागवेयिरुक्कुम् नामरूब वियागरणत्तै, सॆय्विक्किऱवरायिरुप्पदाल् तेवदै वियागरणम् सॆय्वेऩ् ऎऩ्ऱु उत्तमबुरुष पिरयोगत्ताल् तऩ्ऩिडम् आरोबित्तुक्कॊळ्गिऱदु।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम् टित्तऩ् टवित्तऩ् मुदलाऩ पॆयर्गळ् विषयत्तिलुम्, कुडम्, सरावम् मुदलाऩ उरुवङ्गळ् विषयत्तिलुम्, जीवऩुक्कुत्ताऩ् एऱ्पडुत्तुम् तऩ्मै काणप्पट्टिरुक्किऱदु।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -386,51 +370,33 @@ Moreover we see in the case of names such as Ḍittha, Ḍavittha, &c., and in t
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
+नामरूपव्याकरणं विषयीकृत्यानेन जीवेनेत्यस्य व्याकरवाणीत्यनेन वानुप्रविश्येत्यनेन वा सम्बन्धसम्भावनया सन्देहमाह -  
 **तत्रेति ।**  
-नाम-रूप-व्याकरणं विषयी-कृत्यानेन जीवेनेत्य् अस्य व्याकरवाणीत्य् अनेन वानुप्रविश्येत्य् अनेन वा सम्बन्ध-सम्भावनया सन्देहम् आह -  
-तत्रेति ।  
-भौतिक-सृष्टि-श्रुति-विरोध-निरासेन परस्मिन्नेव तत्-कारणे ब्रह्मणि समन्वय-साधनात् पादादि-सङ्गतिः ।  
-पूर्व-पक्षे जीवस्यैव भौतिक-सृष्टि-कारणत्वात्तस्मिन्नेव समन्वयाद् ब्रह्मणि तदसिद्धिः ।
+भौतिकसृष्टिश्रुतिविरोधनिरासेन परस्मिन्नेव तत्कारणे ब्रह्मणि समन्वयसाधनात्पादादिसङ्गतिः । पूर्वपक्षे जीवस्यैव भौतिकसृष्टिकारणत्वात्तस्मिन्नेव समन्वयाद्ब्रह्मणि तदसिद्धिः ।
 
-**तत्रेत्यादिना ।**  
-सिद्धान्ते परस्यैव तद्-धेतुत्वात् तत्रैव तत्-सिद्धिर् इत्य् अभिसन्धाय पूर्व-पक्षम् आह -  
-तत्रेत्यादिना ।
+सिद्धान्ते परस्यैव तद्धेतुत्वात्तत्रैव तत्सिद्धिरित्यभिसन्धाय पूर्वपक्षमाह -  
+**तत्रेत्यादिना ।**
 
-**कुत इति ।**  
-जीवेनेत्यस्य प्रविश्येत्य् अनेन सम्बन्धान्न जीवस्य व्याकर्तृत्वम् इति शङ्कते -  
-कुत इति ।
+जीवेनेत्यस्य प्रविश्येत्यनेन सम्बन्धान्न जीवस्य व्याकर्तृत्वमिति शङ्कते -  
+**कुत इति ।**
 
-**अनेनेति ।**  
-क्रियापदस्य प्राधान्यात् तेनान्येषाम् अन्वयाज् जीवेनेत्य् अस्य व्याकरवाणीत्य् अनेन सङ्गतिर् इत्याह -  
-अनेनेति ।
+क्रियापदस्य प्राधान्यात्तेनान्येषामन्वयाज्जीवेनेत्यस्य व्याकरवाणीत्यनेन सङ्गतिरित्याह -  
+**अनेनेति ।**
 
-**यथेत्यादिना ।**  
-सेयं देवतेत्य् उपक्रम्य व्याकरवाणीत्युत्तमपुरुष-प्रयोगाद् देवताया व्याकर्तृत्वं न जीवस्येत्य् आशङ्क्योपचाराद् उत्तम-पुरुष-प्रयोगं दृष्टान्तेन दर्शयति -  
-यथेत्यादिना ।
+सेयं देवतेत्युपक्रम्य व्याकरवाणीत्युत्तमपुरुषप्रयोगाद्देवताया व्याकर्तृत्वं न जीवस्येत्याशङ्क्योपचारादुत्तमपुरुषप्रयोगं दृष्टान्तेन दर्शयति -  
+**यथेत्यादिना ।**
 
-**एवम् इति ।**  
-उपचारान् मुख्य-ग्रहणं युक्तम् इत्य् आशङ्क्य जीवेनेति विशेषण-वैयर्थ्यान् मैवम् इति मत्वा दार्ष्टान्तिकम् आह -  
-एवम् इति ।  
-जीवस्य प्रवेष्टृत्वं ब्रह्मणो व्याकर्तृत्वम् इत्य् अङ्गीकारे समान-कर्तृकत्वाऽऽभावात्क्त्वाप्रत्यय-विरोधः स्याद् इति भावः ।
+उपचारान्मुख्यग्रहणं युक्तमित्याशङ्क्य जीवेनेति विशेषणवैयर्थ्यान्मैवमिति मत्वा दार्ष्टान्तिकमाह -  
+**एवमिति ।**  
+जीवस्य प्रवेष्टृत्वं ब्रह्मणो व्याकर्तृत्वमित्यङ्गीकारे समानकर्तृकत्वाऽऽभावात्क्त्वाप्रत्ययविरोधः स्यादिति भावः ।
 
-**अपि चेति ।**  
-नदी-समुद्रादि-व्याकरणे जीवस्यायोग्यत्वाद् ब्रह्मणस् तत्र कर्तृतेत्य् आशङ्क्यानुमानम् आह -  
-अपि चेति ।
+नदीसमुद्रादिव्याकरणे जीवस्यायोग्यत्वाद्ब्रह्मणस्तत्र कर्तृतेत्याशङ्क्यानुमानमाह -  
+**अपिचेति ।**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 अहंपदोपात्ताया देवताया एव कर्तृत्यान्वयेन कर्त्रन्तरानपेक्षणात् जीवस्य कर्तृत्यान्वये वा तस्यैवाख्यातेनाभिधानप्रसक्त्या अनभिहिताधिकारीयतृतीयानुपपत्तेः। न च यथा देवदत्तेन यज्ञदत्तः पाचयतीत्येकवचनान्ताख्यातस्थले प्रयोज्यप्रयोजकरूपकर्तृद्वयस्यान्वयः । प्रयोजककर्तुराख्यातेनाभिधानेऽपि तदनभिहिते प्रयोज्यकर्तरि तृतीया च भवति, एवं व्याकरणवाणीत्येकवचनान्तेऽपि प्रयोज्यप्रयोजकभावेन कर्तृद्वयस्याप्यन्वयोऽस्तु । प्रयोजककर्तुराख्यातेनानभिहितत्वात्तत्र तृतीयाप्यस्तु । तथा च तृतीयाबलादेव जीवस्य व्याकरणे कर्तृत्वमिति वाच्यम् । युक्तं णिच्प्रयोगस्थले धातुना प्रयोज्यव्यापारस्य णिच्प्रत्ययेन विशेष्यतया प्रयोजकव्यापारस्य चाभिधाने आख्यातेन णिजर्थकर्तृशक्तेरेवाभिधानात्तत्रैकवचनं, विशेषणीभूतव्यापारं प्रति च कर्तृत्वेन प्रयोज्यस्यान्वये तद्गतकर्तृशक्तेराख्यातेनानभिधानात्तत्र तृतीया च, नैवं विशेषणविशेष्यभावेन व्यापारद्वयमभिहितमस्ति । येन कर्तृद्वयस्यान्वयेऽप्याख्यात एकवचनं, प्रयोज्यकर्तरि च तृतीया लभ्येत, इत्यभिप्रेत्य शङ्कते—कुत इति । परिहरति—अनेन जीवेनेति । अयं भावः—अनेन जीवेनेति न कर्तृतृतीया, अपि तु करणतृतीया । चेतनस्य व्याकरणं प्रति करणत्वं प्रयोज्यकर्तृत्वेनैव पर्यवस्यति । यथा चारेण शत्रुसैन्यं सङ्कलयानीत्यत्र सैन्यसङ्कलने चारस्य करणत्वं प्रयोजककर्तृतयैव प्रयोजकव्यापारत्वेनाध्यारोपिते सैन्यसङ्कलने प्रकृष्टोपकारकत्वात्, एवं व्याकरणस्य जीवगतस्यैव प्रकृते देवतायामध्यारोपात्तत्प्रयोज्यस्य जीवस्य करणत्वविवक्षया तृतीया भविष्यति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-पूर्वबक्षम्: अङ्गु इन्द नाम रूबङ्गळै एऱ्पडुत्तुवदु जीवऩै कर्त्तावाग उडैयदुदाऩ् ऎऩ्ऱु एऱ्पडुगिऱदु। ऎदऩाल्? “इन्द जीवात्मरूबमाग" ऎऩ्ऱु कुऱिप्पिट्टिरुप्पदाल्। उलगत्तिल् “सारऩ् मूलमाग नाऩ् ऎदिरि सैऩ्यत्तिल् नुऴैन्दु अऱिन्दुगॊळ्वेऩ्” ऎऩ्बदु पोलुळ्ळ पिरयोगत्तिल् सारऩाल् सॆय्यप् पडुवदागवेयिरुक्कुम् सैऩ्य विषयमाऩ अऱिदलै, सॆय्विक्किऱ मुऱैयाल् अरसऩ् अऱिन्दुगॊळ्वेऩ् ऎऩ्ऱु उत्तमबुरुष पिरयोगत्ताल् तऩ्ऩिडत्तिल् ऎप्पडि आरोबित्तुक् कॊळ्गिऱाऩो अव्विदम् जीवऩाल् सॆय्यप्पडुवदागवेयिरुक्कुम् नामरूब वियागरणत्तै, सॆय्विक्किऱवरायिरुप्पदाल् तेवदै वियागरणम् सॆय्वेऩ् ऎऩ्ऱु उत्तमबुरुष पिरयोगत्ताल् तऩ्ऩिडम् आरोबित्तुक्कॊळ्गिऱदु।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-मेलुम् टित्तऩ् टवित्तऩ् मुदलाऩ पॆयर्गळ् विषयत्तिलुम्, कुडम्, सरावम् मुदलाऩ उरुवङ्गळ् विषयत्तिलुम्, जीवऩुक्कुत्ताऩ् एऱ्पडुत्तुम् तऩ्मै काणप्पट्टिरुक्किऱदु।
 </details>
 </details>
 
@@ -459,9 +425,28 @@ On account of the teaching of the sacred text.
 For the text says at first 'that divinity,' &c., and then goes on in the first person 'let me evolve;' which implies the statement that the highest Brahman only is the evolving agent.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: This being the position, the aphorist says, "The arrangement of designation and shape, however" etc. By the word "however" is refuted the opponent's point of view. "The arrangement of designation and shape" means the manifestation of names and forms. And God is referred to in "by Him who made the elements tripartite";footnote{Two-thirds of each of the three subtle elements—fire, water, and} for in the matter of creating the tripartites His agency is stated to be indubitable. This creation of names and this creation of forms such as fire, sun, moon, lightning, etc. (in the divine context), as also the creation of names and forms for every individual and every species like Kuśa grass, Kāśa grass, Palāśa tree etc. (in the material context), and animals, deer, men, and others (in the corporeal context), must be an act of God who created fire, water, and earth.
+
+Why?
+
+"For so it is taught." Thus by opening with the sentence, "That Deity, that was such, deliberated", and then using the first person in the statement, "Let Me manifest names and forms," it is the creatorship of the supreme Brahman Itself that is taught here.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्माज्जीवकर्तृकमेवेदं नामरूपव्याकरणमित्येवं प्राप्ते अभिधत्ते — संज्ञामूर्तिकॢप्तिस्त्विति। तुशब्देन पक्षं व्यावर्तयति। संज्ञामूर्तिकॢप्तिरिति — नामरूपव्याक्रियेत्येतत्। त्रिवृत्कुर्वत इति परमेश्वरं लक्षयति, त्रिवृत्करणे तस्य निरपवादकर्तृत्वनिर्देशात् — येयं संज्ञाकॢप्तिः मूर्तिकॢप्तिश्च, अग्निः आदित्यः चन्द्रमाः विद्युदिति, तथा कुशकाशपलाशादिषु पशुमृगमनुष्यादिषु च, प्रत्याकृति प्रतिव्यक्ति च अनेकप्रकारा, सा खलु परमेश्वरस्यैव तेजोबन्नानां निर्मातुः कृतिर्भवितुमर्हति। कुतः ? उपदेशात्; तथा हि — ‘सेयं देवतैक्षत’ इत्युपक्रम्य ‘व्याकरवाणि’ इत्युत्तमपुरुषप्रयोगेण परस्यैव ब्रह्मणो व्याकर्तृत्वमिहोपदिश्यते ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+आगैयाल् इन्द नामरूब वियागरणम् जीवऩै कर्त्तावाग उडैयदुदाऩ्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+सित्तान्दम्: ऎऩ्ऱु इव्विदम् एऱ्पडुम्बोदु सॊल्लुगिऱार्। “आऩाल् सम्ञामूर्त्तिगळै एऱ्पडुत्तुवदु” ऎऩ्ऱु। “आऩाल्” ऎऩ्ऱ सप्तत्तिऩाल् (पूर्व) पक्षत्तै विलक्कुगिऱार् सम्ञामूर्त्तिगळै एऱ्पडुत्तुवदु ऎऩ्बदु नाम रूबङ्गळै वियागरणम् सॆय्वदु ऎऩ्ऱ इदु, "तिरिविरुत् सॆय्गिऱवऩुडैयदु” ऎऩ्ऱु परमेसुवरऩै कुऱिक्किऱार्, त्रिविरुत्ताग सॆय्गिऱ विषयत्तिल् अवरुक्कु मऱुक्क मुडियाद सॆय्युम् तऩ्मै कुऱिप्पिट्टिरुप्पदाल्। इन्द पॆयर् एऱ्पडुत्तुवदुम्, रूबम् एऱ्पडुत्तुवदुम्, अक्ऩि आदित्यऩ् सन्दिरऩ् मिऩ्ऩल् ऎऩ्ऱु, अप्पडिये कुसम्, कासम्, पलासम् मुदलिय वैगळिलुम् पसु, माऩ्, मऩुष्यर् मुदलियवैगळिलुम् ऒव्वॊरु जादियिलुम् ऒव्वॊरु वियक्तियिलुम् पलविदमाग उळ्ळदु। ऎदुवो, अदु तेजस्, अप्पु, अऩ्ऩम् इवैगळै उण्डु पण्णिऩ परमेसुवरऩु टैयवे सॆयलाग इरुप्पदु न्यायमल्लवा? एऩ्? “उबदेसिप्पदाल्" अप्पडिये “अन्द इन्द तेवदै आलोसित्तदु” ऎऩ्ऱु आरम्बित्तु “वियागरणम् सॆय्वेऩ्” ऎऩ्ऱु उत्तम पुरुष पिरयोगत्तिऩाल् परबिरह्मत्तिऱ्के वियागरणम् सॆय्युम् तऩ्मै इङ्गु उबदेसिक्कप्पडुगिऱदु।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -479,40 +464,24 @@ For the text says at first 'that divinity,' &c., and then goes on in the first p
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**एवम् इति ।**  
-विप्रतिपन्नम् इदम् आ परामृश्यते ।  
-भौतिक-सृष्टि-श्रुतिषु विरोधान्न सर्व-कारणे ब्रह्मणि समन्वय-सिद्धिर् इति पूर्व-पक्षम् अनूद्य सिद्धान्तयति -  
-एवम् इति ।
+विप्रतिपन्नमिदमा परामृश्यते । भौतिकसृष्टिश्रुतिषु विरोधान्न सर्वकारणे ब्रह्मणि समन्वयसिद्धिरिति पूर्वपक्षमनूद्य सिद्धान्तयति -  
+**एवमिति ।**
 
-**तुशब्देनेति ।**  
 सूत्रं पदशो विभजते -  
-तुशब्देनेति ।
+**तुशब्देनेति ।**
 
+पदार्थमुक्त्वा प्रतिज्ञावाक्यार्थं स्फुटयति -  
 **येयमिति ।**  
-पदार्थम् उक्त्वा प्रतिज्ञा-वाक्यार्थं स्फुटयति -  
-येयमिति ।  
-अधिदैव-विषयमग्न्याद्य्-उदाहरणम् ।  
-अधिभूत-विषयं कुशादि ।  
-पश्वाद्यध्यात्म-विषयम् इति भेदः ।
+अधिदैवविषयमग्न्याद्युदाहरणम् । अधिभूतविषयं कुशादि । पश्वाद्यध्यात्मविषयमिति भेदः ।
 
-**प्रतीति ।**  
-न केवलं जात्य्-उपाधावनेकप्रकारं किन्तु व्यक्त्य्-उपाधाव् अपीत्याह -  
-प्रतीति ।
+न केवलं जात्युपाधावनेकप्रकारं किन्तु व्यक्त्युपाधावपीत्याह -  
+**प्रतीति ।**
 
-**कुत इति ।**  
-कारण-विषय-विप्रतिषेध-निषेधयावधारणम् ।  
-तत्र सौत्रं हेतुं प्रश्न-पूर्वकम् आदाय व्याचष्टे -  
-कुत इति ।
-</details>
+कारणविषयविप्रतिषेधनिषेधयावधारणम् । तत्र सौत्रं हेतुं प्रश्नपूर्वकमादाय व्याचष्टे -  
+**कुत इति ।**
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-आगैयाल् इन्द नामरूब वियागरणम् जीवऩै कर्त्तावाग उडैयदुदाऩ्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-सित्तान्दम्: ऎऩ्ऱु इव्विदम् एऱ्पडुम्बोदु सॊल्लुगिऱार्। “आऩाल् सम्ञामूर्त्तिगळै एऱ्पडुत्तुवदु” ऎऩ्ऱु। “आऩाल्” ऎऩ्ऱ सप्तत्तिऩाल् (पूर्व) पक्षत्तै विलक्कुगिऱार् सम्ञामूर्त्तिगळै एऱ्पडुत्तुवदु ऎऩ्बदु नाम रूबङ्गळै वियागरणम् सॆय्वदु ऎऩ्ऱ इदु, "तिरिविरुत् सॆय्गिऱवऩुडैयदु” ऎऩ्ऱु परमेसुवरऩै कुऱिक्किऱार्, त्रिविरुत्ताग सॆय्गिऱ विषयत्तिल् अवरुक्कु मऱुक्क मुडियाद सॆय्युम् तऩ्मै कुऱिप्पिट्टिरुप्पदाल्। इन्द पॆयर् एऱ्पडुत्तुवदुम्, रूबम् एऱ्पडुत्तुवदुम्, अक्ऩि आदित्यऩ् सन्दिरऩ् मिऩ्ऩल् ऎऩ्ऱु, अप्पडिये कुसम्, कासम्, पलासम् मुदलिय वैगळिलुम् पसु, माऩ्, मऩुष्यर् मुदलियवैगळिलुम् ऒव्वॊरु जादियिलुम् ऒव्वॊरु वियक्तियिलुम् पलविदमाग उळ्ळदु। ऎदुवो, अदु तेजस्, अप्पु, अऩ्ऩम् इवैगळै उण्डु पण्णिऩ परमेसुवरऩु टैयवे सॆयलाग इरुप्पदु न्यायमल्लवा? एऩ्? “उबदेसिप्पदाल्" अप्पडिये “अन्द इन्द तेवदै आलोसित्तदु” ऎऩ्ऱु आरम्बित्तु “वियागरणम् सॆय्वेऩ्” ऎऩ्ऱु उत्तम पुरुष पिरयोगत्तिऩाल् परबिरह्मत्तिऱ्के वियागरणम् सॆय्युम् तऩ्मै इङ्गु उबदेसिक्कप्पडुगिऱदु।
+परोक्तमनुवदति -  
+**नन्विति ।**
 </details>
 </details>
 
@@ -533,32 +502,44 @@ But we ascertain from the qualification contained in the words 'with this living
 No, we reply. The words 'with this living Self are connected with the words 'having entered,' in proximity to which they stand; not with the clause 'let me evolve.' If they were connected with the former words, we should have to assume that the first person, which refers to the divinity--viz. 'let me evolve'--is used in a metaphorical sense. And with regard to all the manifold names and forms such as mountains, rivers, oceans, &c., no soul, apart from the Lord, possesses the power of evolution; and if any have such power, it is dependent on the highest Lord.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: On the strength of the use of the qualifying phrase, "as this individual soul", it has been ascertained that the manifestation is an act of the individual soul.
+
+Vedāntin: This is not so. The phrase "as this individual soul" is to be construed with "by Myself entering into" and not with "Let Me manifest", for the former is in immediate proximity. Should the construction be with the latter, the use of the first person, as referring to the Deity, in "Let Me manifest", will have to be imagined to be figurative. Moreover, an individual soul, bereft of divinity as it is, has no power of creatorship with regard to such diverse kinds of names and forms as mountains, rivers, seas, etc. Even in the case of those things, with regard to which the soul has any power, it is only under God's dispensation that it has this. And there is no such thing as an individual soul absolutely different from God, like a scout from the king, for the individual is described as "Myself", the state of individuality being contingent on the conditioning factors alone. From this it follows that even if this revelation of names and forms be an act of the individual, it is really an act of God. Moreover, the conclusion arrived at in all the Upaniṣads is that God alone is the revealer of names and forms, as is evident
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु ‘जीवेन’ इति विशेषणात् जीवकर्तृकत्वं व्याकरणस्याध्यवसितम् — नैतदेवम्; ‘जीवेन’ इत्येतत् ‘अनुप्रविश्य’ इत्यनेन सम्बध्यते, आनन्तर्यात्। न ‘व्याकरवाणि’ इत्यनेन — तेन हि सम्बन्धे ‘व्याकरवाणि’ इत्ययं देवताविषय उत्तमपुरुष औपचारिकः कल्प्येत। न च गिरिनदीसमुद्रादिषु नानाविधेषु नामरूपेषु अनीश्वरस्य जीवस्य व्याकरणसामर्थ्यमस्ति। येष्वपि च अस्ति सामर्थ्यम् , तेष्वपि परमेश्वरायत्तमेव तत् ।
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+'जीवऩाल्" ऎऩ्ऱु कुऱिप्पिट्टिरुप्पदाल् वियागरणम् जीवऩै कर्त्तावाग उडैयदु ऎऩ्ऱु तीर्माऩिक्कप्पट्टदेयॆऩ्ऱाल्, इदु अप्पडियल्ल। “जीवऩाल्” ऎऩ्ऱ इदु “उळ्बुगुन्दु" ऎऩ्ऱदुडऩ् सम्बन्दप्पडुगिऱदु। अडुत्ताऱ् पोल् इरुप्पदाल्, “वियागरणम् सॆय्वेऩ्” ऎऩ्ऱदुडऩ् अल्ल। अदऩुडऩ् सम्बन्दमिरुन्दाल् “वियागरणम् सॆय्वेऩ्” ऎऩ्ऱु तेवदा विषयमायुळ्ळ उत्तमबुरुषऩ् उबसारमाग सॊल्लप्पट्टदॆऩ्ऱु कल्बिक्कवेण्डिवरुम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम्, पलविदमायुळ्ळ मलै, नदि, समुत्तिरम् मुदलिय नामरूबङ्गळ् विषयत्तिल् ईसुवरऩल्लाद जीवऩुक्कु वियागरणम् सॆय्य सामर्त्तियमुम् किडैयादु। ऎवर्गळिडत्तिलेऩुम् सामर्त्तियम् इरुन्दाल्, अवर्गळिडत्तिलुम् अदु परमेसुवरऩुक्कु अदीऩमाग उळ्ळदु ताऩ्।
+</details>
+
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**नन्व् इति ।**  
-परोक्तमनुवदति -  
-नन्व् इति ।
+आकाङ्क्षासंनिधियोग्यतावशेनान्वयाज्जीवेनेत्यस्य प्रविश्येत्यनेन संनिधानाज्जीवस्य च सर्वनामरूपव्याकरणे योग्यत्वाभावात्तस्य प्रवेशेनैव सम्बन्धो नान्येनेत्याह -  
+**नैतदिति ।**
 
-**नैतदिति ।**  
-आकाङ्क्षा-संनिधि-योग्यतावशेनान्वयाज्जीवेनेत्य् अस्य प्रविश्येत्य् अनेन संनिधानाज् जीवस्य च सर्व-नाम-रूप-व्याकरणे योग्यत्वाभावात् तस्य प्रवेशेनैव सम्बन्धो नान्येनेत्याह -  
-नैतदिति ।
+उपसर्जनस्योपसर्जनेनासम्बन्धात्प्रधानेन क्रियापदेनैव जीवपदस्य सङ्गतिरुक्तेत्याशङ्क्य व्याकरवाणीत्युत्तमपुरुषस्यौपचारिकत्वापत्तेर्मैवमित्याह -  
+**तेनेति ।**
 
-**तेनेति ।**  
-उपसर्जनस्योपसर्जनेनासम्बन्धात् प्रधानेन क्रिया-पदेनैव जीव-पदस्य सङ्गतिर् उक्तेत्य् आशङ्क्य व्याकरवाणीत्य् उत्तम-पुरुषस्यौपचारिकत्वापत्तेर् मैवम् इत्याह -  
-तेनेति ।
+परोक्तमनुमानं योग्यानुपलब्धिविरोधेन निरस्यति -  
+**नचेति ।**
 
-**नचेति ।**  
-परोक्तम् अनुमानं योग्यानुपलब्धि-विरोधेन निरस्यति -  
-नचेति ।
+आगमविरोधाच्चायुक्तमनुमानमित्याह -  
+**येष्विति ।**
 
-**येष्विति ।**  
-आगम् अविरोधाच् चायुक्तम् अनुमानम् इत्याह -  
-येष्विति ।
+यत्तु कर्तृभेदे क्त्वाप्रत्ययविरोध इति, तत्राह -  
+**नचेति ।**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -571,16 +552,6 @@ No, we reply. The words 'with this living Self are connected with the words 'hav
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 प्रकटार्थविवरणम् तत्र प्राप्तं तावदिति ॥ क्रियापदस्य प्राधान्यात् प्रधानेनैव चेतरेषामन्वयात् जीवेनेत्यस्य व्याकरवाणीत्यनेन संबन्ध इति भावः । कथं तर्हि देवताविषय उत्तमपुरुषप्रयोग इत्याशङ्क्य औपचारिकत्वमाह—यथा लोक इत्यादिना ॥ किं च प्रत्यक्षानुग्रहादपि जीवकर्तृत्वनिश्चय इत्याह-अपि च डित्येति ॥ सूत्रं पदशो विभजते-तुशब्देनेत्यादिना ॥ परोक्तमनुकीर्त्य पराकरोतिननु जीवेनेत्यादिना ॥ आकाङ्क्षासन्निधियोग्यतावशेन अन्वयो भवति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-'जीवऩाल्" ऎऩ्ऱु कुऱिप्पिट्टिरुप्पदाल् वियागरणम् जीवऩै कर्त्तावाग उडैयदु ऎऩ्ऱु तीर्माऩिक्कप्पट्टदेयॆऩ्ऱाल्, इदु अप्पडियल्ल। “जीवऩाल्” ऎऩ्ऱ इदु “उळ्बुगुन्दु" ऎऩ्ऱदुडऩ् सम्बन्दप्पडुगिऱदु। अडुत्ताऱ् पोल् इरुप्पदाल्, “वियागरणम् सॆय्वेऩ्” ऎऩ्ऱदुडऩ् अल्ल। अदऩुडऩ् सम्बन्दमिरुन्दाल् “वियागरणम् सॆय्वेऩ्” ऎऩ्ऱु तेवदा विषयमायुळ्ळ उत्तमबुरुषऩ् उबसारमाग सॊल्लप्पट्टदॆऩ्ऱु कल्बिक्कवेण्डिवरुम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-मेलुम्, पलविदमायुळ्ळ मलै, नदि, समुत्तिरम् मुदलिय नामरूबङ्गळ् विषयत्तिल् ईसुवरऩल्लाद जीवऩुक्कु वियागरणम् सॆय्य सामर्त्तियमुम् किडैयादु। ऎवर्गळिडत्तिलेऩुम् सामर्त्तियम् इरुन्दाल्, अवर्गळिडत्तिलुम् अदु परमेसुवरऩुक्कु अदीऩमाग उळ्ळदु ताऩ्।
 </details>
 </details>
 
@@ -608,6 +579,11 @@ Nor is the so-called 'living Self' absolutely different from the highest Lord, a
 न च जीवो नाम परमेश्वरादत्यन्तभिन्नः — चार इव राज्ञः, ‘आत्मना’ इति विशेषणात् , उपाधिमात्रनिबन्धनत्वाच्च जीवभावस्य। तेन तत्कृतमपि नामरूपव्याकरणं परमेश्वरकृतमेव भवति। परमेश्वर एव च नामरूपयोर्व्याकर्तेति सर्वोपनिषत्सिद्धान्तः, ‘आकाशो वै नाम नामरूपयोर्निर्वहिता’ (छा. उ. ८। १४। १) इत्यादिश्रुतिभ्यः। तस्मात् परमेश्वरस्यैव त्रिवृत्कुर्वतः कर्म नामरूपयोर्व्याकरणम् ।
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम् अरसऩिडमिरुन्दु सारऩ्बोल, परमेसुवर ऩिडमिरुन्दु जीवऩ् पूरावुम् वेऱुबट्टवऩिल्लै। ‘आत्माविऩाल्' ऎऩ्ऱु कुऱिप्पिट्टिरुप्पदाल् जीवऩायिरुक्कुम् तऩ्मै उबादियिऩाल् मात्तिरम् एऱ्पट्टदायिरुप्पदालुम्। अदिऩाल् अवऩाल् सॆय्यप्पडुम् नामरूब वियागरणमुम् परमेसुवरऩाल् सॆय्यप्पट्टदेयागुम्। नामरूबङ्गळै वियागरणम् सॆय्गिऱवर् परमेसुवरऩ् ताऩ् ऎऩ्बदु ऎल्ला उबनिषत्तुक्कळिऩ् सित्तान्दम्। “आगासम् ताऩ् (परमात्मादाऩ्) नाम रूबङ्गळै एऱ्पडुत्तुगिऱवर्” (सान्।VIII;१४-१) ऎऩ्बदु मुदलाऩ सुरुदिगळिऩाल्। आगैयाल् त्रिविरुत्करणम् सॆय्गिऱ परमेसुवरऩुडैय कार्यम्दाऩ् नामरूबङ्गळै वियागरणम् सॆय्वदु।
+</details>
+
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अतिरोहितार्थम् अन्यत् ॥ २० ॥
@@ -627,25 +603,21 @@ Nor is the so-called 'living Self' absolutely different from the highest Lord, a
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**नचेति ।**  
-यत् तु कर्तृ-भेदे क्त्वाप्रत्यय-विरोध इति, तत्राह -  
-नचेति ।
+कथं तर्हि व्यपदेशभेदः, तत्राह -  
+**उपाधीति ।**
 
-**उपाधीति ।**  
-कथं तर्हि व्यपदेश-भेदः, तत्राह -  
-उपाधीति ।
+औपाधिके भेदे वास्तवे चाभेदे फलितमाह -  
+**तेनेति ।**
 
-**तेनेति ।**  
-औपाधिके भेदे वास्तवे चाभेदे फलितम् आह -  
-तेनेति ।
+जीवब्रह्मणोरैक्याज्जीवकर्तृकमपि व्याकरणं ब्रह्मकर्तृकं चेत्तर्हि जीवकर्तृकमेव सद्ब्रह्मकर्तृकं किं न स्यादित्याशङ्क्य ब्रह्मकर्तृकत्वस्यैव वेदान्तेषु प्रसिद्धेर्मैवमित्याह -  
+**परमेश्वर इति ।**
 
-**परमेश्वर इति ।**  
-जीव-ब्रह्मणोर् ऐक्याज् जीव-कर्तृकम् अपि व्याकरणं ब्रह्म-कर्तृकं चेत् तर्हि जीव-कर्तृकम् एव सद्-ब्रह्म-कर्तृकं किं न स्याद् इत्याशङ्क्य ब्रह्म-कर्तृकत्वस्यैव वेदान्तेषु प्रसिद्धेर् मैवम् इत्याह -  
-परमेश्वर इति ।
+सूत्रार्थमुपसंहरति -  
+**तस्मादिति ।**
 
-**तस्माद् इति ।**  
-सूत्रार्थम् उपसंहरति -  
-तस्माद् इति ।
+भूतविषयनामरूपव्याकरणस्य त्रिवृत्करणात्पूर्वमपि सम्भवात्र्रिवृत्कुर्वतो नामरूपव्याकरणं कर्मेति कथमुक्तमित्याशङ्क्य भौतिकविषयमेतदिति विशेषणसिद्धिमाह -  
+**त्रिवृदिति ।**  
+इहेति व्याकरणवाक्योक्तिः ।
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -656,11 +628,6 @@ Nor is the so-called 'living Self' absolutely different from the highest Lord, a
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 प्रकटार्थविवरणम् तत्र जीवेनेत्यस्य प्रविश्येत्यनेन सन्निधिः; अस्ति च सकलनामरूपव्याकरणेऽयोग्यता; अतो जीवस्य प्रवेशेनैव संबन्ध इति भावः। ननु समानकर्तृकयोः पूर्वकाले क्त्वास्मरणात् पूर्वकालीनं प्रवेशं जीवकर्तृकं चेत् उत्तरं व्याकरणमपि तत्कृतं वक्तव्यमित्याशङ्कयाह - न च जीवो नामेति ॥ स्मरणप्रामाण्यमभ्युपगम्य स्वरूपाभेदाभिप्रायेण जीवकर्तृकमपि व्याकरणं परमेश्वरकर्तृकमेवेत्युक्तम्; इदानीमेवंविधेऽर्थे स्मरणं प्रमाणमपि भवतीत्याह-परमेश्वर एव चेति ॥ एवं तावत्सूत्रं व्याख्यायेदानीमुत्सूत्रमेव त्रिवृत्करणनामरूपव्याकरणयोः पाठक्रमातिलङ्घनेन अर्थक्रममाह-त्रिवृत्करणपूर्वकमेव चेति ॥ त्रिवृत्करणाभिधानं च छन्दोगश्रुत्यनुसारेणाह-तच्च त्रिवृत्करणमिति ॥ तैत्तिरीयकपर्यालोचनया तु पञ्चानां भूतानां सृष्टेरुपपादितत्वात् पञ्चीकरणं द्रष्टव्यम् ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-मेलुम् अरसऩिडमिरुन्दु सारऩ्बोल, परमेसुवर ऩिडमिरुन्दु जीवऩ् पूरावुम् वेऱुबट्टवऩिल्लै। ‘आत्माविऩाल्' ऎऩ्ऱु कुऱिप्पिट्टिरुप्पदाल् जीवऩायिरुक्कुम् तऩ्मै उबादियिऩाल् मात्तिरम् एऱ्पट्टदायिरुप्पदालुम्। अदिऩाल् अवऩाल् सॆय्यप्पडुम् नामरूब वियागरणमुम् परमेसुवरऩाल् सॆय्यप्पट्टदेयागुम्। नामरूबङ्गळै वियागरणम् सॆय्गिऱवर् परमेसुवरऩ् ताऩ् ऎऩ्बदु ऎल्ला उबनिषत्तुक्कळिऩ् सित्तान्दम्। “आगासम् ताऩ् (परमात्मादाऩ्) नाम रूबङ्गळै एऱ्पडुत्तुगिऱवर्” (सान्।VIII;१४-१) ऎऩ्बदु मुदलाऩ सुरुदिगळिऩाल्। आगैयाल् त्रिविरुत्करणम् सॆय्गिऱ परमेसुवरऩुडैय कार्यम्दाऩ् नामरूबङ्गळै वियागरणम् सॆय्वदु।
 </details>
 </details>
 
@@ -684,9 +651,19 @@ Nor is the so-called 'living Self' absolutely different from the highest Lord, a
 The meaning of the text is that the evolution of names and forms was preceded by the tripartition, the evolution of each particular name and form being already explained by the account of the origin of fire, water, and earth. The act of tripartition is expressly described by Śruti in the cases of fire, sun, moon, and lightning, 'The red colour of burning fire is the colour of fire, the white colour of fire is the colour of water, the black colour of fire the colour of earth,' &c. In this way there is evolved the distinctive form of fire, and in connexion therewith the distinctive name 'fire,' the name depending on the thing. The same remarks apply to the cases of the sun, the moon, and lightning.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+earth—are mixed with one-sixth of each of the other two to form the three gross elements perceived by us. This process is technically called trivṛtkaraṇa. from such texts as, "That which is called Space (Brahman) is surely the accomplisher of name and form" (Ch. VIII. xiv. 1). Therefore, the manifestation of names and forms is surely an act of God who brought about the intermixture of the three elements. And it is the intention here to declare that the revelation of names and forms was preceded by the making of each element tripartite, for in the very statement of the origin of fire, water, and earth is implied the manifestation of the name and form of each one of them. That fact of making tripartite is shown by the Upaniṣad in the case of fire, sun, moon, lightning, etc. in "That which is the red glow of (gross) fire is the colour of (the subtle element) fire; that which is the white glow of (gross) fire, is the colour of (the subtle element) water; that which is the dark (i.e. gray) glow of (gross) fire, is the colour of (the subtle element) earth" etc. (Ch. VI. iv. 1). In the case of fire, the form fire is first revealed. And when the form is manifested, an object comes to exist, and then the name fire is revealed for it. This is how it is to be understood in the cases of the sun, moon, lightning, etc. And through this illustration of fire is shown the process of making tripartite all the three kinds of products, earth, water, and fire; for the commencement and conclusion of the topic are common to all the three. To elaborate this: The opening is made from a common standpoint in the passage, "Each of these three deities becomes tripartite" (Ch. VI. iii. 4), and the conclusion is also made from a common standpoint in the passage commencing with, "That which appeared (in the gross product) as though red was the colour of (subtle) fire", and ending with, "And that which appeared as though non-descript was the combination of those alone" (Ch. VI. iv. 6-7).
+</details>
+
 <details><summary>मूलम्</summary>
 
 त्रिवृत्करणपूर्वकमेवेदम् इह नामरूपव्याकरणं विवक्ष्यते, प्रत्येकं नामरूपव्याकरणस्य तेजोबन्नोत्पत्तिवचनेनैवोक्तत्वात्। तच्च त्रिवृत्करणमग्न्यादित्यचन्द्रविद्युत्सु श्रुतिर्दर्शयति — ‘यदग्ने रोहितँ रूपं तेजसस्तद्रूपं यच्छुक्लं तदपां यत्कृष्णं तदन्नस्य’ (छा. उ. ६। ४। १) इत्यादिना। तत्राग्निरिति इदं रूपं व्याक्रियते, सति च रूपव्याकरणे विषयप्रतिलम्भादग्निरिति इदं नाम व्याक्रियते। एवमेवादित्यचन्द्रविद्युत्स्वपि द्रष्टव्यम् ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इङ्गे इन्द नामरूब वियागरणम् त्रिविरुत् करणत्तै मुऩ्ऩिट्टे सॊल्ल विरुम्बप्पडुगिऱदु, तेजस्, अप्पु, अऩ्ऩम् इवैगळिऩ् उत्पत्तियैच् चॊल्वदिऩालेये तऩित्तऩिये (महाबूदङ्गळिऩ्) नामरूब वियागरणम् सॊल्लिविट्टबडियाल् अङ्गे अक्ऩि आदित्यऩ् सन्दिरऩ् मिऩ्ऩल् इवैगळिल् अन्द त्रिविरुत्करणत्तै सुरुदि काट्टुगिऱदु। “अक्ऩियिऩु टैय सिवप्पु रूबम् ऎदुवो, अदु तेजसिऩ् रूबम् ; वॆळुप्पु ऎदुवो, अदु जलत्तिऩ् ; करुप्पु ऎदुवो, अदु अऩ्ऩत्तिऩ्” (सान्।VI।४-१) ऎऩ्बदु मुदलियदाल्, अङ्गे, “अक्ऩि” ऎऩ्ऱु इन्द रूबम् वियागरणम् सॆय्यप्पडुगिऱदु। (तॆळिवुबडुत्तप्पडुगिऱदु); रूब वियागरणमाऩाल् विषयम् तॆरिवदाल् "अक्ऩि” ऎऩ्ऱ इन्द पॆयर् वियागरणम् सॆय्यप्पडुगिऱदु। इव्विदमे आदित्यऩ्, सन्दिरऩ्, मिऩ्ऩल् इवैगळिलुम् अऱिय वेण्डुम्।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -707,33 +684,16 @@ The meaning of the text is that the evolution of names and forms was preceded by
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**त्रिवृदिति ।**  
-भूत-विषय-नाम-रूप-व्याकरणस्य त्रिवृत्-करणात् पूर्वम् अपि सम्भवात् त्रिवृत्-कुर्वतो नाम-रूप-व्याकरणं कर्मेति कथम् उक्तम् इत्य् आशङ्क्य भौतिक-विषयम् एतद् इति विशेषण-सिद्धिम् आह -  
-त्रिवृदिति ।  
-इहेति व्याकरण-वाक्योक्तिः ।
+किं तत्र्रिवृत्करणं यद्व्याकरणात्पूर्वभावीत्याशङ्क्याह -  
+**तच्चेति ।**
 
-**तच् चेति ।**  
-किं तत् त्रिवृत्-करणं यद् व्याकरणात् पूर्वभावीत्य् आशङ्क्याह -  
-तच् चेति ।
-
-**तत्रेति ।**  
-यथा छान्दोग्ये भूत-त्रय-सृष्टिस् तैत्तिरीय-श्रुत्य्-अनुरोधाद् भूत–पञ्चक-विषयोक्ता तथात्रापि त्रिवृत्-करणं, पञ्चीकरणाभिप्रायं द्रष्टव्यं श्रुत्य्-अन्तरे पञ्चानां भूतानां सृष्टेर् उक्तत्वात् ।  
-किं पुनर्-नाम-रूप-व्याकरणं, तद् आह -  
-तत्रेति ।
-
-**एवम् इति ।**  
-अग्नावुक्त-न्याय-मति-दिशति -  
-एवम् इति ।
+यथा छान्दोग्ये भूतत्रयसृष्टिस्तैत्तिरीयश्रुत्यनुरोधाद्भूतपञ्चकविषयोक्ता तथात्रापि त्रिवृत्करणं, पञ्चीकरणाभिप्रायं द्रष्टव्यं श्रुत्यन्तरे पञ्चानां भूतानां सृष्टेरुक्तत्वात् । किं पुनर्नामरूपव्याकरणं, तदाह -  
+**तत्रेति ।**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 तेषामपि शरीरपरिग्रहस्य त्रिवृत्करणाधीनत्वात् शरीरं विहायापि तेषां कर्तृत्वं सम्भवतीत्येतत्तु न प्रमाणवत् । अपकृष्टजीवानां तु तत्करणसम्भावनैव नास्ति । अतो नामरूपव्याकरणं जैवमिति मनसि निधाय त्रिवृत्कुर्वत इति सूत्रनिर्देशसूचितमर्थमाविष्करोति—त्रिवृत्करणपूर्वकमेवेदमिति । ननु, त्रिवृत्करणं महाभूतानां सर्गादावुत्पन्नानां यदाद्यं, तत्रैव जीवस्य कर्तृत्वं न सम्भवति । इह तु नामरूपव्याकरणानन्तरभावि यत्त्रिवृत्कृतानां सतामेव भूतानां पुनस्सूर्य्यचन्द्रादिरूपेण त्रिवृत्करणं, तत्प्रतिपाद्यते । ‘नामरूपे व्याकरवाणि तासां त्रिवृतं त्रिवृतमि’ति क्रमपाठात् । नामरूपव्याकरणमपि चेदं स्थूलविषयमित्यनुपदमेव वक्ष्यतीत्याशङ्क्यर्थक्रमानुसारेण पाठक्रमं बाधित्वा त्रिवृत्करणं पूर्वं, पश्चान्नामरूपव्याकरणमित्यभिप्रेत्य त्रिवृत्करणपूर्वकमित्युक्तम् । अयं भावः-इह हि महाभूतानां सृष्टिमूक्त्वा आद्यं त्रिवृत्करणं नोक्तम् । अतो व्याकरणवाक्ये निर्दिश्यमानं त्रिवृत्करणं महाभूतविषयमेव । पाठव्यत्यासस्तु सङ्कल्पवाक्ये नामरूपव्याकरणस्योद्देश्यतया द्रष्टव्यः । उद्देश्यं हि प्रथमं सर्वत्र निर्दिश्यते । अतो नामरूपे व्याकरवाणीत्युद्देश्यं निर्दिश्य तत्साधनाय त्रिवृत्करणं निर्दिशति । तदनन्तरं तासां त्रिवृतं त्रिवृतमेकैकां करवाणीति । ननूत्तरत्र सूर्याग्न्यादिरूपेण त्रिवृत्करणस्य प्रतिपादनात् प्रजापत्यादिसृष्ट्यन्तरभाव्येवेदं त्रिवृत्करणं निर्दिश्यते, न तु सूक्ष्मभूतसृष्ट्यन्ववहितोत्तरभावि ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इङ्गे इन्द नामरूब वियागरणम् त्रिविरुत् करणत्तै मुऩ्ऩिट्टे सॊल्ल विरुम्बप्पडुगिऱदु, तेजस्, अप्पु, अऩ्ऩम् इवैगळिऩ् उत्पत्तियैच् चॊल्वदिऩालेये तऩित्तऩिये (महाबूदङ्गळिऩ्) नामरूब वियागरणम् सॊल्लिविट्टबडियाल् अङ्गे अक्ऩि आदित्यऩ् सन्दिरऩ् मिऩ्ऩल् इवैगळिल् अन्द त्रिविरुत्करणत्तै सुरुदि काट्टुगिऱदु। “अक्ऩियिऩु टैय सिवप्पु रूबम् ऎदुवो, अदु तेजसिऩ् रूबम् ; वॆळुप्पु ऎदुवो, अदु जलत्तिऩ् ; करुप्पु ऎदुवो, अदु अऩ्ऩत्तिऩ्” (सान्।VI।४-१) ऎऩ्बदु मुदलियदाल्, अङ्गे, “अक्ऩि” ऎऩ्ऱु इन्द रूबम् वियागरणम् सॆय्यप्पडुगिऱदु। (तॆळिवुबडुत्तप्पडुगिऱदु); रूब वियागरणमाऩाल् विषयम् तॆरिवदाल् "अक्ऩि” ऎऩ्ऱ इन्द पॆयर् वियागरणम् सॆय्यप्पडुगिऱदु। इव्विदमे आदित्यऩ्, सन्दिरऩ्, मिऩ्ऩल् इवैगळिलुम् अऱिय वेण्डुम्।
 </details>
 </details>
 
@@ -767,6 +727,11 @@ The instance (given by the text) of the tripartition of fire implies the stateme
 अनेन च अग्न्याद्युदाहरणेन भौमाम्भसतैजसेषु त्रिष्वपि द्रव्येष्वविशेषेण त्रिवृत्करणमुक्तं भवति, उपक्रमोपसंहारयोः साधारणत्वात्। तथा हि — अविशेषेणैव उपक्रमः — ‘इमास्तिस्रो देवतास्त्रिवृत्त्रिवृदेकैका भवति’ (छा. उ. ६। ३। ४) इति, अविशेषेणैव च उपसंहारः — ‘यदु रोहितमिवाभूदिति तेजसस्तद्रूपम्’ (छा. उ. ६। ४। ६) इत्येवमादिः, ‘यद्वविज्ञातमिवाभूदित्येतासामेव देवतानाँ समासः’ (छा. उ. ६। ४। ७) इत्येवमन्तः ॥ २० ॥
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इन्द अक्ऩि मुदलाऩदै ऎडुत्तुच् चॊऩ्ऩदाल् पिरुदिवी, अप्पु, तेजस् इवैगळाल् एऱ्पट्ट मूऩ्ऱु तिरवियङ्गळिलुमे वित्तियासमऩ्ऩियिल् त्रिविरुत् करणम् सॊल्लप्पट्टदाग आगिऱदु। आरम्बमुम्, मुडिवुम् समाऩमायिरुप्पदाल्, अप्पडिये वित्तियासमऩ्ऩियिल् “इन्द मूऩ्ऱु तेवदैगळुम् ऒव्वॊऩ्ऱुम् मूऩ्ऱु मूऩ्ऱाग इरुक्किऱदु" (सान्।VI;३-४) ऎऩ्ऱु आरम्बम् ; मुडिवुम् वित्तियासमऩ्ऩियिलेये “ऎदु सिवप्पुबोल इरुन्ददो अदु तेजसिऩ् रूबम्” ऎऩ्ऱिव्विदम् आरम्बित्तु “ऎदु अऱियप्पडाददु पोल् इरुन्ददो अदु इदे मूऩ्ऱु तेवदैगळुक्कुम् पॊदुवाऩदु” ऎऩ्ऱिव्विद मुडिवुवरै उळ्ळदु।
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 नन्व् अग्न्यादीनां तैजसानाम् एव श्रुताव् उदाहरणाद् भूजलयोस् त्र्यात्मकत्वं न विवक्षितमित्यत आह -  
@@ -777,19 +742,15 @@ The instance (given by the text) of the tripartition of fire implies the stateme
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**अनेनेति ।**  
-आदित्यादीनां तैजसानाम् एव श्रुत्योक्तेर् न सर्वत्र त्रिवृत्-करणम् इत्य् आशङ्क्याह -  
-अनेनेति ।
+अग्नावुक्तन्यायमतिदिशति -  
+**एवमिति ।**
 
+आदित्यादीनां तैजसानामेव श्रुत्योक्तेर्न सर्वत्र त्रिवृत्करणमित्याशङ्क्याह -  
+**अनेनेति ।**
+
+यस्य त्रिवृत्करणं गम्यते तस्यैवास्तु किमतिदेशेनेत्याशङ्क्याह -  
 **उपक्रमेति ।**  
-यस्य त्रिवृत्-करणं गम्यते तस्यैवास्तु किम् अतिदेशेनेत्य् आशङ्क्याह -  
-उपक्रमेति ।  
-तिस्रस्तावदिमास्तेजो-बन्नाख्या देवतास् तासामेकैका देवता त्रिवृत्-त्रिवृत्-त्र्यात्मिका त्र्यात्मिका भवतीत्य् उपक्रमार्थः ।  
-उपसंहारस्थाविति-शब्दौ क्रमेण यच्छब्दाभ्यां सम्बन्ध्येते ।  
-अविज्ञातं विशेष-रूपेणादृष्टम् ।  
-इवकारावुभयत्र दृष्ट-रूपस्याभासत्वार्थौ ।  
-एतासां तिसृणाम् एव देवतानां समासः ।  
-समुदाय इति यावत् ॥ २० ॥
+तिस्रस्तावदिमास्तेजोबन्नाख्या देवतास्तासामेकैका देवता त्रिवृत्र्रिवृत्र्र्यात्मिका त्र्यात्मिका भवतीत्युपक्रमार्थः । उपसंहारस्थावितिशब्दौ क्रमेण यच्छब्दाभ्यां सम्बन्ध्येते । अविज्ञातं विशेषरूपेणादृष्टम् । इवकारावुभयत्र दृष्टरूपस्याभासत्वार्थौ । एतासां तिसृणामेव देवतानां समासः । समुदाय इति यावत् ॥ २० ॥
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
@@ -797,11 +758,6 @@ The instance (given by the text) of the tripartition of fire implies the stateme
 तथा हि—मायाप्रविष्टं ब्रह्म सच्छब्दवाच्यम्, पञ्च भूतानि सूक्ष्माणि सृष्ट्वा तावता व्यवहारासिद्धेः तानि द्विधा विभज्य एकैकशो विभक्तं च भागं पुनश्चतुर्धा कृत्वा विभक्तेतरेषु निक्षिप्य पञ्चीकृत्यान्यकरोत्; सर्वेषां पञ्चात्मकत्वाविशेषेऽपि करणगुणस्यैव कार्येष्वभिव्यक्तेः वैपरीत्यादर्शनात् पूर्वपूर्वस्य सौक्ष्म्यं गुणापचयात्, उत्तरोत्तरस्य स्थौल्यं गुणोपचयान्न विरुद्धयते । तस्मात् पञ्चीकरणोपलक्षणार्था १५ त्रिवृत्करणश्रुतिरिति द्रष्टव्यम् । इदानीं नामरूपव्याकरणे क्रममाह-तत्राग्निरितीदमिति ॥ नन्वादित्यादीनां तैजसानामेव श्रुत्योदाहृतत्वात् न सर्वत्र त्रिवृत्करणं विवक्षितमित्याशङ्कयाह-अनेन चेति ॥ “इमास्तिस्रो देवताः" इति तिसृणां देवतानामेतासां तेजोबन्ननामेकैका देवता त्रिवृत्वात्मिका भवतीत्यर्थः । यत्कार्ष्ण्यादिविशेषरूपेणाविज्ञातमेवाभूत् कपोतरूपादि ति- २० सृणामेव देवतानां समासः समुदायो द्रष्टव्य इत्यर्थः ॥
 
 नन्वै कस्याध्यात्म कत्वं त्रिवृच्छब्दार्थो न भवति अध्यात्ममन्यथा त्रिवृच्छब्दार्थावधारणात्; अतो नोपक्रमोपसंहारसाधारंण्येन सर्वै ॥  ज्यात्मकमित्या-
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इन्द अक्ऩि मुदलाऩदै ऎडुत्तुच् चॊऩ्ऩदाल् पिरुदिवी, अप्पु, तेजस् इवैगळाल् एऱ्पट्ट मूऩ्ऱु तिरवियङ्गळिलुमे वित्तियासमऩ्ऩियिल् त्रिविरुत् करणम् सॊल्लप्पट्टदाग आगिऱदु। आरम्बमुम्, मुडिवुम् समाऩमायिरुप्पदाल्, अप्पडिये वित्तियासमऩ्ऩियिल् “इन्द मूऩ्ऱु तेवदैगळुम् ऒव्वॊऩ्ऱुम् मूऩ्ऱु मूऩ्ऱाग इरुक्किऱदु" (सान्।VI;३-४) ऎऩ्ऱु आरम्बम् ; मुडिवुम् वित्तियासमऩ्ऩियिलेये “ऎदु सिवप्पुबोल इरुन्ददो अदु तेजसिऩ् रूबम्” ऎऩ्ऱिव्विदम् आरम्बित्तु “ऎदु अऱियप्पडाददु पोल् इरुन्ददो अदु इदे मूऩ्ऱु तेवदैगळुक्कुम् पॊदुवाऩदु” ऎऩ्ऱिव्विद मुडिवुवरै उळ्ळदु।
 </details>
 </details>
 
@@ -827,27 +783,17 @@ Having thus described the external tripartition of the three elements the text g
 तासां तिसृणां देवतानाम् , बहिस्त्रिवृत्कृतानां सतीनाम् , अध्यात्ममपरं त्रिवृत्करणमुक्तम् — ‘इमास्तिस्रो देवताः पुरुषं प्राप्य त्रिवृत्त्रिवृदेकैका भवति’ (छा. उ. ६। ४। ७) इति। तदिदानीम् आचार्यो यथाश्रुत्येवोपदर्शयति, आशङ्कितं कञ्चिद्दोषं परिहरिष्यन् —
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+वॆळियिल् त्रिविरुत्करणम् सॆय्यप्पट्ट वैगळाग इरुक्कुम् अन्द मूऩ्ऱु तेवदैगळुक्कुम् अत्यात्ममाग त्रिविरुत्करणम् ‘“इन्द मूऩ्ऱु तेवदैगळुम् पुरुषऩै (सरीरत्तै) अडैन्दु ऒव्वॊऩ्ऱुम् मूऩ्ऱु, मूऩ्ऱाग आगिऱदु” (सान्।VI;४-७) ऎऩ्ऱु सॊल्लप्पट्टिरुक्किऱदु। अदै इप्पॊऴुदु, सन्देहिक्कक्कूडिय ऒरु तोषत्तै परिहरित्तुक् कॊण्डु, सुरुदियिल् उळ्ळबडिये ऎडुत्तुक्काट्टुगिऱार्-
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 बाह्यं त्रिवृत्-करणम् उक्त्वाध्यात्मिकम् अपरं पूर्वोक्त-विलक्षणं वदन्नुत्तर-सूत्रम् अवतारयति -  
 तासामित्यादिना ।  
 पुरुष-शरीरं प्राप्यैकैका त्रिवृद् भवति कार्य-त्रयात्मना भवतीत्यर्थः ।  
 उत्तर-सूत्रेणाशङ्कितं दोषं निरसितुम् आदौ शङ्का-विषयमाध्यात्मिकत्रिवृत्करणं दर्शयतीति भाष्यार्थः ।
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**तासाम् इति ।**  
-बाह्यं त्रिवृत्करणम् उक्त्वाध्यात्मिके ऽस्मिन्मानं वदन्नुत्तर-सूत्र-सङ्गतिमाह -  
-तासाम् इति ।  
-अध्यात्मं देहे त्रिवृत्-करणम् अपरं कार्य-त्रय-रूपेण वर्तनम् इति यावत् ।  
-याः खल्व् इमा देवतास्तिस्रो बहिस्-त्रिवृत्कृता दर्शितास् तासाम् एकैका देवता पुरुषं शरीरं प्राप्य त्रिवृत् कार्य-त्रय-रूपेण त्र्यात्मिका त्र्यात्मिका भवतीत्यर्थः ।
-
-**आशङ्कितम् इति ।**  
-तद् इत्याध्यात्मिकं त्रिवृत्-करणमुच्यते ।  
-सर्वस्य त्रिवृत्-कृतत्वाविशेषे कथं व्यवहार-विशेषः स्याद् इत्याशङ्क्याह -  
-आशङ्कितम् इति ।  
-उत्तर-सूत्रेण शङ्कितं दोषम् उद्भाव्य परिहरिष्यन्न् आदौ त्रिवृत्करणं विषयं दर्शयतीति योजना ।
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -858,11 +804,6 @@ Having thus described the external tripartition of the three elements the text g
 
 स्थविष्ठो धातुः स्थूलो भागः । अणिष्ठः सूक्ष्मः । शरीरे च भूतत्रयविभागप्रतिपादने सति अर्थाच्छरीरं भूतत्रयसमाविष्टमिति प्रतिपादनात् आध्यात्मिकं त्रिवृत्करणं प्रतिपादितं भवति । सूत्रे मांसादीत्यादिपदेन पुरीषमनसोर्ग्रह णम् ।
 आशङ्कितं च किञ्चिद्दोषं परिहरिष्यन्निति यत् प्रागुक्तं, तद्विशदयतिअत्राहेति ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-वॆळियिल् त्रिविरुत्करणम् सॆय्यप्पट्ट वैगळाग इरुक्कुम् अन्द मूऩ्ऱु तेवदैगळुक्कुम् अत्यात्ममाग त्रिविरुत्करणम् ‘“इन्द मूऩ्ऱु तेवदैगळुम् पुरुषऩै (सरीरत्तै) अडैन्दु ऒव्वॊऩ्ऱुम् मूऩ्ऱु, मूऩ्ऱाग आगिऱदु” (सान्।VI;४-७) ऎऩ्ऱु सॊल्लप्पट्टिरुक्किऱदु। अदै इप्पॊऴुदु, सन्देहिक्कक्कूडिय ऒरु तोषत्तै परिहरित्तुक् कॊण्डु, सुरुदियिल् उळ्ळबडिये ऎडुत्तुक्काट्टुगिऱार्-
 </details>
 </details>
 
@@ -941,15 +882,6 @@ Tripartite earth, when assimilated by man, forms flesh etc. “The earth (food) 
 समाप्तश्चायमविरोधाख्यो द्वितीयोऽध्यायः॥
 </details>
 
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-ननु वैशेषिका मनसो नित्यत्वं साङ्ख्या वाङ्मनसयोर् आहङ्कारिकत्वम् आहुर् अन्नमयता च मनसो ऽन्न-सम्बन्धात् लक्षणार्था तद् उपयोगे तत् स्वास्थ्यात् ।  
-वाचो ऽपि तेजो-मयत्वं पाटवेन तेजः-साम्यम् एव, तत्राह -  
-मांसादीति ।  
-मनआदि भौमादीति वक्तव्ये मांसादि-वचनं सिद्धेन सह साध्यस्य मनआदेर् दृष्टान्तार्थम् ।  
-यथा मांसादि भौमम् एवं वाङ्मनसे अपि तैजस-भौमे शब्द-वशाज् ज्ञेये इत्य् अर्थः ।
-</details>
-
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 प्रकटार्थविवरणम् शङ्कयाह-तासां तिसृणामिति ॥ अध्यात्मं देहकार्यत्रयरूपेण वर्तमानत्रिवृत्करणमन्यदेवोक्तमित्येतत्सत्यम्, न तु पूर्वमपि उदाहरणविरोधादिति भावः । आध्यात्मत्रिवृत्करणमन्यादृशमित्यत्रैव सूत्रमवतारयति-तदिदानीमिति ॥ मांसादि भौमं यथाशब्दमितरयोश्च ॥ अणिष्ठं त्वन्नस्य रूपं मनो वर्धयति ; अनेनान्ननिमित्तवृद्ध्यभिधानेन मनसो भौतिकत्वं सूत्रितम् । तेन नित्यं मनः, निरवयवद्रव्यत्वादिति वैशेषिकप्रक्रिया, साङ्ख्यानां चाहङ्कारिकत्वप्रक्रिया निरस्ता द्रष्टव्या । मनः परमाणुपरिमाणम्, परविशेषगुणासमवायित्वे सति नित्यत्वात्, संप्रतिपन्नवदिति विशेष्यासिद्धिः। द्व्यणुकसमवायित्वं चोपाधिः । मनो विभु, सर्वदा रूपस्पर्शशून्यद्रव्यत्वात्, आत्मवदित्यत्रापि असिद्धिः, अनुद्भूतरूपस्पर्शत्वाभ्युपगमादिति। सूत्रभागं व्याख्याति-एवमितरयोरपीति ॥ प्राणस्य वायवस्थाभेदत्वं प्रागे-
@@ -987,6 +919,16 @@ According to the process shown in the scriptures, such products as flesh are gen
 भूमेस्त्रिवृत्कृतायाः पुरुषेणोपभुज्यमानाया मांसादिकार्यं यथाशब्दं निष्पद्यते। तथा हि श्रुतिः — ‘अन्नमशितं त्रेधा विधीयते तस्य यः स्थविष्ठो धातुस्तत्पुरीषं भवति यो मध्यमस्तन्माँसं योऽणिष्ठस्तन्मनः’ (छा. उ. ६। ५। १) इति। त्रिवृत्कृता भूमिरेवैषा व्रीहियवाद्यन्नरूपेण अद्यत इत्यभिप्रायः। तस्याश्च स्थविष्ठं रूपं पुरीषभावेन बहिर्निर्गच्छति; मध्यममध्यात्मं मांसं वर्धयति; अणिष्ठं तु मनः। एवमितरयोरप्तेजसोर्यथाशब्दं कार्यमवगन्तव्यम् — मूत्रं लोहितं प्राणश्च अपां कार्यम् , अस्थि मज्जा वाक् तेजसः — इति ॥ २१ ॥
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+पुरुषऩाल् पुजिक्कप्पडुगिऱ त्रिविरुत्किरुदमाऩ पिरुदिवीयिलिरुन्दु मांसम् मुदलिय कार्यम् उण्डा किऱदु ऎऩ्ऱु सप्तम् सॊल्लियबडि तॆरिगिऱदु। अप्पडिये सुरुदि “साप्पिडप्पडुम् अऩ्ऩम् मूऩ्ऱुविदमागच् चॆय्यप् पडुगिऱदु। अदिऩुडैय मिगवुम् स्तूलमाऩ अंसम् ऎदुवो, अदु पुरीषमाग आगिऱदु। ऎदु नडुत्तरमो अदु मांसम्; ऎदु मिगवुम् सूक्ष्ममो अदु मऩस्" (सान्।VI;५-१) ऎऩ्ऱु। त्रिविरुत्किरुदमायुळ्ळ इन्द पिरुदिवीदाऩ् नॆय्, यवम् मुदलाऩ अऩ्ऩरूबमाग साप्पिडप्पडुगिऱदु ऎऩ्ऱु अबिप्पिरायम्। अदऩुडैय मिगवुम् स्तूलमाऩ रूबम् पुरीषमाग वॆळियिल् पोय्विडुगिऱदु। नडुत्तरम् सरीरत्तिलुळ्ळ मांसत्तै विरुत्ति सॆय्गिऱदु। मिगवुम् सूक्ष्ममाय् इरुप्पदो मऩसै। (विरुत्ति सॆय्गिऱदु)।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इव्विदमे मऱ्ऱ अप्पु, तेजस् इरण्डिऱ्कुम्, सुरुदियिल् सॊल्लियबडि, कार्यम् अऱियप्पडवेण्डुम्। अप्पिऩ् कार्यम् मूत्तिरम्, रत्तम्, पिराणऩ्; तेजसिऩ् कार्यम् ऎलुम्बु, मज्जै, वाक्कु ऎऩ्ऱु।
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 नन्वन्नमयं मांसादि कथं भौममित्यत आह -  
@@ -996,30 +938,36 @@ According to the process shown in the scriptures, such products as flesh are gen
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**भूमेरिति ।**  
+बाह्यं त्रिवृत्करणमुक्त्वाध्यात्मिकेऽस्मिन्मानं वदन्नुत्तरसूत्रसङ्गतिमाह -  
+**तासामिति ।**  
+अध्यात्मं देहे त्रिवृत्करणमपरं कार्यत्रयरूपेण वर्तनमिति यावत् । याः खल्विमा देवतास्तिस्रो बहिस्त्रिवृत्कृता दर्शितास्तासामेकैका देवता पुरुषं शरीरं प्राप्य त्रिवृत्कार्यत्रयरूपेण त्र्यात्मिका त्र्यात्मिका भवतीत्यर्थः ।
+
+तदित्याध्यात्मिकं त्रिवृत्करणमुच्यते । सर्वस्य त्रिवृत्कृतत्वाविशेषे कथं व्यवहारविशेषः स्यादित्याशङ्क्याह -  
+**आशङ्कितमिति ।**  
+उत्तरसूत्रेण शङ्कितं दोषमुद्भाव्य परिहरिष्यन्नादौ त्रिवृत्करणं विषयं दर्शयतीति योजना ।
+
+ननु वैशेषिका मनसो नित्यत्वं साङ्ख्या वाङ्मनसयोराहङ्कारिकत्वमाहुरन्नमयता च मनसोऽन्नसम्बन्धाल्लक्षणार्था तदुपयोगे तत्स्वास्थ्यात् । वाचोऽपि तेजोमयत्वं पाटवेन तेजःसाम्यमेव, तत्राह -  
+**मांसादीति ।**  
+मनआदि भौमादीति वक्तव्ये मांसादिवचनं सिद्धेन सह साध्यस्य मनआदेर्दृष्टान्तार्थम् । यथा मांसादि भौममेवं वाङ्मनसे अपि तैजसभौमे शब्दवशाज्ज्ञेये इत्यर्थः ।
+
 सूत्राक्षराणि व्याचष्टे -  
-भूमेरिति ।
+**भूमेरिति ।**
 
-**तथाहीति ।**  
-यथाशब्दमित्य् उक्तं विशदयति -  
-तथाहीति ।
+यथाशब्दमित्युक्तं विशदयति -  
+**तथाहीति ।**
 
-**त्रिवृदिति ।**  
-भूमेर् मांसादि-भावः सूत्रितस् तद् अयुक्तम् ओदनस्यैव तथात्व-दृष्टेर् इत्य् आशङ्क्याह -  
-त्रिवृदिति ।
+भूमेर्मांसादिभावः सूत्रितस्तदयुक्तमोदनस्यैव तथात्वदृष्टेरित्याशङ्क्याह -  
+**त्रिवृदिति ।**
 
-**तस्याश् चेति ।**  
-सूत्र-तात्पर्यम् उक्त्वा श्रुति-तात्पर्यमाह -  
-तस्याश् चेति ।
+सूत्रतात्पर्यमुक्त्वा श्रुतितात्पर्यमाह -  
+**तस्याश्चेति ।**
 
-**एवम् इति ।**  
-इतरयोश् चेति भागं व्याकरोति -  
-एवम् इति ।
+इतरयोश्चेति भागं व्याकरोति -  
+**एवमिति ।**
 
-**मूत्रम् इति ।**  
-तद् एव कार्यमुदाहरति -  
-मूत्रम् इति ।  
-जलाधीन-स्थितित्वात् तत्-कार्यत्वं प्राणस्योपचर्यते श्रुत्य्-अन्तरे तस्य वायुकार्यत्व-सिद्धेर् अन्यत्रापवादाभावान् मुख्यम् एतत् कार्यत्वम् इति विवेकः ॥ २१ ॥
+तदेव कार्यमुदाहरति -  
+**मूत्रमिति ।**  
+जलाधीनस्थितित्वात्तत्कार्यत्वं प्राणस्योपचर्यते श्रुत्यन्तरे तस्य वायुकार्यत्वसिद्धेरन्यत्रापवादाभावान्मुख्यमेतत्कार्यत्वमिति विवेकः ॥ २१ ॥
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
@@ -1027,16 +975,6 @@ According to the process shown in the scriptures, such products as flesh are gen
 प्रकटार्थविवरणम् वनिर्धारितमित्यत्कार्यत्वमपामुपष्टम्भकत्वमात्रेण ग्रीष्मोपासनीयपानाभाव- ५ प्रयुक्त्या प्राणविपत्तिप्रसिद्धेः ; तेजसो घृतादेर्वाचः स्पष्टानिमित्तत्वात् तत्कार्यत्वाभिधानं भौतिकत्वोपलक्षणार्थम् । तथा हि-श्रोत्रमाकाशकार्यम्, शब्दादिषु शब्दस्यैव व्यञ्जकत्वात्, शब्दशब्दवत्; त्वक् वायवीयम्, स्पर्शस्यैव व्यञ्जकत्वात्, व्यजनवायुवात्; चक्षुः तैजसम्, रूपस्यैव व्यञ्जकत्वात्, प्रदीपवत्; रसनमाप्यम्, रसस्यैव व्यञ्जकत्वात्, आस्योदकवत्; घ्राणं पार्थिवम्, गन्ध- १० स्यैव व्यञ्जकत्वात्, हिङ्ग्वादिवत्; मनश्च सर्वाभिव्यक्तिसाधारणत्वात् सर्वारब्धम् ; तथा वागिन्द्रियं आकाशकार्यम्, शब्दाभिव्यक्तिसाधनत्वात्; पाणिर्वायवीयः, स्पर्शवत एव द्रव्यस्य ग्राहकत्वात्; पादौ तैजसौ, रूपवन्तं प्रत्येव धावनात्; पायुर्राप्यः, स्निग्धत्वात्; उपस्थः पार्थिवः, गन्धविशेषवत्त्वात् । ननु भौतिकत्वाविशेषे कथं केषांचित् ज्ञानसाधनत्वम्, केषांचित्कर्मसाधनत्वमिति, १५ तदुच्यते । सत्त्वरजस्तमोगुणवद्द्रव्यं तावन्माया; तत्र सत्त्वं ज्ञानशक्तिमत्; रजः प्रवृत्तिशक्तिमत्; तमः मोहशक्तिमत्; तत्कार्याणि च भूतानि तत्तच्छक्तिमन्ति कार्ये कारणशक्तेराविर्भावात् । तत्र सत्त्वप्रधानभूतविकारत्वाच्चक्षुरादीनि, ज्ञानजननशक्तिमन्ति; रजःप्रधानभूतविकारत्वाद्वागादीनि क्रियासमर्थानि; मौढ्यप्रधानभूतविकारत्वात् प्रायेण मोहकाः स्थूला विषयाः; स्थौल्यं च पञ्ची- २० करणप्रक्रियया दर्शितमिति सर्वेषामेव भौतिकत्वे न दोषः कचित् ॥
 
 यच्च काणादा मन्यन्ते - कर्णशष्कुल्यवच्छिन्नो नभोदेशः श्रोत्रम्, अस्पर्शवद्रव्यारब्धव्यं द्रव्यत्वां[द्रव्यस्या] नुपलम्भादिति, तदसत्; यथा निरवयवद्रव्यारब्धस्य द्रव्यस्य लोकेऽनुपलम्भेऽपि बलवन्मानादभ्युपगमः, तथात्रापि संभवात्; किंच विवरस्य श्रोत्रत्वे बधिराभावप्रसङ्गः, सत्यपि शब्दसमवाये दृष्टवैकल्या- २५
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-पुरुषऩाल् पुजिक्कप्पडुगिऱ त्रिविरुत्किरुदमाऩ पिरुदिवीयिलिरुन्दु मांसम् मुदलिय कार्यम् उण्डा किऱदु ऎऩ्ऱु सप्तम् सॊल्लियबडि तॆरिगिऱदु। अप्पडिये सुरुदि “साप्पिडप्पडुम् अऩ्ऩम् मूऩ्ऱुविदमागच् चॆय्यप् पडुगिऱदु। अदिऩुडैय मिगवुम् स्तूलमाऩ अंसम् ऎदुवो, अदु पुरीषमाग आगिऱदु। ऎदु नडुत्तरमो अदु मांसम्; ऎदु मिगवुम् सूक्ष्ममो अदु मऩस्" (सान्।VI;५-१) ऎऩ्ऱु। त्रिविरुत्किरुदमायुळ्ळ इन्द पिरुदिवीदाऩ् नॆय्, यवम् मुदलाऩ अऩ्ऩरूबमाग साप्पिडप्पडुगिऱदु ऎऩ्ऱु अबिप्पिरायम्। अदऩुडैय मिगवुम् स्तूलमाऩ रूबम् पुरीषमाग वॆळियिल् पोय्विडुगिऱदु। नडुत्तरम् सरीरत्तिलुळ्ळ मांसत्तै विरुत्ति सॆय्गिऱदु। मिगवुम् सूक्ष्ममाय् इरुप्पदो मऩसै। (विरुत्ति सॆय्गिऱदु)।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इव्विदमे मऱ्ऱ अप्पु, तेजस् इरण्डिऱ्कुम्, सुरुदियिल् सॊल्लियबडि, कार्यम् अऱियप्पडवेण्डुम्। अप्पिऩ् कार्यम् मूत्तिरम्, रत्तम्, पिराणऩ्; तेजसिऩ् कार्यम् ऎलुम्बु, मज्जै, वाक्कु ऎऩ्ऱु।
 </details>
 </details>
 
@@ -1068,30 +1006,15 @@ Vedāntin: With regard to this it is said,
 अत्राह यदि सर्वमेव त्रिवृत्कृतं भूतभौतिकम् , अविशेषश्रुतेः — ‘तासां त्रिवृतं त्रिवृतमेकैकामकरोत्’ इति, किंकृतस्तर्ह्ययं विशेषव्यपदेशः — इदं तेजः, इमा आपः, इदमन्नम् इति, तथा अध्यात्मम् — इदमन्नस्याशितस्य कार्यं मांसादि, इदमपां पीतानां कार्यं लोहितादि, इदं तेजसोऽशितस्य कार्यमस्थ्यादि इति ? अत्रोच्यते —
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इङ्गु सॊल्गिऱाऩ् "अवैगळिल् ऒव्वॊऩ् ऱैयुम् मूऩ्ऱु मूऩ्ऱाग सॆय्दार्” ऎऩ्ऱु वित्तियास मऩ्ऩियिल् पॊदुवागच् चॊल्वदाल् पूदम्, पौदिगम् ऎल्लामे मूऩ्ऱागच् चॆय्यप्पट्टदु ऎऩ्ऱाल्, अप्पॊऴुदु “इदु तेजस्, इदु अप्पु, इदु अऩ्ऩम्” ऎऩ्ऱु कुऱिप्पिट्टुच् चॊल्वदु ऎदऩाल् एऱ्पट्टदु? अप्पडिये सरीरत्तिल् साप्पिट्ट अऩ्ऩत्तिऩुडैय कार्यम् इन्द मांसम् मुदलियदु, कुडित्त जलत्तिऩ् कार्यम् इन्द रत्तम् मुदलियदु, साप्पिट्ट तेजसिऩ् कार्यम् इन्द ऎलुम्बु मुदलियदु, ऎऩ्बदुम् ऎदिऩाल् एऱ्पट्टदु? इव्विषयत्तिल् सॊल्लप्पडुगिऱदु-
+</details>
+
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 एवं विषयम् उक्त्वा दोषं शङ्कते -  
 अत्राहेति ।
-</details>
-
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
-
-**अत्रेति ।**  
-अविशेषेण सर्वेषां त्र्यात्मकत्वे कथम् अन्नादि-शब्द-वाच्यतेति चोदयति -  
-अत्रेति ।
-
-**तथेति ।**  
-बाह्ये व्यवहार-विशेषासम्भवम् उक्त्वा देहे ऽपि तदसम्भवम् आह -  
-तथेति ।
-
-**अत्रेति ।**  
-उत्तरसूत्रम् अवतारयति -  
-अत्रेति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इङ्गु सॊल्गिऱाऩ् "अवैगळिल् ऒव्वॊऩ् ऱैयुम् मूऩ्ऱु मूऩ्ऱाग सॆय्दार्” ऎऩ्ऱु वित्तियास मऩ्ऩियिल् पॊदुवागच् चॊल्वदाल् पूदम्, पौदिगम् ऎल्लामे मूऩ्ऱागच् चॆय्यप्पट्टदु ऎऩ्ऱाल्, अप्पॊऴुदु “इदु तेजस्, इदु अप्पु, इदु अऩ्ऩम्” ऎऩ्ऱु कुऱिप्पिट्टुच् चॊल्वदु ऎदऩाल् एऱ्पट्टदु? अप्पडिये सरीरत्तिल् साप्पिट्ट अऩ्ऩत्तिऩुडैय कार्यम् इन्द मांसम् मुदलियदु, कुडित्त जलत्तिऩ् कार्यम् इन्द रत्तम् मुदलियदु, साप्पिट्ट तेजसिऩ् कार्यम् इन्द ऎलुम्बु मुदलियदु, ऎऩ्बदुम् ऎदिऩाल् एऱ्पट्टदु? इव्विषयत्तिल् सॊल्लप्पडुगिऱदु-
 </details>
 </details>
 
@@ -1174,6 +1097,21 @@ By the word "but" is refuted the objection raised. The abstract noun from viśe�
 तुशब्देन चोदितं दोषमपनुदति; विशेषस्य भावो वैशेष्यम् , भूयस्त्वमिति यावत्। सत्यपि त्रिवृत्करणे क्वचित्कस्यचिद्भूतधातोर्भूयस्त्वमुपलभ्यते — अग्नेस्तेजोभूयस्त्वम् , उदकस्याब्भूयस्त्वम् , पृथिव्या अन्नभूयस्त्वम् इति। व्यवहारप्रसिद्ध्यर्थं चेदं त्रिवृत्करणम्। व्यवहारश्च त्रिवृत्कृतरज्जुवदेकत्वापत्तौ सत्याम् , न भेदेन भूतत्रयगोचरो लोकस्य प्रसिध्येत्। तस्मात्सत्यपि त्रिवृत्करणे वैशेष्यादेव तेजोबन्नविशेषवादो भूतभौतिकविषय उपपद्यते। ‘तद्वादस्तद्वादः’ इति पदाभ्यासः अध्यायपरिसमाप्तिं द्योतयति ॥ २२ ॥
 </details>
 
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+“आऩाल्” ऎऩ्ऱ सप्तत्तिऩाल् सॊऩ्ऩ तोषत्तै विलक्कुगिऱार्, विसेषत्तिऩ् तऩ्मै वैसेष्यम्। अदिगमायिरुक्कुम् तऩ्मै ऎऩ्ऱु तात्पर्यम्। त्रिविरुत्करणम् सॆय्दबोदिलुम् “अक्ऩिक्कु तेजस् अदिगमाय् इरुक्कुम् तऩ्मै, जलत्तिऱ्कु अप्पु अदिगमायिरुक्कुम् तऩ्मै, पिरुदिवीक्कु अऩ्ऩम् अदिगमायिरुक्कुम् तऩ्मै” ऎऩ्ऱु सिल विडत्तिल् सिल पूद तादुविऱ्कु अदिगमायिरुक्कुम् तऩ्मै काणप्पडुगिऱदु। इन्द मूऩ्ऱागच् चॆय्वदु व्यवहारम् सित्तिप्पदऱ्काग, मूऩ्ऱागच् चॆय्यप्पट्ट कयिऱु पोल ऒऩ्ऱु सेर्न्दिरुक् कुमाऩाल् मूऩ्ऱु पूदङ्गळैयुम् विषयमायुळ्ळ व्यवहारम् वेऱ्ऱुमैयुडऩ् उलगत्तिल् सित्तिक्कादु। आगैयाल् त्रिविरुत्करणम् इरुन्दबोदिलुम्, अदिगमायिरुक्कुम् तऩ्मैयिऩालेये तेजस्, अप्पु, अऩ्ऩम् ऎऩ्ऱु विसेषमाग सॊल्वदु पूदबौदिग विषयमाय् पॊरुन्दुगिऱदु।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+“अव्विदम् सॊल्वदु, अव्विदम् सॊल्वदु” ऎऩ्ऱु वार्त्तैगळै तिरुम्बच् चॊल्वदु अत्यायत्तिऩ् मुडिवैक् काट्टुगिऱदु।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इरण्डावदु अत्यायत्तिऩ् नाऩ्गावदु पादम् मुऱ्ऱुम्। इरण्डावदु अत्यायम् मुऱ्ऱुम्।
+</details>
+
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 त्रिवृत्-करणाविशेषे ऽपि यस्य च यत्र भूयस्त्वं तेन तस्य व्यपदेश इत्य् अर्थः ॥ २२ ॥  
@@ -1195,34 +1133,36 @@ By the word "but" is refuted the objection raised. The abstract noun from viśe�
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**तुशब्देनेति ।**  
-तद् अक्षराणि व्याचष्टे -  
-तुशब्देनेति ।
+अविशेषेण सर्वेषां त्र्यात्मकत्वे कथमन्नादिशब्दवाच्यतेति चोदयति -  
+**अत्रेति ।**
 
-**सत्यपीति ।**  
+बाह्ये व्यवहारविशेषासम्भवमुक्त्वा देहेऽपि तदसम्भवमाह -  
+**तथेति ।**
+
+उत्तरसूत्रमवतारयति -  
+**अत्रेति ।**
+
+तदक्षराणि व्याचष्टे -  
+**तुशब्देनेति ।**
+
 भूयस्त्वं विवृणोति -  
-सत्यपीति ।
+**सत्यपीति ।**
 
-**अग्नेर् इति ।**  
-दृष्टं भूयस्त्वम् उदाहरति -  
-अग्नेर् इति ।
+दृष्टं भूयस्त्वमुदाहरति -  
+**अग्नेरिति ।**
 
-**व्यवहारेति ।**  
-अफलत्वाद् अप्रतिपाद्यं त्रिवृत्-करणम् इत्याशङ्क्याह -  
-व्यवहारेति ।
+अफलत्वादप्रतिपाद्यं त्रिवृत्करणमित्याशङ्क्याह -  
+**व्यवहारेति ।**
 
-**व्यवहारश् चेति ।**  
-एकैक-भूत-गोचरत्वेनापि व्यवहारस्य सुकरत्वान्न तादर्थ्येन त्रिवृत्-करणम् इत्य् आशङ्क्याह -  
-व्यवहारश् चेति ।  
-केवल-भूत-तन्मात्राणाम् इन्द्रियागोचरत्वात् तद् अर्थं तद् उक्तिर् इत्यर्थः ।
+एकैकभूतगोचरत्वेनापि व्यवहारस्य सुकरत्वान्न तादर्थ्येन त्रिवृत्करणमित्याशङ्क्याह -  
+**व्यवहारश्चेति ।**  
+केवलभूततन्मात्राणामिन्द्रियागोचरत्वात्तदर्थं तदुक्तिरित्यर्थः ।
 
-**तस्माद् इति ।**  
-उक्तम् अनूद्यावशिष्टं भागं व्याचष्टे -  
-तस्माद् इति ।
+उक्तमनूद्यावशिष्टं भागं व्याचष्टे -  
+**तस्मादिति ।**
 
-**तद् वाद इति ॥ २२ ॥**  
-विरोध-समाधिमुपसंहरन्पदाभ्यासस्य तात्पर्यम् आह -  
-तद् वाद इति ॥ २२ ॥
+विरोधसमाधिमुपसंहरन्पदाभ्यासस्य तात्पर्यमाह -  
+**तद्वाद इति ॥ २२ ॥**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -1234,21 +1174,6 @@ By the word "but" is refuted the objection raised. The abstract noun from viśe�
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 प्रकटार्थविवरणम् दनुपलम्भाच्चानुभावज्ञानाएदयो न भवेत् ; “सर्वे प्राणा अनूत्क्रामन्ति” इति च श्रुतिर्विरुध्येत । अतः करणत्वाच्चक्षुरादिवच्छ्रोत्रस्यापि सावयवत्वादिसिद्धिः । न च वीचीसन्तानन्यायावतारो दूरस्थशब्दानुभवात् ; दिक्कसम्बन्धानुपपत्तिस्तु श्रोत्रदेशोपलम्भे समाना । या चाप्राप्यकारीणीन्द्रियाणीति सुगतानां कल्पना साप्यसङ्गतैव । विमतं प्राप्यकारि, बाह्येन्द्रियत्वात्, त्वगिन्द्रियवत् । गोलकमात्रस्येन्द्रियत्वे च सर्पादीनां तद्विरहिणां अनुपलम्भप्रसङ्गः ; अत एव तच्छक्तिपक्षोऽप्यसङ्गतः । कल्पनालाघवात्तदाश्रयणे जीवस्यैव क्रमकार्यनेकशक्तिकल्पनं ततो लघीयः । तस्मात् आगमप्रामाण्यात् भौतिकानीन्द्रियाण्यभ्युपगन्तव्यानीत्यलम् ॥ “आशङ्कितं कंचिद्दोषं परिहरिष्यन्” इत्युक्तम् । तामाशङ्कामाह — अत्राहेत्यादिना ॥ परिहारसूत्रमवतारयति—अत्रोच्यत इति ॥ वैशेष्यात्तु तद्वादस्तद्वादः ॥ न केवलमनुभवसिद्धं भूयस्त्वम् , त्रिवृत्करणप्रयोजनसिद्ध्यनुपपत्तिगम्यं
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-“आऩाल्” ऎऩ्ऱ सप्तत्तिऩाल् सॊऩ्ऩ तोषत्तै विलक्कुगिऱार्, विसेषत्तिऩ् तऩ्मै वैसेष्यम्। अदिगमायिरुक्कुम् तऩ्मै ऎऩ्ऱु तात्पर्यम्। त्रिविरुत्करणम् सॆय्दबोदिलुम् “अक्ऩिक्कु तेजस् अदिगमाय् इरुक्कुम् तऩ्मै, जलत्तिऱ्कु अप्पु अदिगमायिरुक्कुम् तऩ्मै, पिरुदिवीक्कु अऩ्ऩम् अदिगमायिरुक्कुम् तऩ्मै” ऎऩ्ऱु सिल विडत्तिल् सिल पूद तादुविऱ्कु अदिगमायिरुक्कुम् तऩ्मै काणप्पडुगिऱदु। इन्द मूऩ्ऱागच् चॆय्वदु व्यवहारम् सित्तिप्पदऱ्काग, मूऩ्ऱागच् चॆय्यप्पट्ट कयिऱु पोल ऒऩ्ऱु सेर्न्दिरुक् कुमाऩाल् मूऩ्ऱु पूदङ्गळैयुम् विषयमायुळ्ळ व्यवहारम् वेऱ्ऱुमैयुडऩ् उलगत्तिल् सित्तिक्कादु। आगैयाल् त्रिविरुत्करणम् इरुन्दबोदिलुम्, अदिगमायिरुक्कुम् तऩ्मैयिऩालेये तेजस्, अप्पु, अऩ्ऩम् ऎऩ्ऱु विसेषमाग सॊल्वदु पूदबौदिग विषयमाय् पॊरुन्दुगिऱदु।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-“अव्विदम् सॊल्वदु, अव्विदम् सॊल्वदु” ऎऩ्ऱु वार्त्तैगळै तिरुम्बच् चॊल्वदु अत्यायत्तिऩ् मुडिवैक् काट्टुगिऱदु।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इरण्डावदु अत्यायत्तिऩ् नाऩ्गावदु पादम् मुऱ्ऱुम्। इरण्डावदु अत्यायम् मुऱ्ऱुम्।
 </details>
 </details>
 

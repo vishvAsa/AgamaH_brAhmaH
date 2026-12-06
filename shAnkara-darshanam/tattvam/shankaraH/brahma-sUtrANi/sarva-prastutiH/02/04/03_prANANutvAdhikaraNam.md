@@ -15,15 +15,6 @@ title = "०३ प्राणाणुत्वाधिकरणम्"
 7. And (they are) minute.
 </details>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-Now is being added another characteristic of the organs themselves. These organs, that are being considered, are also to be known as atomic. The atomicity of the organs consists in their being fine (beyond sight and touch) and limited (of a medium size); but they are not like the ultimate atoms, for that would make their activities over the entire body impossible. These organs are subtle; for if they were gross, they would have been perceived by people near a dying man, when they come out of the body like a snake out of its hole. And these organs are limited in size; for if they be all-pervasive, it will set at naught the Vedic texts speaking of their departure from and coming back (to the body); and in that case, it will not be established that "the soul comes to have such appellations because of the dominance of the modes of the intellect"footnote{If the organs be all-pervasive, then it cannot be proved that the soul comes to be considered as atomic owing to its association with the organs.} (B. S. II. iii. 29).
-
-Opponent: Even though the organs be all-pervasive, they can function only in the body.
-
-Vedāntin: Not so, for it is reasonable to hold that every function is a karaṇa (i.e. an organ for the soul); for according to us, whatever (in the body) performs a function is itself a karaṇa, call it a function or something else (a function or a functionary).footnote{The organs are the karaṇas, which term is defined as a cause serving best to produce the effect. For instance the eye is a karaṇa of vision, and hands of grasping.} That being the case, the contention would centre round a mere term. Hence it would be useless to fancy that the organs are all-pervasive. Thus we assert that these organs are subtle and limited in size.
-</details>
-
 <details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
 
 And (they are) minute.
@@ -56,6 +47,13 @@ The organs are minute. ‘Minute’ does not mean atomic, but fine and limited i
 वायुक्रियाभ्यां तद्भेदः करणानामिवाणुता
 </details>
 
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्रोत्क्रान्त्यादिश्रुतेः ऽप्राणाः सर्वेऽनन्ताःऽ इतीन्द्रियविभुत्वश्रुत्या विरोधोऽस्ति न वेति सन्देहे विरोधोऽस्तीति पूर्वः पक्षः । सिद्धान्तस्तु इमे प्राणा अणवः परिच्छिन्नाः इन्द्रियाग्राह्यत्वेन सूक्ष्मत्वाद् विभुत्वश्रुतेरुपासनापरत्वाच्च तयोत्क्रान्त्यादिश्रुतेर्विरोध इति सिद्धम् ।
+४ प्राणश्रेष्ठ्याधिकरणम्
+इत्थं मुख्यप्राणातिरिक्तप्राणानां सृप्त्यादिकं शिष्ट्वा मुख्येऽपि प्राणे प्रथमाधिकरणन्यायमतिदिशति—
+</details>
+
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अत्र साङ्ख्यानाम् आहङ्कारिकत्वाद् इन्द्रियाणाम् अहङ्कारस्य च जग्नामण्डल-व्यापित्वात् सर्व-गताः प्राणाः ।  
@@ -86,8 +84,8 @@ The organs are minute. ‘Minute’ does not mean atomic, but fine and limited i
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-एकादश-प्राणानाम् उत्क्रान्तिर् उक्ता सा न मुख्या तेषां व्यापित्वाद् इत्याशङ्क्याह -  
-अणवश् चेति ।
+एकादशप्राणानामुत्क्रान्तिरुक्ता सा न मुख्या तेषां व्यापित्वादित्याशङ्क्याह -  
+**अणवश्चेति ।**
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
@@ -106,33 +104,12 @@ The organs are minute. ‘Minute’ does not mean atomic, but fine and limited i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-Vedāntin: To this the reply is being given:
-</details>
-
-<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
-
-But hands etc. (are also referred to as sense-organs in scriptural texts). Since this is a fact, therefore (it is) not like this (i.e. they are not merely seven in number).
-
-हस्तादयः Hands etc. तु but स्थिते being a fact अतः therefore न not एवम् like this.
-
-‘But’ refutes the view of the previous Sutra. “The hands are the Graha (organs)” etc. (Brih. 3. 2. 8). Such texts show that the hands etc. are additional sense-organs. Therefore to the seven already enumerated, viz. eyes, nose, ears, tongue, touch, speech, and inner organ, four others, viz. hands, feet, anus, and the organ of generation, have to be added. In all, therefore, there are eleven organs. The different modifications of the inner organ, viz. mind, intellect, ego, and Chitta (memory), are not separate organs, and therefore cannot raise the number beyond eleven, which is therefore the number fixed. These are : the five organs of knowledge, the five organs of action, and the inner organ.
-</details>
-
 <details><summary>मूलम्</summary>
 
 व्यापीन्यणूनि वाऽक्षाणि साङ्ख्या व्यापित्वमूचिरे ॥  
 वृत्तिलाभस्तत्र तत्र देहे कर्मवशाद्भवेत् ॥ ५ ॥  
 देहस्थवृत्तिमद्भागेष्वेवाक्षत्वं समाप्यताम् ॥  
 उत्क्रान्त्यादिश्रुतेस्तानि ह्यणूनि स्युरदर्शनात् ॥ ६ ॥
-</details>
-
-<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
-
-अत्रोत्क्रान्त्यादिश्रुतेः ऽप्राणाः सर्वेऽनन्ताःऽ इतीन्द्रियविभुत्वश्रुत्या विरोधोऽस्ति न वेति सन्देहे विरोधोऽस्तीति पूर्वः पक्षः । सिद्धान्तस्तु इमे प्राणा अणवः परिच्छिन्नाः इन्द्रियाग्राह्यत्वेन सूक्ष्मत्वाद् विभुत्वश्रुतेरुपासनापरत्वाच्च तयोत्क्रान्त्यादिश्रुतेर्विरोध इति सिद्धम् ।
-४ प्राणश्रेष्ठ्याधिकरणम्
-इत्थं मुख्यप्राणातिरिक्तप्राणानां सृप्त्यादिकं शिष्ट्वा मुख्येऽपि प्राणे प्रथमाधिकरणन्यायमतिदिशति—
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -169,24 +146,27 @@ The author of the Sūtras adds another characteristic quality of the prāṇas. 
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-But hands and other prāṇas are mentioned in the Upaniṣads in addition to the seven prāṇas in such texts as, "The hands indeed are the grahas; they are controlled by the atigraha, work, for one does work with the hands" (Bṛ. III. ii. 8). "It being established" that there is an excess over seven, it is even possible to justify the number seven by considering it to be included in the greater number. When there is a dispute about a smaller and a greater number, the greater number should be accepted, for the smaller one can be accommodated within the greater; but not so can the greater be accommodated within the smaller. Hence it is not to be thought that the prāṇas must be seven in number in keeping with the logic of preferring the less (in conformity with the law of parsimony). Rather those prāṇas should be eleven only, in accordance with the (greater) number occurring later. In support of this, the text was quoted: "The ten organs in the human body with the ātmā, as the eleventh" (Bṛ. III. ix. 4). By the word ātmā, we are to understand the internal organ (mind), for the context is of the organs (and not of the Self which is the usual meaning of ātmā).
-
-Opponent: Were not numbers greater than eleven, viz twelve and thirteen cited by us?
-
-Vedāntin: Truly they were cited; but there are no such objects (or functions) over and above eleven, for the sake of which one would have to posit more organs. The five sense-objects are sound, touch, colour, taste, and smell; and there are five sense-organs (ear, skin, eye, tongue, and nose) for their perception. The five activities are speaking, grasping, walking, ejecting, and enjoying, for which are the five motor-organs. And the mind which has to deal with all the objects and which operates over all the three periods of time is but one having various functions. According to the difference of these functions, that same internal organ is sometimes referred to by various names, viz mind, intellect, mind-stuff (memory), and egoism, as though these are quite different. Thus it is that after enumerating the different functions starting with desire, the Upaniṣad says: “(Desire, resolve, doubt, faith, want of faith, steadiness, unsteadiness, shame, intelligence, and fear)—all these are but the mind” (Bṛ. I. v. 3). Moreover, one who would consider the seven organs (two eyes, two ears, two nostrils, and tongue) in the head to be the only organs, would really accept four organs (of seeing, hearing, smelling, and talking); for though they are really four, they become manifested in different places and are then counted as seven, viz two ears, two eyes, two nostrils, and one tongue. It cannot be asserted that the other organs are but the different functions of these four, for the functions of the (motor-organs like) hands etc. belong altogether to a different class. Similarly in the text, “Nine indeed are the prāṇas in a man, the tenth is the navel” (Tai. S. VII. v. 1.2), the prāṇas are numbered as ten from the point of view of the orifices in the body, but not from the point of view of the difference in the nature of the organs, which fact becomes clear from the statement, “The navel is the tenth.” For no such organ as the navel is recognized anywhere. But for the chief vital force, the navel, too, is a special place of residence, and hence it is said that the navel is the tenth. Some organs are counted somewhere for the sake of meditation (Tai. S. V. i. 7.1), whereas elsewhere they are counted by way of illustrating (some point in view) (as in Bṛ. III. ii. 1). Thus since the counting of the organs follows diverse patterns, one has to consider what point of view is involved in a particular statement. The final conclusion that stands established, however, is that the mention of the prāṇas as eleven is authoritative, since that conforms to the objects (or functions) of the organs.
-
-Here is an alternative way of explaining the two aphorisms:
-
-Opponent: The prāṇas (organs) must be seven in number, since the Upaniṣad mentions the departure of seven only (at the time of death) in the text, “When it (the soul) departs, the vital force follows; when the vital force departs all the (sense-) organs follow” (Bṛ. IV. iv. 2).
-
-Objection: Is not the word “all” also mentioned there? Why is it asserted that the seven organs alone depart?
-
-Opponent: The answer is given in, “because there is such a specification”. The relevant seven organs alone, counting from the eyes to the skin, are “specified”, that is to say, dealt with here one by one by making the start with, “[When this (soul) becomes weak and senseless, as it were, the organs come to it] … When the presiding deity of the eye turns back from all sides, the man fails to notice colour. The eye becomes united (with the subtle body); then people say, ‘He does not see’” (Bṛ. IV. iv. 1-2). Besides, the word “all” refers to all that is relevant (to the context). Thus when it is said, “All the Brāhmaṇas have to be fed”, the invited Brāhmaṇas, who form the subject of the speech, are alone meant by the word “all” and not the others (who are uninvited). Similarly in the present context, the seven prāṇas which are under discussion (viz the organs of vision, smell, speech, enjoyment, hearing, thinking, touch) are referred to by the word “all”, but not the others.
+Now is being added another characteristic of the organs themselves. These organs, that are being considered, are also to be known as atomic. The atomicity of the organs consists in their being fine (beyond sight and touch) and limited (of a medium size); but they are not like the ultimate atoms, for that would make their activities over the entire body impossible. These organs are subtle; for if they were gross, they would have been perceived by people near a dying man, when they come out of the body like a snake out of its hole. And these organs are limited in size; for if they be all-pervasive, it will set at naught the Vedic texts speaking of their departure from and coming back (to the body); and in that case, it will not be established that "the soul comes to have such appellations because of the dominance of the modes of the intellect"footnote{If the organs be all-pervasive, then it cannot be proved that the soul comes to be considered as atomic owing to its association with the organs.} (B. S. II. iii. 29).
 </details>
 
 <details><summary>मूलम्</summary>
 
 अधुना प्राणानामेव स्वभावान्तरमभ्युच्चिनोति। अणवश्चैते प्रकृताः प्राणाः प्रतिपत्तव्याः। अणुत्वं चैषां सौक्ष्म्यपरिच्छेदौ, न परमाणुतुल्यत्वम् , कृत्स्नदेहव्यापिकार्यानुपपत्तिप्रसङ्गात् — सूक्ष्मा एते प्राणाः, स्थूलाश्चेत्स्युः — मरणकाले शरीरान्निर्गच्छन्तः, बिलादहिरिव, उपलभ्येरन् म्रियमाणस्य पार्श्वस्थैः। परिच्छिन्नाश्चैते प्राणाः, सर्वगताश्चेत्स्युः — उत्क्रान्तिगत्यागतिश्रुतिव्याकोपः स्यात् , तद्गुणसारत्वं च जीवस्य न सिध्येत् ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+(इन्दिरियङ्गळ् अणुवा। अदावदु मिगच्चिऱिय वैगळा अल्लदु वियाबगमा ऎङ्गुमुळ्ळवैगळा ऎऩ्ऱु सन्देहम्। इन्दिरियङ्गळ् ऎङ्गुमुळ्ळवै ऎऩ्ऱु पूर्वबक्षम्। इदु साङ्ग्यर्गळिऩ् पक्षम्। सुरुदिये इनदिरियङ्गळै अनन्दम् ऎऩ्ऱु कूऱुगिऱदु। इन्दिरि यङ्गळ् ऎङ्गुमिरुप्पदाल् मरण कालत्तिल् अवै सरीरत्तै विट्टु वॆळिये पोवदागच् चॊल्वदु सरियल्ल। इन्दिरियङ्गळ् ऎङ्गुमिरुन्दालुम् जीवऩ् सॆय्द कर्माविऩ् पलऩै अऩुबविप्पदऱ्काग सरीर पिरदेसत्तिल् मट्टुम्दाऩ् सॆयल्बडुगिऱदु। मऱ्ऱ इडङ्गळिल् सॆयल्बडुवदु इल्लै ऎऩ्बदु साङ्ग्यर्गळिऩ् अबिप्पिरायम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इन्दिरियङ्गळ् अणुक्कळ् ऎऩ्ऱु सित्तान्दम्। अऱिय मुडियामल् सूक्ष्ममायिरुप्पदाल् अणु ऎऩ्ऱु सॊल्लप्पडुगिऱदे तविर परमाणु ऎऩ्ऱु अर्त्तमल्ल। मत्यम परिमाणम्दाऩ्। परमाणुवाग इरुन्दाल् सरीरम् मुऴुवदुम् कुळिर्च्चि तॆरियादु, स्तूलमाग इरुन्दाल् इन्दिरियङ्गळ् सरीरत्तै विट्टु वॆळिये पोवदैक् काणमुडियुम्। सुरुदियिल् मरण कालत्तिल् इन्दिरियङ्गळ् सरीरत्तै विट्टुक्किळम्बुवदाग कूऱियिरुप्पदाल् सर्वगदम् अल्ल। सरीरत्तिल् मट्टुम्दाऩ् इन्दिरियङ्गळ् उळ्ळऩ ऎऩ्ऱु सॊल्लिविडलामे। सॆयल्बडामलेये सरीरत्तिऱ्कु वॆळियिलुम् इन्दिरियम् उळ्ळदु ऎऩ्ऱु कल्बिप्पदिल् यादु पिरयोजऩम्? उबासऩम् सॆय्वदऱ् काग इन्दिरियङ्गळै अनन्दम् ऎऩ्ऱु कल्बित्तु सुरुदि कूऱुगिऱदु। इदु वास्तवमल्ल। इन्दिरियङ्गळ् सरीरत्तैविट्टु वॆळिये पोवदैक् कॊण्डुदाऩ् इन्द उबादिगळ् मूलम् ऎङ्गुम् निऱैन्द जीवऩ् सरीरत्तै विट्टु वेऱुसरीरत्तिऱ्कुप् पोगिऱाऩ् ऎऩ्ऱु कूऱप्पडुगिऱदु उबादिगळाऩ इन्दिरियङ्गळ् सर्वगद माऩाल् अवैगळ् वॆळिये पोगमुडियादु। अप्पॊऴुदु जीवऩ् सरीरत्तै विट्टु किळम्बिप् पोगिऱाऩ् ऎऩ्बदु असङ्गदमागिविडुम्। आगैयाल् इन्दिरियङ्गळ् वियाबग मल्ल। मत्यमबरिमाणमुळ्ळवै ताऩ् ऎऩ्ऱु सित्तान्दम्)।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इप्पॊऴुदु पिराणऩ्गळुक्के वेऱु स्वबा वत्तैच् चेर्त्तुच् चॊल्लुगिऱार्। इन्द पिरगिरुदमायुळ्ळ पिराणऩ्गळ् अणुक्कळ् ऎऩ्ऱुम् अऱियवेण्डियवै। इवैगळुडैय अणुत्तऩ्मै ऎऩ्बदु सूक्ष्ममायि रुप्पदुम् अळवुक्कुट्पट्टदुम्दाऩ् परमाणुवुक्कु समाऩ मायिरुप्पदु अल्ल, सरीरम् मुऴुवदुम् वियाबिक्कुम् सॆयल् पॊरुत्तमिल्लामल् पोय्विडुमादलाल्। इन्द पिराणऩ् कळ् सूक्ष्ममाय् उळ्ळवै, स्तूलमायिरुक्कुमेया ऩाल्, मरण समयत्तिल् सरीरत्तिलिरुन्दु वॆळिये पोगिऱवैगळ्, पॊन्दिलिरुन्दु पाम्बु पोल, इऱक्किऱ वऩुक्कुप् पक्कत्तिलुळ्ळवर्गळाल् पार्क्कप्पडवेण्डुम्। इन्द पिराणऩ्गळ् अळवुक्कुळ्बट्टवैगळुम्दाऩ् ; ऎङ्गुमुळ्ळवैगळाग इरुक्कुमेयाऩाल्, वॆळिक् किळम्बुवदु पोवदु, वरुवदु, इवैगळैच् चॊल्लुम् सुरुदिगळुक्कुक् कॆडुदल् एऱ्पडुम्। जीवऩुक्कुम् अदऩ् कुणत्तै सारमायुडैयदाऩ तऩ्मै सित्तिक्कादु।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -213,59 +193,35 @@ Opponent: The answer is given in, “because there is such a specification”. T
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
+सङ्क्षेपतोऽधिकरणतात्पर्यमाह -  
 **अधुनेति ।**  
-सङ्क्षेपतो ऽधिकरण-तात्पर्यम् आह -  
-अधुनेति ।  
-उत्पत्ति-सङ्ख्याश्रुत्य्-अविरोधोक्त्य्-अनन्तरं परिमाण-श्रुति-विरोधो निरस्यत इत्य् अर्थः ।
+उत्पत्तिसङ्ख्याश्रुत्यविरोधोक्त्यनन्तरं परिमाणश्रुतिविरोधो निरस्यत इत्यर्थः ।
 
-**अणवश्चैत इति ।**  
-उक्त-प्राणानाम् उत्क्रान्त्य्-आनन्त्य-श्रुतिभ्यां परिच्छिन्नत्व-विभुत्व-सन्देहे सिद्धान्तं तावद् आह -  
-अणवश्चैत इति ।
+उक्तप्राणानामुत्क्रान्त्यानन्त्यश्रुतिभ्यां परिच्छिन्नत्वविभुत्वसन्देहे सिद्धान्तं तावदाह -  
+**अणवश्चैत इति ।**
 
-**अणुत्वं चेति ।**  
-अत्रोत्क्रान्त्यानन्त्य-श्रुत्योर् अविरोधेन परिच्छिन्न-प्राण-कारणे ब्रह्मणि समन्वय-स्थापनात् पादादि-सङ्गतिः ।  
-पूर्व-पक्षे दर्शित-श्रुत्योर् मिथो-विरोधाद् उक्ते ब्रह्मणि समन्वयासिद्धिः ।  
-सिद्धान्ते तदविरोधात् तत्-सिद्धिः ।  
-अणु-शब्दात् परमाणु-परिमाणत्वं प्राप्तं प्रत्याह -  
-अणुत्वं चेति ।
+अत्रोत्क्रान्त्यानन्त्यश्रुत्योरविरोधेन परिच्छिन्नप्राणकारणे ब्रह्मणि समन्वयस्थापनात्पादादिसङ्गतिः । पूर्वपक्षे दर्शितश्रुत्योर्मिथोविरोधादुक्ते ब्रह्मणि समन्वयासिद्धिः । सिद्धान्ते तदविरोधात्तत्सिद्धिः । अणुशब्दात्परमाणुपरिमाणत्वं प्राप्तं प्रत्याह -  
+**अणुत्वं चेति ।**
 
-**कृत्स्नेति ।**  
-सौक्ष्म्यं द्रव्याणाम् उद्भूत-रूप-स्पर्शानाधारत्वम् ।  
-परिच्छेदो मध्यम-परिमाणत्वम् ।  
-परमाणु-तुल्यत्वमेवाणुत्वं किं न स्यात् , तत्राह -  
-कृत्स्नेति ।
+सौक्ष्म्यं द्रव्याणामुद्भूतरूपस्पर्शानाधारत्वम् । परिच्छेदो मध्यमपरिमाणत्वम् । परमाणुतुल्यत्वमेवाणुत्वं किं न स्यात् , तत्राह -  
+**कृत्स्नेति ।**
 
-**सूक्ष्मा इति ।**  
 सौक्ष्म्यं प्रपञ्चयति -  
-सूक्ष्मा इति ।
+**सूक्ष्मा इति ।**
 
-**परिच्छिन्नाश् चेति ।**  
 परिच्छेदं साधयति -  
-परिच्छिन्नाश् चेति ।
+**परिच्छिन्नाश्चेति ।**
 
-**तद् गुणेति ।**  
-विभुत्वे चेन्द्रियाणाम् अन्तःकरणावच्छेदाद् अणुत्वमात्मनो यद् उत्क्रान्त्य्-अधिकरणे सिद्धं तद् अपि न सिध्येद् इत्याह -  
-तद् गुणेति ।
+विभुत्वे चेन्द्रियाणामन्तःकरणावच्छेदादणुत्वमात्मनो यदुत्क्रान्त्यधिकरणे सिद्धं तदपि न सिध्येदित्याह -  
+**तद्गुणेति ।**
+
+प्राणाः सर्वगताः, सर्वत्र दृष्टकार्यत्वात् , आकाशवदित्यनुमानात्सर्वेऽनन्ता इत्यादिश्रुतेश्च तेषां विभुत्वाद्देह एवाभिव्यक्तेश्च सर्वत्र दृष्ट्यप्रसङ्गात्कुतोऽणुत्वमिति पूर्वपक्षमाह -  
+**सर्वगतानामिति ।**
 </details>
 
 <details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
 
 संक्षेपतस्तात्पर्यमाह—अधुनेति ॥ उत्पत्तिसङ्ख्याविषयश्रुतिविप्रतिषेधः परिहृतः ; इदानीं परिमाणविषयश्रुतिविप्रतिषेधः परिह्रियत इत्यर्थः । उत्क्रान्त्यानन्त्यश्रुतिभ्यां परिच्छेदसर्वगतत्वसन्देहे सिद्धान्तमेव तावदुपक्रमते— अणवश्चैत इति ॥ अणुशब्दप्रयोगात् परमाणुपरिमाणत्वाशङ्कां प्राप्तां पराकरोति—अंणुत्वं चैषामिति ॥ सूक्ष्मत्वं नामानुद्भूतरूपस्पर्शत्वम्; परिच्छेदो मध्यमपरिमाणत्वम्; तदुभयं विवृणोति—सूक्ष्मा एत इत्यादिना ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-(इन्दिरियङ्गळ् अणुवा। अदावदु मिगच्चिऱिय वैगळा अल्लदु वियाबगमा ऎङ्गुमुळ्ळवैगळा ऎऩ्ऱु सन्देहम्। इन्दिरियङ्गळ् ऎङ्गुमुळ्ळवै ऎऩ्ऱु पूर्वबक्षम्। इदु साङ्ग्यर्गळिऩ् पक्षम्। सुरुदिये इनदिरियङ्गळै अनन्दम् ऎऩ्ऱु कूऱुगिऱदु। इन्दिरि यङ्गळ् ऎङ्गुमिरुप्पदाल् मरण कालत्तिल् अवै सरीरत्तै विट्टु वॆळिये पोवदागच् चॊल्वदु सरियल्ल। इन्दिरियङ्गळ् ऎङ्गुमिरुन्दालुम् जीवऩ् सॆय्द कर्माविऩ् पलऩै अऩुबविप्पदऱ्काग सरीर पिरदेसत्तिल् मट्टुम्दाऩ् सॆयल्बडुगिऱदु। मऱ्ऱ इडङ्गळिल् सॆयल्बडुवदु इल्लै ऎऩ्बदु साङ्ग्यर्गळिऩ् अबिप्पिरायम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इन्दिरियङ्गळ् अणुक्कळ् ऎऩ्ऱु सित्तान्दम्। अऱिय मुडियामल् सूक्ष्ममायिरुप्पदाल् अणु ऎऩ्ऱु सॊल्लप्पडुगिऱदे तविर परमाणु ऎऩ्ऱु अर्त्तमल्ल। मत्यम परिमाणम्दाऩ्। परमाणुवाग इरुन्दाल् सरीरम् मुऴुवदुम् कुळिर्च्चि तॆरियादु, स्तूलमाग इरुन्दाल् इन्दिरियङ्गळ् सरीरत्तै विट्टु वॆळिये पोवदैक् काणमुडियुम्। सुरुदियिल् मरण कालत्तिल् इन्दिरियङ्गळ् सरीरत्तै विट्टुक्किळम्बुवदाग कूऱियिरुप्पदाल् सर्वगदम् अल्ल। सरीरत्तिल् मट्टुम्दाऩ् इन्दिरियङ्गळ् उळ्ळऩ ऎऩ्ऱु सॊल्लिविडलामे। सॆयल्बडामलेये सरीरत्तिऱ्कु वॆळियिलुम् इन्दिरियम् उळ्ळदु ऎऩ्ऱु कल्बिप्पदिल् यादु पिरयोजऩम्? उबासऩम् सॆय्वदऱ् काग इन्दिरियङ्गळै अनन्दम् ऎऩ्ऱु कल्बित्तु सुरुदि कूऱुगिऱदु। इदु वास्तवमल्ल। इन्दिरियङ्गळ् सरीरत्तैविट्टु वॆळिये पोवदैक् कॊण्डुदाऩ् इन्द उबादिगळ् मूलम् ऎङ्गुम् निऱैन्द जीवऩ् सरीरत्तै विट्टु वेऱुसरीरत्तिऱ्कुप् पोगिऱाऩ् ऎऩ्ऱु कूऱप्पडुगिऱदु उबादिगळाऩ इन्दिरियङ्गळ् सर्वगद माऩाल् अवैगळ् वॆळिये पोगमुडियादु। अप्पॊऴुदु जीवऩ् सरीरत्तै विट्टु किळम्बिप् पोगिऱाऩ् ऎऩ्बदु असङ्गदमागिविडुम्। आगैयाल् इन्दिरियङ्गळ् वियाबग मल्ल। मत्यमबरिमाणमुळ्ळवै ताऩ् ऎऩ्ऱु सित्तान्दम्)।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इप्पॊऴुदु पिराणऩ्गळुक्के वेऱु स्वबा वत्तैच् चेर्त्तुच् चॊल्लुगिऱार्। इन्द पिरगिरुदमायुळ्ळ पिराणऩ्गळ् अणुक्कळ् ऎऩ्ऱुम् अऱियवेण्डियवै। इवैगळुडैय अणुत्तऩ्मै ऎऩ्बदु सूक्ष्ममायि रुप्पदुम् अळवुक्कुट्पट्टदुम्दाऩ् परमाणुवुक्कु समाऩ मायिरुप्पदु अल्ल, सरीरम् मुऴुवदुम् वियाबिक्कुम् सॆयल् पॊरुत्तमिल्लामल् पोय्विडुमादलाल्। इन्द पिराणऩ् कळ् सूक्ष्ममाय् उळ्ळवै, स्तूलमायिरुक्कुमेया ऩाल्, मरण समयत्तिल् सरीरत्तिलिरुन्दु वॆळिये पोगिऱवैगळ्, पॊन्दिलिरुन्दु पाम्बु पोल, इऱक्किऱ वऩुक्कुप् पक्कत्तिलुळ्ळवर्गळाल् पार्क्कप्पडवेण्डुम्। इन्द पिराणऩ्गळ् अळवुक्कुळ्बट्टवैगळुम्दाऩ् ; ऎङ्गुमुळ्ळवैगळाग इरुक्कुमेयाऩाल्, वॆळिक् किळम्बुवदु पोवदु, वरुवदु, इवैगळैच् चॊल्लुम् सुरुदिगळुक्कुक् कॆडुदल् एऱ्पडुम्। जीवऩुक्कुम् अदऩ् कुणत्तै सारमायुडैयदाऩ तऩ्मै सित्तिक्कादु।
 </details>
 </details>
 
@@ -288,16 +244,24 @@ Hence we decide that the prāṇas are subtle and of limited size.
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Objection: Is not the intellect also counted (in Bṛ. IV. iv. 2) as the eighth? So how can it be said that the seven alone are enumerated?
+Opponent: Even though the organs be all-pervasive, they can function only in the body.
 
-Opponent: That is no defect; for although the mind and the intellect differ in their functions (of thinking and knowing), they have no substantial difference; and hence the number seven is justifiable. Therefore the prāṇas are seven only.
-
-Vedāntin: This being the position, we say: “But there are in evidence other organs like the hands etc. over and above the seven”, as mentioned in such texts as, “The two hands are the graha” etc. (Bṛ. III. ii. 8). This state of being a graha conveys the sense of bondage, implying that the embodied soul becomes bound down by this bondage called the graha (lit. one that grasps). That embodied soul is not bound down to a single body, for bondage exists equally in other bodies as well. So by implication this comes to mean that this bondage, called graha, moves over to other bodies as well. And in support of this is the Smṛti text: "He (the soul) becomes associated with the assemblage of eight,footnote{(i) The five vital forces, (ii) the five subtle elements, (iii) the five organs of actions, (iv) the five organs of perception, (v) the mind in its four aspects, (vi) ignorance, (vii) desire, and (viii) action.} counting from Prāṇa, which (eight) become its indicatory marks. One becomes bound when one is under their bondage, and free when liberated from them." This text shows that till liberation, the soul does not become dissociated from this bondage, called graha. And in the Praśna Upaniṣad of the Atharva Veda, where the organs and their objects are enumerated in the passage opening with, "the organ of sight, and the object of vision" (IV. 8), the organs (of action) like hands etc. are also enumerated along with their objects in a similar way in, "the hands and the objects grasped, sex and enjoyment, the organ of excretion and the excreta, the feet and the space trodden" (ibid.). Similarly, the text, "These are the ten organs in the human body, with the mind as the eleventh. When they depart from this mortal body, they make (one's relations) weep" (Bṛ. III. ix. 4), shows that the eleven organs leave the body (after death). And the word "all", being connected with the word prāṇas, indicates all the prāṇas, and hence it cannot be confined to the seven alone on the strength of the immediate topic; for a direct Vedic text is of higher authority than a topic. Even in the example, "All the Brāhmaṇas are to be fed", we should logically understand all the Brāhmaṇas on the earth, for that is the meaning of the word "all". But since the feeding of all is not possible, we understand by a figure of speech that the "all" implies all the invited Brāhmaṇas. But in the case under discussion there is no valid ground for restricting the meaning of "all". Therefore all the prāṇas are to be understood here by the word "all", though the seven are presented by way of illustration. Thus this is beyond criticism. Hence, the conclusion arrived at is that the prāṇas are eleven in number as gathered from the Vedic texts and in accordance with their function.
+Vedāntin: Not so, for it is reasonable to hold that every function is a karaṇa (i.e. an organ for the soul); for according to us, whatever (in the body) performs a function is itself a karaṇa, call it a function or something else (a function or a functionary).footnote{The organs are the karaṇas, which term is defined as a cause serving best to produce the effect. For instance the eye is a karaṇa of vision, and hands of grasping.} That being the case, the contention would centre round a mere term. Hence it would be useless to fancy that the organs are all-pervasive. Thus we assert that these organs are subtle and limited in size.
 </details>
 
 <details><summary>मूलम्</summary>
 
 सर्वगतानामपि वृत्तिलाभः शरीरदेशे स्यादिति चेत् , न, वृत्तिमात्रस्य करणत्वोपपत्तेः। यदेव हि उपलब्धिसाधनम् — वृत्तिः अन्यद्वा — तस्यैव नः करणत्वम् , संज्ञामात्रे विवादः इति करणानां व्यापित्वकल्पना निरर्थिका। तस्मात्सूक्ष्माः परिच्छिन्नाश्च प्राणा इत्यध्यवस्यामः ॥ ७ ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+ऎङ्गु मिरुन्दालुम् कूड सरीर पिरदेसत्तिल् सॆयल् एऱ्पडलामे ऎऩ्ऱाल्, अप्पडियल्ल। सॆयलुक्कु मात्तिरम्दाऩ् इन्दिरियत् तऩ्मै पॊरुन्दुमाऩदिऩाल्, अऱिवुक्कु सादऩम् ऎदुवो, सॆयलो, वेऱु ऎदुवो अदऱ्केदाऩ् ऎङ्गळुक्कु इन्दिरियत्तऩ्मै; पॆयर् मात्तिरत्तिल् विवादम् ऎऩ्बदाल् इन्दिरियङ्गळुक्कु वियाबिक्कुम् तऩ्मैयै कल्बिप्पदु पिरयोजऩमऱ्ऱदु।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+आगैयाल् पिराणऩ्गळ् सूक्ष्मङ्गळ् अळवुक्कु उट्पट्टवैगळ् ऎऩ्ऱु तीर्माऩिक्किऱोम्।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -309,39 +273,20 @@ Vedāntin: This being the position, we say: “But there are in evidence other o
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**सर्व-गतानाम् इति ।**  
-प्राणाः सर्वगताः, सर्वत्र दृष्ट-कार्यत्वात् , आकाशवद् इत्य् अनुमानात् सर्वे ऽनन्ता इत्यादि-श्रुतेश् च तेषां विभुत्वाद् देह एवाभिव्यक्तेश् च सर्वत्र दृष्ट्यप्रसङ्गात् कुतो ऽणुत्वम् इति पूर्वपक्षम् आह -  
-सर्व-गतानाम् इति ।
+हेतोरसिद्धेरुपासनापरत्वाच्च श्रुतेरिन्द्रियाणां विभुत्वे मानाभावाद्यद्वृत्तित्वेनेष्टं तदेवास्माकं साधकतमत्वात्करणमित्याह -  
+**नेत्यादिना ।**
 
-**नेत्यादिना ।**  
-हेतोरसिद्धेर् उपासनापरत्वाच् च श्रुतेर् इन्द्रियाणां विभुत्वे मानाभावाद् यद् वृत्तित्वेनेष्टं तद् एवास्माकं साधकतमत्वात् करणमित्याह -  
-नेत्यादिना ।
+तदेव स्पष्टयति -  
+**यदेवेति ।**
 
-**यद् एवेति ।**  
-तद् एव स्पष्टयति -  
-यद् एवेति ।
+वृत्तिमदेव करणं न वृत्तिमात्रमित्याशङ्क्या -  
+**अन्यद्वेति ।**
 
-**अन्य-द्वेति ।**  
-वृत्तिमद् एव करणं न वृत्ति-मात्रमित्याशङ्क्या -  
-अन्य-द्वेति ।
-
+वृत्तेर्वा वृत्तिमतो वा देहावच्छिन्नस्यैव वृत्तिसाधनस्य करणत्वे फलितमाह -  
 **इतीति ।**  
-वृत्तेर् वा वृत्तिमतो वा देहावच्छिन्नस्यैव वृत्ति-साधनस्य करणत्वे फलितम् आह -  
-इतीति ।  
-अनर्थिकेत्य् उपलक्षणम् अप्रामाणिकी चेति वाच्यम् ।
+अनर्थिकेत्युपलक्षणमप्रामाणिकी चेति वाच्यम् ।
 
-**तस्माद् इति ॥ ७ ॥**  
-साङ्ख्य-पक्षा-योगे फलितम् आह -  
-तस्माद् इति ॥ ७ ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-ऎङ्गु मिरुन्दालुम् कूड सरीर पिरदेसत्तिल् सॆयल् एऱ्पडलामे ऎऩ्ऱाल्, अप्पडियल्ल। सॆयलुक्कु मात्तिरम्दाऩ् इन्दिरियत् तऩ्मै पॊरुन्दुमाऩदिऩाल्, अऱिवुक्कु सादऩम् ऎदुवो, सॆयलो, वेऱु ऎदुवो अदऱ्केदाऩ् ऎङ्गळुक्कु इन्दिरियत्तऩ्मै; पॆयर् मात्तिरत्तिल् विवादम् ऎऩ्बदाल् इन्दिरियङ्गळुक्कु वियाबिक्कुम् तऩ्मैयै कल्बिप्पदु पिरयोजऩमऱ्ऱदु।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-आगैयाल् पिराणऩ्गळ् सूक्ष्मङ्गळ् अळवुक्कु उट्पट्टवैगळ् ऎऩ्ऱु तीर्माऩिक्किऱोम्।
+साङ्ख्यपक्षायोगे फलितमाह -  
+**तस्मादिति ॥ ७ ॥**
 </details>
 </details>

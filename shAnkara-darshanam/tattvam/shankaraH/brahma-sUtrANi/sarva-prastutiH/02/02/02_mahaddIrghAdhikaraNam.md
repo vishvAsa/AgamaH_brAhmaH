@@ -15,33 +15,6 @@ title = "०२ महद्दीर्घाधिकरणम्"
 11. Or (the world may originate from Brahman) as the great and the long originate from the short and the atomic.
 </details>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-The theory of Pradhāna as the cause of the universe has been demolished. Now it is the turn of the theory that the atoms are the cause. While on this task, we first meet the objection that can be fancied against the believers in Brahman by the believers in the atoms as the cause. In this matter the postulate of the Vaiśeṣika (atomist) is that the qualities inhering in the causal substance reproduce in the substance, constituting the product, (a set of) new qualities of the same class; for a white cloth is seen to be born out of the white yarns, but the contrary is not in evidence. Hence if intelligent Brahman be posited as the (material) cause of the universe, intelligence will inhere in it. But since this is not noticeable, intelligent Brahman cannot be the (material) cause of the universe. By following this line of argument of the atomists themselves, the aphorist shows that such a postulate is not invariably true:
-
-This is their (i.e. Vaiśeṣikas') process of creation. (During dissolution) the (ultimate) atoms continue for some time in their rudimentary state without producing any effect, but suitably possessed of the respective qualities of colour etc. Then under the influence of the merits and demerits (adṛṣṭa—unseen potential results of works) etc. of creatures aided by the conjunction (with one another) they begin creating all things starting from dyads; and the qualities of the causes produce new qualities in the effect. When two (ultimate) atoms create a dyad, the colours, viz white etc., inhering in the atoms, produce a new whiteness etc. in the dyad. But the special characteristic of the atoms, viz their inextension (i.e. atomicity) does not produce a new inextension; for it is postulated that a dyad comes to possess a new magnitude; for according to them a dyad is microscopic in size and has no length. When again two dyads produce a tetrad (combination of four atoms) the whiteness etc., inhering in the dyad, produce other whiteness etc. in a similar way. But the dyad-ness (i.e. microscopic size) and the lack of length, though inhering in the dyads, do not produce their counterparts; for their tenet is that a tetrad has an accretion of magnitude (or greatness) and length. The same line of argument is to be followed even if many atoms, or many dyads, or the atoms in combination with the dyads, produce an effect. Thus even as from the (ultimate) atoms, which are inextensive, arise dyads which are microscopic in size but have no length, and the triads which have both magnitude and length, or as from the microscopic and non-linear dyads are formed the triads having volume and length, but neither atomicity nor absence of length is reproduced, so also if the insentient universe emerges out of intelligent Brahman, what do you lose?
-
-You (the atomist) may, however, think thus: The resulting substance, a dyad for instance, is beset by an opposing magnitude; hence we do not admit that the atomicity etc. inherent in the cause (atom) produce any effect (in the dyad). But the universe is not beset by any other attribute, called insentience opposed to consciousness, owing to which the consciousness present in the cause (Brahman) could not produce another consciousness in the effect (universe). For there is no such (positive) attribute called unconsciousness (residing in the world) which is opposed to consciousness, unconsciousness being only a negation of consciousness. Hence consciousness being dissimilar to atomicity etc., it (consciousness) should perforce reproduce another consciousness (in the universe).
-
-Vedāntin: You should not think like that; for even as the atomicity etc., though present in the cause (atom), do not become the producers of atomicity etc., so also it can be in the case of consciousness. To this extent, both are on the same footing here.
-
-And it cannot be the case that atomicity etc. do not reproduce themselves because they are opposed by adverse magnitude; for the atomicity etc. can very well reproduce themselves before being opposed by any adverse magnitude (which has still to emerge), your view being that even when a thing is being produced it remains momentarily without any quantity, before the qualities actually come into being. It cannot be said that atomicity etc. become so very preoccupied with the production of other dimensions, that they do not reproduce the dimensions of their own class, it being understood by you that some things (e.g. duality) which are entirely different from these (atomicity etc.) produce the other dimensions. For the aphorisms of the Vaiśeṣikas run as follows: "Magnitude is produced from the multiplicity of the causes, the magnitude of the cause, and the abundance (i.e. a particular combination) of the cause"footnote{The magnitude of the triad follows from the multiplicity of the dyads; the magnitude of the pot follows from the magnitude of earth; and the volume of a large heap of cotton follows from the volume in the smaller heaps making it up.} (Vai. Sū. VII. i. 9); "But the atom is opposed to this"footnote{The imperceptible atom is opposed to magnitude which is perceptible; multiplicity and volume are also absent from the dyad. The idea of duality, present in God's mind resulting in relational judgment, is the cause of the duality in the dyad.} (Vai. Sū VII. i. 10); "Hereby are explained length and shortness" (Vai. Sū. VII. i. 17). It cannot be argued that owing to some peculiar disposition, multiplicity etc. alone of the causes are reproduced, but not so its atomicity etc., for when some other thing or quality is being produced, all the qualities of the cause are equally present (in the cause) through inherence. So it comes to this that just as atomicity does not reproduce itself in the effect, owing to its peculiar nature, so also can be the case with consciousness as well. This is how it is to be understood. And since it is noticed that entirely dissimilar things (and attributes) are produced from the combination of different things etc., there is no invariable rule that things (and attributes) of the same class alone are produced.
-
-Vaiśeṣika: When a substance is under discussion, it is improper to cite the illustration of a quality.
-
-Vedāntin: Not so, because the point sought to be emphasized by the illustration is merely the production of dissimilars. And there is no reason behind a rule that a substance must be illustrated by a substance alone or a quality by a quality. For even your aphorist cited a quality for illustrating a substance in the aphorism: "Since a conjunction between the perceptible and the imperceptible is imperceptible, nothing can exist that is a combination of the five elements" (Vai. Sū. IV. ii. 2). What is implied by the aphorist is this: Just as the quality, called conjunction, existing through the relation of inherence in the perceptible earth and the imperceptible space (when they combine), is not perceptible, similarly if the body inheres in (i.e. be a combination of) the perceptible and imperceptible five elements (as its material causes), it should not be perceived. But as a matter of fact the body is directly perceived. Hence it is not formed by the five elements. Here (in this illustration) conjunction is a quality and the body is a thing.
-
-Furthermore, it was elaborated under the aphorism, "But it is seen" (B. S. II. i. 6) that the effect can be dissimilar (to the cause).
-
-Opponent: If that be so, the present topic was anticipated there itself.
-
-Vedāntin: We say no, for that was an argument against the Sāṁkhyas, whereas this is against the Vaiśeṣikas.
-
-Opponent: Was not an extension of those arguments made to other systems as well under the aphorism, "Hereby are explained all the theories that are not accepted by the wise" (II. i. 12), the reasons being the same in both the cases?
-
-Vedāntin: That is true. Still at the commencement of the scrutiny of the Vaiśeṣika system, those very reasons are elaborated here with the help of illustrations accepted by themselves.
-</details>
-
 <details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
 
 (The world may originate from Brahman) even as the great and long (triad etc.) originate from the short (and the minute dyad) or (this kind of dyad) from the infinitesimal (atom).
@@ -121,15 +94,6 @@ The Sânkhyas having been refuted, the Vaiseshika philosophy is taken up in Sutr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
-
-And because (the Pradhâna) is not dependent (on anything), there being no extraneous agency besides it, (its activity and non-activity cannot be explained).
-
-व्यतिरेकानवस्थिते: There being no extraneous agency besides it च and अनपेक्षत्वात् because it is not dependent.
-
-The Pradhâna of the Sânkhyas being inert, it cannot of itself start to be active, or when once set in motion, cease to be active of itself. So in the absence of an intelligent guiding principle it is impossible for the Sânkhyas to explain creation and dissolution at the beginning and end of a cycle, which they admit. The only other principle besides the Pradhâna that they admit is the Purusha or soul, but according to them it is not an agent, for it is indifferent. All other principles which they admit including even Karma are but products of the Pradhâna and as such cannot have any determining effect on it. Hence their position launches them into a contradiction.
-</details>
-
 <details><summary>मूलम्</summary>
 
 नास्ति काणाददृष्टान्तः किं वाऽस्त्यसदृशोद्भवे ॥  
@@ -169,9 +133,19 @@ Herewith we have refuted the doctrine which holds the pradhāna to be the cause 
 We begin by refuting an objection raised by the atomists against the upholders of Brahman.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The theory of Pradhāna as the cause of the universe has been demolished. Now it is the turn of the theory that the atoms are the cause. While on this task, we first meet the objection that can be fancied against the believers in Brahman by the believers in the atoms as the cause. In this matter the postulate of the Vaiśeṣika (atomist) is that the qualities inhering in the causal substance reproduce in the substance, constituting the product, (a set of) new qualities of the same class; for a white cloth is seen to be born out of the white yarns, but the contrary is not in evidence. Hence if intelligent Brahman be posited as the (material) cause of the universe, intelligence will inhere in it. But since this is not noticeable, intelligent Brahman cannot be the (material) cause of the universe. By following this line of argument of the atomists themselves, the aphorist shows that such a postulate is not invariably true:
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रधानकारणवादो निराकृतः, परमाणुकारणवाद इदानीं निराकर्तव्यः। तत्रादौ तावत् — योऽणुवादिना ब्रह्मवादिनि दोष उत्प्रेक्ष्यते, स प्रतिसमाधीयते ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+पिरदाऩम् (जगत्तिऱ्कुक्) कारणमॆऩ्ऱु सॊल्लुम् वादम् निरागरिक्कप्पट्टुविट्टदु। इप्पॊऴुदु परमाणु कारणम् ऎऩ्ऱ वादम् निरागरिक्क वेण्डियदायिरुक्किऱदु। अदिल् मुदलिल् अणु कारणमॆऩ्ऱु सॊल्बवराल् पिरह्मम् कारणम् ऎऩ्ऱु सॊल्बवरिडम् ऎन्द तोषम् एऱ्ऱिच्चॊल्लप् पडुगिऱदो; अदऱ्कु समादाऩम् सॊल्लप्पडुगिऱदु।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -188,58 +162,22 @@ We begin by refuting an objection raised by the atomists against the upholders o
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**प्रधानेति ।**  
 वृत्तं कीर्तयति –  
-प्रधानेति ।  
-तस्य भ्रान्ति-मूलत्वात् तदीय-युक्ति-विरोधः समन्वयस्य नास्तीत्युक्तमित्य् अर्थः ।
+**प्रधानेति ।**  
+तस्य भ्रान्तिमूलत्वात् तदीययुक्तिविरोधः समन्वयस्य नास्तीत्युक्तमित्यर्थः ।
 
+वैशेषिकाधिकरणस्य तात्पर्यमाह -  
 **परमाण्विति ।**  
-वैशेषिकाधिकरणस्य तात्पर्यम् आह -  
-परमाण्विति ।  
-तस्य भ्रान्ति-मूलत्वोक्त्या तदीय-युक्ति-विरोधो निरस्यः समन्वयस्येत्यर्थः ।
+तस्य भ्रान्तिमूलत्वोक्त्या तदीययुक्तिविरोधो निरस्यः समन्वयस्येत्यर्थः ।
 
+तन्निराकरणस्यास्मिन्नधिकरणेऽभावात्किमनेनेत्याशङ्क्याह -  
 **तत्रेति ।**  
-तन्-निराकरणस्यास्मिन्नधिकरणे ऽभावात् किमनेनेत्याशङ्क्याह -  
-तत्रेति ।  
-स्व-पक्ष-दोष-निरासस्य स्मृति-पाद-सम्बन्धे ऽपि प्रधान-गुणानन्वयान्न चेज्जगत्तत्-प्रकृतिकं तर्हि ब्रह्म-विशेष-गुणानन्वयान्न तत्-प्रकृतिकम् अपि स्याद् इत्य-वान्तर-सङ्गतिलाभादिहेदमधिकरणम् इति भावः ।
-
-**तत्रेति ।**  
-स्व-पक्ष-दोष-समाधिद्वारा समन्वय-दृढीकरणाद् अध्यायादि-सङ्गतयः । तत्र चेतनाद् ब्रह्मणो जगत्-सर्गं ब्रुवन् समन्वयो विषयः । तस्य वैशेषिक-गुणारम्भानुमानेन विरोधोऽस्त्युत नेति तद् अनाभासत्वाभासत्वाभ्यां सन्देहे पूर्व-पक्षम् आह -  
-तत्रेति ।  
-पूर्व-पक्षे वैशेषिकानुमान-विरोधाद् ब्रह्मणि समन्वयासिद्धिः, सिद्धान्ते तदविरोधात् तत्-सिद्धिर् इति फल-भेदः ।
-
-**कारणेति ।**  
-तदीयानुमानं ब्रह्म-कारण-निराकरण-परं दर्शयितुं तदभ्युपगममभिनयति -  
-कारणेति ।  
-समवायिकारणार्थं कारण-पदम् इति वक्तुं द्रव्य-पदम् । गुण-शब्दो ऽसाधारण-गुणार्थः ।
-
-**शुक्लेभ्य इति ।**  
-साधारण-गुणानाम् आरम्भकत्वेऽपि समवायिकारण-स्थत्वानियमात् । कार्यस्य द्रव्य-विशेषणं कार्यान्तरे तद् अनारम्भात् । गुणाश् च गुणान्तरमित्य् अत्रान्वय-व्यतिरेकौ दर्शयति -  
-शुक्लेभ्य इति ।
-
-**तस्माद् इति ।**  
-ब्रह्म-चैतन्यं न द्रव्य-समवायिकारण-विशेष-गुणः, समान-जातीय-विशेष-गुणानारम्भकत्वात् , संयोग-वद् इत्य् अभिप्रेत्याह -  
-तस्माद् इति ।  
-न च चैतन्यस्य स्वरूपत्वेन गुणत्वासिद्धेः सिद्ध-साध्यता, ज्ञानीतिवदहं ज्ञानम् इत्य-दृष्टेस् तद् गुणत्वस्पाष्ट्यादिति भावः ।
-
-**तद् इति ।**  
-घटः स्फुरतीति सामानाधिकरण्याद्धटादेस्तगद्-गुणत्वसिद्धेरसिद्धिर् इत्य् आशङ्क्य जनयितृ-व्यापार-विषयतया घटो जायत इतिवत् प्रकाशयितृ-व्यापार-कर्मतया सामानाधिकरण्यं न तद् गुणत्वाद् इत्य-सिद्धि समुद्धरति -  
-तद् इति ।  
-ब्रह्म न द्रव्योपादानं, तुल्य-जातीयारम्भक-विशेष-गुणानाधारत्वात् , दिगादिवदिति भावः ।
-
-**इमम् इति ।**  
-स्मृति-पादे निरस्तम् अनुमानं किम् इति पुनः शङ्कितमित्याशङ्क्य लौकिक-पदार्थेषु तत्रोक्ते ऽपि व्यभिचारे पर-प्रक्रिया-सिद्धेष्व् एव पारिमाण्डल्यादिषु तमिदानीं दर्शयतीति विशेषम् आह -  
-इमम् इति ।
+स्वपक्षदोषनिरासस्य स्मृतिपादसम्बन्धेऽपि प्रधानगुणानन्वयान्न चेज्जगत्तत्प्रकृतिकं तर्हि ब्रह्मविशेषगुणानन्वयान्न तत्प्रकृतिकमपि स्यादित्यवान्तरसङ्गतिलाभादिहेदमधिकरणमिति भावः ।
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 वृत्तानुवादपूर्वकं वर्तिष्यमाणाधिकरणमवतारयति-प्रधानकारणवाद इति । अत्र तार्किकमतनिराकरणोपयोग्यधिकरणद्वयम् । तत्राद्याधिकरणतात्पर्यमाहतत्रादौ तावदिति । स प्रतिसमाधीयत इति । यद्यपि स्वपक्षोद्भावितदोषसमाधानं पूर्वपाद एव सङ्गतम् । तस्यैव स्वपक्षोद्भावितदोषनिरासार्थत्वात् । अत्र तु पादे परपक्षनिरासपराणामेवाधिकरणानां सङ्गतिः, तथापि जगति प्रधानधर्माणां सुखदुःखमोहानाममनुवृत्तेर्न प्रधानोपादानकत्वमिति पूर्वस्मिन्नधिकरण उक्तम् । तथासति ब्रह्मगुणस्य चैतन्यस्यापि अनुवृत्तिर्जगति नोपलभ्यत इति न जगतो ब्रह्मोपादानकत्वमिति प्रसक्तस्य चोद्यस्य निराकरणात् प्रासङ्गिकमत्रेदमधिकरणम् । न चेतनं ब्रह्म जगत्कारणं भवितुमर्हति, अपि तु स्पर्शादियुक्तस्य कार्यस्य भूम्यादेस्तादृशाः परमाणव एव मूलकारणम् । तत्र वायवीयपरमाणवो रूपादिषु मध्ये स्पर्शमात्रयुक्ताः। तेजःपरमाणवः स्पर्शरूपयुक्ताः। अप्परमाणवः स्पर्शरूपरसयुक्ताः । पृथिवीपरमाणवः स्पर्शरूपरसगन्धयुक्ताः। भूतत्रयपरमाणुगताः स्पर्शादयो नित्याः। पृथिवीपरमाणुगतास्त्वनित्याः पाकजाश्चेति । शब्दस्तु कार्यद्रव्यगतो न भवत्येव । तस्याकाशमात्रगतत्वात् । आकाशस्य च नित्यत्वं निरवयवत्वं चेति तेषां परिभाषा । तदीययैव प्रक्रियया व्यभिचारयतीति । यद्यपि सिद्धान्ते नित्यं ज्ञानं ब्रह्मरूपमेव, न गुणः । तत्तादात्म्यं च घटस्स्फुरतीति सिद्धमेव सर्वत्र जगति । वृत्तिरूपं तु ज्ञानमन्तःकरणावस्थाविशेषो द्रव्यमेव, नात्मगुणः ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-पिरदाऩम् (जगत्तिऱ्कुक्) कारणमॆऩ्ऱु सॊल्लुम् वादम् निरागरिक्कप्पट्टुविट्टदु। इप्पॊऴुदु परमाणु कारणम् ऎऩ्ऱ वादम् निरागरिक्क वेण्डियदायिरुक्किऱदु। अदिल् मुदलिल् अणु कारणमॆऩ्ऱु सॊल्बवराल् पिरह्मम् कारणम् ऎऩ्ऱु सॊल्बवरिडम् ऎन्द तोषम् एऱ्ऱिच्चॊल्लप् पडुगिऱदो; अदऱ्कु समादाऩम् सॊल्लप्पडुगिऱदु।
 </details>
 </details>
 
@@ -267,6 +205,28 @@ The Vaiśeshikas argue as follows: The qualities which inhere in the substance c
 
 अव्विषयत्तिल् वैसेषिगर्गळाल् ऒप्पुक् कॊळ्ळप्पडुवदु इदु-कारणमायिरुक्कुम् तिरवियत्तिल् समवायिगळाऩ (पिरिक्कमुडियामल् ऒट्टियिरुक्किऱ) कुणङ्गळ् कारियमायिरुक्कुम् तिरवियत्तिल् तङ्गळुक्कु समाऩ जादियायुळ्ळ वेऱु कुणङ्गळै आरम्बिक्किऩ् ऱऩ (उण्डु पण्णुगिऩ्ऱऩ); वॆळुप्पायुळ्ळ नूल्गळिलिरुन्दु वॆळुप्पायुळ्ळ वस्तिरम् उण्डावदु पार्क्कप्पडुवदिऩालुम्, अदऱ्कु माऱागप्पार्क्कप्पडाद तिऩालुम्। आगैयाल् सेदऩमायिरुक्किऱ पिरह्मत्तिऱ्कु जगत्तिऩ् कारणमायिरुक्कुम् तऩ्मै ऒप्पुक्कॊळ्व ताऩाल् कार्यमायुळ्ळ जगत्तिलुम् सैदऩ्यम् कूडवे यॊट्टि वर वेण्डुम्। आऩाल् अव्विदम् काणाद तिऩाल्, सेदऩमाऩ पिरह्मम् जगत्तिऩ् कारणमा यिरुप्पदु न्यायमिल्लै ऎऩ्ऱु।
 </details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+स्वपक्षदोषसमाधिद्वारा समन्वयदृढीकरणादध्यायादिसङ्गतयः । तत्र चेतनाद्ब्रह्मणो जगत्सर्गं ब्रुवन्समन्वयो विषयः । तस्य वैशेषिकगुणारम्भानुमानेन विरोधोऽस्त्युत नेति तदनाभासत्वाभासत्वाभ्यां सन्देहे पूर्वपक्षमाह -  
+**तत्रेति ।**  
+पूर्वपक्षे वैशेषिकानुमानविरोधाद्ब्रह्मणि समन्वयासिद्धिः, सिद्धान्ते तदविरोधात्तत्सिद्धिरिति फलभेदः ।
+
+तदीयानुमानं ब्रह्मकारणनिराकरणपरं दर्शयितुं तदभ्युपगममभिनयति -  
+**कारणेति ।**  
+समवायिकारणार्थं कारणपदमिति वक्तुं द्रव्यपदम् । गुणशब्दोऽसाधारणगुणार्थः ।
+
+साधारणगुणानामारम्भकत्वेऽपि समवायिकारणस्थत्वानियमात् । कार्यस्य द्रव्यविशेषणं कार्यान्तरे तदनारम्भात् । गुणाश्च गुणान्तरमित्यत्रान्वयव्यतिरेकौ दर्शयति -  
+**शुक्लेभ्य इति ।**
+
+ब्रह्मचैतन्यं न द्रव्यसमवायिकारणविशेषगुणः, समानजातीयविशेषगुणानारम्भकत्वात् , संयोगवदित्यभिप्रेत्याह -  
+**तस्मादिति ।**  
+नच चैतन्यस्य स्वरूपत्वेन गुणत्वासिद्धेः सिद्धसाध्यता, ज्ञानीतिवदहं ज्ञानमित्यदृष्टेस्तद्गुणत्वस्पाष्ट्यादिति भावः ।
+
+घटः स्फुरतीति सामानाधिकरण्याद्धटादेस्तगद्गुणत्वसिद्धेरसिद्धिरित्याशङ्क्य जनयितृव्यापारविषयतया घटो जायत इतिवत्प्रकाशयितृव्यापारकर्मतया सामानाधिकरण्यं न तद्गुणत्वादित्यसिद्धि समुद्धरति -  
+**तदिति ।**  
+ब्रह्म न द्रव्योपादानं, तुल्यजातीयारम्भकविशेषगुणानाधारत्वात् , दिगादिवदिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -289,6 +249,12 @@ This reasoning the Sūtrakāra shows to be fallacious, on the ground of the syst
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 इव्विदम् ऒप्पुक्कॊळ्वदु, अवर्गळुडैय पिरक्रियैप्पडिक्के (व्यवहाररीदियैक्कॊण्डे), वियबिसरिक्किऱदु (पिसगायिरुक्किऱदु) ऎऩ्ऱु ऎडुत्तुक् काट्टुगिऱदु (इन्द सूत्रम्)।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+स्मृतिपादे निरस्तमनुमानं किमिति पुनः शङ्कितमित्याशङ्क्य लौकिकपदार्थेषु तत्रोक्तेऽपि व्यभिचारे परप्रक्रियासिद्धेष्वेव पारिमाण्डल्यादिषु तमिदानीं दर्शयतीति विशेषमाह -  
+**इममिति ।**
 </details>
 </details>
 
@@ -329,9 +295,34 @@ The atoms which possess, according to their special kind [^fn_353], the qualitie
 [^fn_359]: 383:1 I.e. in all cases the special form of extension of the effect depends not on the special extension of the cause, but on the number of atoms composing the cause (and thereby the effect).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+This is their (i.e. Vaiśeṣikas') process of creation. (During dissolution) the (ultimate) atoms continue for some time in their rudimentary state without producing any effect, but suitably possessed of the respective qualities of colour etc. Then under the influence of the merits and demerits (adṛṣṭa—unseen potential results of works) etc. of creatures aided by the conjunction (with one another) they begin creating all things starting from dyads; and the qualities of the causes produce new qualities in the effect. When two (ultimate) atoms create a dyad, the colours, viz white etc., inhering in the atoms, produce a new whiteness etc. in the dyad. But the special characteristic of the atoms, viz their inextension (i.e. atomicity) does not produce a new inextension; for it is postulated that a dyad comes to possess a new magnitude; for according to them a dyad is microscopic in size and has no length. When again two dyads produce a tetrad (combination of four atoms) the whiteness etc., inhering in the dyad, produce other whiteness etc. in a similar way. But the dyad-ness (i.e. microscopic size) and the lack of length, though inhering in the dyads, do not produce their counterparts; for their tenet is that a tetrad has an accretion of magnitude (or greatness) and length. The same line of argument is to be followed even if many atoms, or many dyads, or the atoms in combination with the dyads, produce an effect. Thus even as from the (ultimate) atoms, which are inextensive, arise dyads which are microscopic in size but have no length, and the triads which have both magnitude and length, or as from the microscopic and non-linear dyads are formed the triads having volume and length, but neither atomicity nor absence of length is reproduced, so also if the insentient universe emerges out of intelligent Brahman, what do you lose?
+</details>
+
 <details><summary>मूलम्</summary>
 
 एषा तेषां प्रक्रिया — परमाणवः किल कञ्चित्कालमनारब्धकार्या यथायोगं रूपादिमन्तः पारिमाण्डल्यपरिमाणाश्च तिष्ठन्ति। ते च पश्चाददृष्टादिपुरःसराः संयोगसचिवाश्च सन्तो द्व्यणुकादिक्रमेण कृत्स्नं कार्यजातमारभन्ते, कारणगुणाश्च कार्ये गुणान्तरम्। यदा द्वौ परमाणू द्व्यणुकमारभेते, तदा परमाणुगता रूपादिगुणविशेषाः शुक्लादयो द्व्यणुके शुक्लादीनपरानारभन्ते। परमाणुगुणविशेषस्तु पारिमाण्डल्यं न द्व्यणुके पारिमाण्डल्यमपरमारभते, द्व्यणुकस्य परिमाणान्तरयोगाभ्युपगमात्। अणुत्वह्रस्वत्वे हि द्व्यणुकवर्तिनी परिमाणे वर्णयन्ति। यदापि द्वे द्व्यणुके चतुरणुकमारभेते, तदापि समानं द्व्यणुकसमवायिनां शुक्लादीनामारम्भकत्वम्। अणुत्वह्रस्वत्वे तु द्व्यणुकसमवायिनी अपि नैवारभेते, चतुरणुकस्य महत्त्वदीर्घत्वपरिमाणयोगाभ्युपगमात्। यदापि बहवः परमाणवः, बहूनि वा द्व्यणुकानि, द्व्यणुकसहितो वा परमाणुः कार्यमारभते, तदापि समानैषा योजना ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+(मुऩ् पादत्तिल् सेदऩमाऩ पिरह्मत्तिलिरुन्दु विलक्षणमाऩ असेदऩमाऩ जगत् उण्डागलाम् ऎऩ्बदऱ्कु ‘साणत्तिलिरुन्दु तेळ्गळ् उण्डागिऩ्ऱऩ' इदु मुदलाऩ तिरुष्टान्दङ्गळैक् काट्टि साङ्ग् यऩुक्कु समादाऩम् कूऱि इन्द पादत्तिल् मुदल् अदिगर णत्तिल् साङ्ग्यऩुडैय पिरदाऩ कारण वादत्तिल् पल तोषङ्गळ् कूऱप्पट्टऩ। इन्द अदिगरणत्तिल् तार्गिगर्गळुम्गूड विलक्षणमाऩ कारियगारण पावत्तै ऒप्पुक्कॊण्डिरुप्पदाल् पिरह्मगारणवाद त्तिल् इदै अवर्गळ् तोषमागक् कूऱ मुडियादु ऎऩ्बदैक्काट्टि विट्टु अडुत्त अदिगरणत्तिल् परमाणुगारण वादत्तिल् तोषङ्गळ् कूऱप्पडुगिऩ्ऱऩ। तऩ् पक्षत्तै स्ताबिप्पदै पिरदाऩमागक् कॊण्ड मुदल् पादत्तिल् ताऩ् इन्द अदिगरणम् पॊरुन्दुम् आऩालुम् मुऩ् अदिगरणत्तिल् सुग, तुक्क मोहङ्गळ् मऩदिल् उळ्ळऩवे तविर पिरबञ्जत्तिलिल्लै। आगैयाल् सुग, तुक्क मोहगारणमाऩ सत्वरजस् तमो कुणस्वरूबमाऩ पिरदाऩम् पिरबञ्जत्तिऱ्कुक् कारणमागादु ऎऩ्ऱु कूऱप्पट्टदु। अप्पडियाऩाल् पिरह्मत्तिलुळ्ळ सैदऩ्यत्तिऱ्कु पिरबञ्जत्तिल् तॊडर्बु इल्लाददाल् सेदऩमाऩ पिरह्मम् जगत् कारणमागादु ऎऩ्ऱु नैयायिगळ् कूऱुम् तोषत्तिऱ्कु परिहारम् इन्द अदिगरणत्तिल् कूऱप्पडुगिऱदु। मुऩ् पादत्तिल् उळ्ळ सिष्टाबरिक्रहादिगरणत्तिऩ् विस्तारम् ताऩ् इदु।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+जडमाऩ पिरबञ्जत्तिऱ्कु सेदऩमाऩ पिरह्मम् कारणमागलाम्। उलगिल् कार्य कारणङ्गळुक्कुळ् वैलक्षण्यम् इरुक्कलाम्। इदु तोषमिल्लै ऎऩ्बदु वेदान्दिगळिऩ् तीर्माऩम्। वॆळ्ळैयाऩ नूल्गळि लिरुन्दु वॆळ्ळैयाऩ वस्तिरमे उण्डावदाल् कारणत्तैक् काट्टिलुम् कार्यम् विलक्षणमाग इरुक्कमुडियादु। कारण कुणङ्गळ् कारियत्तिल् वरुम्। आगवे विलक्षणमाऩ सेदऩ पिरह्मम् कारणम् आगादु ऎऩ्बदु नैयायिगऩिऩ् पूर्वबक्षम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+तार्गिगऩुम् सिल इडङ्गळिल् कारण विलक्ष णमाऩ कारियत्तै ऒप्पुक्कॊण्डिरुक्किऱाऩ्। इरण्डु परमाणुक्कळ् सेर्न्दु ऒरु त्व्यणुगत्तै उण्डु पण्णुवदाग अवऩ् सॊल्गिऱाऩ्। आऩाल् परमाणुक् कळिलुळ्ळ पारिमाण्डल्यम् अदावदु परमाणु परिमाणम् कारियमाऩ त्व्यणुगत्तिल् वरुवदिल्लै। कारियमाऩ त्व्यणुगत्तिलुळ्ळ अणुबरिमाणम् कारणमाऩ परमाणुविल् इल्लै। इदु पोल् अणु परिमाणमुळ्ळ ह्रस्वमाऩ मूऩ्ऱु त्व्यणुगङ्गळ् सेर्न्दु विलक्षणमाऩ महत्तायुम् तीर्क्कमायुमुळ्ळ त्र्यणुगङ्गळ् उण्डागिऩ्ऱऩ। इव्वाऱु कारण विलक्षणमाऩ कारियत्तै ऒप्पुक्कॊण्डिरुप्पदाल् विलक्षणमाऩ जडमाऩ जगत्तिऱ्कु सेदऩमाऩ पिरह्मत्तै कारणमागच् चॊल्वदल् वैलक्षण् यत्तै तोषमाग तार्गिगऩुम् कूऱ मुडियादु ऎऩ्बदु सित्तान्दम्)।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अवर्गळुडैय पिरक्रियै इदु परमाणुक्कळ् सिऱिदु कालम् कार्यत्तै आरम्बिक्कादवैगळाग, अदऱ्कुत् तक्कबडि रूबम् मुदलाऩदुडऩ् कूडिऩवैगळाग, पारिमाण्डल्य (परमाणुविऱ्कु एऱ्पट्ट परिमाणम् (अळवु) उळ्ळवैगळाग इरुक्किऩ्ऱऩ। पिऱ्पाडु अवैगळे अदिरुष्टम् (जीवर्गळुडैय पुण्णियम् पाबम्) मुदलाऩदै मुऩ्ऩिट्टु, सम्योगत्तै (सेर्क्कैयै) उदवियागक्कॊण्डु, त्व्यणुगम् (इरण्डणु सेर्न्ददु) मुदलिय किरममाग ऎल्ला कार्य समुदायत्तैयुम् आरम्बिक्किऩ्ऱऩ; कारणत्तिऩ् कुणङ्गळुम् कार्यत्तिल् वेऱु कुणङ्गळै (आरम्बिक्किऩ्ऱऩ) ऎप्पॊऴुदु इरण्डु परमाणुक्कळ् (सेर्न्दु ऒरु) त्व्यणुगत्तै आरम्बिक्किऩ्ऱऩवो, अप्पॊऴुदु परमाणुक्कळिलुळ्ळ रूबम् मुदलिय कुण विसेषङ्गळाऩ (अदावदु) वॆळुप्पु मुदलियवै, त्व्यणुगत्तिल् वेऱु वॆळुप्पु मुदलियवैगळै आरम्बिक्किऩ्ऱऩ; आऩाल्, परमाणुविऩ् कुण विसेषमागिय पारिमाण्डल्यम् तव्यणुगत्तिल् वेऱु पारिमाण्डल्यत्तै उण्डुबण्णुवदिल्लै, त्व्यणु कत्तिऱ्कु वेऱु परिमाणत्तिऩ् सेर्क्कै ऒप्पुक् कॊळ्ळप्पडुवदाल् सिऱियदाग इरुक्कुम् तऩ्मै ह्रस्वत्तऩ्मै इवैगळैयल्लवा त्व्यणुगत् तिलुळ्ळ परिमाणङ्गळाग सॊल्गिऱार्गळ्? अप्पडिये इरण्डु इरण्डु त्व्यणुगङ्गळ् (सेर्न्दु ऒरु) सदुरणुगत्तै ऎप्पॊऴुदु उण्डुबण्णुगिऩ्ऱऩवो, अप्पॊऴुदुम् त्व्यणुगङ्गळिल् समवायियाऩ वॆळुप्पु मुदलियवैगळुक्कु (सदुरणुगत्तिल्) समाऩजादियाऩ वॆळुप्पु मुदलियवैगळै) उण्डुबण्णुम् तऩ्मै समाऩमे; आऩाल् त्व्यणुगङ्गळिल् समवायियायुळ्ळ अणुत्तऩ्मै ह्रस्वमायिरुक्कुम् तऩ्मै इवै मात्तिरम् (कार्यत्तिल् वेऱे) आरम्बिप्पदे किडैयादु। सदुरणुगत्तिऱ्कु पॆरियदॆऩ्ऱ तऩ्मै नीळम् ऎऩ्ऱ तऩ्मै आगिय परिमाणङ्गळुडैय सेर्क्कैयॆऩ्ऱु ऒप्पुक्कॊळ्वदाल्। अप्पडिये, पल परमाणुक्कळो, पल त्व्यणुगङ्गळो, त्व्यणुगत्तुडऩ् सेर्न्द परमाणुवो ऎप्पॊऴुदु कार्यत्तै आरम्बिक् किऩ्ऱऩवो, अप्पॊऴुदुम् कूड इन्द रीदि समाऩमे।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -478,99 +469,63 @@ The atoms which possess, according to their special kind [^fn_353], the qualitie
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**महद् इति ।**  
 तदर्थं सूत्रमुदाहरति -  
-महद् इति ।  
-यथा महद्-दीर्घं च त्र्यणुकं ह्रस्वेभ्यो ऽणुभ्यश् च द्व्यणुकेभ्यो जायते । वाशब्दश् चार्थः ।
+**महदिति ।**  
+यथा महद्दीर्घं च त्र्यणुकं ह्रस्वेभ्योऽणुभ्यश्च द्व्यणुकेभ्यो जायते । वाशब्दश्चार्थः ।
 
-**एषेति ।**  
-यथा च परिमण्डलाभ्यां परमाणुभ्यां द्व्यणुकमपरिमण्डलम् उत्पद्यते, तथा चेतनाद् ब्रह्मणो जगदचेतनं स्याद् इति सूत्रार्थः । इमम् अर्थं स्फुटीकर्तुं परकीय-प्रक्रियामनुवदति -  
-एषेति ।
+यथा च परिमण्डलाभ्यां परमाणुभ्यां द्व्यणुकमपरिमण्डलमुत्पद्यते, तथा चेतनाद्ब्रह्मणो जगदचेतनं स्यादिति सूत्रार्थः । इममर्थं स्फुटीकर्तुं परकीयप्रक्रियामनुवदति -  
+**एषेति ।**
 
-**परमाणव इति ।**  
 तत्र प्रलयावस्थामुपन्यस्यति -  
-परमाणव इति ।
+**परमाणव इति ।**
 
-**किलेति ।**  
-चतुर्-विधेषु तेषु प्रामाणिकसंमतिं सूचयति -  
-किलेति ।
+चतुर्विधेषु तेषु प्रामाणिकसंमतिं सूचयति -  
+**किलेति ।**
 
-**रूपादिमन्त इति ।**  
-लय-हेतु-कर्मोद्रेकावस्था कञ्चित्कालमित्युक्ता । तत्र सर्व-कार्यलये ऽपि पाकज-परमाणु-गुणानाम् अवस्थान मास्थायोक्तम् -  
-रूपादिमन्त इति ।
+लयहेतुकर्मोद्रेकावस्था कञ्चित्कालमित्युक्ता । तत्र सर्वकार्यलयेऽपि पाकजपरमाणुगुणानामवस्थान मास्थायोक्तम् -  
+**रूपादिमन्त इति ।**
 
-**यथेति ।**  
-पार्थिव-परमाणूनां चतुर्-गुणत्वम् आप्य-परमाणूनां त्रि-गुणत्वं तैजस-परमाणूनां द्वि-गुणत्वं वायवीय-परमाणूनाम् एक-गुणतेति विभागम् आह -  
-यथेति ।
+पार्थिवपरमाणूनां चतुर्गुणत्वमाप्यपरमाणूनां त्रिगुणत्वं तैजसपरमाणूनां द्विगुणत्वं वायवीयपरमाणूनामेकगुणतेति विभागमाह -  
+**यथेति ।**
 
-**पारिमाण्डल्येति ।**  
-परमाणु-मात्र-वृत्ति-परिमाणं दर्शयति -  
-पारिमाण्डल्येति ।
+परमाणुमात्रवृत्तिपरिमाणं दर्शयति -  
+**पारिमाण्डल्येति ।**
 
-**ते च पश्चाद् इति ।**  
-तेषामारम्भक-क्रमम् आह -  
-ते च पश्चाद् इति ।
+तेषामारम्भकक्रममाह -  
+**ते च पश्चादिति ।**
 
+सर्गहेतुकर्मोद्भवावस्था पश्चादित्युक्ता । समवायिकारणं परमाणूनुक्त्वा निमित्तकारणमाह -  
 **अदृष्टादीति ।**  
-सर्ग-हेतु-कर्मोद्भवावस्था पश्चाद् इत्युक्ता । समवायिकारणं परमाणूनुक्त्वा निमित्त-कारणम् आह -  
-अदृष्टादीति ।  
-आदि-शब्देनेश्वर-प्रयत्नाद्युच्यते ।
+आदिशब्देनेश्वरप्रयत्नाद्युच्यते ।
 
+असमवायिकारणमाह -  
 **संयोगेति ।**  
-असमवायिकारणम् आह -  
-संयोगेति ।  
-अदृष्टवत् क्षेत्रज्ञ-संयोगात् परमाणौ कर्म ततोऽण्वन्तर् असंयोगाद्द्व्य्-अणुकमारभ्यते । न च परमाणवो बहवः संयुक्ताः सहसा कार्यारम्भकाः परमाणुत्वे सति बहुत्वाद्धटोपगृहीत-परमाणुवत् । न च तेषामपि घटारम्भकतया साध्य-वैकल्यं, घट-भङ्गे कपालादीनामनारब्धत्वाद् अणूनां चातीन्द्रियत्वात् सर्वानुपलब्धि-प्रसङ्गात् । न च द्वावपि परमाणू कार्यानारम्भकौ परमाणुत्वे सति द्वित्वाद्धटोपगृहीत-परमाणुद्वयवदिति युक्तं साध्य-वैकल्यात् । द्व्यणुकानि च त्रीणि सम्भूय त्र्यणुकमुत्पादयन्ति तद् अनन्तरम् आरम्भक-सङ्ख्या-नियमो नेति भावः ।
+अदृष्टवत्क्षेत्रज्ञसंयोगात्परमाणौ कर्म ततोऽण्वन्तरसंयोगाद्द्व्यणुकमारभ्यते । नच परमाणवो बहवः संयुक्ताः सहसा कार्यारम्भकाः परमाणुत्वे सति बहुत्वाद्धटोपगृहीतपरमाणुवत् । नच तेषामपि घटारम्भकतया साध्यवैकल्यं, घटभङ्गे कपालादीनामनारब्धत्वादणूनां चातीन्द्रियत्वात्सर्वानुपलब्धिप्रसङ्गात् । नच द्वावपि परमाणू कार्यानारम्भकौ परमाणुत्वे सति द्वित्वाद्धटोपगृहीतपरमाणुद्वयवदिति युक्तं साध्यवैकल्यात् । द्व्यणुकानि च त्रीणि सम्भूय त्र्यणुकमुत्पादयन्ति तदनन्तरमारम्भकसङ्ख्यानियमो नेति भावः ।
 
-**कारणेति ।**  
-द्रव्याणि द्रव्यान्तरमारभन्त इति सूत्रार्थम् उक्त्वा गुणाश् च गुणान्तरम् इति सूत्रार्थम् आह -  
-कारणेति ।
+द्रव्याणि द्रव्यान्तरमारभन्त इति सूत्रार्थमुक्त्वा गुणाश्च गुणान्तरमिति सूत्रार्थमाह -  
+**कारणेति ।**
 
-**यद् एति ।**  
-कतिपय-कारण-गुणानाम् आरम्भकत्वं सर्वेषां वेति वीक्षायामाद्यं व्युत्पादयति -  
-यद् एति ।
+कतिपयकारणगुणानामारम्भकत्वं सर्वेषां वेति वीक्षायामाद्यं व्युत्पादयति -  
+**यदेति ।**
 
-**परमाण्विति ।**  
 कल्पान्तरं दूषयति -  
-परमाण्विति ।
+**परमाण्विति ।**
 
-**अणुत्वेति ।**  
-अभ्युपगमम् एव साधयति -  
-अणुत्वेति ।
+अभ्युपगममेव साधयति -  
+**अणुत्वेति ।**
 
-**यद् आपीति ।**  
-इतश् च कतिपय-गुणानाम् एवारम्भकत्वमित्याह -  
-यद् आपीति ।  
-द्व्यणुके ऽधिकरणे द्विशब्दस्य भाव-प्रधानत्वाद्वे द्वित्वे ते स्वाश्रयाणां चतुर्णां द्व्यणुकानां चतुरणुकारम्भकत्वात् तद् आरम्भके विवेक्ष्येते । न हि द्वित्व-द्वयं हित्वा तदाथाराणां द्व्यणुकानाम् आरम्भकत्वम् । अथवाऽऽणुकम् इति द्व्यणुकम् उक्तं ते द्वित्वावच्छिन्ने यदा द्वित्व-सङ्ख्ययावच्छिद्येते तदा द्वौ घटावितिवद् द्वे द्व्यणुके इ्त्युक्ते द्व्यणुक-चतुष्टयं सम्पद्यते । एवं चतुर्णां द्व्यणुकानां चतुरणुकारम्भकत्वे स्थिते तद् गतानां गुणानां तुल्य-जातीयारम्भकतेत्यर्थः ।
+इतश्च कतिपयगुणानामेवारम्भकत्वमित्याह -  
+**यदापीति ।**  
+द्व्यणुकेऽधिकरणे द्विशब्दस्य भावप्रधानत्वाद्वे द्वित्वे ते स्वाश्रयाणां चतुर्णां द्व्यणुकानां चतुरणुकारम्भकत्वात्तदारम्भके विवेक्ष्येते । न हि द्वित्वद्वयं हित्वा तदाथाराणां द्व्यणुकानामारम्भकत्वम् । अथवाऽऽणुकमिति द्व्यणुकमुक्तं ते द्वित्वावच्छिन्ने यदा द्वित्वसङ्ख्ययावच्छिद्येते तदा द्वौ घटावितिवद्द्वे द्व्यणुके इ्त्युक्ते द्व्यणुकचतुष्टयं सम्पद्यते । एवं चतुर्णां द्व्यणुकानां चतुरणुकारम्भकत्वे स्थिते तद्गतानां गुणानां तुल्यजातीयारम्भकतेत्यर्थः ।
 
-**अणुत्वेति ।**  
-सर्व-गुणानामनारम्भकत्वे हेत्वन्तरम् आह -  
-अणुत्वेति ।
+सर्वगुणानामनारम्भकत्वे हेत्वन्तरमाह -  
+**अणुत्वेति ।**
 
-**यद् आपीति ।**  
-व्यवस्थितां वैशेषिक-प्रक्रियां प्रदर्श्याव्यवस्थितां दर्शयति -  
-यद् आपीति ।
+व्यवस्थितां वैशेषिकप्रक्रियां प्रदर्श्याव्यवस्थितां दर्शयति -  
+**यदापीति ।**
 
-**तद् आपीति ।**  
-कारण-गुणानां केषाञ्चिदारम्भकत्वं न सर्वेषाम् इति सर्वेषां तुल्यमित्याह -  
-तद् आपीति ।
-
-**तद् एवम् इति ।**  
-व्यवस्थितामव्यवस्थितां च पर-प्रक्रियाम् उक्त्वा सूत्रं व्याकुर्वन् व्यभिचारम् आह -  
-तद् एवम् इति ।  
-तत्-तत्र तस्यां प्रक्रियायाम् एवम् उक्त-प्रकारेणेति यावत् ।
-
-**महदित्यादि ।**  
-अव्यवस्थित-प्रक्रियामाश्रित्योक्तम् -  
-महदित्यादि ।
-
-**यथा वेति ।**  
-वाशब्दो ऽनुक्ताणुह्रस्व-कार्य-समुच्चयार्थ इति व्याचष्टे -  
-यथा वेति ।  
-नाणु जायते नापि ह्रस्वं जायते त्र्यणुकाद् इति योजना ।
-
-**एवम् इति ।**  
-पारिमाण्डल्यादीनां तुल्य-जातीयानारम्भकत्वे सिद्धे दार्ष्टान्तिकम् आह -  
-एवम् इति ।
+कारणगुणानां केषाञ्चिदारम्भकत्वं न सर्वेषामिति सर्वेषां तुल्यमित्याह -  
+**तदापीति ।**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -580,26 +535,6 @@ The atoms which possess, according to their special kind [^fn_353], the qualitie
 प्रचयस्तु तूलपिण्डे तदारम्भकावयवानामेकदेशमात्रसंयोगशैथिल्यरूपो द्व्यणुके न सम्भवति । तदारम्भकपरमाण्वोः निष्प्रदेशत्वात् । तथा च द्व्यणुकद्वयकार्यस्य महत्त्वाभावेन द्व्यणुकद्वयमपेक्ष्य भोगविशेषाभावात्तदारम्भो व्यर्थ एव । चतुरणुकस्य महत्त्वदीर्घत्वाभ्युपगमादित्यपि नोपपद्यते । द्व्यणुकद्वयकार्ये चतुरणुके उक्तगत्या महत्त्वं नास्त्येव । दीर्घत्वं तु महत्त्वनियतं तदभावे नोपपद्यते । यद्यपि बहवः परमाणव इत्यादिना द्व्यणुकारम्भं विनैव बहूनां परमाणूनां महदारम्भकत्वोक्तिरपि न तत्परिभाषाप्रसिद्धा । बहूनां परमाणूनां हि संयोगो न सम्भवति, तदा हि परमाण्वन्तरसंयोगवत्येव परमाणौ पुनः परमाण्वन्तरसंयोगो वक्तव्यः । स चाव्याप्यवृत्तिरिति वक्तुं न शक्यते । परमाणूनां निष्प्रदेशत्वात् । व्याप्यवृत्तित्वे च पार्थिवाप्यपरमाण्वोरेकदेशावच्छेदेन समावेश आपतन्नोपपद्यते । न हि पार्थिवद्रवद्रव्यद्वयस्य घटादावेकत्रैव समावेशः । नापि द्वयोर्जल्योः । अपि च परमाणुद्वयसंयोगे सति द्व्यणुकारम्भकत्वं तावत् कारणसमावेशात् सिद्धम् । द्व्यणुकत्रयसमावेशे च महाकार्यजनकत्वमपि सिद्धमेव । तथा च कारणकारणजातीयस्य कार्यकार्यजातीयजनकत्वमिति व्याप्त्या न बहूनां महाकार्यारम्भकत्वम् । न ह्यंशूनां पटकारणीभूततन्तुकारणांशुजातीयानां अंशुकार्यभूततन्तुकार्यपटजातीयारम्भकत्वं साक्षादेव दृष्टमिति चेत्, उच्यते— इयं तार्किकपरिभाषा अप्रयोजिकेति तथा भाष्ये उक्तम् । तथा हि—द्वयोर्द्व्यणुकयोर्भोगविशेषानुपयोगिकार्यजनकत्वं न सम्भवतीत्यसङ्गतम् ।
 
 द्व्यणुकद्वयसंयोगे सति सामग्रीसद्भावेन प्राप्तस्य कार्यस्य प्रयोजनाभावमात्रेण निवारयितुमशक्यत्वात् । न हि द्वयोर्द्व्यणुकयोस्संयोग एव न सम्भवतीति निर्बन्धः सम्भवति । अपि च प्रयोजनाभावमात्रेण कार्यस्य सामग्रीसम्पन्नप्राप्तस्य निवारणे द्व्यणुकोत्पत्तिरपि न स्यात् । तस्य भोगानुपयुक्तत्वात् । साक्षादनुपयोगेऽपि त्र्यणुकोत्पत्तिद्वारा भोगोपयोगोऽस्तीति चेत्, द्व्यणुकद्वयारब्धस्यापि कार्यस्य स्थूलकार्यारम्भद्वारा भोगविशेषोपयोगस्सम्भवत्येव । द्व्यणुकद्वयारब्धस्य कार्यस्य महत्त्वदीर्घत्वाभ्युपगमोक्तिस्तु द्व्यणुकद्वयमपेक्ष्य तत् स्थूलमित्यभ्युपगन्तुं शक्यमित्यभिप्रायः । अतो नानुपपत्तिः । एवं बहूनां परमाणूनां संयोगे सति स्थूलकार्यारम्भोऽपि द्यणुकारम्भं विहायैव केन वारयितुं शक्यः । न च तेषां परमाणूनामेकदेशसमावेशो नोपपद्यत इति वाच्यम् । येनापि द्यणुकत्रयसमावेश उपेयते, तेनापि द्वयणुकारम्भकैकपरमाणुसंयोगवत्येव तद्द्व्यणुकान्तर्गतपरमाणौ द्यणुकान्तरसंयोग उपेयः । द्यणुकद्वयसंयोगस्य संयोगजत्वात् कारणाकारणसंयोगात् कार्यकारणसंयोगः । हस्तमस्तकसंयोगात् कायमस्तकसंयोगो यथेति हि तन्मर्यादा । तथा च यथैकस्मिन्नेव परमाणौ द्यणुकपरमाण्वोः समावेश उपेयते, तथैकस्मिन्नेव परमाणौ बहूनां परमाणूनां संयोगः कमिति नाभ्युपगम्यते । कारणकारणजातीयस्य कार्यकारणजातीयानारम्भकत्वमिति नियमश्च न साधुः । अप्रयोजकत्वाद्यभिचाराच्च । तन्तुद्वयसंयोगे हि द्वितन्तुकसूत्रमारभ्यते, द्वितन्तुकैस्त्रिभिस्सूत्रैस्त्रिवृद्रज्जुः । कदाचित्तु तन्तुत्रयेणैव त्रिवृद्रज्जुरारभ्यते ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-(मुऩ् पादत्तिल् सेदऩमाऩ पिरह्मत्तिलिरुन्दु विलक्षणमाऩ असेदऩमाऩ जगत् उण्डागलाम् ऎऩ्बदऱ्कु ‘साणत्तिलिरुन्दु तेळ्गळ् उण्डागिऩ्ऱऩ' इदु मुदलाऩ तिरुष्टान्दङ्गळैक् काट्टि साङ्ग् यऩुक्कु समादाऩम् कूऱि इन्द पादत्तिल् मुदल् अदिगर णत्तिल् साङ्ग्यऩुडैय पिरदाऩ कारण वादत्तिल् पल तोषङ्गळ् कूऱप्पट्टऩ। इन्द अदिगरणत्तिल् तार्गिगर्गळुम्गूड विलक्षणमाऩ कारियगारण पावत्तै ऒप्पुक्कॊण्डिरुप्पदाल् पिरह्मगारणवाद त्तिल् इदै अवर्गळ् तोषमागक् कूऱ मुडियादु ऎऩ्बदैक्काट्टि विट्टु अडुत्त अदिगरणत्तिल् परमाणुगारण वादत्तिल् तोषङ्गळ् कूऱप्पडुगिऩ्ऱऩ। तऩ् पक्षत्तै स्ताबिप्पदै पिरदाऩमागक् कॊण्ड मुदल् पादत्तिल् ताऩ् इन्द अदिगरणम् पॊरुन्दुम् आऩालुम् मुऩ् अदिगरणत्तिल् सुग, तुक्क मोहङ्गळ् मऩदिल् उळ्ळऩवे तविर पिरबञ्जत्तिलिल्लै। आगैयाल् सुग, तुक्क मोहगारणमाऩ सत्वरजस् तमो कुणस्वरूबमाऩ पिरदाऩम् पिरबञ्जत्तिऱ्कुक् कारणमागादु ऎऩ्ऱु कूऱप्पट्टदु। अप्पडियाऩाल् पिरह्मत्तिलुळ्ळ सैदऩ्यत्तिऱ्कु पिरबञ्जत्तिल् तॊडर्बु इल्लाददाल् सेदऩमाऩ पिरह्मम् जगत् कारणमागादु ऎऩ्ऱु नैयायिगळ् कूऱुम् तोषत्तिऱ्कु परिहारम् इन्द अदिगरणत्तिल् कूऱप्पडुगिऱदु। मुऩ् पादत्तिल् उळ्ळ सिष्टाबरिक्रहादिगरणत्तिऩ् विस्तारम् ताऩ् इदु।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-जडमाऩ पिरबञ्जत्तिऱ्कु सेदऩमाऩ पिरह्मम् कारणमागलाम्। उलगिल् कार्य कारणङ्गळुक्कुळ् वैलक्षण्यम् इरुक्कलाम्। इदु तोषमिल्लै ऎऩ्बदु वेदान्दिगळिऩ् तीर्माऩम्। वॆळ्ळैयाऩ नूल्गळि लिरुन्दु वॆळ्ळैयाऩ वस्तिरमे उण्डावदाल् कारणत्तैक् काट्टिलुम् कार्यम् विलक्षणमाग इरुक्कमुडियादु। कारण कुणङ्गळ् कारियत्तिल् वरुम्। आगवे विलक्षणमाऩ सेदऩ पिरह्मम् कारणम् आगादु ऎऩ्बदु नैयायिगऩिऩ् पूर्वबक्षम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-तार्गिगऩुम् सिल इडङ्गळिल् कारण विलक्ष णमाऩ कारियत्तै ऒप्पुक्कॊण्डिरुक्किऱाऩ्। इरण्डु परमाणुक्कळ् सेर्न्दु ऒरु त्व्यणुगत्तै उण्डु पण्णुवदाग अवऩ् सॊल्गिऱाऩ्। आऩाल् परमाणुक् कळिलुळ्ळ पारिमाण्डल्यम् अदावदु परमाणु परिमाणम् कारियमाऩ त्व्यणुगत्तिल् वरुवदिल्लै। कारियमाऩ त्व्यणुगत्तिलुळ्ळ अणुबरिमाणम् कारणमाऩ परमाणुविल् इल्लै। इदु पोल् अणु परिमाणमुळ्ळ ह्रस्वमाऩ मूऩ्ऱु त्व्यणुगङ्गळ् सेर्न्दु विलक्षणमाऩ महत्तायुम् तीर्क्कमायुमुळ्ळ त्र्यणुगङ्गळ् उण्डागिऩ्ऱऩ। इव्वाऱु कारण विलक्षणमाऩ कारियत्तै ऒप्पुक्कॊण्डिरुप्पदाल् विलक्षणमाऩ जडमाऩ जगत्तिऱ्कु सेदऩमाऩ पिरह्मत्तै कारणमागच् चॊल्वदल् वैलक्षण् यत्तै तोषमाग तार्गिगऩुम् कूऱ मुडियादु ऎऩ्बदु सित्तान्दम्)।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अवर्गळुडैय पिरक्रियै इदु परमाणुक्कळ् सिऱिदु कालम् कार्यत्तै आरम्बिक्कादवैगळाग, अदऱ्कुत् तक्कबडि रूबम् मुदलाऩदुडऩ् कूडिऩवैगळाग, पारिमाण्डल्य (परमाणुविऱ्कु एऱ्पट्ट परिमाणम् (अळवु) उळ्ळवैगळाग इरुक्किऩ्ऱऩ। पिऱ्पाडु अवैगळे अदिरुष्टम् (जीवर्गळुडैय पुण्णियम् पाबम्) मुदलाऩदै मुऩ्ऩिट्टु, सम्योगत्तै (सेर्क्कैयै) उदवियागक्कॊण्डु, त्व्यणुगम् (इरण्डणु सेर्न्ददु) मुदलिय किरममाग ऎल्ला कार्य समुदायत्तैयुम् आरम्बिक्किऩ्ऱऩ; कारणत्तिऩ् कुणङ्गळुम् कार्यत्तिल् वेऱु कुणङ्गळै (आरम्बिक्किऩ्ऱऩ) ऎप्पॊऴुदु इरण्डु परमाणुक्कळ् (सेर्न्दु ऒरु) त्व्यणुगत्तै आरम्बिक्किऩ्ऱऩवो, अप्पॊऴुदु परमाणुक्कळिलुळ्ळ रूबम् मुदलिय कुण विसेषङ्गळाऩ (अदावदु) वॆळुप्पु मुदलियवै, त्व्यणुगत्तिल् वेऱु वॆळुप्पु मुदलियवैगळै आरम्बिक्किऩ्ऱऩ; आऩाल्, परमाणुविऩ् कुण विसेषमागिय पारिमाण्डल्यम् तव्यणुगत्तिल् वेऱु पारिमाण्डल्यत्तै उण्डुबण्णुवदिल्लै, त्व्यणु कत्तिऱ्कु वेऱु परिमाणत्तिऩ् सेर्क्कै ऒप्पुक् कॊळ्ळप्पडुवदाल् सिऱियदाग इरुक्कुम् तऩ्मै ह्रस्वत्तऩ्मै इवैगळैयल्लवा त्व्यणुगत् तिलुळ्ळ परिमाणङ्गळाग सॊल्गिऱार्गळ्? अप्पडिये इरण्डु इरण्डु त्व्यणुगङ्गळ् (सेर्न्दु ऒरु) सदुरणुगत्तै ऎप्पॊऴुदु उण्डुबण्णुगिऩ्ऱऩवो, अप्पॊऴुदुम् त्व्यणुगङ्गळिल् समवायियाऩ वॆळुप्पु मुदलियवैगळुक्कु (सदुरणुगत्तिल्) समाऩजादियाऩ वॆळुप्पु मुदलियवैगळै) उण्डुबण्णुम् तऩ्मै समाऩमे; आऩाल् त्व्यणुगङ्गळिल् समवायियायुळ्ळ अणुत्तऩ्मै ह्रस्वमायिरुक्कुम् तऩ्मै इवै मात्तिरम् (कार्यत्तिल् वेऱे) आरम्बिप्पदे किडैयादु। सदुरणुगत्तिऱ्कु पॆरियदॆऩ्ऱ तऩ्मै नीळम् ऎऩ्ऱ तऩ्मै आगिय परिमाणङ्गळुडैय सेर्क्कैयॆऩ्ऱु ऒप्पुक्कॊळ्वदाल्। अप्पडिये, पल परमाणुक्कळो, पल त्व्यणुगङ्गळो, त्व्यणुगत्तुडऩ् सेर्न्द परमाणुवो ऎप्पॊऴुदु कार्यत्तै आरम्बिक् किऩ्ऱऩवो, अप्पॊऴुदुम् कूड इन्द रीदि समाऩमे।
 </details>
 </details>
 
@@ -622,14 +557,28 @@ Well, then, we say, just as from spherical atoms binary compounds are produced, 
 तदेवं यथा परमाणोः परिमण्डलात्सतोऽणु ह्रस्वं च द्व्यणुकं जायते, महद्दीर्घं च त्र्यणुकादि, न परिमण्डलम्; यथा वा द्व्यणुकादणोर्ह्रस्वाच्च सतो महद्दीर्घं च त्र्यणुकं जायते, नाणु, नो ह्रस्वम्; एवं चेतनाद्ब्रह्मणोऽचेतनं जगज्जनिष्यते — इत्यभ्युपगमे किं तव च्छिन्नम् ॥
 </details>
 
-<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
-
-तत्र कारणकारणजातीयानां तन्तुकार्यकारणजातीयत्रिवृद्रज्जुवारम्भकता दृष्टा । न च द्वितन्तुकसूत्रीकृतत्रिवृद्रज्जुमपेक्ष्य त्रितन्तुकत्रिवृद्रज्जुर्विजातीयैव । अतो न व्यभिचार इति वाच्यम् । तथासति द्यणुकत्रयारब्धात्त्र्यणुकात् परमाण्वारब्धत्र्यणुकस्यापि विजातीयत्वोपपत्त्या उक्तनियमविरोधाभावात् । तथा च तार्किकपरिभाषाया अप्रयोजकत्वद्योतनाय द्वयोर्ह्यणुकयोर्बहूनां परमाणूनां परमाणुसहितानां वा द्यणुकानां स्थूलकार्यारम्भकत्वोक्तिर्भाष्ये उपपन्ना । सूत्रं योजयति—तदेवमिति । महद्दीर्घवदिति वतेरधस्ताध्रस्वेति पदाध्याहारो द्रष्टव्यः । अत्र च यदि परमाणुभ्यां द्वाभ्यामणु ह्रस्वं च द्व्यणुकमारभ्यते, बहुभिर्द्वयणुकैरेव त्र्यणुकमारभ्यते, तच्च महद्दीर्घमिति परिभाषानुसारेण सूत्रार्थो वर्णनीयः । तदा ह्रस्वाद्द्व्यणुकात् यथा महतो दीर्घस्य त्र्यणुकस्य उत्पत्तिः, यथा वा परिमण्डलात् परमाणोर्ह्रस्वस्य द्व्यणुकस्योत्पत्तिः, एवं चेतनात् ब्रह्मणो अचेतनस्य जगत उत्पत्तिरिति सूत्रार्थो द्रष्टव्यः । भाष्ये तु परिमण्डलात् सतः अणु ह्रस्वं द्व्यणुकं जायते, महद्दीर्घं च द्व्यणुकादिति योजनाकथनं तार्किकपरिभाषामनादृत्य । ननु, सूत्रे महद्दीर्घवदिति निर्देशः किं कर्मधारयसमासं महद्दीर्घपदयोरुपेत्य, उत द्वन्द्वसमासम् । नाद्यः । कर्मधारये ऽआन्महतस्समानाधिकरणजातीययोऽरिति सूत्रेण समानाधिकरणे पदे जातीयप्रत्यये च परस्मिन्महत आत्वविधानेन महादीर्घवदिति प्रसङ्गात् । नापि द्वितीयः । एकस्मिन्नेव महत्त्वदीर्घत्वयोस्सत्त्वेन धर्मिभेदाभावेन द्वन्द्वसमासाप्रवृत्तेः । पदार्थभेद एव हि द्वन्द्वः ।
-</details>
-
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 इव्विदमिरुप्पदाल्, परिमण्डलमायिरुक्किऱ परमाणुविलिरुन्दु अणुवायु ह्रस्वमायुमुळ्ळ त्व्यणुगम् ऎप्पडि उण्डागिऱदो, पॆरिदागवुम् नीळमायुमुळ्ळ त्र्यणुगम् मुदलियदुम् (ऎप्पडि उण्डागिऱदो), आऩाल् परिमण्डलत्तऩ्मै उण्डागिऱदिल्लैयो; अल्लदु, ऎप्पडि अणुवायुम् ह्रस्वमायुमुळ्ळ त्व्यणुगत्तिलिरुन्दु पॆरिदायुम् नीळमायुमुळ्ळ त्र्यणुगम् उण्डागिऱदु, आऩाल् अणुत्तऩ्मै उण्डावदिल्लै, ह्रस्वत्तऩ्मैयुम् उण्डावदिल्लैयो; अव्विदमागवे सेदऩमायि रुक्किऱ पिरह्मत्तिलिरुन्दु असेदऩमाऩ जगत् पिऱक्कुम् ऎऩ्ऱु ऒप्पुक्कॊळ्वदिल् उऩक्कु ऎऩ्ऩ कॆट्टु विडुगिऱदु?’
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+व्यवस्थितामव्यवस्थितां च परप्रक्रियामुक्त्वा सूत्रं व्याकुर्वन्व्यभिचारमाह -  
+**तदेवमिति ।**  
+तत्तत्र तस्यां प्रक्रियायामेवमुक्तप्रकारेणेति यावत् ।
+
+अव्यवस्थितप्रक्रियामाश्रित्योक्तम् -  
+**महदित्यादि ।**
+
+वाशब्दोऽनुक्ताणुह्रस्वकार्यसमुच्चयार्थ इति व्याचष्टे -  
+**यथा वेति ।**  
+नाणु जायते नापि ह्रस्वं जायते त्र्यणुकादिति योजना ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+तत्र कारणकारणजातीयानां तन्तुकार्यकारणजातीयत्रिवृद्रज्जुवारम्भकता दृष्टा । न च द्वितन्तुकसूत्रीकृतत्रिवृद्रज्जुमपेक्ष्य त्रितन्तुकत्रिवृद्रज्जुर्विजातीयैव । अतो न व्यभिचार इति वाच्यम् । तथासति द्यणुकत्रयारब्धात्त्र्यणुकात् परमाण्वारब्धत्र्यणुकस्यापि विजातीयत्वोपपत्त्या उक्तनियमविरोधाभावात् । तथा च तार्किकपरिभाषाया अप्रयोजकत्वद्योतनाय द्वयोर्ह्यणुकयोर्बहूनां परमाणूनां परमाणुसहितानां वा द्यणुकानां स्थूलकार्यारम्भकत्वोक्तिर्भाष्ये उपपन्ना । सूत्रं योजयति—तदेवमिति । महद्दीर्घवदिति वतेरधस्ताध्रस्वेति पदाध्याहारो द्रष्टव्यः । अत्र च यदि परमाणुभ्यां द्वाभ्यामणु ह्रस्वं च द्व्यणुकमारभ्यते, बहुभिर्द्वयणुकैरेव त्र्यणुकमारभ्यते, तच्च महद्दीर्घमिति परिभाषानुसारेण सूत्रार्थो वर्णनीयः । तदा ह्रस्वाद्द्व्यणुकात् यथा महतो दीर्घस्य त्र्यणुकस्य उत्पत्तिः, यथा वा परिमण्डलात् परमाणोर्ह्रस्वस्य द्व्यणुकस्योत्पत्तिः, एवं चेतनात् ब्रह्मणो अचेतनस्य जगत उत्पत्तिरिति सूत्रार्थो द्रष्टव्यः । भाष्ये तु परिमण्डलात् सतः अणु ह्रस्वं द्व्यणुकं जायते, महद्दीर्घं च द्व्यणुकादिति योजनाकथनं तार्किकपरिभाषामनादृत्य । ननु, सूत्रे महद्दीर्घवदिति निर्देशः किं कर्मधारयसमासं महद्दीर्घपदयोरुपेत्य, उत द्वन्द्वसमासम् । नाद्यः । कर्मधारये ऽआन्महतस्समानाधिकरणजातीययोऽरिति सूत्रेण समानाधिकरणे पदे जातीयप्रत्यये च परस्मिन्महत आत्वविधानेन महादीर्घवदिति प्रसङ्गात् । नापि द्वितीयः । एकस्मिन्नेव महत्त्वदीर्घत्वयोस्सत्त्वेन धर्मिभेदाभावेन द्वन्द्वसमासाप्रवृत्तेः । पदार्थभेद एव हि द्वन्द्वः ।
 </details>
 </details>
 
@@ -652,9 +601,19 @@ Here the Vaiśeshika will perhaps come forward with the following argumentation 
 [^fn_360]: 383:2 In order to escape the conclusion that the non-acceptance of the doctrine of Brahman involves the abandonment of a fundamental Vaiśeshika principle.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+You (the atomist) may, however, think thus: The resulting substance, a dyad for instance, is beset by an opposing magnitude; hence we do not admit that the atomicity etc. inherent in the cause (atom) produce any effect (in the dyad). But the universe is not beset by any other attribute, called insentience opposed to consciousness, owing to which the consciousness present in the cause (Brahman) could not produce another consciousness in the effect (universe). For there is no such (positive) attribute called unconsciousness (residing in the world) which is opposed to consciousness, unconsciousness being only a negation of consciousness. Hence consciousness being dissimilar to atomicity etc., it (consciousness) should perforce reproduce another consciousness (in the universe).
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथ मन्यसे — विरोधिना परिमाणान्तरेणाक्रान्तं कार्यद्रव्यं द्व्यणुकादि इत्यतो नारम्भकाणि कारणगतानि पारिमाण्डल्यादीनि — इत्यभ्युपगच्छामि; न तु चेतनाविरोधिना गुणान्तरेण जगत आक्रान्तत्वमस्ति, येन कारणगता चेतना कार्ये चेतनान्तरं नारभेत; न ह्यचेतना नाम चेतनाविरोधी कश्चिद्गुणोऽस्ति, चेतनाप्रतिषेधमात्रत्वात्। तस्मात्पारिमाण्डल्यादिवैषम्यात्प्राप्नोति चेतनाया आरम्भकत्वमिति ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+अल्लदु, "कार्य तिरवियमाऩ त्व्यणुगम् मुदलियदु (कारणदिरवियत्तिऩ् परिमाणत्तिऱ्कु) विरोदियाऩ वेऱु परिमाणत्तिऩाल् आक्रान्दमाय् (वियाबिक्कप्पट्टदाय्) इरुक्किऱबडियाल्, कारणत्ति लुळ्ळ पारिमाण्डल्यम् मुदलियवैगळ् (कार्यत्तिल् समाऩजादियाऩ पारिमाण्डल्यम् मुदलियदै) उण्डु पण्णुवदिल्लैयॆऩ्ऱु सॊल्गिऱेऩ्; सैदऩ्यत्तिऱ्कु विरोदमायुळ्ळ ऎन्द वेऱु कुणत्तिऩालुम् जगत्तिऱ्कु वियाबिक्कप्पट्टिरुक्कुम् तऩ्मैयिल्लैये? अव्विद मिरुन्दालऩ्ऱो कारणत् तिलुळ्ळ सैदऩ्यम् कारियत्तिल् वेऱु सैदऩ्यत्तै उण्डु पण्णामलिरुक्कुम्। एऩॆऩ्ऱाल्, असेदऩत्तऩ्मै ऎऩ्बदु सैदऩ्यत्तिऱ्कु विरोदमायुळ्ळ ऒरु कुणम् आगादु, अदु सैदऩ्यत्तै मऱुप्पदेयागुमाऩदाल्। आगैयाल् पारिमाण्डल्यम् मुदलियदिलिरुन्दु सैदऩ्यम् वित्यासप्पडुवदाल्, सैदऩ्यत्तिऱ्कु (समाऩ जादियाऩ सैदऩ्यत्तै) उण्डु पण्णक्कूडिय तऩ्मै उण्डु”।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -723,65 +682,20 @@ Here the Vaiśeshika will perhaps come forward with the following argumentation 
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**अथेति ।**  
-दृष्टान्त-वैषम्यं चोदयति -  
-अथेति ।
+पारिमाण्डल्यादीनां तुल्यजातीयानारम्भकत्वे सिद्धे दार्ष्टान्तिकमाह -  
+**एवमिति ।**
 
-**नत्विति ।**  
-जगत्य् अपि तुल्यं विरोधिगुणाक्रान्तत्वमित्याशङ्क्याह -  
-नत्विति ।
+दृष्टान्तवैषम्यं चोदयति -  
+**अथेति ।**
 
-**न हीति ।**  
-अचेतनायाश् चेतनाविरोधिन्या जगति भावाच्चेतनायाः सजतीयानानरम्भकतेत्याशङ्क्याह -  
-न हीति ।
+जगत्यपि तुल्यं विरोधिगुणाक्रान्तत्वमित्याशङ्क्याह -  
+**नत्विति ।**
 
-**तस्माद् इति ।**  
-विशेष-गुणत्वाच् चेतनायाः साधारण्यात् पारिमाण्डल्यादेर् वैषम्यं मत्वा तत्-फलम् आह -  
-तस्माद् इति ।
+अचेतनायाश्चेतनाविरोधिन्या जगति भावाच्चेतनायाः सजतीयानानरम्भकतेत्याशङ्क्याह -  
+**न हीति ।**
 
-**मैवमिति ।**  
-ज्ञान-वानस्मीति प्रत्ययस्य बुद्धि-वृत्त्य्-उपधानाधीनत्वाच् चेतनस्य स्व-रूपत्वेन गुणत्वासिद्दौ विशेष-गुणत्वस्य दूरापेतत्वं मत्वा विवक्षितांशे दृष्टन्त-सिद्धिर् इत्याह -  
-मैवमिति ।
-
-**न चेति ।**  
-न स्वभावाद् एव पारिमाण्डल्यादीनामनारम्भकत्वं किन्तु विरोधिगुण-संनिपातात् । चैतन्यस्य तु तद् अभावाद् आरम्भकतेत्याशङ्क्याह -  
-न चेति ।
-
-**परिमाणान्तरस्येति ।**  
-तत्र हेतुः -  
-परिमाणान्तरस्येति ।
-
-**कारणेति ।**  
-कथम् अन्यहेतुत्वं, तत्राप्तोक्तिमुदाहरति -  
-कारणेति ।  
-बहुभिर्द्व्य्-अणयकैर् आरब्धे त्र्यणुकादौ यन् महत्त्वं तस्य द्व्यणुक-गतं बहुत्वम् असमवायिकारणं कार्य-द्रव्यं समवायिकारणम् । यत् पुनरयः-पिण्डेन पञ्चाशत् पलेनारब्धं कार्यं तावत् पलम् उपलभ्यते तन्-महत्त्वे पिण्डस्य प्रचयः संयोग-विशेषो हेतुः । महद्भिर् अवयवैर् आरब्धे पटे यन् महत्त्वं तस्य कारणमहत्त्वं हेतुर् इति त्रिभ्यः कारणेभ्यो महत्त्वम् इत्यर्थः ।
-
-**तद् इति ।**  
-यत्-कारण-बहुत्वादिभ्यो महत्त्वं त्र्यणुकादौ जातं ततो विपरीतं द्व्यणुक-गतम् अणुत्वमीश्वरापेक्षा-बुद्धि-जन्य-परमाणु-निष्ठ-द्वित्वासमवायिकारणाद् उत्पद्यते, तद् आह -  
-तद् इति ।
-
-**एतेनेति ।**  
-द्वित्वम् अहत्त्व-बहुत्व-प्रचयेभ्यो यथासम्भवं ह्रस्वत्वदीर्घत्वयोर् उत्पत्तिर् इत्याह -  
-एतेनेति ।  
-समस्तेन प्रकारेणेति यावत् ।
-
-**नचेति ।**  
-ननु पारिमाण्डल्यादीनि संयोगादिभिर् व्यवहितानि कार्य-द्रव्ये समान-जातीयानारम्भकाणि । प्रचयादयस्तु कारणस्थास्तन्-निष्ठ-कार्य-द्रव्यस्य संनिहितत्वात् तत्र महत्त्वाद्यारम्भकास् ततो न स्वभावाद् अनारम्भकत्वं पारिमाण्डल्यादीनाम् इति, तत्राह -  
-नचेति ।  
-गुणो गुणिनि समवेतो व्याप्यो ऽव्याप्यो वा सर्वथा कारण-स्थात्वं गुणानां कार्यरम्भे निमित्तम् । न च निरवयवाणुगुणानां संनिधिर् असंनिधिर्वाऽऽरम्भोपयोगी सम्भवतीति भावः ।
-
-**तस्माद् इति ।**  
-परिशेष-सिद्धम् अर्थम् आह -  
-तस्माद् इति ।
-
-**तथेति ।**  
-दृष्टान्तमुपसंहृत्य दार्ष्टान्तिकमुपसंहरति -  
-तथेति ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-अल्लदु, "कार्य तिरवियमाऩ त्व्यणुगम् मुदलियदु (कारणदिरवियत्तिऩ् परिमाणत्तिऱ्कु) विरोदियाऩ वेऱु परिमाणत्तिऩाल् आक्रान्दमाय् (वियाबिक्कप्पट्टदाय्) इरुक्किऱबडियाल्, कारणत्ति लुळ्ळ पारिमाण्डल्यम् मुदलियवैगळ् (कार्यत्तिल् समाऩजादियाऩ पारिमाण्डल्यम् मुदलियदै) उण्डु पण्णुवदिल्लैयॆऩ्ऱु सॊल्गिऱेऩ्; सैदऩ्यत्तिऱ्कु विरोदमायुळ्ळ ऎन्द वेऱु कुणत्तिऩालुम् जगत्तिऱ्कु वियाबिक्कप्पट्टिरुक्कुम् तऩ्मैयिल्लैये? अव्विद मिरुन्दालऩ्ऱो कारणत् तिलुळ्ळ सैदऩ्यम् कारियत्तिल् वेऱु सैदऩ्यत्तै उण्डु पण्णामलिरुक्कुम्। एऩॆऩ्ऱाल्, असेदऩत्तऩ्मै ऎऩ्बदु सैदऩ्यत्तिऱ्कु विरोदमायुळ्ळ ऒरु कुणम् आगादु, अदु सैदऩ्यत्तै मऱुप्पदेयागुमाऩदाल्। आगैयाल् पारिमाण्डल्यम् मुदलियदिलिरुन्दु सैदऩ्यम् वित्यासप्पडुवदाल्, सैदऩ्यत्तिऱ्कु (समाऩ जादियाऩ सैदऩ्यत्तै) उण्डु पण्णक्कूडिय तऩ्मै उण्डु”।
+विशेषगुणत्वाच्चेतनायाः साधारण्यात्पारिमाण्डल्यादेर्वैषम्यं मत्वा तत्फलमाह -  
+**तस्मादिति ।**
 </details>
 </details>
 
@@ -815,6 +729,16 @@ This argumentation, we rejoin, is not sound. Just as the qualities of sphericity
 <details><summary>मूलम्</summary>
 
 मैवं मंस्थाः — यथा कारणे विद्यमानानामपि पारिमाण्डल्यादीनामनारम्भकत्वम् , एवं चैतन्यस्यापि — इत्यस्यांशस्य समानत्वात्। न च परिमाणान्तराक्रान्तत्वं पारिमाण्डल्यादीनामनारम्भकत्वे कारणम् , प्राक्परिमाणान्तरारम्भात्पारिमाण्डल्यादीनामारम्भकत्वोपपत्तेः; आरब्धमपि कार्यद्रव्यं प्राग्गुणारम्भात्क्षणमात्रमगुणं तिष्ठतीत्यभ्युपगमात्। न च परिमाणान्तरारम्भे व्यग्राणि पारिमाण्डल्यादीनीत्यतः स्वसमानजातीयं परिमाणान्तरं नारभन्ते, परिमाणान्तरस्यान्यहेतुकत्वाभ्युपगमात्; ‘कारणबहुत्वात्कारणमहत्त्वात्प्रचयविशेषाच्च महत्’ (वै. सू. ७। १। ९) ‘तद्विपरीतमणु’ (वै. सू. ७। १। १०) ‘एतेन दीर्घत्वह्रस्वत्वे व्याख्याते’ (वै. सू. ७। १। १७) इति हि काणभुजानि सूत्राणि ।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+ऎऩ्ऱु निऩैप्पायेयाऩाल्, अव्विदम् निऩैक्कादे। ऎप्पडि कारणत्तिलिरुन्द पोदिलुम् पारिमाण्डल्यम् मुदलियवैगळुक्कु उण्डु पण्णुम् तऩ्मैयिल्लैयो, अव्विदमे सैदऩ्यत्तिऱ्कुम् ऎऩ्ऱ अंसत्तिल् समाऩत्तऩ्मैयिरुप्पदाल्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम्, पारिमाण्डल्यम् मुदलियवैगळुक्कु उण्डु पण्णक्कूडाद तऩ्मैक्कुक् कारणम् (कार्यत्तिल्) वेऱु परिमाणत्तिऩाल् वियाबिक्कप्पट्टि रुप्पदु ऎऩ्बदिल्लै; वेऱु परिमाणम् एऱ्पडुवदऱ्कु मुऩ्ऩमेये पारिमाण्डल्यम् मुदलियवैगळुक्कु उण्डुबण्णुम् तऩ्मै पॊरुन्दक्कूडियदाल्। कार्य तिरवियम् आरम्बिक्कप्पट्टु विट्टबोदिलुम् (अदिल्) कुणम् एऱ्पडुवदऱ्कु मुऩ् ऒरुक्षणगालम् कुणमऱ्ऱु इरुप्पदाग ऒप्पुक्कॊळ्ळप्पडुवदाल्, पारिमाण्डल्यम् मुदलियवै कारियत्तिल् वेऱु परिमाणङ्गळै आरम्बिप्पदिल् ईडुबट्टवै। आगैयाल् तऩक्कु समाऩ जादीयमाऩ: वेऱु परिमाणङ्गळै आरम्बिप्पदिल्लै ऎऩ्ऱु कूऱ मुडियादु। (अन्द) वेऱु परिमाणत्तिऱ्कु वेऱु कारणमॆऩ्ऱु ऒप्पुक्कॊळ्वदाल्, "कारणम् पलवाऩदिऩालुम् कारणम् पॆरिदाऩदिऩालुम् पिरसय विसेषत्तिऩालुम् (कूट्टम् सेरुवदु, अवयवङ्गळ् सेरुवदु, पॆरुमऩावादु मुदलियदिऩालुम्) पॆरिदागुम्;" (वैसेषिग सूत्रम् VII १-९), "अदऱ्कु माऱायिरुप्पदु अणु” (वै। सू, VII १-१०), “इदिऩाल् नीळत्तऩ्मै कुऱुगिऩत्तऩ्मै विळक्कप् पट्टऩ" (वै। सू। VII १-१७) ऎऩ्ऱल्लवा, कणादरिऩ् (वैसेषिग) सूत्रङ्गळ्?
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -863,14 +787,31 @@ This argumentation, we rejoin, is not sound. Just as the qualities of sphericity
 इति द्वितीयं महद्दीर्घाधिकरणम् ॥
 </details>
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-ऎऩ्ऱु निऩैप्पायेयाऩाल्, अव्विदम् निऩैक्कादे। ऎप्पडि कारणत्तिलिरुन्द पोदिलुम् पारिमाण्डल्यम् मुदलियवैगळुक्कु उण्डु पण्णुम् तऩ्मैयिल्लैयो, अव्विदमे सैदऩ्यत्तिऱ्कुम् ऎऩ्ऱ अंसत्तिल् समाऩत्तऩ्मैयिरुप्पदाल्।
-</details>
+ज्ञानवानस्मीति प्रत्ययस्य बुद्धिवृत्त्युपधानाधीनत्वाच्चेतनस्य स्वरूपत्वेन गुणत्वासिद्दौ विशेषगुणत्वस्य दूरापेतत्वं मत्वा विवक्षितांशे दृष्टन्तसिद्धिरित्याह -  
+**मैवमिति ।**
 
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+न स्वभावादेव पारिमाण्डल्यादीनामनारम्भकत्वं किन्तु विरोधिगुणसंनिपातात् । चैतन्यस्य तु तदभावादारम्भकतेत्याशङ्क्याह -  
+**न चेति ।**
 
-मेलुम्, पारिमाण्डल्यम् मुदलियवैगळुक्कु उण्डु पण्णक्कूडाद तऩ्मैक्कुक् कारणम् (कार्यत्तिल्) वेऱु परिमाणत्तिऩाल् वियाबिक्कप्पट्टि रुप्पदु ऎऩ्बदिल्लै; वेऱु परिमाणम् एऱ्पडुवदऱ्कु मुऩ्ऩमेये पारिमाण्डल्यम् मुदलियवैगळुक्कु उण्डुबण्णुम् तऩ्मै पॊरुन्दक्कूडियदाल्। कार्य तिरवियम् आरम्बिक्कप्पट्टु विट्टबोदिलुम् (अदिल्) कुणम् एऱ्पडुवदऱ्कु मुऩ् ऒरुक्षणगालम् कुणमऱ्ऱु इरुप्पदाग ऒप्पुक्कॊळ्ळप्पडुवदाल्, पारिमाण्डल्यम् मुदलियवै कारियत्तिल् वेऱु परिमाणङ्गळै आरम्बिप्पदिल् ईडुबट्टवै। आगैयाल् तऩक्कु समाऩ जादीयमाऩ: वेऱु परिमाणङ्गळै आरम्बिप्पदिल्लै ऎऩ्ऱु कूऱ मुडियादु। (अन्द) वेऱु परिमाणत्तिऱ्कु वेऱु कारणमॆऩ्ऱु ऒप्पुक्कॊळ्वदाल्, "कारणम् पलवाऩदिऩालुम् कारणम् पॆरिदाऩदिऩालुम् पिरसय विसेषत्तिऩालुम् (कूट्टम् सेरुवदु, अवयवङ्गळ् सेरुवदु, पॆरुमऩावादु मुदलियदिऩालुम्) पॆरिदागुम्;" (वैसेषिग सूत्रम् VII १-९), "अदऱ्कु माऱायिरुप्पदु अणु” (वै। सू, VII १-१०), “इदिऩाल् नीळत्तऩ्मै कुऱुगिऩत्तऩ्मै विळक्कप् पट्टऩ" (वै। सू। VII १-१७) ऎऩ्ऱल्लवा, कणादरिऩ् (वैसेषिग) सूत्रङ्गळ्?
+तत्र हेतुः -  
+**परिमाणान्तरस्येति ।**
+
+कथमन्यहेतुत्वं, तत्राप्तोक्तिमुदाहरति -  
+**कारणेति ।**  
+बहुभिर्द्व्यणयकैरारब्धे त्र्यणुकादौ यन्महत्त्वं तस्य द्व्यणुकगतं बहुत्वमसमवायिकारणं कार्यद्रव्यं समवायिकारणम् । यत्पुनरयःपिण्डेन पञ्चाशत्पलेनारब्धं कार्यं तावत्पलमुपलभ्यते तन्महत्त्वे पिण्डस्य प्रचयः संयोगविशेषो हेतुः । महद्भिरवयवैरारब्धे पटे यन्महत्त्वं तस्य कारणमहत्त्वं हेतुरिति त्रिभ्यः कारणेभ्यो महत्त्वमित्यर्थः ।
+
+यत्कारणबहुत्वादिभ्यो महत्त्वं त्र्यणुकादौ जातं ततो विपरीतं द्व्यणुकगतमणुत्वमीश्वरापेक्षाबुद्धिजन्यपरमाणुनिष्ठद्वित्वासमवायिकारणादुत्पद्यते, तदाह -  
+**तदिति ।**
+
+द्वित्वमहत्त्वबहुत्वप्रचयेभ्यो यथासम्भवं ह्रस्वत्वदीर्घत्वयोरुत्पत्तिरित्याह -  
+**एतेनेति ।**  
+समस्तेन प्रकारेणेति यावत् ।
+
+ननु पारिमाण्डल्यादीनि संयोगादिभिर्व्यवहितानि कार्यद्रव्ये समानजातीयानारम्भकाणि । प्रचयादयस्तु कारणस्थास्तन्निष्ठकार्यद्रव्यस्य संनिहितत्वात्तत्र महत्त्वाद्यारम्भकास्ततो न स्वभावादनारम्भकत्वं पारिमाण्डल्यादीनामिति, तत्राह -  
+**नचेति ।**  
+गुणो गुणिनि समवेतो व्याप्योऽव्याप्यो वा सर्वथा कारणस्थात्वं गुणानां कार्यरम्भे निमित्तम् । नच निरवयवाणुगुणानां संनिधिरसंनिधिर्वाऽऽरम्भोपयोगी सम्भवतीति भावः ।
 </details>
 </details>
 
@@ -896,7 +837,9 @@ all the qualities of the cause stand in the same relation of inherence to their 
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Pradhāna according to the Sāṁkhyas, consists of the three guṇas in a state of balance. Apart from these, nothing else exists externally to Pradhāna, on which it can depend for either impelling or stopping it. As for the (external) soul (puruṣa), it is a passive (witness), neither impelling nor stopping. Hence Pradhāna is without any other help, and being without help, it is wrong to maintain that it gets sometimes transformed into mahat etc., while at other times it does not.footnote{For there is no adventitious ground for these changes of mood, merit and demerit also being a part and parcel of Pradhāna, and not an extraneous compelling force.} But since God has omniscience, omnipotence, and the great power of Māyā, His engagement in or disengagement from activity presents no contradiction.
+Vedāntin: You should not think like that; for even as the atomicity etc., though present in the cause (atom), do not become the producers of atomicity etc., so also it can be in the case of consciousness. To this extent, both are on the same footing here.
+
+And it cannot be the case that atomicity etc. do not reproduce themselves because they are opposed by adverse magnitude; for the atomicity etc. can very well reproduce themselves before being opposed by any adverse magnitude (which has still to emerge), your view being that even when a thing is being produced it remains momentarily without any quantity, before the qualities actually come into being. It cannot be said that atomicity etc. become so very preoccupied with the production of other dimensions, that they do not reproduce the dimensions of their own class, it being understood by you that some things (e.g. duality) which are entirely different from these (atomicity etc.) produce the other dimensions. For the aphorisms of the Vaiśeṣikas run as follows: "Magnitude is produced from the multiplicity of the causes, the magnitude of the cause, and the abundance (i.e. a particular combination) of the cause"footnote{The magnitude of the triad follows from the multiplicity of the dyads; the magnitude of the pot follows from the magnitude of earth; and the volume of a large heap of cotton follows from the volume in the smaller heaps making it up.} (Vai. Sū. VII. i. 9); "But the atom is opposed to this"footnote{The imperceptible atom is opposed to magnitude which is perceptible; multiplicity and volume are also absent from the dyad. The idea of duality, present in God's mind resulting in relational judgment, is the cause of the duality in the dyad.} (Vai. Sū VII. i. 10); "Hereby are explained length and shortness" (Vai. Sū. VII. i. 17). It cannot be argued that owing to some peculiar disposition, multiplicity etc. alone of the causes are reproduced, but not so its atomicity etc., for when some other thing or quality is being produced, all the qualities of the cause are equally present (in the cause) through inherence. So it comes to this that just as atomicity does not reproduce itself in the effect, owing to its peculiar nature, so also can be the case with consciousness as well. This is how it is to be understood. And since it is noticed that entirely dissimilar things (and attributes) are produced from the combination of different things etc., there is no invariable rule that things (and attributes) of the same class alone are produced.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -912,6 +855,12 @@ Pradhāna according to the Sāṁkhyas, consists of the three guṇas in a state
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 आगैयाल् पारिमाण्डल्यम् मुदलियवै कळुक्कु उण्डु पण्णुम् तऩ्मैयिल्लामलिरुप्पदु स्वबावत्तिऩाल् ताऩ्। अदे मादिरि सैदऩ्यत्तिऱ्कुम् ऎऩ्ऱु अऱियवुम्।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+
+परिशेषसिद्धमर्थमाह -  
+**तस्मादिति ।**
 </details>
 </details>
 
@@ -938,9 +887,26 @@ Pradhāna according to the Sāṁkhyas, consists of the three guṇas in a state
 Moreover, from that observed fact also, that from conjunction (saṁyoga) there originate substances, &c. belonging to a class different (from that to which conjunction itself belongs), it follows that the doctrine of effects belonging to the same class as the causes from which they spring is too wide. If you remark against this last argument that, as we have to do at present with a substance (viz. Brahman), it is inappropriate to instance a quality (viz. conjunction) as a parallel case; we point out that at present we only wish to explain the origination of effects belonging to a different class in general. Nor is there any reason for the restriction that substances only are to be adduced as examples for substances, and qualities only for qualities. Your own Sūtrakāra adduces a quality as furnishing a parallel case for a substance (Vaiś. Sūt. IV, 2, 2, 'On account of the conjunction of things perceptible and things imperceptible being imperceptible the body is not composed of five elements'). Just as the conjunction which inheres in the perceptible earth and the imperceptible ether is not perceptible, the body also, if it had for its inherent cause the five elements which are part of them perceptible, part of them imperceptible, would itself be imperceptible; but, as a matter of fact, it is perceptible;
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vaiśeṣika: When a substance is under discussion, it is improper to cite the illustration of a quality.
+
+Vedāntin: Not so, because the point sought to be emphasized by the illustration is merely the production of dissimilars. And there is no reason behind a rule that a substance must be illustrated by a substance alone or a quality by a quality. For even your aphorist cited a quality for illustrating a substance in the aphorism: "Since a conjunction between the perceptible and the imperceptible is imperceptible, nothing can exist that is a combination of the five elements" (Vai. Sū. IV. ii. 2). What is implied by the aphorist is this: Just as the quality, called conjunction, existing through the relation of inherence in the perceptible earth and the imperceptible space (when they combine), is not perceptible, similarly if the body inheres in (i.e. be a combination of) the perceptible and imperceptible five elements (as its material causes), it should not be perceived. But as a matter of fact the body is directly perceived. Hence it is not formed by the five elements. Here (in this illustration) conjunction is a quality and the body is a thing.
+</details>
+
 <details><summary>मूलम्</summary>
 
 संयोगाच्च द्रव्यादीनां विलक्षणानामुत्पत्तिदर्शनात्समानजातीयोत्पत्तिव्यभिचारः। द्रव्ये प्रकृते गुणोदाहरणमयुक्तमिति चेत् , न; दृष्टान्तेन विलक्षणारम्भमात्रस्य विवक्षितत्वात्। न च द्रव्यस्य द्रव्यमेवोदाहर्तव्यम् , गुणस्य वा गुण एवेति कश्चिन्नियमे हेतुरस्ति; सूत्रकारोऽपि भवतां द्रव्यस्य गुणमुदाजहार — ‘प्रत्यक्षाप्रत्यक्षाणामप्रत्यक्षत्वात्संयोगस्य पञ्चात्मकं न विद्यते’ (वै. सू. ४। २। २) इति — यथा प्रत्यक्षाप्रत्यक्षयोर्भूम्याकाशयोः समवयन्संयोगोऽप्रत्यक्षः, एवं प्रत्यक्षाप्रत्यक्षेषु पञ्चसु भूतेषु समवयच्छरीरमप्रत्यक्षं स्यात्; प्रत्यक्षं हि शरीरम् ,
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम्, सम्योगम् (सेर्क्कै ऎऩ्ऱ कुणत्ति लिरुन्दु विलक्षणमाऩ तिरव्यङ्गळ् उण्डावदु काणप्पडुवदाल् समाऩजादियुडैयदिऱ्कु उत्पत्ति ऎऩ्बदु पिसगुगिऱदु। तिरवियम् पिरगिरुदमा यिरुक्कुम् पोदु (सम्योगमॆऩ्ऱ) कुणत्तै उदाहरिप्पदु नियाय मिल् लै, ऎऩ्ऱाल् अप्पडियल्ल, वेऱु लक्षण मुळ्ळदै आरम्बिक्कलाम् ऎऩ्बदु मात्तिरमे तिरुष्टान्दत्तिऩाल् सॊल्ल उत्तेसमाऩदाल्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+तविरवुम्, तिरवियत्तिऱ्कु तिरवियम् ताऩ् उदाहरिक्क वेण्डुम्। कुणत्तिऱ्कु कुणम् ताऩ् (उदाहरिक्क वेण्डुम्) ऎऩ्ऱु नियमऩम् सॆय्य ऎव्विद कारणमुम् किडैयादु। उङ्गळ् सूत्तिरक्काररे (कणादरे) तिरवियत्तिऱ्कु कुणत्तै उदाहरित् तिरुक्किऱार्, “पिरत्यक्षमायुळ्ळवैगळुम्, पिरत्यक्ष मिल्लाददुम् सेरुवदाऩ सम्योगम् पिरत्यक्षमिल्लाद तिऩाल्, ऐन्दैयुम् तऩ्मैयायुडैयदिल्लै” (वै। सू। IV २-२) ऎऩ्ऱु। ऎप्पडि, पिरत्यक्षमायुळ्ळ पूमियुम् पिरत्यक्षमिल्लाद आगासमुम् सेरुम् पोदु एऱ्पडुगिऱ (अवैगळुडऩ् पिरिक्क मुडियामल् ऒट्टुगिऱ) सम्योगम् (सेर्क्कै ऎऩ्बदु) पिरत्यक्षमिल्लैयो; अव्विदमे पिरत्यक्षमायुम्, पिरत्यक्षम् इल्लाददुमायुळ्ळ (पूमि, जलम्, तेजस्, वायु, आगासम् ऎऩ्ऱ) ऐन्दु पूदङ्गळोडु पिरिक्क मुडियामल् ऒट्टुगिऱ सरीरमुम् पिरत्यक्षमाय् इरुक्क मुडियादु; आऩाल् सरीरमो पिरत्यक्षमाय्त् तॆरिगिऱदु; आगैयिऩाल् अदु ऐन्दु पूदङ्गळाल् एऱ्पट्टदिल्लै ऎऩ्ऱु सम्योगमो कुणम्, सरीरमो तिरवियम्, ऎऩ्ऱु इदु सॊऩ्ऩदाग आगिऱदु।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -985,65 +951,19 @@ Moreover, from that observed fact also, that from conjunction (saṁyoga) there 
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**संयोगाच् चेति ।**  
-किञ्च कारण-गुणाः सजातीयानाम् एवारम्भकाः किंवा विजतीयानाम् अपीति विकल्प्याद्यं प्रत्याह -  
-संयोगाच् चेति ।
+दृष्टान्तमुपसंहृत्य दार्ष्टान्तिकमुपसंहरति -  
+**तथेति ।**
 
-**द्रव्य इति ।**  
-चेतनं ब्रह्म द्रव्यं जगतो ऽचेतनस्य न समवायिकारणम् इति प्रकृते चेतनम् अप्य् अचेतनोपादानं दृष्टम् इति दृष्टान्ते वक्तव्ये संयोग-गुणोदाहरणम् अयुक्तम् इति शङ्कते -  
-द्रव्य इति ।
+किञ्च कारणगुणाः सजातीयानामेवारम्भकाः किंवा विजतीयानामपीति विकल्प्याद्यं प्रत्याह -  
+**संयोगाच्चेति ।**
 
-**नेति ।**  
-अद्रव्याद् अपि संयोगाद् यथा द्रव्यं जायते तथा चेतनाद् अचेतनं स्याद् इत्य् एतावन्-मात्रमिष्टमित्याह -  
-नेति ।
-
-**नचेति ।**  
-दृष्टान्त-दार्ष्टान्तिकयोः सर्वथा साम्ये नास्ति मानमित्याह -  
-नचेति ।
-
-**सूत्रेति ।**  
-न केवलम् अयम् अस्माकमनियमो भवताम् अपीत्याह -  
-सूत्रेति ।
-
-**यथेति ।**  
-सूत्रं व्याचष्टे -  
-यथेति ।
-
-**एतद् इति ।**  
-कथम् इदं सूत्रं नियम् अभङ्गोपयोगीत्याशङ्क्याह -  
-एतद् इति ।
-
-**दृश्यते त्विति ।**  
-कारण-स्थ-विशेष-गुणानां कार्ये तुल्यारम्भकत्वं न गुण-मात्रस्येत्याशङ्क्याह -  
-दृश्यते त्विति ।  
-तन्तु-गत-नील-पीतादि-रूपाणां विशेष-गुणानाम् अपि तत्-कार्ये पटे विजातीय-चित्र-रूपारम्भकत्वाभ्युपगमान्नायम् अपि नियम इति भावः ।
-
-**नन्व् इति ।**  
-तर्हि गतार्थत्वाद् इदम् अधिकरणम् अनारभ्यम् इति शङ्कते -  
-नन्व् इति ।
-
-**नेतीति ।**  
-निराकार्य-भेदान्न पौनरुक्त्यमित्याह -  
-नेतीति ।
-
-**नन्व् इति ।**  
-तथापि शिष्टापरिग्रहाधिकरणेन पुनर्-उक्तिर् इति शङ्कते -  
-नन्व् इति ।
+चेतनं ब्रह्म द्रव्यं जगतोऽचेतनस्य न समवायिकारणमिति प्रकृते चेतनमप्यचेतनोपादानं दृष्टमिति दृष्टान्ते वक्तव्ये संयोगगुणोदाहरणमयुक्तमिति शङ्कते -  
+**द्रव्य इति ।**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
 
 ननु, ऽचार्थे द्वन्द्वःऽ समानाधिकरणस्थले च पदार्थतावच्छेदकभेदेन तयोरितरेतरयोगश्चार्थो वर्तत एवेति किमिति पदार्थभेदनिर्बन्धो द्वन्द्वे । तथा च महद्दीर्घपदयोः समानाधिकरणत्वेऽपि पदार्थतावच्छेदकभेदाद्वन्द्वोपपत्तेः नात्वप्रसङ्ग इति चेन्न । ऽशेषो बहुव्रीहिरिऽति सूत्राच्छेषग्रहणानुवृत्त्या कर्मधारयविषये चार्थे द्वन्द्वाप्रवृत्तेर्महाभाष्ये व्यवस्थापितत्वात् । न च महद्दीर्घपदयोधर्मलक्षणा । तथा च पदार्थभेदादेव द्वन्द्वोपपत्तिरिति वाच्यम् । त्र्यणुकोपादानयोस्तयोर्ह्रस्वपरिमण्डलोपादानत्वाभावेन पञ्चम्यर्थानन्वयप्रसङ्गात् । न च ह्रस्वपरिमण्डलपदे अपि धर्मपरे । तथा च महत्त्वदीर्घत्वे प्रति ह्रस्वत्वपारिमाण्डल्ययोरसमवायिकारणत्वाभिप्राया पञ्चमी भविष्यतीति वाच्यम् । महत्त्वदीर्घत्वयोः स्वाश्रयोपादनगतबहुत्वमहत्त्वप्रचयास मवायिकारणत्वेन ह्रस्वत्वपारिमाण्डल्ययोस्तदनुपपत्त्या पञ्चम्यर्थानन्वयतादवस्थ्यात् । अतः कथं सूत्रयोजना ! उच्यते—महदितिपदेनान्या त्र्यणुकव्यक्तिरुच्यते, दीर्घपदेन चान्या । तथा च पदार्थभेदात् द्वन्द्व इति नात्वस्य महच्छब्दे प्रसक्तिः । न च महत्त्वदीर्घत्वयोर्नैयत्येन कथं तदाश्रयतया व्यक्तिद्वयं व्यवस्थितं शक्यं ग्रहीतुम् । न हीदं प्रमेयमभिधेयमिदमिति व्यवस्थितनिर्देश उपपद्यत इति वाच्यम् । यद्यपि महत्त्वदीर्घत्वे समनियते, तथापि परितःस्थितैरवयवैऐर्यदारभ्यते, तद्वर्तुलं, चतुरश्रं वा महानेति व्यवह्रियते । यत्तु दक्षिणोत्तरभागसंयुक्तैर्वा प्राक्पश्चाद्भागसंयुक्तैर्वा अवयवैराग्म्यते, तत् सूक्ष्मं दीर्घ चेति व्यवह्रियते ।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-मेलुम्, सम्योगम् (सेर्क्कै ऎऩ्ऱ कुणत्ति लिरुन्दु विलक्षणमाऩ तिरव्यङ्गळ् उण्डावदु काणप्पडुवदाल् समाऩजादियुडैयदिऱ्कु उत्पत्ति ऎऩ्बदु पिसगुगिऱदु। तिरवियम् पिरगिरुदमा यिरुक्कुम् पोदु (सम्योगमॆऩ्ऱ) कुणत्तै उदाहरिप्पदु नियाय मिल् लै, ऎऩ्ऱाल् अप्पडियल्ल, वेऱु लक्षण मुळ्ळदै आरम्बिक्कलाम् ऎऩ्बदु मात्तिरमे तिरुष्टान्दत्तिऩाल् सॊल्ल उत्तेसमाऩदाल्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-तविरवुम्, तिरवियत्तिऱ्कु तिरवियम् ताऩ् उदाहरिक्क वेण्डुम्। कुणत्तिऱ्कु कुणम् ताऩ् (उदाहरिक्क वेण्डुम्) ऎऩ्ऱु नियमऩम् सॆय्य ऎव्विद कारणमुम् किडैयादु। उङ्गळ् सूत्तिरक्काररे (कणादरे) तिरवियत्तिऱ्कु कुणत्तै उदाहरित् तिरुक्किऱार्, “पिरत्यक्षमायुळ्ळवैगळुम्, पिरत्यक्ष मिल्लाददुम् सेरुवदाऩ सम्योगम् पिरत्यक्षमिल्लाद तिऩाल्, ऐन्दैयुम् तऩ्मैयायुडैयदिल्लै” (वै। सू। IV २-२) ऎऩ्ऱु। ऎप्पडि, पिरत्यक्षमायुळ्ळ पूमियुम् पिरत्यक्षमिल्लाद आगासमुम् सेरुम् पोदु एऱ्पडुगिऱ (अवैगळुडऩ् पिरिक्क मुडियामल् ऒट्टुगिऱ) सम्योगम् (सेर्क्कै ऎऩ्बदु) पिरत्यक्षमिल्लैयो; अव्विदमे पिरत्यक्षमायुम्, पिरत्यक्षम् इल्लाददुमायुळ्ळ (पूमि, जलम्, तेजस्, वायु, आगासम् ऎऩ्ऱ) ऐन्दु पूदङ्गळोडु पिरिक्क मुडियामल् ऒट्टुगिऱ सरीरमुम् पिरत्यक्षमाय् इरुक्क मुडियादु; आऩाल् सरीरमो पिरत्यक्षमाय्त् तॆरिगिऱदु; आगैयिऩाल् अदु ऐन्दु पूदङ्गळाल् एऱ्पट्टदिल्लै ऎऩ्ऱु सम्योगमो कुणम्, सरीरमो तिरवियम्, ऎऩ्ऱु इदु सॊऩ्ऩदाग आगिऱदु।
 </details>
 </details>
 
@@ -1071,9 +991,27 @@ But, already once, before (II, 1, 3) a line of argument equally applicable to a 
 Because here, we reply, at the beginning of the examination of the Vaiśeshika system we prefer to discuss the point with arguments specially adapted to the doctrine of the Vaiśeshikas.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Furthermore, it was elaborated under the aphorism, "But it is seen" (B. S. II. i. 6) that the effect can be dissimilar (to the cause).
+
+Opponent: If that be so, the present topic was anticipated there itself.
+
+Vedāntin: We say no, for that was an argument against the Sāṁkhyas, whereas this is against the Vaiśeṣikas.
+
+Opponent: Was not an extension of those arguments made to other systems as well under the aphorism, "Hereby are explained all the theories that are not accepted by the wise" (II. i. 12), the reasons being the same in both the cases?
+
+Vedāntin: That is true. Still at the commencement of the scrutiny of the Vaiśeṣika system, those very reasons are elaborated here with the help of illustrations accepted by themselves.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्मान्न पाञ्चभौतिकमिति — एतदुक्तं भवति — गुणश्च संयोगो द्रव्यं शरीरम् । ‘दृश्यते तु’ (ब्र. सू. २। १। ६) इति चात्रापि विलक्षणोत्पत्तिः प्रपञ्चिता। नन्वेवं सति तेनैवैतद्गतम्; नेति ब्रूमः; तत्साङ्ख्यं प्रत्युक्तमेतत्तु वैशेषिकं प्रति। नन्वतिदेशोऽपि समानन्यायतया कृतः — ‘एतेन शिष्टापरिग्रहा अपि व्याख्याताः’ (ब्र. सू. २। १। १२) इति; सत्यमेतत्; तस्यैव त्वयं वैशेषिकपरीक्षारम्भे तत्प्रक्रियानुगतेन निदर्शनेन प्रपञ्चः कृतः ॥ ११ ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+"द्रुश्यते तु" "आऩाल् काणप्पडुगिऱदे' (पिरह्म सूत्रम् २-१-६) ऎऩ्ऱु इङ्गुम् कूड विलक्षण मायिरुप्पदऱ्कु उत्पत्तियुण्डॆऩ्ऱु विस्तारमाय् सॊल्लप्पट्टु विट्टदु; अप्पडियाऩाल् अन्द सूत्तिरत्तिऩालेये इन्द विषयम् अऱियप्पट्टु विट्टदाल् इन्द सूत्रम् ऎदऱ्काग ऎऩ्ऱाल्, अप्पडियल्लवॆऩ्ऱु सॊल्गिऱोम्। अदु साङ्गियऩै उत्तेसित्तु सॊऩ्ऩ पदिल्; इदुवो वैसेषिगऩै उत्तेसित्तु (सॊल्लुम् पदिल्)।
 </details>
 
 <details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
@@ -1094,17 +1032,39 @@ Because here, we reply, at the beginning of the examination of the Vaiśeshika s
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**सत्यम् इति ।**  
-तत्र कारणं कार्यादूनपरिमाणम् इति नियमो निरस्तः, अत्र तु कारण-विशेष-गुणस्य कार्ये तुल्यारम्भ-नियमो निरस्यत इति सत्य् अपि पुनर् उक्ति-परिहारे रीति-साम्य-कृतं जामित्वमुपेत्याह -  
-सत्यम् इति ।
+अद्रव्यादपि संयोगाद्यथा द्रव्यं जायते तथा चेतनादचेतनं स्यादित्येतावन्मात्रमिष्टमित्याह -  
+**नेति ।**
+
+दृष्टान्तदार्ष्टान्तिकयोः सर्वथा साम्ये नास्ति मानमित्याह -  
+**नचेति ।**
+
+न केवलमयमस्माकमनियमो भवतामपीत्याह -  
+**सूत्रेति ।**
+
+सूत्रं व्याचष्टे -  
+**यथेति ।**
+
+कथमिदं सूत्रं नियमभङ्गोपयोगीत्याशङ्क्याह -  
+**एतदिति ।**
+
+कारणस्थविशेषगुणानां कार्ये तुल्यारम्भकत्वं न गुणमात्रस्येत्याशङ्क्याह -  
+**दृश्यते त्विति ।**  
+तन्तुगतनीलपीतादिरूपाणां विशेषगुणानामपि तत्कार्ये पटे विजातीयचित्ररूपारम्भकत्वाभ्युपगमान्नायमपि नियम इति भावः ।
+
+तर्हि गतार्थत्वादिदमधिकरणमनारभ्यमिति शङ्कते -  
+**नन्विति ।**
+
+निराकार्यभेदान्न पौनरुक्त्यमित्याह -  
+**नेतीति ।**
+
+तथापि शिष्टापरिग्रहाधिकरणेन पुनरुक्तिरिति शङ्कते -  
+**नन्विति ।**
+
+तत्र कारणं कार्यादूनपरिमाणमिति नियमो निरस्तः, अत्र तु कारणविशेषगुणस्य कार्ये तुल्यारम्भनियमो निरस्यत इति सत्यपि पुनरुक्तिपरिहारे रीतिसाम्यकृतं जामित्वमुपेत्याह -  
+**सत्यमिति ।**
 
 **तस्यैवेति ।**  
-अतिदेशस्येति यावत् । वैशेषिक-परीक्षारम्भस्तदीयराद्वान्तस्य भ्रान्ति-मूलत्व-साधन-प्रकमः । तत्-प्रक्रिया वैशेषिक-प्रक्रिया पूर्वोक्ता तस्याम् अनुगतं निदर्शनं परकीय-हेतु-व्यभिचारोदाहरणं तेनेत्य् अर्थः ॥ ११ ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-"द्रुश्यते तु" "आऩाल् काणप्पडुगिऱदे' (पिरह्म सूत्रम् २-१-६) ऎऩ्ऱु इङ्गुम् कूड विलक्षण मायिरुप्पदऱ्कु उत्पत्तियुण्डॆऩ्ऱु विस्तारमाय् सॊल्लप्पट्टु विट्टदु; अप्पडियाऩाल् अन्द सूत्तिरत्तिऩालेये इन्द विषयम् अऱियप्पट्टु विट्टदाल् इन्द सूत्रम् ऎदऱ्काग ऎऩ्ऱाल्, अप्पडियल्लवॆऩ्ऱु सॊल्गिऱोम्। अदु साङ्गियऩै उत्तेसित्तु सॊऩ्ऩ पदिल्; इदुवो वैसेषिगऩै उत्तेसित्तु (सॊल्लुम् पदिल्)।
+अतिदेशस्येति यावत् । वैशेषिकपरीक्षारम्भस्तदीयराद्वान्तस्य भ्रान्तिमूलत्वसाधनप्रकमः । तत्प्रक्रिया वैशेषिकप्रक्रिया पूर्वोक्ता तस्यामनुगतं निदर्शनं परकीयहेतुव्यभिचारोदाहरणं तेनेत्यर्थः ॥ ११ ॥
 </details>
 </details>
 

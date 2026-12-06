@@ -15,15 +15,6 @@ title = "०६ श्रेष्ठाणुत्वाधिकरणम्"
 13. And it is minute.
 </details>
 
-<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
-
-And like the other prāṇas (organs) the chief Prāṇa is also subtle (invisible) and limited in size. The atomicity is to be understood, in this connection as well, to mean subtleness and limitation in size and not any similarity to the ultimate atoms, for through its five states it pervades the whole body. Prāṇa is subtle since people near by do not see it at the time of its leaving the body; and it is limited in size in accordance with the Upaniṣadic texts speaking of its departure from and coming back to the body.
-
-Opponent: Is not the all-pervasiveness also of Prāṇa mentioned by the scriptures in such texts as the following: “It is equal to a white ant, equal to a mosquito, equal to an elephant, equal to these three worlds, equal to this universe” (Bṛ. I. iii. 22)?
-
-Vedāntin: The reply to this is: This all-pervasiveness is declared not from the point of view of any individual body, but from that of the universal and individual aspects of the same divine Prāṇa residing in Hiraṇyagarbha. Moreover, the statement, “equal to the white ant” etc., which speaks of equality (with different creatures), only points out the fact that Prāṇa, as it exists in such individual creatures, is limited in dimension. Hence there is no defect.
-</details>
-
 <details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
 
 And it is minute.
@@ -57,10 +48,18 @@ The vital force (Prâṇa) is also minute, subtle, and limited like the senses. 
 व्यवस्थायां हि संभवन्त्यां नोपाधिकल्पितः परिच्छेदो युक्तोऽभ्युपगन्तुम् । प्रयोजनं जीवोत्क्रान्त्यादेः प्राणोपाधिकत्वसिद्धिः, व्यापित्वे प्राणस्य जीवाद्विशेषेण उपाधित्वायोगादिति ॥
 </details>
 
-<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
 
-मुख्यस्य प्राणस्य सृष्टिं स्वभाव-विशेषं च निरूप्य परिमाणम् अतिदेशेन निरूपयति -  
-अणुश् चेति ।
+प्राणस्यान्तरङ्गस्वरूपकथनानन्तरं बहिरङ्गपरिमाणमतिदिश्यत इत्यन्तरङ्गबहिरङ्गलक्षणा सङ्गतिः पूर्वेणास्य बोध्या । उत्कान्त्यादिश्रुतेः ऽसम एभिश्चिभिर्लोकैःऽ (बृ. १-३-२२) इत्यादिप्राणविभुत्वश्रुतेश्च मिथो विरोधोऽस्ति न वेति सन्देहे अस्तीति पूर्वः पक्षः । सिद्धान्तस्तु चक्षुरादिवत् प्राणोऽप्यणुः परिच्छिन्नः सूक्ष्मश्च । ऽसम एभिरिति श्रुतिः स्थूलवायुपरा नाध्यात्मिकप्राणमात्रपरेत्यनयोर्न विरोध इति सिद्धम् ।
+७ ज्योतिराद्यधिकरणम्
+प्राणस्याध्यात्माधिदैवतविभागेनाणुत्वविभुत्वनिरूपणप्रसङ्गेनाध्यात्मिकानामिन्द्रियाणामाधिदैविकाद्यधिष्ठितानां चेष्टामाचष्ट इति प्रसङ्गसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+अणुर्विभुभिन्नः । सम इत्यादौ हिरण्यगर्भरूपसमष्टयभिप्रायत्वात् । जीवोपाधित्वसिद्धिः प्रयोजनम् ।
+( ६ ) ऽअग्निर्वाग्भूत्वा मुखं प्राविशत् ऽ [ ऐ० २ । ४ ] इत्यादिकं वागादीनां नाग्न्यादिदेवताधिष्ठितत्वं बोधयति किंत्वर्थप्रकाशकत्वादिकम् । अन्यथा देवतानां जीवैरैक्यमत्याभावेन जीवेषु प्रतिनियतग्राहकत्वायो-
+गात् । चक्षुषा हि रूपं पश्यतीत्यादिना नैरपेक्ष्येण हेतुत्वावगमात् । जीवेनैवाधिष्ठानसंभवाच्चेति प्रत्याह-
 </details>
 </details>
 
@@ -74,35 +73,12 @@ The vital force (Prâṇa) is also minute, subtle, and limited like the senses. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
-
-It is taught as having a fivefold function like the mind.
-
-पञ्चवृत्तिः Having fivefold function मनोवत् like the mind व्यपदिश्यते it is taught.
-
-"I alone dividing myself fivefold support this body and keep it" (Pr. 2. 3). Fivefold, i.e. as Prâna, Apâna, Vyâna, Udâna, and Samâna each of which has a special function, viz. breathing in, exhaling, functioning throughout the body and aiding feats of strength, helping the soul to pass out of the body, and digesting the food eaten and carrying it to all parts of the body. In this respect it resembles the inner organ, which though one has a fourfold aspect as mind, intellect, ego, and Chitta (memory).
-</details>
-
 <details><summary>मूलम्</summary>
 
 प्राणोऽयं विभुरल्पो वा विभुः स्यात्प्लुष्युपक्रमे ॥  
 हिरण्यगर्भपर्यन्ते सर्वदेहे समोक्तितः ॥ ११ ॥  
 समष्टिव्यष्टिरूपेण विभुरेवाऽऽधिदैविकः ॥  
 आध्यात्मिकोऽल्पः प्राणः स्याददृश्यश्च यथेन्द्रियम् ॥ १२ ॥
-</details>
-
-<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
-
-प्राणस्यान्तरङ्गस्वरूपकथनानन्तरं बहिरङ्गपरिमाणमतिदिश्यत इत्यन्तरङ्गबहिरङ्गलक्षणा सङ्गतिः पूर्वेणास्य बोध्या । उत्कान्त्यादिश्रुतेः ऽसम एभिश्चिभिर्लोकैःऽ (बृ. १-३-२२) इत्यादिप्राणविभुत्वश्रुतेश्च मिथो विरोधोऽस्ति न वेति सन्देहे अस्तीति पूर्वः पक्षः । सिद्धान्तस्तु चक्षुरादिवत् प्राणोऽप्यणुः परिच्छिन्नः सूक्ष्मश्च । ऽसम एभिरिति श्रुतिः स्थूलवायुपरा नाध्यात्मिकप्राणमात्रपरेत्यनयोर्न विरोध इति सिद्धम् ।
-७ ज्योतिराद्यधिकरणम्
-प्राणस्याध्यात्माधिदैवतविभागेनाणुत्वविभुत्वनिरूपणप्रसङ्गेनाध्यात्मिकानामिन्द्रियाणामाधिदैविकाद्यधिष्ठितानां चेष्टामाचष्ट इति प्रसङ्गसङ्गत्येदमाह—
-</details>
-
-<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
-
-अणुर्विभुभिन्नः । सम इत्यादौ हिरण्यगर्भरूपसमष्टयभिप्रायत्वात् । जीवोपाधित्वसिद्धिः प्रयोजनम् ।
-( ६ ) ऽअग्निर्वाग्भूत्वा मुखं प्राविशत् ऽ [ ऐ० २ । ४ ] इत्यादिकं वागादीनां नाग्न्यादिदेवताधिष्ठितत्वं बोधयति किंत्वर्थप्रकाशकत्वादिकम् । अन्यथा देवतानां जीवैरैक्यमत्याभावेन जीवेषु प्रतिनियतग्राहकत्वायो-
-गात् । चक्षुषा हि रूपं पश्यतीत्यादिना नैरपेक्ष्येण हेतुत्वावगमात् । जीवेनैवाधिष्ठानसंभवाच्चेति प्रत्याह-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -153,16 +129,41 @@ Thus there remains no difficulty.
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Prāṇa has its own distinct functions for this further reason that Prāṇa is spoken of in the Upaniṣads as possessed of five modes (or states of existence): "Prāṇa, apāna, vyāna, udāna, and samāna" (Bṛ. I. v. 3). And this distinction of states is derived from the different kinds of activity. Prāṇa is that which moves forward and performs the function of exhaling etc. Apāna is that which goes backward and performs the function of inhaling etc. Vyāna exists in between these two and performs works requiring strength. Udāna moves upward and is the cause of such acts as departure from the body. Samāna is that which carries the essence of food equally (samāna) to all the limbs. Thus "Prāṇa has five states (modes) like the mind". Just as the mind has five modes, so has Prāṇa. The five modes of the mind that are caused by the (five) organs, ear etc., in relation to the (five) objects, sound etc., are well known. But desire, resolve, etc., enumerated in the Upaniṣad (Bṛ. I. v. 3), are not to be accepted (here), for they exceed the number five.
+And like the other prāṇas (organs) the chief Prāṇa is also subtle (invisible) and limited in size. The atomicity is to be understood, in this connection as well, to mean subtleness and limitation in size and not any similarity to the ultimate atoms, for through its five states it pervades the whole body. Prāṇa is subtle since people near by do not see it at the time of its leaving the body; and it is limited in size in accordance with the Upaniṣadic texts speaking of its departure from and coming back to the body.
 
-Opponent: Even from this viewpoint there are other mental states comprehending the past, future, etc., which are independent of the ear etc., and so here is an excess over the number five just the same.
+Opponent: Is not the all-pervasiveness also of Prāṇa mentioned by the scriptures in such texts as the following: “It is equal to a white ant, equal to a mosquito, equal to an elephant, equal to these three worlds, equal to this universe” (Bṛ. I. iii. 22)?
 
-Vedāntin: In that case, in accordance with the dictum, "Unless an opponent's view is forbidden, it can be accepted as one's own", the five mental states well-known in the books on Yoga, can be accepted, which are, "Right knowledge, error, false knowledge, sleep, memory" (Patañjali, I. i. 6). Or it may be understood in this way, that, Prāṇa is compared with the mind in point of the plurality of the states only (but not their number). And the aphorism is to be construed to mean that since Prāṇa has five states, it is also an instrument of the soul just like the mind.
+Vedāntin: The reply to this is: This all-pervasiveness is declared not from the point of view of any individual body, but from that of the universal and individual aspects of the same divine Prāṇa residing in Hiraṇyagarbha. Moreover, the statement, “equal to the white ant” etc., which speaks of equality (with different creatures), only points out the fact that Prāṇa, as it exists in such individual creatures, is limited in dimension. Hence there is no defect.
 </details>
 
 <details><summary>मूलम्</summary>
 
 अणुश्चायं मुख्यः प्राणः प्रत्येतव्यः, इतरप्राणवत्। अणुत्वं च इहापि सौक्ष्म्यपरिच्छेदौ, न परमाणुतुल्यत्वम् , पञ्चभिर्वृत्तिभिः कृत्स्नशरीरव्यापित्वात्। सूक्ष्मः प्राणः, उत्क्रान्तौ पार्श्वस्थेन अनुपलभ्यमानत्वात्; परिच्छिन्नश्च, उत्क्रान्तिगत्यागतिश्रुतिभ्यः। ननु विभुत्वमपि प्राणस्य समाम्नायते — ‘समः प्लुषिणा समो मशकेन समो नागेन सम एभिस्त्रिभिर्लोकैः समोऽनेन सर्वेण’ (बृ. उ. १। ३। २२) इत्येवमादिषु प्रदेशेषु। तदुच्यते — आधिदैविकेन समष्टिव्यष्टिरूपेण हैरण्यगर्भेन प्राणात्मनैव एतद्विभुत्वमाम्नायते, न आध्यात्मिकेन। अपि च ‘समः प्लुषिणा’ इत्यादिना साम्यवचनेन प्रतिप्राणिवर्तिनः प्राणस्य परिच्छेद एव प्रदर्श्यते। तस्माददोषः ॥ १३ ॥
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+(मुक्किय पिराणऩ् विबुवा अदावदु ऎङ्गु मुळ्ळवऩा अल्लदु सिऱिय वडिवमुळ्ळवऩा ऎऩ्ऱु सन्देहम्। सुरुदियिल् सिऱिय पूच्चि मुदल् हिरण्य कर्प्पर्वरै पिराणऩ् ऎल्ला सरीरङ्गळिलुम् इरुप्पदागक् कूऱुवदाल् ऎङ्गुमुळ्ळवऩ् ऎऩ्ऱु पूर्वबक्षम्।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+आदिदैविगमाऩ हिरण्यगर्प्प पिराणऩ् समष्टि रूबमाग ऎङ्गुमिरुप्पदाल् विबुवाग इरुक्कलाम्। आत्यात्मिग पिराणऩ् वियष्टियाग ऒव्वॊरु सरीरत्तिलुम् वॆव्वेऱाग इरुप्पदाल् इवऩ् सिऱियवऩ्, आऩालुम् पुलऩ्गळाल् अऱिय मुडियादबडि सूक्ष्ममाग इरुप्पवऩ् ऎऩ्ऱु सित्तान्दम्)।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+इन्द मुक्किय पिराणऩुम् मऱ्ऱ पिराणऩ् कळैप्पोल अणु ऎऩ्ऱु अऱियप्पड वेण्डुम्। इङ्गेयुम् अणुत्तऩ्मै ऎऩ्बदु सूक्ष्ममायिरुप्पदु, अळवुक्कुट्पट्टिरुप्पदुदाऩ्, परमाणुवुक्कु समाऩमायि रुक्कुम् तऩ्मै अल्ल। ऐन्दु विरुत्तिगळाल् पूरा सरीरत्तैयुम् वियाबित्तिरुप्पदाल्। वॆळिक्किळम्बुम् पोदु पक्कत्तिलुळ्ळवऩाल् अऱियमुडियामलिरुप्पदाल् पिराणऩ् सूक्ष्मम्। वॆळिक्किळम्बुदल्, पोवदु, वरुवदु सॊल्लियिरुप्पदाल् अळवुक्कुट्पट्टदुम्गूड,
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+वियाबगमायिरुक्कुम् तऩ्मैयुम् "करैयाऩोडु समऩ्, कॊसुवोडु समऩ्, याऩैयोडु समऩ् इन्द मूऩ्ऱु उलगङ्गळोडु समऩ्, इदु ऎल्लावऱ्ऱुडऩ् समऩ्” (पिरुहत्।१;३-२२) ऎऩ्बदु मुदलाऩविडङ्गळिल् पिराणऩुक्कु सॊल्लप्पट्टिरुक्किऱदे? अदऱ्कु सॊल्गि ऱोम्। इन्द वियाबगत्तऩ्मै आदिदैविगमाऩ समष्टि, वियष्टि रूबमायुळ्ळ हिरण्यगर्प्परागिऱ पिराणस् वरूबत्तिल् सॊल्लप्पट्टदु। आत्यात्मिगमाग अल्ल।
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
+
+मेलुम् करैयाऩोडु समऩ् ऎऩ्बदु मुदलाऩ समाऩत्तऩ्मैयैच् चॊल्लुम् वसऩत्तिऩाल् ऒव्वॊरु पिराणिगळिलुमिरुन्दु वरुगिऱ पिराणऩुक्कु अळवुक्कुट्पट्ट तऩ्मैये काट्टप्पट्टिरुक्किऱदु। अदिऩाल् तोषमिल्लै।
 </details>
 
 <details><summary>वाचस्पति-मिश्रः - भामती</summary>
@@ -228,35 +229,29 @@ Vedāntin: In that case, in accordance with the dictum, "Unless an opponent's vi
 
 <details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
-**अणुर् इति ।**  
-मुख्य-प्राणो महान् परिच्छिन्नो वेति श्रुति-विप्रतिपत्तेः संशये सिद्धान्तम् आह -  
-अणुर् इति ।  
+मुख्यस्य प्राणस्य सृष्टिं स्वभावविशेषं च निरूप्य परिमाणमतिदेशेन निरूपयति -  
+**अणुश्चेति ।**
+
+मुख्यप्राणो महान्परिच्छिन्नो वेति श्रुतिविप्रतिपत्तेः संशये सिद्धान्तमाह -  
+**अणुरिति ।**  
 इहापीति सूत्रस्य मुख्यस्य प्राणस्य ।
 
-**सूक्ष्म इत्य् आदिना ।**  
-अत्रापि व्यापित्व-परिच्छिन्नत्व-श्रुत्योर् विरोध-निरासेन परिच्छिन्न-प्राण-कारणे ब्रह्मणि समन्वय-साधनात् पादादि-सङ्गतिः ।  
-पूर्व-पक्षे श्रुत्योर् विरोधाद् उक्त-समन्वयासिद्धिः ।  
-सिद्धान्ते तदविरोधात् तत्-सिद्धिः ।
+**सूक्ष्म इत्यादिना ।**  
+अत्रापि व्यापित्वपरिच्छिन्नत्वश्रुत्योर्विरोधनिरासेन परिच्छिन्नप्राणकारणे ब्रह्मणि समन्वयसाधनात्पादादिसङ्गतिः । पूर्वपक्षे श्रुत्योर्विरोधादुक्तसमन्वयासिद्धिः । सिद्धान्ते तदविरोधात्तत्सिद्धिः ।
 
-**नन्व् इति ।**  
-सर्वत्र दृष्ट-कार्यत्वाद् आकाशवत्-प्राणो महानित्यत्र हेत्वसिद्धेर् यत्र शरीरं तत्रेति विशेषणे शरीर तद् रूपादिष्व् अनैकान्त्याद् अनुमानेन प्राणस्य महत्त्वासिद्धाव् अपि समो ऽनेन सर्वेणेति श्रौत-लिङ्गेन तत्-सिद्धिर् इत्य् अधिकाशङ्कां दर्शयन्पूर्व-पक्षम् आह -  
-नन्व् इति ।  
-प्लुषिर् मशकाद् अपि सूक्ष्मो जन्तुः पुत्तिकेत्य् उच्यते ।  
-नागो हस्ती परिच्छिन्नत्वम् उत्क्रान्त्यादिभिर् भाति समो ऽनेनेत्यादिना विभुत्वं, ततश् च परिच्छिन्नत्वस्य मुख्यत्वे विभुत्वस्यात्यन्त-बाधः स्याद् अपरिच्छिन्नत्वस्य मुख्यत्वे परिच्छिन्नत्वम् औपाधिकं युक्तम् ।  
-यद्यपि सर्वे ऽनन्ता इतिवत् प्राणानन्त्य-श्रुतिर् अपि नेतुम् उचिता तथापि विधान्तरेण तन्-नयनार्थमाशङ्केत्यर्थः ।
+सर्वत्र दृष्टकार्यत्वादाकाशवत्प्राणो महानित्यत्र हेत्वसिद्धेर्यत्र शरीरं तत्रेति विशेषणे शरीरतद्रूपादिष्वनैकान्त्यादनुमानेन प्राणस्य महत्त्वासिद्धावपि समोऽनेन सर्वेणेति श्रौतलिङ्गेन तत्सिद्धिरित्यधिकाशङ्कां दर्शयन्पूर्वपक्षमाह -  
+**नन्विति ।**  
+प्लुषिर्मशकादपि सूक्ष्मो जन्तुः पुत्तिकेत्युच्यते । नागो हस्ती परिच्छिन्नत्वमुत्क्रान्त्यादिभिर्भाति समोऽनेनेत्यादिना विभुत्वं, ततश्च परिच्छिन्नत्वस्य मुख्यत्वे विभुत्वस्यात्यन्तबाधः स्यादपरिच्छिन्नत्वस्य मुख्यत्वे परिच्छिन्नत्वमौपाधिकं युक्तम् । यद्यपि सर्वेऽनन्ता इतिवत्प्राणानन्त्यश्रुतिरपि नेतुमुचिता तथापि विधान्तरेण तन्नयनार्थमाशङ्केत्यर्थः ।
 
-**तद् इति ।**  
-तम् उत्क्रामन्तं प्राणो ऽनूत्क्रामतीति परिच्छेदे ऽपि प्राणस्य लिङ्ग-दर्शनाद्द्वयोर् लिङ्गयोर् विरोधे सत्याध्यात्मिकाधिदैविक-रूपाभ्यां व्यवस्थेति परिहरति -  
-तद् इति ।  
-समष्टि-व्यष्टि-रूपेणानुवृत्त-व्यावृत्त-रूपेणेत्यर्थः ।
+तमुत्क्रामन्तं प्राणोऽनूत्क्रामतीति परिच्छेदेऽपि प्राणस्य लिङ्गदर्शनाद्द्वयोर्लिङ्गयोर्विरोधे सत्याध्यात्मिकाधिदैविकरूपाभ्यां व्यवस्थेति परिहरति -  
+**तदिति ।**  
+समष्टिव्यष्टिरूपेणानुवृत्तव्यावृत्तरूपेणेत्यर्थः ।
 
-**अपि चेति ।**  
-उभयथा लिङ्गयोर् व्यवस्था-सिद्धाव् अपीयम् एव कुतो व्यवस्थेत्य् आशङ्क्य त्वद्-उक्त-लिङ्गस्य प्राण-मात्र-परिच्छेदासाधकत्वाद् आधिदैविक-विषयत्वेन समो ऽनेनेत्याद्यास्थेयम् इत्याह -  
-अपि चेति ।
+उभयथा लिङ्गयोर्व्यवस्थासिद्धावपीयमेव कुतो व्यवस्थेत्याशङ्क्य त्वदुक्तलिङ्गस्य प्राणमात्रपरिच्छेदासाधकत्वादाधिदैविकविषयत्वेन समोऽनेनेत्याद्यास्थेयमित्याह -  
+**अपि चेति ।**
 
-**तस्माद् इति ॥ १३ ॥**  
-मुख्य-प्राणस्य व्यापित्व-परिच्छिन्नत्व-श्रुत्योर् इत्थम् अविरोधात् परिच्छिन्न-प्राण-कारणे ब्रह्मणि समन्वय-धीर् इत्य् उपसंहरति -  
-तस्माद् इति ॥ १३ ॥
+मुख्यप्राणस्य व्यापित्वपरिच्छिन्नत्वश्रुत्योरित्थमविरोधात्परिच्छिन्नप्राणकारणे ब्रह्मणि समन्वयधीरित्युपसंहरति -  
+**तस्मादिति ॥ १३ ॥**
 </details>
 
 <details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
@@ -271,30 +266,5 @@ Vedāntin: In that case, in accordance with the dictum, "Unless an opponent's vi
 प्रकटार्थविवरणम्
 
 एवं तावन्मुख्यस्य प्राणस्य सृष्टिं स्वभावविशेषं निरूप्येदान परिमाणमतिदिशति—अणुश्चायमिति ॥ अभ्यधिकाशङ्कां दर्शयति-ननु विभुत्वमपीति ॥ प्लुषिमशकादपि सूक्ष्मो जन्तुः; नागः हस्ती ; प्राणस्य सर्वात्मत्वप्रतिपादनात् विभुत्वमवगम्यते ; अतस्तद्विरुद्धं परिच्छेदाङ्गीकरणमिति भावः । आधिदैविकस्य विभुत्वम्, आध्यात्मिकस्य चोत्क्रमणादिश्रवणेन परिच्छिन्नत्वमिति विषयभेदान्न विरोध इत्याह-आधिदैविकेनेति ॥ समष्टिव्यष्टिरूपेण अनुगतव्यावृत्तरूपेणेत्यर्थः । विभुत्वप्रतिपादनमङ्गीकृत्योक्तम्; इदानीं तदेव नास्तीत्याह-अपि चेति ॥
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-(मुक्किय पिराणऩ् विबुवा अदावदु ऎङ्गु मुळ्ळवऩा अल्लदु सिऱिय वडिवमुळ्ळवऩा ऎऩ्ऱु सन्देहम्। सुरुदियिल् सिऱिय पूच्चि मुदल् हिरण्य कर्प्पर्वरै पिराणऩ् ऎल्ला सरीरङ्गळिलुम् इरुप्पदागक् कूऱुवदाल् ऎङ्गुमुळ्ळवऩ् ऎऩ्ऱु पूर्वबक्षम्।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-आदिदैविगमाऩ हिरण्यगर्प्प पिराणऩ् समष्टि रूबमाग ऎङ्गुमिरुप्पदाल् विबुवाग इरुक्कलाम्। आत्यात्मिग पिराणऩ् वियष्टियाग ऒव्वॊरु सरीरत्तिलुम् वॆव्वेऱाग इरुप्पदाल् इवऩ् सिऱियवऩ्, आऩालुम् पुलऩ्गळाल् अऱिय मुडियादबडि सूक्ष्ममाग इरुप्पवऩ् ऎऩ्ऱु सित्तान्दम्)।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-इन्द मुक्किय पिराणऩुम् मऱ्ऱ पिराणऩ् कळैप्पोल अणु ऎऩ्ऱु अऱियप्पड वेण्डुम्। इङ्गेयुम् अणुत्तऩ्मै ऎऩ्बदु सूक्ष्ममायिरुप्पदु, अळवुक्कुट्पट्टिरुप्पदुदाऩ्, परमाणुवुक्कु समाऩमायि रुक्कुम् तऩ्मै अल्ल। ऐन्दु विरुत्तिगळाल् पूरा सरीरत्तैयुम् वियाबित्तिरुप्पदाल्। वॆळिक्किळम्बुम् पोदु पक्कत्तिलुळ्ळवऩाल् अऱियमुडियामलिरुप्पदाल् पिराणऩ् सूक्ष्मम्। वॆळिक्किळम्बुदल्, पोवदु, वरुवदु सॊल्लियिरुप्पदाल् अळवुक्कुट्पट्टदुम्गूड,
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-वियाबगमायिरुक्कुम् तऩ्मैयुम् "करैयाऩोडु समऩ्, कॊसुवोडु समऩ्, याऩैयोडु समऩ् इन्द मूऩ्ऱु उलगङ्गळोडु समऩ्, इदु ऎल्लावऱ्ऱुडऩ् समऩ्” (पिरुहत्।१;३-२२) ऎऩ्बदु मुदलाऩविडङ्गळिल् पिराणऩुक्कु सॊल्लप्पट्टिरुक्किऱदे? अदऱ्कु सॊल्गि ऱोम्। इन्द वियाबगत्तऩ्मै आदिदैविगमाऩ समष्टि, वियष्टि रूबमायुळ्ळ हिरण्यगर्प्परागिऱ पिराणस् वरूबत्तिल् सॊल्लप्पट्टदु। आत्यात्मिगमाग अल्ल।
-</details>
-
-<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
-
-मेलुम् करैयाऩोडु समऩ् ऎऩ्बदु मुदलाऩ समाऩत्तऩ्मैयैच् चॊल्लुम् वसऩत्तिऩाल् ऒव्वॊरु पिराणिगळिलुमिरुन्दु वरुगिऱ पिराणऩुक्कु अळवुक्कुट्पट्ट तऩ्मैये काट्टप्पट्टिरुक्किऱदु। अदिऩाल् तोषमिल्लै।
 </details>
 </details>
