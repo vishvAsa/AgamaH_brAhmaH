@@ -15,12 +15,21 @@ title = "०९ कार्याख्यानाधिकरणम्"
 18. As (scripture where speaking of the rinsing of the mouth with water) makes a reference to an act (established by Smr̥ti), (that act is not enjoined by Śruti, but rather) the new (act of meditation on the water viewed as the dress of prāṇa).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+On account of (the rinsing of the mouth with water referred to in the Prâna Vidyâ) being a restatement of an act (already enjoined by the Smriti), what has not been so enjoined elsewhere (is here enjoined by the Sruti).
+
+कार्याख्यानात् On account of being a restatement of an act (already enjoined by the Smriti) अपूर्वम् what has not been so enjoined elsewhere.
+
+In the Chhândogya 5. 2. 2. and the Brihadâranyaka 6. 1. 14 we find a reference to the rinsing of the mouth with water before and after a meal, thinking that thereby Prâna is dressed. The question is whether the Sruti enjoins both or only the latter. The Sutra states that since the former, the act of rinsing, is already enjoined on every one by the Smriti, the latter act of thinking the water as the dress of Prâna is alone enjoined by the Sruti.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कार्याख्यानादपूर्वम् ॥ १८ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 अनग्न-बुद्ध्य्-आचमने विधेये बुद्धिर् एव वा ॥  
 उभे अपि विधीयेते द्वयोर् अत्र श्रुतत्वतः ॥ १९ ॥  
@@ -29,15 +38,53 @@ title = "०९ कार्याख्यानाधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(नवमे प्राणविद्यायामनग्नताबुद्धेरेव विधेयत्वाधिकरणे सूत्रम् - )  
+नवमाधिकरणमारचयति -  
+अनग्नबुद्ध्याचमने विधेये बुद्धिरेव वा ॥  
+उभे अपि विधीयेते द्वयोरत्र श्रुतत्वतः ॥ १९ ॥  
+स्मृतेराचमनं प्राप्तं प्रायत्यार्थमनूद्य तत् ॥  
+अनग्नतामतिः प्राणविदोऽपूर्वां विधीयते ॥ २० ॥  
+प्राणविद्यायां वाक्यशेषे श्रूयते - "अशिष्यन्नाचामेत् , आशित्वा चाऽऽचामेत् । एवमेव तदनमनग्नं कुरुते " इति । तत्र प्राणस्यानग्नताबुद्धिः, आचमनञ्च, इत्युभयं विधेयम् । द्वयोः श्रुतत्वात् ।।  
+इति प्राप्ते, ब्रूमः -"अप्राप्ते शास्त्रमर्थवत्" इति न्यायेन मानान्तराप्राप्तमनग्नताचिन्तनमेव विधेयम् । 'भोजनात्प्रागूर्ध्वं चाऽऽचमनीयास्वप्सु वासोबुद्धिं कृत्वा तेन वाससा प्राणस्यानग्नत्वं ध्यायेत्' इत्यर्थः । आचमनं तु शुद्ध्यर्थतया स्मृतिबलादेव प्राप्तम् - इति न विधीयते । न च – तस्याः स्मृतेरियं श्रुतिर्मूलम् - इति शङ्कनीयम् , वर्णाश्रमधर्मप्रकरणत्वाभावेन भिन्नविषयत्वात् । मूलभूतं तु श्रुत्यन्तरमनुमेयम् । तस्मात् - आचमनस्य प्राप्तत्वादनग्नताबुद्धिरेव प्राणोपासकं प्रति विधेया ॥
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+अन्यत्रोपसंहारसिद्ध्यर्थं प्राणविद्यायां धर्मविशेषश्चिन्त्यते । प्राणस्य ‘आपो वासः’ इत्याम्नाय उपदिश्यते—‘तद्विद्वांसः श्रोत्रिया अशिष्यन्त आचामन्त्याशित्वा चाचामन्त्येतमेव तदनमनग्नं कुर्वन्तो मन्यन्ते’ ‘तस्मादेवंविदशिष्यन्नाचामेदशित्वा चाचामेदेतमेव तदनमनग्नं कुरुते’ इति । तत्र किमाचमनं विधीयते, उताचमनीयास्वप्सु वासोदृष्टिरिति संशयः, आचमनस्यान्यतोऽप्राप्तिप्राप्तिभ्याम् । पूर्वत्र संदिग्धस्रदुपक्रमस्य वाक्यशेषात्रिर्णय उक्तः; एवमिहापि ‘अशिष्यन्त आचामन्ति’ इत्यादेर्वर्तमानापदेशत्वेन विधित्वसंदेहे, ‘अशिष्यन्नाचामेत्’ इति वाक्यशेषाद्विधित्वनिर्णयः। तत्र— प्राप्तत्वेऽपि क्रतौ यद्वच्चोद्यतेऽनृतवर्जनम् । प्राणोपास्तौ विधीयेत तथैवाचमनक्रिया ॥ यद्यपि शुद्धयर्थं स्मृताव्वाचमनं विहितम् , तथापि प्राणविद्याङ्गत्वेन न विहितमिति तदङ्गतया प्राणोपासनप्रकरणे तद्विधानमर्थवत् ; यथा— स्मृतावमृतवदनप्रतिषेधे सत्यपि ज्योतिष्टोमप्रकरणे तदङ्गतया ऽ नानृतं वदेत् ऽ इति प्रतिषेधोऽर्थवानिति प्राप्ते, अभिधीयते— पुनरुक्तं पुमर्थेन ऋतौ नानृतवर्जनम् । सर्वार्थाचमनं प्राप्तं प्राणोपास्तौ स्मृतेरिह ॥ ऽ द्विजो नित्यमुपस्पृशेत् ऽ इति सर्वकर्मसु अङ्गत्वेन स्मृत्या विहितमाचमनं प्राणविद्यायामपि प्राप्तं स्मृतिमूलसामान्यश्रुतिसिद्धं प्राणविद्यायां श्रुत्यानूद्यत इति ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे प्राणविद्याङ्गत्वेनापूर्वस्याचमनस्य विधेयत्वात् तस्यान्यत्र प्राणविद्यायामुपसंहारः, सिद्धान्ते त्वनुपसंहार इति फलभेदः । बृहदारण्यकच्छान्दोग्ययोरुभयत्र ऽतद्विद्वांसः श्रोत्रिया अशिष्यन्त आचामन्त्याशित्वाचामन्त्येतमेव तदनमनं कुर्वन्तो मन्यन्तेऽ (बृ. ६-१-१४) ऽएवंविदशिष्यन्नाचामेदशित्वाचाचामेदेतमेव तदनमनं कुरुतेऽ ऽतस्माद्वा एतदशिष्यन्तः पुरस्ताचोपरिष्टाचाद्धिः परिदधतिऽ (छा. ५-२-२) इति श्रूयते । तत्राचमनमनम्रताचिन्तनं च प्रतीयते । तत्रोभयविधाने वाक्यभेदभयादेकमेव विधेयम् । तदेकं किमाचमनमुतानम्रताचिन्तनमिति विशये आचमनमिति पूर्वः पक्षः । सिद्धान्तस्तु अनम्रताचिन्तनमेवापूर्वं प्राणविद्याङ्गत्वेन विधेयं, नाचमनम् । कुतः, कार्याख्यानाद् ऽद्विजो नित्यमुपस्पृशेत्ऽ-इत्यादिना स्मार्तविधिना सकलानुष्ठानाङ्गत्वेन युक्त्यर्थं कार्यस्याचमनस्य प्राणविद्यायामपि विधिप्राप्तस्याख्यानादनम्रताविधानार्थमनुवादादित्यर्थः ।
+पूर्वत्र प्राप्ताचमनानुवादेनानम्रताचिन्तनं विधेयमित्युक्तम् । इह त्वेकशाखायां विप्रकृष्टदेशस्थवाक्ययोरेकस्यानुवादकत्वमन्यस्य विधायकत्वमित्यनिश्चयादुभयोरपि स्वनिकटस्थगुणविशिष्टविद्याविधायकत्वमिति प्रत्युदाहरणसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+उपक्रमान्वयानुरोधाद्दृष्टिविधिरिति चेदुपक्रमादप्यात्मगृहीतिरेव स्यात् । सदेवेत्यस्यापि पूर्वमेकविज्ञानात्सर्वविज्ञानप्रतिज्ञाया ‘उत तमादेशम्’[छा०६।
+(८)
+वाक्यशेषाद्यथा सच्छब्दस्याऽऽत्मार्थत्वं तथा प्राणस्याऽऽपो वास इत्युपक्रमके ‘तस्मादेवंविद्वशिष्यन्नाचामेदशित्वा चाऽऽचामेदेतमेव तद्नमनग्नं कुरुते’ इत्यत्राप्याचामेदितिवाक्यशेषादाचमनविधिनिर्णयो न त्वनग्नताचिन्तनं वाक्यभेदापत्तेः । एतमुपास्यत्वेनोक्तमन्नं प्राणमनग्नं कुरुते । तदित्याचमनार्थकं क्रियाविशेषणमाचमनाभिन्नमनग्नीकरणमित्यर्थः । आचमनस्तुतिरियम् । पूर्वपक्षे यद्यपि स्मृतावाचमनं सामान्यतो विहितं तथाऽपि प्राणविद्याङ्गत्वेनेह विधीयते यथा स्मार्ते सामान्यतोऽनृतवदननिषेधे सत्यपि ज्योतिष्टोमाङ्गतयाऽपि तन्निर्णयः पृथिमिति प्रत्याह—
+१ ] ऽअथ यद्धसति जक्षति तत्स्तुतशस्त्रैः ऽ [ छा० ३ ।
+३ ] ऽतं चेदेतस्मिन्वयसि किंचिदुपतपेत्स ब्रूयात्प्राणा वसव इदं मे प्रातःसवनं माध्यंदिनꣳ सवनमनुसंतनुते ऽ [ छा० ३ ।
+६ ] इत्यादि । एवं ऽप्र ह षोडशं वर्षशतं जीवति य एवं वेदऽ [ छा० ३ ।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 'मे किम् अन्नं किं वासः' इति प्राणेन पृष्टा वागादयः ऊचुः, 'यद् इदं किं चाश्वभ्य आ कृमिभ्यस्तत्ते ऽन्नमापो वासः' इति सर्व-प्राणिभिर् भुज्यमानं यद् इदं प्रसिद्धं श्वादिपर्यन्तम् अन्नं तत्प्राणस्य तवान्नम् आप आच्छादनमित्युपासकेन चिन्तनीयमित्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 सन्दिग्धस्य सद्-उपक्रमस्य शेषान् निर्णय-वद् आचामन्तीति वर्तमानापदेशस्य विधित्व-सन्देहे शेषाद-शिष्यन्नाचामेदित्यतो विधि-परत्वं निर्णेयमित्याशङ्क्याह -  
 कार्येति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+कार्याख्यानादपूर्वम् ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -78,12 +125,17 @@ The Cḥandogas as well as the Vājasaneyins record, in the colloquy of the prā
 These texts intimate two things, rinsing of the mouth and meditation on the breath as dressed. The doubt then arises whether the texts enjoin both these matters, or only the rinsing of the mouth, or only the meditation on breath as dressed.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: In the anecdote of Prāṇa (vital force), the Chandogas as well as the Vājasaneyins mention that all that is food to the creatures right down to the dogs is the food of the vital force (Prāṇa), and then they mention water as its cloth. Subsequently the Chandogas have this text, "It is for this reason indeed that people when eating cover it up with water just before and after eating"footnote{"The sipping of a little water from the palm of the hand serves as a cloth for Prāṇa"—this is how it is to be fancied.} (Ch. V. ii. 2). And the Vājasaneyins have this text, "Therefore wise men who are versed in the Vedas sip a little water just before and after eating. They regard it as removing the nakedness of the vital force" (Bṛ. VI. i. 14); "Hence men possessed of this knowledge shall sip a little water while sitting for a meal and sip a little water after finishing the meal. While doing so they shall think that they are removing the nakedness of this one (the vital force)" (ibid.). Here two acts are met with, viz sipping of water and thinking of the removal of Prāṇa's nakedness. Now it is to be considered whether both these acts are enjoined, or merely sipping or the thinking of the removal of Prāṇa's nakedness. What should be the conclusion then?
+</details>
+
 <details><summary>मूलम्</summary>
 
 छन्दोगा वाजसनेयिनश्च प्राणसंवादे श्वादिमर्यादं प्राणस्य अन्नमाम्नाय, तस्यैव आपो वास आमनन्ति। अनन्तरं च च्छन्दोगा आमनन्ति — ‘तस्माद्वा एतदशिष्यन्तः पुरस्ताच्चोपरिष्टाच्चाद्भिः परिदधति’ (छा. उ. ५। २। २) इति। वाजसनेयिनस्त्वामनन्ति — ‘तद्विद्वाँसः श्रोत्रियाः अशिष्यन्त आचामन्त्यशित्वा चामन्त्येतमेव तदनमनग्नं कुर्वन्तो मन्यन्ते’ (बृ. उ. ६। १। १४) ‘तस्मादेवंविदशिष्यन्नाचामेदशित्वा चाचामेदेतमेव तदनमनग्नं कुरुते’ इति। तत्र च आचमनम् अनग्नताचिन्तनं च प्राणस्य प्रतीयते। तत्किमुभयमपि विधीयते, उत आचमनमेव, उत अनग्नताचिन्तनमेवेति विचार्यते ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **छन्दोगा वाजसनेयिनश् चेति ।**  
 विषयम् आह –  
@@ -98,7 +150,13 @@ These texts intimate two things, rinsing of the mouth and meditation on the brea
 तत्किमिति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+कार्याख्यानादपूर्वम् ॥१८॥ सन्दिग्धसदुपक्रमस्य वाक्यशेषान्निर्णयवदशिष्यन्त आचामन्तीत्यादेर्वर्तमानापदेशत्वेन विधित्वसन्देहे सत्यशिष्यन्नाचामेदित्यादिवाक्यशेषादाचमनविधिपरत्वं निर्णयमिति पूर्वपक्षणात्सङ्गतिः ।  
+अनशब्दस्य प्राणवृत्तौ योगमाह –
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अनन्तरं चेति ।**  
 शाखा-द्वयेऽप्यविशेष-श्रुतिम् उक्त्वा विशेशषश्रुति-भेदम् आह -  
@@ -110,7 +168,7 @@ These texts intimate two things, rinsing of the mouth and meditation on the brea
 तत्किमिति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **छन्दोगा इति ।**  
 विषयं वक्तुम् अविगीतम् आम्नानं दर्शयति -  
@@ -149,6 +207,13 @@ These texts intimate two things, rinsing of the mouth and meditation on the brea
 तत्रापि प्रथम-श्रुतत्वम् आलोच्य प्रथमो विकल्पो दृष्टि-विषय-सम्पादनेनाचमनस्यानग्नताचिन्तन-शेषत्वं मत्वा द्वितीय इति भेदः । अत्र पाठ-त्रये ऽपि प्राण-विद्याङ्गमनग्नताचिन्तनम् एकम् एव विधेयम् इति चिन्ताया वाक्यार्थ-ज्ञान-साधन-गामित्वात् पादादि-सङ्गतिः । पूर्व-पक्षे द्वयोर् विधेयत्वाद् वाक्य-भेदो ऽन्यतर-विधाव् अप्य् आचमनस्यैत्र विधेयत्वाद् विशेष-विषयस्य तस्यान्यत्रोपसंहारः ।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+विषयं निर्दिशति-छन्दोगा इति ॥ "यदिदं किंचा श्वभ्य आ कमिभ्य आ शकुनिभ्य आ कीटपतङ्गेभ्यस्तत्तेऽन्नम्" इत्याम्नाय तस्यैव प्राणस्य अपो वस्त्रं समामनन्ति । विशेषाज्ञानं विभागेनाह-अनन्तरं चेति ॥ अशिष्यन्तः
+
+प्रकटार्थविवरणम् अशनं करिष्यन्तः एतत् कुर्वन्ति विद्वांसः । किम् ? भोजनात्पूर्वमूर्ध्वं चाद्भिः प्राणं परिदधति परिधापयन्तीत्यर्थः । एतमेव अनं प्राणम्; तदनग्नं कुर्वन्तो मन्यन्ते विद्वांसो यस्मात् तस्मादिदानीन्तनोऽपि कुर्यादित्यर्थः । आपादप्रतिपन्नार्थमाह-तत्र चेति ॥ उभयोरप्यपूर्वत्वात् संशयमाह - तत्किमिति ॥ पूर्वं त्वमर्थस्य प्रसिद्धत्वात् तदुद्देशेन तदर्थभावो विधेय इत्येकरूपैवोभयत्र विद्योक्ता; अत्र तु तस्य न्यायस्याभावादुभयोरपि अपूर्वत्वादुभयमपि विधेयमित्येकः पक्षः। पक्षान्तरमाह-अथवेति ॥ पूर्वाधिकरणे यथा सदुपक्रमे वाक्ये वाक्यशेषादात्मगृहीतिः, तथा "तस्मादेवंविदशिष्यन्नाचामेत्” इति वाक्यशेषात्प्राणविदे आचमनान्तरं विधीयत इत्यर्थः । "अनग्नं कुरुते” इति तु वर्तमानापदेशत्वात् अपूर्वार्थमपि परोचनामात्रम् "वर्म वा एतद्यज्ञस्य क्रियते” इतिवदित्याह-तस्यैव त्विति ॥ एवंविधं महार्हमिदमाचमनान्तरं यदनेन
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 (सान्दोक्यत्तिलुम् पिरुहदारण्यगत्तिलुम् साप्पिडुवदऱ्कु मुऩ्ऩालुम्, पिऩ्ऩालुम् आसमऩम् सॆय्युम् पॊऴुदु अन्द तीर्त्तत्तै पिराणऩुक्कु वस्तिरमाग कल्बित्तु इन्द आसमऩत्ताल् पिराणऩ् अनक्ऩऩावदाग तियाऩम् पिराणोबासगऩुक्कु विदिक्कप्पट्टिरुक्किऱदु। इङ्गु आसमऩम्, अनक्ऩदा त्याऩम् इरण्डुम् विदेयमा अल्लदु एदावदु ऒऩ्ऱा? अदु ऎदु ऎऩ्ऱु सन्देहम्। इरण्डैयुमे सुरुदि कूऱियिरुप्पदाल् इरण्डुमे विदेयम् ऎऩ्ऱु पूर्वबक्षम्। वेऱु पिरमाणत्ताल् तॆरियाद अबूर्वमाऩ विषयत् तैत्ताऩ् सास्तिरम् विदिक्कुम्। सुत्तिक्काग आसमऩत्तै स्मिरुदिगळ् विदित्तिरुप्पदाल् मऱुबडियुम् अदै इङ्गे विदिक्क वेण्डिय अवसियमिल्लै। आसमऩ तीर्त्तत्तै वस्तिरमाग ऎण्णि अदऩाल् पिराणऩ् अनक्ऩऩा किऱाऩ् ऎऩ्ऱ तियाऩम् वेऱु ऎङ्गुमिल्लाद अबूर्व विषयम्। आगैयाल् इदैत्ताऩ् इङ्गु विदिक्किऱदु। स्मिरुदिगळिल् विदिक्कप्पट्ट आसमऩत्तिऱ्कु कर्म काण्डत्तिलुळ्ळ सुरुदि मूलमे तविर ञाऩगाण्डत् तिलुळ्ळ इन्द सुरुदि मूलमागादु ऎऩ्ऱु सित्तान्दम्)।
@@ -179,12 +244,19 @@ The pūrvapakshin maintains that the text enjoins both, since the one as well as
 Or else, he says, the rinsing of the mouth only is enjoined, since with reference to the latter only the text exhibits the particular injunctive verbal form ('he is to rinse'). In this latter case the mention made in the text of the meditation on breath as dressed has merely the purpose of glorifying the act of rinsing.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: The conclusion is that both the acts are enjoined.
+
+Why?
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं तावत्प्राप्तम् ? उभयमपि विधीयत इति। कुतः ? उभयस्याप्यवगम्यमानत्वात्। उभयमपि च एतत् अपूर्वत्वात् विध्यर्हम्। अथवा आचमनमेव विधीयते। विस्पष्टा हि तस्मिन्विधिविभक्तिः — ‘तस्मादेवंविदशिष्यन्नाचामेदशित्वा चाचामेत्’ इति। तस्यैव स्तुत्यर्थम् अनग्नतासङ्कीर्तनमित्येवं प्राप्ते ब्रूमः —
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **अथवाचमनमेवेति ।**  
 खुररवमात्रेणापातत उभय-विधान-पक्षं गृहीत्वा मध्यमं पक्षमालम्बते पूर्व-पक्षी –  
@@ -200,7 +272,7 @@ Or else, he says, the rinsing of the mouth only is enjoined, since with referenc
 एवं प्राप्त इति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **किं तावद् इति ।**  
 संदिग्ध-सद्-उपक्रमस्य वाक्य-शेषान् निर्णय-वद् आचामन्तीति पदस्य विधित्व-संदेहे आचामेद् इति वाक्य-शेषाद् विधित्व-निर्णय इति दृष्टान्त-संगत्या पूर्वपक्षम् आह -  
@@ -213,7 +285,7 @@ Or else, he says, the rinsing of the mouth only is enjoined, since with referenc
 प्रशस्तं हीदमाचमनं यस्माद् अनेन प्राणमनग्नं मन्यन्त इति स्तुतिः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **किमिति ।**  
 सिद्धान्ते त्व-नग्नता-चिन्तनस्यैव विधेयत्वाद् वाक्यैक्याद् आचमन-विशेषस्याविधेयस्य नोपसंहृतिर् इत्य् अङ्गीकृत्य विमृश्य पूर्व-पक्षम् आह -  
@@ -280,7 +352,7 @@ This is not possible, we reply, since the Śruti and Smr̥ti-passages refer to d
 न आचमनस्य विधेयत्वमुपपद्यते, कार्याख्यानात् — प्राप्तमेव हि इदं कार्यत्वेन आचमनं प्रायत्यार्थं स्मृतिप्रसिद्धम् अन्वाख्यायते। ननु इयं श्रुतिः तस्याः स्मृतेर्मूलं स्यात्; नेत्युच्यते, विषयनानात्वात्। सामान्यविषया हि स्मृतिः पुरुषमात्रसम्बद्धं प्रायत्यार्थमाचमनं प्रापयति। श्रुतिस्तु प्राणविद्याप्रकरणपठिता तद्विषयमेव आचमनं विदधती विदध्यात्। न च भिन्नविषययोः श्रुतिस्मृत्योः मूलमूलिभावोऽवकल्पते ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **नन्वियं श्रुतिर् इति ।**  
 चोदयति –  
@@ -292,7 +364,7 @@ This is not possible, we reply, since the Śruti and Smr̥ti-passages refer to d
 तुल्यार्थयोर् मूल-मूलिभावो नातुल्यार्थयोर् इत्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **एवम् इति ।**  
 सिद्धान्तयति -  
@@ -314,6 +386,15 @@ This is not possible, we reply, since the Śruti and Smr̥ti-passages refer to d
 **सामान्येति ।**  
 विषय-भेदं विशदयति -  
 सामान्येति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम्
+
+श्चाणोऽनग्नोऽ भवतीति स्तुतिः। तस्माद्विधेयमाचमनान्तरं अन्यत्राप्युपसंहर्तव्यमिति पूर्वः पक्षः ॥
+
+सिद्धान्तस्तु-विदुषः सामान्यप्राप्ताचमनानुवादेन आचमनीयास्वप्सु- १५ प्राणवासश्चिन्तनमेव विधीयते, प्रसिद्धानुवादेनाप्रसिद्धं विधीयत इति न्यायेन; तदाह - नाचमनस्येति ॥ प्रयतस्य भावः प्रायत्यम् शुद्धत्वम् ; तदर्थं स्मृतिविहितमाचमनमनूद्यत इत्युक्तम्; तदाक्षिपति- नन्वियमिति ॥ स्मृतेः श्रुतिमूलत्वेन प्रामाण्यादेतच्छ्रुतिमूलैव सा स्मृतिः, न तु स्मृतिसिद्धं श्रुत्यानूद्यत इत्यर्थः । भिन्नविषयत्वान्मूलमूलिभावो न संभवतीत्याह-नेत्युच्यत २० इति ॥ आचमनान्तरविधानमङ्गीकृत्य मूलमूलिभावो निरस्तः । इदानीं तदपि नास्तीत्याह - न चेयं श्रुतिरिति ॥ विद्वदविद्वत्साधारण्यस्येह प्रत्यभिज्ञायमानत्वादेवोभयविधानपक्षोऽपि२ निरस्त इत्याह - अत एव चेति ॥ किंच स्वतन्त्रार्थद्वयविधाने वाक्यभेदोऽप्यापद्यंत इत्यर्थः । यस्मादुभयविधानपक्षों
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -356,7 +437,7 @@ We therefore conclude that the text--with reference to the rinsing of the mouth 
 न च इयं श्रुतिः प्राणविद्यासंयोगि अपूर्वमाचमनं विधास्यतीति शक्यमाश्रयितुम् , पूर्वस्यैव पुरुषमात्रसंयोगिन आचमनस्य इह प्रत्यभिज्ञायमानत्वात्। अत एव च नोभयविधानम्। उभयविधाने च वाक्यं भिद्येत। तस्मात् प्राप्तमेव अशिशिषतामशितवतां च उभयत आचमनम् अनूद्य, ‘एतमेव तदनमनग्नं कुर्वन्तो मन्यन्ते’ (बृ. उ. ६। १। १४) इति प्राणस्य अनग्नताकरणसङ्कल्पः अनेन वाक्येन आचमनीयास्वप्सु प्राणविद्यासम्बन्धित्वेन अपूर्व उपदिश्यते ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **न चेयं श्रुतिर् इति ।**  
 अभिप्रायस्थं पूर्व-पक्ष-बीजं निराकरोति –  
@@ -376,7 +457,44 @@ We therefore conclude that the text--with reference to the rinsing of the mouth 
 तस्मात् प्राप्तमेवेति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**अननमिति ।**  
+अननं चेष्टां करोतीत्यन इत्यर्थः ।  
+‘अनग्नं कुर्वन्तो मन्यन्ते’ इति श्रुतौ मन्यतेर्ज्ञानार्थत्वाद् भाष्ये चिन्तनत्वेन व्याख्याय निर्देशो न युक्तः ; चिन्तनशब्दस्य ध्यानवाचित्वादित्याशङ्क्याह –  
+तद्ध्यानपर्यन्तमिति ।  
+अनग्नतावदस्य स्तुत्यर्थत्वेनोपपत्तौ सत्यां वाक्यभेदकल्पनानुपपत्तेरुभयविधित्वमशक्यशङ्कमित्यभिप्रेत्याह –  
+खुररवमात्रेणेति ।  
+यथा ह्यनिर्णीयैव खुरशब्दमात्रेणाश्वो धावतीत्युच्यते एवमिदमपीत्यर्थः ।  
+सिद्धान्तबीजमाशङ्क्य पैहरति –  
+यद्यपीति ।  
+अनृतवदनप्रतिषेधे इति स्मार्ते इति च द्वे सप्तम्यावनादरार्थे । सत्यपि स्मार्तेऽनृतवदनप्रतिषेधे तमनादृत्य यथा नानृतं वदेदिति प्रतिषेधो ज्योतिष्टोमाङ्गत्वेनार्थवांस्तथाऽऽचमनविधिरपि प्राणोपास्त्यङ्गत्वेनार्थवानित्यर्थः ।  
+स्मार्तोऽनृतवदनप्रतिषेधः पुरुषार्थत्वाज्ज्योतिष्टोमे न प्राप्नोतीति ज्योतिष्टोमे पृथक्प्रतिषेधोऽर्थवान् , आचमनविधिस्तु स्मार्तो ‘द्विजो नित्यमुपस्पृशे’दित्यादिः कलकर्मगोचरः प्राणोपासनेऽपि प्राप्नोतीति तदङ्गाचमनविषयत्वे श्रुतेरनुवादकत्वं स्यादित्याह –  
+क्रत्वर्थपुरुषार्थयोरित्यादिना ।  
+ननु नित्यश्रुत्यर्थानुवादित्वमनित्यायाः स्मृतेः किं न स्यादत आह –  
+न च स्मार्तस्येति ।  
+स्मृत्यनुमितश्रुतेर्व्यापकविषयत्वात्तत्सिद्धार्थानुवादिनी श्रुतिः स्मृत्यपेक्षयाऽप्यनुवादिनी स्यादित्यर्थः । अत एवाचमनस्यान्यतः प्राप्तत्वादाचमनवासोदृष्ट्योरुभयोरपि न विधानमित्यर्थः ।  
+प्रथमपक्षं निराकृत्य पुनरपि मध्यमे पक्षेऽधिकं दूषणं वक्तुं न चायमित्यादिभाष्यं व्याचष्टे –  
+स्तोतव्याभाव इत्यादिना ।  
+आचमनपर्यालोचनयाऽनग्नता वादो न स्तुत्यर्थ इत्युक्तम् , अनग्नतासङ्कल्पपर्यालोचनयाप्येवमेवेत्याह –  
+अपि च मानान्तरेति ।  
+स्तावकः स्तुतिहेतुरित्यर्थः ।  
+आचमनस्यान्यतः प्राप्तिमुक्तां निगमयति –  
+न चाचमनमिति ।  
+प्राणविद्याङ्गत्वेन यदा आचमनं विधीयते , न त्वनूद्यते , तदा नैमित्तिके नित्याधिकारस्य प्रसङ्गसिद्धेरावृत्त्यनाक्षेपाच्छुद्ध्यर्थत्वं प्राणविद्योपकारार्थत्वं चेत्युभयार्थत्वमाचमनस्य स्यात् ।  
+सिद्धान्ते त्वाचमनानुवादेन वासोदृष्टेर्विधानान्नायं प्रसङ्गः ; दृष्टेः शुद्ध्यर्थाचमनसंबन्धस्यानुवादसामर्थ्यसिद्धेरकल्प्यत्वादित्येवमर्थपरत्वेन भाष्यं व्याचष्टे –
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+कार्याख्यानादपूर्वम् ॥१८॥  
+**ज्योतिष्टोमाङ्गत्वेनार्थवानिति ।**  
+मीमांसकैर्दर्शपूर्णमासयोर्नानृतं वदेदिति श्रूयते , स निषेधः क्रत्वर्थ: , तेन यो दर्शपूर्णमासावनुतिष्ठन् तदुपयोगिद्रव्यसंपादनार्थितया पुरुषार्थं निषेधमुल्लङ्घ्याऽनृतं वदेत्तस्य न केवलं पुरुषार्थनिषेधातिलङ्घनेन प्रत्यवायमात्रं , किंतु क्रत्वर्थनिषेधातिक्रमेण क्रतोर्वैगुण्यमपीति निर्णीतं कर्त्रधिकरणे (ब्र. अ. ३ पा. ३ सू. ३३) । इह नोदाहरणमादरणीयमिति न्यायमनुसृत्य दर्शपूर्णमासपदस्थाने ज्योतिष्टोमपदं निवेशितम् । ज्योतिष्टोमप्रकरणेऽपि वा “नानृतं वदेदि”ति वाक्यान्तरं दृष्ट्वा न्यायसाम्येन तन्निवेशितम् ।  
+आचमनपर्यालोचनयेति ।  
+अनग्नतावादः साक्षादाचमनस्य न स्तुतिर्भवति , किं त्वाचमनीयानामपां वासस्त्वकीर्तनात्तद्वारेणाचमनस्तुतौ पर्यवसानं वाच्यं , तदपि न संभवत्याचमनस्याविधेयत्वादित्यर्थः । अनग्नतासंकल्पपर्यालोचनयेति । अनग्नतासंकल्पो विधेयः ; सर्वाङ्गदृष्टिविधिसाहचर्यात् , “लम्भुको ह वासो भवत्यनग्नो भवती”ति छान्दोग्ये फलार्थवादश्रवणात् । छान्दोग्यकाण्वशाखयोर्वासस्त्वकीर्तनवदाचमनविधेरश्रवणेन तत्र वासस्त्वकीर्तन एव विधिपर्यवसानस्य वक्तव्यत्वाच्च । अतो विधेयेनाविधेयस्य स्तुतिकल्पनमत्यन्तमन्याय्यमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **एवम् इति ।**  
 प्रसिद्धानुवादेनाप्रसिद्धं विधेयम् इति न्यायेन सिद्धान्तयति -  
@@ -403,7 +521,7 @@ We therefore conclude that the text--with reference to the rinsing of the mouth 
 स्वयं चेति अपूर्वत्वादित्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नचेति ।**  
 भिन्न-विषयत्वे फलितम् आह -  
@@ -481,12 +599,23 @@ The statement about the clothing of the prāṇa cannot (as suggested by the pū
 [^fn_139]: 212:1 A glorifying arthavāda-passage would be in its place only if it were preceded by some injunction; for the glorification of certain acts is meant to induce men to comply with the injunctions concerning those acts.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Since both these are obvious from the text, and since both these are fit to be enjoined as they are unique duties (met with here for the first time). Or it may be that the sipping alone is enjoined, since the imperative case-ending about it is clear: "Hence a man possessed of this knowledge shall sip a little water while sitting for meal, and sip a little water after finishing the meal". And the declaration of the removal of nakedness is meant only for the eulogy of that act (of sipping).
+
+Vedāntin: This being the position, we say that it cannot be logically upheld that this is an injunction about sipping, since the text only alludes to this duty that is already enjoined elsewhere. This act of sipping, as it is already known from the Smṛti as an act meant for purification, is merely alluded to here.
+
+Opponent: Should not this (very) Vedic text form the basis of that Smṛti?
+
+Vedāntin: The reply is, no, since the subject-matters differ. The Smṛti, concerned with a general subject-matter, enjoins sipping of water for all persons, and this act is calculated to purify them. But the Vedic text occurs in a context of meditation on Prāṇa; if it should at all enjoin a rule about the sipping of water, it can at best do so only in connection with that alone. And as between a Vedic text and a Smṛti text, no one thinks of establishing a relationship of the source and its subsequent development, when they deal with different subject-matters. It cannot be held that this Vedic text enjoins some unique rule about the sipping of water in connection with the meditation on Prāṇa, for it is recognized to be the already known sipping commonly resorted to by all men. For this very reason too it is not an injunction about both. Moreover, if both are enjoined, it will lead to a splitting of the unity of idea (that each sentence has). Hence after referring to the already known fact of sipping water by people before and after partaking of their meals, the present text imparts in the sentence, "While doing so, they think that they are removing the nakedness of this one" (Bṛ. VI. i. 14), a new injunction about thinking (or fancying) in connection with the meditation on Prāṇa of the removal of the nakedness of Prāṇa with the water used for the sipping. Besides, it is not proper to hold that this statement about the removal of the nakedness is meant as a eulogy for the sipping, since the sipping is not a matter for injunction here, and since the imagination about the removal of nakedness appears on its own right as the subject-matter of the injunction. It cannot also be argued that from such a point of view the same sipping will come to serve two purposes, viz that of purification and of a garment; for these are admitted to be two different acts, inasmuch as the sipping as an act in itself is admitted to be meant for the purification of a man, while the imagination of the water, used by him for the purification, as a cloth for Prāṇa, is certainly a separate act which is introduced for the purpose of providing a garment for Prāṇa. Thus this is free from all criticism.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न च अयमनग्नतावादः आचमनस्तुत्यर्थ इति न्याय्यम् , आचमनस्याविधेयत्वात्। स्वयं च अनग्नतासङ्कल्पस्य विधेयत्वप्रतीतेः। न च एवं सति एकस्य आचमनस्य उभयार्थता अभ्युपगता भवति — प्रायत्यार्थता परिधानार्थता चेति। क्रियान्तरत्वाभ्युपगमात् — क्रियान्तरमेव हि आचमनं नाम प्रायत्यार्थं पुरुषस्य अभ्युपगम्यते। तदीयासु तु अप्सु वासःसङ्कल्पनं नाम क्रियान्तरमेव परिधानार्थं प्राणस्य अभ्युपगम्यत इत्यनवद्यम् ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **न चायम् अनग्नतावाद इति ।**  
 स्तोतव्याभावे स्तुतिर्नोपपद्यत इत्यर्थः । अपि च मानान्तर-प्राप्तेनाप्राप्तं विधेयं स्तूयेत । न चानग्नतासङ्कल्पो ऽन्यतः प्राप्तो यतः स्तावको भवेत् ।
@@ -501,14 +630,35 @@ The statement about the clothing of the prāṇa cannot (as suggested by the pū
 न चैवं सत्य् एकस्याचमनस्येति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**अपि चैकस्य कर्मण इति ।**  
+परिधानार्थता चेति भाष्ये परिधानशब्दः परिदधतीति श्रुतिगतपरिधानं वदन्नुपकारपरः ।  
+अशब्दत्वान्न सर्वान्नाभ्यवहारश्चोद्यत इति भाष्योक्तमयुक्तम् , सर्वान्नदृष्टेरपि सिद्धान्तसंमताया अश्रुतत्वादित्याशङ्क्याह –  
+अशब्दत्वं चेति ।  
+शब्दं दृश्यं शब्दप्रकाशितं ज्ञेयं प्राणस्य सर्वान्नत्वं तन्नान्तरीयकत्वेन दृष्टिर्ज्ञप्तिशब्देन क्रियमाणोपलभ्यते , अभ्यवहारस्तु न क्रियतेऽपीति न बुद्धिस्थ इति वैषम्यमित्यर्थः ।  
+कथंचिद्योग्यतामात्रेणेति ।  
+प्राणस्य समस्तमन्नं श्रुतं प्राणविच्च तदात्मनि , तेनापि सर्वमन्नमभ्यवहर्तव्यमिति योग्यतामात्रेणेत्यर्थः ।  
+प्रायेणेति ।  
+माध्यन्दिनानां विधिदर्शनात्प्रायशब्दः ॥१८॥  
+इति नवमं कार्याख्यानाधिकरणम् ॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+**प्राणविद्याङ्गत्वेन यदा आचमनं विधीयत इति ।**  
+प्राणद्वारा सर्वकर्मसाधारणाङ्गात् स्मार्ताचमनादन्यत्प्राणविद्यायाम् असाधारणाङ्गमाचमनान्तरं विधेयमभ्युपगम्यते । स्मार्तात्सर्वसाधारणात्प्राणाग्निहोत्रादन्यदेव वैश्वानरविद्याङ्गं प्राणाग्निहोत्रं , तदा नैमित्तिकेन नित्यस्य प्रसङ्गसिद्धकार्यतयाऽऽवृत्त्यनपेक्षणादेकमेवाचमनमुभयकार्यार्थमङ्गीकरणीयमिति कल्पनागौरवं भवेन्न सिद्धान्त इत्यर्थः ॥१८॥  
+इति नवमं कार्याख्यानाधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 शुद्य्-अर्थं विनियुक्तस्याचमनस्य प्राणाच्छादनार्थत्वं विरुद्धमित्याशङ्क्याह -  
 न चैवं सतीति ।  
 आचमनस्याच्छादनार्थत्वम् असिद्धम् इत्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नचेति ।**  
 यत्त्व-नग्नतासङ्कीर्तनम् आचमन-स्तुत्य्-अर्थम् इति, तत्राह -  
@@ -534,6 +684,11 @@ The statement about the clothing of the prāṇa cannot (as suggested by the pū
 **इत्य् अनवद्यम् इति ।**  
 वासःसङ्कल्प-क्रियातो भेदाद् आचमनस्य क्रियान्तरत्वं सङ्कल्पस्यापि परिधानार्थस्याचमनाद् अन्यत्वात् तथात्वम् एवं क्रियाभेदे सत्य् उत्सर्गस्य भङ्गो नास्तीत् अत्याह -  
 इत्य् अनवद्यम् इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् नोपपद्यते, तस्मादित्युपसंहारः। यच्चोक्तमनग्नतासङ्कीर्तनं स्तुत्यर्थमिति तत्राहन चायमिति ॥ ननु यच्छुद्धत्त्वार्थे विनियुक्तमाचमनं तदेव चेत् प्राणपरिधानार्थम्, तदा अन्यशेषस्यान्यशेषत्वं विरुद्धं प्रसज्येतेत्याशङ्कयाह - न चैवं सतीति ॥ यथा पूर्ववाक्येऽन्नदृष्टिर्विधीयते, तथोत्तरवाक्ये वासोदृष्टिविधिरेव, अन्यथा अर्धजरतीयप्रसङ्गादित्याह - अपि च यदिदमिति ॥ आचमनविधानाभावे हेत्वन्तरमाह-अपि चेति ॥ प्रतिबन्दि [बन्दी] ग्रहेणाशङ्कते - ननु मन्यन्त
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -567,26 +722,31 @@ The statement about the clothing of the prāṇa cannot (as suggested by the pū
 Similarly the preceding passage, 'Whatever there is, even unto dogs, &c., that is thy food,' does not enjoin the promiscuous use of food of all kinds--for that would be contrary to scripture and impossible in itself--but merely enjoins the meditation on all food as food of the prāṇa. We therefore conclude that also the passage, 'Water is thy dress," which forms the immediate continuation of the passage last quoted does not enjoin the act of rinsing the mouth but merely the act of meditating on the rinsing-water as constituting the dress of the prāṇa.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+As for the text, "Whatever is (known as) food for all, right down to dogs, worms, insects, and moths, is your food" (Bṛ. VI. i. 14), it cannot be interpreted to mean that all kinds of food are enjoined for use, since no such word of injunction is in evidence, and since this is an impossibility. But the injunction is about looking upon everything as the food of Prāṇa. And owing to association with this, it is but reasonable to maintain that even in the text, "water is garment", no injunction is given for sipping water, but the injunction is about looking upon the well-known water used for sipping as the garment (of Prāṇa); for there can be no such thing as half murder.footnote{"One cannot both eat the cake and have it." The sipping cannot be an injunction for physical action and "all food" an injunction for meditation.} Moreover, the predicate "(They) sip", having been used in the present tense, cannot imply an injunction.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च ‘यदिदं किञ्चा श्वभ्य आ कृमिभ्य आ कीटपतङ्गेभ्यस्तत्तेऽन्नम्’ (बृ. उ. ६। १। १४) इत्यत्र तावत् न सर्वान्नाभ्यवहारश्चोद्यत इति शक्यं वक्तुम् , अशब्दत्वादशक्यत्वाच्च। सर्वं तु प्राणस्यान्नमिति इयमन्नदृष्टिश्चोद्यते। तत्साहचर्याच्च ‘आपो वासः’ इत्यत्रापि न अपामाचमनं चोद्यते। प्रसिद्धास्वेव तु आचमनीयास्वप्सु परिधानदृष्टिश्चोद्यत इति युक्तम्। न हि अर्धवैशसं सम्भवति ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अपि च दृष्टि-चोदनासाहचर्याद् दृष्टि-चोदनैव न्याय्या न चाचमन-चोदनेत्याह –  
 अपि च यद् इदं किञ्चेति ।  
 यथा हि श्वादिमर्याद् अस्यान् नस्यात् तुम् अशक्यत्वाद् अन्न-दृष्टिश् चोद्यते एवमिहाप्यपां परिधानासम्भवाद्दृष्टिर् एव चोद्यत इत्य् अन्न-दृष्टि-विधि-साहचर्याद् गम्यते । अशब्दत्वं च यद्यपि दृष्ट्य्-अभ्यवहारयोस् तुल्यं तथापि दृष्टिः शाब्द-दृश्यनान्तरीयकतया साक्षाच्छब्देन क्रियमाणोपलभ्यते । अभ्यवहारस्त्वध्या हरणीयः कथञ्चिद् योग्यतामात्रेणेति विशेषः । किञ्च छान्दोग्यानां वाजसनेयिनां चाचमने प्रायेणाचामन्तीति वर्तमानापदेशः एवं यत्रापि विधि-विभक्तिस्तत्रापि जर्तिलयवाग्ववा वा जुहुयाद् इति-वद् विधित्वम् अविवक्षितम् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 किञ्च यथा पूर्व-वाक्ये प्राणस्यान्नध्यानमङ्गं विहितं तथात्राप्सु वासोध्यानं विधीयते अन्यथाचमन-विधौ पूर्वत्र ध्यान-विधिर् उत्तरत्र क्रियाविधिरित्यर्ध-वैशसं स्याद् इत्याह -  
 अपि चेति ।  
 भक्षयेद् इति शब्दाभावाच्छ्वाद्य्-अन्नस्य सर्वस्य मनुष्वेणोपासकेन भोक्तुम् अशक्यत्वाच् च न पूर्व-वाक्ये क्रिया-विधिर् इत्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अपि चेति ।**  
 किञ्च दृष्टि-चोदना-साहचर्याद् इहापि सैव युक्ता नाचमन-चोदनेत्याह -  
@@ -658,20 +818,20 @@ Tarhi dvayor avidheyatvam ity āśaṅkyānu-vādamātrasyākiñcitkaratvād any
 अपि च आचामन्तीति वर्तमानापदेशित्वात् नायं शब्दो विधिक्षमः। ननु मन्यन्त इत्यपि समानं वर्तमानापदेशित्वम्; सत्यमेवमेतत्; अवश्यविधेये तु अन्यतरस्मिन् वासःकार्याख्यानात् अपां वासःसङ्कल्पनमेव अपूर्वं विधीयते। न आचमनम्। पूर्ववद्धि तत् — इत्युपपादितम् ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 मन्यन्त इति त्वत्-प्राप्तार्थत्वात् समिधो यजतीत्यादि-वद् विधिर् एवेत्याह –  
 अपिचाचामन्तीति ।  
 शेषम् अतिरोहितार्थम् ॥ १८ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 इतश्चाचमनम् अत्र न विधेयमित्याह -  
 अपि चेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अपि चेति ।**  
 इतश्चाचमने विधिर् अत्र नास्तीत्याह -  
@@ -692,6 +852,13 @@ Tarhi dvayor avidheyatvam ity āśaṅkyānu-vādamātrasyākiñcitkaratvād any
 **पूर्ववद् इति ।**  
 तत्र हेतुत्वेनाचमनस्यान्यतः प्राप्ति-मुक्तां स्मारयति -  
 पूर्ववद् इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम्
+
+इत्यपीति ॥ मन्यन्त इत्यपि वर्तमानोपदेश इत्येतत्सत्यम् ; तथाप्युभयमप्यविधेयमिति न शक्यं वक्तुम्, अनुवादमात्रस्य वैयर्थ्यात् । अतोऽन्यतरस्य विधेयत्वं वक्तव्यम्; तच्च कस्येत्याकाङ्क्षायां अनङ्गत्वं नाम यद्वासःकार्यं तस्याख्यानात् वासोदृष्टिकरणे तात्पर्यं गम्यत इत्यर्थः । द्वितीयपूर्वपक्षबीजमनूद्य दूषयति— यदप्युक्तमित्यादिना ॥ पूर्ववत्त्वेनेति ॥ अपूर्वत्वाभावेन तत्र श्रूयमाणा विधिः [विधि]विभक्तिर्वासःसङ्कल्पनेन नेतव्येति भावः । आचमनस्याविधेयत्वे लिङ्गान्तरमाह—अत एव चेति ॥ माध्यन्दिनानामाचमनं विधीयताम्; काण्वानां तु वासःसङ्कल्पनम् ; शाखाभेदेन उदितानुदितहोमवदित्येकदेशिमतमपाकरोति—योऽपीत्यादिना ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -722,12 +889,19 @@ The argument founded by the pūrvapakshin on the circumstance that, in the Br̥.
 For the very reason that the text does not aim at enjoining the rinsing of the mouth, the Kāṇvas (in their recension of the Br̥. Up.) conclude the chapter with the clause, 'They think,' &c., and do not add the concluding clause of the Mādhyandinas, 'Therefore a man,' &c. From this we have to conclude that what is enjoined in the text of the Mādhyandinas also is 'the knowledge of that,' i.e. the knowledge of the water being the dress of the previously mentioned prāṇa.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Is not the verb "(they) think" also equally used in the present tense?
+
+Vedāntin: That is truly so. But if one injunction alone can be imparted, then from the mention of the act of covering by water, it follows that what is enjoined here is the unique act of thinking of water as the garment, but not so the sipping as it is the selfsame sipping already known. This is what we have propounded earlier. As for the argument that the imperative form is clearly visible in the case of sipping, that too is refuted on account of sipping being followed as a usual course. For this very reason that the sipping has not to be prescribed, the text of the Kāṇva recension stops with, "They regard it as the removal of the nakedness of the vital force" (Bṛ. VI. i. 14), and they do not have the (additional Mādhyandina) text, "Hence a man possessed of this knowledge" etc. Therefore in the Mādhyandina recension also, it is to be understood that what is referred to by "a man having such a knowledge" is a meditation on (or imagination about) the cloth of the vital force, which is the relevant subject-matter and which is prescribed by taking for granted the sipping as a usual practice. It is not proper to suppose that in one place the actual sipping and at another the imaginary conception about the cloth is enjoined, for the trend of such statements as "water is the garment" is the same in both the places. Hence the reasonable position is that the imaginary conception of cloth is prescribed here and not sipping.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदप्युक्तम् — विस्पष्टा च आचमने विधिविभक्तिरिति, तदपि पूर्ववत्त्वेनैव आचमनस्य प्रत्युक्तम्। अत एव आचमनस्याविधित्सितत्वात् ‘एतमेव तदनमनग्नं कुर्वन्तो मन्यन्ते’ इत्यत्रैव काण्वाः पर्यवस्यन्ति, न आमनन्ति ‘तस्मादेवंवित्’ इत्यादि तस्मात् माध्यन्दिनानामपि पाठे आचमनानुवादेन एवंवित्त्वमेव प्रकृतप्राणवासोवित्त्वं विधीयत इति प्रतिपत्तव्यम् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **नन्व् इति ।**  
 अनग्नं मन्यन्त इत्य् अत्र वासस्त्वध्यानम् अपि न विधेयं दोष-साम्यदिति शङ्कते -  
@@ -740,7 +914,7 @@ For the very reason that the text does not aim at enjoining the rinsing of the m
 तस्माद् एवं-विद शिष्यन्नाचामेदशित्वा चाचामेदिति वाक्यस्याविधित्वे काण्वैर-पठनं लिङ्गमित्य् अर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यद् अपीति ।**  
 पूर्व-पक्ष-बीजम् अनुभाष्य दूषयति -  
@@ -788,13 +962,13 @@ We are therefore entitled to conclude that what is enjoined in all Śākhās is 
 योऽप्ययमभ्युपगमः — क्वचिदाचमनं विधीयताम् , क्वचिद्वासोविज्ञानमिति — सोऽपि न साधुः, ‘आपो वासः’ इत्यादिकाया वाक्यप्रवृत्तेः सर्वत्रैकरूप्यात्। तस्मात् वासोविज्ञानमेव इह विधीयते, न आचमनमिति न्याय्यम् ॥ १८ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 तर्हि पाठ-बलान् माध्यन्दिने आचमन-विधिः काण्वे ध्यान-विधिर् इति कस्यचिन्मतं निराकरोति -  
 योऽपीति ॥१८॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **योऽप्ययम् इति ।**  
 शाखा-भेदेनोदितानुदितहोमवदुभयमपि विधेयम् इत्य् एकदेशिमतमाशङ्क्याह -  

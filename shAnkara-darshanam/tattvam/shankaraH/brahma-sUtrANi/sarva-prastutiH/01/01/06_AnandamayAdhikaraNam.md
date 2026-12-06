@@ -24,14 +24,173 @@ title = "०६ आनन्दमयाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 12. (The Self) consisting of bliss (is the highest Self) on account of the repetition (of the word 'bliss,' as denoting the highest Self).
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(In the passage) “The Self consisting of bliss” etc. (Brahman, which is spoken of as the tail, is put forward as an independent entity and not as something subordinate to Ânandamaya, the Self consisting of bliss) on account of the repetition (of Brahman as the main topic in many passages of that chapter).
+
+आनन्दमय: "The Self consisting of bliss" अभ्यासात् because of the repetition.
+
+In topic 5 the word ‘thinking’ attributed to the First Cause is interpreted in its direct sense, thus establishing the intelligent principle Brahman as the First Cause, and the figurative meaning, which would have established the Pradhâna, is thrown out as being doubtful. But here such a thing, that is the establishing of Brahman, is impossible, for the terms denoting parts allow no room for doubt, thus making it impossible to interpret the texts as referring to Brahman. This connects the present topic with the last one by way of objection.
+
+The passage in question is: "Different from this self, which consists of understanding (Vijnânamaya), is the inner self which consists of bliss . . . . Joy is the head, satisfaction is its right wing, rapture is its left wing, bliss is its trunk, Brahman is the tail, the support" (Taitt. 2. 5). The Sutra says that here Brahman, which is spoken of as the tail, is treated as an independent entity and is not to be taken as a part of "the self consisting of bliss," for 'tail' here does not mean the limb, in which sense it is generally used, but the support of the individual soul made up of "the self consisting of bliss", as Brahman is the substratum of the imaginary individual soul. This conclusion is arrived at, because Brahman without any limiting adjuncts whatsoever is again and again reiterated in these Taittiriya texts.
+
+[Sutras 12-19 are interpreted by the Vrittikâra (who is probably Upavarsha) as follows: The Taittiriya Upanishad 2. 1-4 after enumerating the selves consisting of food, vital force, mind, and understanding, speaks of "the self consisting of bliss" in the passage quoted above. (Taitt. 2. 5). The question is whether this refers to the individual soul or Brahman. The opponent holds that it refers to the individual soul, because the word ‘Ânandamaya’ denotes a modification and therefore cannot refer to Brahman, which is unchangeable. Moreover, five different parts are enumerated of this Ânandamaya, the self consisting of bliss; this is not possible in the case of Brahman, which is without parts. Sutras 12-19, according to this interpretation, maintain that ‘Ânandamaya’, the self consisting of bliss, refers to Brahman on account of the repetition of the word ‘Anandamaya’ in these Taittiriya texts. Repetition has already been said to be one of the characteristics by which the subject-matter of a passage is ascertained. Brahman, again, has been proved to be the main topic of the Vedânta texts (Ch. 1, Sec. 1, Sutra 4). Therefore ‘Ânandamaya’ refers to Brahman. Moreover, the opening words of the second chapter of the Taittiriya Upanishad, “Truth, Knowledge, Infinity is Brahman” (Taitt. 2. 1), and texts like, “He projected all this” (Taitt. 2. 6), make it clear that Brahman is the topic. The termination ‘mayat’ is also not out of place in Brahman, for it is used here to denote an abundance of bliss. The possession of a body having parts is also ascribed to It, only because of the immediately preceding limiting condition, viz. the self consisting of understanding and does not really belong to It. Hence “the self consisting of bliss” is the highest Brahman.
+
+Sankara objects to this interpretation of the Sutras and says that Ânandamaya cannot be the highest Brahman. First of all, there is no justification, for suddenly changing the interpretation of the affix ‘mayat’ from modification in the case of Vijnânamaya, Prânamaya, etc. in the preceding passages to abundance in the case of Ânandamaya, so as to make this word refer to Brahman. Again the very idea of preponderance or abundance of bliss suggests that there is also misery in it, however slight. Such an idea with respect to Brahman is absurd. So Sankara replaces this interpretation of the Sutras, which Ânandagiri attributes to the Vrittikâra, by another, which we have reproduced above.]
 </details>
 
 <details><summary>मूलम्</summary>
 
 आनन्दमयोऽभ्यासात् ॥ १२ ॥  
+</details>
+
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
+
+( षष्ठे ब्रह्मण आनन्दमयताधिकरणे सूत्राणि ॥ )  
+षष्ठाधिकारणमेकदेशिमतेनाऽऽह -  
+संसारी ब्रह्म वाऽऽनन्दमयः, संसार्ययं भवेत् ॥  
+विकारार्थमयट्शब्दात्प्रियाद्यवयवोक्तितः ॥ २५ ॥  
+अभ्यासोपक्रमादिभ्यो ब्रह्मानन्दमयो भवेत् ॥  
+प्राचुर्यार्थो मयट्शब्दः प्रियाद्याः स्युरुपाधिगाः ॥ २६ ॥  
+तैत्तिरीयके देहप्राणमनोबुद्ध्यानन्दरूपा अन्नमय – प्राणमय – मनोमय – विज्ञानमयानन्दमय – संज्ञकाः पञ्च पदार्थाः क्रमेणैकैकस्मादान्तराः पठिताः । तत्र – 'सर्वान्तर आनन्दमयः संसारी, परमात्मा वा' - इति सन्देहः । 'संसारी' इति प्राप्तम् । कुतः - 'आनन्दस्य विकार आनन्दमयः' इति व्युत्पत्तेः संसारिणि सम्भवात् । अविकृते तु परमात्मन्यसौ न सम्भवति । किञ्च "तस्य प्रियमेव शिरः, मोदो दक्षिणः पक्षः, प्रमोद उत्तरः पक्षः, आनन्द आत्मा, ब्रह्म पुच्छं प्रतिष्ठा" इत्यानन्दमयस्य पञ्चावयवा उच्यन्ते । अपेक्षितविषयदर्शनजन्यं सुखं प्रियम् । तल्लाभजन्यो मोदः । तद्भोगजन्यः प्रमोदः । सुषुप्त्यादौ भासमानमज्ञानोपहितं सुखसामान्यमानन्दः । निरुपाधिकं सुखं ब्रह्म । प्रियादीनां पञ्चावयवानां शिरआदिरूपत्वं प्रतिपत्तिसौकर्याय कल्प्यते । पक्षित्वेन कल्पितस्याऽऽनन्दमयस्य शिरः पक्षौ च, इत्यवयवत्रयम् , आत्मशब्देन मध्यशरीरं चतुर्थावयवत्वेनोच्यते, पुच्छमपरभागः, प्रतिष्ठापादौ, अयं पञ्चमोऽवयवः । न च निरंशस्य परमात्मनोऽवयवा युक्ताः । तस्मात् - संसार्येवाऽऽनन्दमयः ॥ इत्येवं प्राप्ते, -  
+ब्रूमः - आनन्दमयः परमात्मा । कुतः - अभ्यासात् "सैषाऽऽनन्दस्य मीमांसा भवति" "एतमानन्दमयमात्मानमुपसङ्क्रामति" इत्यादिनाऽऽनन्दमयोऽभ्यस्यते । अभ्यासश्च तात्पर्यलिङ्गम् - तात्पर्यं च वेदान्तानां ब्रह्मण्येव – इत्यवोचाम । किञ्च "सत्यं ज्ञानमनन्तं ब्रह्म" इति ब्रह्मोपक्रमात् "इदं सर्वमसृजत" इति सर्वस्रष्टृत्वादिभ्यश्चाऽऽनन्दमयो ब्रह्म । न च ब्रह्मणि मयट्शब्दानुपपत्तिः, प्राचुर्यार्थत्वसम्भवात् । प्रियाद्यवयवा अपि विषयदर्शनाद्युपाधिकृता भविष्यन्ति । तस्मात् - परमात्माऽऽनन्दमयः - इत्येकदेशिनां मतम् ॥  
+इदानीं स्वमतानुसारेणाधिकरणं रच्यते -  
+अन्याङ्गं स्वप्रधानं वा ब्रह्म पुच्छमिति श्रुतम् ॥  
+स्यादानन्दमयस्याङ्गं पुच्छेऽङ्गत्वप्रसिद्धितः ॥ २७ ॥  
+लाङ्गूलासम्भवादत्र पुच्छेनाऽऽधारलक्षणा ॥  
+आनन्दमयजीवोऽस्मिन्नाश्रितोऽतः प्रधानता ॥ २८ ॥  
+"ब्रह्म पुच्छं प्रतिष्ठा" इति यच्छ्रुतं ब्रह्म, तत्किमानन्दमयस्याङ्गत्वेन निर्दिश्यते, उत स्वयं प्राधान्येन प्रतिपाद्यते - इति संशयः - आनन्दमयस्यावयवत्वेन – इति तावत्प्राप्तम् । लोके पुच्छशब्दस्यावयववाचित्वेन प्रसिद्धत्वात् ।  
+उच्यते - न पुच्छशब्दोऽवयववाची । किन्तु लाङ्गूलवाची । न चाऽऽनन्दमयस्य लाङ्गूलं सम्भवति । लाङ्गूलस्य गवादिलक्षणान्नमयावयवत्वादानन्दमयस्यावयवत्वायोगात् । अतः पुच्छशब्देन मुख्यार्थासम्भवे सति योग्यतावशादत्राऽऽधारो लक्ष्यते । ब्रह्म, - आनन्दमयस्य जीवस्याऽऽधारः, तत्कल्पनाधिष्ठानत्वात् । न च – आनन्दमयः परमात्मा, प्राचुर्यार्थस्वीकारेऽप्यल्पदुःखसद्भावप्रतीतेः । तस्मात् - जीवाधारो ब्रह्म प्राधान्येन प्रतिपाद्यते । तथाच -  
+"असन्नेव स भवति असद्ब्रह्मेति वेद चेत् ।  
+अस्ति ब्रह्मेति चेद्वेद सन्तमेनं ततो विदुः" ।  
+इत्यादि ब्रह्माभ्यासः, "ब्रह्मविदाप्नोति परम्" इति ब्रह्मोपक्रमश्चानुकूलो भवति ।
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+न तावत्कार्यबोध एव मध्यमवृद्धवर्तिप्रवृत्तिलिङ्गेनावगन्तुं शक्यः न सिद्धबोध इति नियमः, पुत्रस्ते जात इति पटवासोपायनार्पणपुरःसरमभिहितवति वार्ताहरे तेन सह समागतस्य बालस्य प्रतिपन्नपितृप्रमोदहेतुभूतपुत्रजन्मनः पितृमुखविकासादिना तदीयहर्षमनुमिन्वतः हर्षेण च हर्षहेतुबोधं कल्पयतः हर्षहेतुबोधे पुत्रस्ते जात इति वाक्यस्य जनकत्वशक्तिग्रहात्, प्रयोगभेदेषु च आवापोद्वापाभ्यां प्रतिपदं शक्त्यवगमात् । एवं च सिद्धार्थवाक्यस्याप्यर्थवत्ता, पुत्रजन्मवाक्यादेव पितृहर्षोत्पादात् । शास्त्रत्वं तु वेदान्तानां हितब्रह्मबोधकत्वादुपपन्नम् । न च ब्रह्मबोधो निष्प्रयोजनः, ब्रह्मसाक्षात्कारे परमानन्दब्रह्माभिव्यक्तेः सर्वदुःखोच्छेदाच्च । मननादेस्तु श्रवणवदवगत्यर्थत्वात् अवगतेश्च दृष्टफलत्वात् अवगतब्रह्मणश्च अपूर्वानुपयोगात् न उपास्तिविधिकल्पकत्वम् । उपास्तिसाध्यत्वे च मोक्षस्य अनित्यत्वापत्तिरिति ॥
+
+‘सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम्’ ‘तदैक्षत बहु स्यां प्रजायेयेति, तत्तेजोऽसृजत’ इति, तथा ‘यः सर्वज्ञः सर्ववित् यस्य ज्ञानमयं तपः तस्मादेतद्ब्रह्म नामरूपमन्नं च जायते’ इति समामनन्ति । तत्र यदीक्षितृ सर्वज्ञं जगदुपादानं तच्चेतनमचेतनं वेति ज्ञानज्ञातृत्वाभ्यां संशयः। ज्ञानं हि चेतनस्वरूपे न संभवति । ज्ञानकर्तृत्वं च व्यापारवत्यचेतन इति । पूर्वं सर्वज्ञे जगत्कारणे समन्वयप्रदर्शनेन चेतनं तदित्युपक्षिप्तम् ; तदाक्षिप्यते—
+न तावत्स्वरूपचैतन्येन ब्रह्मणः सर्वज्ञता, जीवानांमपि तदापत्तेः । तस्मात्सर्वविषयज्ञानपरिणामेन सर्वज्ञत्वम्; सर्वोत्पादनक्रियाशक्तियोगाच्च सर्वशक्तित्वम् । न च सर्वजननशक्तिसर्वविषयज्ञानयोर्ब्रह्मणि संभवः, तस्य ज्ञानक्रियाशक्त्यभावात्—ज्ञानक्रिययोः शक्ती ज्ञानक्रियाशक्ती, तयोरभावादित्यर्थः । यस्य हि किंचिन्मात्रजननशक्तिः किंचिन्मात्रज्ञानशक्तिर्वा न संभवति, कुतस्तस्य सर्वजननशक्तिसर्वविषयज्ञाने भवेताम् ? शक्तिद्वयाभावे हेतुः अपरिणामित्वम् । कार्योन्नेया हि शक्तिः; कार्ये च ज्ञानक्रिये नास्य स्तः अपरिणामित्वादित्यर्थः । त्रिगुणे तु प्रधाने सत्त्वपरिणामज्ञानसंभवात् जगत्परिणामसंभवाच्च सर्वज्ञत्वसर्वशक्तित्वयोरस्ति संभव इति । अथवा ब्रह्मणः कारणत्वेक्षितृत्वयोरसंभवात् ‘तत्तेज ऐक्षत’ इत्यादिगौणेक्षणसंनिधेश्च प्रत्यासन्नसर्गत्वनियतकार्यकर्तृत्वभ्यां गुणाभ्यां प्रधानस्य ईक्षितृत्वमुपपद्यत इति प्राप्ते, अभिधीयते-
+ऐक्षतेत्यत्र प्रकृत्यर्थस्तावत् ब्रह्मस्वरूपम् । अस्यैव विषयावच्छिन्नचैतन्यं कादाचित्कमिति तत्प्रति कर्तृत्वाद्व्रह्मणि प्रत्ययार्थोऽप्युपपन्नः । न च अव्याकृतनामरूपावच्छिन्नचैतन्यस्य
+
+तैत्तिरीयकेऽन्नमयं प्राणमयं मनोमयं विज्ञानमयं चानुक्रम्याम्नायते ‘तस्माद्वा एतस्माद्विज्ञानमयादन्योऽन्तर आत्मानन्दमयः’ इति । तत्रैकदेशिमतेनाधिकरणं रच्यते । तत्रानन्दमयो जीव उत ब्रह्मेति मयटो विकारप्राचुर्ययोः साधारणत्वात्संशयः । तत्र—
+अबादिगौणेक्षणप्रवाहपातेऽपि जगत्कारणे ईक्षणं मुख्यमिति युज्यते, मुख्यसंभवे गौणस्यानवकाशत्वात् । अतः तत्र संशयानुदये प्रायपाथोऽकिंचित्करः । इह तु मयटो विकारप्राचुर्ययोरुभयोर्मुख्यत्वे सति विकारार्थग्रहणेऽन्नमयादिविकारप्रायदृष्टिः विशेषिका प्राचुर्यार्थात् व्यावर्तिका । एवं च पूर्वाधिकरणसिद्धान्ताभावेन पूर्वपक्षोत्थानात् प्रत्युदाहरणलक्षणा संगतिः । ननु युक्तमन्नविकारे देहे मयटो विकारार्थत्वम् । प्राणमयादेस्तु प्राणादिविकारत्वाभावात् न विकारप्रायदृष्टिरिति स्वार्थिक एव मयडिति तन्न । प्राणाद्युपाध्यवच्छिन्नस्यात्मनः प्राणादिविकारत्वात् अन्नात्मकदेहावच्छिन्नस्य आत्मन एव अन्नमयत्वम्, ‘स वा एष पुरुषोऽन्नरसमयः’ इति प्रकृतात्मानं परामृश्य तस्य अन्नरसमयत्वाभिधानात्, सत्यां च गतौ प्राणमयादौ मयटः स्वार्थिकत्वायोगात् । न च सर्वान्तरत्वलिङ्गाद्विकारसंनिधिबाध इति युक्तम्, तस्याश्रुतत्वात् । न च आनन्दमयादप्यन्तरवस्त्वनुपदेशादर्थादयमेव सर्वान्तर इति सांप्रतम्, विज्ञानमयान्तकोशापेक्षया आन्तरत्वेऽस्यावगते सति आनन्दमयादान्तरस्यानिवारणात् । बलवान्देवदत्तो यो यज्ञदत्तादीन्प्रसह्य वर्तते इत्युक्ते हि यज्ञदत्तापेक्षमेव देवदत्तस्य बलवत्त्वमवगम्यते, न तु सिंहशार्दूलादीनपि प्रति । प्रियाद्यवयवत्वलिङ्गात् शारीरश्रुतेश्च जीव एवानन्दमय इति तदुपास्तिपरं वाक्यम् । फलं तु दुःखरहितप्रियादियुक्तजीवात्मनावस्थानमिति प्राप्ते, उच्यतेअत्रानन्दमयोऽभ्यासात्प्रतिपाद्यः प्रतीयते । प्रत्यक्षस्य न जीवस्य वेदान्तैः प्रतिपादना ॥ अभ्यस्यते हि- ऽयदेष आकाश आनन्दो न स्यादेष ह्येवानन्दयातिऽ, ऽसैषानन्दस्य मीमाᳵसा भवतिऽ इत्यादि। न चायं पुच्छब्रह्मणोऽभ्यास इति युक्तम्, तस्यावयवत्वेनाङ्गत्वात्प्रधानत्वाच्चानन्दमयस्यानन्दमयवाक्येन प्रतिपादनात् । तथा च तं प्रक्रम्यानन्दप्रातिपदिकाभ्यासस्तस्यैव । यथा ज्योतिष्टोमं प्रकृत्य ऽवसन्ते वसन्ते ज्योतिषा यजेतऽ इत्यत्र ज्योतिःपदेन ज्योतिष्टोमाभ्यासः । न च विकाराणां संनिधिपठितत्वादयमपि विकार इति मन्तव्यम् । तेषामेतत्प्रतिपत्त्यङ्गत्वेन तत्संनिधेरन्यथासिद्धत्वेन प्रधानस्याङ्गानुरोधेन विकारत्वानुपपत्तेः । न चायमप्येतदभ्यन्तरस्य कस्यचित्प्रतिपत्त्युपाय इति वाच्यम्, एतस्मादान्तरस्याश्रुतत्वात् । बलवत्युक्तेऽपि देवदत्ते सिंहादे-
+स्ततोऽपि बलवत्त्वं मानान्तरान्वगतमिति देवदत्तबलवत्त्वमापेक्षिकम् । आनन्दमयादान्तरे तु नास्ति मानान्तरम्, न च श्रुतिरिति विशेषः । एवं च सर्वान्तरत्वलिङ्गाद्विकारसंनिधेर्बाधान्यथासिद्धी उक्ते प्रियाद्यवयवत्वशारीरत्वे चौपाधिके । तस्माद्ब्रह्मैवानन्दमय इति ॥
+
+ब्रह्म किमानन्दमयस्यावयवः उत स्वप्रधानमिति पुच्छब्रह्मशब्दाभ्यां संशयः । पूर्वत्र मुख्येक्षणात् ब्रह्मनिर्णयेन गौणेक्षणप्रायपाठो बाधितः । इह तु पुच्छशब्दस्य लाङ्गूले रूढस्य अवयवमात्रपरत्वाधारमात्रपरत्वे च तुल्ये लाक्षणिकत्वे सति अवयवप्रायपाठात् तत्तत्समभिव्याहृतं ब्रह्म आनन्दमयावयव इति संगतिः । न च पुच्छशब्दस्याधारमात्रपरत्वेऽप्यस्ति ब्रह्मशब्दसमभिव्याहार इति युक्तम्, विशेष्यानन्दमयं प्रत्यङ्गत्वेन ब्रह्मणोऽवयवत्वप्रतीतेः । तत्रैकदेशिमतसिद्धान्तरूपपूर्वपक्षे प्राप्ते, सिद्धान्तः-
+यत्तु अवयवत्वेन ब्रह्म समर्प्यते न स्वप्रधानत्वेनेति, नेति ब्रूमः । न तावद्वयव्यानन्दमयो वाक्यात्प्रधानोऽवगतः, येन तस्य ब्रह्मावयवोऽङ्गमिति युक्तम्, ब्रह्मश्रुतेर्ब्रह्मप्राधान्यावगमात्, वाक्याच्च श्रुतेर्बलीयस्त्वात् । अपि च— प्रायपाठपरित्यागो मुख्यत्रितयलङ्घनम् । पूर्वस्मिन्नुत्तरे पक्षे प्रायपाठस्य बाधनम् ॥ आनन्दमये हि ब्रह्मण ब्लोच्क्क़ुओतेयाश्रीयमाणे मयटो विकारप्रायपाठः परित्यक्तः स्यात् । मयट् विकारे मुख्यः, न अविकारे ब्रह्मणि । न च प्राचुर्यार्थत्वम्, दुःखालपत्वस्यापि प्रसङ्गात् । न च प्रचुरप्रकाशः सवितेत्युक्ते यथा तमसोऽनुवृत्तिर्न प्रतीयते एवमिहेति वाच्यम्, तत्रापि शब्दबलाद्विरोध्यनुवृत्तिप्रतीतेः । मानान्तरेण तु तद्भावावगमे प्राचुर्यमल्पत्वनिवृत्तिपरं कल्प्यते । तस्मान्मयदर्थस्य मुख्यस्य त्यागः । एवमानन्दाभ्यासोऽप्यानन्दे मुख्यस्त्यज्येत । ब्रह्मशब्दोऽपि निर्विकारब्रह्मणि मुख्योऽतिलङ्घितः स्यात् । एवं पूर्वपक्षे प्रायपाठपरित्यागो मुख्यत्रितयलङ्घनं च स्यात् । सिद्धान्ते तु पुच्छशब्दावयवप्रायपाठमात्रं बाध्यते । तच्च तुल्यं विकारप्रायपाठबाधेन अनुगृह्यते तु मुख्यत्रितयम् । तस्मात्सिद्धं स्वप्रधानं ब्रह्मेति ॥
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+आनन्दमयं प्रकृत्य ऽरसो वै सः । रसꣳ ह्येवायं लब्ध्वाऽऽनन्दी भवति [ तै० २।
+स्यापि बोध्यम् । तत्रेद्मेवेति अन्नमयशरीरे विद्यमानमेव । अयं दक्षिणहस्तोऽयं वामहस्तोऽयं मध्यभाग इद्मधोभागरूपं प्रतिष्ठा स्थितिहेतुरालम्बनमिति यावत् ।
+६ ) इति ब्रह्मबोधकवाक्यसंनिधानापेक्षया ज्योतिःश्रुतेर्दीप्यत इति लिङ्गस्य च बलवत्त्वात्पूर्ववद्ब्रह्मनिर्णयासंभवादिति प्रत्याह—
+६ ) इत्यादि पादोऽस्येत्याद्यन्तेन तस्य चतुष्पात्त्वरूपचरणाभिधानात् । दिवि द्युलोके द्योतनात्मक्रे चिद्रूपे वा । अस्य ब्रह्मणोऽमृतं स्वरूपं तच्चापरिच्छिन्नत्वान्त्रिपात् । आधेयत्वादिनिर्देशः कल्पितभेदात् । परिच्छिन्नत्वाद्भूतानि तस्यैकः पाद् इति तदर्थः ।
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - न्यायरक्षामणिः</summary>
+
+आनन्दमयोऽभ्यासात्। १२ ।
+
+एवं जडजीवविलक्षणस्य मायाशबलितस्य ब्रह्मणो जगत्कारणत्वप्रसाधनेन तदुपलक्षिते शुद्धब्रह्मणि
+वेदान्तानां समन्वयः सामान्यतो निर्व्यूढोऽपि केषुचिद्वेदान्तवाक्येष्वन्यपरत्वशङ्कया
+शिथिलीभवतीति तेषां तत्तच्छ्रुतिलिङ्गादिप्रापितान्यपरत्वशङ्कानिराकरणेन तत्र समन्वयः
+प्रतिष्ठापनीयः। अन्यथा तत्तत्प्रकरणदर्शितोपायमुखेन शुद्धब्रह्मप्रतिपत्त्यसिद्धेः।
+उपासनावाक्येषु च केषुचित् उपास्यमब्रह्मेति शङ्कानिराकरणेन ब्रह्मेति प्रतिपादनीयम्। यथा
+कर्मकाण्डे दर्शपूर्णमासाद्यर्थमप्प्रणयनादिकमाश्रित्य दर्शपूर्णमासादिप्रकरणे विहितानां
+गोदोहनादीनां कल्पसूत्रेऽपि तत्तत्प्रकरणे एव विवेचनम् , तथा ब्रह्मकाण्डे
+अध्यारोपापवादन्यायेन शुद्धब्रह्मप्रतिपत्त्यर्थमुपदिष्टं ब्रह्मणस्सप्रपञ्चत्वमाश्रित्य
+विहितानामुपासनानामपि ब्रह्मकाण्डार्थनिर्णायके एव शास्त्रे निर्णयस्योचितत्वात्।
+तद्वदिहाधिकृताधिकाराभावेऽपि चित्तवशीकरणसम्पादनादिद्वारा उपासनानां
+शुद्धब्रह्मप्रतिपत्त्युपायतया
+तद्वाक्यार्थनिर्णायकन्यायानामविचारितशुद्धब्रह्मपरवाक्यार्थनिर्णयोपयोगितया च
+तद्विचाराणामप्यत्र संगतेः। अतः तदर्थमध्यायशेष आरभ्यते ।
+
+तत्र तावदानन्दवल्या जीवपरत्वनिरासेन ब्रह्मपरत्वमस्मिन्नधिकरणे समर्थ्यते ।
+
+तत्र हि ‘तस्माद्वा एतस्माद्विज्ञानमयात् अन्योऽन्तर आत्माऽऽनन्दमयः’(तै. २.५.१)
+इत्यारभ्य ‘तस्य प्रियमेव शिरः, मोदो दक्षिणः पक्षः, प्रमोद उत्तरः पक्षः, आनन्द आत्मा,
+ब्रह्म पुच्छं प्रतिष्ठा’(तै. २.५.१) इति श्रूयते ।
+
+अत्र आनन्दमयो जीव इति पूर्वपक्षे ब्रह्मेति सिद्धान्तः इत्यधिकरणशरीरं वृत्तिकृता सूत्रार्जवं
+मन्यमानेन वर्णितम् ।
+
+श्रुतिविरोधात्तदयुक्तमिति भगवता भाष्यकारेण पूर्वपक्षे सिद्धान्ते चानन्दमयस्य
+जीवत्वमुररीकृत्य प्रकारान्तरेण अधिकरणशरीरं वर्णितम्। तत् प्रदर्शयामः।
+
+किमिह प्रियमोदादिरूपकल्पितशिरःपक्षाद्यवयवयुक्ततया उपास्य आनन्दमयो जीवः प्राधान्येन
+प्रतिपाद्यः ब्रह्म तु पुच्छरूपतदवयवतया निर्दिश्यते, उत शुद्धं ब्रह्मैव पुच्छशब्देन
+आनन्दमयस्याप्याधारतया स्वप्राधान्येन प्रतिपाद्यते अनन्दमयस्तु
+अन्नमयादिवत्तत्प्रतिपत्त्युपायतामात्रेण निरूप्यते इति संशयः ।
+
+तत्र ईक्षतिमुख्यत्वानुरोधाज्जगत्कारणस्य चेतनत्ववत्
+पुच्छशब्दमुख्यत्वानुरोधाद्ब्रह्मणोऽवयवत्वमिति प्रथमकोटिः प्राप्ता।
+पुच्छशब्दस्याधारलक्षणाऽपि न युक्ता; प्रतिष्ठापदेनैवाधारत्वलाभात्। न च वाच्यम् – यथा
+‘कान्तिमन्मुखं चन्द्रः’ इत्यत्र स्वशब्देनैव कान्तिमत्त्वे लब्धेऽपि मुखे गौणं चन्द्रपदमपि दृश्यते,
+तथेह प्रतिष्ठापदेन आधारत्वे लब्धेऽपि तल्लम्भकपुच्छशब्दोऽपि स्यादिति। वैषम्यात्। तत्र हि
+चन्द्रस्य यावती कान्तिः तावती मुखे स्तुत्यर्थं प्रतिपिपादयिषिता। न च तावती
+कान्तिमच्छब्देन लभ्यते। तस्य मानान्तरसिद्धमुखगताल्पकान्तिमात्रविषयत्वेन चारितार्थ्यात्।
+अतश्चन्द्रतुल्यकान्तिमत्त्वलाभाय चन्द्रपदं उपात्तम्। इह तु ब्रह्मणि
+प्रतिष्ठात्वसङ्कोचकमानान्तराभावात् तस्य
+निरपेक्षसर्वप्रतिष्ठात्वप्रतिपादकश्रुत्यन्तरानुरोधाच्च निरतिशयमाधारत्वं प्रतिष्ठापदेन लभ्यत
+इति किमत्र पुच्छपदेन करिष्यते। प्रत्युत पुच्छतुल्याधारत्वलक्षणायां पुच्छस्याधारत्वं
+भूतलास्तीर्णे तृणराशौ सञ्चरतः पुरुषान् प्रति तृणराशेरिव आधारान्तरसापेक्षं सातिशयमिति
+ब्रह्मणस्तथाभूतमाधारत्वं लक्षयत् पुच्छपदं अनिष्टार्थमेव स्यात्। तस्मात् पक्षिरूपेण परिकल्प्य
+उपासनीयं आनन्दमयं जीवं प्रति परस्य ब्रह्मणः कल्पनीयं पुच्छत्वं पुच्छपदेनोच्यते। प्रतिष्ठापदेन
+च पुच्छत्वकल्पनानिमित्तं सारूप्यमुच्यते। पक्षिणो हि पुच्छभागमाधारीकृत्य निषीदन्ति इति।
+पक्षिणां पुच्छं प्रतिष्ठा ।अत एव ऐतरेयारण्यके श्रूयते ‘तस्मात् सर्वाणि वयांसि पुच्छेन
+प्रतितिष्ठन्ति पुच्छेनैव प्रतिष्ठायोत्पतन्ति प्रतिष्ठा हि पुच्छम्’(ऐतरेयारण्यकम्) इति।
+ब्रह्मानन्दोऽपि ‘एतस्यैवानन्दस्यान्यानि भूतानि मात्रामुपजीवन्ति’(बृ.उ.४.३.३२) इति
+श्रुत्यनुसारेण कृत्स्नस्यापि लौकिकानन्दशीकरजातस्य समुद्रस्थानीय इति
+प्रियमोदाद्यवयवयुक्तस्यानन्दमयस्य प्रतिष्ठा। अतः सारूप्यात् ब्रह्मणः पुच्छत्वकल्पना
+युक्तेति। अन्यत्रापि तादात्म्यकल्पनानिमित्तसारूप्यवर्णनं दृश्यते, यथा ‘तस्य भूरिति शिरः
+एकं हि शिरः एकमेतदक्षरम्’(बृ.उ.५.५.३) इति। अत्र भूरित्यक्षरे
+प्रजापतिशिरस्त्वकल्पनानिमित्तमेकत्वं सारूप्यमुक्तम्। न च
+प्रधानाप्रधानयोर्ब्रह्मजीवयोर्वैपरीत्यकल्पनाऽनुपपत्तिः। ‘मनो ब्रह्मेत्युपासीत’(छा.उ.
+३.१८.१) इत्यादौ तद्दर्शनात् ।
+
+ननु ‘ब्रह्म पुच्छं प्रतिष्ठा’ इत्यत्र निर्दिष्टस्य ब्रह्मण एव प्राधान्येन वाक्यप्रतिपाद्यत्वं
+युक्तम् ‘असन्नेव स भवति असद् ब्रह्मेति वेद चेत् अस्ति ब्रह्मेति चेद्वेद सन्तमेनं ततो
+विदुः’(तै.२.६.१) इति निगमनश्लोके ब्रह्मशब्दाभ्यासेन लिङ्गेन वाक्यस्य तत्र तात्पर्यावगमात्
+इति चेत् –
+
+तर्हि ‘यदेष आकाश आनन्दो न स्यात्’(तै.२.७.१) ‘सैषाऽऽनन्दस्य मीमांसा भवति’(तै.२. ८.१)
+इत्याद्यानन्दशब्दाभ्यासेन ‘आनन्द आत्मा’ इति मध्यावयवत्वेन कल्पितानन्दोऽपि
+वाक्यप्रतिपाद्यः स्यात् ।
+
+यदि तु एकस्मिन् वाक्ये द्वयोर्ब्रह्मानन्दयोः प्राधान्येन प्रतिपाद्यत्वायोगादन्यतरप्राधान्ये
+वक्तव्ये प्रथमश्रुतब्रह्मशब्दाभ्यासानुरोधेन ब्रह्मण एव प्राधान्यव्यवस्थितौ
+चरमश्रुतानन्दशब्दाभ्यासोऽपि ब्रह्मविषयः कल्प्येत, तदा ब्रह्मणः पुच्छत्वकल्पनस्य श्लोकादपि
+प्रथमश्रुतत्वेन शिरःपक्षमध्यपुच्छावयवयुक्तस्यानन्दमयस्य प्राधान्यावगमात् ब्रह्मशब्दाभ्यासवान्
+निगमनश्लोकोऽप्यानन्दमयविषयः इति कल्प्यताम्। तस्मात् आनन्दमय एव प्राधान्येन
+प्रतिपाद्यः इति पूर्वःपक्षः ॥
+
+एवं प्राप्ते सिद्धान्त उच्यते ‘आनन्दमयोऽभ्यासात्’ इति। आनन्दमयवाक्ये श्रुतं पुच्छब्रह्म
+स्वप्राधान्येन वाक्यप्रतिपाद्यम् ; ‘असन्नेव स भवति’(तै.२.६.१) इति
+निगमनश्लोकस्थब्रह्मशब्दाभ्यासविषयत्वात्। नन्वसिद्धोऽयं हेतुः आनन्दमय एव
+निगमनश्लोकविषयोऽस्तु इत्युक्तत्वात् इति शङ्कायामप्येतदेवोत्तरम् ‘आनन्दमयोऽभ्यासात्’ इति।
+आनन्दमयः न निगमनश्लोकप्रतिपाद्यः ; तत्र ब्रह्मशब्दाभ्यासदर्शनात्। अभ्यस्यमानं ब्रह्मशब्दं
+प्रत्यानन्दमयस्य मुख्यार्थत्वाभावात्। एकं पुच्छपदमनुरुध्य अनेकस्य ब्रह्मशब्दस्य आनन्दमये
+जघन्यवृत्तिकल्पनानुपपत्तेः। एकबाधात् अनेकबाधस्यान्याय्यत्वेन उपक्रमादप्यभ्यासस्य
+प्रबलत्वात्। अस्य सूत्रस्य सिद्धान्तसाधकत्वेन योजनायां आनन्दमयपदेन आनन्दमयवाक्ये श्रुतं
+पुच्छब्रह्म लक्षणीयम् सिद्धान्तसाधकहेत्वसिद्धिनिरासकत्वेन योजनायां ईक्षतिसूत्रान्नञमनुवृत्त्य
+निषेध्याध्याहारेण साध्यं पूरणीयम्। ‘ब्रह्म पुच्छमभ्यासात्’ इत्यार्जवेन सूत्रे कर्तव्ये
+‘आनन्दमयोऽभ्यासात्’ इति सूत्रकरणस्य एतत् प्रयोजनं यत् ईक्षतिसूत्रान्नञनुवर्तनेन
+तद्वन्निषेध्याध्याहारेण च आनन्दमयो न निगमनश्लोकप्रतिपाद्यः इति
+हेत्वसिद्धिशङ्कानिरासकहेतुसाध्यमपि लभ्यते इति। प्रयोजनान्तरञ्च व्यवहितानन्तरसूत्रे
+दर्शयिष्यामः ।
+
+स्यादेतत् – पुच्छशब्दस्य अभ्यस्यमानब्रह्मशब्दमुख्यताऽनुरोधेन मुख्यार्थत्यागे,
+तस्याधारलक्षणाऽनुपपन्नेत्युक्तत्वादानर्थक्यमेव प्राप्नुयात्। ततश्च ‘आनर्थक्यप्रतिहतानां
+विपरीतं बलाबलम्’ इति न्यायेन अभ्यस्तब्रह्मशब्दादपि पुच्छशब्द एव बलीयान्
+इत्याशयवतीमाशङ्कां अनुभाष्य निराकरोति –
 </details>
 
 <details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
@@ -46,7 +205,7 @@ title = "०६ आनन्दमयाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 संसारी ब्रह्म वाऽऽनन्दमयः, संसार्ययं भवेत् ॥  
 विकारार्थमयट्शब्दात्प्रियाद्यवयवोक्तितः ॥ १५ ॥  
@@ -65,7 +224,7 @@ title = "०६ आनन्दमयाधिकरणम्"
 अडिक्कडि सॊल्लुदल्, तुवक्कम् मुदलाऩ वैगळि लिरुन्दु (कवऩिक्कुम् पोदु) आऩन्दमयऩ् पिरह्ममागत् ताऩ् इरुक्क वेण्डुम्। "मयट्" ऎऩ्ऱ सप्तम् अदिगम् ऎऩ्ऱ अर्त्तत्तिल् सॊल्लप्पट्टिरुक्किऱदु। पिरियम् मुदलियवै उबादिगळैच् चेर्न्दवैयागुम्।
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 अन्याङ्गं स्वप्रधानं वा ब्रह्म पुच्छमिति श्रुतम् ॥  
 स्यादानन्दमयस्याङ्गं पुच्छेऽङ्गत्वप्रसिद्धितः ॥ १७ ॥  
@@ -98,9 +257,14 @@ title = "०६ आनन्दमयाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 In what precedes we have shown, availing ourselves of appropriate arguments, that the Vedānta-texts exhibited under Sūtras I, I-II, are capable of proving that the all-knowing, all-powerful Lord is the cause of the origin, subsistence, and dissolution of the world.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: It has been established with the help of logic that the Upaniṣadic texts, referred to by the aphorisms starting with, "That from which the birth etc. of this are derived" (I. i. 2) and ending with, "Because revealed in the Upaniṣads" (I. i. 11), aim at proving that omniscient and omnipotent God is the cause of the origin, continuance, and dissolution of the universe. And by asserting that the same kind of knowledge is gathered from all the Upaniṣads, it has been explained that all the Upaniṣads speak of a conscious entity as the cause. What then is the idea of proceeding with the remaining portion of the book?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -108,7 +272,7 @@ In what precedes we have shown, availing ourselves of appropriate arguments, tha
 ‘जन्माद्यस्य यतः’ इत्यारभ्य ‘श्रुतत्वाच्च’ इत्येवमन्तैः सूत्रैर्यान्युदाहृतानि वेदान्तवाक्यानि, तेषां सर्वज्ञः सर्वशक्तिरीश्वरो जगतो जन्मस्थितिलयकारणमित्येतस्यार्थस्य प्रतिपादकत्वं न्यायपूर्वकं प्रतिपादितम्।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **जन्माद् इति ।**  
 वृत्तानुवादेनोत्तर-सूत्र-सन्दर्भमाक्षिपति  
@@ -155,7 +319,7 @@ In what precedes we have shown, availing ourselves of appropriate arguments, tha
 तेषामिति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **जन्मादीति ।**  
 वृत्तम् अनूद्योत्तर-सन्दर्भमाक्षिपति —  
@@ -326,6 +490,11 @@ In what precedes we have shown, availing ourselves of appropriate arguments, tha
 अपेक्षितोपाधि-सम्बन्धमुपास्यत्वेन, निरस्तोपाधि-सम्बन्धं च ज्ञेयत्वेनति सम्बन्धः । तस्याद्याप्यविवेकात् कुत्रोपाधिर् इष्टः कुत्र वा नेति निरूपयितुम् उत्तर-ग्रन्थ इत्य् अर्थः ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+ननूत्तरसूत्रारम्भः किं वेदान्तानां ब्रह्मणि प्रामाण्यप्रतिष्ठापनार्थः, उत प्रमाणान्तराणां ब्रह्मविषयाणां निरूपणाय, उत ब्रह्मणि प्रमाणान्तरविरोधपरिहाराय । नाद्यः । जन्मादिसूत्रमारभ्य श्रुतत्वाच्चेत्येवमन्तैस्सिद्धत्वात् । न द्वितीयः । औपनिषदस्य ब्रह्मणः प्रमाणान्तरायोग्यत्वात् । न तृतीयः । न ह्येतादृशं किञ्चित् प्रमाणम् । यद्वेदान्तवेद्यं ब्रह्म नास्तीति विषयीकरोति । वेदान्तव्यतिरिक्तप्रमाणस्य ब्रह्मण्ययोग्यतया तदभावनिर्धारणसामर्थ्याभावात् । योग्यानुपलब्धया ह्यभावनिर्धारणं भवेत् । न च प्रमाणान्तरायोग्ये योग्यानुपलब्धिरवतरति । सत्यपि प्रमाणान्तरे तदयोग्यतया अनुपलब्ध्युपपत्तेः । न हि चक्षुषा शब्दाभावो निर्धार्यते । अतः किमुत्थानमुत्तरग्रन्थस्येति वृत्तानुवादपूर्वकमाक्षिपति-जन्माद्यस्य यत इति । सविशेषवाक्यानां निर्विशेषवाक्यानां विरोधे प्रसक्ते तत्परिहारार्थम् आविद्यकरूपप्रतिपादकानि सविशेषवाक्यानि परमार्थरूपप्रतिपादकानि निर्विशेषवाक्यानीति प्रतिपादनाय ‘न स्थानतोऽपीत्यधिकरणमारम्भणीयमित्याह-द्विरूपं हीत्यादिना द्विरूपतां प्रतिपादयन्ति वेदान्तवाक्यानीत्यन्तेन । विचित्य कृत्वा । यत् यः । अमृतस्य मोक्षस्य । प्रापकेषु मध्ये परम् उत्कृष्टं प्रापकम् ! दग्धेन्धनम् अनलम् अङ्गारावशेषमिव । निरञ्जनम् अविद्यात्मकमलरहितम् । न्यूनमन्यत् सविशेषम् । सम्पूर्णमन्यत् निर्विशेषम् । यद्यपि वेदान्तवेद्ये परब्रह्मणि मानान्तरस्याप्रवेशात्तद्विरोधपरिहारार्थं विचारो नापेक्षितः, तथापि तत्त्वंपदार्थशोधकवाक्यैः प्रपञ्चस्यानृतताप्रतिपादनपूर्वकं पदार्थः शोध्यते ।
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 “इदऩुडैय जऩ्मम् मुदलियदु ऎदिलिरुन्दो” ऎऩ्ऱु आरम्बित्तु 'केट्कप्पडुवदिऩालुम् ऎऩ्ऱिव्विदम् मुडिगिऱ सूत्तिरङ्गळिऩाल् ऎन्द उबनिषत्वाक्कियङ्गळ् ऎडुत्तुक्काट्टप्पट्टऩवो, अवैगळुक्कु सर्वक्ञराय् सर्व सक्तियुळ्ळवराय् उळ्ळ ईसुवरऩ् जगत्तिऩ् उऱ्पत्ति स्तिदि लयङ्गळुक्कु कारणमॆऩ्ऱ इन्द विषयत्तै पिरदिबादिक्कुम् तऩ्मैयुळ्ळदॆऩ्ऱु नियायङ्गळै मुऩ्ऩिट्टु, ऎडुत्तुच्चॊल्लप्पट्टदु।
@@ -351,7 +520,7 @@ In what precedes we have shown, availing ourselves of appropriate arguments, tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 And we have explained, by pointing to the prevailing uniformity of view (I, 10), that all Vedānta-texts whatever maintain an intelligent cause.
 </details>
@@ -361,14 +530,14 @@ And we have explained, by pointing to the prevailing uniformity of view (I, 10),
 गतिसामान्योपन्यासेन च सर्वे वेदान्ताश्चेतनकारणवादिन इति व्याख्यातम् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 गुण-विशेषाः सत्य-कामत्वादयः । हृदयादिर् उपाधिः । अत्र स्वयम् एवाशङ्क्य परिहरति  
 एक इति ।  
 परमात्म-स्वरूपाभेदेऽप्युपाधिभेदेनोपहितोपास्य-रूप–भेदाद् उपासननां भेदे सति फल-भेद इति भावः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 सिद्धवद्-उक्त-गति-सामान्यस्यापि साधनायेत्युत्तरस्योपयोगान्तरम् आह —  
 यच्-चेति ।  
@@ -395,7 +564,7 @@ And we have explained, by pointing to the prevailing uniformity of view (I, 10),
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 The question might therefore be asked, 'What reason is there for the subsequent part of the Vedānta-sūtras?' (as the chief point is settled already.) To this question we reply as follows: Brahman is apprehended under two forms; in the first place as qualified by limiting conditions owing to the multiformity of the evolutions of name and form (i.e. the multiformity of the created world; in the second place as being the opposite of this, i.e. free from all limiting conditions whatever. Compare
 </details>
@@ -452,14 +621,19 @@ The question might therefore be asked, 'What reason is there for the subsequent 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 the following passages: Br̥. Up. IV, 5, 15, 'For where there is duality as it were, then one sees the other; but when the Self only is all this, how should he see another?' Cḥ. Up. VII, 24, 1, 'Where one sees nothing else, hears nothing else, understands nothing else, that is the greatest. Where one sees something else, hears something else, understands something else, that is the little. The greatest is immortal; the little is mortal;' Taitt. Ār. III, 12, 7, 'The wise one, who having produced all forms and made all names, sits calling (the things by their names [fn_104]);' 
 </details>
 
-<details><summary>Translation - Notes</summary>
+<details><summary>Thibaut - Note</summary>
 
 [fn_104]: 62:1 The wise one, i.e. the highest Self; which as jīvātman is conversant with the names and forms of individual things.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The answer (of the Vedāntin) is: Brahman is known in two aspects—one as possessed of the limiting adjunct constituted by the diversities of the universe which is a modification of name and form, and the other devoid of all conditioning factors and opposed to the earlier. There are many texts like the following which, by making a division between the subject-matters of knowledge and ignorance, show in a thousand ways these two aspects of Brahman: "Because when there is duality, as it were, then one sees something.... But when to the knower of Brahman everything has become the Self, then what should one see and through what?" (Bṛ. IV. v. 15), "That is the infinite (absolute Brahman) where (the illumined) one does not see anything else, does not hear anything else, does not know anything else; while that is the finite (qualified Brahman) where one sees something else, hears something else, knows something else. That which is infinite is verily immortal, while that which is finite is mortal" (Ch. VII. xxiv. 1), "The supreme Self, which after creating all forms and then giving them names, (enters into them as individual souls and) continues to utter those names" (Tai. Ā. III. xii. 7), "It is without parts, action, change, defect, and virtue and vice; It is the supreme bridge leading to immortality, and It is like fire that has burnt out its fuel" (Śv. VI. 19), "Not this, not this" (Bṛ. II. iii. 6), "It is neither gross nor minute, neither short nor long" (Bṛ. III. viii.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -491,15 +665,9 @@ the following passages: Br̥. Up. IV, 5, 15, 'For where there is duality as it w
 ब्रह्मणो द्विरूपतां दर्शयन्ति वाक्यानि ।
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-द्विरूपतोहां विना मुख्यार्थेनैव निर्वाहे सम्भवे सति,  
-नोचितोऽयं द्विरूपतोहः। 
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Śv. Up. VI, 19, 'Who is without parts, without actions, tranquil, without faults, without taint,the highest bridge of immortality, like a fire that has consumed its fuel;' Br̥. Up. II, 3, 6, 'Not so, not so;' Br̥. Up. III, 8, 8, 'It is neither coarse nor fine, neither short nor long;' and 'defective is one place, perfect the other.' All these passages, with many others, declare Brahman to possess a double nature, according as it is the object either of Knowledge or of Nescience.
 </details>
@@ -514,6 +682,12 @@ the following passages: Br̥. Up. IV, 5, 15, 'For where there is duality as it w
 
 अवयवमऱ्ऱदु, सॆयलऱ्ऱदु, अडङ्गियुळ्ळदु, तोष मऱ्ऱदु, अऴुक्कऱ्ऱदु, मोक्षत्तिऱ्कु कॊण्डु विडुम् मेलाऩ अणै, विऱगु ऎरिन्दु पोऩ अक्ऩियैप्पोल' (सुवेदा।६-१९), 'इदु अल्ल, इदु अल्ल,' (पिरुहत्। २-३-६), ‘स्तूलमल्लाददु अणु अल्लाददु’ (प्रुहत् ३-८-८), 'वेऱु निलै कुऱैवुळ्ळदु, मऱ्ऱदु नऩ्गु निऱैन्ददु’ ऎऩ्ऱु इव्विदम् आयिरक्कणक्काऩ’ वाक्कियङ्गळ् वित्यैयै विषयमा युळ्ळदु अवित्यैयै विषयमायुळ्ळदु ऎऩ्ऱ पेदत्तिऩाल् पिरह्मत्तिऱगु इरण्डुविद रूबङ्गळुडऩ् इरुक्कुम् तऩ्मैयै काट्टुगिऩ्ऱऩ।
 </details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+द्विरूपतोहां विना मुख्यार्थेनैव निर्वाहे सम्भवे सति,  
+नोचितोऽयं द्विरूपतोहः। 
+</details>
 </details>
 
 #### अविद्यावस्था
@@ -526,12 +700,12 @@ the following passages: Br̥. Up. IV, 5, 15, 'For where there is duality as it w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 As long as it is the object of Nescience, there are applied to it the categories of devotee, object of devotion, and the like [fn_105].
 </details>
 
-<details><summary>Translation - Notes</summary>
+<details><summary>Thibaut - Note</summary>
 
 [fn_105]: 62:2 I.e. it is looked upon as the object of the devotion of the individual souls; while in reality all those souls and Brahman are one.
 </details>
@@ -595,7 +769,7 @@ As long as it is the object of Nescience, there are applied to it the categories
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 The different modes of devotion lead to different results, some to exaltation, some to gradual emancipation, some to success in works;
 </details>
@@ -603,6 +777,11 @@ The different modes of devotion lead to different results, some to exaltation, s
 <details><summary>मूलम्</summary>
 
 तत्र कानिचिद्ब्रह्मण उपासनान्यभ्युदयार्थानि, कानिचित्क्रममुक्त्यर्थानि, कानिचित्कर्मसमृद्ध्यर्थानि।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+तत्र च प्रपञ्चसत्यताप्रतिपादकसाङ्ख्यादिस्मृतिविरोधः प्रत्यक्षादिप्रमाणविरोधश्च । ततश्चाविरोधसमर्थनार्थं द्वितीयोऽध्याय आरम्भणीयः । तत्र च साङ्ख्यादिस्मृतीनामनपेक्षत्वमेव व्यवस्थापयिष्यते । प्रत्यक्षादिव्यवहारस्त्वाविद्यकत्वेऽपि व्यावहारिकत्वमादाय भविष्यतीति । तदाह-तत्राविद्यावस्थायामिति । तृतीयचतुर्थाध्यायाभ्यां च ससाधनं फलं निरूपयिष्यत इत्याह—तत्रेति । अभ्युदयार्थानि मनो ब्रह्मेत्येवमादीनि प्रतीकोपासनानि विद्युल्लोकपर्यन्ततत्तल्लोकप्राप्त्यर्थानि । न तु विद्युल्लोकादुपरिभूमिकासु प्रापकाणि । तत्तल्लोके अनुभूयमानं सुखमभ्युदयः। एतच्चाप्रतीकालम्बनान्नयतीत्यत्र स्फुटं भविष्यति । कर्मफलसमृद्ध्यर्थानि ‘स एष परोवरीयानुद्गीथ’ इत्यादिना कर्माङ्गेषु उद्गीथादिषु ब्रह्मदृष्टिरूपाणि यान्युपासनानि विहितानि, तेषामप्रतिबन्धेन कर्मफलोपयोगित्वं ‘तन्निर्धारणानियमस्तद्दृष्टेः पृथग्ध्यप्रतिबन्धः फल’मित्यधिकरणे व्यवस्थापयिष्यते । दहरा दिविद्यानां स्वतन्त्राणां अहङ्ग्रहरूपाणां क्रममुक्तिफलकत्वं ‘कार्यात्यये तदध्यक्षेण सहातःपरमभिधाना’दित्यत्र व्यवस्थापयिष्यते । तदाह—कानिचित्क्रममुक्त्यर्थानीति । ननु, सर्वासूप्यासनासु परब्रह्मण उपास्यस्यैकत्वादुपास्याभेदे उपासनाभेदानुपपत्तेः कथं फलभेद इत्याशङ्क्य परमात्मन एकत्वेऽपि परमात्मगुणानां व्य वस्थिततया तासु तासूपासनासूपास्यकोटौ निवेशात् तद्गुणोपाधिना परमात्मन औपा धिकभेदभिन्नस्यैव तासु तासूपासनासु व्यवस्थितत्वात् उपासनाभेदो ‘नानाशब्दादिभेदा’दित्यत्र व्यवस्थापयिष्यते ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -618,12 +797,12 @@ The different modes of devotion lead to different results, some to exaltation, s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 those modes are distinct on account of the distinction of the different qualities and limiting conditions [fn_106].
 </details>
 
-<details><summary>Translation - Notes</summary>
+<details><summary>Thibaut - Note</summary>
 
 [fn_106]: 62:3 Qualities, i.e. the attributes under which the Self is meditated on; limiting conditions, i.e. the localities--such as the heart and the like--which in pious meditation are ascribed to the Self.
 </details>
@@ -631,6 +810,11 @@ those modes are distinct on account of the distinction of the different qualitie
 <details><summary>मूलम्</summary>
 
 तेषां गुणविशेषोपाधिभेदेन भेदः।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+ततो व्यवस्थितफलतोपपत्तिरित्याह—तेषां गुणविशेषोपाधिभेदेन भेद इति । सङ्ग्रहवाक्यं विवृणोति—एक एव त्विति । गुणानुसारेण फलव्यवस्थायां प्रमाणमाह—तं यथेति । ‘तं यथा यथे’ति वाक्येनैवकारार्थप्रधानेनोपास्यकोटावनिविष्टस्य फलता नास्तीति प्रतिपाद्यते । न च तत्प्रतिपादनं व्यर्थम् । अनुपास्यस्य फलत्वाप्रसक्तेः । यथा क्रतुन्यायेनोपास्यस्य गुणस्य फलत्वमित्येतावन्मात्रस्यैव प्राप्तेरिति वाच्यम् । यस्मिन्वाक्ये फलकोटावेव निविष्टाः केचन गुणा आम्नायन्ते, तेषामप्येतद्वाक्यपर्यालोचनया उपासनाकोटौ नि वेशः सिध्यति । यथा क्रतुरिति । न चेदमपि न सङ्गतम् । जगत्कारणत्वादीनामुपास्यकोटौ निविष्टानाम् उपासकप्राप्यत्वाभावात् । तथा च वक्ष्यति ‘जगद्व्यापारवर्जं प्रकरणा’दिति । अन्यथा ‘एको बहूनां यो विदधाति कामा’नित्येकत्वावधारणं विरुध्येतेति वाच्यम् । उत्सर्गस्य तत्क्रतुन्यायस्य सति बाधके सङ्कोचोपपत्तेः एकस्यैव चैतन्यस्य जीवेश्वरात्मत्वात् कथमुपास्योपासकभावः कथं वोत्कर्षापकर्षाविति शङ्कायां व्यवस्था वक्तव्या । सा च ‘पराभिध्यानात्तु तिरोहितं ततो ह्यस्य बन्धविपर्ययौ’ देहयोगाद्वा सोऽपी’त्युत्कर्षापकर्षोपाधिवशाद्वक्ष्यते । तदाह शङ्कासमाधानाभ्यां—यद्यपीत्यादिना । एवमुपनिषत्सु किं वाक्यमाम्नातगुणविवक्षापूर्वकमुपास्यब्रह्मपरं, किं वा तद्विवक्षाया विशुद्धब्रह्मपरमिति। व्यवस्था च वक्तव्या । तदर्थमुत्तरो ग्रन्थ आरम्भणीय इत्याह—एवं सद्योमुक्तिकारणमपीति । नन्वस्मिञ्छास्त्रे सगुणब्रह्मतदुपासनादिविचारः किमर्थः ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -658,9 +842,14 @@ those modes are distinct on account of the distinction of the different qualitie
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 And although the one highest Self only, i.e. the Lord distinguished by those different qualities constitutes the object of devotion, still the fruits (of devotion) are distinct, according as the devotion refers to different qualities. Thus Scripture says, 'According as man worships him, that he becomes;' and, 'According to what his thought is in this world, so will he be when he has departed this life' (Cḥ. Up. III, 14, 1).
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+8), "That which is different from the Absolute is finite; that which is different from the Qualified is the Absolute". That being the case, it is in the state of ignorance that Brahman can come within the range of empirical dealings, comprising the object of (worshipful or notional) meditation, the meditator, and so on. Of such meditations, some are conducive to the attainment of higher states and some to liberation by stages, and some to the greater efficacy of actions.footnote{For instance, worship of symbols, meditation on Brahman as confined in the heart, meditation on Udgītha respectively.} These differ in accordance with the qualities or conditioning factors involved.footnote{Quality—e.g. Brahman as possessed of true resolve, etc. Conditioning factors—e.g. Brahman as existing in the heart.} Although the one God, the supreme Self, is to be meditated on as possessed of those qualities, still the results differ in accordance with the quality meditated on, as is stated in the Vedic texts: "One becomes just what one meditates Him to be", "After departure from this world, a man becomes what he had willed to be (i.e. meditated on)" (Ch. III. xiv. 1). This is also borne out by the Smṛti, "Remembering whatever object, at the end, he leaves the body, that alone is reached by him, O son of Kuntī" (Gītā, VIII. 6).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -684,7 +873,7 @@ And although the one highest Self only, i.e. the Lord distinguished by those dif
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Smr̥ti also makes an analogous statement, 'Remembering whatever form of being he leaves this body in the end,
 </details>
@@ -694,7 +883,7 @@ Smr̥ti also makes an analogous statement, 'Remembering whatever form of being h
 स्मृतेश्च — ‘यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेबरम्।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 तं परमात्मानं यद् यद् गुणत्वेन लोका राजानमिवोपासते तत् तद् गुणवत्वम् एव तेषां फलं भवति । क्रतुः सङ्कल्पो ध्यानम् । इह यादृशध्यानवान् भवति मृत्वा तादृशोपास्य-रूपो भवति । अत्रैव भगवद्-वाक्यम् आह  
 स्मृतेश् चेति ।
@@ -711,7 +900,7 @@ Smr̥ti also makes an analogous statement, 'Remembering whatever form of being h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 into that form he enters, being impressed with it through his constant meditation' (Bha. Gītā VIII, 6).
 </details>
@@ -745,15 +934,20 @@ into that form he enters, being impressed with it through his constant meditatio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Although one and the same Self is hidden in all beings movable as well as immovable, yet owing to the gradual rise of excellence of the minds which form the limiting conditions (of the Self), Scripture declares that the Self, although eternally unchanging and uniform, reveals itself [fn_107] in a graduated series of beings, and so appears in forms of various dignity and power; compare, for instance (Ait. Ār. II, 3, 2, 1), 'He who knows the higher manifestation of the Self in him [fn_108],' &c.
 </details>
 
-<details><summary>Translation - Notes</summary>
+<details><summary>Thibaut - Note</summary>
 
 [fn_107]: 63:1 Ānanda Giri reads āvishṭasya for āvishkr̥tasya.
 [fn_108]: 63:2 Cp. the entire passage. All things are manifestations of the highest Self under certain limiting conditions, but occupying different places in an ascending scale. In unsentient things, stones, &c. only the sattā, the quality of being manifests itself; in plants, animals, and men the Self manifests itself through the vital sap; in animals and men there is understanding; higher thought in man alone.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Although it is the same Self that remains hidden in all beings—moving or stationary—still in the text, "He who meditates on the Self, manifested in a more pronounced way, attains It" (Ai. Ā. II. iii. 2.1), one hears about the Self—unchanging and ever homogeneous though It is—that there is a difference in the degrees of Its manifestation of glory and power, that being caused by the gradation of the minds by which It becomes conditioned. In the Smṛti also there is the text: "Whatever being there is great, prosperous, or powerful, that know thou to be a product of a part of my splendour" (Gītā, X. 41), where it is enjoined that wherever there is an excess of greatness etc. it is to be worshipped as God. Similarly here also it will be stated that the effulgent all-pervasive entity, residing in the solar orb, must be the supreme Self, for (the mention of) the transcendence by Him of all sins is an indication to that effect (B. S. I. i. 20). This also is the line of interpretation that is noticeable in the aphorism, "The word ākāśa (lit. space) is used in the sense of Brahman, for Brahman's indicatory mark is in evidence" (I. i. 22), etc. Thus also it is a fact that, although the knowledge of the Self results in instantaneous liberation, yet its instruction is imparted with the help of some relationship with some conditioning factor.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -761,7 +955,7 @@ Although one and the same Self is hidden in all beings movable as well as immova
 यद्यप्येक आत्मा सर्वभूतेषु स्थावरजङ्गमेषु गूढः, तथापि चित्तोपाधिविशेषतारतम्यादात्मनः कूटस्थनित्यस्यैकरूपस्याप्युत्तरोत्तरमाविष्कृतस्य तारतम्यमैश्वर्यशक्तिविशेषैः श्रूयते — ‘तस्य य आत्मानमाविस्तरां वेद’ (ऐ. आ. २। ३। २। १) इत्यत्र।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ननु सर्व-भूतेषु निरतिशयात्मन एकत्वादुपास्योपासकयोस् तारतम्यश्रुतयः कथमित्याशङ्क्य परिहरति  
 यद्यप्य् एक इति ।  
@@ -789,7 +983,7 @@ Although one and the same Self is hidden in all beings movable as well as immova
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Similarly Smr̥ti remarks, 'Whatever being there is of power, splendour or might,
 know it to have sprung from portions of my glory' (Bha. Gītā, X, 41); 
@@ -801,7 +995,7 @@ know it to have sprung from portions of my glory' (Bha. Gītā, X, 41);
 तत्तदेवावगच्छ त्वं मम तेजोंऽशसम्भवम्’ (भ. गी. १०। ४१) इति 
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 अत्रार्थे भगवद्-गीतामुदाहरति  
 स्मृताव् इति ।
@@ -816,7 +1010,7 @@ know it to have sprung from portions of my glory' (Bha. Gītā, X, 41);
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 a passage declaring that wherever there is an excess of power and so on, there the Lord is to be worshipped.
 </details>
@@ -844,7 +1038,7 @@ a passage declaring that wherever there is an excess of power and so on, there t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Accordingly here (i.e. in the Sūtras) also the teacher will show that the golden person in the disc of the Sun is the highest Self, on account of an indicating sign, viz. the circumstance of his being unconnected with any evil (Ved. Sū. I, 1, 20);
 </details>
@@ -854,7 +1048,7 @@ Accordingly here (i.e. in the Sūtras) also the teacher will show that the golde
 एवमिहाप्यादित्यमण्डले हिरण्मयः पुरुषः सर्वपाप्मोदयलिङ्गात्पर एवेति वक्ष्यति।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 अत्र सूर्यादेर् अपि न जीवत्वेनोपास्यता किन्त्वीश्वरत्वेनेत्य् उक्तं भवति । तत्र सूत्र-कार-संमतिम् आह  
 एवम् इति ।
@@ -877,7 +1071,7 @@ Accordingly here (i.e. in the Sūtras) also the teacher will show that the golde
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 the same is to be observed with regard to I, 1, 22 and other Sūtras.
 </details>
@@ -907,12 +1101,12 @@ the same is to be observed with regard to I, 1, 22 and other Sūtras.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 And, again, an enquiry will have to be undertaken into the meaning of the texts, in order that a settled conclusion may be reached concerning that knowledge of the Self which leads to instantaneous release; for although that knowledge is conveyed by means of various limiting conditions, yet no special connexion with limiting conditions is intended to be intimated, in consequence of which there arises a doubt whether it (the knowledge) has the higher or the lower Brahman for its object; so, for instance, in the case of Sūtra I, 1, 12 [fn_109].
 </details>
 
-<details><summary>Translation - Notes</summary>
+<details><summary>Thibaut - Note</summary>
 
 [fn_109]: 64:1 Ānanda Giri on the preceding passage beginning from 'thus here also:' na kevalaṁ dvaividhyam brahmaṇaḥ śrutismr̥tyor eva siddhaṁ kiṁ tu sūtrakr̥to#pi matam ity āha, evam iti, śrutismr̥tyor iva prakr̥te#pi śāstre dvairūpyam brahmaṇo bhavati; tatra sopādhikabrahmavishayam antastaddharmādhikaraṇam udāharati ādityeti; uktanyāyaṁ tulyadeśeshu prasārayati evam iti; sopādhikopadeśavan nirupādhikopadeśaṁ darśayati evam ityādinā, ātmajñānaṁ nirṇetavyam iti sambandhaḥ; nirṇayaprasangam āha pareti; annamayādyupādhidvāroktasya katham paravidyāvishayatvaṁ tatrāha upādhīti; nirṇayakramam āha vākyeti, uktārtham adhikaraṇaṁ kvāstīty āsankyoktaṁ yatheti.
 </details>
@@ -922,14 +1116,14 @@ And, again, an enquiry will have to be undertaken into the meaning of the texts,
 एवं सद्योमुक्तिकारणमप्यात्मज्ञानमुपाधिविशेषद्वारेणोपदिश्यमानमप्यविवक्षितोपाधिसम्बन्धविशेषं परापरविषयत्वेन सन्दिह्यमानं वाक्यगतिपर्यालोचनया निर्णेतव्यं भवति — यथेहैव तावत् ‘आनन्दमयोऽभ्यासात्’ इति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 उदयः असम्बन्धः । एवं यस्मिन्वाक्ये उपाधिर् विवक्षितः तद् वाक्यम् उपासनपरम् इति वक्तुम् उत्तर-सूत्रसन्दर्भस्यारम्भ इत्य् उक्त्वा यत्र न विवक्षितः तद् वाक्यं ज्ञेय-ब्रह्म-परम् इति निर्णयार्थम् आरम्भ इत्याह  
 एवं सद्य इति ।  
 अन्नमयादिकोशा उपाधि-विशेषाः । वाक्य-गतिस् तात्पर्यम् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 वेदान्तानाम् अविशेषेण निर्विशेषे ब्रह्मणि समन्वये सिद्धे क्वचित् तस्य हिरण्मय-वाक्यादावपवादः, क्वचिद् आनन्दमय-वाक्यादौ तद् आभासे तदसत्त्वमुच्यत इत्य् अध्याय-शेषारम्भे स्थिते निर्गुण-विषयम् एव तावद् अधिकरणं प्रस्तैति —  
 आनन्दमय इति ।
@@ -955,15 +1149,9 @@ And, again, an enquiry will have to be undertaken into the meaning of the texts,
 परो ग्रन्थ आरभ्यते।+++(5)+++
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-अपेक्षितोपाधिसम्बन्धं ब्रह्म सङ्कट-युक्तो जीवोऽपि भवेत्।  
-तस्य कथम् उपास्यत्वं वेदप्रतिपाद्यम्?
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 From all this it appears that the following part of the Śāstra has a special object of its own, viz. to show that the Vedānta-texts teach, on the one hand, Brahman as connected with limiting conditions and forming an object of devotion, and on the other hand, as being free from the connexion with such conditions and constituting an object of knowledge.
 </details>
@@ -973,7 +1161,7 @@ From all this it appears that the following part of the Śāstra has a special o
 एवमेकमपि ब्रह्मापेक्षितोपाधिसम्बन्धं निरस्तोपाधिसम्बन्धं चोपास्यत्वेन ज्ञेयत्वेन च वेदान्तेषूपदिश्यत इति प्रदर्शयितुं परो ग्रन्थ आरभ्यते।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 आरम्भसमर्थनमुपसंहरति  
 एवम् एकम् अपीति ।
@@ -992,6 +1180,12 @@ From all this it appears that the following part of the Śāstra has a special o
 
 2. ಸೋಪಾಧಿಕಬ್ರಹ್ಮವು ಉಪಾಸ್ಯವು, ನಿರುಪಾಧಿಕಬ್ರಹ್ಮವು ಜೇಯ - ಎಂದು.
 </details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+अपेक्षितोपाधिसम्बन्धं ब्रह्म सङ्कट-युक्तो जीवोऽपि भवेत्।  
+तस्य कथम् उपास्यत्वं वेदप्रतिपाद्यम्?
+</details>
 </details>
 
 ### चेतनान्तर-व्यावर्तनम्
@@ -1005,9 +1199,14 @@ From all this it appears that the following part of the Śāstra has a special o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 The refutation, moreover, of non-intelligent causes different from Brahman, which in I, 1, 10 was based on the uniformity of the meaning of the Vedānta-texts, will be further detailed by the Sūtrakāra, who, while explaining additional passages relating to Brahman, will preclude all causes of a nature opposite to that of Brahman.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Accordingly, although the relationship with the conditioning factor is not the idea sought to be imparted, still from the reference to the superior and inferior Brahman the doubt may arise that the knowledge refers to either of the two; and this has to be decided upon by taking into consideration the trend of the sentences. The present aphorism itself, "He who is full of Bliss (i.e. the Blissful One) is Brahman, because there is a repetition (of Bliss)" may be quoted as an illustration. The remaining portion of the book is proceeded with in order to show that although Brahman is one, It is spoken of in the Upaniṣad as either to be meditated on or known (respectively) with or without the help of Its relation with the limiting adjuncts. Moreover, the refutation of any other insentient thing as the cause (of the universe) that was made by the aphorism, "Because the knowledge (gathered from the various Upaniṣads) is the same" (I. i. 10), is being elaborated in the remaining text, which, while explaining other sentences as speaking of Brahman, refutes any other cause opposed to Brahman.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1015,7 +1214,7 @@ The refutation, moreover, of non-intelligent causes different from Brahman, whic
 यच्च ‘गतिसामान्यात्’ इत्यचेतनकारणनिराकरणमुक्तम् , तदपि वाक्यान्तराणि ब्रह्मविषयाणि व्याचक्षाणेन ब्रह्मविपरीतकारणनिषेधेन प्रपञ्च्यते —
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 सिद्धवद्-उक्त-गति-सामान्यस्य साधनार्थमप्युत्तरारम्भ इत्याह  
 यच्-चेति ।  
@@ -1040,9 +1239,14 @@ The refutation, moreover, of non-intelligent causes different from Brahman, whic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 The Taittirīya-upanishad (II, 1-5), after having enumerated the Self consisting of food, the Self consisting of the vital airs, the Self consisting of mind, and the Self consisting of understanding, says, 'Different from this which consists of understanding is the other inner Self which consists of bliss.'
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: After presenting successively the selves made of food (Tai. II. i. 2), vital force (Tai. II. ii. 2), mind (Tai. II. iii. 2), intelligence (Tai. II. iv. 1), it is stated, "As compared with this self made of intelligence, there is another inner self full of Bliss" (Tai II. v. 2). Here the doubt arises: Is the supreme Brahman, presented in "Brahman is Truth, Knowledge, Infinite" (Tai. II. i), spoken of here by the word "Blissful One" (Ānandamaya), or is it some entity like the selfs constituted by food etc., which is other than Brahman? What should be the conclusion here?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1050,14 +1254,188 @@ The Taittirīya-upanishad (II, 1-5), after having enumerated the Self consisting
 तैत्तिरीयके अन्नमयं प्राणमयं मनोमयं विज्ञानमयं चानुक्रम्याम्नायते — ‘तस्माद्वा एतस्माद्विज्ञानमयादन्योऽन्तर आत्मानन्दमयः’ (तै. उ. २। ५। १) इति।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 तत्र तावत् प्रथमम् एकदेशिमतेनाधिकरणमारचयति -  
 तैत्तिरीयके ऽन्नमयम् इत्यादि ।  
 'गौण-प्रवाहपाते ऽपि युज्यते मुख्यम् ईक्षणम् । मुख्यत्वे तूभयोस् तुल्ये प्राय-दृष्टिर् विशेषिका” ॥ आनन्दमय इति हि विकारे प्राचुर्ये च मयटस् तुल्यं मुख्यार्थत्वम् इति विकारार्थान्नमयादि-पद-प्राय-पाठाद् आनन्दमय-पदम् अपि विकारार्थमेवेति युक्तम् । न च प्राणमयादिषु विकारार्थत्वायोगात् स्वार्थिको मयडिति युक्तम् । प्राणाद्य्-उपाध्य्-अवच्छिन्नो ह्यात्मा भवति प्राणादि-विकाराः, घटाकाशम् इव घट-विकाराः । न च सत्य् अर्थे स्वार्थिकत्वम् उचितम् । “चतुः-कोशान्तरत्वे तु न सर्वान्तरतोच्यते । प्रियादिभागी शरीरो जीवो न ब्रह्म युज्यते” ॥ न च सर्वान्तरतया ब्रह्मैवानन्दमयं, न जीव इति साम्प्रतम् । नहीयं श्रुतिर् आनन्दमयस्य सर्वान्तरतां ब्रूते अपि त्वन्-नमयादि-कोश-चतुष्टयान्तरताम् आनन्दमय-कोशस्य । न चास्माद् अन्यस्यान्तरस्याश्रवणाद् अयम् एव सर्वान्तर इति युक्तम् । यद् अपेक्षं यस्यान्तरत्वं श्रुतं तत् तस्माद् एवान्तरं भवति । नहि देवदत्तो बलवानित्युक्ते सर्वान् सिंहशार्दूलादीन् अपि प्रति बल-वानप्रतीयते ऽपि तु समान-जातीयनरान्तरम् अपेक्ष्य । एवम् आनन्दमयोऽप्यन्नमयादिभ्यो ऽन्तरो न तु सर्वस्मात् । न च निष्कलस्य ब्रह्मणः प्रियाद्य्-अवयवयोगः, नापि शरीरत्वं युज्यत इति संसार्येवानन्दमयः । तस्माद् उपहितमेवात्रोपास्यत्वेन विवक्षितं, न तु ब्रह्म-रूपं ज्ञेयत्वेनेति पूर्वः पक्षः । अपि च यदि प्राचुर्यार्थो ऽपि मयट् , तथापि संसार्येवानन्दमय; न तु ब्रह्म । आनन्द-प्राचुर्य हि तद् विपरीत-दुःखलवसम्भवे भवति न तु तद् अत्यन्तासम्भवे ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+भाष्ये जन्मादिसूत्रमारभ्य वृत्तानुवादः प्रतिज्ञासूत्रसिद्धवत्कारेणेत्याह —  
+**ब्रह्म जिज्ञासितव्यमिति हीति ।**  
+इति पञ्चममीक्षत्यधिकरणम्॥  
+वेदान्तानां ब्रह्मपरत्वे सिद्धेऽपि प्रमाणान्तरैरविरोधार्थमुत्तरसूत्रारम्भमाशङ्क्य तेषां ब्रह्मण्यप्रवेशमाह —  
+तच्चेति ।  
+अत्र भाष्यं –‘द्विरूपं ही’ति, तदयुक्तं; निरुपाधिन एव जिज्ञास्यत्वादित्याशङ्क्याह —  
+यद्यपीति ।  
+यदि सोपाधिकरूपस्य निरुपाधिकोपदेशशेषता, कथं तर्हि उपास्तिरिति? तत्राह —  
+क्वचिदिति ।  
+अवान्तरवाक्यभेदेनोपाधिविवक्षयोपासनविधिरित्यर्थः ।  
+उपास्तीनामपि मोक्षसाधनत्वव्यावृत्तये फलान्तराण्याह —  
+तदुपासनानीति ।  
+अभ्युदयार्थानि प्रतीकोपासनानि । क्रममुक्त्यर्थानि दहरादीनि । कर्मसमृद्ध्यर्थान्युद्गीथादीनि । एतानि विधेयत्वाद्यद्यपि कर्मकाण्डे वक्तव्यानि; तथापि मानसत्वेन विद्यासाम्यादिहाधीतानीत्यर्थः ।  
+गुणभेदेऽपि गुणिन एवकत्वादुपासनातत्फलभेदाभाव इति शङ्कते —  
+स्यादेतदिति ।  
+न विशेषणमात्रमुपाधयः, किंत्वप्पात्रमिव सवितुरवच्छेदकाः । तत उपहितभेद इति भाष्याभिप्रायमाह — रूपाभेदे नोपासनविधिरर्थवान्निरतिशयेश्वरस्य प्रत्युपाध्यवस्थानेनोपासकस्यापि स्वत एवैश्वर्यादत औपाधिकानां मध्ये एक उपासकोऽपकृष्टोऽपरमुपास्यमुत्कृष्टमिति तारतम्यं सूचयन्त्य उपासनविधिश्रुतयः कथमित्यर्थः ।  
+वस्तुतः स्वतःसिद्धैश्वर्योऽप्युपासक उपाधिनिकर्षादनभिव्यक्तैश्वर्यस्तं प्रत्याविर्भूतैश्वर्यं विशुद्धोपाधिमद्ब्रह्मोपास्यमिति परिहाराभिप्रायमाह —  
+यद्यपीति ।  
+स्थावरादिष्वसदिव ज्ञानादि तिर्यगादिषु सत्तत्रैवात्यन्तापकृष्टं मनुष्येष्वपकृष्टमात्रम्, गन्धर्वादिषु प्रकर्षवद्देवादिष्वत्यन्तप्रकर्षवदिति । अविशेषेण वेदान्तानां निर्विशेषे ब्रह्मणि समन्वयः साधितः, तस्य क्वचिद्धिरण्मयवाक्यादावपवादः, क्वचिदानन्दमयवाक्यादावपवादाभासप्राप्तौ तदपवादश्च पतिपाद्य इत्यध्यायशेष आरभ्यते॥ आनन्दमयोऽभ्यासाइ ॥१२॥  
+ननु ‘‘ता आप ऐक्षन्त’’ इत्याद्यब्रह्मसन्निधिमपबाध्य मुख्येक्षितृ ब्रह्म निर्णीतम्, इह कथमन्नमयाद्यब्रह्मसन्निधिपाठादानन्दमयस्याब्रह्मत्वशङ्का? अत आह —  
+गौणेति ।  
+अनादिगौणेक्षणप्रवाहपातेऽपि जगत्कारणे मुख्यमीक्षणमिति युज्यते; मुख्यसंभवे गौणस्यानवकाशत्वात् । अतस्तत्र विशयानुदये प्रायपाठोऽकिंचित्करः । अत्र तु मयटो विकारप्राचुर्ययोर्मुख्यत्वे सति विकारार्थग्रहणे प्रायदृष्टिर्विशेषिका प्राचुर्यार्थत्वाद्व्यावर्तिकेत्यर्थः । एवचं पूर्वाधिकरणसिद्धान्ताभावेन पूर्वपक्षोत्थानात् प्रत्युदाहरणलक्षणसंगतिरपि सूचिता । संशयबीजं च मयटो विकारप्राचुर्यसाधारण्यमुक्तम् । प्रयोजने च तत्तदुपास्तिः प्रमितिर्वेति सर्वत्र द्रष्टव्यम् । ।  
+भास्करोक्तमाशङ्क्याह —  
+नचेति ।  
+विकारो हि द्विप्रकारः कश्चिच्छुक्तिरूप्यादिः स्वरूपेणाध्यस्तः, कश्चित्तु प्रतिबिम्बघटाकाशादिरूपाधितो विभक्तः, तत्र प्राणाद्युपाधिविभक्त आत्मा तद्विकारः ।  
+अथवा —
+
+**भृगुवल्ल्युक्ताधिदैविकान्नादीन्प्रत्याध्यात्मिका अन्नमयादयः कोशा विकारा इति ।**  
+विकारसन्निधेः सर्वान्तरत्वलिङ्गेन बाधमाशङ्क्याह —  
+चतुष्कोशेति ।  
+आनन्दमयस्य सर्वान्तरत्वमन्नमयाद्यान्तरत्वमन्नमयाद्यान्तरत्वेनोक्तं तस्मादन्यस्यान्तरस्याश्रवणात् ।  
+प्रथमं निरस्य द्वितीयं निराचष्टे —  
+नचास्मादिति ।  
+यथा ‘बलवान्देवदत्त’ इत्युक्ते यज्ञदत्ताद्यपेक्षमेव बलवत्त्वं, सिंहादीनां ततोऽपि बलवत्त्वमनुक्तमपि गम्यते; तथानन्दमयस्येतरकोशापेक्षमान्तरत्वं, ब्रह्म तु ततोऽऽप्यान्तरमनुक्तमपि गम्यत इत्यर्थः ।  
+ब्रह्मत्वे लिङ्गाभासं निरस्य जीवत्वे लिङ्गमाह —  
+न च निष्कलस्येति ।  
+श्रुतिमप्याह —  
+नापीति ।  
+सशरीरस्य प्रियादि दुर्वारमित्येतावता कथं मयटः प्राचुर्यार्थत्वे ब्रह्मत्वानुपपत्तिरुक्ता? तत्राह —  
+अशरीरस्येति ।  
+एवमुक्ते ह्यशरीरे ब्रह्मणि नाप्रियमित्युक्तं भवति । तथाच दुःखगन्धाद्योती प्राचुर्यार्थो मयङ् न संभवतीत्युक्तं स्यादित्यर्थः ।  
+आनन्दप्रातिपदिकाभ्यासलिङ्गात्कथमानन्दमयस्य ब्रह्मत्वं? वैयधिकरण्यादिति शङ्कानिराकरणार्थं भाष्यं —  
+आनन्दमयं प्रस्तुत्येति ।  
+तदिदमनुपपन्नं पुच्छब्रह्मणः प्राकरणिकत्वादत आह —  
+आनन्दमयावयवस्येति ।  
+ननु ज्योतिषेति कर्मान्तरविधिर्नाभ्यासोऽत आह —  
+कालेति ।  
+वसन्तकालगुणसंक्रान्तत्वान्न कर्मान्तरविधिरित्यर्थः । देवदत्तादपि बलवत्त्वं सिंहादेर्मानान्तरसिद्धम् ।  
+आनन्दमयादान्तरे वस्तुनि न मानान्तरं, नापि श्रुतिरित्यभिप्रेत्याह —  
+न हीति ।  
+दृष्टान्तवैषम्यं शङ्कते —  
+तादर्थ्यादिति ।  
+मुख्यारुन्धतीदर्शनाविरोधेनानुगुण्यं चेदत्रापि तुल्यमित्यर्थः ।  
+योऽपि पूर्वपक्षे प्राचुर्यार्थत्वमुपेत्य दुःखलवयोग आपादितः सोऽप्युपाधिवशादित्यर्थात्परिहृत इत्याह —  
+प्रियादीति॥१२॥  
+एवंच विकारशब्दात् (ब्र.अ.१.पा.१.सू.१३) इति सूत्रं व्याख्यातम् । ‘तत्प्रकृतवचने मयट्’ तदिति प्रथमासमर्थात्प्राचुर्यविशिष्टप्रस्तुतवचनाभिधाने गम्यमाने मयडिति सूत्रार्थः । वचनग्रहणात्प्राचुर्यवैशिष्ट्यसिद्धिः । तादृशस्यैव लोके मयटाभिधानादिति॥१४॥ मान्त्रवर्णिकम् (ब्र.अ.१.पा.१.सू.१६) इति सूत्रं — भाष्यकृद्भिः सत्यं ज्ञानमनन्तमिति मन्त्रप्रस्तुतं ब्रह्म, आनन्दमयवाक्ये निर्दिश्यते, प्रकृतत्वादसंबद्धपदव्यवायाभावाच्चेति विवृतं ।  
+तत्रेतरेतरत्रार्थप्रत्यभिज्ञानाभावाद् मन्त्रब्राह्मणयोर्व्याख्यानव्याख्येयभावस्याविशदत्वात्प्रकारान्तरेण सूत्रं व्याचष्टे —  
+अपिच मन्त्रेति ।  
+यथा मन्त्रः प्रयोगोपायः, एवं कोशचतुष्कवाक्यमानन्दमयब्रह्मप्रतिपत्त्युपायस्य देहादिव्यतिरेकस्य समर्पकत्वाद्गौण्या वृत्त्या मन्त्र उच्यते । आनन्दमयवाक्यमुपेयप्रयोगविधायिब्राह्मणवदुपेयब्रह्मप्रत्यायकत्वाद्ब्राह्मणं विवक्षितम् ।  
+तयोश्चेतरेतरत्रार्थप्रत्यभिज्ञानमाह —  
+मन्त्रे हीति ।  
+परब्रह्मणीति ।  
+विज्ञानमयादिशब्दैरपि ब्रह्मैव तत्तदुपाधिभ्यः प्रविविच्य निर्दिष्टमित्यर्थः । नचैवं प्राणमयादान्तरात्मनो विज्ञानमयस्यात्मत्वापत्तिः; तस्मादान्तरोपदेशादिति भावः । सूत्रकारग्रहणं व्याख्येयभाष्यानपेक्षत्वसूचनार्थम् । भाष्येऽपि महाप्रकरणोपन्यासः सूत्रार्थो, न मन्त्रब्राह्मणतया व्याख्यानव्याख्येयभाव ।  
+अतएवाह —  
+अन्यथा हि प्रकृतहानाप्रकृतप्रक्रिये स्यातामिति । मन्त्रब्राह्मणयोश्चेत्यपि भाष्यं प्रकरणप्रदर्शनपरमेवेत्यविरुद्धम् । सौत्रं तु मान्त्रवर्णिकपदं विवक्षितं कृतं टीकाकृता ।  
+ननु सर्वस्रष्टृत्वाद्यनेकहेतूपदेशे वाक्यभेदः स्यादत आह —  
+सूत्रमिति ।  
+सूत्रस्य विश्वतोमुखत्वमलङ्कार इत्यर्थः॥  
+ननु जीवादन्यत्वान्नानन्दमयस्य ब्रह्मत्वं; घटादिष्वदर्शनात्, अत आह —  
+तस्मादिति ।  
+आनन्दमयो ह्यात्मशब्दाच्चेतनस्तस्य च जीवत्वराहित्ये ब्रह्मत्वं सिद्धमित्यर्थः ।  
+एकत्वेऽपि परजीवयोरौपाधिकभेदाल्लब्धृलब्धव्यभावे जीवस्यापि स्वं प्रति स्यात्; तस्यापि स्थूलसूक्ष्माद्युपाधिभेदात्, अत आह —  
+न त्विति ।  
+स्वतन्त्रोपाधिभेदे चेतनभेदः, परब्रह्मणस्तु जीवोऽविद्यायां विभक्तः सत्वविद्यावच्छिन्न एव स्थूलसूक्ष्मोपाधिभ्यामवच्छिद्यत इति न स्वस्मादौपाधिकोऽपि भेद इत्यर्थः ।  
+सूत्रारूढो हि स्वरूपेणापि मिथ्या, जीवे तु भेदमात्रं कल्पितं, न स्वरूपमतः कल्पितत्वमात्रे दृष्टान्त इत्याह —  
+अत्रैवेति॥  
+ब्रह्मानन्दमयं प्रत्यवयवः, उत प्रधानमिति पुच्छब्रह्मशब्दाभ्यां संशये मुख्येक्षणाद् ब्रह्मनिर्णयेन गौणप्रायपाठो बाधितः, इह तु पुच्छशब्दस्यावयवमात्रत्वे आधारमात्रत्वे च लाक्षणिकत्वसाम्ये सत्यवयवप्रायदर्शनादवयव इति सङ्गतिः ।  
+यदुक्तं — आनन्दमयस्याङ्गं ब्रह्म — इति, तन्न, श्रुतिबाधप्रसङ्गादिति वदन् सिद्धान्तस्य बीजमावपति ब्रह्म पुच्छमिति । बल विवेकाय पूर्वोत्तरपक्षयुक्तीर्विभजते —  
+तत्र किमिति ।  
+उपेक्ष्यापि प्रायपाठं कथंचित्प्रचुरानन्दवाचि चानन्दमयपदं कल्पितमपि ब्रह्मण्यप्रसिद्धं; स्तोकदुःखनुवृत्त्यापत्तेरित्यर्थः ।  
+कयाचिद्वृत्त्येति ।  
+अल्पत्वनिवृत्तिलक्षणयेत्यर्थः । ननु प्रचुरप्रकाशः सवितेतिवदल्पत्वनिवृत्तिपरः कि न स्याद्, उच्यते; यत्र प्राचुर्यविशिष्टपदार्थप्रतीतिस्तत्रैवं भवति । यत्र पुनः प्राचुर्यमेव पदार्थेन विशेष्यते तत्र विरोधिन ईषदनुवृत्तिः प्रतीयते, ब्राह्मणप्रचुरोऽयं ग्राम इत्यादौ । तथाच आनन्दमयपदेऽपि प्रधानं प्रत्ययार्थ प्राचुर्यं प्रति आनन्दस्य विशेषणत्वाद् दुर्निवारा दुःखानुवृत्तिरिति॥ ‘तत्रापिशब्दबलाद्विरोध्यनुवृत्तिः प्रतीयते, मानान्तरेण तु तदभावावगमे प्राचुर्यमल्पत्वनिवृत्तिपरं कल्प्यते । तस्मान्मयडर्थस्य मुख्यस्य त्यागः’ । कृतबुद्धयः शिक्षितबुद्धयः । विदाङ्कुर्वन्तु विवेचयन्तु । विभागमात्रेणैव सिद्धान्तप्राबल्यमुन्मीलयन्वित्यर्थः ।  
+उक्तविवेकं स्फोरयति —  
+प्रायेति ।  
+मयड्विकारे मुख्यः ब्रह्मशब्दः परब्रह्मणि मुख्यः अभ्यस्यमानानन्दशब्दश्च प्रकृत्यर्थएव मुख्यो न मयडर्थे । पूर्वपक्षे एतत्त्रितयलङ्घनम्, आनन्दमयपदस्यान्नमयादिविकारप्रायपाठपरित्यागश्च स्यात् । उत्तरे तु पक्षे पुच्छशब्दस्यावयवप्रायपाठस्यैव बाधनम्, अनुगुणं तु मुख्यत्रितयमित्यर्थः । ननु यथा पूर्वपक्षे मयट् च्छ्रुतिबाधः ।  
+एवं सिद्धान्ते पुच्छश्रुतिबाधस्तत्राह —  
+पुच्छपदं हीति ।  
+लाङ्गूले मुख्यं पुच्छपदं , न करचरणाद्यवयवमात्रे; आनन्दमयस्य चात्मनो न मुख्यलाङ्गूलसंभव इति ।  
+अपिच पुच्छशब्देनाधारलक्षणा प्रतिष्ठेत्युपपदसामर्थ्याच्छ्रुत्यनुमथा, नावयवलक्षणेत्याह —  
+आधारपरत्वे चेति ।  
+आनन्दमयस्यकोशस्यैवेतरकोशापेक्षयाऽन्तरत्वं चेत्, तर्हि ततोऽभ्यन्तरं ब्रह्म किमिति नो़क्तमत आह —  
+ब्रह्मणस्त्विति ।  
+अर्थात्प्रतिष्ठात्वसामर्थ्यादित्यर्थः ।  
+यदुक्तमुपाधिवशात्प्रियादियोगः प्राचुर्यप्रयुक्तदुःखलेशान्वयश्चेति, तत्राह —  
+वाङ्मानसेति॥  
+गुणे त्विति ।  
+यथा ह्यग्नीषोमीये पशावेकपाशके ‘‘अदितिः पाशान् प्रमुमोक्त्वेतान्‘‘ इति, ‘‘अदितिः पाशं प्रमुमोक्त्वेत’’मिति च मन्त्रौ श्रुतौ ।  
+तत्र बहुवचनवान्मन्त्रः किं प्रकरणादुत्क्रष्ठव्यो न वेति विशये बहुवचनस्यासमवेतार्थत्वादुत्कर्षे प्राप्ते विशेषप्रधानभूतपाशवाचिप्रातिपदिकस्याग्नीषोमीये समवेतार्थत्वात् तदनुरोधेन बहुवचनं पाशगुणत्वेन तद्विशेषणभूतबहुत्ववाचकमन्याय्यया लक्षणया पाशावयवाल्लक्षयतीति नवमे निर्धारितम् —  
+विप्रतिपत्तौ विकल्पः स्यात्समत्वाद् गुणे त्वन्याय्यकल्पनैकदेशत्वात् (जै.अ.९.पा.३.सू.१५) इति । उत्कर्षोऽनुत्कर्षो वेत्यस्यां विप्रतिपत्तौ पाशं पाशानिति च मन्त्रयोर्विकल्पः स्यात्; पाशप्रातिपदिकस्योभयत्र समत्वात् गुणे प्रत्ययार्थे त्वन्याय्यकल्पना न तद्बलान्मन्त्रोत्कर्षः; प्रत्ययस्य पदैकदेशत्वात्प्रातिपदिकपारतन्त्र्येणोत्कर्षकत्वायोगादिति सूत्रार्थः । एवमिहापि प्रधानश्रुतिविरोधे गुणभूतसूत्राण्यध्याहारादिभिर्नेयानीति ।  
+तथाचाचार्यशबरस्वामी वर्णयांबभूव — लोके येष्वर्थेषु प्रसिद्धानि पदानि तानि सति वेदाविरोधसंभवे तदर्थान्येव सूत्रेष्वित्यवगन्तव्यमिति॥अपराण्यपीति भाष्ये येषु सूत्रेषु व्याख्याऽतिदिष्टा तान्यल्पवक्तव्यत्वात्प्रथमं योजयति —  
+यत्सत्यमिति ।  
+तद्धेतुव्यपदेशाच्चेति (ब्र.अ.१.पा.१.सू.१४) सूत्रव्याख्यानपरमधिकरणसमाप्तिभाष्यं व्याख्याति —  
+विकारजातस्येति ।  
+अवयवो यदीति शेषः ।  
+अवयवश्चेत् कथं कारणमुच्येत, तत्र हेतुमाह —  
+न हीति ।  
+आनन्दमयस्तावद्विकारः, तदवयवो ब्रह्मापि विकारः स्यात्परिच्छिन्नत्वात् तथाभूतं सन्न विश्वहेतुरित्यर्थः ।  
+चिन्ताप्रयोजनमाह —  
+तस्मादिति ।  
+आनन्दमयविकारस्यावयवो ब्रह्मेति कृत्वेत्यर्थः । तेन ब्रह्मणाऽवयवेन योगो यस्य स तथोक्तः॥ इति षष्ठं आनन्दमयाधिकरणम्॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+वृत्तानुवादटीकायां तच्च शास्त्रैकसमधिगम्यमिति ब्रह्मणः शास्त्रयोनित्वसूत्रसिद्धमानान्तरागम्यत्वानुवादः करिष्यमाणाक्षेपानुपयोगात् न कार्य इत्याशाङ्क्य तद्व्यावर्त्यां शङ्कां दर्शयति –  
+**वेदान्तानामिति।**  
+विचार्यत्वेन प्रतिज्ञातं ब्रह्म प्रमाणमुखेन विचारणीयं, ब्रह्मणि यदि वेदान्तवन्मानान्तरमपि प्रमाणं भवेत्, तदा वेदान्तानां ब्रह्मणि प्रामाण्यस्य प्रतिष्ठापितत्वेऽपि मानान्तरविचारार्थमुत्तरसंदर्भारम्भः स्यादिति शङ्कार्थः। मानान्तरैरविधेयार्थमिति पाठश्चेदयं परिहाराभिप्रायः। यत्प्रमाणं यत्साधनक्षमं तदेव तदभावबोधनेऽपि प्रभवति। न खलु रूपबोधनाक्षमं श्रोत्रं रूपाभावं बोधयितुं शक्नोति। अतः परब्रह्मणि प्रवर्तितुमक्षमं मानान्तरं वेदान्तबोध्यतत्स्वरूपापहारेऽपि न प्रभवतीति। तमिममर्थं 'श्रुतेस्तु शब्दमूलत्वात् (ब्र. अ. २ पा. १ सू. २७) इति द्वितीयाध्याये सूत्रकृदेव वक्ष्यति॥
+
+**न विशेषणमात्रमुपाधय इति।**  
+यद्यपि विशेषणमात्रत्वेऽपि विषयभेदादुपासनाभेदः तद्भेदात्फलभेदश्च सिद्ध्यति; तथापि संभवाद्धर्मिभेदपर्यन्तः परिहार आश्रितः। ननु भाष्यटीकयोः वेदान्तेषूपाधिविवक्षाऽविवक्षास्थलविभजनार्थमुत्तरसूत्रारम्भ इत्युक्तमयुक्तम्। न हि वेदान्तखोपाधिना अन ते विचार णीया; येनात्र विवक्षितोपाधयोऽपि विचारणीयाः स्युः, किन्तु जिज्ञास्यनिर्विशेषब्रह्मप्रमाणत्वोपाधिना। तत्र चेदविवक्षितोपाधय एवं प्रमाण, तर्हि ते जगत्कारणलाद्युपलक्षणमुखैन यथा निर्विशेषपर्यन्तास्तत्रैव प्रमाणं भवन्ति नान्यत्र, तथा प्रतिष्ठापितमेव। अत उत्तरसूत्रप्रपञ्चानारम्भशङ्का तदवस्थेत्याशापवादसङ्गत्या सविशेषवाक्यानां तदपवादसङ्गया निर्विशेषवाक्यानां च केषांचिद्विचारार्थ तदारम्भ इत्यत्र तयोस्तात्पर्यमाह  
+अविशेषेणेति।  
+यद्यपि हिरण्मयादिवाक्यानामपि महातात्पर्येण निर्विशेषे पर्यवसानमस्ति; तथाप्युपाधिविवक्षा नास्तीत्यस्मिन्नंशे अपवाद इति भावः॥  
+प्राणायुपाध्यवच्छिन्नो ह्यात्मेत्यादिटीकानुसारेण व्याख्यायाऽन्नमयं शरीरमनात्मानमत्यन्तमूढानामात्मत्वेन प्रसिद्धमन्वादिभाष्यानुसारेण व्याचष्टे –  
+अथवा भृगुवल्ल्युक्तेति।  
+'आत्मन आकाश' इत्यादिभ्यः प्रकृतिविकारोपदेशकेभ्यः पूर्ववाक्येभ्यो विकारार्थस्य बुद्धिसन्निहितवाद् भृगुवल्युक्ताधिदैविकात्वादि-यथासंख्याम्नातेनाध्यात्मिकेषु देवतादिषु तद्विकारत्वोक्तिः प्रतीयत इति भावः।  
+विकारसन्निधेरिति।  
+मीमांसाभाष्यकारैरनुष्ठेयानामङ्गाङ्गिभावे प्रमाणानि श्रुत्यादीनि निरूपितवद्भिः विशये प्रायदर्शना (जै.अ.२ पा.३ सू.१६)दिति सूत्रे गोदोहनादिसंस्काराणां वत्सालम्भस्य चाङ्गाङ्गिभावाभावात् तत्रत्यप्रायपाठः सान्निध्याम्नानरूपं स्थानप्रमाणं न भवतीत्यभिप्रेत्यान्यार्थदर्शनरूपलिङ्गत्वेन व्यवहृतः। इह शास्त्रे सिद्धार्थबोधनोपयुक्तान्यपि श्रुत्यादीनि गृह्यन्त इति विकारप्रायपाठः सन्निधिलक्षणस्थानप्रमाणत्वेन व्यवह्रियत इति न विरोधः।  
+ब्रह्म तु ततोऽप्यान्तरमिति।  
+यथा देवदत्तात्सिंहादीनां बलवत्तरत्वं प्रमाणान्तरसिद्धमित्युक्तमिति गम्यते, तथा ब्रह्मण आनन्दमयप्रतिष्ठात्वोक्त्या ततोऽप्यान्तरत्वमनुक्तमपि गम्यत इति भावः।  
+श्रुतिमपीति॥  
+जीवत्व इत्यनुषङ्गः।  
+अनुपपत्तेस्तु न शारीर (ब्र.अ.१ पा.२ सू.३) इत्यादिप्रयोगात् शारीरशब्दो जीवस्याभिधानश्रुतिरिति भावः। न च सशरीरस्य सत इत्यादिभाष्यं शारीरश्रुतौ शरीरे भव इति यौगिकार्थस्यापि सत्वात् शरीरवतो दुःखमनिवार्यम् इत्यानन्दमयशरीरसंबन्धानुमितदुःखभागित्वादपि न ब्रह्मेत्येवमर्थं प्रतीयते। तदयुक्तम्। उत्तराधिकरणे (प्र.अ.१पा.३सू.१९) परमेश्वरस्य शरीरवत्वेनाथापि सर्वपापोदितत्वेन च व्यवस्थापयिष्यमाणस्य दुःखाप्रसक्तेरित्याशाङ्क्य टीकाकृता मयटः प्राचुर्यार्थत्वेऽपि ब्रह्मपरत्वमनुपपन्नमित्येतदर्थतात्पर्यकतया भाष्यमवतार्याऽशरीरस्येत्यादिना तदर्थो वर्णितः। तत्तात्पर्यं विवृणोति–  
+एवमुक्ते हीति।  
+सशरीरत्वेऽप्यैच्छिकशरीरस्य सविशेषस्य दुःखास्पर्शे सर्वथैवाशरीरस्य निर्विशेषस्य तदस्पर्शोऽनुक्तसिद्ध इति भावः।  
+सोऽप्युपाधिवशादिति।  
+प्रियादियोगवद् दुःखलवयोगोऽपि अतीतानन्तरविज्ञानमयकोशोपाधिक उपपद्यत इति नासौ मुख्यात्मत्वबाधक इत्यर्थः। 'तत्प्रकृतवचने मयडिति प्रचुरतायामपि मयटः स्मरणात्। यथा 'अन्नमयो यज्ञ' इत्यन्नप्रचुर उच्यत इति। भाष्योपात्तं व्याकरणसूत्रमुपादाय व्याचष्टे –  
+तत्प्रकृतेति॥  
+इदं सूत्रं वैयाकरणैरित्थं व्याख्यातम्। तदिति प्रथमासमर्थात् प्राचुर्येण प्रस्तुतमिदमित्यर्थे वर्तमानात्स्वार्थे मयट्प्रत्ययो भवतीत्येकोऽर्थः। अस्यान्नमयं यवागूमयीत्याद्युदाहरणम्॥ प्राचुर्येण प्रस्तुता यवागूरियादिस्तदर्थः। यद्यपि प्रकृतशब्दः प्रस्तुतमात्रवाची, न क्लृप्तप्राचुर्यविशिष्टप्रस्तुतवाची; तथापि प्रकृत इत्येतावति वक्तव्ये वचनग्रहणादयं विशेषो लभ्यते। वचनग्रहणं हि लोके यादृशस्य प्रकृतस्य मयटा वचनं प्रत्यायनं प्रसिद्धं तत्र यथा स्यादित्येवमर्थम्। लोके च मयडन्तैरन्नमयादिशब्दैः प्राचुर्येण प्रकृतस्य प्रत्यायनं प्रसिद्धमिति। अपरस्त्वर्थः, प्रकृतं प्रस्तुतमुच्यतेऽस्मिन्निति प्रकृतवचनम्। तदिति प्रथमासमर्थात्प्रकृतवचनेऽर्थे मयट्प्रत्ययो भवतीति। अस्यान्नमयो यज्ञ इत्याद्युदाहरणम्। प्रकृतमन्नमस्मिन् यज्ञ इत्यादिस्तदर्थः। अस्मिन्नर्थे प्रकृत्यर्थादर्थान्तरे प्रत्ययः। प्रकृतशब्देन च प्रस्तुतमात्रमुच्यते। न तु प्राचुर्यविशिष्टमिति पूर्वस्मादर्थाद्विशेष इति॥  
+वृत्तिकारमते व्याख्यानद्वयमपि नोपयोगि। प्रथमव्याख्यानस्य प्राचुर्यविशिष्टप्रकृत्यर्थमात्रपर्यवसितमयड्विधिरूपत्वेन ततोऽन्नमयो यज्ञ इत्यन्नप्रचुरो यज्ञ उच्यत इति तदीयोदाहरणानुसारेण विवक्षिततयाऽवगतस्य आनन्दप्रचुरधर्मिपर्यन्तत्वस्यालाभात्। द्वितीयव्याख्याने प्राचुर्यप्रतीत्युपायाभावात्। शब्दार्थनिर्णयाभियुक्तवैयाकरणव्यवहारविरोधिनः अनादित्वनिर्णायकप्रमाणरहितस्य अन्नप्रचुर इत्यर्थेऽन्नमय इति व्यवहारस्य लोके क्वचित् क्वचित् सतोऽप्युपादेयत्वाभावात्। अतो वृत्तिकारमतं द्विविधेनापि वैयाकरणकृततत्सूत्रव्याख्यानेन निर्वोढुं न शक्यमिति तनिर्वाहमुपेक्ष्य धर्मिपर्यन्तलम्भकत्वाभावेऽपि 'विकारशब्दादिति सूत्रोपात्तप्राचुर्यप्रतीत्युपयोगिप्रथमव्याख्यानं दर्शयति –  
+तदिति प्रथमा समर्थादिति॥  
+अविशदत्वादिति।  
+व्याख्यानव्याख्येयभावः स्पष्टो न भवति, किन्तु सूक्ष्मेक्षिकयाऽवसेय इत्यर्थः। तथाहि - ब्रह्मविदाप्नोति परम् इत्यानन्दवल्या प्रतिपाद्यस्य कृत्स्नस्याप्यर्थस्य संग्राहकं सूत्रम्। तत्र किं तद् ब्रह्म? कथं च तद्वेदनं? किञ्च तद्वेदनप्राप्यं परमुत्कृष्टं फलं? इत्याकाङ्क्षायां तत्त्रितयं स्पष्टीकर्तुं 'तदेषाभ्युक्तेति' ब्राह्मणोक्तार्थप्रतिपादकत्वेन अवतारणपुरस्सरं तदनुव्याख्यानरूपः 'सत्यं ज्ञान मित्यादिमन्त्र आम्नातः। तत्राप्येवमाकाङ्क्षोदेति कथं ब्रह्मणस्त्रिविधपरिच्छेदराहित्यरूपमानन्त्यम्? अपरिच्छिन्नं ब्रह्म च कस्यां गुहायां निहितं वेद्यं? कथं तद्वेदनेन ब्रह्मादिस्तम्बपर्यन्तप्राणिनिकायव्यवस्थितसकलकामरूपोत्कृष्ट फलावाप्तिरिति। अतस्तदानन्त्याद्युपपादनार्थमन्त्रव्याख्यानरूपोऽनुवाकशेषः। तन्नानन्त्यनिरूपणार्थं "तस्माद्वा एतस्मा"दित्यादिकारणवाक्यम्। अत्र तदेतच्छन्दौ व्यवहिताव्यवहितब्राह्मणतद्व्याख्यानमन्त्रप्रकृतब्रह्मपरामर्शिनौ। तस्य गुहानिहितत्वविवरणार्थं चतुष्कोशान्तरत्वनिरूपणम्। एवं च यद् ब्राह्मणोपक्षिप्तं मन्त्रवाक्येन विवृतं कारणवाक्यगतेन तदेतत्पदसमानाधिकरणेनात्मपदेन परामृष्टं ब्रह्म, तदेव गुहानिहितत्वविवरणार्थानन्दमयवाक्यगतेनान्तरत्वेनात्मशब्देन च प्रत्यभिज्ञायत इति सूक्ष्मदृष्ट्या तत्प्रत्यभिज्ञानमात्रेणावगन्तव्यो मन्त्रब्राह्मणयोः व्याख्यानव्याख्येयभावः स्पष्टो न भवति। कोशवाक्यानामानन्दमयवाक्यस्य च व्याख्यानव्याख्येयभावः स्पष्टः। अन्योऽन्तर आत्मेत्यैतावत्प्रत्यभिज्ञानसत्वात् इत्यभिप्रेत्य मान्त्रवर्णिकसूत्रं कोशवाक्यविषयत्वेन नीतमिति तात्पर्यम्॥  
+ननूदाहृतप्रत्यभिज्ञानेन आनन्दमयस्य विज्ञानमयवाक्यसिद्धावपि न तस्य ब्रह्मत्वं सिद्ध्यति तेषामपि ब्रह्मत्वासंप्रतिपत्तेः, तत्संप्रतिपत्तावपि न सिद्ध्यति विज्ञानमयादन्य इति; तत्र विज्ञानमयप्रतियोगिकभेदनिर्देशात् इत्याशङ्कानिराकरणार्थस्य मन्त्रे हीत्यादिटीकावाक्यस्य तात्पर्यमाह –  
+विज्ञानमयादिशब्दरपीति।  
+"विज्ञानं देवाः सर्वे” “ब्रह्म ज्येष्ठमुपासते” विज्ञानं ब्रह्म चेद्वेद" आनन्द ब्रह्मणो विद्वान्" "ये प्राणं ब्रह्मोपासते" "येऽन्नं ब्रह्मोपासते" इति विज्ञानमयादिपर्यायावगताभिः ब्रह्मश्रुतिभिः ब्रह्मैव स्थूलारुन्धतीन्यायेन अन्नमयादिकोशरूपतया प्रथममुपदिश्योत्तरोत्तरपर्यायगतैरन्यशब्दैस्तत्तदुपाधिभ्यः प्रविविच्य निर्दिष्टमित्यर्थः। विज्ञानमयादिशब्दरित्यस्यापि विज्ञानमयादिपर्यायगतैरन्यशब्दरित्यर्थो ग्राह्यः। एवं च कश्चित्तु प्रतिबिम्बितघटाकाशादिरित्यादिना प्राणमयादीनां प्राणाधुपाध्यवच्छिन्नजीवरूपत्वं यदुक्तं तत्पूर्वपक्षिदृष्ट्येति न विरोधः॥  
+ननु यद्यन्नमयादिपर्याया अपि ब्रह्मश्रुत्या ब्रह्मविषयाः तर्हि विज्ञानमये एव ब्रह्मोपदेशपर्यवसानं स्याद्, "विज्ञानं देवाः सर्वे" "ब्रह्म ज्येष्ठमुपासते" "विज्ञानं ब्रह्म चेद्वेदे"ति मन्त्राम्नाताभ्यां "विज्ञानं ब्रह्म चेदिति" मन्त्रे सर्वकामावाप्तिफलकीर्तनेन तत्प्रत्यभिज्ञोपबृंहिताभ्यां ब्रह्मश्रुतिभ्यां विज्ञानमयस्य ब्रह्मत्वप्रतिपादने तात्पर्यातिशयप्रतीतेः इत्याशमाह –  
+नचैवमिति।  
+ननु टीकाभिमते सूत्रार्थे मन्त्रग्रहणमविवक्षितस्वार्थं स्यादित्याशङ्कक्य भाष्याभिमतेऽपि सूत्रार्थे सा शङ्का भवतीत्याह –  
+भाष्येऽपीति।  
+भाष्ये, सौत्रमन्त्रपदार्थतया 'सत्यं ज्ञानमिति' मन्त्रमात्रं नोपन्यस्तम्, किन्तु 'ब्रह्मविदाप्नोति पर'मित्युपक्रम्य इत्यादिसन्दर्भेण महाप्रकरणं तदर्थतयोपन्यस्तम्। अतः प्रकरणानुरोधेनानन्दमयस्य ब्रह्मत्वनिर्धारणं सूत्रार्थतया भाष्याभिमतमित्यवसीयते। अत एव भाष्ये प्रकृतहानं विपक्षबाधकत्वेनोक्तम्, अतो मन्त्रपदस्य स्वार्थप्रच्यावनं भाष्यपक्षेऽपि तुल्यमित्यर्थः॥  
+ननु भाष्यकारपक्षे प्रकरणे मन्त्रगर्भत्वमप्युपचारबीजं, न तु टीकाकारपक्षे कोशवाक्येषु तदस्ति; अतस्तत्पक्षे मान्त्रवर्णिकपदमविवक्षितार्थं स्यादित्याशाङ्क्य, उपायोपेययोरिति टीकोकं तत्स्मारयति –  
+विवक्षितं कृतमिति।  
+अविवक्षितार्थं कृतमिति पाठे मुख्यार्थविवक्षारहितं कृतमित्यर्थः। तद्राहित्यं तु भाष्यकाराभिमते प्रकरणे लक्षणापक्षेऽपि समानमिति भावः। वस्तुतस्तु भाष्यकारपक्षे मन्त्रपदं न प्रकरणपरम्; यतो भाष्ये 'ब्रह्मविदाप्नोतीति' परमोपक्रमोपन्यासस्तस्यान्यपरत्वे प्रकरणान्य एवानन्दमयः स्यादिति शङ्कावारणार्थः, कारणवाक्याद्यर्थोपन्यासो मन्त्रस्यासंबन्धिपदनिचयव्यवधानशङ्कावारणार्थः। 'यदानन्त्यं प्रतिज्ञाय श्रुतिस्तत्सिद्धये जगौ। तत्कार्यत्वं प्रपञ्चस्य तद्ब्रह्मेत्यवधारय॥' इति तैत्तिरीयवार्तिकोत्तरीत्या मान्त्रवर्णिकब्रह्मानुवृत्तिसूचनार्थश्च। अन्यथा हि प्रकृतहानेत्यादिग्रन्थः प्रतिपिपादयिषित-मान्त्रवर्णिकब्रह्मविषयत्वाभावे बाधकोद्धाटनार्थः। एवं कृत्स्नस्यास्य भाष्यवाक्यस्य सौत्रमन्त्रपदमुख्यार्थानुरोध्यर्थपरत्वं 'मान्त्रवर्णिकमिति सूत्रं भाष्यकृद्भिरित्यादिना विवृतमित्यन्तेन ग्रन्थेन आचार्यैर्दर्शितमेव। टीकाग्रन्थश्च सौत्रं मन्त्रपदं मुख्यार्थे भाष्योक्तदर्थे वा केनचिदस्वारस्येन न प्रवृत्तम्, किन्तु मत्रवर्णस्येव कोशवाक्यजातस्य पर्यालोचनायामप्यानन्दम यस्य ब्रह्मत्वं निश्चेतुं शक्यम्। अतः साऽपि युक्तिरनेन सूत्रेण मन्त्रशब्दस्य गौणीं वृत्तिमाश्रित्य विवक्षितेति सूत्रयितुमर्थान्तरमाश्रितम्। अत एव सूत्राणामनेकार्थत्वम् अलङ्कार इत्यर्थद्वयपरत्वमित्येतदुपपादयितुमित्याह सूत्रकार इत्यवतारयामास। अनुपदमेवोत्तरसूत्रावतारिकागतं सूत्रपदमेवमाशयं व्याचक्षाणानाम् आचार्याणाम् एतत्सूत्रावतारिकागतस्यापि सूत्रपदस्य अयमेवाशय इत्यभिप्रायोऽस्त्येव, किन्तु भाष्यानुक्तत्वात् टीकोक्तार्थो न श्रद्धेय इति मन्दशङ्कानिराकरणार्थं टीकोक्त एवार्थ उपपन्नतर इति तत्प्रौढिः प्रदर्शिता। केषुचिट्टीकाकोशेषु - मन्त्रे हि पुनः पुनरन्योऽन्तर आत्मेति परब्रह्मण्यान्तरत्वश्रवणादिति पाठं दृष्ट्वा तत्परिष्करणमित्थमाचार्यैः कृतम्। कोशान्तरेषु तु - मन्त्रे हि यो वेद निहितं गुहायामिति परब्रह्मण्यान्तरत्वश्रवणादिति पाठो दृश्यते। तस्मिन्पाठे मन्त्रोक्तं ब्रह्मणो गुहासन्निहितत्वमन्तरशब्देन प्रत्यभिज्ञायत इत्येतत् स्पष्टमेवेत्यभिप्रेत्य पाठान्तरमेव व्याख्यातम्॥  
+यत्र पुनः प्राचुर्यमेवेति।  
+प्राचुर्यस्य धर्मिविशेषणत्वेन निर्देश एव व्यधिकरणसजातीयाल्पत्वस्य निरूपकत्वं दृष्टम्। यथा 'प्रचुरब्राह्मणो ग्रामः' इत्यत्र प्राचुर्यस्य नामान्तरगतब्राह्मणाल्पत्वं निरूपकं दृष्टमिति। तस्य धर्मिविशेष्यत्वे तु समानाधिकरणविजातीयाल्पत्वमेव निरूपकम्। अत एव 'ब्राह्मणप्रचुरो ग्रामः' इति प्रयोगे तद्रामगतशूद्राल्पत्वापेक्षं प्राचुर्यं प्रतीयते। न च - प्रचुरप्रकाशः सवितेतिव'त्प्रकाशप्रचुरः सवितेति' प्रयोगेऽपि नक्षत्रादिगतप्रकाशाल्पत्वापेक्षमेव प्राचुर्यं प्रतीयते, न तु सवितृगततमोल्पत्वापेक्षं तत्र तमसो बाधितत्वात्, तथेहापि स्यादिति शङ्कनीयम्; तत्रापि घनतुहिनसैंहिकेयाच्छादनारोपिततमोल्पत्वमपेक्ष्य घनाद्यपसरणसमये तथा प्रयोगात्। तदभावे व्युत्पन्नानां तथा प्रयोगा भावात्। ननु-'बलवत्तरश्चैत्र' इत्यादौ तरबाद्यर्थस्य प्राचुर्यस्य विशेष्यत्वेऽपि मैत्रादिगतबलाद्यल्पलापेक्षत्वं दृष्टमिति चेद, नः तत्र 'द्विवचनविभज्योपपदे तरबीयसुना'विति द्विवचन विभज्योपपदविशेषणवशादातिशायनिकप्रत्ययेषु व्युत्पत्त्यन्तरकल्पनेऽपि मयटि तत्कल्पकाभावेन औत्सर्गिकव्युत्पत्तिलङ्घनायोगादिति भावः॥  
+प्रधानं प्रत्ययार्थ प्राचर्य प्रतीति।  
+यद्यपि मयड्विधायकसूत्रस्य प्रथमव्याख्याने प्राचुर्यं प्रकृत्यर्थस्य विशेषणं, मयट् च स्वार्थिकः; द्वितीयव्याख्याने मयट् प्रस्तुतान्नादिविशिष्टयज्ञाद्यर्थः प्राचुर्यस्य प्रत्यायनमेव नास्तीति शाब्दिकानां मर्यादा; तथाप्यन्नमयो यज्ञ इत्यन्नप्रचुर उच्यत' इति वृत्तिकारदर्शितोदाहरणार्थानुसारेण द्वितीयव्याख्याने प्रकृत्यर्थप्राचुर्यविशिष्ट एवान्यपदार्थो मयडर्थ इति वृत्तिकारमतमालोच्यैवमुक्तम्।। मयड्विकारे मुख्य इत्यादि। नन्वानन्द शब्दाद्विकारार्थो मयडेव न प्राप्नोति मयड्वैतयोर्भषायामभक्षाच्छादनयोर्नित्यं वृद्धशरादिभ्य इति विकारावयवार्थमयड्‌विधायकसूत्रयोः भाषाविषयत्वातयोरर्थयोः छन्दस्यप्राप्तस्य मयटो विधायकस्य द्व्यचश्छन्दसीति सूत्रस्य द्व्यज्भ्य एव शरपर्णादिप्रातिपदिकेभ्यः तद्विधायकत्वादतो मयड्विकारे मुख्य इत्युक्तमयुक्तम्। एवं च विकारप्रायपाठपरित्यागोक्तिरप्ययुक्ता। अन्नरसमयविज्ञानमयशब्दयोरपि मयटो विकारार्थत्वायोगादिति चेन्न। वृद्धशरादिसूत्रगतेन नित्यग्रहणेन तत्प्राप्तिसम्भवात्। न च वृद्धशरादिभ्यो मयटो नित्यत्वसिद्धायै तत्पूर्वसूत्रेण सर्वप्रातिपदिकेभ्यो विकल्पेन मयविधानानन्तरं वृद्धशरादिसूत्रारम्भसामर्थ्यादेव तेभ्यस्तस्य नित्यत्वसिद्धेः। न च वाङ्गस्रङ्मयादिरूपसिद्ध्यर्थं प्रवृत्तस्य नित्यमेकाच इति व्याकरणान्तरसूत्रस्यैकदेशभूतनित्यग्रहणमेकदेशद्वारा तत्सूत्रपस्मारणायेति येागविभागार्थं तदिति शङ्क्यम्। शरादिगणे मृद्‌ग्रहणवैयर्थ्योपत्तेः। अतस्तदेव मृद्ग्रहणमेकाजुदाहरणेकदेशत्वात् सर्वेषामेकाचां स्मारकम् आश्रयितुं शक्यमिति नित्यग्रहणमतिरिच्यमानं भाषायामेव वृद्धशरादिभ्यो नित्यमित्येतदर्थकं सच्छन्दसि वृद्धशरादिभ्योऽन्येभ्यश्च प्रातिपदिकेभ्यो यथादर्शनं व्यवस्थितविकल्पार्थमित्यङ्गीकर्तुं युक्तमिति। ननु तथापि प्राचुयार्थमय‌ड्विधायकसूत्र-प्रथमत्र्याख्यानुसारेण अत्रत्यानन्दमयपदस्य प्रचुरानन्दार्थत्वपरिग्रहे माण्डुक्यश्रुतिगतानन्दमयशब्दस्य सुषुप्तजीवे एव ब्रह्मणि मुख्यत्वमुपपद्यते। ब्रह्मणो मनआदिरूपतयेवान्यावयवत्वेनोपास्यतया निर्देशेपि ब्रह्मश्रुतेः मुख्यता नापैति। प्रचुर आनन्दोऽप्यानन्द एव इत्यभ्यस्यमानानन्दपदानाम् आनन्दमयविषयत्वेऽपि लक्षणा न प्रसज्यते। अतः पूर्वपक्षे मुख्यचित्तयलङ्घनोक्तिरयुक्ता। एवमुत्तरपक्षे प्रायपाठमात्रबाधनोक्तिरप्ययुक्ता। पुच्छश्रुतिबाधस्यापि सत्वात्। न च पक्ष्यवयवपरत्वेऽपि तद्बाधस्तुल्यः तस्या वालधावेव मुख्यत्वादिति वाच्यम्। तस्याः पशुपश्चाद्वागावयव इव पक्षिपश्चा‌द्भागावयवेऽपि मुख्यत्वात्। बृहद्रथन्तरे पक्षौ यज्ञायज्ञियं पुच्छं तस्मात् सर्वाणि वयांसि पुच्छेन प्रतितिष्ठन्ति पुच्छेनैव प्रतिष्ठायोत्पतन्ति प्रतिष्ठा हि पुच्छमित्यादिश्रुतिषु तत्रापि तस्याः प्रयोगसत्वेन विनिगमनाविरहादिति चेत्, अत्रेदं समाधानं विवक्षितम्। आनन्दमय इत्यस्यानन्दप्रचुर इत्यर्थपरिग्रह इव प्रचुर आनन्द इत्यर्थपरिग्रहे ऽपि मुख्यार्थबाधः स्यादेव ब्रह्मस्वरूपानन्दे संख्याधिक्यरूपस्य मुख्यस्य प्राचुर्यस्याभावात्। न हि संख्याधिक्यवत् परिमाणाधिक्यमुत्कर्षो वा प्रचुरशब्दस्य मुख्योऽर्थः। अयं पटोऽस्मात् पटात् प्रचुर इति वाऽयं गकारोऽस्माद् गकारात् प्रचुर इति वा प्रयेागाभावात्। सुषुप्तजीवे दृष्टोऽप्यानन्दमयशब्दो देहद्वयोपाधिविगमप्रयुक्ताभिव्यक्तिविशेष- रूपोत्कर्षलक्षको न मुख्यः। न चेह तथा लक्षणाबीजमस्ति। प्रायपाठानुरोधिविकारार्थपरिग्रहोपपत्तेः। ब्रह्मशब्दोपि ज्ञेये परब्रह्मणीवोपास्ये केनचिद्रूपेण परिच्छिन्ने सविशेषब्रह्मण्यवयवार्थपौष्ककल्याभावाद् नात्यन्तं मुख्यभावमश्नुते। यद्यपि प्रचुरानन्देऽप्यानन्दशब्दो मुख्यः तथाऽप्यानन्दमयस्य ब्रह्मत्वे जीवसाधारणानन्दाभ्यासमात्रं न लिङ्ग किं तु प्रचुरानन्दाभ्यास इति तल्लाभार्थमभ्यस्यमानानन्दमयशब्दोक्ते प्रचुरानन्दे लक्षणा वाच्या। पुच्छशब्दस्य पक्ष्यवयवपरत्वेऽपि मुख्यार्थत्यागस्तुल्यः। पुच्छोऽस्त्री लूम लाङ्गलमित्यभिधानको प्रयोगबाहुल्यनिश्चितलाङ्गूलशक्तिकस्य तस्य पक्ष्यवयवे पश्चाद् लम्बमानत्वसादृश्येनाऽकच्छः पुच्छकच्छश्चेति पश्चाद् लम्बमानवस्त्रावयव इव प्रयोगोपपत्तौ अनेकशक्तिकल्पनायोगात्। तस्मादिह न कश्चन शङ्कावकाश इति।  
+ततोऽभ्यन्तरं ब्रह्म किमिति नोक्तमिति।  
+ब्रह्मणः सर्वान्तरत्वप्रदर्शनार्थं खल्वन्नमयाद्युतरोत्तरान्तरनिरूपणं प्रवृत्तं सच्चिदानन्दमये पर्यवसितं स एव ब्रह्मेति युक्तम्; ततोऽप्यान्तरं ब्रह्म विवक्षितं चेत्, तथा किमिति नोच्येत। न हि ब्रह्मणः सर्वान्तरत्वप्रदर्शनार्थं प्रक्रान्तं तद्ब्रह्मणि परिसमापितमिति युज्यत इति भावः॥  
+प्रतिष्ठात्वसामर्थ्यादिति।  
+"ब्रह्म पुच्छं प्रतिष्ठे"त्यानन्दमयप्रतिष्ठितिहेतुत्व-तदाधारत्वसामर्थ्यादित्यर्थः। अतः ‘कस्मिन्वहमुत्क्रान्त' इत्यादिश्रुत्यन्तरे प्राणस्य जीवप्रतिष्ठाहेतुत्वश्रवणेऽपि न तत्र व्यभिचारः। यथा भूमविद्याया"मस्ति भगवो नाम्नो भूय" इत्यादिप्रश्नप्रतिवचनपरम्परायाः प्राणे समापनेऽ"प्येष तु वाऽति वदती'त्यादेस्तुशब्दश्रुत्या "आत्मनः प्राण” इति ततः प्राणोत्पत्तिलिङ्गेन च प्राणादर्थान्तरोपदेशपरत्वमिति। तत्रैव "श्रुतं ह्येव मे भगवदृशेभ्यस्तरति शोकमात्मविदिति शिष्यजिज्ञासितात्मोपदेशपर्यवसानमभ्युपगम्यते, न तु प्राचीने प्राणे; एवमिहापि योजनीयमिति भावः॥ अन्नमयाद्युत्तरोत्तरान्तरनिरूपणं ब्रह्मणि कारणवाक्यश्रुतस्यात्मत्वस्य ब्रह्मण्येव श्रुतस्य गुहासन्निहितत्वस्य विवरणार्थम्। अतस्तदवश्यं ब्रह्मणि पर्यवसितं वक्तव्यमित्यभिप्रेत्येवं परिहार आश्रितः। यदि तु 'सत्यं ज्ञानमिति' मन्त्रे सत्यादिलक्षणं ब्रह्म गुहायां निहितं जीवरूपेण गुहायामीश्वरेण निवेशितं जीवाभिन्नं वेदेति जीवस्य गुहानिहितत्वमुक्तमिति तद्विवरणार्थं तत्प्रवृत्तं भवेत्, तदा तत्पर्यवसानमानन्दमय एवं युक्तमिति न काचिदनुपपत्तिः॥  
+विशेष्यप्रधानभूतेति।  
+मयडर्थं प्रति प्रातिपदिकार्थस्य विशेषणत्वेनाप्राधान्येऽपि विभक्त्यर्थसंख्या प्रति विशेष्यत्वेन तस्य प्राधान्यमिति सूचयितुं विशेष्यग्रहणम्। संख्या समानप्रत्ययोपात्तकारकान्वयिनी तद्गुणभूता। प्रातिपदिकार्थोऽपि तद्गुणभूतः। अतो गुणानां च परार्थत्वादसंबन्धः समत्वात् स्यात् (जै.अ.२ पा. १ सू. २२) इति न्यायात् संख्याप्रातिपदिकार्थयोर्न परस्परं गुणप्रधानभाव इति कौमारिलमतानुसरणे तु पार्ष्णिकान्वयवेलायां प्रातिपदिकार्थस्य संख्या प्रति विशेष्यत्वमस्तीति तदभिप्रायं विशेष्यपदम्। एवं च शाब्दबोधवेलायां तस्य संख्यां प्रति प्राधान्यास्फुरणेऽपि प्रथमश्रुतस्य तस्य संख्याविशेष्यस्य विभक्त्यर्थस्य च प्रकृतौ समवेतत्वादनुत्कर्ष इति सिद्धान्तन्यायो द्रष्टव्यः। अत एव - प्रकृत्यर्थस्य पाशस्य विभत्त्यर्थस्य कर्मणः। उभयोः प्रकृतीभावान्नोत्कर्षोऽस्यावकल्पते॥ इति शास्त्रदीपिकायां तदुभयमनुत्कर्षहेतुत्वेन दर्शितम्॥  
+ननु-आम्नायस्यार्थं वक्तुं प्रभवामो नाम्नाऽयं पर्यनुयोक्तुमिति न्यायादपर्यनुयोज्ये वेदे पाशैक्येऽपि बहुवचनं कथंचिदवयवबहुत्वाभिप्रायं योज्यते, पौरुषेयेषु सूत्रेषु वायत्ते शब्दप्रयोगे सर्वज्ञेन सूत्रकृता किमर्थं श्रुतिविरोधनान्तिकरसूत्रप्रणयनं कृतम्? इत्याशयाध्याहाराद्यपेक्षानेकार्थप्रत्यायनामित्याह–  
+अध्याहारादिभिर्नेयानीति।  
+आदिशब्देन लक्षणानुषङ्गो योगवृत्तिश्च गृह्यते। तत्र सौत्रानन्दमयशब्दस्यानन्दमयपयायामनाते पुच्छब्रह्मणि लक्षणा। स्वप्राधान्येन प्रतिपाद्यमित्यध्याहारः। असन्नेव स भवतीति निगमनश्लोकस्थब्रह्मशब्दाभ्यासविषयत्वादिति हेतुः। यत्र ब्रह्मत्वं साध्यं तत्र तद्विषयश्रुत्यादिमात्रं हेतूकर्तव्यम्। इह तु ब्रह्मणः पुच्छवाक्यविषयत्वे स्थिते तात्पर्येण प्रधानतया तत्प्रतिपाद्यत्वं साध्यमिति तात्पर्यसिद्धये तल्लिङ्गतयाऽभ्यासपर्यन्तहेतूक्तिः। नन्वसिद्धोऽयं हेतुः। यत आनन्दमयो निगमनश्लोक विषयः, न पुच्छ ब्रह्मः पूर्वपर्यायेषु निगमनश्लोकानां पुच्छविषयत्वादृष्टेरिति शङ्कायामपि सूत्रमेवोत्तरम्। तत्रानन्दमय एवं पक्षः, न निगमनश्लोकप्रतिपाद्य इति साध्यम्, ईक्षतिसूत्रानजानुवर्तमानेन निषेध्याध्याहारेण च साध्यपूरणम्, ब्रह्मशब्दाभ्यासादित्यैव हेतुः। अभ्यस्यमानं ब्रह्मशब्दं प्रति जीवस्यानन्दमयस्य मुख्यार्थवाभावादेकपुच्छपदमनुरुध्यानेकस्य ब्रह्म शब्दस्य आनन्दमये जघन्यवृत्तिकल्पनायोगात् इत्यभिप्रायेणाभ्यासपर्यन्तोकिः। किञ्च न निगमनश्लोकप्रतिपाद्य इत्यस्मिन् साध्ये निगमनश्लोकप्रतिपाद्यब्रह्मसत्वासत्ववेदितृत्वेन प्रकृतपरामर्शिभ्यां स एनमिति सर्वनामभ्यामभ्यस्यमानत्वादिति हेलन्तरमप्यनेन विवक्षितम्। अत्रापि पुच्छपदाद् बलवत्वसिद्ध्यर्थमभ्यासपर्यन्तहेतूक्तिः॥१२॥ द्वितीयसूत्रे विकारपदेनावयवो लक्ष्यते। तद्वाचिशब्दः पुच्छशब्दः। स एव शब्दो विकारो विगतकार्योऽनर्थकः शब्दः। कारशब्दः कर्मणि घञन्तः कार्यवाची। तथाचावयववाचिशब्दात्तस्य स्वार्थत्यागे लक्षणीयाभावेनानर्थक्यप्रसङ्गाच्च ब्रह्म न स्वप्राधान्येन प्रति पाद्यमिति शङ्कार्थः। न च पुच्छपदेनाधारत्वं लक्षणीय प्रतिष्ठापदेन पौनरुक्त्यप्रसङ्गादिति शङ्कितुः हृदयम्। नैव शङ्कितव्यम्। ब्रह्मश्रुत्यभ्यासानुरोधात्। ब्रह्म स्वप्राधान्येन प्रतिपाद्यमेव, पुच्छपदं तु तत्राधारत्वलक्षकम्। न च प्रतिष्ठापदेन पौनरुक्त्यम्। पुच्छपदसमभिव्याहृतेन तेन पुच्छवत्प्रतिष्ठितिक्रियासाधनसमुच्यते। पक्षिणो हि पुच्छेन प्रतितिष्ठन्तीति लोकतः श्रुतितश्चावगतम्। यथा पुच्छेन प्रतिष्ठितौ तदुपरितनावयवावच्छिन्नं पक्षिणं प्रति पुच्छमाधारस्तथा ब्रह्मणा प्रतिष्ठितौ प्रियादिमध्य भागरूपात्मतावयवयुक्तमानन्दमयं प्रति ब्रह्माधार इति तदाधारत्वँ पुच्छपदेन लक्ष्यत इत्येवं वैवक्षिककरणत्वाधिकरणत्वरूपार्थभेदसत्वात्। तथापि मुख्यमाधारवाचकं हित्वा प्रहीणावयववाचिना पुच्छपदेन तल्लक्षणा केन हेतुनेति चेत्, पूर्व पर्यायेषु पुच्छशब्दानां प्राचुर्यादिहापि पर्याये तत्साम्यार्थपुच्छशब्दे प्रयोक्तव्ये तेनैवाधारत्वप्रतीतिः लभ्यत इति तात्पर्येण। ननु पूर्वपर्यायसाम्यार्थं पुच्छपदप्रयोगमात्रं नापेक्षितं, किं त्ववयविगतपुच्छावयवान्वयबोधनोपयोगितया तेन पुच्छावयवप्रतिपादनम्। नचाधारलक्षकेण तत्प्रतिपादनं संभवति। अतोऽनाधारलक्षणा युक्तेल्यस्यामपि शङ्कायां प्राचुर्यादित्येवोत्तरम्।  
+इत्थमपि शङ्का नावतरति अर्थान्तरलक्षकतया स्वार्थमनभिदधानस्यापि शब्दस्य स्वार्थाभिधानफलार्थतादृष्टेः। तद्यथा। "उत्तरं बर्हिषः प्रस्तरं सादयति प्रजा वै बर्हिर्यजमानः प्रस्तरो यजमानमेवाऽयजमानादुत्तरं करोति तस्माद्यज जमानोऽयजमानादुत्तर' इति श्रुतौ प्रस्तरसमानाधिकरणस्य यजमानशब्दस्य प्रस्तरे यज्ञनिवर्त्तकत्वादियजमानगुणमुखेन वृत्तिस्तत्सिद्धिपेटिकायामुपपादिता। अथापि प्रस्तरे मुख्ययजमानत्वबोधनस्य यत्फलं यजमानमेवाऽयजमानादित्यादि वाक्यशेषार्थोपपादनं तादर्थ्यमपि दृश्यते। यथा वाग्निर्वै ब्राह्मण' इति श्रुतावग्निशब्दस्य मुख्यप्रभवत्वरूपाग्निगुणमुखेन ब्राह्मणे वृत्तिस्तत्र समर्थिता, तत्तुल्यन्यायतयाऽमि दीक्षित' इत्यत्राग्निशब्दस्य दीक्षिते वृत्तिरपि किंचिदग्निगुणमुखेनेति सिद्ध्यति। अथापि दीक्षितेऽग्नितादात्म्यबोधनस्य यत्फलं “मदन्तीभिर्जियत" इति विधिशेषस्य निर्वाग्निः शीतेन बाधती'त्यर्थवादस्यापपादनं तादर्थ्यमपि दृश्यते। एवं “यजमानो वा आहवनीयो" "यजमानं वा एतद्विकर्षते यदाहवनीयात्पशुश्रपणं हरती"त्यादीनि प्रचुराण्यत्रोदाहरणानि॥ ननु सानन्दमयसकलविकारजातकारणखमानन्दमये नान्वेति चेत्। तत्पुच्छतेन निर्दिष्टे ब्रह्मण्येव 'तस्यैष एव शारीर आत्मेति' पुल्लिान प्रकृते सोऽकामयतेत्यादेरन्वयोऽस्तु; पुच्छमहिमवर्णनेन पुच्छवतः प्रधान स्याधिकस्तुतिलाभात्। न च-किचिद्विकारैकदेशस्य परिच्छिन्नस्य सकलविकारकारणसमनुपपञ्चमिति शलम्; न हि मुख्यवृत्त्याऽयमवयव उपदिश्यते, किं त्वनवयवेऽवयवत्वदृष्टिमात्रमुपदिश्यते। प्राणमयमनोमय-पर्याययोराकाशपृथिवीयजुरादीनां वस्तुतः तत्तदनवयवानामेवावयवलकल्पनादर्शनात्। न च विकार प्रत्यवयवत्वदृष्टिविधानमात्रेण कार णलान्वयानुपपत्तिरायातिः तथा सत्याकाशदृष्टिविशिष्टोद्रीयोपासनायामाकाशे सर्वभूतकारणत्वायन्वयायोगेनाकाशस्य कारणत्वादिब्रह्मलिङ्गेन ब्रह्मलनिर्णयविरोधापत्तेः। न च मुख्यावयवलमेवान विवक्षितमिति वाच्यम्। प्राणमयमनोमयपर्याययोः आकाशपृथिवीयजुरादीनां मुख्यावयवत्वासंभवेन तद्वदिहापि दृष्टिमात्रविधानौचित्यादित्याशङ्याह –  
+तद्वयवो ब्रह्मापि विकारस्यादिति।  
+पूर्वपर्यायेष्विदमेव शिर' इत्यादिनोकानां शिरःप्रभृतीनां तत्तन्मुख्यैकदेशत्वान्मुख्यैकदेशेष्वेव च शिरस्त्रादिकल्पनस्योचितत्वात् आकाशपृथिवीशब्दाभ्याम् आकाशपृथिवीसंबन्धवतोः समानोदानयोः यजुरादिशब्दैः तत्तद्विषयमनोवृत्तीनां च ग्रहणम्; तेषां शिरस्त्वादिकल्पनास्वीकारात्। ब्रह्मणि पुच्छत्वकल्पनायां तस्यानन्दमयमुख्यावयवत्वमेवाङ्गीकर्तव्यं स्यादिति विकारावयवस्य तस्य मुख्यविकारत्वापत्त्या कारणत्वश्रवणमुपरुध्येतेति भावः॥  
+इति षष्ठं आनन्दमयाधिकरणम्॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **किमिति ।**  
 पूर्वाधिकरणे गौणमुख्येक्षणयोर् अतुल्यत्वेन संशयाभावाद् गौणप्रायपाठो न निश्चायक इत्य् उक्तं तर्हि मयटो विकारे प्राचुर्ये च मुख्यत्वात् संशये विकार-प्राय-पाठाद् आनन्दाधिकारो जीव आनन्दमय इति निश्चयो ऽस्तीति प्रत्युदाहरण-सङ्गत्या पूर्वपक्षम् आह किं तावद् इत्याकाङ्क्षापूर्वकम्  
@@ -1077,7 +1455,7 @@ The Taittirīya-upanishad (II, 1-5), after having enumerated the Self consisting
 अथापीति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तैत्तिरीयक इति ।**  
 तस्य वृत्तिकार-मतेन विषयम् आह —  
@@ -1139,7 +1517,7 @@ The Taittirīya-upanishad (II, 1-5), after having enumerated the Self consisting
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Here the doubt arises whether the phrase, 'that which consists of bliss,' denotes the highest Brahman of which it had been said previously, that 'It is true Being, Knowledge, without end,' or something different from Brahman, just as the Self consisting of food, &c., is different from it.
 </details>
@@ -1149,10 +1527,19 @@ Here the doubt arises whether the phrase, 'that which consists of bliss,' denote
 तत्र संशयः — किमिहानन्दमयशब्देन परमेव ब्रह्मोच्यते, यत्प्रकृतम् ‘सत्यं ज्ञानमनन्तं ब्रह्म’ (तै. उ. २। १। १) इति, किं वान्नमयादिवद्ब्रह्मणोऽर्थान्तरमिति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 सावयवत्व-शारीरत्व-लिङ्गाभ्यां मयट्श्रुत्या चानुगृहीतं प्रकरणम् एव प्रबलमित्याह —  
 न स्याद् इति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+न च वेदान्तविचारात्मकत्वादस्य शास्त्रस्य तस्यापि वेदान्तान्तर्गततया विचार्यत्वमिति वाच्यम् । न हि वेदान्ता इत्येवा स्मिञ्छास्त्रे विचार्यन्ते । किं तु जिज्ञास्यनिर्विशेषब्रह्मप्रमाणत्वात् । ततश्च निर्विशेषवाक्यविचार एव प्राप्नोतीति चेत्, सत्यं तथापि सविशेषविचारोऽपि अपवादसङ्गत्या भविष्यतीत्युपासनानामपि चित्तैकाग्र्यसम्पादनद्वारा निर्विशेषज्ञानोपयोगोऽस्ति । सविशेषवाक्यमुदाहृत्य प्रतिपादितो न्यायो निर्विशेषवाक्येऽप्युपयुक्तो भवतीत्यादिभिस्सङ्गतिभिः सोऽपि विचारोऽस्मिञ्छास्त्रे युक्तः । पूर्वं गौणेक्षणप्रायपाठस्येक्षणश्रुतिलक्षकतापादकता नास्तीत्युक्तम् । तत्र माभूद्दुर्बलस्य प्रायपाठस्य प्र बलश्रुतिलाक्षणिकतापादकता । अनेकार्थसन्देहे प्रायपाठस्य निर्णायकता तु भविष्यति । ततश्च आनन्दमयशब्दस्य विकारे प्राचुर्ये च मयटः सम्भवादुभयथा सन्दिह्यमानस्य प्रायपाठानुसारेण विकारार्थता भविष्यतीत्यन्नमयादिशब्दानां विकारार्थमयडन्तत्वादिति सङ्गतिं मनसि निधाय वृत्तिकारमतेन प्रथममधिकरणमारचयति— तत्र संशय इति । ननु, ऽसत्यं ज्ञानमनन्तं ब्रह्म यो वेद निहितं गुहायां परमे व्योमन्निऽति मन्त्रे यत् ब्रह्मणः सर्वान्तरत्वं गुहानिहितत्वरूपमुक्तं, तस्य अन्योऽन्तर आत्मानन्दमय इति वाक्येन आनन्दमय एव पर्यवसानस्य कृतत्वात् सर्वान्तरमुपक्रान्तं ब्रह्मानन्दमय इत्यवगम्यते । न च तस्यान्नमयादिप्रायपाठेन बाधो न्याय्यः । सन्देहे हि प्रायपाठो नियामकः । इह तु यथेक्षणं श्रुत्या मुख्यमेव विवक्षितम् सद्विद्यायाम् ।
+
+न तु तेजआदिगतगौणेक्षणप्रायपाठात् सद्विषयमपीक्षणं गौणं स्वीकृतं, तथा सर्वान्तरत्वलिङ्गानुसारेण ब्रह्मपरत्वमेवानन्दमयपदस्य स्वीकर्तव्यम् । ततश्च प्रा चुर्यार्थ एव मयट् भविष्यति न तु विकारार्थः । ननु, सद्विद्यायां श्रुत्यर्थत्यागो माभू दिति प्रायपाठो नादृतः । इह तु नानन्दमयस्य ब्रह्मत्वश्रुतिरस्ति । अतः कथं प्रायपाठत्यागः । न च प्रायपाठो नाम आम्नानसादृश्यरूपः स्थानविशेषः । सर्वान्तरत्वं तु लिङ्गम् । लिङ्गेन च स्थानबाधो वेधाद्यधिकरणे स्वीकृतः । ऽसर्वं प्रविध्येऽ त्यादिमन्त्राणामभिचारोपयुक्तार्थप्रकाशनसामर्थ्याल्लिङ्गाद्विद्यासन्निधावाम्नातानामपि विद्यासु विनियोगमस्वीकृत्याभिचारिके कर्मणि विनियोगस्य वक्ष्यमाणत्वात् । तथा च सर्वान्तरत्वेनान्नमयादिप्रायपाठस्य बाधो भविष्यतीति वाच्यम् । यत्र हि लिङ्गस्थानयोर्विनियोगे शेषशेषिभावाख्ये विरोधः प्रसक्तो भवति, तत्र लिङ्गेन स्थानस्य बाधोऽस्तु नाम । येनापि वेधादिमन्त्राणां विद्यासु विनियोगः स्थानप्रमाणेनाश्रयणीयः, तेनापि विद्योपयुक्तार्थप्रकाशकतामादायैव तथा वक्तव्यम् । अनुष्ठेयार्थप्रकाशकत्वान्मन्त्राणाम्। न च विद्याप्रकाशकता वेधादिमन्त्राणामस्तीति लक्षणादिना सा कल्पनीया । तत्र च कॢप्तेनैवाभिचारोपयुक्तार्थप्रकाशनेन झटिति तत्र विनियोगावगमात् विलम्बितप्रवृत्तिकं स्थानं बाध्यते । इह तु आनन्दमयशब्दस्य ब्रह्मप्रतिपादकता उतार्थान्तरप्रतिपादकतेति सन्देहे अर्थविशेषनिर्धारकतायां सर्वान्तरत्वप्रायपाठयोर्विरोधः । न तु शेषशेषिभावे श्रुतिलिङ्गादिसूत्रस्यापि जैमिनीयस्य प्राबल्यदौर्बल्यनिरूपकता विनियोगप्रमाणविषयैव ।
+
+न त्वर्थसामान्यनिर्धारणोपयुक्तप्रमाणविषया । अत एव विनियोगातिरिक्तविषयं स्थानं वा लिङ्गं वा अन्यार्थदर्शनमित्येव मीमांसकव्यवहारः । न तु श्रुतिलिङ्गान्तर्गतं प्रमाणमिति । ततश्च सर्वान्तरत्वप्रायपाठयोरन्यार्थदर्शनलिङ्गत्वार्विशेषात् किमनुसारेण कस्य नयनमिति चेत् उच्यते । विनियोगप्रमाणानामपि श्रुतिलिङ्गादीनां प्राबल्यदौर्बल्याधीन एव बाध्यबाधकभावः प्राबल्यदौर्बल्यनिर्णायकं च शीघ्रविलम्बितप्रवृत्तिकत्वम् । एवं प्रकृतेऽपि यत्र प्राबल्यनिर्णायकं भविष्यति तेन दुर्बलस्य बाधे कानुपपत्तिः । भवति चान्नह्मयादिप्रायपाठमपेक्ष्य सर्वान्तरत्वं प्रबलम् । उपक्रमे हि सर्वान्तरत्वं ब्रह्मगतमाम्नातम् । तस्य च पर्यवसानमानन्दमये दृश्यते । तत्रानन्दमयस्य ब्रह्मत्वाभावे उपक्रान्तं सर्वान्तरत्वमपर्यवसितं स्यादिति तर्कसचिवं सर्वान्तरत्वम् । नैवं प्रायपाठपरित्यागे किञ्चिद्वाधकमस्ति, प्रत्युत सर्वान्तरवस्तुप्रतिपत्त्युपयोगितयैव अन्नमयादय आम्नाता इति स्वप्रयोजनसिद्ध्यर्थमपि अन्नमयादय आनन्दमयस्य ब्रह्मत्वमुपहरन्ति । ततश्चोपक्रान्तं ब्रह्म सर्वान्तरत्वमपर्यवसितं स्यादन्नमयाद्यनुक्रमणं च व्यर्थं स्यादिति तर्कोपेतं सर्वान्तरत्वं प्रायपाठात् बलवदिति । अपि च प्रायपाठस्सजातीयानामेवेति नास्ति नियमः । अपि तु प्रायेकं सहचारमात्रम् । तेन च सति सन्देहे कोट्यन्तरस्योत्कटतामात्रमापाद्यते । परं तु बाधकाभावानुसन्धाने तत्कोटिनिर्णयसामर्थ्यम् । सर्वान्तरत्वं तु ब्रह्माव्यभिचरितम् । तच्च स्वत एव निर्णयसमर्थम् । ततश्च कोट्यन्तरनिर्णये शीघ्रप्रवृत्तत्वादपि प्रायपाठापेक्षया प्रबलत्वम् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1182,9 +1569,18 @@ Here the doubt arises whether the phrase, 'that which consists of bliss,' denote
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 The pūrvapakshin maintains that the Self consisting of bliss is a secondary (not the principal) Self, and something different from Brahman; as it forms a link in a series of Selfs, beginning with the Self consisting of food, which all are not the principal Self.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent (i.e. Vṛttikāra): The Blissful One must be a secondary self other than Brahman.
+
+Why?
+
+Because He is included in the series of the secondary selfs constituted by food etc.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1228,9 +1624,14 @@ The pūrvapakshin maintains that the Self consisting of bliss is a secondary (no
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 To the objection that even thus the Self consisting of bliss may be considered as the primary Self, since it is stated to be the innermost of all, he replies that this cannot be admitted, because the Self of bliss is declared to have joy and so on for its limbs, and because it is said to be embodied.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: Even so, the Blissful One must be the primary Self, He being the inmost of all.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1238,7 +1639,7 @@ To the objection that even thus the Self consisting of bliss may be considered a
 अथापि स्यात्सर्वान्तरत्वादानन्दमयो मुख्य एवात्मेति; न स्यात्प्रियाद्यवयवयोगाच्छारीरत्वश्रवणाच्च।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 परिहरति  
 न स्याद् इति ।
@@ -1265,9 +1666,14 @@ To the objection that even thus the Self consisting of bliss may be considered a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 If it were identical with the primary Self, joy and the like would not touch it; but the text expressly says 'Joy is its head;' and about its being embodied we read, 'Of that former one this one is the embodied Self' (Taitt. Up. II, 6), i.e. of that former Self of Understanding this Self of bliss is the embodied Self.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: It cannot be so, for He possesses such limbs as joy etc. and because the Upaniṣad refers to His embodiedness. If the Blissful Self were the primary Self, It could not have possessed (the limbs) happiness etc. But in this context the Upaniṣad says, "Of Him, joy is verily the head" (Tai. II. v), and so on. Embodiedness is also mentioned in, "Of that preceding (intelligent) Self, this One (i.e. the Blissful One) is the embodied self" (Tai. II. iii). The meaning of this is: "Of the preceding one", i.e. of the intelligent self, "this One is the embodied Self", "which" is this One full of Bliss. And it is not possible to deny the touch of joy and sorrow so long as one has a body. Therefore by the term "full of Bliss (or Blissful)" is meant the transmigrating soul. Vedāntin: This being the position, it is said:
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1275,7 +1681,7 @@ If it were identical with the primary Self, joy and the like would not touch it;
 मुख्यश्चेदात्मा स्यान्न प्रियादिसंस्पर्शः स्यात्। इह तु ‘तस्य प्रियमेव शिरः’ (तै. उ. २। ५। १) इत्यादि श्रूयते। शारीरत्वं च श्रूयते — ‘तस्यैष एव शारीर आत्मा यः पूर्वस्य’ इति। तस्य पूर्वस्य विज्ञानमयस्यैष एव शारीर आत्मा य एष आनन्दमय इत्यर्थः।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **मुख्यश्चेदिति ।**  
 सावयवत्वस्यान्यथासिद्धिं प्रत्याह —  
@@ -1289,6 +1695,11 @@ If it were identical with the primary Self, joy and the like would not touch it;
 **शारीरत्वं चेति ।**  
 लिङ्गान्तरं विभजते —  
 शारीरत्वं चेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+ततश्च उभयोरप्यर्थविशेषनिर्णयोपयुक्तत्वेऽपि प्रायपाठस्य सहचारमात्रयुक्ततयास्मिञ्छास्त्रे प्रायपाठः स्थानाख्यं प्रमाणमिति व्यवह्रियते । सर्वान्तरत्वादिकं तु तत्तत्कोटिनियतं लिङ्गमित्युच्यते । एवं सर्वान्तरत्वस्य प्राबल्यं मनसि विधाय शङ्कते - सर्वान्तरत्वादिति । तर्हि जीवत्वे लिङ्गद्वयमस्तीत्याह - प्रियाद्यवयवयोगादिति । सङ्ग्रहवाक्यं विवृणोति - मुख्यश्चेदिति । इत्यादि श्रूयत इति । आदिशब्देन ऽमोदो दक्षिणः पक्षः प्रमोद उत्तरः पक्षः आनन्द आत्मा ब्रह्म पुच्छं प्रतिष्ठा ।, इति गृह्यते । दृष्टवस्तुदर्शनतत्प्राप्तितदुपभोगज्ञानि सुखानि प्रियमोदप्रमोदशब्दप्रतिपाद्यानि । सुखसामान्यमानन्दशब्दार्थः । तस्य पूर्वस्य विज्ञानमयस्येति । यद्यपि तस्यानन्दमयस्य एष एव शारीर आत्मा यः पूर्वस्य विज्ञानमयस्येति यथाश्रुतयोजनया प्रतीयते । न चास्यां यथाश्रुतयोजनायामानन्दमयस्य शारीरत्वं सिध्यति। तथापि येनानन्दमयस्य ब्रह्मत्वमुच्यते तेन यथाश्रुतयोजना वक्तुं न शक्यते । तथा सत्यानन्दमयस्याप्यन्य आत्मास्तीति प्राप्नोति । तस्य उपक्रान्तं सर्वान्तरत्वं तत्रैव पर्यवसितं भवेदिति नानन्दमयो ब्रह्म स्यात् । अतः सिद्धान्तिना वृत्तिकृता तथा क्लिष्टयोजना स्वीकृता । तथाप्यानन्दमयस्य शारीरत्वं प्राप्नोति। शारीरशब्दश्च शरीरसम्बन्धमादाय प्रवृत्तो भवति। आनन्दमयस्याब्रह्मत्वापादकः शारीरत्वेन चाप्रियसम्बन्धोऽप्यनुमीयत इत्याह—न च सशरीरस्य स्त इति । न च सशरीरस्याप्रियसम्बन्धो नियत इति वक्तुं न शक्यते । अन्तस्तद्धर्माधिकरणे ईश्वरस्यापि दिव्यशरीराभ्युपगमादिति शङ्क्यम् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1307,7 +1718,7 @@ If it were identical with the primary Self, joy and the like would not touch it;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 And of what is embodied, the contact with joy and pain cannot be prevented.
 </details>
@@ -1317,7 +1728,7 @@ And of what is embodied, the contact with joy and pain cannot be prevented.
 न च सशरीरस्य सतः प्रियाप्रियसंस्पर्शो वारयितुं शक्यः।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 न च परमात्मनो मनाग् अपि दुःखलव-सम्भवः, आनन्दैक-रसत्वाद् इत्याह -  
 न च सशरीरस्य सत इति ।  
@@ -1338,7 +1749,7 @@ And of what is embodied, the contact with joy and pain cannot be prevented.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Therefore the Self which consists of bliss is nothing but the transmigrating Soul.
 
@@ -1372,7 +1783,7 @@ To this reasoning we make the following reply:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 12. (The Self) consisting of bliss (is the highest Self) on account of the repetition (of the word 'bliss,' as denoting the highest Self).
 </details>
@@ -1382,7 +1793,7 @@ To this reasoning we make the following reply:
 ‘आनन्दमयोऽभ्यासात्’।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **मुख्य इति ।**  
 सङ्गृहीतं विवृणोति  
@@ -1395,7 +1806,7 @@ To this reasoning we make the following reply:
 जीवत्वं दुर्वारमित्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तस्येति ।**  
 व्यवहितान्वयेनाभीष्टार्थ-दृष्टौ व्याचष्टे —  
@@ -1515,7 +1926,7 @@ To this reasoning we make the following reply:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 By the Self consisting of bliss we have to understand the highest Self, 'on account of repetition.'
 </details>
@@ -1525,7 +1936,7 @@ By the Self consisting of bliss we have to understand the highest Self, 'on acco
 पर एवात्मानन्दमयो भवितुमर्हति।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 आनन्दमयावयवस्य तावद् ब्रह्मणः पुच्छस्याङ्गतया न प्राधान्यं, अपि त्वङ्गिन आनन्दमयस्यैव ब्रह्मणः प्राधान्यम् । तथाच तद् अधिकारे पठितम् अभ्यस्य मानम् आनन्द-पदं तद् बुद्धिम् आधत्त इति तस्यैवानन्दमयस्याभ्यास इति युक्तम् । ज्योतिष्टोमाधिकारे ‘वसन्ते वसन्ते ज्योतिषा यजेत’ इति ज्योतिः-पदम् इव ज्योतिष्टो माभ्यासः काल-विशेष-विधि-परः । अपि च साक्षाद् आनन्दमयात्माभ्यासः श्रूयते - “एतम् आनन्दमयम् आत्मानम् उपसङ्क्रामति”(तै. उ. २ । ८ । ५) इति ।
 </details>
@@ -1558,7 +1969,7 @@ By the Self consisting of bliss we have to understand the highest Self, 'on acco
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 For the word 'bliss' is repeatedly applied to the highest Self.
 </details>
@@ -1568,10 +1979,15 @@ For the word 'bliss' is repeatedly applied to the highest Self.
 कुतः ? अभ्यासात्। परस्मिन्नेव ह्यात्मन्यानन्दशब्दो बहुकृत्वोऽभ्यस्यते।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 तस्य विज्ञानमय-कोशोपाध्य्-अधीनत्वेनान्यथा-सिद्धेर् न सन्निधि-सहायतेत्याह —  
 अतीतेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+निर्णीते हि ईश्वरत्वेअकर्मनिमित्तं दिव्यं शरीरमिति कल्पना प्रसरति । इह तु नाद्यापीश्वरत्वं निर्णीतमिति उत्सर्गतः कर्मनिमित्त एव शरीरसम्बन्धः । तत्प्रयुक्तश्चौत्सर्गिको᳙ऽप्रियसम्बन्धः केन वारयितुं शक्यते । ततश्च प्रियाप्रियसम्बन्धसशरीरत्वोपेतः प्रायपाठो भवति आनन्दमयस्याब्रह्मत्वनिर्णायकः । न च उपक्रान्तसर्वान्तरत्वापर्यवसानं दोषः । न ह्युपक्रमे सर्वान्तरत्वं प्रस्तुतम् । अपि तु गुहानिहितत्वम् । तच्च जीवेऽपि सम्भवति । जीवस्यापि विज्ञानमयान्तर्गुहानिहितत्वोपपत्तेः । पूर्वपक्षमुपसंहरति—तस्मादिति । परस्मिन्नेव ह्यात्मनि आनन्दमयशब्दो बहुकृत्वोऽभ्यस्यत इति । नन्वत्र परस्मिन्नित्यनेन ब्रह्म पुच्छं प्रतिष्ठेति वाक्यगतं ब्रह्म विवक्षितम्, उतानन्दमयः । नाद्यः । तथा सत्यानन्दमयस्य ब्रह्मत्वासिद्धिः । यदि त्वानन्दमयः, तथाप्यानन्दशब्दाभ्यासमात्रेण कथं ब्रह्मत्वासिद्धिः । आनन्दस्वरूपस्य जीवब्रह्मसाधारणत्वात् । न चानन्दमात्रस्य साधारणत्वेऽपि ‘को ह्येवान्यात्कः प्राण्याद्यदेष आकाश आनन्दो न स्या’दिति प्रकृत आनन्दो जगत्प्राणनादिहेतुत्वेन ‘यदा ह्येवैष एतस्मिन्नदृश्येऽनात्म्येऽ निरुक्तेऽनिलयनेऽभयं प्रतिष्ठां विन्दते अथ सोऽभयं गतो भवती’ति मुमुक्षुज्ञेयत्वेन च प्रतिपाद्यते । अतः स ब्रह्मसाधारणो भविष्यति। तथा चानन्दमयस्य ब्रह्मत्वमिति वाच्यम् । तावता नन्दमयस्य कथं ब्रह्मत्वम् । न हि जगत्प्राणनादिहेतुत्वेन निरूप्यमाण आनन्द आनन्दमय एवेति निर्णायकं विना आनन्दमयस्याभ्यास इति वक्तुं शक्यते।
 </details>
 </details>
 
@@ -1603,9 +2019,14 @@ For the word 'bliss' is repeatedly applied to the highest Self.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 So Taitt. Up. II, 7, where, after the clause 'That is flavour'--which refers back to the Self consisting of bliss, and declares it to be of the nature of flavour--we read, 'For only after having perceived flavour can any one perceive delight. Who could breathe, who could breathe forth if that Bliss existed not in the ether (of the heart)? For he alone causes blessedness;' and again, II, 8, 'Now this is an examination of Bliss;' 'He reaches that Self consisting of Bliss;' and again, II, 9, 'He who knows the Bliss of Brahman fears nothing;' and in addition, 'He understood that Bliss is Brahman' (III, 6).
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The supreme Self alone can be the "One full of Bliss" (Blissful One). Why? Because of repetition; for it is in reference to the supreme Self alone that the word "Bliss" is repeated many times. After introducing the Blissful One, and speaking of Him as Bliss in the text, "He is Bliss to be sure" (Tai. II. vii. 1), it is stated, "For one (i.e. the individual) becomes happy by coming in contact with Bliss. Who indeed would inhale or exhale if this Bliss were not there in the supreme space (within the heart)? For this One indeed delights people" (Tai. II. vii), "This is an evaluation of Bliss" (Tai. II. viii. 1), "He attains this self full of Bliss" (Tai. II. viii. 5), "The enlightened man is not afraid of anything after realizing the Bliss of Brahman" (Tai. II. ix. 1), and "He knew Bliss as Brahman" (Tai. III. vi). In another Upaniṣad also the word Bliss is seen to be used for Brahman Itself in the sentence, "Knowledge, Bliss, Brahman" (Bṛ. III. ix. 28.7). Thus from the repeated use of the word Bliss for Brahman, it is understood that the Blissful (Ānandamaya) Self is Brahman.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1613,11 +2034,18 @@ So Taitt. Up. II, 7, where, after the clause 'That is flavour'--which refers bac
 आनन्दमयं प्रस्तुत्य ‘रसो वै सः’ (तै. उ. २। ७। १) इति तस्यैव रसत्वमुक्त्वा, उच्यते — ‘रसँ ह्येवायं लब्ध्वाऽऽनन्दीभवति। को ह्येवान्यात्कः प्राण्यात्। यदेष आकाश आनन्दो न स्यात्। एष ह्येवानन्दयाति’ (तै. उ. २। ७। १) (तै. उ. २। ७। १) ‘सैषानन्दस्य मीमाँसा भवति’ (तै. उ. २। ८। १) ‘एतमानन्दमयमात्मानमुपसङ्क्रामति’ (तै. उ. २। ८। ५) ‘आनन्दं ब्रह्मणो विद्वान्न बिभेति कुतश्चन’ (तै. उ. २। ९। १) इति; ‘आनन्दो ब्रह्मेति व्यजानात्’ (तै. उ. ३। ६। १) इति च।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 नन्व्-आनन्द-पदाभ्यासेऽप्यानन्दमयस्य ब्रह्मत्वं कथम् इत्य् आशङ्क्य ज्योतिष्टोमाधिकारे ज्योतिष्-पदस्य ज्योतिष्टोमपरत्ववद् आनन्दमय-प्रकरण-स्थानन्दमय-पदस्यानन्दमय-परत्वात् तद् अभ्यासस् तस्य ब्रह्मत्व-साधक इत्यभिप्रेत्याह  
 आनन्दमयं प्रस्तुत्येति ।  
 रसः सारः । आनन्द इत्य् अर्थः । अयं लोकः । यद्यपि एष आकाशः पूर्णः आनन्दः साक्षि-प्रेरको न स्यात् तदा को वान्याच् चलेत् , को वा विशिष्या प्राण्याज्जीवेत् , तस्माद् एष एवानन्दयाति, आनन्दयतीत्यर्थः । 'युवा स्यात् साधुयुवा' इत्य्-आदिना वक्ष्यमाणा मनुष्य-युवानन्दम् आरभ्य ब्रह्मानन्दावसाना एषा संनिहिता आनन्दस्य तारतम्य-मीमांसा भवति । उपसङ्क्रामति विद्वान् प्राप्नोति इत्य् एक-देशिनाम् अर्थः । मुख्य-सिद्धान्ते तूपसङ्क्रमणं विदुषः कोशानां प्रत्यङ्मात्रत्वेन विलापनम् इति ज्ञेयम् । शिष्टमुक्तार्थम् ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+न च ‘रसो वै स’इति वाक्ये सशब्देनानन्दमयस्य परामर्शात् आनन्दाभ्यास आनन्दमयविषय इति शङ्क्यम् । सोऽकामयतेति जगत्कारणवस्तु निरूपणानन्त रं तदप्येष श्लोको भवतीति प्रक्रम्य प्रवृत्तं रसो वै स इति वाक्यं तदेकार्थमिति वक्तव्यम् । सोऽकामयतेति च वाक्यं तस्यैष एव शारीर आत्मेति वाक्यनिर्दिष्टमात्मानं परामृशति । न च तदपि वाक्यं पूर्वपक्षावसरे दर्शितयोजनया आनन्दमयात्मपरमेवेति वाच्यम् । तादृशक्लिष्टयोजनाकल्पने नियामकाभावात् । ततश्च यथाश्रुतयोजनया तस्यैष एवेति वाक्यं तस्यानन्दमयस्यैष एव शारीर आत्मा यः पूर्वस्य विज्ञानमयस्येति आनन्दमयादन्यमेव ततोऽभ्यन्तरं आत्मानं दर्शयति । तादृशश्चात्मा यत्सत्त्वासत्त्वज्ञानात् सत्त्वासत्त्वे जीवस्य भवत इति प्रतिपादितमसन्नेव स भवतीति मन्त्रेण स एव पर्यवस्यति । ततश्चोत्तरसन्दर्भस्यानन्दमयभिन्ने सर्वान्तरे ब्रह्मण्येव पर्यवसानात् कथमानन्दमयस्याभ्यासानुसारेण ब्रह्मत्वमिति चेत्, उच्यते । तस्यैष एव शारीर आत्मेत्ययं मन्त्रः प्रथममन्नमयपर्याये नाम्नातः प्राणमयपर्यायमारभ्य समाम्नायते । तत्र यः पूर्वस्यान्नमयस्य शारीर आत्मा एष एव तस्य प्राणमयस्यात्मेति वक्तुं न शक्यते । अन्नमयस्य प्राणमयादन्यत्वेनात्मनोऽनाम्नानात् । ऽतस्माद्वा एतस्मादन्नरसमयात् अन्योऽन्तर आत्मा प्राणमयऽ इति प्राणमयस्यैव तं प्रत्य मत्वेनाम्नानात् । अतस्तत्र तस्य पूर्वस्यान्नमयस्यैष एव शारीर आत्मा य एष प्राणमय इति अर्थो वर्णनीयः । ततश्च तदैकरूप्यात्तत्तरेष्वपि पर्यायेषु तथैवार्थः स्वीकर्तव्यः ।
+
+ततश्चानन्दमयपर्यायाम्नातस्तस्यैष एवेति मन्त्रः पूर्वपक्षावसरदर्शितयोजनया आनन्दमयपर एवेति सोऽकामयतेति वाक्यमपि तस्यैव सर्वनाम परामर्शेन जगत्कारणत्वं व्युत्पादयति । ततश्च जगत्कारणत्वादिविशिष्टानन्दत्वेनाभ्यस्यमान आनन्दमयो ब्रह्मैवेति सिध्यति । यद्यपि आनन्दमयस्तल्लिङ्गादित्येव वक्तुमुचितम् । तथापि उत्तरत्रानन्दपदाभ्यासात्तस्य चानन्दस्य प्रकरणपर्यालोचनया ऽआनन्दो ब्रह्मेति व्यजानाऽ दित्यौपसंहारिकब्रह्मपदसामानाधिकरण्येन श्रुत्यन्तरगतेन च विज्ञानमानन्दं ब्रह्मेति सामानाधिकरण्येन ब्रह्मस्वरूपत्वावगमात् । तस्यानन्दमयविषयत्वे आनन्दमयस्य तेनापि ब्रह्मत्वं सिध्यतीति तावत्पर्यन्तधावनम् । रसो वै सः रसनीयः काम्यमानः सुखरूप इति यावत् । तादृशब्रह्मात्मरससद्भावे प्रमाणमाह—रसं ह्येवायमिति । अयं जीवः । तस्यह्यानन्दित्वं वृत्त्यभिव्यक्तानन्दस्वरूपमादाय वक्तव्यम् । ततश्च जीवस्य पुण्यमयवृत्तौ यत्स्वरूपं प्रतिफलति, तादृशं वि म्बभूतं आनन्दस्वरूपं किञ्चिदस्तीति हिशब्देन द्योत्यते । अन्यात् चेष्टासामान्यं कुर्यान् । प्राण्यात् श्वासोच्छ्वासादिव्यापारं कुर्यात् । ततश्च जगच्चेष्टादिहेतुभूतः कश्चिदानन्दोऽस्ति । आनन्दमयस्य सर्वान्तरत्वादिति । ननु, नात्र सर्वान्तरत्वमुक्तम् । पर्यवसानगत्याऽपि उपक्रान्तं गुहानिहितत्वमेव लभ्यते । तदपि नानन्दमयस्य ब्रह्मत्वसाधकम् । जीवस्यापि गुहानिहितत्वसम्भवादिति चेत्, उपक्रान्तं गुहानिहितत्वं ब्रह्मण एव । ऽसत्यं ज्ञानमनन्तं ब्रह्मेऽति पूर्वार्धप्रतिपादितस्य ब्रह्मण एव ऽयो वेद निहितं गुहायामिऽति विशेष्यतयान्वयात् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1637,7 +2065,7 @@ So Taitt. Up. II, 7, where, after the clause 'That is flavour'--which refers bac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 And in another scriptural passage also (Br̥. Up. III, 9, 28), 'Knowledge and bliss is Brahman,' we see the word 'bliss' applied just to Brahman.
 </details>
@@ -1647,7 +2075,7 @@ And in another scriptural passage also (Br̥. Up. III, 9, 28), 'Knowledge and bl
 श्रुत्यन्तरे च ‘विज्ञानमानन्दं ब्रह्म’ (बृ. उ. ३। ९। २८) इति ब्रह्मण्येवानन्दशब्दो दृष्टः।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 आनन्द-शब्दाद् ब्रह्मावगतिः सर्वत्र समानेति गति-सामान्यार्थम् आह  
 श्रुत्य्-अन्तरे चेति ।
@@ -1667,7 +2095,7 @@ And in another scriptural passage also (Br̥. Up. III, 9, 28), 'Knowledge and bl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 As, therefore, the word 'bliss' is repeatedly used with reference to Brahman, we conclude that the Self consisting of bliss is Brahman also.
 </details>
@@ -1677,7 +2105,7 @@ As, therefore, the word 'bliss' is repeatedly used with reference to Brahman, we
 एवमानन्दशब्दस्य बहुकृत्वो ब्रह्मण्यभ्यासादानन्दमय आत्मा ब्रह्मेति गम्यते ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 लिङ्गाद-मुख्यात्म-संनिधेर् बाध इति मत्वाह  
 नासाविति ।
@@ -1701,7 +2129,7 @@ As, therefore, the word 'bliss' is repeatedly used with reference to Brahman, we
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 The objection that the Self consisting of bliss can only denote the secondary Self (the Saṁsārin), because it forms a link in a series of secondary Selfs, beginning with the one consisting of food, is of no force, for the reason that the Self consisting of bliss is the innermost of all.
 </details>
@@ -1711,11 +2139,16 @@ The objection that the Self consisting of bliss can only denote the secondary Se
 यत्तूक्तमन्नमयाद्यमुख्यात्मप्रवाहपतितत्वादानन्दमयस्याप्यमुख्यत्वमिति, नासौ दोषः, आनन्दमयस्य सर्वान्तरत्वात्।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 पूर्व-पक्ष-बीजम् अनुभाष्यं दूषयति -  
 यत्तूक्तमन्नमयाद् इति ।  
 न हि मुख्यारुन्धती-दर्शनं तत्-तद-मुख्यारुन्धती-दर्शन-प्राय-पठितम् अप्यमुख्यारुन्धतीदर्शनं भवति । तादर्थ्यात् पूर्व-दर्शनानाम् अन्त्य-दर्शनानुगुण्यं न तु तद् विरोधितेति चेत् , इहाप्यानन्दमयाद् आन्तरस्यान्यस्याश्रवणात् , तस्य त्वन्-नमयादि-सर्वान्तरत्व-श्रुतेस् तत्-पर्यवसानात्ताद्-अर्थ्यं तुल्यम् । प्रियाद्य्-अवयव-योग-शरीरत्वे च निगद-व्याख्यातेन भाष्येण समाहिते । प्रियाद्य्-अवयवयोगाच् च दुःखलवयोगे ऽपि परमात्मन औपाधिक उपपादितः । तथा चानन्दमय इति प्राचुर्यार्थता मयट उपपादितेति ॥ १२ ॥ ॥ १३ ॥ ॥ १४ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+न च ब्रह्मण एव जीवरूपेणापि गुहानिहितत्वमस्ति । ऽअनेन जीवेनात्मनानुप्रविश्य स एष इह प्रविष्ट आनखाग्रेभ्यः स प्राणन्नेव प्राणो नाम भवतीऽत्यादिश्रुतेरिति वाच्यम् । अन्तर्यामिरूपेणापि तस्यानुप्रवेशोऽस्त्येव । ऽयस्सर्वेषु भूतेषु तिष्ठन् सर्वेभ्यो भूतेभ्योऽ न्तरऽ इति श्रुतेः । ततश्च प्रकृते जीवरूपेणेति विशिष्य नियामकाभावेन उत्तरसन्द र्भे आनन्दमयं प्रस्तुत्य ब्रह्मधर्माम्नानेन अनुप्रविष्टस्य ऽसच्च त्यच्चाभवऽदिति सर्वात्मकत्वाम्नानेन च अन्तर्यामिरूपेणैव गुहानुप्रवेश इति स्वीकर्तव्यम् । ततश्च गुहानिहितत्वरूपसर्वान्तरत्वस्य परमात्मधर्मत्वेन उपक्रान्तस्य आनन्दमयान्तरत्वेन अन्यानाम्नानावगतानन्दमयपर्यवसानस्य भवत्येवानन्दमयब्रह्मत्वसाधकता । अयं मान्त्रवर्णिकसूत्रार्थ इहैव भाष्ये संगृहीतः । अतीतानन्तरोपाधिजनितेति । विज्ञानमयकोशस्य जीवरूपस्य बुद्धिरूपस्य वा प्रियादियोगसम्भवात् तदनुप्रवेशोपाधिकप्रियाद्यवयवकल्पना । दृश्यते चान्यत्रापि परमात्मनो जीवधर्मैरुपासना मनोमयः प्राणशरीर इत्यादौ । ततश्चानन्यथासिद्धब्रह्मलिङ्गानुसारेण जीवलिङ्गस्यान्यथानयनं भवतीति भावः ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1750,14 +2183,19 @@ The objection that the Self consisting of bliss can only denote the secondary Se
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 The Śāstra, wishing to convey information about the primary Self, adapts itself to common notions, in so far as it at first refers to the body consisting of food, which, although not the Self, is by very obtuse people identified with it; it then proceeds from the body to another Self, which has the same shape with the preceding one, just as the statue possesses the form of the mould into which the molten brass had been poured; then, again, to another one, always at first representing the Non-Self as the Self, for the purpose of easier comprehension; and it finally teaches that the innermost Self [fn_110], which consists of bliss, is the real Self.
 </details>
 
-<details><summary>Translation - Notes</summary>
+<details><summary>Thibaut - Note</summary>
 
 [fn_110]: 66:1 After which no other Self is mentioned.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+As for the criticism that the Blissful One is also a secondary self because of His occurrence in the chain of secondary selfs, counting from the one constituted by food, that creates no difficulty, the Blissful One being the innermost of all. Being desirous of instructing about the primary Self, the scripture follows the line of understanding of common people. Thus it (first) adopts as the Self the body constituted by food and known as the Self to the extremely dull people. And then the scripture lets the successive ones, which are really non-Selves, to be grasped as the selfs of the earlier ones, being successively inner than and similar to the earlier ones, like the images formed by pouring molten copper etc. into moulds. By following such a process for easy comprehension, the scripture teaches about the Blissful One, who is the Self in the real sense. This is the more logical interpretation. As in the case of showing the star called Arundhatī (B. S. I. i. 8), the real Arundhatī happens to be the one mentioned last after the indication of many stars which are assumed to be Arundhatī, similarly here also the Blissful One must be the primary Self, He being the inmost of all.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1765,7 +2203,7 @@ The Śāstra, wishing to convey information about the primary Self, adapts itsel
 मुख्यमेव ह्यात्मानमुपदिदिक्षु शास्त्रं लोकबुद्धिमनुसरत् , अन्नमयं शरीरमनात्मानमत्यन्तमूढानामात्मत्वेन प्रसिद्धमनूद्य मूषानिषिक्तद्रुतताम्रादिप्रतिमावत्ततोऽन्तरं ततोऽन्तरमित्येवं पूर्वेण पूर्वेण समानमुत्तरमुत्तरमनात्मानमात्मेति ग्राहयत् , प्रतिपत्तिसौकर्यापेक्षया सर्वान्तरं मुख्यमानन्दमयमात्मानमुपदिदेशेति श्लिष्टतरम्।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **मुख्यम् इति ।**  
 सर्वान्तरत्वं न श्रुतमित्याशङ्क्य ततो ऽन्यस्यानुक्तेस् तस्य सर्वान्तरत्वम् इति विवृणोति  
@@ -1798,7 +2236,7 @@ The Śāstra, wishing to convey information about the primary Self, adapts itsel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Just as when a man, desirous of pointing out the star Arundhatī to another man, at first points to several stars which are not Arundhatī as being Arundhatī, while only the star pointed out in the end is the real Arundhatī; so here also the Self consisting of bliss is the real Self on account of its being the innermost (i.e. the last).
 </details>
@@ -1825,16 +2263,16 @@ Just as when a man, desirous of pointing out the star Arundhatī to another man,
 न स्वाभाविकीत्य् अ-दोषः –
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-उपाधिजनितेति शङ्कर-कपोल-कल्पितम्। 
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Nor can any weight be allowed to the objection that the attribution of joy and so on, as head, &c., cannot possibly refer to the real Self; for this attribution is due to the immediately preceding limiting condition (viz. the Self consisting of understanding, the so-called vijñānakosa), and does not really belong to the real Self.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+And the objection was raised that for the primary Self it is illogical to fancy joy etc. as Its head etc. But that fanciful ascription of limbs occurs not because of the nature of the Blissful Self, but because of the presence of the penultimate limiting adjunct (intellect) immediately before. Therefore the objection is groundless. The embodiedness of the Blissful One too is spoken of in a context of the successive embodiedness of the food-self and the rest; and hence, unlike the individual soul, the Blissful Self has no real embodiedness. Accordingly, the Blissful One is the supreme Self.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1851,6 +2289,11 @@ Nor can any weight be allowed to the objection that the attribution of joy and s
 
 ಮುಖ್ಯನಾದ ಆತ್ಮನಿಗೆ ಪ್ರಿಯಾದಿಗಳು ತಲೆಯೇ ಮುಂತಾದ (ಅವಯವ ಗಳೆಂದು) ಕಲ್ಪಿಸಿರುವದು ಹೊಂದುವದಿಲ್ಲ ಎಂದು (ಪೂರ್ವಪಕ್ಷಿಯಾದ ನೀನು) ಹೇಳುತ್ತೀಯಷ್ಟೆ; (ಅದರ) ಹಿಂದೆಯೇ ಹೇಳಿರುವ (ವಿಜ್ಞಾನಮಯಕೋಶ) ಎಂಬ ಉಪಾಧಿಯಿಂದ ಈ (ಕಲ್ಪನೆಯಾಗಿರುತ್ತದೆಯೇ ಹೊರತು ಸ್ವಾಭಾವಿಕವಲ್ಲ. ಆದ್ದರಿಂದ (ಇದು) ದೋಷವಲ್ಲ. ಆನಂದಮಯನು ಶಾರೀರನೆಂಬುದೂ ಅನ್ನ ಮಯವೇ ಮುಂತಾದ ಶರೀರಪರಂಪರೆಯಿಂದ (ಅವನನ್ನು) ತಿಳಿಸಿಕೊಟ್ಟಿರುವದ ರಿಂದಲೇ' ಹೊರತು (ಅವನು) ಸಂಸಾರಿಯಂತೆ ತಾನೇ ಶಾರೀರ(ನಂದ)ಲ್ಲ. ಆದ್ದರಿಂದ ಆನಂದಮಯನು ಪರಮಾತ್ಮನೇ.
 </details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+उपाधिजनितेति शङ्कर-कपोल-कल्पितम्। 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1859,17 +2302,9 @@ Nor can any weight be allowed to the objection that the attribution of joy and s
 न पुनः साक्षाद् एव शारीरत्वं संसारिवत्।
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-> +++("आनन्दमयाद् अन्यो ऽन्तर आत्मा" इति निर्देशाभावाद्, ब्रह्म-पुच्छत्वेन सर्व-कारणत्वात्, आनन्दमयस्य)+++ तस्यैष +++(आनन्दमय)+++ एव शारी॑र +++(परम-)+++आ॒त्मा, 
-यः॑ पूर्व॒स्य +++(विज्ञानमयस्य)+++।
-
-इति स्पष्टम् एवोक्तम् आनन्दमयेऽपि। 
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 The possession of a bodily nature also is ascribed to the Self of bliss, only because it is represented as a link in the chain of bodies which begins with the Self consisting of food, and is not ascribed to it in the same direct sense in which it is predicated of the transmigrating Self.
 </details>
@@ -1879,13 +2314,13 @@ The possession of a bodily nature also is ascribed to the Self of bliss, only be
 शारीरत्वमप्यानन्दमयस्यान्नमयादिशरीरपरम्परया प्रदर्श्यमानत्वात्। न पुनः साक्षादेव शारीरत्वं संसारिवत्।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 विकारार्थकमयट्श्रुति-सहाय इत्य् आशङ्क्य मयटः प्राचुर्ये ऽपि विधानान्मैवमित्याह  
 विकारेत्यादिना ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 लिङ्गान्तरं सन्निधि-सहायत्वेनोक्तमनुवदति —  
 शारीरत्वम् इति ।
@@ -1894,6 +2329,14 @@ The possession of a bodily nature also is ascribed to the Self of bliss, only be
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 सरीरत्तिलिरुक्कुम् तऩ्मैयुम् आऩन्दमयत्तिऱ्कु सॊल्वदु, अऩ्ऩमयम् मुदलाऩ सरीरङ्गळ् वरिसैयाग काट्टप्पडुवदऩालेये तविर, संसारियैप्पोल साक्षात्तागवे सरीरत्तिलिरुक्कुम् तऩ्मैयल्ल।
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+> +++("आनन्दमयाद् अन्यो ऽन्तर आत्मा" इति निर्देशाभावाद्, ब्रह्म-पुच्छत्वेन सर्व-कारणत्वात्, आनन्दमयस्य)+++ तस्यैष +++(आनन्दमय)+++ एव शारी॑र +++(परम-)+++आ॒त्मा, 
+यः॑ पूर्व॒स्य +++(विज्ञानमयस्य)+++।
+
+इति स्पष्टम् एवोक्तम् आनन्दमयेऽपि। 
 </details>
 </details>
 
@@ -1904,7 +2347,7 @@ The possession of a bodily nature also is ascribed to the Self of bliss, only be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Hence the Self consisting of bliss is the highest Brahman.
 </details>
@@ -1914,7 +2357,7 @@ Hence the Self consisting of bliss is the highest Brahman.
 तस्मादानन्दमयः पर एवात्मा ॥ १२ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 लिङ्गयोर् अन्यथा-सिद्धत्वे लिङ्गेन केवल-सन्निधि-बाधे फलितम् आह —  
 तस्माद् इति ॥ १२ ॥
@@ -1935,9 +2378,18 @@ Hence the Self consisting of bliss is the highest Brahman.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 13. If (it be objected that the term ānandamaya, consisting of bliss, can) not (denote the highest Self) on account of its being a word denoting a modification (or product); (we declare the objection to be) not (valid) on account of abundance, (the idea of which may be expressed by the affix maya.)
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+If it be said (that Brahman) is not (spoken of as an independent entity in the passage) on account of a word (‘tail’) denoting part, (we reply) not so, on account of abundance (of terms denoting parts).
+
+विकारशब्दात् On account of a word (‘tail’) denoting part न is not इति चेत् if it be said न not so प्राचुर्यात् on account of abundance (of terms denoting parts).
+
+Owing to the abundance of phraseology denoting parts or limbs in the Taittiriya texts 2. 1-5, Brahman is designated as the tail just to keep up the foregoing imagery; but it is not intended to convey the idea that Brahman is actually a part or member of “the self consisting of bliss". The object of the scriptures is to teach the knowledge of the real Self. If the "self consisting of bliss" were the real Self, the scriptures would refer to this in the concluding texts, but as a matter of fact they do not; on the other hand they refer to the Nirguna Brahman, which is therefore the real subject-matter. Brahman's being the tail means, not that It is a part, but that It is the main support or abode of everything.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1945,7 +2397,65 @@ Hence the Self consisting of bliss is the highest Brahman.
 विकारशब्दान्नेति चेन्न प्राचुर्यात् ॥ १३ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ईक्षत्यधिकरणे ऽतत् तेज ऐक्षतऽइति अमुस्येक्षणप्रायपाठो यथा जगत्कारणत्वे न निश्चायकः न तथा ऽआनन्दमयऽ इत्यत्र मयटो विकारार्थत्वे तत्प्रायपाठो न निश्चायक इति पूर्वेणास्य प्रत्युदाहरणसङ्गतिः। पूर्वपक्षे जीवस्यानन्दमयत्वेनोपास्तिः फलं, सिद्धान्ते तु निर्विशेषब्रह्मैक्यप्रमितिरिति परमसिद्धान्तानुसारिणः। एकदेशिमते तूभयत्रोपास्तिरिति विवेकः। तैत्तिरीये (२.१) श्रूयते– ऽअन्नरसमयऽ इत्याद्युपक्रम्य ऽअन्योऽन्तर आत्मानन्दमयऽ इति। तत्र किमानन्दमयशब्देन ऽसत्यं ज्ञानमितिऽ प्रकृतं परं ब्रह्मोच्यते, किं वा अन्नमयादिवद् ब्रह्मणोऽर्थान्तरं जीव इति विशये अर्थान्तरमिति पूर्वः पक्षः। सिद्धान्तस्तु आनन्दमयः परमात्मैव, कुतः, अभ्यासाद्, आनन्दशब्दस्य ब्रह्मण्येव बहुकृत्वोऽभ्यासादित्यर्थः ।
+नन्वानन्दमयशब्दस्य विकारार्थत्वात् कथं ब्रह्मपरत्वमित्याशङ्क्याह—
+
+न ब्रह्म आनन्दमयशब्दितं, कुतः, विकारशब्दाद्, विकारार्थकमयट्प्रत्ययाद् ब्रह्मणश्चानन्दविकारत्वानुपपत्तेरिति चेन्न। कस्मात्, प्राचुर्यात्, प्रकृते मयट आनन्दप्राचुर्यवाचकत्वादित्यर्थः ।
+मयटः प्राचुर्यार्थकत्वे हेत्वन्तरमाह—
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - न्यायरक्षामणिः</summary>
+
+विकारशब्दान्नेति चेन्न प्राचुर्यात् ।१३।
+
+विकारशब्देन अवयवो लक्ष्यते, तद्वाची पुच्छशब्दो विकारशब्दः। स एव विकारः –
+विगतकार्यः अनर्थकशब्दः। ‘अकर्तरि च कारके संज्ञायाम्’(पा.सू. ३.३.१९ ) इति कर्मणि
+घञन्तः कारशब्दः कार्यवाची। एवमर्थान्तरस्यापि गर्भीकरणाय ‘अवयवशब्दात्’ इति वक्तव्ये
+‘विकारशब्दात्’ इत्युक्तम्। तथा च पुच्छावयववाचिनः तदर्थपरित्यागे लक्षणीयार्थाभावेन
+प्रसक्तानर्थक्यात् पुच्छशब्दाद्धेतोः न ब्रह्म प्राधान्येन प्रतिपाद्यं इति चेदिति शङ्कार्थः।
+‘प्राचुर्यात्’ इति तन्निराकरणांशस्यायमर्थः – प्राचुर्यात् – अवयवप्राये वचनात्
+पुच्छशब्दोपपत्तिरिति। इदमुक्तं भवति – अन्नमयादीनां शिरआदिषु पुच्छान्तेष्ववयवेषूक्तेषु
+आनन्दमयस्यापि शिरःपक्षाद्यवयवान्तरोक्त्यनन्तरं प्रायपाठानुसारेण पुच्छपदे कस्मिंश्चिदर्थे
+निर्देष्टव्ये आनन्दमयं प्रत्याधारत्वेन ब्रह्मणि च प्रतिपादनीये तदुभयानुग्रहलाभाय ‘ब्रह्म पुच्छं
+प्रतिष्ठा’ इत्याह श्रुतिः, न अवयवविवक्षयेति। नन्वयवविवक्षाऽभावे
+कथमवयववाचिपुच्छपदप्रायपाठानुग्रह इति चेत्। न। तथापि
+पुच्छपदमात्रप्रायपाठानुग्रहलाभात्। बृहदारण्यके पञ्चाग्निविद्यायां ‘असौ वै
+लोकोऽग्निर्गौतम तस्यादित्य एव समित् रश्मयो धूमाः’(बृ.६.२.९) इत्यादिषु पञ्चसु पर्यायेषु
+‘अथैनमग्नये हरन्ति तस्याग्निरेवाग्निर्भवति समित् धूमः’(बृ.६.२.१४) इत्यादिषष्ठपर्याये च
+साम्पादिकाग्निसमिद्धूमादिविषयत्वेन मुख्याग्निसमिद्धूमादिविषयत्वेन च भेदे सत्यपि
+अग्निसमिद्धूमादिशब्दप्रयोगैकरूप्यवत् इहापि पुच्छपदप्रयोगैकरूप्यस्य अवैकल्यात्। ननु
+तथाप्याधारत्वमात्रं प्रतिष्ठापदेन लब्धम् , पुच्छवत्सापेक्षाधारत्वं तु ब्रह्मणोऽनिष्टमिति
+पुच्छपदस्य लक्षणीयाभावेन प्रसक्तमानर्थक्यमपरिहृतमेव। उच्यते – आधारत्वसामान्यमेव
+पुच्छवद्भावविशेषिततया तेन लक्षणीयं श्रोतृबुद्ध्यवतरणाय। पक्षिणां पुच्छमाधार इति दृष्टम्।
+एवं पक्षितया निरूपितस्याऽऽनन्दमयस्य ब्रह्म पुच्छवदाधार इत्युक्ते दृष्टान्तमुखेन
+संप्रतिपत्तिर्भवति। ब्रह्मणि क्रमेण श्रोतृबुद्ध्यवतरणाय हि श्रुत्या अन्नमयादिक्रम
+आश्रितः। तत्र आनन्दमयं प्रत्याधारत्वेन ब्रह्मणि विवेक्तव्ये पक्षित्वेन निरूपितस्य तस्य
+आधारसद्भावः पुच्छपदप्रयोगमुखेन दृष्टान्तमुद्घाट्य व्यञ्जितः श्रोतृबुद्ध्यवतरणायेति
+किमनुपपन्नम्। लोकेऽपि प्रातिस्विकशब्ददर्शितार्थमात्र एव दृष्टान्तोपन्यासः प्रचुरो
+दृश्यते। यथा ‘यो यो धूमवान् सोऽग्निमान् यथा महानसः’ इति। यथा वा ‘‘एको हि दोषो
+गुणसन्निपाते निमज्जतीन्दोः किरणेष्विवाङ्कः’(क.मारसम्भवः १.३) इति। न च
+दृष्टान्तोपन्यासे सर्वात्मना तदीयधर्मसदृश एव धर्मस्सिध्यतीति नियमः, येन पुच्छपदेन
+पुच्छवदाधारत्वलक्षणायां सापेक्षाधारत्वमनिष्टं प्राप्नुयादिति शङ्क्येत; ‘आकाशवत्सर्वगतश्च
+नित्यः’(गौड.कारिका.३.३) इत्यादीनां प्राचुर्येण दर्शनात्। न हि ब्रह्मणस्सर्वगतत्वे
+नित्यत्वे च प्रतिपादनीये श्रोतृबुद्ध्यवतरणाय आकाशदृष्टान्तोपन्यासेन
+ब्रह्मणोऽप्याकाशवदापेक्षिकमेव सर्वगतत्वं नित्यत्वञ्च प्राप्यते। सूत्रे ‘प्रायपाठात्’ इति
+स्पष्टं वक्तव्ये ‘प्राचुर्यात्’ इति वचनं प्रागन्नमयादिपर्यायेषु प्रतिपर्यायं पुच्छशब्दसद्भावेन
+तत्प्राचुर्यरूपं प्रायपाठम्, अन्यत्रापि श्रोतृबुद्ध्यवतरणाय दृष्टान्तोपन्यासप्राचुर्यम्,
+तदर्थदृष्टान्तोपन्यासस्थलेषु प्रतिपिपादयिषिते दृष्टान्तदृष्टहीनधर्मानापत्त्युदाहरणप्राचुर्यञ्च
+संग्रहीतुमिति सर्वमनवद्यम् ।१.१.१३।
+
+स्यादेतत् – न केवलमेकस्य पुच्छशब्दस्य स्वारस्यमनुरुध्य निगमनश्लोकस्यानन्दमयविषयत्वं कल्प्यते,
+येन तस्य अभ्यासाद्दुर्बलत्वेन आधारलक्षकत्वं समर्थ्येत, किन्तु कृत्स्नस्याऽऽनन्दमयवाक्यस्य
+स्वारस्यमनुरुध्य। कृत्स्नेनापि ह्यानन्दमयवाक्येन ‘ब्रह्म पुच्छं प्रतिष्ठा’(तै. २.५.१) इत्यन्तेन
+अवयव्यानन्दमयः पूर्वपर्यायेष्वन्नमयादिवत् शिरःप्रभृतिपुच्छान्तसकलावयवापेक्षया प्राधान्येन
+प्रतिपाद्यः प्रतीयते। अतः प्रथमश्रुतानेकावान्तरवाक्यघटितमहावाक्यविरोधात् अभ्यस्तस्यापि
+ब्रह्मशब्दस्य आनन्दमये जघन्यवृत्तिकल्पनं युक्तमिति असाधकस्सिद्धान्तहेतुः,
+तदसिद्धिनिरासकहेतुश्च इत्याशङ्क्य आह –
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **विकारेति ।**  
 मयट्शब्द-श्रुतिः सन्निध्य्-अनुग्राहिकेत्युक्तम् अनूद्य निरस्यति —  
@@ -1979,9 +2489,14 @@ Hence the Self consisting of bliss is the highest Brahman.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Here the pūrvapakshin raises the objection that the word ānandamaya (consisting of bliss) cannot denote the highest Self.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Here the opponent says: The Blissful One cannot be the supreme Self.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1997,7 +2512,7 @@ Here the pūrvapakshin raises the objection that the word ānandamaya (consistin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Why?
 </details>
@@ -2040,9 +2555,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Because the word ānandamaya is understood to denote something different from the original word (i.e. the word ānanda without the derivative affix maya), viz. a modification; according to the received sense of the affix maya.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Why? Because of the use of the word mayaṭ (as a suffix) denoting modification. The phrase "Blissful One" (Ānandamaya, formed from a combination of ānanda, Bliss, and mayaṭ, made of) is to be understood as denoting a modification, as distinguished from the original word (Bliss) itself;footnote{In "He eats wheat with vegetables" what is meant is that the modification of wheat (e.g. bread) is being eaten with curries. Thus the original words may denote their modifications. So by a reverse process Ānandamaya denotes ānanda itself. The opponent denies this position.} for mayaṭ conveys the idea of modification here. Therefore the word Ānandamaya (made of Bliss), like the words annamaya (made of food) etc., conveys the sense of modification.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2050,7 +2570,7 @@ Because the word ānandamaya is understood to denote something different from th
 विकारशब्दात्। प्रकृतवचनादयमन्यः शब्दो विकारवचनः समधिगतः ‘आनन्दमयः’ इति, मयटो विकारार्थत्वात्।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **प्रकृतीति ।**  
 यथा ‘विकारे च प्रकृति-शब्दः’ इत्य्-अत्र शालि-विकारं भुङ्क्ते मुद्गविकारेणेत्यस्मिन्नर्थे शालीन्भुङ्क्ते मुद्गैर् इति प्रकृति-शब्दो विकारे प्रयुक्तः, तथा विकार-शब्दो ऽपि प्रकृतौ स्यादित्याशङ्क्य व्याचष्टे —  
@@ -2083,6 +2603,11 @@ Because the word ānandamaya is understood to denote something different from th
 ब्रह्मानन्दस्य मनुष्यत्वावधिषु पूर्व-स्थानेषु सुखाल्पत्वापेक्षं प्राचुर्यं न स्व-गत-दुःख-लेशापेक्षम् । अतो ब्रह्मण्यानन्दैक-रस्यं युक्तमित्य् अर्थः ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+आनन्दमयशब्दस्य विकारार्थकमयडन्तत्वात् कथं ब्रह्मणि वृत्तिरिति शङ्कासमाधानार्थमिदं सूत्रम् । ननु, ऽतत्प्रकृतवचने मयऽडिति प्रचुरतायां मयट् स्मर्यते । स इह भविष्यति तत् कथं मयडन्तस्य विकारार्थतामादाय ब्रह्मण्यनुपपत्तिराशङ्क्यत इति चेन्न । तत्प्रकृतवचने मयडिति सूत्रं वैयाकरणैरित्थं व्याख्यातम् । प्रथमासमर्थात् प्रातिपदिकात् प्रकृतस्य वचने प्रतिपादने विवक्षिते मयट् भवति । अत्र प्रकृत इत्येव सिद्धे वचनग्रहणाल्लोके मयडन्तैश्शब्दैः यादृशस्य प्रकृत्यर्थस्य प्रतिपादनं प्रसिद्धं, तत्त्वेन प्रकृत्यर्थस्य प्रतिपादने विवक्षिते मयट् भवतीति लभ्यते । लोके च प्राचुर्येण प्रस्तुते प्रकृत्यर्थे विवक्षित एव मयडन्तप्रयोगदर्शनात् प्राचुर्येण प्रस्तुतत्वं वचनग्रहणाल्लभ्यते । अस्मिंश्च पक्षे प्राचुर्येण प्रस्तुतत्वं प्रकृत्यर्थः । मयट् स्वार्थिक एव तदर्थद्योतकः । तस्य चोदाहरणं अपूपमयाः पर्वणि प्राचुर्येण प्रस्तुताः अपूपा इत्यर्थः । अस्तु वा प्राचुर्येण प्रस्तुतत्वं प्रत्ययार्थः । तथापि स विभक्त्यर्थसङ्ख्यावत् प्रकृत्यर्थविशेषणमेव व्युत्पत्तिवैचित्र्यात् । अपरस्तु प्रथमासमर्थात् प्रस्तुतत्वविशिष्टप्रकृत्यर्थसम्बन्धित्वेनान्यस्मिन्नर्थे गम्यमाने मयट् भवति । अस्मिंश्च पक्षे उच्यते अस्मिन्निति वचनमित्यधिकरणार्थल्युडन्तं वचनशब्दं स्वीकृत्यान्यपदार्थलम्भनं द्रष्टव्यम् । अन्नमयो यज्ञ इति तदुदाहरणम् । प्रस्तुतान्नाधिकरणीभूतो यज्ञ इति तदर्थः । अस्मिंश्च पक्षे न प्राचुर्यं प्रत्ययार्थः । अत्र पक्षद्वयेऽपि प्राचुर्ये-
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 इङ्गु सॊल्गिऱाऩ्, आऩन्दमयऩ् परमात्वाग इरुक्कमुडियादु एऩ्? विगारत्तैच् चॊल्लुम् सप्तत्तिऩाल् पिरगिरुदियैच् चॊल्लुम् वसऩत्तिऱ्कु वेऱायुळ्ळदाग विगारत्तैच् चॊल्वदाग इन्द सप्तम् अऱियप्पडुगिऱदु; आऩन्दमय ऎऩ्बदिलुळ्ळ ‘मय’ ऎऩ्बदऱ्कु विगारत्तै अर्त्तमागवुडैय तऩ्मै यिरुप्पदाल्।
@@ -2099,7 +2624,7 @@ Because the word ānandamaya is understood to denote something different from th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 'Ānandamaya' therefore denotes a modification, just as annamaya (consisting of food) and similar words do.
 </details>
@@ -2109,10 +2634,19 @@ Because the word ānandamaya is understood to denote something different from th
 तस्मादन्नमयादिशब्दवद्विकारविषय एवानन्दमयशब्द इति चेत् , न;
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 श्रुतेर् न सन्निधि-सहायतेत्युपसंहरति —  
 तस्माद् इति ॥ १३ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+ण प्रस्तुत: आनन्दः आनन्दमयः, प्रस्तुत: अस्मिन्नानन्द आनन्दमय इति वा प्रस्तुतत्वगर्भमानन्दं स्वीकृत्यैवानन्दमयपदं व्याख्येयम् । शाब्दे चोत्सर्गतः शाब्दमेव प्रस्तुतत्वं वक्तव्यम् । न चात्र पूर्वस्मिन् ग्रन्थे आनन्दः प्रस्तुत इति कथं ‘तत्प्रकृतवचन’ इति सूत्रेण मयट् भविष्यति । अतो विकारार्थ एव मयडित्याह—तस्मादन्नमयादिशब्दवद्विकारविषय एवायमानन्दमयशब्द इति । नन्वानशब्दाद्विकारार्थको मयण् प्राप्नोति । ‘मयडैतयोर्भाषायामभक्ष्याच्छादनयो’रिति सूत्रेण विकारावयवयोरर्थयोर्भाषायामेव मयद्विधानात् ‘नित्यं वृद्धशरादिभ्य’ इति सूत्रेण तदनन्तरपठितेन वृद्धेभ्यः शरादिभ्यश्च शरदर्भमृत्कुटीतृणसोमवल्बजेत्येवंरूपेभ्यः भाषायामेव तयोरर्थयोर्नित्यं विधानात् । ततश्च द्वयचश्छन्दसीति सूत्रेण प्राणमनश्शब्दयोरेव विकारार्थे मयड्भविष्यति । न तु अन्नरसविज्ञानानन्दशब्देभ्यः । ततश्चान्न मयादिशब्दवदित्येतदनुपपन्नमिति चेत्, उच्यते । ‘नित्यं वृद्धशरादिभ्य ’ इति सूत्रे नित्यग्रहणाच्छन्दसि विकारावयवयोरर्थयोर्मयट् भविष्यति । तद्धि न वृद्धेभ्यः शरादिभ्यश्च नित्यत्वसिद्ध्यर्थम् । पुनर्विधानबलादेव नित्यत्वसिद्धेः । न च ‘नित्यमेकाच’ इति व्याकरणान्तरम् । स्त्रययमित्यादि तदुदाहरणम् । योगविभागेन तदर्थसङ्ग्रहार्थमिह नित्यग्रहणमिति वाच्यम् । तथा सति शरादिगणे मृद्ग्रहणमनर्थकं स्यात् । ततस्तदेव व्याकरणन्तरानुसारेण सर्वेषामेकाचां उपलक्षणं सत् शरादित्वादेवैकाग्भ्यो मयट् नित्यं सम्पादयिष्यति । अतोऽतिरिच्यमानं नित्यग्रहणं भाषायां नित्यमेव ।
+
+छन्दसि तूदाहरणानुसारेण यथासम्भवं विकल्पेन मयट् भवतीति ज्ञापयति। नन्वेवमपि वृद्धेभ्यः शरादिभ्यश्च छन्दसि मयटो ज्ञापकं भविष्यति । ततश्चानन्दशब्दस्य वृद्धत्वात् ततोऽस्तु नाम । विज्ञानशब्दे तु कथमिति चेत्, उच्यते । अन्नरसमयशब्दे तावद्विकारार्थ एव मयडवश्यं स्वीकार्तव्यः । ‘अन्नात्पुरुष’ इति पूर्ववाक्यनिर्दिष्टान्नप्रभवत्वं रसद्वारकमिति व्युत्पादनार्थं हि ‘स वा एष पुरुषोऽन्नरसमय’ इति वाक्यम् । तत्र च नित्यग्रहणबलादेव मयट् सम्पादनीयः । अतस्तत् सामान्यापेक्षं ज्ञापकं भविष्यतिछन्दसि वृद्धेभ्यश्चावृद्धेभ्यश्च व्यवस्थितविकल्पेन मयट् भविष्यतीति । ततश्च विज्ञानमयेऽपि नित्यग्रहणेनैव मयट् भविष्यति । अथवा ‘तत आगत’ इत्यधिकारे ‘हेतुमनुष्येभ्योऽन्यतरस्यां रूप्य’ इति सूत्राद्धेतुग्रहणेऽनुवर्तमान मयट् चेति सूत्रम् । ततश्चायमर्थः । अपादानपञ्चम्यन्ताद्वस्तुगत्या हेतुप्रतिपादकाच्छब्दादागत इत्यर्थे मयट् भवति । ततश्चान्नरसाद्धेतोरगतोऽन्नरसमय इति । एवं विज्ञानानन्दशब्दाभ्यामपि मयट् द्रष्टव्यः । न चान्नमय इत्यादौ भृगुवल्ल्युक्तानामाधिदैविकानां कोशानां अन्नप्राणमनोविज्ञानानन्दशब्दैः प्रत्यभिज्ञानात्तद्विकारत्वं स्वीकृत्यान्नाद्धेतोरागत इति तद्धितविग्रहे ‘जनिकर्तुः प्रकृति’रिति सूत्रेण पञ्चमीं स्वीकृत्य मयडन्ततावक्तव्या । ततश्चागत इत्यस्योत्पन्न इत्यर्थः पर्यवस्यति । न च तदुत्पन्नस्तस्मान्मुख्यया वृत्त्या आगत इति वक्तुं शक्यत इति वाच्यम् । पाणिनिसूत्रे आगतत्वादिकं लोकबुद्ध्यनुसारेण गौणमुख्यसाधारणं विवक्षितम् ।
+
+अत एव ‘ध्रुवमपायेऽपादानमि’ति सूत्रे प्रागनभिव्यक्तं कार्यं व्यक्तीभवत् कारणाद्विश्लिष्यत इवेति चोरादिभ्यः चोत्पद्यमानं भयं तेभ्यो विश्लिष्टमिव भवतीति लोकबुद्ध्यनुसारेण ‘ध्रुवमपायेऽपादनमि’ति सूत्रेणैव तेभ्योऽपायं वैवक्षिकमादाय चोरादीनामपादानसंज्ञा भवतीति ‘भीत्रार्थानां भयहेतु’रित्यादिसूत्राणि महाभाष्ये प्रत्याख्यातानि । कारणाच्च कार्यस्यागतत्वं लोकप्रसिद्धमेव । श्रुतावपि कुतो जात इत्यर्थे कुत एतदागादिति प्रश्नो दृश्यते । ततश्च स्वोपजनभूतात् स्रुघ्नादेरेव यदा मुख्यमागमनं विवक्षितं, तदैव स्रुघ्नात् स्वोपजनभूतादागतः स्रौघ्नमय इत्यादावेव ‘तत आगत’ इत्यधिकारपठितेन मयट् चेतिसूत्रेण मयट्प्रत्ययः । नतूपादानभूतादुत्पत्तौ विकारस्य विवक्षितायां मयडिति निर्बन्धो निर्मूल एव । अत एव कवयः प्रयुञ्जते— ‘पित्र्यमंशमुपवीतलक्षणं मातृकं च धनुरूर्जितं दधदि’ति । अत्र हि ‘तत आगत’ इत्याधिकारपठितेन ‘पितुर्यच्चे’ति सूत्रेण पित्र्यमिति । न हि अत्र मुख्यमागनमुपवीतस्य विवक्षितम् । असम्भवात् । अपि तु पितृब्राह्मण्यप्रयुक्तत्वमात्रम् । एवं मातृकमित्यत्रापि अगताधिकारोयेण ऋतष्ठाञिति सूत्रेण ठञ्प्रत्ययो द्रष्टव्यः । अयं श्लोको जामदग्न्यविषयः । ततश्च ‘मयट् चेति सूत्रेणापि अन्नरसमयविज्ञानमयानन्दमयशब्दा विकारार्थपर्यवसिताः । प्राणमयमनोमयशब्दयोस्तु विकारार्थत्वे न काचिदनुपपत्तिः । ततश्च विकारप्रतिपादकस्यान्दमयशब्दस्य कथं ब्रह्मप्रतिपादकत्वमिति शङ्कार्थः । अन्नमयो यज्ञ इत्यन्नप्रचुर उच्यत इति ।
 </details>
 </details>
 
@@ -2129,7 +2663,7 @@ Because the word ānandamaya is understood to denote something different from th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 This objection is, however, not valid, because 'maya' is also used in the sense of abundance, i.e. denotes that where there is abundance of what the original word expresses.
 </details>
@@ -2139,7 +2673,7 @@ This objection is, however, not valid, because 'maya' is also used in the sense 
 प्राचुर्यार्थेऽपि मयटः स्मरणात् । ‘तत्प्रकृतवचने मयट्’ (पा. सू. ५। ४। २) इति हि प्रचुरतायामपि मयट् स्मर्यते;
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 तद् इति प्रथमासमर्थाच् छब्दात् प्राचुर्य-विशिष्टस्य प्रस्तुतस्य वचने ऽभिधाने गम्यमाने मयट्प्रत्ययो भवतीति सूत्रार्थः । अत्र वचन-ग्रहणात् प्रकृतस्य प्राचुर्य-वैशिष्ट्य-सिद्धिः, तादृशस्य लोके मयटो ऽभिधानात् , यथा 'अन्नमयो यज्ञः' इति । अत्र ह्यन्नं प्रचुरमस्मिन्नित्यन्न-शब्दः प्रथमाविभक्ति-शक्तस्तस्मान्मयट्यज्ञस्य प्रकृत्य्-अर्थान्नप्राचुर्य-वाची दृश्यते न शुद्ध-प्रकृत-वचन इति ध्येयम् ॥ १३ ॥
 </details>
@@ -2163,14 +2697,24 @@ This objection is, however, not valid, because 'maya' is also used in the sense 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 So, for instance, the phrase 'the sacrifice is annamaya' means 'the sacrifice is abounding in food' (not 'is some modification or product of food'). Thus here Brahman also, as abounding in bliss, is called ānandamaya.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: No, for in the Smṛti (i.e. Pāṇini's grammar V. iv. 21) it is mentioned that (the suffix) mayaṭ has also the sense of abundance. Thus in the aphorism, "Hence mayaṭ is used when the intention is to convey an abundance of the basic idea (contained in the word prefixed)", it is shown that mayaṭ is used to indicate abundance. As in the illustration, "Annamayo yajño bhavati—The sacrifice must have an abundance of food", annamaya means an abundance of food, so also Brahman, having an abundance of Bliss, is called ānandamaya (full of Bliss). And the plenitude of the Bliss of Brahman follows from the fact that (in the course of a graded evaluation of Bliss in the Taittirīya Upaniṣad), the start is made from the human plane, and then it is shown that the Bliss in each subsequent plane is a hundredfold of the preceding one, the Bliss of Brahman being unsurpassable (II. viii). Hence mayaṭ has the sense of abundance.
 </details>
 
 <details><summary>मूलम्</summary>
 
 यथा ‘अन्नमयो यज्ञः’ इत्यन्नप्रचुर उच्यते, एवमानन्दप्रचुरं ब्रह्मानन्दमयमुच्यते।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+ननु, यस्मिन् पक्षे प्राचुर्येण प्रस्तुतत्वं, न तत्र प्रकृत्यर्थभिन्नधर्मिपर्यन्तत्वम् । यस्मिंश्च प्रकृत्यर्थभिन्नपर्यन्तत्वं, न तत्र प्राचुर्यविशिष्टप्रस्तुतत्वम् । तत् कथमन्नप्रचुरो यज्ञ इति चेन्न । यथा वचनग्रहणात् प्राचुर्येण प्रस्तुतत्वं लभ्यते, तथा प्राचुर्येण प्रस्तुतमस्मिन्नित्यर्थोऽपि वर्णयितुं शक्यते । लोकप्रसिद्ध्यानुसारात् । यद्यपि लोकप्रसिद्ध्यनुसारेणाऽपि वृत्तिकारादिभिः ‘तत्प्रकृतवचन’ इत्यस्य प्राचुर्येण प्रस्तुते प्रकृत्यर्थे विवक्षित इत्येवार्थो दर्शितः । न तु तादृशप्रकृत्यर्थधर्मिपर्यन्तः, तथापि सम्भवदर्थान्तरमुदाहरणानुसारात् अस्तित्वित्यभिप्रायः । एवमानन्दप्रचुरं ब्रह्म आनन्दमयमुच्यत इति । न चानन्दस्य प्रस्तुतत्वासम्भवः । ‘सोऽश्नुते सर्वान् कामानिति ब्रह्मानन्दस्य प्रस्तुतत्वात् । न च तत्र मुक्तस्य सर्वकामावाप्तिरुच्यते । न तु तत्र ब्रह्मानन्दावाप्तिरुच्यत इति शंक्यम् । मुक्तस्य सर्वकामावाप्तिरपि ब्रह्मानन्दानुभव्रूपैव । न त्वन्यादृशी । न हि मुक्तेन तत्तत्पुरुषव्यवस्थिताः सर्वेऽपि असाधारण्येन सुखलवा अनुभूयन्त इति शक्यं वक्तुम् । अपि तु आनन्दावरणापगमे ब्रह्मानन्दस्वरूपभूतो मुक्तेनानुभूयते । सर्वे च लौकिकानन्दा वृत्त्यभिव्यक्तितारतम्योपेतब्रह्मानन्दस्वरूपा एव । ‘एतस्यैवानन्दस्यान्यानि भूतानि मात्रामुपजीवन्ती’ति श्रुतेः । ततश्च यथा ब्रह्मस्वरूपे अवगते तदात्मना स्वमवगतमिति एकविज्ञानेन सर्वविज्ञानमुपपाद्यते, तथा समस्तलौकिकानन्दानुस्यूते ब्रह्मस्वरूपेऽनुभूयमाने तदात्मना सर्वे आनन्दाः अनुभूता एव भवन्तीत्येवं सर्वकामावाप्तिर्मुक्तरस्य वर्णनीया ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2188,7 +2732,7 @@ So, for instance, the phrase 'the sacrifice is annamaya' means 'the sacrifice is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 That Brahman does abound in bliss follows from the passage (Taitt. Up. II, 8), where, after the bliss of each of the different classes of beings, beginning with man, has been declared to be a hundred times greater than the bliss of the immediately preceding class, the bliss of Brahman is finally proclaimed to be absolutely supreme.
 </details>
@@ -2196,6 +2740,11 @@ That Brahman does abound in bliss follows from the passage (Taitt. Up. II, 8), w
 <details><summary>मूलम्</summary>
 
 आनन्दप्रचुरत्वं च ब्रह्मणो मनुष्यत्वादारभ्योत्तरस्मिन्नुत्तरस्मिन्स्थाने शतगुण आनन्द इत्युक्त्वा ब्रह्मानन्दस्य निरतिशयत्वावधारणात्।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+ततश्चायमर्थः-ब्रह्मात्मनावस्थितो मुक्तः युगपत् सर्वान् कामान् काम्यन्त इति कामा आनन्दाः, तानश्नुते अनुभवति । अत एव वाक्यशेषे मानुषानन्दमारभ्य हिरण्यगर्भान्तस्यानन्दस्य प्रतिपर्यायमाम्नातेन ‘श्रोत्रियस्य चाकामहतस्ये’ति वाक्येन मुक्तप्राप्यत्वं निरूप्य तत् कथमित्यपेक्षायां ‘स यश्चायं पुरुषे । यश्चासावादित्ये । स एक’ इत्याद्यन्तपर्यायसङ्कलनया सर्वस्यानन्दस्य एकत्वमवधारितम् । एकत्वं च सर्वेषामानन्दानां ब्रह्मात्मना । ततश्च ब्रह्मानन्दमनुभवता मुक्तेन सर्वेऽप्यानन्दास्तदभिन्नतया अनुभूता एव भवन्तीति उपक्रान्ता सर्वकामावाप्तिरुपपादिता भवति । ततश्च लौकिकसर्वकामानुस्यूततया ब्रह्मानन्दस्य प्रस्तुतत्वात् प्राचुर्येण प्रस्तुतत्वं लभ्यते । प्राचुर्यं व्याप्त्या संश्लेष एव । न तु महत्त्वमुत्कर्षो वा, अनेकत्वं वा । महान् घट उत्कृष्टो घट इति विवक्षिते प्रचुरो घट इत्यप्रयोगात् सङ्ख्यया अनेकत्वाभावेऽपि व्याप्त्यभिप्रायेणैव यवागूमयी लवणमयमन्ने इति प्रयोगाच्च । ततश्चानन्दमयपदस्योभयथा सम्भवे प्रायपाठं बाधित्त्वोपक्रान्तसर्वान्तरत्वानुसारिणोपसंहारिकाभ्यासानुसारेण च प्राचुर्यार्थतैवाश्रयणीया ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2211,7 +2760,7 @@ That Brahman does abound in bliss follows from the passage (Taitt. Up. II, 8), w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Maya therefore denotes abundance.
 </details>
@@ -2221,14 +2770,14 @@ Maya therefore denotes abundance.
 तस्मात्प्राचुर्यार्थे मयट् ॥ १३ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 सूत्र-स्थचशब्दो ऽनुक्त-समुच्चयार्थ इति मत्वा व्याचष्टे  
 इतश् चेति ।  
 तच्चानुक्तं ब्रह्मानन्दस्य निरतिशयत्वावधारणं पूर्वम् उक्तम् ॥ १४ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 सूत्रस्थं चकारं व्याकरोति —  
 इतश् चेति ।
@@ -2249,14 +2798,110 @@ Maya therefore denotes abundance.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 14. And because he is declared to be the cause of it, (i.e. of bliss; therefore maya is to be taken as denoting abundance.)
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And because (Brahman) is declared to be the cause of it (the self consisting of bliss), Brahman cannot be taken as a part of it).
+
+तद्धेतुव्यपदेशात् Because (It) is declared to be the cause of it च and.
+
+Brahman is the cause of everything, even of "the self consisting of bliss", as also of the four earlier named ones, viz. the self consisting of food, vital force, mind, and understanding. "He projected all this whatever there is" (Taitt. 2. 6). The cause canot be a part of the effect.
 </details>
 
 <details><summary>मूलम्</summary>
 
 तद्धेतुव्यपदेशाच्च ॥ १४ ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+तमानन्दं प्रति ऽएष ह्येवानन्दयातिऽ (तै. २. ७) इति ब्रह्मणो हेतुत्वव्यपदेशादानन्दमयः पर एवेत्यर्थः ।
+इतश्च आनन्दमयः पर एवेत्याह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+प्राचुर्यात्प्राचुर्यार्थकत्वसंभवात् ।
+विनिगमकमाह-
+७ ] इत्यत्र ज्योतिस्तेज एव ऽ पादोऽस्य सर्वा भूतानि त्रिपादस्यामृतं दिवि ऽ ( छा० ३ ।
+१) इति च्छन्दसः सार्वार्म्यनिर्देशानुपपत्तेः । हि यस्मात् ‘एतं ह्येव बह्वृचा महत्युक्ये मीमांसन्त एतमग्नावध्वर्यव एतं महाव्रते छन्दोगाः’ [ऐत० आ० ३।
+
+‘एष ह्येवाऽऽनन्दयति’ [ तै० २ ।
+१) ‘मनोमयः प्राणशरीरो भारूपः सत्यः ’ (छा० ३ १४ । २) इत्यादौ सर्वं कार्यं ब्रह्म यतस्तज्जलान् । जायत इति जः, लीयत इति लः, अनिति जीवति सत्तास्फूर्त्यादिरूपजीवनवत्, जश्च लश्चांश्च जलांस्तस्य ब्रह्मणो जलान्ब्रह्मसंबन्धव्युत्पत्त्यादिविशिष्टमिति यावत् । इति सर्वं कार्यं ब्रह्मात्मकं यतोऽतः शान्तः सन्नुपासीत । क्रतुमयः, ध्यानमयः । यथाक्रतुर्यादृशविषयध्यानकस्तथा तादृशविषयविशिष्टः । इतोऽस्माल्लोकात् । प्रेत्य लोकान्तरं गत्वा । क्रतुं ध्यानम् । ध्यातव्यमाह—मनोमय इत्यादिना । क्रतुं कुर्वीतेति विहितं ध्यानमनूद्य तदङ्गतया शमगुणविधायके शान्त इत्यत्र सर्वमित्यादेर्हेतुमन्निगदार्थवादतया शान्तिस्तुतिपरत्वेन तादृशध्यानविषयतया ब्रह्मसमर्पकत्वाद्द्ध्यनस्योत्पत्तिशिष्टमनोमयाद्यवरुद्धत्वाच्च मनोमयत्वादिना जीव एवोपास्य इति प्रत्याह-
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - न्यायरक्षामणिः</summary>
+
+तद्धेतुव्यपदेशाच्च ।१४।
+
+‘इदं सर्वमसृजत यदिदं किञ्च’(बृ.१.२.५) इति सानन्दमयं विकारजातं प्रति
+ब्रह्मणस्स्रष्टृत्वोपदेशादपि ब्रह्म स्वप्राधान्येनैव प्रतिपाद्यम्। ननु
+सोऽप्यसञ्जातविरोध्यानन्दमयवाक्यानुसारेण कथञ्चिददृष्टद्वारा
+स्रष्टर्यानन्दमयेऽप्यवतिष्ठतामिति चेत्। मैवम्। ‘सोऽकामयत’(तै.२.६) इत्यारभ्य
+कामनापूर्वकसर्वप्रपञ्चस्रष्टृत्वप्रतिपादनात् , तस्य च तत्रान्वेतुमयोग्यत्वात्। इदञ्च
+तत्रान्वेतुमयोग्यत्वं सूत्रे ‘व्यपदेशात्’ इति व्युपसर्गेण लभ्यते। विशिष्टो ह्यपदेशो व्यपदेशः।
+स च जीवेऽन्वेतुमयोग्यः कामनापूर्वकत्वेन विशिष्टः स्रष्टृत्वनिर्देशः। चकारेण
+निगमनश्लोकस्यापि तत्रान्वेतुमयोग्यत्वं समुच्चीयते। न ह्यानन्दमये प्रियमोदादियुक्ततया
+लोकप्रसिद्धे निगमनश्लोकोक्तसत्त्वासत्त्वशङ्का अन्वेति। चकारेण ‘को ह्येवान्यात् कः
+प्राण्यात् यदेष आकाश आनन्दो न स्यात् एष ह्येवानन्दयाति’(तै.२.७) ‘भीषाऽस्माद्वातः
+पवते’(तै.२.८) इत्याद्युत्तरसन्दर्भगतसर्वप्राणिप्राणयितृत्वानन्दयितृत्वप्रशासितृत्वोपदेशा अपि
+समुच्चीयन्ते। एतेऽपि हि जीवेऽन्वेतुमयोग्याः। अतो बहुबाधस्यान्याय्यत्वात् आनन्दमयवाक्यस्यैव
+पुच्छपदमात्रलक्षणासाध्यं ब्रह्मप्राधान्यमभ्युपगन्तुं युक्तम्। वरं ह्यनेकवाक्यवैयर्थ्यात्
+प्रथमश्रुतस्यापि वाक्यस्य एकपदमात्रलक्षणासाध्यमन्यथाकरणम्। अत एव पूर्वतन्त्रे
+तत्सिद्ध्यधिकरणे (जै.सू.१.४) सृष्टिलिङ्गकमन्त्रोपधेयेष्टकावाचिनः सृष्टिशब्दस्य ,
+सृष्ट्यसृष्टिलिङ्गकमन्त्रोपधेयानां सप्तदशानामिष्टकानां प्रत्येकं स्तुतिः ‘यत् सप्तदशेष्टका
+उपदधाति’ इत्युपसंहारः इति बहुवाक्यशेषानुसारेण तासु सर्वास्विष्टकासु लक्षणा स्वीकृता।
+नन्वस्तु
+सदसत्त्वसन्देहयोग्यत्वकामनापूर्वकसानन्दमयसकलप्रपञ्चस्रष्टृत्वसर्वप्राणिप्राणयितृत्वादिलिङ्गैः
+उत्तरसन्दर्भस्सर्वोऽपि ब्रह्मपरः ; तत्प्रतिपाद्यस्य तथाभूतस्यैव ब्रह्मणः
+स्वसृज्यत्वस्वप्राणनीयत्वादिविशिष्टमानन्दमयं प्रति काल्पनिकमवयवत्वमस्तु , न हि
+मुख्यमवयवत्वमिहोच्यते ; जीवस्य वस्तुतो निरवयवत्वात् इति चेत्। भ्रान्तोऽसि। न हि
+वयमिह वस्तुविरोधं ब्रूमः येनोपासनार्थावयवत्वकल्पनोपदेशपरतया तत्समाधानं क्रियेत , किन्तु
+उत्तरसन्दर्भपर्यालोचनया प्राधान्येन ब्रह्मप्रतिपादकतयाऽवगतं यत् प्रकरणं तदेव
+अन्योपसर्जनतया तत् प्रतिपादयितुं न शक्नोतीति शब्दसामर्थ्यं ब्रूमः ।
+
+सूत्रे तच्छब्दः आनन्दमयपरः। आनन्दमयसूत्रे पुच्छब्रह्मलक्षकस्याप्यानन्दमयपदस्य मुख्यार्थतया
+तस्य शब्दसन्निधापितत्वात्। न च पूर्ववाक्यगतशब्दसन्निधापितस्यापि पूर्ववाक्यार्थान्वयिन
+एव सर्वनाम्ना परामर्श इति नियमोऽस्ति ‘त्रेधा तण्डुलान् विभजेत्’(तै.सं.२) इत्यत्र
+दार्शिकहविर्मात्रोपलक्षकस्य तण्डुलपदस्य वाच्यार्थानां तण्डुलत्वविशिष्टानां
+तद्वाक्यार्थानन्वयिनामपि ‘ये मध्यमाः’ इत्याद्युत्तरवाक्येषु यत्पदैः परामर्शदर्शनात् ।
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नालीकासनम्+++(=धनुः)+++ ईश्वरश् शिखरिणां +++(मेरुः)+++, तत्+++(→नालीकासनो ब्रह्मा)+++-कन्धरोत्थायिनो +++(वेदाः)+++  
+गन्धर्वाः+++(=अश्वाः)+++, पुनर् एतद्+++(→गन्धर्व)+++-अध्व-चरिते +++(सूर्या-चन्द्रमसौ)+++ चक्रे, तद्+++(→चक्र)+++-उद्धारकः +++(विष्णुः)+++ ।  
+पत्री+++(=बाणः)+++, तत्+++(→पत्रि=पक्षि)+++-प्रभु-वैरिणां परिवृढो +++(वासुकिः)+++ जीवा+++(=ज्या)+++ च यस्याभवत्  
+जीवान्तेवसतां रिपु-क्षय-विधौ देवाय तस्मै नमः ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+नालीकासनमीश्वरश्शिखरिणां तत्कन्धरोत्थायिनो  
+गन्धर्वाः पुनरेतदध्वचरिते चक्रे तदुद्धारकः ।  
+पत्री तत्प्रभुवैरिणां परिवृढो जीवा च यस्याभवत्  
+जीवान्तेवसतां रिपुक्षयविधौ देवाय तस्मै नमः ॥
+</details>
+
+इति श्लोके पूर्ववाक्यार्थानन्वयिनामपि तदेतत्पदैः परामर्शदर्शनाच्च। तथानियमाभ्युपगमेऽपि
+नानुपपत्तिः ; आनन्दमयसूत्रस्य द्वितीययोजनायामानन्दमयस्य वाक्यार्थान्वयित्वात्। इदमपि
+‘ब्रह्म पुच्छमभ्यासात्’ इति सूत्रे कर्तव्ये ‘आनन्दमयोऽभ्यासात्’ इति सूत्रकरणस्य प्रयोजनं यत्
+आनन्दमयस्यात्र सर्वनाम्ना परामर्शेन सूत्रलाघवलाभः। यद्यपि ‘इदं सर्वमसृजत’ इत्यत्र न
+आनन्दमयं प्रत्येव हेतुत्वव्यपदेशः, किन्तु चेतनाचेतनात्मकसकलप्रपञ्चं प्रति, न
+चाचेतनशरीरोपाध्यपेक्षां विना चेतनं प्रति साक्षात्स्रष्टृत्वमपि सम्भवति, तथाऽपि
+अचेतनोपाधिकमेव चेतनं प्रति स्रष्टृत्वं प्रदर्शयितुं तच्छब्देनाऽऽनन्दमयपरामर्शः कृतः।
+तत्प्रदर्शनं च सृष्टिवाक्यस्य जीवपरत्वशङ्कां अत्यन्तविरोधेन निरसितुं इत्यलं विस्तरेण।
+१.१.१४ ।
+
+सएवमुपसंहारगतबहुप्रमाणानुरोधेन प्रथमश्रुतस्याप्यानन्दमयवाक्यस्य ब्रह्मप्राधान्यं समर्थितम्।
+केचिद्वावदूकाः प्राथम्यस्य प्राबल्यहेतोर्न जघन्यबहुत्वेन उपमर्दोऽस्तीत्यपि प्रतिपन्नाः। अत
+एव पूर्वतन्त्रे ‘विप्रतिषिद्धधर्माणां समवाये भूयसां स्यात् सधर्मकत्वम्’(जै.सू.१२.२.२४) ‘मुख्यं
+वा पूर्वचोदनाल्लोकवत्’(जै.सू.१२.२.२५) इति सूत्रयोः पूर्वपक्षसिद्धान्तसूत्रतया ऐकाधिकरण्यं
+केचन कल्पयन्ति। तान् प्रति ‘तुष्यतु दुर्जनः’ इति न्यायेन अत्र परमोपक्रमानुसारेणापि
+आनन्दमयवाक्यस्य ब्रह्मप्राधान्यं सिध्यतीत्याह –
 </details>
 
 <details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
@@ -2275,9 +2920,14 @@ Maya therefore denotes abundance.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Maya must be understood to denote abundance, for that reason also that Scripture declares Brahman to be the cause of bliss, 'For he alone causes bliss' (Taitt. Up. II, 7).
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The suffix mayaṭ is used in the sense of abundance for the further reason that the Upaniṣadic text, "For this One indeed enlivens people" (Tai. II. vii. 1), declares Brahman as the source of Bliss. The word ānandayāti (in this text) means the same as ānandayati. One who delights others is known to be possessed of an abundance of Bliss, just as in the world a man who makes others rich is known to be abundantly rich. Thus since mayaṭ can be used in the sense of plenitude as well, the Blissful One must be the supreme Self.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2285,7 +2935,7 @@ Maya must be understood to denote abundance, for that reason also that Scripture
 इतश्च प्राचुर्यार्थे मयट्; यस्मादानन्दहेतुत्वं ब्रह्मणो व्यपदिशति श्रुतिः — ‘एष ह्येवानन्दयाति’ इति — आनन्दयतीत्यर्थः।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यस्माद् इति ।**  
 अवशिष्टं व्याकुर्वन्नितः-शब्दार्थं स्फुटयति —  
@@ -2333,7 +2983,7 @@ Maya must be understood to denote abundance, for that reason also that Scripture
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 For he who causes bliss must himself abound in bliss; just as we infer in ordinary life, that a man who enriches others must himself possess abundant wealth.
 </details>
@@ -2341,6 +2991,11 @@ For he who causes bliss must himself abound in bliss; just as we infer in ordina
 <details><summary>मूलम्</summary>
 
 यो ह्यन्यानानन्दयति स प्रचुरानन्द इति प्रसिद्धं भवति; यथा लोके योऽन्येषां धनिकत्वमापादयति स प्रचुरधन इति गम्यते, तद्वत्।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+‘आनन्दमयोऽभ्यासादि’ति सूत्रादानन्दपदमनुवृत्तं पूर्वसूत्रे प्राचुर्यादित्यत्र षष्ठ्यन्ततया विपरिणतं प्राचुर्यसम्बन्धिसमर्पकम् । तदर्थ इह सूत्रे तच्छब्देन परामृश्यत इत्याह—आनन्दहेतुत्वमिति । ननु, जीवं प्रति आनन्दहेतुत्वात् प्रचुरानन्दं ब्रह्मेति कथं सिध्यति । यथा हि प्रचुरधनोऽन्यान् धनवतः करोति, तथा निर्धनोऽपि तपस्वी अनुग्रहेणान्यान् धनवतः करोत्येवेति प्रकारद्वये लोकप्रतिपन्ने कथं धनिकदृष्टान्तेनानन्दहेतुत्वात् प्रचुरानन्दं ब्रह्मेत्याशङ्क्यानन्दमयशब्देन प्राचुर्यकोटेरवगमात् तत्र निर्णयापेक्षायां उत्तरवाक्यप्रवृत्तेर्निर्धनपुरुषानुग्रहलभ्यदृष्टान्तेनानुपस्थितार्थपरत्वकल्पनस्यान्याय्यत्वात् को ह्येवान्यात्कः प्राण्यात्। यदेष आकाश आनन्दो न स्यादिति व्यापकआनन्दस्यैव पूर्ववाक्ये निर्देशाच्च धनिकदृष्टान्तेनैवानन्दयातीतिवाक्यार्थो वर्णनीय इत्यभिप्रेत्य उपसंहरति — तस्मादिति ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2357,7 +3012,7 @@ For he who causes bliss must himself abound in bliss; just as we infer in ordina
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 As, therefore, maya may be taken to mean 'abundant,' the Self consisting of bliss is the highest Self.
 </details>
@@ -2380,9 +3035,18 @@ As, therefore, maya may be taken to mean 'abundant,' the Self consisting of blis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 15. Moreover (the ānandamaya is Brahman because) the same (Brahman) which had been referred to in the mantra is sung, (i.e. proclaimed in the Brāhmaṇa passage as the ānandamaya.)
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+Moreover that very Brahman which has been referred to in the Mantra portion is sung (in this Brâhmaṇa passage as the tail).
+
+मान्त्रवर्णिकम् That which has been referred to in the Mantra portion एव the very same च moreover गीयते is sung.
+
+The second chapter of the Taittiriya Upanishad begins, "He who knows Brahman attains the Highest . . . Brahman is Truth, Knowledge and Infinity." This very Brahman is finally declared to be the tail. Otherwise there would be a contradiction between the Mantra and Brâhmaṇa portions, which cannot be, for the Brâhmaṇas only explain what the Mantras declare. Therefore Brahman is the primary subject-matter and is not treated as a part of "the self consisting of bliss".
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2390,14 +3054,58 @@ As, therefore, maya may be taken to mean 'abundant,' the Self consisting of blis
 मान्त्रवर्णिकमेव च गीयते ॥ १५ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ऽब्रह्मविदाप्नोति परम्ऽ इत्युपक्रम्य ऽसत्यं ज्ञानमनन्तं ब्रह्मऽ (तै. २-१) इत्यस्मिन् मन्त्रे यत् सत्याद्यात्मकं सर्वान्तरं ज्ञेयत्वेनोक्तं तन्मान्त्रवर्णिकं ब्रह्मैव ऽआनन्दमयःऽ (तै. २-५) इति ब्राह्मणे गीयते, मन्त्रब्राह्मणयोरैकार्थ्यादित्यर्थः ।
+इतश्चानन्दमयः परो न जीव इत्याह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+चो हेतौ । यतः ‘सत्यं ज्ञानमनन्तं ब्रह्म’ [ तै० २ ।
+जीवस्यापि कदाचिदानन्दहेतुत्वादिंसंभवस्तत्राऽऽह-
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - न्यायरक्षामणिः</summary>
+
+मान्त्रवर्णिकमेव च गीयते। १५ ।
+
+यत् ‘सत्यं ज्ञानमनन्तं ब्रह्म’(तै.२.२.१) इति मन्त्रवर्णे स्वप्रधानतया प्रकृतं ब्रह्म, यच्च
+‘तस्माद्वा एतस्मादात्मन आकाशस्संभूतः’(तै.२.२.१) इत्यादितदुत्तरसन्दर्भे ‘तस्मात्’ इति
+प्रकृतवाचिना तच्छब्देनानुकृष्य आकाशादिसकलप्रपञ्चकारणत्वेन उपवर्णितम् , तदेव इह ‘ब्रह्म
+पुच्छं प्रतिष्ठा’ इति ब्रह्मपदेन गीयत इति तस्यैव स्वप्राधान्यं युक्तम् ;
+स्वप्रधानमान्त्रवर्णिकब्रह्मोपस्थापकप्रथमश्रुतब्रह्मपदानुसारेण चरमश्रुतस्यानन्दमयवाक्यस्य
+नेयत्वात्। ननु मन्त्रवर्णे ब्रह्मण इव ‘आत्मन आकाशस्सम्भूतः’ इत्यत्र आत्मनः प्राधान्यावगमात्
+आत्मशब्दनिर्दिष्ट आनन्दमयः प्रधानं कुतो न स्यात् इति शङ्कानिरासार्थमेवकारः सूत्रे प्रयुक्तः
+\| मान्त्रवर्णिकस्य ब्रह्मण एव प्राधान्यमनुसरणीयम् ; उपक्रमगतत्वात्, न तु
+तदनन्तरश्रुतस्यात्मनः इति भावः ।
+
+यद्यपि ‘अभ्यासात्’ इति हेतुनैव मन्त्रगतमपि ब्रह्मपदं क्रोडीकर्तुं शक्यम्, तथाऽपि
+‘ब्रह्मविदाप्नोति परम्’ इत्येतदनन्तरं किं तत् ब्रह्मेति जिज्ञासायां लक्षणमुखेन तन्निर्धारणाय
+प्रवृत्तो मन्त्रस्तावत् ब्रह्मप्रधानः। तदेव च ब्रह्म ‘तस्माद्वा एतस्मात्’ इत्यनन्तरसन्दर्भे
+सर्वनाम्नाऽनुकृष्टं सत् इहापि ‘ब्रह्म पुच्छं प्रतिष्ठा’ इति स्वशब्देन निर्दिश्यते इति
+पूर्वसन्दर्भप्रवृत्तिपर्यालोचनया प्रकरणस्य ब्रह्मप्राधान्यस्फुटीकरणाय मान्त्रवर्णिकसूत्रम्।
+१.१.१५ ।
+
+स्यादेतत् – ‘ब्रह्मविदाप्नोति परम्’(तै.२.१.१) इत्यादिपूर्वसन्दर्भस्य ‘असन्नेव स
+भवति’(तै.२.६.१) इत्याद्युत्तरसन्दर्भस्य च ब्रह्मप्राधान्येऽपि आनन्दमयवाक्यस्य
+आनन्दमयप्राधान्यं तत्र ब्रह्मणः कल्पितपुच्छभावेन उपसर्जनत्वं चास्तु। शालावत्यप्रश्ने ‘अस्य
+लोकस्य का गतिरिति आकाश इति होवाच’(छा.१.९.१) इत्यादिपूर्वसन्दर्भस्य ‘स
+एषोऽनन्तः’(छा.१.९.२) इत्युत्तरसन्दर्भस्य च ब्रह्मप्राधान्येऽपि ‘स एष परोवरीयानुद्गीथः’
+इति मध्यगते वाक्ये उद्गीथस्योपास्यस्य प्राधान्यं तत्र ब्रह्मणो दृष्टिविशेषणतया
+उपसर्जनत्वमिति दर्शनात्। तद्वदिहापि ब्रह्मपरयोः
+पूर्वापरसन्दर्भयोरुपास्योपसर्जनब्रह्मगतजगत्कारणत्वादिगुणसमर्पकतया वाक्यैकवाक्यतोपपत्तेः
+इत्याशङ्क्याह –
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अपि च मन्त्र-ब्राह्मणयोर् उपेयोपाय-भूतयोः सम्प्रतिपत्तेर्ब्रह्मैवानन्दमय-पदार्थः । मन्त्रे हि पुनः पुनः “अन्यो ऽन्तर आत्मा”(तै. उ. २ । ५ । १) इति पर-ब्रह्मण्यान्तरत्व-श्रवणात् , तस्यैव च “अन्यो ऽन्तर आत्मानन्दमयः” इति ब्राह्मणे प्रत्यभिज्ञानात् , परब्रह्मैवानन्दमयमित्याह सूत्र-कारः -  
 मान्त्र-वर्णिकम् एव च गीयते ।  
 मान्त्र-वर्णिकम् एव परं ब्रह्म ब्राह्मणेऽप्यानन्दमय इति गीयत इति ॥ १५ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **मान्त्रेति ।**  
 आनन्दमयस्य ब्रह्मत्वे लिङ्गम् उक्त्वा प्रकरणम् आह  
@@ -2418,7 +3126,7 @@ As, therefore, maya may be taken to mean 'abundant,' the Self consisting of blis
 न चेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 चशब्दार्थम् आह —  
 इतश् चेति ।
@@ -2454,14 +3162,19 @@ As, therefore, maya may be taken to mean 'abundant,' the Self consisting of blis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 The Self, consisting of joy, is the highest Brahman for the following reason also [fn_111]. On the introductory words 'he who knows Brahman attains the highest' (Taitt. Up. II, 1), there follows a mantra proclaiming that Brahman, which forms the general topic of the chapter, possesses the qualities of true existence, intelligence, infinity; after that it is said that from Brahman there sprang at first the ether and then all other moving and non-moving things, and that, entering into the beings which it had emitted, Brahman stays in the recess, inmost of all; thereupon, for its better comprehension, the series of the different Selfs ('different from this is the inner Self,' &c.) are enumerated, and then finally the same Brahman which the mantra had proclaimed, is again proclaimed in the passage under discussion, 'different from this is the other inner Self, which consists of bliss.'
 </details>
 
-<details><summary>Translation - Notes</summary>
+<details><summary>Thibaut - Note</summary>
 
 [fn_111]: 68:1 The previous proofs were founded on linga; the argument which is now propounded is founded on prakaraṇa.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The Blissful One must be the supreme Self for this additional reason: After commencing with the sentence, "A knower of Brahman attains the Highest" (Tai. II. i. 1), the very Brahman that was introduced in the mantra text, "Brahman is Truth, Knowledge, Infinite" (ibid.), as distinguished by such characteristics as "truth, knowledge, infinity", is spoken of in the brāhmaṇa portion. That very Brahman from which the elements, counting from space, emanate, that Brahman which creates the beings and then entering into them dwells in their hearts as the inmost Self of all, that Brahman for the sake of whose knowledge a topic has been pursued by saying "another internal self", "another internal self", and so on (Tai. II. ii-v)—that very Brahman is declared in that mantra portion, and that very Brahman is spoken of in the brāhmaṇa portion by the text, "There is another self called the Blissful One who is inside this" (Tai. II. v. 2). It is proper that the mantra and brāhmaṇa (portions) should bear the same meaning, for they are never contradictory. Otherwise it will lead to the fault of abandoning the topic under discussion and starting with something not under consideration. Not that any self is mentioned as dwelling inside the Blissful One as is done in the case of the food-self etc. And "that knowledge gathered by Bhṛgu and imparted by Varuṇa" (Tai. III. vi) relates to this only. Therefore the Blissful One must be the supreme Self.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2469,7 +3182,7 @@ The Self, consisting of joy, is the highest Brahman for the following reason als
 इतश्चानन्दमयः पर एवात्मा; यस्मात् ‘ब्रह्मविदाप्नोति परम्’ (तै. उ. २। १। १) इत्युपक्रम्य, ‘सत्यं ज्ञानमनन्तं ब्रह्म’ (तै. उ. २। १। १) इत्यस्मिन्मन्त्रे यत् प्रकृतं ब्रह्म सत्यज्ञानानन्तविशेषणैर्निर्धारितम् , यस्मादाकाशादिक्रमेण स्थावरजङ्गमानि भूतान्यजायन्त, यच्च भूतानि सृष्ट्वा तान्यनुप्रविश्य गुहायामवस्थितं सर्वान्तरम् , यस्य विज्ञानाय ‘अन्योऽन्तर आत्मा’ ‘अन्योऽन्तर आत्मा’ इति प्रक्रान्तम् , तन्मान्त्रवर्णिकमेव ब्रह्मेह गीयते — ‘अन्योऽन्तर आत्मानन्दमयः’ (तै. उ. २। ५। १) इति।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यस्माद् इति ।**  
 तद् एव हेत्वन्तरम् आह —  
@@ -2503,6 +3216,12 @@ The Self, consisting of joy, is the highest Brahman for the following reason als
 अन्नमयादीनामनात्मत्वेऽप्य-विरोधवद् इहापि स्याद् इत्याशङ्क्याह —  
 नचेति ।  
 ब्रह्मणस् तदान्तरत्वं पुच्छ-श्रुतिहतम् इति भावः ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+ननु, सूत्रे ‘सत्यं ज्ञानमि’ति मन्त्रे निर्दिष्टो गुहानिहित एवात्मा आनन्दमय इत्युक्तम् । तद्व्याख्यानावसरे ‘सत्यं ज्ञान’मिति मन्त्र एवोदाहर्तव्यः । किमर्थं ब्रह्मविदाप्नोतीति परमोक्रमः । यस्मादाकाशादी’ति वाक्येन मन्त्रानन्तराम्नातं ‘तस्माद्वा एतस्मादि’ति वा किमर्थं संगृहीतम् । यच्च भूतानि सृष्ट्वेति ‘सोऽकामयते’ त्याद्यौपसंहारिकार्थग्रहणं वा किमर्थं कृतम् । किमर्थं च यस्य विज्ञानाय ‘अन्योन्तर आत्मे’ति कोशवाक्यार्थसङ्ग्रहः । उच्यते—परमोपक्रमोपन्यासः तस्यार्थान्तरपरत्वे ‘तदेषाभ्युक्तेति तस्मिन्नर्थ उदाहृतस्य मन्त्रस्यापि अर्थान्तरपरता भवेदिति शङ्कानिवारणार्थः । मन्त्राम्नातमेवात्मस्वरूपमानन्दमयवाक्ये गृह्यत इति कथं सृष्टिवाक्यैःभूयोभिर्व्यवधानादिति शङ्कायामसम्बन्धिपदव्यवधानमेवानुवृत्तिविघातकम् । सृष्टिवाक्यं तु न तथा। मन्त्रगतानन्तपदव्याख्यानार्थत्वात् । आनन्त्यं हि वस्तुपरिच्छेदराहित्येन निर्वहणीयम् । ततश्च वियदादेर्वस्तुनो विद्यमानत्वात्तत्परिच्छेदे कथं ब्रह्मण आनन्त्यमिति शङ्कायां वियदादेर्ब्रह्मविवर्तत्वात् न परिच्छेदो वस्तुतोऽस्तीति प्रतिपादयितुं वियदादिसृष्टिराम्नातेति नासम्बन्धिपदव्यवधानमिति सृष्टिवाक्योपन्यासेन दर्शितम् । एवं कोशवाक्यमपि उपक्रान्तगुहानिहितत्वव्युत्पादनार्थमिति न तदप्यसम्बन्धिपदमिति न तेन व्यवधाने दोषः । यथा प्रागनुपक्रान्तमेव ‘सोऽकामयते’त्यादिना प्रतिपाद्यते, तथानन्दमयवाक्येनापि कुतो न प्रतिपाद्यत इति शङ्कायां तेनाप्यानन्त्यनिरूपणार्थं प्राक्सङ्ग्रहेण ‘तस्माद्वा एतस्मादि’ त्यनेन प्रतिपादिता या सृष्टिः सैवेह विस्तरेण प्रतिपाद्यत इति द्योतनाय ‘सोऽकामयते’त्यादिवाक्यसङ्ग्रहः । तथा च सर्वापीयं वल्ली ‘ब्रह्मविदाप्नोति पर’मिति सङ्ग्रहवाक्यस्य व्याख्यानभूतं ‘सत्यं ज्ञान’मित्यादिमन्त्रं व्याख्यातुं प्रवृत्ता । सङ्ग्रहे हि ब्रह्मविदाप्नोति परमिति वेद्यवेदनफलेषु संगृहीतेषु सत्यं ज्ञानमित्यनेन वेद्यं, तदेव गुहानिहितं यो वेदेति वेदनं, ‘सोऽश्नुते सर्वान्कामानिति च फलं प्रतिपाद्यते मन्त्रेण। तत्र मन्त्राम्नातगुहानिहितस्यानन्दमये पर्यवसानात् स एव ब्रह्मेति पर्यवस्यति । ततश्चानन्दमयस्य ब्रह्मत्वाभावे कोशवाक्यमनर्थकमेव स्यात् । तदाह--अन्यथेति । मान्त्रवर्णिकमेव चेत्यत्र चशब्दार्थमाह-एतन्निष्ठैव चेति । तत्र चोपक्रान्तस्याधीहि भगवो ब्रह्मेत्यस्यानन्दो ब्रह्मेति व्यजानादिति पञ्चमे पर्याये पर्यवसानस्य दर्शितत्त्वादिहापि पञ्चमपर्यायाम्नात आनन्दमयो ब्रह्मेति सिध्यतीति भावः ।
+नन्वानन्दमयस्याभ्यासात् ब्रह्मत्वमुक्तमसङ्गतम् । सोऽकामयतेत्युत्तरसन्दर्भस्य ब्रह्मपुच्छं प्रतिष्ठेत्यनेनैव सम्बन्धोपपत्तेः वक्ष्यमाणगुणविशिष्टब्रह्मपुच्छकत्वेन जीवस्यानन्दमयस्यैव उपासनसम्भवात् । अस्तु वा स्त्रष्टृत्वादेरानन्दमय एवान्वयः । तस्य जीवत्वेऽप्यदृष्टद्वारा तत्सम्भवात्। निरतिशयानन्दत्वादिकमपि शास्त्रदृष्ट्या तूपदेशो वामदेववदिति भविष्यति । तन्निवारणार्थं-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2539,7 +3258,7 @@ The Self, consisting of joy, is the highest Brahman for the following reason als
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 To assume that a mantra and the Brāhmaṇa passage belonging to it have the same sense is only proper, on account of the absence of contradiction (which results therefrom);
 </details>
@@ -2562,7 +3281,7 @@ To assume that a mantra and the Brāhmaṇa passage belonging to it have the sam
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 for otherwise we should be driven to the unwelcome inference that the text drops the topic once started, and turns to an altogether new subject.
 </details>
@@ -2585,12 +3304,12 @@ for otherwise we should be driven to the unwelcome inference that the text drops
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Nor is there mentioned a further inner Self different from the Self consisting of bliss, as in the case of the Self consisting of food, &c. [fn_112]
 </details>
 
-<details><summary>Translation - Notes</summary>
+<details><summary>Thibaut - Note</summary>
 
 [fn_112]: 68:2 While, in the case of the Selfs consisting of food and so on, a further inner Self is duly mentioned each time. It cannot, therefore, be concluded that the Selfs consisting of food, &c., are likewise identical with the highest Self referred to in the mantra.
 </details>
@@ -2618,7 +3337,7 @@ Nor is there mentioned a further inner Self different from the Self consisting o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 On the same (i.e. the Self consisting of bliss) is founded, 'This same knowledge of Bhr̥gu and Varuṇa; he understood that bliss is Brahman' (Taitt. Up. III, 6).
 </details>
@@ -2628,13 +3347,13 @@ On the same (i.e. the Self consisting of bliss) is founded, 'This same knowledge
 एतन्निष्ठैव च ‘सैषा भार्गवी वारुणी विद्या’ (तै. उ. ३। ६। १) — ‘आनन्दो ब्रह्मेति व्यजानात्’ (तै. उ. ३। ६। १) इति।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 किञ्च भृगवे प्रोक्ता, वरुणेनोपदिष्टा भृगु-वल्ली पञ्चमपर्याय-स्थानन्दे प्रतिष्ठिता । तत्र स्थान-न्यायेन तद् एकार्थ-ब्रह्म-वल्ल्या आनन्दमये निष्ठेत्याह  
 एतन्-निष्ठैवेति ॥ १५ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 किञ्च भृगुवल्ल्यां पञ्चमपर्यायेणोपसंहारात् तस्य ब्रह्मार्थत्ववद् अत्रापि तस्य स्थानात् तद् अर्थतेत्याह —  
 एतन्-निष्ठेति ।
@@ -2653,7 +3372,7 @@ On the same (i.e. the Self consisting of bliss) is founded, 'This same knowledge
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Therefore the Self consisting of bliss is the highest Self.
 </details>
@@ -2663,7 +3382,7 @@ Therefore the Self consisting of bliss is the highest Self.
 तस्मादानन्दमयः पर एवात्मा ॥ १५ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 प्रकरणादि-सिद्धमर्थमुपसंहरति —  
 तस्माद् इति ॥ १५ ॥
@@ -2684,9 +3403,18 @@ Therefore the Self consisting of bliss is the highest Self.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 16. (The Self consisting of bliss is the highest Self,) not the other (i.e. the individual Soul), on account of the impossibility (of the latter assumption).
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(Brahman and) not the other (the individual soul, is meant here) on account of the impossibility (of that assumption).
+
+न Not इतरः the other (Jiva) अनुपपत्तेः on account of impossibility.
+
+He who is referred to in the passage, "The self consisting of bliss" etc. is said to be the creator of everything. 'He projected all this whatever there is" (Taitt. 2. 6). This the individual soul cannot possibly do and so is not referred to in the passage, "The self consisting of bliss" etc.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2694,7 +3422,42 @@ Therefore the Self consisting of bliss is the highest Self.
 नेतरोऽनुपपत्तेः ॥ १६ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ईश्वरादितरो नानन्दमयः, कुतः, अनुपपत्तेः ऽसोऽकामयत बहु स्यां प्रजायंयऽ (तै. २-६) इत्यादिश्रूयमाणस्य सृष्टेः प्राक् कामयितृत्वसृष्ट्यात्मकत्वादेरनुपपत्तेरित्यर्थः ।
+इतश्चानन्दमयो न जीव इत्याह-
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+इतरो जीवो नाऽऽनन्दमयः ‘स तपस्तप्त्वा । इदं सर्वमसृजत’ [ तै० २ ।
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - न्यायरक्षामणिः</summary>
+
+नेतरोऽनुपपत्तेः ।१६।
+
+इतर आनन्दमयः न प्राधान्येन प्रतिपाद्यः। उद्गीथविद्यायां ‘ओमित्येतदक्षरमुद्गीथमुपासीत
+ओमिति ह्युद्गायति तस्योपव्याख्यानं, खल्वेतस्यैवाक्षरस्य उपव्याख्यानम्’(छा.२.२.२)
+इत्यादिमहाप्रकरणानुसारेण ‘त्रयो होद्गीथे कुशला बभूवुः’(छा.१.८.१)
+इत्यवान्तरप्रक्रमानुसारेण च अवगतोद्गीथप्राधान्यनिर्वाहाय आकाशवाक्यस्य
+उपास्योद्गीथविशेषणब्रह्मब्रह्मगुणसमर्पणार्थत्वोपपत्तावपि अत्र
+उपक्रमोपसंहारावगतब्रह्मप्राधान्यविरोधेन
+उपास्यानन्दमयविशेषणगतगुणसमर्पणार्थत्वकल्पनाऽनुपपत्तेः। १.१.१६।
+
+अथापि स्यात् – छान्दोग्ये ‘गायत्री वा इदं सर्वं भूतम्’(छा.३.१२.१) इत्यारभ्य ‘अथ यदतः
+परो दिवो ज्योतिर्दीप्यते विश्वतः पृष्ठेषु सर्वतः पृष्ठेष्वनुत्तमेषूत्तमेषु लोकेषु’(छा.३.१३.७)
+इत्यन्तस्य पूर्वसन्दर्भस्य ‘सर्वं खल्विदं ब्रह्म’(छा.३.१४.१) इत्याद्युत्तरसन्दर्भस्य च
+ब्रह्मप्राधान्येऽपि मध्ये ‘इदं वाव तत् यदिदमस्मिन्नन्तः पुरुषे ज्योतिः’(छा.३.१३.७)
+इत्यादिवाक्ये कौक्षेयज्योतिष उपास्यस्य प्राधान्यम् , तत्र ब्रह्मणो दृष्टिविशेषणतयोपसर्जनत्वं
+च दृष्टम्। तद्वदिहापि पूर्वापरसन्दर्भयोर्ब्रह्मप्राधान्येऽप्यानन्दमयवाक्ये ब्रह्मणः पुच्छभावेन
+उपसर्जनत्वमस्तु ; क्वचिद्वाक्ये उपसर्जनत्वस्य अन्यत्र प्राधान्याविरोधित्वात् इत्याशङ्क्य ,
+गायत्रीवाक्ये प्रकृतस्य सगुणब्रह्मणः कौक्षेयज्योतीरूपोपास्यं प्रति विशेषणत्वसम्भवेऽपि
+‘ब्रह्मविदाप्नोति परम्’(तै.२.१.१) इत्यस्मिन् प्रकरणे प्रतिपाद्यस्य ज्ञेयस्य शुद्धब्रह्मणः
+उपास्यमानन्दमयं प्रति विशेषणत्वं न सम्भवतीति विशेषमभिप्रेत्याह –
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **इतश् चेति ।**  
 पूर्व-सूत्रस्थं च कारमाकृष्य सूत्रस्य हेत्वन्तर-परत्वम् आह —  
@@ -2719,9 +3482,14 @@ Therefore the Self consisting of bliss is the highest Self.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 And for the following reason also the Self consisting of bliss is the highest Self only, not the other, i.e. the one which is other than the Lord, i.e. the transmigrating individual soul.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+For this additional reason, the Blissful One, and not the other, must be the supreme Self. "The other" is the transmigrating being which is different from God, that is to say, the individual soul. The individual soul is not meant by the term Blissful One.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2729,12 +3497,12 @@ And for the following reason also the Self consisting of bliss is the highest Se
 इतश्चानन्दमयः पर एवात्मा, नेतरः; इतर ईश्वरादन्यः संसारी जीव इत्यर्थः।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 स ईश्वरः तपः सृष्ट्या लोचनमतप्यत कृतवानित्यर्थः । अभिध्यानं कामना । 'बहु स्याम्' इत्य् अव्यतिरेकः ॥ १६ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 तस्यापि वैषयिक-विविधानन्दभाक्त्वात्तच्छब्दत्वं किं न स्याद् इत्याह —  
 कस्माद् इति ।
@@ -2766,7 +3534,7 @@ And for the following reason also the Self consisting of bliss is the highest Se
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 The personal soul cannot be denoted by the term 'the one consisting of bliss.'
 </details>
@@ -2774,6 +3542,11 @@ The personal soul cannot be denoted by the term 'the one consisting of bliss.'
 <details><summary>मूलम्</summary>
 
 न जीव आनन्दमयशब्देनाभिधीयते।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+आनन्दमयं हि प्रकृत्येति ! ततश्च सोऽकामयतेत्यादिपुल्लिङ्गयुक्तसर्वनाम्ना ब्रह्मणः परामर्शासम्भवात् तथा निर्दिष्टानन्दमय एव परामृश्यते । न च तस्यापि अदृष्टद्वारा कारणत्वं भवतीति शङ्कनीयम् । कामनावूर्वकस्त्रष्टृत्वाम्नानात् तदाह-प्राक्छरीरोत्पत्तेरभिध्यानमिति । सृज्यविषयकामनाभिध्यानम् । न च शास्त्रदृष्ट्या तत्सर्वं जीव एव सम्भवतीति शङ्कनीयम् । तथा सत्यानन्दमयशब्दोऽपि शास्त्रीयं यज्जीवस्य ब्रह्मात्मकं स्वरूपं, तत्पर एवास्तु । न जीवपर इति भावः।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2789,7 +3562,12 @@ The personal soul cannot be denoted by the term 'the one consisting of bliss.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
+
+Why?
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Why?
 </details>
@@ -2807,7 +3585,7 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 On account of the impossibility.
 </details>
@@ -2817,14 +3595,14 @@ On account of the impossibility.
 अनुपपत्तेः।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अपि चानन्दमयं प्रकृत्य शरीराद्य्-उत्पत्तेः प्राक्स्रष्टृत्व-श्रवणात् , “बहु स्याम्”(छा. उ. ६ । २ । ३) इति च सृज्यमानानां स्रष्टुर् आनन्दमयाद् अभेद-श्रवणात् , आनन्दमयः पर एवेत्याह । सूत्रम् -  
 नेतरो ऽनुपपत्तेः ।  
 नेतरो जीव आनन्दमयः, तस्यानुपपत्तेर् इति ॥ १६ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अनुपपत्तिर् इति ।**  
 हेतुम् आदाय व्याकर्तुं भूमिकां करोति —  
@@ -2850,7 +3628,7 @@ On account of the impossibility.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 For Scripture says, with reference to the Self consisting of bliss, 'He wished, may I be many, may I grow forth. He brooded over himself. After he had thus brooded, he sent forth whatever there is.'
 </details>
@@ -2876,9 +3654,14 @@ For Scripture says, with reference to the Self consisting of bliss, 'He wished, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Here, the desire arising before the origination of a body, &c., the non-separation of the effects created from the creator, and the creation of all effects whatever, cannot possibly belong to any Self different from the highest Self.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Because of illogicality. Relating to the Blissful One, it is stated in the Upaniṣad, "He wished, 'Let me become many, let me be born'. He undertook a deliberation. Having deliberated, He created all this that exists" (Tai. II. vi. 1). The deliberation before the creation of body etc., the non-difference of the things created from the creator, and the creation of all the modifications mentioned in that text cannot be justifiable for any one other than the supreme Self.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2901,9 +3684,18 @@ Here, the desire arising before the origination of a body, &c., the non-separati
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 17. And on account of the declaration of the difference (of the two, the ānandamaya cannot be the transmigrating soul).
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And on account of the declaration of difference (between the two, i.e. the one referred to in the passage, "The self consisting of bliss" etc. and the individual soul, the latter cannot be the one referred to in the passage).
+
+भेदव्यपदेशात् On account of the declaration of difference च and.
+
+That which is referred to in the passage, "The self consisting of bliss" etc. is said to be of the essence of flavour, attaining which the individual soul is blissful. "It (That which is referred to in the passage, "The self consisting of bliss" etc.) is flavour; only after attaining (this essence of) flavour is this (soul) blissful" (Taitt. 2. 7). Now that which is attained and the attainer cannot be the same. So the individual soul is not referred to in that passage under discussion.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2911,12 +3703,117 @@ Here, the desire arising before the origination of a body, &c., the non-separati
 भेदव्यपदेशाच्च ॥ १७ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ऽरसो वै सः। रसं ह्येवायं लब्ध्वानन्दी भवतिऽ (तै. २-७) इति लब्धृलब्धव्यत्वेन जीवानन्दमययोर्भेदेन व्यपदिश्यमानत्वादित्यर्थः ।
+ननु तर्ह्यानन्दमयशब्देन प्रधानमुच्यतां, तत्राह-
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+‘रसो वै सः । रसꣳ ह्येवायं लब्ध्वाऽऽनन्दी भवति’ [ तै० २ ।
+प्रधानं एव कथंचिन्मन्त्रादिप्रतिपाद्यत्वमस्तु तत्राऽऽह-
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - न्यायरक्षामणिः</summary>
+
+भेदव्यपदेशाच्च ।१७।
+
+भेदविरोधी अपदेशो भेदव्यपदेशः भेदप्रपञ्चमिथ्यात्वपर्यवसायी ‘यतो वाचो निवर्तन्ते अप्राप्य
+मनसा सह आनन्दं ब्रह्मणो विद्वान् न बिभेति कुतश्चन’(तै.२.४.१) इत्युपदेशः , तद्विरोधात्
+प्रियाद्यवयवयुक्तस्सविशेष आनन्दमय उपास्यो न प्रतिपाद्यः ; निर्विशेषस्य मुमुक्षुज्ञेयस्य
+कल्पितपुच्छभावेन उपास्यं सविशेषं प्रति विशेषणत्वायोगात् , किन्तु ज्ञेयं निर्विशेषं पुच्छब्रह्मैव
+प्रतिपाद्यम् ।
+
+ननु ‘यतो वाचो निवर्तन्ते अप्राप्य मनसा सह’ इत्याद्युपदेशः कथं प्रपञ्चमिथ्यात्वपर्यवसायी।
+
+उच्यते – इदं हि प्रकरणमध्यारोपापवादाभ्यां निष्प्रपञ्चब्रह्मस्वरूपनिष्कर्षार्थम्। तथा हि –
+उपक्रमे तावत् ‘ब्रह्मविदाप्नोति परम्’(तै.२.१.१) इति ब्रह्मविदः तद्भावापत्तिलक्षणा
+मुक्तिरुक्ता , न तु तत्प्राप्तिलक्षणा। बृहदारण्यके ‘स यदाह असतो मा सद्गमयेति , मृत्युर्वा
+असत् सदमृतं , मृत्योर्माऽमृतं गमय , अमृतं मा कुर्वित्येवैतदाह’(बृ.१.३.२८) इति
+सच्छब्दोक्तामृतावाप्त्यर्थकश्रुतेः अमृताभेदाभिव्यक्त्यर्थतया व्याख्यातत्वेन मुक्तिफलप्रतिपादकेषु
+वाक्येषु ब्रह्मावाप्तिश्रवणानां तद्भावापत्तिपरत्वावगमात्। ततश्च किं तत् ब्रह्म कीदृशं
+तद्वेदनं कीदृशीच तद्भावापत्तेः पुरुषार्थरूपता इत्याकाङ्क्षायां , ‘सत्यं ज्ञानमनन्तं
+ब्रह्म’(तै.२.१.१) इति स्वरूपलक्षणेन ब्रह्मस्वरूपं निर्द्धार्य , ‘यो वेद निहितं
+गुहायाम्’(तै.२.१.१) इति तत् ब्रह्म जीवस्वरूपेण हृदयगुहायां निवेशितं जीवाभिन्नं यो वेद इति
+तद्वेदनं जीवाभेदविषयमिति प्रदर्श्य , तत्फलभूतायास्तद्भावापत्तेर्निरतिशयपुरुषार्थरूपत्वं
+‘सोऽश्नुते’(तै.२.१.१) इत्यादिना प्रतिपादितम्। तत्र ‘ब्रह्मणा’ इति इत्थम्भूतलक्षणे
+तृतीया। तथा च ब्रह्मणा रूपेण सर्वान् कामान् सह – युगपत् अश्नुते। सर्वेषामैहिकामुष्मिकाणां
+काम्यानां क्रमिकेणोपभोगेन यावत्सुखमभिव्यंग्यं तत् सर्वं ब्रह्मसुखाम्बुधिकणिकायमानमिति
+विद्ययाऽभिव्यक्तं निरतिशयं ब्रह्मसुखाम्बुधिमनुभवतीत्यर्थः , न तु ब्रह्मणा सह
+सर्वान्विषयभोगानश्नुते इत्यर्थः। ब्रह्मणा सहेत्यन्वयस्य ‘सोऽश्नुते सर्वान्कामान्
+सह’(तै.२.१.१) इत्यत्राध्ययनसंप्रदायप्राप्तवाक्यविच्छेदाननुगुणत्वात्। सहार्थतृतीयया
+ब्रह्मणः कर्मसाहित्ये कर्तृसाहित्ये वा विवक्षिते भोग्यविषयापेक्षया भोक्तृजीवापेक्षया वा
+अप्रधान्यप्रसङ्गेन ब्रह्मणो निरतिशयपुरुषार्थत्वस्य निरतिशयैश्वर्यस्य वा हानिप्रसङ्गाच्च। न
+च ‘सर्वान् कामान्’ इत्यस्य स्वारस्यहानिः , न ह्यस्मन्मते कामशब्दः स्रक्चन्दनादिविषयवाची
+, किन्तु तत्सम्बन्धाभिव्यंग्यसुखवाची ; तेषामेव निरुपाधिककामनाविषयत्वात्। ततश्च ,
+त्रैकालिकानि सर्वजीवानुभाव्यानि सर्वाण्यपि सुखानि ‘एतस्यैवानन्दस्यान्यानि भूतानि
+मात्रामुपजीवन्ति’(बृ.४.३.३२) इति श्रुतेर्ब्रह्मानन्दसिन्धोर्बिन्दुकणिका इति ब्रह्मरूपेण
+स्वाभिन्नमखण्डानन्दमनुभवता सर्वाण्यपि सुखान्यनुभूयन्त एव , यथा सर्वेषु जीवेषु भूगोलकादेरेकैकं
+भागं पश्यत्सु सर्वदृग्विषया भागास्सर्वज्ञेनानुभूयन्त इति , न कापि स्वारस्यहानिः। प्रत्युत
+‘सर्वान् कामान्’ इत्यस्यासङ्कोचलाभादत्रैव स्वारस्यम्। तस्मात् ‘सोऽश्नुते’ इत्यादेर्यथोक्त
+एवार्थः। अत एवोपबृह्मितं ब्रह्मगीतासु –
+
+‘सोऽश्नुते सकलान् कामानक्रमेण सुरर्षभाः ।  
+विदितब्रह्मरूपेण जीवन्मुक्तो न संशयः’ इति ।
+
+ततश्च ब्रह्मणो लक्षणे आनन्त्यान्तर्गतं वस्तुपरिच्छेदराहित्यं प्रपञ्चस्य
+प्रतिपन्नोपाधिगतनिषेधप्रतियोगित्वलक्षणमिथ्यात्वेनोपपादयितुं ‘आत्मन आकाशः’(तै.२.१.१)
+इत्यादिना ब्रह्मणो जगदुपादानत्वप्रतिपादनेन तत्र प्रपञ्चाध्यारोपः कृतः। ब्रह्मण
+उपादानत्वेऽपि सृष्टिनियमनादिषु निमित्तान्तरसद्भावे वस्तुपरिच्छेदस्स्यादिति शङ्कानिरासार्थं
+‘सोऽकामयत’(तै.२.६.१) इति सृष्टौ ‘भीषाऽस्माद्वातः पवते’(तै.२.८.१) इति नियमनेऽपि
+निमित्तत्वं दर्शितम् ।
+
+एवमारोपितस्य प्रपञ्चस्य ‘यतो वाचो निवर्तन्ते’(तै.२.४.१) इत्यत्र अपवाद उपदिश्यते।
+अस्य हि मन्त्रस्यायमर्थः – यथा शुक्तिकायामध्यस्तरजततादात्म्योल्लेखितया प्रवृत्तेन मनसा सह
+‘रजतमिदम्’ इति व्यवहारः शुक्तित्वपर्यन्तमप्राप्य ‘नेदं रजतम्’ इति बाधे सति निवर्तते ,
+एवं ब्रह्मण्यध्यस्तप्रपञ्चतादात्म्योल्लेखितया ‘सन् घटः’ , ‘सन् पटः’ इत्यादिप्रकारेण
+प्रवृत्तेनान्तःकरणेन सह तत्र प्रवृत्ता घटपटादिशब्दा अप्यखण्डाकारपर्यन्तमप्राप्य ‘अथात
+आदेशो नेति नेति’(बृ.२.३.६) इत्यादिश्रौतबाधे सति निवर्तन्ते इति ।
+
+नन्वस्य मन्त्रस्य एवंभूतवाङ्मनसनिवृत्तिरर्थ इति कुतो निश्चीयते। आनन्दोत्कर्षवर्णनस्य पूर्वं
+‘सैषाऽऽनन्दस्य मीमांसा’(तै.२.८.१) इत्यारभ्य
+प्रस्तुतत्वादानन्देयत्ताविषयवाङ्मनसनिवृत्तिरर्थः किं न स्यात् ।
+
+न स्यात् – इह हि प्रवृत्तयोर्वाङ्मनसयोर्निवृत्तिः प्रतिपाद्यते, न त्वेतयोरप्रवृत्तिरेव।
+‘अप्राप्य निवर्तन्ते’ इति वचनात्। न च ब्रह्मानन्देयत्तापरिच्छेदविषयं लौकिकं वैदिकं वा
+वचः प्रवृत्तमस्ति, यस्य अर्द्धपथे निवृत्तिरुच्येत। यत्तु शतगुणोत्तरत्वप्रतिपादकं वचः तत्
+प्रवृत्तमेवेति न तस्य कदाऽपि निवृत्तिः। न च ‘घटस्सन्’ इत्यादिव्यवहारोऽपि यः प्रवृत्तः
+न तस्य निवृत्तिरस्तीति समानमिति शङ्क्यम्। प्रवृत्तव्यक्तिविशेषाणां निवृत्त्यभावेऽपि
+आसंसारमावर्तमानस्य व्यवहारप्रवाहस्य श्रौतबाधे सति निवृत्तिसम्भवात्। किं च ‘वाचः’
+इत्यस्य आनन्देयत्ताविषयवाङ्मात्रार्थत्वे अतिसङ्कुचितवृत्तित्वं स्यात्। तदपि ब्रह्मणि
+द्वैतवस्तुमुखेन प्रवृत्ता यावत्यो वाचः तावद्विषयत्वेनासङ्कोचसम्भवात् न युक्तम् ।
+
+तस्मात् ‘यतो वाचः’ इति मन्त्रस्य यथोक्त एवार्थ इति तद्विरोधान्नानन्दमयः
+प्रतिपाद्यः। सूत्रे चकारः मुमुक्षुज्ञेयब्रह्मोपक्रमविरोधसमुच्चयार्थः ।
+
+ननु ‘भेदव्यपदेशात्’ इति सूत्रस्य भेदविरुद्धार्थप्रतिपादनादित्यर्थकल्पनमयुक्तम् ; व्यपदेशशब्दस्य
+तादृशार्थे प्रयोगाभावात् ।
+
+उच्यते – पूर्वतन्त्रे ‘तद्व्यपदेशं च’(जै.सू.१.४.५) इति सूत्रे व्यपदेशशब्दस्यैव तादृशेऽर्थे प्रयोगो
+दृष्टः। तत्र हि तच्छब्दो विधेयत्वाभिमतगुणपरः ; ‘यस्मिन् गुणोपदेश’(जै.सू.१.४.३) इति
+चित्राधिकरणे प्रकृतत्वात् ‘तत्प्रख्यं चान्यशास्त्रम्’(जै.सू.१.४.४) इति पूर्वाधिकरणे
+परामृष्टत्वाच्च। तद्व्यपदेशशब्दस्य च विधेयत्वाभिमतगुणत्वविरोधिसादृश्यप्रतिपादनपरत्वं ‘यथा
+वै श्येनो निपत्यादत्ते’(शाबरभाष्यम् १.४) इत्यादिविषयवाक्यानुसारेण वक्तव्यम्। तच्च
+व्युपसर्गेणैव लभ्यम्। तथैव च समर्थितं न्यायसुधादिषु। । १.१.१७ ।
+
+ननु भृगुवल्यां अन्नप्राणमनोविज्ञानक्रमेण पञ्चमपर्यायाम्नातस्यानन्दस्य प्राधान्यदर्शनात्
+आनन्दवल्यामप्यन्नमयादिक्रमेण पञ्चमपर्यायाम्नातस्यानन्दमयस्य प्राधान्येन प्रतिपाद्यत्वं
+स्थानसाम्यादनुमीयते। न च ‘ब्रह्मविदाप्नोति परम्’(तै.२.१.१) इति
+मुमुक्षुज्ञेयब्रह्मोपक्रमस्य ‘यतो वाचः’(तै.२.४.१) इति निर्विशेषोपसंहारस्य च विरोधः ;
+ताभ्यां प्रकरणस्य शुद्धब्रह्मपरत्वेऽपि मध्ये
+कल्पितपुच्छभावसविशेषब्रह्मोपसर्जनकस्योपास्यस्यानन्दमयस्य प्रतिपादनसम्भवात्। भूमविद्यायां
+‘तरति शोकमात्मवित्’(छा.७.१.३) इति मुमुक्षुज्ञेयब्रह्मोपक्रमेऽपि ‘यत्र
+नान्यत्पश्यति’(छा.७.२४.१) इति निर्विशेषोपसंहारेऽपि मध्ये
+सगुणब्रह्मदृष्टिविशेषितनामाद्युपास्यस्य प्रतिपादनदर्शनात् इत्याशंक्याह –
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 रसः सारो ह्ययम् आनन्दमय आत्मा “रसं ह्येवायं लब्ध्वाऽऽनन्दी भवति”(तै. उ. २ । ७ । १) इति । सो ऽयं जीवात्मनो लब्धृ-भावः, आनन्दमयस्य च लभ्यता, नाभेद उपपद्यते । तस्माद् आनन्दमयस्य जीवात्मनो भेदे पर-ब्रह्मत्वं सिद्धं भवति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **भेदेति ।**  
 जीवस्यानन्दमयत्व-निषेधे हेत्वन्तरम् आह —  
@@ -2992,9 +3889,14 @@ Here, the desire arising before the origination of a body, &c., the non-separati
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 The Self consisting of bliss cannot be identical with the transmigrating soul, for that reason also that in the section treating of the Self of bliss, the individual soul and the Self of bliss are distinctly represented as different; Taitt. Up. II, 7, 'It (i.e. the Self consisting of bliss) is a flavour; for only after perceiving a flavour can this (soul) perceive bliss.'
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+For this further reason the Blissful One is not a transmigrating soul. In the context dealing with the Blissful One, the individual soul and the Blissful One are mentioned separately in the text: "He is Bliss (rasa) indeed. For one (i.e. the individual) becomes happy by getting that Bliss" (Tai. II. vii. 1). Not that the acquirer can be the thing acquired.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3024,7 +3926,7 @@ The Self consisting of bliss cannot be identical with the transmigrating soul, f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 For he who perceives cannot be that which is perceived.
 </details>
@@ -3034,7 +3936,7 @@ For he who perceives cannot be that which is perceived.
 न हि लब्धैव लब्धव्यो भवति।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **नहि लब्धैवेति ।**  
 अधिकारे प्रकरणे । स आनन-दमयो रसः । ननु लब्धृ-लब्धव्य-भावेऽप्यभेदः किं न स्याद् अत आह  
@@ -3076,7 +3978,7 @@ For he who perceives cannot be that which is perceived.
 कल्पितमेवेत्यर्थः । सूत्रे भेदः सत्य इति पदाभावात् , 'तद् अनन्यत्व' आदि-सूत्राणाच् छ्रुत्य्-अनुसाराच् चेति भावः ॥ १७ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 तथापि सूत्र-द्वय-सामर्थ्यात् पारमार्थिकं भेदम् आशङ्क्याह —  
 ईदृशं चेति ।  
@@ -3098,14 +4000,19 @@ For he who perceives cannot be that which is perceived.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 But, it may be asked, if he who perceives or attains cannot be that which is perceived or attained, how about the following Śruti- and Smr̥ti-passages, 'The Self is to be sought;' 'Nothing higher is known than the attainment of the Self [fn_113]?'
 </details>
 
-<details><summary>Translation - Notes</summary>
+<details><summary>Thibaut - Note</summary>
 
 [fn_113]: 69:1 Yadi labdhā na labdhavyaḥ kathaṁ tarhi paramātmano vastuto #bhinnena jīvātmanā paramātmā labhyata ity arthaḥ. Bhāmatī.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: In that case how can there be these Vedic and Smṛti texts, "The Self is to be sought for", "There is nothing higher than the attainment of the Self"? For it has been said that there can be no attainer (of one's own Self) as such.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3113,7 +4020,7 @@ But, it may be asked, if he who perceives or attains cannot be that which is per
 कथं तर्हि ‘आत्मान्वेष्टव्यः’, ‘आत्मलाभान्न परं विद्यते’(आ.ध.सू. १.८.१.२) इति श्रुतिस्मृती, यावता न लब्धैव लब्धव्यो भवतीत्युक्तम् ?
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **कथं तर्हीति ।**  
 चोदयति -  
@@ -3153,7 +4060,7 @@ But, it may be asked, if he who perceives or attains cannot be that which is per
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 This objection, we reply, is legitimate (from the point of view of absolute truth). Yet we see that in ordinary life, the Self, which in reality is never anything but the Self, is, owing to non-comprehension of the truth, identified with the Non-Self, i.e. the body and so on;
 </details>
@@ -3163,7 +4070,7 @@ This objection, we reply, is legitimate (from the point of view of absolute trut
 बाढम् — तथाप्यात्मनोऽप्रच्युतात्मभावस्यैव सतस्तत्त्वानवबोधनिमित्तो मिथ्यैव देहादिष्वनात्मसु आत्मत्वनिश्चयो लौकिको दृष्टः।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 सत्यम् , परमार्थतोऽभेदेऽप्यविद्यारोपितं भेदम् उपाश्रित्य लब्धृ-लब्धव्य-भाव उपपद्यते । जीवो ह्यविद्यया पर-ब्रह्मणो भिन्नो दर्शितः, न तु जीवाद् अपि । तथा चानन्दमयश्चेज्जीवः, न जीवस्याविद्ययापि स्वतो भेदो दर्शित इति न लब्धृ-लब्धव्य-भाव इत्य् अर्थः । भेदाभेदौ च न जीव-पर-ब्रह्मणोर् इत्य्-उक्तम् अधस्तात् ।
 </details>
@@ -3183,7 +4090,7 @@ This objection, we reply, is legitimate (from the point of view of absolute trut
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 whereby it becomes possible to speak of the Self in so far as it is identified with the body, and so on, as something not searched for but to be searched for, not heard but to be heard, not seized but to be seized, not perceived but to be perceived, not known but to be known, and the like.
 </details>
@@ -3209,18 +4116,16 @@ whereby it becomes possible to speak of the Self in so far as it is identified w
 इत्य्-आदिना।
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-> नान्योऽतोऽस्ति द्रष्टा (बृ.५.७.२३) इति नियन्त्र्-अन्तरं निषिध्यते।
-
-इति रामानुजस् त्व् आह। 
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Scripture, on the other hand, denies, in such passages as 'there is no other seer but he' (Br̥. Up. III, 7, 23), that there is in reality any seer or hearer different from the all-knowing highest Lord.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin : Quite so. Still in the case of ordinary people, it is seen that, though the Self ever retains Its true nature of being the Self, there is a false self-identification with the body etc. which are non-Self. Accordingly, for the Self that has become the body etc., such assertions are possible as: "The Self remains undiscovered and has to be sought for"; "It is unattained and has to be attained"; "It is unheard of and has to be heard of"; "It is unthought of and has to be thought of"; "It is unknown and has to be known"; and so on. But from the highest point of view, any witness or hearer other than God is denied in such texts as, "There is no other witness but Him" (Bṛ. III. vii. 23). God is different to be sure from the one imagined through ignorance to be embodied, the agent, the experiencer, and called the Self conditioned by the intellect, the difference being made in the same sense that the magician standing on the ground is fancied to be different from the magician holding sword and shield in hands and climbing up by a rope to the sky, though in reality the first is the very essence of the latter; or it is so in the sense that the space, unlimited by any conditioning factor, is different from the space delimited by such conditioning factors as a pot etc. Taking for granted such a difference between the supreme Self and the Self identified with the intellect, it has been said, "The other is not the supreme Self, because that is illogical", and "And because of the assertion of difference".
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3228,9 +4133,21 @@ Scripture, on the other hand, denies, in such passages as 'there is no other see
 प्रतिषिध्यत एव तु परमार्थतः सर्वज्ञात्परमेश्वरादन्यो द्रष्टा श्रोता वा ‘नान्योऽतोऽस्ति द्रष्टा’ (बृ. उ. ३। ७। २३) इत्यादिना।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+रसं ह्येवायं लब्ध्वानन्दी भवतीत्यतः पूर्ववाक्ये सं इति सर्वनाम्ना आनन्दमयं परामृश्य तस्य रसत्वोक्तेरिहानन्दमय एव रसशब्देन प्रतिपाद्यते । अयमित्यनेन च लब्धृत्वेन प्रतीयमानो जीव इति जीवभिन्नत्वेनावगत आनन्दमयो ब्रह्मैवेति सिध्यति । सूत्रद्वयेनावगतो भेदः जीवब्रह्मणोर्न पारमार्थिकः । किन्त्वविद्यक इति शङ्का समाधानाभ्यां प्रतिपादयति-कथं तर्ह्यात्मान्वेष्व्य इत्यादिना । प्रतिषिध्यत एव तु परमार्थत इति । ननु, नान्योऽतोऽस्ति द्रष्टेत्यादिवाक्यं न जीवेशयोर्भेदनिषेधकम् । य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेदेत्यादिना एष त आत्मे ति च नियन्तृनियन्तव्यत्वादिना भेदप्रतीतेः । अतः तत्सन्निधावाम्नातमिदमपि वाक्यं जीवब्रह्मणोर्भेदमादायैव व्याख्येयम् । तथा चातोऽन्तर्यामिणस्सकाशात्तत्सजातीयो ऽन्यो द्रष्टा नास्तीति वाक्यार्थः । न च तत्सजातीय इति पूरणं मध्येऽसङ्गतम् ।
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 परमार्त्तमागवो 'इवरैविड वेऱु पार्क्किऱवऩ् किडैयादु' (पिरुहत् ४-७-२५) ऎऩ्बदु मुदलियदाल् सर्वक्ञराऩ परमेस्वरऩैत्तविर्त्तु वेऱागप् पार्क्किऱवऩो, केट्किऱवऩो मऱुक्कप् पट्टेयिरुक्किऱदु।
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+> नान्योऽतोऽस्ति द्रष्टा (बृ.५.७.२३) इति नियन्त्र्-अन्तरं निषिध्यते।
+
+इति रामानुजस् त्व् आह। 
 </details>
 </details>
 
@@ -3242,12 +4159,12 @@ Scripture, on the other hand, denies, in such passages as 'there is no other see
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 (Nor can it be said that the Lord is unreal because he is identical with the unreal individual soul; for) [fn_114] the Lord differs from the soul (vijñānātman) which is embodied, acts and enjoys, and is the product of Nescience,
 </details>
 
-<details><summary>Translation - Notes</summary>
+<details><summary>Thibaut - Note</summary>
 
 [fn_114]: 70:1 Yathā parameśvarād bhinno jīvātmā drashṭā na bhavaty evam gīvātmano#pi drashṭur na bhinnaḥ parameśvara iti, jīvasyānirvācyatve parameśvaro#py anirvācyaḥ syād ity ata āha parameśvaras tv avidyākalpitād iti. Ānanda Giri.
 </details>
@@ -3257,7 +4174,7 @@ Scripture, on the other hand, denies, in such passages as 'there is no other see
 परमेश्वरस्तु अविद्याकल्पिताच्छारीरात्कर्तुर्भोक्तुः विज्ञानात्माख्यात् अन्यः।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 स्याद् एतत् । यथा परमेश्वराद् भिन्नो जीवात्मा द्रष्टा न भवत्य् एवं जीवात्मनो ऽपि द्रष्टुर् न भिन्नः परमेश्वर इति जीवस्यानिर्वाच्यत्वे परमेश्वरोऽप्यनिर्वाच्यः स्यात् । तथा च न वस्तुसन्नित्यत आह -  
 परमेश्वरस्त्व-विद्या-कल्पिताद् इति ।  
@@ -3278,7 +4195,7 @@ Scripture, on the other hand, denies, in such passages as 'there is no other see
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 in the same way as the real juggler who stands on the ground differs from the illusive juggler, who, holding in his hand a shield and a sword, climbs up to the sky by means of a rope;
 </details>
@@ -3288,7 +4205,7 @@ in the same way as the real juggler who stands on the ground differs from the il
 यथा मायाविनश्चर्मखड्गधरात्सूत्रेणाकाशमधिरोहतः स एव मायावी परमार्थरूपो भूमिष्ठोऽन्यः।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अत्रैव सरूप-मात्रं दृष्टान्तम् आह -  
 यथा मायाविन इति ।
@@ -3307,7 +4224,7 @@ in the same way as the real juggler who stands on the ground differs from the il
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 or as the free unlimited ether differs from the ether of a jar, which is determined by its limiting adjunct, (viz. the jar.)
 </details>
@@ -3317,7 +4234,7 @@ or as the free unlimited ether differs from the ether of a jar, which is determi
 यथा वा घटाकाशादुपाधिपरिच्छिन्नादनुपाधिपरिच्छिन्न आकाशोऽन्यः।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **यथा वा घटाकाशाद् इति ।**  
 एतद् अपरितोषेणात्यन्त-सरूपं दृष्टान्तम् आह -  
@@ -3347,7 +4264,7 @@ or as the free unlimited ether differs from the ether of a jar, which is determi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 With reference to this fictitious difference of the highest Self and the individual Self, the two last Sūtras have been propounded.
 </details>
@@ -3357,7 +4274,7 @@ With reference to this fictitious difference of the highest Self and the individ
 ईदृशं च विज्ञानात्मपरमात्मभेदमाश्रित्य ‘नेतरोऽनुपपत्तेः’, ‘भेदव्यपदेशाच्च’ इत्युक्तम् ॥१७ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **नेतरो ऽनुपपत्तेः ॥ १६ ॥**  
 यत् “सत्यं ज्ञानम्”(तै. उ. २ । १ । १) इत्य्-आदिना मन्त्र-वर्णेन ब्रह्मोक्तं तद् एवोपाय-भूतेन ब्राह्मणेन स्व-प्रधान्येन गीयते “ब्रह्म पुच्छं प्रतिष्ठा”(तै. उ. २ । ५ । १) इति । अवयव-वचनत्वे त्वस्य मन्त्रे प्राधान्यं, ब्राह्मणे त्वप्राधान्यमित्य् उपायोपेययोर् मन्त्र-ब्राह्मणयोर् विप्रतिपत्तिः स्याद् इति ।  
@@ -3383,9 +4300,18 @@ With reference to this fictitious difference of the highest Self and the individ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 18. And on account of desire (being mentioned as belonging to the ānandamaya) no regard is to be had to what is inferred, (i.e. to the pradhāna inferred by the Sānkhyas.)
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And on account of the word 'bliss', literally 'desire', (referring to Brahman), (you) cannot infer (Ānandamaya is also Brahman, since the suffix 'mayat' is used to denote modification).
+
+कामात् On account of the word 'bliss', literally 'desire', (denoting Brahman) च and नानुमानापेक्षा (Ānandamaya also) cannot be inferred as Brahman.
+
+In the scriptures the word 'bliss' is often used for Brahman; from this we cannot infer that Ānandamaya, the self consisting of bliss, is also Brahman, for the suffix ‘mayat’ shows that it is a modification. This sets aside the whole of the interpretation of the Vrittikâra mentioned under Sutra 12.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3393,20 +4319,57 @@ With reference to this fictitious difference of the highest Self and the individ
 कामाच्च नानुमानापेक्षा ॥ १८ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+‘सोऽकामयत’ [ तै० २ ।
+कामो गौणस्तत्राऽऽह-
+
+‘ यदा ह्येवैष एतस्मिन्नदृश्येऽनात्म्येऽनिरुक्तेऽनिलयनेऽभयं प्रतिष्ठां विन्दते । अथ सोऽभयं गतो भवति । यदा ह्येवैष एतस्मिन्नुदरमन्तरं कुरुते । अथ तस्य भयं भवति ’ [ तै० २ ।
+क्यस्य । किंच प्राचुर्य इव विकारेऽपि मयट्श्रुतेर्विकारप्रकरणात्प्रियाद्यवयवैर्निरूप्यमाणावयव्यादिलिङ्गाच्च विकार एवार्थः । केवलश्रुत्यपेक्षया श्रुतिप्रकरणलिङ्गानां प्राबल्यात्प्रतिष्ठापदसमभिव्याहाराच्च पुच्छपदस्याऽऽश्रये लक्षणा । न च सा दोषः । लाङ्गूलशक्तस्य तस्य लाङ्गूलसदृशरूपे त्वदीयेऽर्थे भाक्तत्वात् । न च मन्मते लाङ्गूलमेवार्थो न तत्सदृशमन्नमयादिपर्यायेऽन्नमयादेरिवाऽऽनन्दमयपर्यायेऽपि पुच्छादिदृष्ट्यङ्गकस्याऽऽनन्दम मयेश्वरस्योपासनस्य विधेयत्वादिति वाच्यम् । तथाऽपि पुच्छादिपदस्य पुच्छादिदृष्टिविषये लाक्षणिकत्वान्मन्मतेऽप्याश्रयत्वाद्युपस्थितिद्वारा शुद्धब्रह्म लक्ष्यते । आश्रयत्वं तु पूर्वप्रकृतान्नमयादिपञ्चकोशादेरेव । तथा च शुद्धब्रह्मस्वरूपोपलक्षणघटकतयोक्तेष्वपि पञ्चकोशेषु पुच्छादिदृष्ट्यङ्गकतत्तदुपासनाविधेर्दर्शादिप्रकरणे गोदोहनादिविधेरिव शुद्धब्रह्मप्रकरणेऽपि संभवादानन्दमयोपासनस्य ब्रह्मादिषु पुच्छादिदृष्ट्यङ्गकस्य विधेरवान्तरतात्पर्येण बोधनेऽपि महातात्पर्येणान्नमयाद्याश्रयोपस्थितिद्वारा शुद्धब्रह्मप्रमासंभवादुपासनस्य तादृशप्रमायां चित्तशुद्धिद्वारा हेतुत्वेन तद्विधानस्यावान्तरतात्पर्यविषयत्वसंभवात् । एतावांस्तु विशेषो यद्विकारप्रायपाठादानन्दमयो मन्मते जीवः शुद्धब्रह्म मुख्यतया प्रतिपाद्यते तदुपयोग्यन्नमयादिसकलवाक्यसंदर्भः । त्वन्मते त्वानन्दमय ईशस्तदुपासनमेव पुच्छब्रह्मादिदृष्ट्यङ्गकं मुख्यतया विधीयत इति भावः ।
+( ६ )
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - न्यायरक्षामणिः</summary>
+
+कामाच्च नानुमानापेक्षा ।१८।
+
+काम्यत इति कामः भृगुवल्याम्नात आनन्दः। तद्दृष्टान्तमवलम्ब्यानन्दमयस्य प्राधान्यानुमानेऽपि
+प्रत्याशा न कार्या। तत्र श्रुत्यैव आनन्दस्य उपक्रान्तब्रह्मरूपतायाः ‘आनन्दो ब्रह्मेति
+व्यजानात्’(तै.३.६.१) इति साक्षात्, ‘आनन्दाद्ध्येव खल्विमानि भूतानि जायन्ते’(तै.३.६.१)
+इति लक्षणमुखेन च पर्यवसानप्रतिपादनात् , तदनन्तरमन्यस्य प्रतिपादनाभावात्। इह तु
+आनन्दमयप्रतिपादनानन्तरं ब्रह्मप्रतिपादनात् तत्रैव पूर्वोत्तरसन्दर्भसमन्वय इति
+वैषम्यसद्भावात्। भूमविद्यायां ‘स यो नाम ब्रह्मेत्युपास्ते’(छा.१.६.५)
+इत्यादिस्फुटतरोपासनाविधिसत्त्वेन निर्विशेषप्रकरणमध्ये उपास्यप्रतिपादनाभ्युपगमेऽपि अत्र
+उपासनाविध्यश्रवणेन अत्र तदभ्युपगमायोगात्। सूत्रगतेन चकारेण अन्नमयादिभ्यः
+प्राणमयादीनामिव आनन्दमयादान्तरत्वेन ब्रह्मणोऽनुपदेशमवलम्ब्यापि आनन्दमयस्य
+प्राधान्यानुमाने प्रत्याशा न कार्या इति समुच्चीयते। भूमविद्यायां नामादिभ्यो
+वागादीनामिव प्राणात् सत्यस्य भूयस्त्वेनानुपदेशेऽपि भूयस्त्वसिद्धिवत् आनन्दमयादान्तरत्वेन
+पुच्छब्रह्मणोऽनुपदेशेऽपि सामर्थ्यात्तदान्तरत्वसिद्ध्या तस्यैव प्राधान्यात्। स्पष्टयिष्यते
+चैतदग्रे। यद्यपि सूत्रे ‘कामात्’ इति स्थाने स्पष्टार्थं ‘आनन्दात्’ इति वक्तुमुचितम्,
+तथाऽप्यनेनैव सूत्रेण आनन्दमयाधारत्वेन निर्दिष्टं पुच्छब्रह्म आनुमानिकं प्रधानमिति साङ्ख्येन
+प्रत्याशा न कार्या, ‘सोऽकामयत’(तै.२.६.१) इति श्रुतात् कामात् आनन्दरूपत्वात्
+प्रशासितृत्वाच्चेति पूर्वाधिकरणोपात्तगतिसामान्यप्रपञ्चनार्थमर्थान्तरमपि क्रोडीकर्तुं
+‘कामात्’ इत्युक्तम्। १.१.१८ ।
+
+स्यादेतत् – निर्विशेषप्रकरणमध्येऽपि सविशेषब्रह्मोपसर्जनकान्योपासनविधाने भूमविद्यान्यायेन
+सम्भाविते सति आनन्दमयवाक्ये विध्यश्रवणेऽप्यपूर्वत्वात् ‘इदं वाव तज्ज्योतिः’(छा.३. १३.७)
+इत्यादाविव उपासनाविधिकल्पनमुपपद्यत इत्यानन्दमयवाक्यं तत्प्रधानमस्त्वित्याशंक्याह –
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अत्रापि “इतश्चानन्दमयः” इत्य् अस्य च ‘आनन्दमयाधिकारे’ इत्यस्य च भाष्यस्य स्थाने ‘ब्रह्म पुच्छं प्रतिष्ठा’ इति ‘ब्रह्म-पुच्छाधिकारे’ इति च पठितव्यम् ।  
 कामाच्च नानुमानापेक्षा ॥ १८ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 नन्वानन्दात्मक-सत्त्व-प्रचुरं प्रधानम् आनन्दमयम् अस्तु, तत्राह  
 कामाच्चेति ।  
 अनुमान-गम्यम् आनुमानिकम् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **कामाच्चेति ।**  
 नन्व् औपचारिकस्य कामयितृत्वस्य प्रधाने ऽपि सम्भवात् तद् एवानन्दमयत्वेन कारणत्वेन वापेक्ष्यतां, न परमात्मेत्याशङ्क्याह —  
@@ -3415,6 +4378,11 @@ With reference to this fictitious difference of the highest Self and the individ
 **आनन्देति ।**  
 तद् व्याख्याति —  
 आनन्देति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+सूत्रे अनुमीयत इत्यनुमानमिति कर्मव्युत्पत्तिर्द्रष्टव्या ।
 </details>
 
 <details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
@@ -3436,7 +4404,7 @@ With reference to this fictitious difference of the highest Self and the individ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Since in the passage 'he desired, may I be many, may I grow forth,' which occurs in the chapter treating of the ānandamaya (Taitt. Up. II, 6), the quality of feeling desire is mentioned, that which is inferred, i.e. the non-intelligent pradhāna assumed by the Sānkhyas, cannot be regarded as being the Self consisting of bliss and the cause of the world.
 </details>
@@ -3485,9 +4453,14 @@ Since in the passage 'he desired, may I be many, may I grow forth,' which occurs
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Although the opinion that the pradhāna is the cause of the world, has already been refuted in the Sūtra I, 1, 5, it is here, where a favourable opportunity presents itself, refuted for a second time on the basis of the scriptural passage about the cause of the world feeling desire, for the purpose of showing the uniformity of view (of all scriptural passages).
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Besides, in the context of the Blissful One there is a mention of wishfulness in the text, "He wished, 'Let me become many, let me be born'" (Tai. II. vi. 1). Therefore the insentient Pradhāna, fancied by the Sāṁkhyas through inference, is not to be relied on as representing either the Blissful One or the cause of the universe. Although Pradhāna was refuted under the aphorism, “Because of the attribution of thinking, the one not taught in the Upaniṣads is not the cause of the universe” (I. i. 5), still with a view to elaborating how the texts concur in imparting the same kind of knowledge, it is being refuted over again as a side issue in connection with the wishfulness (Tai. II. vi. 3) mentioned in the text referred to by an earlier aphorism (I. i. 16).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3495,13 +4468,13 @@ Although the opinion that the pradhāna is the cause of the world, has already b
 ‘ईक्षतेर्नाशब्दम्’ (ब्र. सू. १। १। ५) इति निराकृतमपि प्रधानं पूर्वसूत्रोदाहृतां कामयितृत्वश्रुतिमाश्रित्य प्रसङ्गात्पुनर्निराक्रियते गतिसामान्यप्रपञ्चनाय ॥ १८ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 पुनर्-उक्तिमाशङ्क्याह  
 ईक्षतेर् इति ॥ १८ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **ईक्षतेर् इति ।**  
 ईक्षत्यधिकरणे प्रधानस्य निरस्तत्वाद् इहापि तन्-निरासे पुनर्-उक्तिर् इत्याशङ्क्याह —  
@@ -3527,9 +4500,20 @@ Although the opinion that the pradhāna is the cause of the world, has already b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 19. And, moreover, it (i.e. Scripture) teaches the joining of this (i.e. the individual soul) with that, (i.e. the Self consisting of bliss), on that (being fully known).
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(The Vedas) also teach of its (the Jiva’s) becoming (on the dawning of Knowledge) one with this (referred to in the passage under discussion).
+
+अस्मिन् In this अस्य its (the Jiva’s) च also तद्योगं mergence as that शास्ति teaches.
+
+Since the individual soul, on the dawning of Knowledge, becomes one with that which is referred to in the passage under discussion, the latter must be Brahman.
+
+Hence “the self consisting of bliss” is in no way the principal topic of these texts. It is Brahman which is the support of everything that is dealt with as an independent entity in these texts.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3537,17 +4521,292 @@ Although the opinion that the pradhāna is the cause of the world, has already b
 तस्मिन्नस्य च तद्योगं शास्ति ॥ १९ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अनुमीयत इत्यनुमानम् अनुमानैकगम्यं प्रधानम् । तस्य नापेक्षा आनन्दमयत्वेनात्र न स्वीकारः । कुतः, कामात् तदधिकारे ऽसोऽकामयतऽति कामायितृत्वश्रवणादित्यर्थः । अत्र प्रधाननिराकरणं प्रासङ्गिकमिति बोध्यम् ।
+इतश्च नानन्दमयो जीव इत्याह-
+
+अस्मिन्नानन्दमये प्रकृत आत्मनि प्रबुद्धस्यास्य जीवस्य तद्योगं, तदात्मना योगस्तद्योगस्तद्भावापत्तिर्मुक्तिः, तं ऽयदा ह्येवैष एतस्मिन्नदृश्येऽनात्म्येऽनिरुक्तेऽ (तै. २-७) इत्यादि शास्त्रं शास्ति। तस्मान्नानन्दमयो जीवः, किन्तु परमात्मैवेत्यर्थः ।
+इदन्त्वेकदेशीयमतम् । भगवत्पादियमते त्वित्थं सूत्रयोजना-आनन्दमयोऽभ्यासात् । ईक्षत्यधिकरणे मुख्येक्षणाद् ब्रह्मनिर्णये गौणप्रायपाठस्यानिश्चायकत्वं यथा, न तथेहाधारत्वावयवत्वयोः पुच्छशब्दलक्षकत्वसाम्याद्वयवप्रायपाठस्यानिश्चायकत्वमस्तीति तेनास्य प्रत्युदाहरणसङ्गतिः । फलं त्वधस्तादनन्तर्हितम् । ऽब्रह्मपुच्छं प्रतिष्ठेऽत्यत्र किमानन्दमयावयवत्वेन ब्रह्मोच्यते, उत स्वप्रधानत्वेनेति सन्देहेऽवयवत्वेनेति पूर्वः पक्षः । सिद्धान्तस्तु सौत्रानन्दमयशब्देनानन्दमयवाक्यस्थब्रह्मपुच्छमित्यत्रत्यब्रह्मशब्द उपलक्ष्यते । स स्वप्रधानब्रह्मपरः, कुतः, अभ्यासात् तस्यैव ऽअसन्नेव स भवतिऽ (तै. २-६.) इति श्लोके अभ्यस्यमानत्वादित्यर्थः । यत्तु पुच्छब्दस्यावयवपरत्वमिति तत्राह-विकारशब्दान्नेति चेन्न प्राचुर्यात् । विकारशब्दादवयवपरपुच्छशब्दात् तत्समानाधिकरणब्रह्मशब्दो न स्वप्रधानब्रह्मपर इति चेन्न, प्राचुर्याद् , अवयवप्रायप्रयोगात् पुच्छमित्युच्यते, नावयवविवक्षया । अतः प्रतिष्ठासमभिव्याहारात् पुच्छशब्दस्याधारपरतया स्वप्रधानत्वेन ब्रह्मोच्यत इत्यर्थः । इतश्च पुच्छशब्दस्याधारपरत्वमित्याह- तद्धेतुव्यपदेशाच्च । तस्य ब्रह्मणः स्वविकारजातं प्रति हेतुत्वेन ऽइदं सर्वमसृजतऽ (तै. २-६) इति वाक्ये व्यपदेशादित्यर्थः । इतश्च पुच्छवाक्ये ब्रह्म स्वप्रधानमित्याह - मान्त्रवर्णिकमेव च गीयते । यत् ऽसत्यं ज्ञानमनन्तऽमित्यादिमन्त्रवर्णप्रतिपाद्यं ब्रह्म, तदेव ऽब्रह्मपुच्छम्ऽ (तै. २-५-२) इति ब्राह्मणवाक्ये स्वप्राधान्येन गीयते । मन्त्रब्राह्मणयोरेकार्थ्यादित्यर्थः । ननु पुच्छवाक्ये आनन्दमयः स्वप्रधानत्वेन प्रतिपाद्यः किं न स्याद् इत्यत आह—नेतरोऽनुपपत्तेः । इतर आनन्दमयोऽत्र न प्रतिपाद्यः । प्रियादिमत्त्वेनाश्रिमवाक्योक्तस्यष्टत्वाद्यनुपपत्तेरित्यर्थः । हेत्वन्तरमाह—भेदव्यपदेशाच्च । ऽरसं ह्येवायं लब्ध्वानन्दी भवतिऽ (तै. २-७) इत्यानन्दमयब्रह्मणोर्लब्धृलब्धव्यत्वेन रूपेण भेदव्यपदेशादित्यर्थः । ननु ऽआनन्दो ब्रह्मऽ इत्यत्रत्यानन्दस्य ब्रह्मत्वादानन्दमयस्यापि ब्रह्मत्वमनुमीयत इत्यत आह—कामाच्च नानुमानापेक्षा । काम्यत इति काम आनन्दः । तस्य ब्रह्मत्वदर्शनात् नानुमानेनानन्दमयस्यापि ब्रह्मत्वमपेक्षितव्यं, विकारार्थमयट्समवधानादित्यर्थः । इतोऽपि नानन्दमयोऽत्र प्रतिपाद्य इत्याह—अस्मिन्नस्य च तद्योगं शास्ति । अस्मिन् पुच्छवाक्योक्ते ब्रह्मणि प्रबुद्धस्यास्यानन्दमयस्य ऽयदा ह्येवऽ (तै. २-७) इति शास्त्रं तद्योगं तद्भावापत्तिं शास्ति । अतोऽत्रानन्दमयस्यामतिपाद्यत्वात् पुच्छब्रह्मैव स्वप्रधानं निर्विशेषं ज्ञेयमिति सिद्धम् ।
+इत्थं पूर्वसिद्धनिर्विशेषब्रह्मसमन्वयापवादमाह—
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - न्यायरक्षामणिः</summary>
+
+अस्मिन्नस्य च तद्योगं शास्ति ।१९।
+
+अस्मिन्नेव प्रकरणे ‘रसो वै सः रसं ह्येवायं लब्ध्वानन्दी भवति’(तै.२.७.१) इति शास्त्रं ‘रसो
+वै सः’ इति पुच्छब्रह्मणो निरतिशयानन्दरूपत्वं प्रतिज्ञाय तत्र हेतुत्वेन
+‘एतस्यैवानन्दस्यान्यानि भूतानि मात्रामुपजीवन्ति’(बृ.४.३.३२) इति श्रुत्यन्तरसिद्धं,
+आनन्दमयः तत्तद्विषयानुभवजन्यसुखवृत्तिषु प्रतिबिम्बितं ब्रह्मानन्दलेशं लब्ध्वा निर्वृतो
+भवतीत्यमुमर्थं शास्ति, अतस्तत्रानन्दमयपरामर्शस्य निरतिशयानन्दरूपपुच्छब्रह्मप्रतिपत्तिशेषत्वं
+क्लृप्तमित्यानन्दमयवाक्येऽपि तदुपन्यासस्य पुच्छब्रह्मप्रतिपत्तिशेषत्वमेव युक्तं न
+तूपासनाविधानार्थत्वम्। न च ‘रसो वै सः’(तै.२.७.१) इत्यादौ तदिदंपदयोः
+पुच्छब्रह्मानन्दमयपरत्वे विवादः कार्यः। तयोर्ब्रह्मजीवपरत्वे
+पुच्छब्रह्मानन्दमययोर्ब्रह्मजीवरूपत्वे च निर्विवादे तत्र विवादस्यानवकाशपराहतत्वात्। सूत्रे
+‘अस्मिन्नस्य’ इति सर्वनाम्नी पुच्छब्रह्मानन्दमयपरे; तयोरानन्दमयसूत्रे आनन्दमयपदेन
+लक्षणामुख्यवृत्तिभ्यामुपस्थापितत्वात्। ‘तद्योगम्’ इत्यत्र तच्छब्दः
+पूर्वसूत्रगतकामशब्दोक्तानन्दपरामर्शी। ततश्च अस्मिन् पुच्छब्रह्मणि सत्येव अस्य
+आनन्दमयस्यानन्दयोगं ‘रसं ह्येवायम्’(तै.२.७.१) इत्यादि शास्त्रं शास्तीति सूत्राक्षरार्थः।
+तेन अस्यार्थस्य ‘रसो वै सः’(तै.२.७.१) इति प्रतिज्ञायां हेतुत्वेन शास्त्रोक्तत्वात् तस्मिन्
+शास्त्रे आनन्दमयपरामर्शस्य पुच्छब्रह्मप्रतिपत्तिशेषत्वं क्लृप्तमित्यानन्दमयवाक्येऽपि तथैव
+सिध्यतीति फलितार्थः। चकारेण अन्यत्र क्लृप्तमनपेक्ष्य ‘सम्भवत्येकवाक्यत्वे’ इति न्यायेनापि
+आनन्दमयवाक्ये तदुपन्यासस्य ब्रह्मप्रतिशेषत्वं सिद्ध्यतीत्ययमर्थस्समुच्चीयते। १.१.१९।
+
+ननु यथावृत्ति आनन्दमयब्रह्मवादो भाष्यकृता किमिति नाङ्गीकृत इति चेत् , अत्राहुः –
+आनन्दमयो ब्रह्मेति न युज्यते। अन्नमयादिगतविकारार्थमयट्प्रायपठितेन मयटा तस्य
+विकारत्वावगमात् , शिरःपक्षाद्यवयवयोगात् , पुच्छत्वेन निर्दिष्टाद्ब्रह्मणस्तस्य
+व्यतिरेकप्रतीतेः, अन्नमयादिपर्यायेषु प्रधानानां तत्तत्पर्यायगतश्लोकविषयत्वदर्शनेन
+स्वपर्यायगतश्लोकाविषयस्य तस्याप्राधान्यात् , ‘तस्यैष एव शारीर आत्मा यः
+पूर्वस्य’(तै.२.६.१) इति अन्नमयादीनामिव तस्याप्यात्मान्तरश्रवणात् ,
+‘अन्नमयप्राणमयमनोमयविज्ञानमयानन्दमया मे शुध्यन्ताम्’(तै.४.८४.१५) इति शोध्यत्वश्रवणाच्च
+इति। अत्रापरे प्रत्यवतिष्ठन्ते – अत्र तावद्विकारत्वावगमोऽसिद्धः;
+विकारार्थकल्पकत्वेनाभिमतस्य प्रायपाठस्याभावात्। यद्यप्यन्नमये विकारार्थः उपक्रान्तः,
+तथाऽपि तावता नानन्दमयेऽपि स एवार्थ इत्यायाति ; प्राणमयादिषु तत्परित्यागात्।
+प्राणनवृत्तिप्राचुर्येण हि पञ्चवृत्तिर्वायुः ‘प्राणमयः’ इति व्यपदिष्टः, न तु
+प्राणकार्यत्वेन। एवमन्तःकरणजीवावपि मननविज्ञानप्राचुर्येण ‘मनोमयः’ इति ‘विज्ञानमयः’
+इति निर्दिष्टौ। ततश्च आनन्दमयेऽपि प्राचुर्यमेव मयडर्थः
+
+। न च – आनन्दप्राचुर्यमपि ब्रह्मणि न सम्भवति ; प्राचुर्यस्य
+स्वसमानाधिकरणविजातीयाल्पत्वप्रतियोगिकतायाः ‘ब्राह्मणप्रचुरो ग्रामः’ इत्यादौ दृष्टत्वेन
+आनन्दप्राचुर्यार्थस्वाभाव्यादीषद्दुःखसम्भिन्नत्वावश्यंभावादिति वाच्यम्।
+‘प्रचुरप्रकाशस्सविता’ इत्यादौ व्यधिकरणसजातीयाल्पत्वप्रतियोगिकताया अपि दृष्टत्वेन
+ब्रह्मणि जीवगतानन्दाल्पत्वमपेक्ष्य तत्प्राचुर्यसम्भवात्। इह च वाक्यशेषे ‘सैषाऽऽनन्दस्य
+मीमांसा’ इत्यारभ्य व्यधिकरणजीवानन्दाल्पत्वमपेक्ष्यैव ब्रह्मानन्दस्य प्राचुर्यप्रदर्शनात् ।
+
+शिरःपक्षादिरूपेण कल्पितमवयवित्वं तु न ब्रह्मत्वविरोधि। अन्यथा
+ब्रह्मणोऽवयवित्ववदवयवत्वमपि नास्तीति पुच्छब्रह्मणोऽप्यब्रह्मत्वप्रसङ्गात् ।
+
+आनन्दमयस्य पुच्छं ब्रह्म इति निर्देशोऽपि नानन्दमयस्य ब्रह्मत्वविरोधी। अन्नमयस्य
+स्वस्मादनतिरिक्तैस्स्वावयवैरेव ‘तस्येदमेव शिरः’(तै.२.१.१) इत्यादिना
+शिरःपक्षपुच्छादिमत्त्वकल्पनादर्शनात्। अनतिरिक्तैः पक्षपुच्छादिमत्त्वकल्पनाप्रायपाठानुगुण्येन
+ब्रह्मानन्दमययोरभिन्नयोरेव पुच्छतद्वद्भावनिर्देशे तात्पर्यकल्पनस्योचिततया ततो
+व्यतिरेकाप्रतीतेः ।
+
+आनन्दमयस्य स्वपर्यायगतश्लोकाविषयत्वमप्यसिद्धम् ; अन्नमयादिपर्यायश्लोकानां
+पुच्छमात्रविषयत्वाभावेनास्यापि तद्वदेव पुच्छवद्विषयत्वौचित्यात्। न च पुच्छवति प्रयुक्तस्य
+आनन्दमयपदस्य श्लोके श्रवणाभावात् पुच्छे प्रयुक्तस्य ब्रह्मशब्दस्यैव श्रवणात् पुच्छविषय एवासौ न
+पुच्छवद्विषय इति शङ्क्यम्। ‘सत्यं ज्ञानमनन्तं ब्रह्म’(तै.२.१.१) ‘तस्माद्वा
+एतस्मादात्मन’(तै.२.१.१) इत्युपक्रान्तस्यैवानन्दमयवाक्ये प्रतिपादनेन
+ब्रह्मात्मानन्दमयशब्दानामैकार्थ्यस्यावधृततया तेष्वन्यतमनिर्देशमात्रेण
+श्लोकस्यानन्दमयविषयत्वसिद्धेः। न च प्रियमोदादिमत्तया प्रसिद्धे आनन्दमये
+श्लोकदर्शितासत्त्वासत्वशङ्का नान्वेतीति वाच्यम्। जीवस्य तथा लोके प्रसिद्धत्वेऽपि
+ब्रह्मणोऽप्रसिद्धत्वात् ।
+
+‘तस्यैष एव’ इत्यादावानन्दमयस्यात्मान्तरश्रवणमप्यसिद्धम् ; तस्य पूर्वस्य विज्ञानमयस्य एष
+एव शारीर आत्मा य एष आनन्दमयः इत्यर्थाङ्गीकारात्। तस्य आनन्दमयस्य एष एव शारीर
+आत्मा यः पूर्वस्य विज्ञानमयस्य इत्यर्थाङ्गीकारेऽपि विज्ञानमयस्य य आकाशादिस्रष्टा
+वक्ष्यमाणन्यायसिद्धपरमात्मभाव; आनन्दमयः शारीर आत्मा स एव स्वस्यापि स्वयमेवात्मेति
+पर्यवसानेन ‘पतिं विश्वस्यात्मेश्वरम्’(तै.४.२५.५) इत्यात्मेश्वरत्वोक्त्या
+ईश्वरान्तरस्येवात्मान्तरस्य निराकृतेरेव सिद्धेः ।
+
+शोध्यत्वं न ब्रह्मत्वविरोधि ; सर्वत्र शुद्धिस्तत्तदर्थानुगुणेति
+ब्रह्मण्यप्यनादिभवसञ्चितानेकजीवापराधकलुषिते मुक्त्यर्थं प्रसाद्यत्वरूपस्य शोध्यत्वस्य सम्भवात्
+।
+
+तस्मात् पुच्छब्रह्मवाद्युक्तयुक्तीनामसाधकत्वात् पुच्छवदानन्दमयोऽपि ब्रह्मैव। प्रकरणस्य
+स्वस्मादनतिरिक्तैस्स्वावयवैः पक्षपुच्छादिरूपणपरत्वेन तस्य पुच्छब्रह्माभेदप्रतीतेः,
+
+प्रकरणगतश्लोकानां पुच्छवद्विषयत्वेन तत्रैव श्लोकगतस्य ब्रह्मशब्दाभ्यासस्य
+सत्त्वासत्त्वशङ्कालिङ्गस्य च पर्यवसानात् , ‘सत्यं ज्ञानम्’ इति प्रकृतं ब्रह्म ‘तस्माद्वा
+एतस्मादात्मनः’ इत्यात्मशब्देन निर्दिश्य तस्य आकाशादिकारणत्वप्रतिपादनानन्तरं
+सर्वान्तरत्वेन तस्यात्मत्वविवरणार्थं प्रवृत्तस्य सन्दर्भस्य तत्रैव परिसमापनेन तदनन्तरं
+‘तस्माद्वा एतस्मादानन्दमयात् अन्योऽन्तर आत्मा ब्रह्म’(तै.२.५.१) इति तदान्तरस्य ब्रह्मणो
+निरूपणाभावात् , ‘सोऽकामयत’ इत्यनन्तरवाक्यगतेन स इति पुल्लिङ्गान्तेन
+अव्यवहितप्रधानप्रकृतार्थपरामर्शिना पराम्रष्टुं योग्यत्वात् , भृगुवल्यां ‘एतं
+विज्ञानमयमात्मानमुपसंक्रम्य, एतमानन्दमयमात्मानमुपसंक्रम्य’(तै.३.१०.५) इत्यत्र
+आनन्दमयशब्दस्य ‘विज्ञानं ब्रह्मेति व्यजानात्’(तै.३.५.१) ‘आनन्दो ब्रह्मेति
+व्यजानात्’(तै.३.६.१) इति तत्रत्यसंप्रतिपन्नब्रह्मपरभावेनानन्दशब्देन सह स्थानसाम्येन
+ब्रह्मपरत्वनिश्चयात्, ‘आनन्दमयोऽभ्यासात्’ इति सूत्रस्वारस्याच्च इति ।
+
+अत्रोच्यते – यत्तावदुक्तमानन्दमयस्य विकारत्वावगतिर्नास्तीति – तन्न।
+विकारार्थमयट्प्रायपाठेन तत्रापि मयटो विकारार्थत्वात्। तथाहि – ‘स वा एष
+पुरुषोऽन्नरसमयः’(तै.२.१.१) इति न देह एवोच्यते; तस्य अन्नपरिणामत्ववाचिना अन्नरसशब्देन
+अन्नविकारत्ववाचिना अन्नमयशब्देन चोक्तिसम्भवे ‘अन्नरसमयः’(तै.२.१.१) इत्यस्य वैयर्थ्यात्,
+पुरुषशब्दस्य च चेतनवाचित्वात्, ‘अन्नात् पुरुषः’(तै.२.१.१) इत्यव्यवहितपुरुषपरामर्शस्य ‘एष’
+इत्यनेन सिद्धतया ‘स’ इत्यस्य व्यवहिताकाशादिकारणात्मपरामर्शार्थत्वाच्च। किं तु , सः
+प्रागाकाशादिकारणत्वेन निरूपितः एषः अनुपदमन्नकार्यत्वेन निरूपितश्च पुरुषः अन्नरसमयः
+अन्नरसं देहमनुप्रविश्य तदवच्छिन्नतया तत्कार्य इत्युच्यते। तथा च ‘अन्नात् पुरुषः’(तै.२.१.१)
+इति निर्दिष्टं आकाशादिकारणरूपस्य पुरुषस्यान्नकार्यत्वं
+अन्नकार्यदेहावच्छेदलब्धपरिच्छिन्नाकारतयेति विवृतं भवति। एवं प्राणमयो मनोमयो
+विज्ञामयश्च प्राणमनोबुद्ध्यवच्छिन्नतया तद्विकारभूतो जीव एवेति युक्तम्। न च स्वतः कार्ये
+एव विकारार्थप्रत्ययः न त्वौपाधिककार्यताभाजि इति व्युत्पत्तिकल्पना प्रमाणवती। किं च
+, मयटः प्राचुर्यार्थत्वं वदतस्तवापि मते जीव एव आनन्दमय इति सिद्ध्यति ।
+
+आनन्दप्राचुर्यस्य प्रतियोगिदुःखाल्पत्वगर्भत्वात्। प्राचुर्यस्य विशेषणत्वे
+व्यधिकरणसजातीयाल्पत्वस्य निरूपकत्वेऽपि विशेष्यत्वे समानाधिकरणविजातीयाल्पत्वमेव निरूपकं
+इति हि व्युत्पत्तिसिद्धम्। अत एव ‘प्रचुरब्राह्मणो ग्रामः’ इत्यत्र प्राचुर्यस्य
+ग्रामान्तरगतब्राह्मणाल्पत्वापेक्षत्वेऽपि ‘ब्राह्मणप्रचुरो ग्रामः’ इत्यत्र
+तद्ग्रामगतशूद्राल्पत्वापेक्षमेव प्राचुर्यं प्रतीयते। न च ‘प्रचुरप्रकाशस्सविता’ इतिवत्
+‘प्रकाशप्रचुरस्सविता’ इति प्रयोगेऽपि नक्षत्रादिगतप्रकाशाल्पत्वापेक्षमेव प्राचुर्यमवगम्यते,
+न तु सवितृगततमोऽल्पत्वापेक्षम् ; तत्र तमसो बाधितत्वात् इति – शंक्यम्। तत्रापि
+घनतुहिनसैंहिकेयाच्छादनारोपिततमोऽल्पत्वमपेक्ष्यैव घनाद्यपसरणसमये तथा प्रयोगात्। तदभावे
+तथा व्युत्पन्नप्रयोगाभावात्। ननु ‘बलवत्तरश्चैत्रः’ इत्यादौ तरबाद्यर्थस्य प्राचुर्यस्य
+विशेष्यत्वेऽपि मैत्रादिगतबलाद्यल्पताऽपेक्षत्वं दृष्टमिति चेत्। न। तत्र
+‘द्विवचनविभाज्योपपदे तरबीयसुनौ’(पा.सू.५.३.५७) इति
+द्विवचनादिविशेषणवशादातिशायनिकप्रत्ययेषु व्युत्पत्त्यन्तरकल्पनेऽपि मयटि तत्कल्पकाभावेन
+औत्सर्गिकव्युत्पत्तिलङ्घनायोगात्। न च ‘प्रज्ञानघन एवानन्दमयः’(मा.उ.१.५) इति
+ब्रह्मण्यानन्दमयशब्दप्रयोगदर्शनात् मयट्यपि व्युत्पत्त्यन्तरं कल्प्यमिति वाच्यम्। तस्य
+‘सुषुप्तस्थान एकीभूतः’(मा.उ.१.५) इति विशेषणानुसारेण प्राज्ञशब्दितसुषुप्तजीवविषयत्वात्।
+वाक्यशेषे ‘एष सर्वेश्वर एष सर्वज्ञः’(मा.उ.१.६) इत्यादिपरमेश्वरधर्मकथनस्य
+आध्यात्मिकाधिदैविकतृतीयपादरूपप्राज्ञेश्वरैक्याभिप्रायत्वात्। अपि च अन्यत्र
+व्यधिकरणसजातीयाल्पत्वमपेक्ष्य मयटः प्रयोगसम्भवेऽपि प्रकृते त्वदभिमतप्रायपाठानुसारेण
+समानाधिकरणविजातीयाल्पत्वमपेक्ष्यैव तत्प्रयोगो निर्वाह्यः। तथाहि – प्राणमये तावत्
+पञ्चवृत्तिवायुगतमेव व्यानादिवृत्त्यल्पत्वमपेक्ष्य तत्र प्राणनवृत्तिप्राचुर्यं न तु
+तदन्यगतप्राणनवृत्त्यल्पत्वमपेक्ष्य। ततोऽन्यत्र प्राणनवृत्तीनामभावात्। एवं मनोमयेऽपि
+करणभावेन मननवृत्तिसम्बन्धिनोऽपि मनसः तत्प्राचुर्यं तद्गतवृत्त्यन्तराल्पत्वमपेक्ष्यैव।
+विज्ञानमयेऽपि जीवे ज्ञानवृत्तिप्राचुर्यं
+तद्गतज्ञानानात्मकसंस्कारादिरूपवृत्त्यन्तराल्पत्वमपेक्ष्यैव पर्यवस्यति। किं बहुना, एवं त्रिषु
+प्राचुर्यार्थमुपगतवतोऽन्नरसमयेऽपि देहे अवयवान्तराल्पत्वमपेक्ष्यान्नपरिणामरूपावयवप्राचुर्यमेव
+मयडर्थ इति वैरूप्यपरिहारार्थं बलादायाति। एवञ्च आनन्दमयेऽपि
+समानाधिकरणदुःखाल्पत्वापेक्षमानन्दप्राचुर्यं मयडर्थ इत्यापतितं दुःखमिश्रत्वं केन वार्यते। न
+च – तथाऽपि समानाधिकरणयत्किञ्चिद्विजातीयाल्पत्वमपेक्ष्यानन्दप्राचुर्यनिर्वाहसम्भवेऽपि
+कुतो दुःखमिश्रत्वापादनमिति वाच्यम्। सुखप्राचुर्यस्य तद्विरोधिदुःखाल्पताऽपेक्षायामेव प्रथमं
+बुद्ध्यवतरणेन तदुल्लङ्घनायोगात्। न चैवं स आनन्दमयो जीवोऽपि न स्यात् तत्र दुःखाल्पत्वस्य
+सुखबाहुल्यस्य चाभावादिति शंक्यम्। जीवस्य मुक्तौ भोग्यात्
+निरतिशयोत्कर्षादुत्तरावधिरहितात् ‘श्रोत्रियस्य चाकामहतस्य’(तै.२.८.१) इति
+श्रुतिदर्शितात् सुखात् सर्वमपि सांसारिकं दुःखं अल्पमिति सम्भवात्। नन्वानन्दमये मयट्
+प्राचुर्यार्थोऽपि माभूत् स्वार्थिकोऽस्त्विति चेत् , न। प्रायपाठप्राप्तेऽतिरिक्तार्थे
+सम्भवति स्वार्थिकत्वेन वैयर्थ्यकल्पनाऽयोगात्। तस्मात् आनन्दमयस्य मयटा
+जीवत्वावगतिस्तावन्निष्प्रत्यूहा ।
+
+यदुक्तं ब्रह्मणोऽवयवित्वं अवयवत्ववत् कल्पनया सम्भवतीति – तन्न। अस्माभिः
+पुच्छपदस्याधारलक्षकत्वस्य उक्ततयाऽवयवत्वकल्पनानङ्गीकारेण दृष्टान्तासम्प्रतिपत्तेः।
+अध्यारोपापवादाभ्यां निष्प्रपञ्चब्रह्मप्रतिपत्तिप्रकरणे
+प्रियमोदादिरूपशिरःपक्षाद्यवयवकल्पनाया विरोधेनानुपयुक्तत्वेन च अयुक्तत्वाच्च। प्रकरणस्य
+निष्प्रपञ्चपरत्वं च ‘भेदव्यपदेशाच्च’ इति सूत्रविवरणे समर्थितम् ।
+
+स्यादेतत् – ‘यतो वाचो निवर्तन्ते’ इति मन्त्रो ब्रह्मणि द्वैतवस्तुमुखेन प्रवृत्तानां लौकिकीनां
+वैदिकीनाञ्च सर्वासां वाचां निवृत्तिं वदति इत्यमुमर्थमवलम्ब्य हि तत्र तत्समर्थनं कृतम् , न
+तद्युक्तम् ; एकस्य ‘वाचः’ इत्यस्य ‘निवर्तन्ते’ इत्यस्य च स्वारस्यमनुरुध्य बहूनां
+सप्रपञ्चवाक्यानां स्वार्थे प्रामाण्यात् प्रच्यावनस्य न्यायविरुद्धत्वात् इति चेत् –
+
+उच्यते – विज्ञानमयं न ब्रह्मेति प्रतिक्षिप्य आनन्दमयं ब्रह्मेति व्यवस्थापयति त्वय्यपि
+तुल्योऽयमाक्षेपः। तथाहि – विज्ञानमयस्य ‘विज्ञानमयः’ इत्येतावतैव तावत् परब्रह्मत्वं
+प्रतीयते। तत्र मयट्प्रत्ययस्यानन्दमयैकरूप्याय त्वया
+व्यधिकरणसजातीयाल्पत्वापेक्षप्राचुर्यार्थत्वस्याभ्युपगन्तुं युक्ततया जीवादन्यस्य संकुचितज्ञानस्य
+अभावात् जीवगतज्ञानाल्पत्वापेक्षज्ञानप्राचुर्य एव तत्पर्यवसानात्।
+मन्त्रवर्णोपात्तविपश्चित्त्वप्रत्यभिज्ञानाच्च। तथा ‘विज्ञानं देवास्सर्वे ब्रह्म
+ज्येष्ठमुपासत’(तै.२.५.१) इत्यत्र मान्त्रवर्णिकब्रह्मशब्देन ‘तद्देवा ज्योतिषां
+ज्योतिरायुर्होपासतेऽमृतम्’(बृ.४.४.१६) इति श्रुत्यन्तरसिद्धदेवोपास्यत्वप्रत्यभिज्ञानेन
+‘विज्ञानं ब्रह्म चेद्वेद तस्माच्चेन्न प्रमाद्यति। शरीरे पाप्मनो हित्वा सर्वान्
+कामान्समश्नुते’(तै.२.५.१) इति तदनन्तरश्लोकेऽपि ब्रह्मशब्देन
+मान्त्रवर्णिकब्रह्मविद्याफलप्रत्यभिज्ञानेन च तस्य ब्रह्मत्वं प्रतीयते। ‘विज्ञानं यज्ञं
+तनुते’(तै.२.५.१) इति तु ब्रह्मण्यप्युपपद्यते ; यज्ञादेर्हेतुकर्तरि तस्मिन्नपि स्वव्यापारद्वारा
+प्रयोज्यव्यापारकर्तृत्वसत्त्वात्। हेतुकर्तृत्वविवक्षायां णिजन्तप्रयोगनियमेऽपि
+स्वव्यापारद्वारा प्रयोज्यव्यापारकर्तृत्वविवक्षायां अणिजन्तप्रयोगस्याविरुद्धत्वात्।
+साक्षाद्विलेखनमकुर्वति संविधानसम्पादनेन कर्षणप्रयोजके स्वामिन्यपि ‘षड्भिर्हलैः कर्षति’
+इति प्रयोगदर्शनात् ,‘यज्ञकृद्यज्ञभृद्यज्ञी’ इति ब्रह्मण्येव प्रयोगदर्शनाच्च। एवमपि
+विज्ञानमयस्य यदब्रह्मत्वमुच्यते तत् ‘तस्माद्वा एतस्माद्विज्ञानमयात् अन्योऽन्तर
+आत्मा’(तै.२.५.१) इति तमतिक्रम्य तदन्यस्य तदान्तरस्यात्मनः प्रतिपादनमात्रादेव।
+आनन्दमयत्वस्य प्रियाद्यवयवयोगस्य च विज्ञानमयेऽप्यविरोधात्। ततश्च यथा
+विज्ञानमयादन्यस्य तदान्तरस्य परमात्मनः प्रतिपादनदर्शनाद्विज्ञानमयपर्यायगतवाक्यजातं
+स्थूलारुन्धतीन्यायेन आरोपितपरमात्मभावतद्धर्मवैशिष्ट्यविषयमिति त्वयाऽभ्युपगम्यते एवं
+प्राणमयादिपर्यायगतात्मत्वप्रतिपादनमपि, तथा ‘यतो वाचो निवर्तन्ते’(तै.२.४.१)
+इत्यपवाददर्शनात् आरोपितप्रपञ्चवैशिष्ट्यविषयं सप्रपञ्चवाक्यजातमिति कुतोऽभ्युपगन्तुं न
+युज्यते। ननु युक्तं ‘विज्ञानमयादन्योन्तर आत्मा’(तै.२.५.१) इत्येतावताऽपि
+विज्ञानमयविषयवाक्यजातस्यारोपितविषयत्वोपपादनं ,’तस्माद्वा एतस्मात्’
+इत्यत्रोपक्रान्तमात्मत्वं सर्वान्तरत्वेनोपपादयितुं प्रवृत्ते ‘स वा एष
+पुरुषोऽन्नरसमयः’(तै.२.१.१) इत्येतस्मिन् प्रकरणे विज्ञानमयादान्तरत्वस्यैव सर्वान्तरत्वरूपत्वेन
+तस्य उपक्रान्तात्मत्वोपपादकतया तात्पर्यवत्त्वेन बलवत्त्वात्, अन्यथा पदमात्रेण चरमपठितेन
+प्रथमपठितानेकवाक्यान्यथाभावापादनाऽयोगात् इति चेत् ; तर्हि अस्मन्मतेऽपि ‘यतो वाचो
+निवर्तन्ते’(तै.२.४.१) इत्यस्य परमोपक्रमगतानन्तत्वोपपादनार्थत्वेन तात्पर्यवत्त्वं समानमिति
+पश्य। ‘यतो वाच’ इत्यस्य स्वप्रकरणगतेन ‘अदृश्येऽनात्म्येऽनिरुक्ते’(तै.२.७.१) इति विशेषणेन
+प्रकरणान्तरगतैर्ब्रह्मणो निष्प्रपञ्चत्वादिप्रतिपादकैश्च उपष्टम्भोऽप्यस्तीति विशेषः। तस्मात्
+निर्विशेषब्रह्मप्रकरणे प्रियाद्यवयवयोगात् सविशेष आनन्दमयो न प्रतिपाद्यं ब्रह्म
+भवितुमर्हतीति युक्तमेव ।
+
+यच्चोक्तम् – तस्य ‘ब्रह्म पुच्छं प्रतिष्ठा’ इति निर्देशेन व्यतिरेकप्रतीतिरसिद्धा ; प्रकरणस्य
+स्वस्मादनतिरिक्तैश्शिरःपक्षादिमत्त्वनिरूपणपरत्वादिति, तदयुक्तम् ; शिरःप्रभृतीनां
+अन्नमयादिशब्दोदितचेतनातिरिक्तत्वात्। अन्नमयादिशब्दानां चेतनपर्यन्तत्वानङ्गीकारेऽपि
+मनोमयपक्षशिरःपुच्छानां ऋक्सामयजुरथर्वाङ्गीरसां तदतिरिक्तत्वेन
+अन्नमयादिष्वप्यवयवावयविभावादिकृतभेदसद्भावेन च तथा प्रकरणसिद्धेः स्वरसतः प्रतीयमानस्य
+व्यतिरेकस्य त्यागायोगात् ।
+
+यत्तु – आनन्दमयस्य श्लोकाप्रतिपाद्यत्वमसिद्धम् ; श्लोकानां पुच्छवद्विषयत्वनियमदर्शनात्
+इत्युक्तम् , तदप्ययुक्तम्। ‘यतो वाचो निवर्तन्ते’(तै.२.४.१) इति मनोमयपर्यायश्लोकस्य
+ब्रह्मविषयस्य पुच्छवद्विषयत्वाभावात् , ‘अप्राप्य मनसा सह’ इति श्रवणात्। तत्रापि
+यथाकथञ्चित् पुच्छवद्विषयत्वमस्तीति चेत् , तर्हि ‘असन्नेव स भवति’ इत्यत्र स इत्यस्य
+प्रकृतानन्दमयपरत्वात् तस्यापि यथाकथञ्चित् पुच्छवद्विषयत्वं संपन्नमिति संतुष्यतु भवान्। अयुक्तं
+च श्लोके ‘स’ इति पुंल्लिङ्गेन प्रकृतपरामर्शिना तत्पदेन अवश्यं परामर्शनीयस्य आनन्दमयस्य
+श्लोकगतब्रह्मशद्बाभ्याससत्त्वासत्त्वशङ्कालिङ्गविषयत्वम् ।
+
+यत्तु – ‘तस्यैष एव शारीर आत्मा’ इत्यत्र आत्मान्तरश्रवणं नास्ति अनन्यात्मत्वपरत्वात्
+इत्युक्तम् , तदप्ययुक्तम् ; पूर्वपर्यायस्थानामिव आनन्दमयपर्यायस्थस्यापि तस्य वाक्यस्य
+पुच्छब्रह्मरूपात्मान्तरपरत्वोपपत्तौ प्रक्रमविरुद्धार्थकल्पनाऽयोगात् ।
+
+यच्च प्रसाद्यत्वरूपं शोध्यत्वं ब्रह्मणोऽपि सम्भवतीत्युक्तम् , तत्तुच्छम्। प्रागशुद्धिमतो हि
+शुद्धिराधेया। न च जीवापराधानुसारेण तेषु ब्रह्मणोऽप्रसादः कथमप्यशुद्धिशब्दमर्हति। तथा
+सति ब्रह्मणो नित्यशुद्धत्वश्रुतीनां सङ्कुचितार्थत्वप्रसङ्गात्। लोकेऽपि अपराधानुगुण्येन
+भृत्यादिषु राजादीनामुचितस्याप्रसादस्य अशुद्धिशब्देन व्यवहाराभावाच्च। तस्मात्
+पुच्छब्रह्मवादोक्तयुक्तीनां निराकरणमनुपपन्नम् ।
+
+यस्त्वानन्दमयब्रह्मवादे युक्तिषट्कोपन्यासः तत्र अवयवानतिरेकः निगमनश्लोकानां
+पुच्छवत्परत्वनियमश्च प्रागेव निराकृतः ।
+
+यत्तु ‘तस्माद्वा एतस्मात्’ इति शैल्या आनन्दमये परिसमापनात् स एव ब्रह्मेत्युक्तम् ,
+तदप्ययुक्तम्। यथा ‘श्रुतं ह्येव मे भगवद्दृशेभ्यस्तरति शोकमात्मवित्’(छा.७.१.३)
+इत्यात्मजिज्ञासया उपसेदुषे नारदाय नामादिषूत्तरोत्तरमर्थान्तरोपदेशे ‘अस्ति भगवो नाम्नो
+भूयः’(छा.७.१.५) इति ‘वाग्वाव नाम्नो भूयसी’(छा.७.२.१)
+इत्यादिप्रश्नप्रतिवचनाभ्यामेवेति शैल्याः प्राण एव समापनेऽपि, विनैव तादृशे प्रश्नप्रतिवचने
+प्रवृत्तस्य ‘एष तु वा अतिवदति यस्सत्येनातिवदति’(छा.७.१६.१) इत्यादेः तुशद्बश्रुत्या
+‘आत्मतः प्राणः’(छा.७.२३.१) इति ततः प्राणोत्पत्तिलिङ्गेन च
+प्राणादर्थान्तरोपदेशपरत्वमिति तत्रैव आत्मोपदेशपर्यवसानमभ्युपगम्यते न तु प्राचीने प्राणे,
+एवमिहापि पूर्वोपन्यस्तप्रमाणैः प्रधानतयाऽवगते पुच्छब्रह्मण्येव उपक्रान्तोपदेशपर्यवसानस्य
+अभ्युपगन्तुं युक्तत्वात्। ननु भूमविद्यायां प्राणोपदेशे नामादिष्वनुक्तस्यातिवादित्वस्योक्त्या
+तत्पर्यन्त एवात्मोपदेश इति मत्वा शिष्ये भूयः प्रश्नमकुर्वति स्वयमेव आचार्यः ततोऽर्थान्तरं
+सत्यं उपचिक्षेप इति श्लिष्यते। इह तु उत्तरात्मोपदेशे दृष्टायाः ‘तस्माद्वा’ इत्यादिशैल्याः
+ब्रह्मणि परित्यागे नास्ति कारणं इति चेत्, मैवम्। अन्नमयादिपर्यायेष्विव आनन्दमयपर्यायेऽपि
+क्वचिद्वस्तुनि प्रयोक्तव्यस्य पुच्छपदस्य तदाधारे ब्रह्मणि प्रयोगे तदेव
+उपक्रान्तब्रह्मोपदेशात्मकं निष्पद्यत इति पर्यायान्तरानारम्भोपपत्तेः। नन्वेवमपि
+सर्वान्तरत्वेनात्मत्वविवरणमुपक्रान्तं आन्तरत्वेनात्मत्वे चोपदिष्टे आनन्दमये पर्यवस्यतीति युक्तम्
+, न तु तथाऽनुपदिष्टे पुच्छब्रह्मणि इति चेत्। एवं तर्हि भूमविद्यायामपि ‘तरति
+शोकमात्मवित्’(छा.७.१.३) इयुपक्रान्तस्यात्मोपदेशस्य ‘अथात आत्मादेशः’(छा.७.२५.२)
+इत्याद्युपरिभागे एव पर्यवसानं स्यात् , ‘एष तु वा अतिवदति’(छा.७.१६.१) इत्यारभ्य
+अहङ्कारोपदेशपर्यन्तं आत्मप्रसङ्गरहितं प्राणोपदेशशेषं स्यात्। यदि तु तुशब्दश्रुत्या
+प्राणविच्छेदावगमात् सत्योपदेश एवोपक्रान्त आत्मोपदेशस्स्यादिति मतम्, तर्ह्युक्तप्रमाणैः
+पुच्छब्रह्मोपदेश एव आनन्दमयादप्यान्तरस्यात्मन उपदेशः स्यात् इति तुल्यम्। तस्य ‘स यश्चायं
+पुरुषे’(तै.३.१०.४) इति जीवान्तरत्वस्य अग्रे स्फुटत्वात्। तस्मात् पुच्छब्रह्मणि ‘तस्माद्वा
+एतस्मात्’ इत्यादिरूपा पूर्वच्छाया नास्तीति नायं दोषः। किन्तु
+अमुख्यात्मप्रायपाठेनामुख्यत्वशङ्कावहत्वात् स एव दोषः ।
+
+यत्तु – आनन्दमय एव ‘सोऽकामयत’ इत्यादिसन्दर्भस्य पर्यवसानं युक्तं पुल्लिङ्गानुरोधात्
+इत्युक्तम् , तदप्ययुक्तम्। पुच्छब्रह्मणि अव्यवहितप्रकृतब्रह्मशब्दापेक्षया पुल्लिङ्गानुपपत्तावपि
+व्यवहितप्रकृतात्मशब्दापेक्षया तदुपपत्तेः। ‘तस्य द्वादशशतं दक्षिणा’ इत्यत्र
+अव्यवहितपरामर्शासम्भवे व्यवहितपरामर्शस्य दृष्टत्वात्, ‘तस्यैष एव शारीर आत्मा’ इति
+आनन्दमयादपि सन्निहितमात्मशब्दं अपेक्ष्य पुल्लिङ्गोपपत्तेश्च। न च तस्य
+सर्वपर्यायसाधारणत्वात् प्रधानप्रतिपाद्यपरत्वं नास्तीति वाच्यम्। साधारण्येऽपि
+प्रधानपरत्वानपायात्। आनन्दमयशब्दस्यासाधारण्येऽप्यात्मगतकेवलयौगिकार्थोपस्थापकतया
+तद्विशेष्यपरस्यात्मशब्दस्यैव सर्वपर्यायसाधारणस्य आनन्दमयवाक्येऽपि प्रधानोपस्थापकत्वाच्च ।
+
+यत्तु भृगुवल्यामानन्दमयो ब्रह्मेति निर्णीतमित्युक्तम् – तद्व्यधिकरणम्। तावता
+विप्रतिपन्नस्यानन्दमयशब्दस्य ब्रह्मपरत्वासिद्धेः। न हि ‘आकाश इति होवाच’(छा.१.९.१)
+इत्यत्र आकाशशब्दस्य ब्रह्मपरत्वनिर्णयमात्रेण”य एषोऽन्तर्हृदय आकाशः तस्मिञ्छेते’(बृ.२.१.१८)
+इत्यत्रापि तस्य ब्रह्मपरत्वं सिद्ध्यति। भृगुवल्याम्नात आनन्दमयोऽपि
+‘एतमानन्दमयमात्मानमुपसंक्रामति’ इति
+आनन्दवल्याम्नातानन्दमयश्रुतोपसंक्रमितव्यत्वलिङ्गप्रत्यभिज्ञानेन तद्वत् अब्रह्मेत्येव
+अङ्गीकाराच्च। भृगुवल्याम्नातानन्दस्थानसाम्यादपि अन्नमयादिषु पञ्चस्वपि मयट्प्रत्ययसारूप्येण
+आनन्दमयस्थानसाम्यस्यैव प्रबलतया ततोऽपि भृगुवल्याम्नातानन्दमयस्य अब्रह्मत्वस्यैव सिद्धेश्च।
+एतेन – भृगुवल्याम्नातानन्दमयेन सह विषयवाक्यश्रुतानन्दमयस्य स्थानसाम्येन ब्रह्मत्वसाधनमपि
+निरस्तम्; प्रथमपर्यायाम्नातयोरन्नान्नमययोरिव त्वया विकारिविकारभावस्यैव अभ्युपगन्तुं
+युक्तत्वात्। यत्तु आनन्दमयब्रह्मवादे सूत्रस्वारस्यमुक्तम् , तदपि न युक्तम् ; पुच्छब्रह्मवाद एव
+सूत्राणां स्वारस्यस्य समर्थितत्वात्। तस्मादानन्दमयो जीव एवेति युक्तं पुच्चब्रह्मविषयतया
+अधिकरणोपवर्णनम् ।
+
+इत्यानन्दमयाधिकरणम् ॥
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 इत्य्-अनयोर् अपि सूत्रयोर् भाष्ये आनन्दमय-स्थाने ‘ब्रह्म पुच्छं प्रतिष्ठा’ इति पाठो द्रष्टव्यः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 विषय-सप्तमी आनन्दमय-विषयक-प्रबोधवतो जीवस्य तद् योगं यस्माच् छास्ति तस्मान्न प्रधानम् इति योजना ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अस्मिन्निति ।**  
 आनन्दमयस्य प्रधान-जीवयोर् अन्यतरत्वाभावे हेत्वन्तरं कामयितृत्वस्यागौणत्वं सूचयन्नाह —  
@@ -3571,7 +4830,7 @@ Although the opinion that the pradhāna is the cause of the world, has already b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 And for the following reason also the term, 'the Self consisting of bliss,' cannot denote either the pradhāna or the individual soul.
 </details>
@@ -3613,7 +4872,7 @@ And for the following reason also the term, 'the Self consisting of bliss,' cann
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Scripture teaches that the individual soul when it has reached knowledge is joined, i.e. identified, with the Self of bliss under discussion, i.e. obtains final release.
 </details>
@@ -3623,7 +4882,7 @@ Scripture teaches that the individual soul when it has reached knowledge is join
 यस्मादस्मिन्नानन्दमये प्रकृत आत्मनि, प्रतिबुद्धस्यास्य जीवस्य, तद्योगं शास्ति — तदात्मना योगस्तद्योगः, तद्भावापत्तिः, मुक्तिरित्यर्थः — तद्योगं शास्ति शास्त्रम् —
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तद् आत्मनेति ।**  
 जीवस्य प्रधानयोगोऽप्यस्तीत्यत आह  
@@ -3635,7 +4894,7 @@ Scripture teaches that the individual soul when it has reached knowledge is join
 अदृश्ये स्थूल-प्रपञ्च-शून्ये, आत्म-सम्बन्धमात्म्यं लिङ्ग-शरीरं तद् रहिते, निरुक्तं शब्द-शक्यं तद् भिन्ने, निःशेष-लय-स्थानं निलयनं माया तच्छून्ये ब्रह्मणि, अभयं यथा स्यात् तथा यदैव प्रतिष्ठां मनसः प्रकृष्टां वृत्तिम् एष विद्वांल्लभते अथ तदैवाभयं ब्रह्म प्राप्नोतीत्यर्थः । उतपि अरमल्पमप्यन्तरं भेदं यदैवैष नरः पश्यति अथ तदा तस्य भयम् इति योजना इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यस्माद् इति ।**  
 अस्मिन्नित्यादि व्याकुर्वन्नितः-शब्दार्थं स्पष्ट यति —  
@@ -3693,7 +4952,7 @@ Scripture teaches that the individual soul when it has reached knowledge is join
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Compare the following passage (Taitt. Up. II, 7), 'When he finds freedom from fear, and rest in that which is invisible, incorporeal, undefined, unsupported, then he has obtained the fearless.
 </details>
@@ -3714,7 +4973,7 @@ Compare the following passage (Taitt. Up. II, 7), 'When he finds freedom from fe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 For if he makes but the smallest distinction in it there is fear for him.'
 </details>
@@ -3722,6 +4981,13 @@ For if he makes but the smallest distinction in it there is fear for him.'
 <details><summary>मूलम्</summary>
 
 यदा ह्येवैष एतस्मिन्नुदरमन्तरं कुरुते। अथ तस्य भयं भवति’ (तै. उ. २। ७। १) इति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+अनेन सूत्रेणानन्दमयज्ञानान्मुक्तिप्रतिपादनात्तस्य ब्रह्मत्वं निर्धार्यते । न हि ब्रह्मविज्ञानादन्यतो मुक्तिः सम्भवति । ऽतमेव विदित्वातिमृत्युमेति । नान्यः पन्था विद्यतेऽयनायेऽति श्रुतेः । ननु, ऽसोऽश्नुते सर्वान् कामान् सहेऽत्युपक्रमगतं वाक्यमनुदाहृत्य किमर्थं यदा ह्येवेत्युपसंहारवाक्यमुदाहृतम् । उच्यते- उपक्रमे मुक्तिप्रतिपादकवाक्ये शङ्काविशेषं प्राप्तं परिहर्तुं तद्वाक्यं समर्थामित्यभिप्रायेण । अस्मिन्वर्णके हि प्रियभोदादिविशिष्टानन्दमयजीवोपासना पूर्वपक्षे । सिद्धान्ते तु ब्रह्मोपासना । न तु निर्विशेषवस्तुप्रतिपादकं वाक्यं सिद्धान्तेऽपि । ततश्चानन्दमयसगुणब्रह्मोपासनात् कथं मुक्तिस्स्यादिति शङ्का । तन्निराकरणं तूपासनानन्तरं ब्रह्मलोकं गतस्यादृश्याद्यात्मकनिर्गुणब्रह्मसाक्षात्कारे मुक्तिर्भविष्यतीति क्रममुक्त्यभिप्रायं सर्वकामावाप्तिवचनमिति । यदा ह्येवैष इति । ऽसच्च त्यच्चाभवत् । निरुक्तं चानिरुक्तं च । निलयनं चानिलयनं च । विज्ञानं चाविज्ञानं च । सत्यं चानृतं च सत्यमभवदिऽति पूर्ववाक्ये अध्यारोपितस्य प्रपञ्चजातस्य निषेधार्थमिदं वाक्यम् । तत्र यद्यपि अदृश्य इत्येव सर्वारोपितनिषेधः सिध्यति, तथापि पूर्ववाक्योपात्तानामेवायं निषेध इति विधिनिषेधयोस्समानविषयताद्योतनार्थं आरोपान्तर्गतप्रतियोगिसमर्पकपदप्रत्यभिज्ञापूर्वकं गोबलीवर्दन्यायेन पुनर्निषेधः केषां चित् । आत्म्यं शरीरं आत्मीयमिति यावत्, तद्रहिते । निरुक्तम् इदमित्थमिति निर्वचनयोग्यं, तद्रहिते । निलयनं नितरां लयस्थानं, तद्रहिते । प्रतिष्ठां साक्षात्काररूपं तज्ज्ञानम् ।
+
+ऽआनन्दं ब्रह्मणो विद्वान् न बिभेतीत्यभयहेतुत्वेनोत्तरत्र ज्ञानस्य कीर्तनात् । इहापि अभयहेतुत्वेन तत्प्रत्यभिज्ञानात्तदेव प्रतिष्ठाशब्दार्थ इति निर्णीयते । उदरमन्तरं कुरुतेऽथ तस्य भयं भवतीति । अत्र भयहेतुत्वेन कीर्त्यमानं अभयहेतुविरुद्धमित्यवगम्यते । निर्विशेषात्मज्ञानस्याभयहेतुत्वोपपादनात् सविशेषात्मज्ञानं भयहेतुरित्यवगम्यते । ततोऽत्र वाक्येऽन्तरशब्दो भेदपरः । कुरुत इति क्रियासामान्यवाचकस्य क्रियाविशेषे ज्ञाने वृत्तिराश्रीयते । उदरमित्यत्र उत् अरमिति पदच्छेदः । अरमित्यल्पार्थे, उदित्यप्यर्थे । न ह्येतस्य वाक्यस्य पूर्वापरपर्यालोचनां विहायार्थविशेषो निर्धारयितुं शक्यः । ऽऋतं पिबन्ताऽ वितिमन्त्रे ऋतादिपदाना- मिवोदरं कुरुत इत्यंशस्य यथाश्रुतस्य प्रक्रमाननुगुणत्वात् । एतत्सर्वमभिप्रेत्याह—एतदुक्तं भवतीति । एवमेकदेशिमतेनानन्दमयस्य ब्रह्मत्वं तदुपासनापरे च सन्दर्भे निर्विशेषवस्तुप्रतिपादनं क्रममुक्त्यभिप्रायमिति प्रतिपादनपरतया सूत्राणि व्याख्यायानन्दमयो जीव एव, कृत्स्नमपि वाक्यं निर्विशेषब्रह्मपरमेवेति प्रतिपादनपरतया सूत्राणि व्याचिख्यासुः प्रथममानन्दमयो न ब्रह्मेत्याह—इदं त्विह वक्तव्यमिति । विकारार्थमयट्प्रवाहे सतीति । सर्वान्तरत्वं तु नानन्दमये प्रायपाठबाधकं लिङ्गमस्तीति गूढोऽभिसन्धिः । गूढमभिसन्धिमनवगाह्य शङ्कते—मान्त्रवर्णिकेति । मान्त्रवर्णिकब्रह्मप्रत्यभिज्ञानादित्यनेन किमुपक्रान्तश्रुतात्मादिपदसामानाधिकरण्यमात्रं विवक्षितं, उत सर्वान्तरत्वमपि । नाद्यः । तथासत्यन्नमयादिष्वपि ‘स वा एष पुरुषोऽन्नरसमयः । तस्माद्वा एतस्मादन्नरसमयात् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -3739,9 +5005,14 @@ For if he makes but the smallest distinction in it there is fear for him.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 That means, if he sees in that Self consisting of bliss even a small difference in the form of non-identity, then he finds no release from the fear of transmigratory existence.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The phrase Blissful One is not used to mean either Pradhāna or the individual being, because the scripture enjoins the identity of this one, i.e. the enlightened individual being, with this, i.e. the Blissful One, the Self under consideration. Tadyoga means union in absolute identification, becoming one with that, that is to say, liberation. That union is taught by the scripture in, “Whenever the aspirant gets fearlessly established in this unseen (i.e. changeless), bodiless, inexpressible, and unsupporting One, he reaches the state of fearlessness. Whenever the aspirant creates the slightest difference in this One, he is smitten with fear” (Tai. II. vii). The idea implied is this: He does not become free from the fear of transmigration so long as he sees in this (Blissful) One the slightest difference consisting in non-identity (with the Self). But he becomes freed from the fear of transmigration as soon as he gets established in absolute identity with this Blissful One. This is possible if the supreme Self be the same as the Blissful One, but not so if either the individual being or Pradhāna be meant. Therefore it is proved that the Blissful One is the supreme Self.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3764,7 +5035,7 @@ That means, if he sees in that Self consisting of bliss even a small difference 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 But when he, by means of the cognition of absolute identity, finds absolute rest in the Self consisting of bliss, then he is freed from the fear of transmigratory existence.
 </details>
@@ -3788,7 +5059,7 @@ But when he, by means of the cognition of absolute identity, finds absolute rest
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 But this (finding absolute rest) is possible only when we understand by the Self consisting of bliss, the highest Self, and not either the pradhāna or the individual soul.
 </details>
@@ -3811,7 +5082,7 @@ But this (finding absolute rest) is possible only when we understand by the Self
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Hence it is proved that the Self consisting of bliss is the highest Self.
 </details>
@@ -3821,7 +5092,7 @@ Hence it is proved that the Self consisting of bliss is the highest Self.
 तस्मादानन्दमयः परमात्मेति स्थितम् ॥ १९ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 परस्य ज्ञेयत्वे कैवल्यं फलतीति मत्वाह —  
 इति स्थितम् इति ।
@@ -3853,27 +5124,23 @@ Hence it is proved that the Self consisting of bliss is the highest Self.
 इति।
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-> किञ्च +++(प्रकरणय्)+++ औचित्यं  
-प्राणमय एव परित्यक्तम्,  
-तत्र विकारार्थत्वासम्भवात्।
-
-इति तु रामानुजः। 
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 But, in reality, the following remarks have to be made concerning the true meaning of the word 'ānandamaya [fn_115].'
 
 On what grounds, we ask, can it be maintained that the affix 'maya' after having, in the series of compounds beginning with annamaya and ending with vijñānamaya, denoted mere modifications, should all at once, in the word ānandamaya, which belongs to the same series, denote abundance, so that ānandamaya would refer to Brahman?
 </details>
 
-<details><summary>Translation - Notes</summary>
+<details><summary>Thibaut - Note</summary>
 
 [fn_115]: 71:1 The explanation of the ānandamaya given hitherto is here recalled, and a different one given. The previous explanation is attributed by Go. Ān. to the vr̥ttikāra.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Śaṁkara’s Correction: But we have to say this in this connection. There is a series of uses of the suffix mayaṭ in the sense of modification in the following passages: “That man, such as he is, is a product of the essence of food” (Tai. II. i. 1); “As compared with this self, made of the essence of food (annamaya), there is another inner self which is made of air (prāṇamaya—made of vital force)” (Tai. II. ii); “As compared with this self, there is another internal self constituted by mind (manomaya)” (Tai. II. iii. 1); “As compared with this, there is another internal self constituted by valid knowledge (vijñānamaya)” (Tai. II. iv). That being so, how can one suddenly jump to the conclusion that mayat, occurring in ānandamaya (Blissful One) alone implies abundance or that the Blissful One is Brahman? For this would be like fancying an old hag as having her one half young.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3881,14 +5148,14 @@ On what grounds, we ask, can it be maintained that the affix 'maya' after having
 इदं त्विह वक्तव्यम् — ‘स वा एष पुरुषोऽन्नरसमयः’ (तै. उ. २। १। १) ‘तस्माद्वा एतस्मादन्नरसमयादन्योऽन्तर आत्मा प्राणमयः’ (तै. उ. २। २। १) तस्मात् ‘अन्योऽन्तर आत्मा मनोमयः’ (तै. उ. २। ३। १) तस्मात् ‘अन्योऽन्तर आत्मा विज्ञानमयः’ (तै. उ. २। ४। १) इति च विकारार्थे सति, आनन्दमय एवाकस्मादर्धजरतीयन्यायेन कथमिव मयटः प्राचुर्यार्थत्वं ब्रह्मविषयत्वं चाश्रीयत इति।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 वृत्तिकार-मतं दूषयति  
 इदं त्विति ।  
 इह पर-व्याख्यायां विकारार्थके मयटिबुद्धिस्थे सत्य् अकस्मात् कारणं विना एकप्रकरणस्थस्य मयटः पूर्वं विकारार्थकत्वम् , अन्ते प्राचुर्यार्थकत्वमित्य् अर्ध-जरतीयं कथम् इव केन दृष्टान्तेनाश्रीयत इतीदं वक्तव्यमित्यन्वयः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **इदं त्विति ।**  
 अत्र चानन्दमये परस्मिन्नात्मनि स्पष्ट-ब्रह्म-लिङ्गानां तैत्तिरीयक-श्रुतीनां समन्वयादस्ति सङ्गति-चतुष्टयम् इति स्व-मत-सङ्ग्रहार्थं स्वयूथ्यमतं दूषयति —  
@@ -4131,6 +5398,13 @@ On what grounds, we ask, can it be maintained that the affix 'maya' after having
 तस्माद् इति ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+येऽन्नं ब्रह्मोपासत’ इत्यात्मपदब्रह्मपदसामानाधिकरण्यमस्ति । तस्मादेतस्मादिति सर्वनामनी ‘तस्माद्वा एतस्मादात्मन आकाशस्सम्भूत’ इति पूर्ववाक्यगतसर्वनामसमानार्थके आत्मपरे। एवं प्राणमयादिष्वपि प्रतिपर्यायं स्पष्टमेवात्मपदसामानाधिकरण्यम् । विज्ञानमयकोशे तु ‘विज्ञाने देवास्सर्वे । ब्रह्म ज्येष्ठमुपासते । विज्ञानं ब्रह्म चेद्वेद । तस्माच्चेन्न प्रमाद्यति । शरीरे पाप्मनो हित्वा । सर्वान् कामान् समश्नुत’ इति ब्रह्मपदाभ्यासः, उपक्रान्तसर्वकामावाप्तिरूपं फलं च प्रत्यभिज्ञायते । तथा च तेषामप्युपक्रान्तब्रह्मात्मत्वापत्तिः । न चास्तु तेषामपि ब्रह्मत्वम् । तथासति ब्रह्मानेकत्वप्रसङ्गेन सर्वश्रुतिषु ब्रह्मैकत्वनिर्धारणं विरुध्येत । न च तस्यैकत्वेऽपि उपाधिभेदभिन्नस्योपासनापराणि कोशवाक्यानि भविष्यन्ति । प्रकान्तब्रह्मोपासनस्य प्रधानस्यानेकत्वे वाक्यभेदापत्तेः । न चान्नमयादिकोषेषु गुणभूतान्युपासनानि विधीयन्ते । आनन्दमयवाक्ये तु प्रधानोपासनम् । अतो न वाक्यभेद इति वाच्यम् । तथात्वे विनिगमनाविरहात् उपक्रान्तस्य ब्रह्मणस्तत्र सर्वत्र प्रत्यभिज्ञानादिति मनसि निधायाह—अन्नमयादीनामपीति । द्वितीयं शङ्कते । अत्राहेति । यद्यप्यन्नमयादिभ्य इवेति । अभ्युपगमवादोऽयम् । वस्तुतस्तु ततोऽप्यान्तरो वाक्यगतिपर्यालोचनया अवगम्यत एवेति द्योतनाय–यद्यपीति । तथा ह्यानन्दमयस्य हि सर्वान्तरत्वं न साक्षादवगम्यते । अपि तु ततोऽ न्तरस्यान्यस्यानाम्नानादिति वक्तव्यम् । तदास्याप्यात्मान्तराम्नानेन स एव ततोऽ प्यन्तरोऽवगतो भविष्यति । आनन्दमयपर्यायोत्तरं हीदं वाक्यं समाम्नायते । तस्यैष एव शारीर आत्मा । यः पूर्वस्येति ।
+
+न चात्रैकदेश्युक्तरीत्या क्लिष्टार्थो ग्राह्यः । यथाश्रुतार्थग्रहणे अनुपपत्त्यभावात् । न च प्राणमये तस्यैष इत्यस्य यथाश्रुतार्थग्रहणं न सम्भवति । अन्नरसमयत्मानुक्तेरिति वाच्यम् । यस्मादन्नरसमय उत्पन्नः, स एव मूलकारणीभूतः तस्यात्मा भविष्यतीति ‘तस्यैष एव शारीर आत्मा । यः पूर्वस्येत्यनुवादबलादवगन्तुं शक्यत्वात् । स च मूलकारणतया तस्माद्वा एतस्मादात्मन आकाशस्सम्भूत इति निर्दिष्ट एव । ततश्च यः पूर्वस्येति षष्ठी जन्यजनकभावे । तथा च तस्य प्राणमयस्य एष एव शारीर आत्मेत्यत्रापि जन्यजनकभावे षष्ठी । शारीरपदं च तस्य जीवाभेदसूचकम् । अयं च जन्यजनकभाव उपादानोपादेयभावरूपेणापि भवतीति स वा एष पुरुषोऽन्नरसमय इति अन्योऽन्तर आत्मा प्राणमय इति आत्मपदसामानाधिकरण्यं च उपपद्यते । ततश्च यदुपक्रमे सर्ववस्तुष्वनुस्यूततया सर्वान्तरत्वं परिपूर्णत्वमनन्तपदेन सूचितम् । यच्च तस्माद्वा एतस्मादात्मन आकाशस्सम्भूत इत्यादिना विवृतं, तदानन्दमयादन्यस्यैवावगम्यते । गुहानिहितत्वरूपमान्तरत्वं यदि ब्राह्मेणैव रूपेण वक्तव्यं, तदाप्यानन्दमयस्य य आत्मावगतस्तत्रैव तत्पर्यवसानं कल्पनीयम् । तथा च तस्मादन्योऽन्तर आत्मेत्यश्रवणमात्रेण नानन्दमयस्य मान्त्रवर्णिकब्रह्मत्वं वक्तुं शक्यम् । वस्तुतस्तु उपक्रमे यत् गुहानिहितत्वमुक्तं, तज्जैवेन रूपेण । तस्य चानन्दमये पर्यवसानं जीवत्व एव लिङ्गम् । द्विप्रेकारेण हि ब्रह्मणो गुहानिहितत्वं पारमेश्वरेण रूपेण जैवेन च। तत्राद्यस्य परमे व्योमन्निति प्रतिपादनात् परमव्योमाश्रितं गुहानिहितं जैवमेव रूपं सिध्यति ।
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 आऩाल् इङ्गु इदु सॊल्लवेण्डियिरुक् किऱद - ‘अवऩे इन्द अऩ्ऩमय पुरुषऩ्' ‘अदे इन्द अऩ्ऩ रसमयऩिलिरुन्दु वेऱु उळ्ळेयिरुप्पदु पिराणमय आत्मा, अदिलिरुन्दु 'वेऱाय् उळ्ळे मऩोमय आत्मा', अदिलिरुन्दु 'वेऱाय् उळ्ळे विज्ञानमय आत्मा', ऎऩ्ऱु विगारम् ऎऩ्ऱ अर्त्तत्तिलेये 'मय' ऎऩ्ऱ सप्तत्तिऩ् पिरवाहम् इरुन्दु वरुगिऱबोदु, ऎव्विदक् कारणमुमऩ्ऩियिल् ‘पादिक्किऴडु' ऎऩ्गिऱ मुऱैयैप् पोल आऩन्दमयत्तिल् मात्तिरम् 'मय' ऎऩ्बदऱ्कु अदिगमायुळ्ळदु ऎऩ्ऱु अर्त्तम् ऎऩ्ऱुम्, पिरह्मत्तैच् चॊल्गिऱदु ऎऩ्ऱुम्, ऎप्पडि आसिरयिक्कप्पडुगिऱदु ऎऩ्ऱु।
@@ -4164,6 +5438,15 @@ On what grounds, we ask, can it be maintained that the affix 'maya' after having
 
 3. ವೃತ್ತಿಕಾರರ ಮತದಲ್ಲಿ ವಿಜ್ಞಾನಮಯಾಂತವಾಗಿ ನಾಲ್ಕು ಕೋಶಗಳು ಉಕ್ತವಾಗಿವೆ.
 </details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+> किञ्च +++(प्रकरणय्)+++ औचित्यं  
+प्राणमय एव परित्यक्तम्,  
+तत्र विकारार्थत्वासम्भवात्।
+
+इति तु रामानुजः। 
+</details>
 </details>
 
 ### अन्नमयादि-ब्रह्मत्व-प्रसङ्गः
@@ -4178,7 +5461,7 @@ On what grounds, we ask, can it be maintained that the affix 'maya' after having
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 If it should be said that the assumption is made on account of the governing influence of the Brahman proclaimed in the mantra (which forms the beginning of the chapter, Taitt. Up. II), we reply that therefrom it would follow that also the Selfs consisting of food, breath, &c., denote Brahman (because the governing influence of the mantra extends to them also).
 </details>
@@ -4188,7 +5471,7 @@ If it should be said that the assumption is made on account of the governing inf
 मान्त्रवर्णिकब्रह्माधिकारादिति चेत् , न; अन्नमयादीनामपि तर्हि ब्रह्मत्वप्रसङ्गः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 प्रश्नं मत्वाशङ्क्यते  
 मान्त्रेति ।  
@@ -4211,6 +5494,18 @@ If it should be said that the assumption is made on account of the governing inf
 तस्मात् तस्माद् आन्तरस्यान्तरस्यान्यस्यान्यस्यात्मन उच्यमानत्वात्।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Thibaut</summary>
+
+The advocate of the former interpretation will here, perhaps, restate an argument already made use of above, viz. as follows: To assume that the Selfs consisting of food, and so on, are not Brahman is quite proper, because after each of them an inner Self is mentioned.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्राह — युक्तमन्नमयादीनामब्रह्मत्वम् , तस्मात्तस्मादान्तरस्यान्तरस्यान्यस्यान्यस्यात्मन उच्यमानत्वात्।
+</details>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > अस्मिन् प्रकरणे सर्वत्र  
@@ -4222,18 +5517,6 @@ If it should be said that the assumption is made on account of the governing inf
 
 इति रामानुजः।  
 ततोऽपि नैषां ब्रह्मत्व-प्रसङ्गः। 
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Translation</summary>
-
-The advocate of the former interpretation will here, perhaps, restate an argument already made use of above, viz. as follows: To assume that the Selfs consisting of food, and so on, are not Brahman is quite proper, because after each of them an inner Self is mentioned.
-</details>
-
-<details><summary>मूलम्</summary>
-
-अत्राह — युक्तमन्नमयादीनामब्रह्मत्वम् , तस्मात्तस्मादान्तरस्यान्तरस्यान्यस्यान्यस्यात्मन उच्यमानत्वात्।
 </details>
 </details>
 
@@ -4249,9 +5532,14 @@ The advocate of the former interpretation will here, perhaps, restate an argumen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 After the Self of bliss, on the other hand, no further inner Self is mentioned, and hence it must be considered to be Brahman itself; otherwise we should commit the mistake of dropping the subject-matter in hand (as which Brahman is pointed out by the mantra), and taking up a new topic.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Because it is the topic of Brahman as presented by the mantra (“Brahman is Truth, Knowledge, Infinite”).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4281,9 +5569,18 @@ After the Self of bliss, on the other hand, no further inner Self is mentioned, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 But to this we reply that, although unlike the case of the Selfs consisting of food, &c., no inner Self is mentioned after the Self consisting of bliss, still the latter cannot be considered as Brahman, because with reference to the Self consisting of bliss Scripture declares, 'Joy is its head. Satisfaction is its right arm. Great satisfaction is its left arm. Bliss is its trunk. Brahman is its tail, its support.'
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Śaṃkara: Not so, for in that case the food-self etc. would also become Brahman.
+
+Here the Opponent (Vṛttikāra) says: It is but proper that the selfs made of food etc. should not be Brahman, since other selfs are mentioned for them which are successively more internal. But in the case of the Blissful One, no internal self is mentioned. Thereby the Blissful One becomes Brahman. A contrary supposition will lead to the fault of giving up something under consideration and adopting some other thing not under discussion.
+
+Śaṃkara: To this we say: Although unlike in the cases of the food-body etc., the Upaniṣad does not mention here any inner self for the Blissful One, still the Blissful One cannot be Brahman, inasmuch as this text occurs in regard to the Blissful One: “Of Him joy is verily the head, enjoyment is the right side, hilarity is the left side, bliss is the self (i.e. the trunk of the body), Brahman is the tail that stabilizes (or is the pedestal)” (Tai. II. v. 2). That being the case, the Brahman spoken of in the words of the mantra is here presented in the words, “Brahman is the tail that supports”. It is in order to make that known that the five sheaths, counting from the food-self and ending with the Bliss-self are imagined. So how can there be the fault of giving up something relevant and taking up something besides the point?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4291,7 +5588,7 @@ But to this we reply that, although unlike the case of the Selfs consisting of f
 अत्रोच्यते — यद्यप्यन्नमयादिभ्य इवानन्दमयात् ‘अन्योऽन्तर आत्मा’ इति न श्रूयते, तथापि नानन्दमयस्य ब्रह्मत्वम्; यत आनन्दमयं प्रकृत्य श्रूयते — ‘तस्य प्रियमेव शिरः, मोदो दक्षिणः पक्षः, प्रमोद उत्तरः पक्षः, आनन्द आत्मा, ब्रह्म पुच्छं प्रतिष्ठा’ (तै. उ. २। ५। १) इति।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अत्रोच्यतेयद्य् अपीति ।**  
 किम् आन्तर इति न श्रूयते, किंवा वस्तुतोऽप्यान्तरं ब्रह्म न श्रूयत इति विकल्प्य आद्यमङ्गीकरोति  
@@ -4301,6 +5598,11 @@ But to this we reply that, although unlike the case of the Selfs consisting of f
 विकार-प्राय-पाठानुग्रहीतमयट्श्रुतेः सावयवत्व-लिङ्गाच्चेत्याह  
 तथापीति ।  
 इष्टार्थस्य दृष्ट्या जातं सुखं प्रियम् , स्मृत्या मोदः, स चाभ्यासात् प्रकृष्टः प्रमोदः, आनन्दस् तु कारणम् , बिम्ब-चैतन्यम् आत्मा, शिरःपुच्छयोर् मध्यकायः ब्रह्म शुद्धम् इति श्रुत्य्-अर्थः ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+अत्र हि परमव्योमशब्दः परमेश्वरपरः । भृगुवल्लयां सप्रपञ्चं ब्रह्मस्वरूपं निरूप्य ‘सैषा भार्गवी वारुणी विद्या । परमे व्योमन् प्रतिष्ठिते’ति मन्त्रवाक्यगतपरमव्योमशब्दव्याख्यानत्वेन तस्यास्सङ्गीभितत्वात् । तदेव चानन्दमयपर्याये गुहानिहितं भविष्यति। अत्रापि हि ब्रह्मपुच्छं प्रतिष्ठेति ब्रह्माश्चितत्वमवगम्यते । आधाराधेयभावेन चानन्दमयस्य ब्रह्मभेदोऽवगम्यते । ततश्च प्रियादिसम्बन्ध आनन्दमयेऽक्लेशेनैव वर्णयितुं शक्यते । आनन्दमयस्य ब्रह्मत्वे तु तदपि क्लेशेनैव वर्णनीयं स्यात् । तदाह— यत आनन्दमयं प्रकृत्येति । न च पूर्वेषु पर्यायेषु अन्नमयाद्यभिन्नत्वं तत्तदवयवानामवगतं इहाप्यानन्दमयपुच्छत्वेन निर्दिष्टं ब्रह्मानन्दमय एव भविष्यतीति वाच्यम् । ‘आकाश आत्मा । पृथिवी पुच्छं प्रतिष्ठे’ति प्राणमये तस्य यजुरेव शिरः। ऋग्दक्षिणः पक्ष’इत्यादि मनोमयपर्याये च तत्तत्कोशाभिन्नानामेवावयवानां प्रतिपादनात् सर्वथाप्यवयवावयविभावस्य भेदगर्भतया तदप्रत्याख्यानाच्च । न च पूर्वेषु पर्यायेषु श्लोकानांमवयविविषयत्वं दृष्टम् अन्नाद्वै प्रजाः प्रजायन्त इत्यन्नमयपर्याये, प्राणं देवा अनुप्राणन्तीति प्राणमयपर्याये, विज्ञानं यज्ञं तनुत इति विज्ञानमयपर्याये । एवं प्रकृतेऽपि भविष्यति । ततश्चासन्नेव स भवतीत्यानन्दमयपर्यायस्थस्य श्लोकस्य ब्रह्मपदघटितत्वात्तस्यानन्दमयविषयत्वे आनन्दमयस्य ब्रह्मत्वमिति वाच्यम् । मनोमयपर्यायगतस्य यतो वाचो निवर्तन्त इत्यस्य ब्रह्मविषयत्वेन तादृशनियमासिद्धेः ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -4330,7 +5632,7 @@ But to this we reply that, although unlike the case of the Selfs consisting of f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Now, here the very same Brahman which, in the mantra, had been introduced as the subject of the discussion, is called the tail, the support; while the five involucra, extending from the involucrum of food up to the involucrum of bliss, are merely introduced for the purpose of setting forth the knowledge of Brahman.
 </details>
@@ -4340,7 +5642,7 @@ Now, here the very same Brahman which, in the mantra, had been introduced as the
 तत्र यद्ब्रह्म मन्त्रवर्णे प्रकृतम् ‘सत्यं ज्ञानमनन्तं ब्रह्म’ (तै. उ. २। १। १) इति, तदिह ‘ब्रह्म पुच्छं प्रतिष्ठा’ इत्युच्यते। तद्विजिज्ञापयिषयैवान्नमयादय आनन्दमयपर्यन्ताः पञ्च कोशाः कल्प्यन्ते।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 द्वितीयं प्रत्याह  
 तत्र यद् इति ।  
@@ -4360,7 +5662,7 @@ Now, here the very same Brahman which, in the mantra, had been introduced as the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 How, then, can it be maintained that our interpretation implies the needless dropping of the general subject-matter and the introduction of a new topic?
 </details>
@@ -4387,7 +5689,7 @@ How, then, can it be maintained that our interpretation implies the needless dro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 But, it may again be objected, Brahman is called the tail, i.e. a member of the Self consisting of bliss; analogously to those passages in which a tail and other members are ascribed to the Selfs consisting of food and so on.
 </details>
@@ -4397,7 +5699,7 @@ But, it may again be objected, Brahman is called the tail, i.e. a member of the 
 नन्वानन्दमयस्यावयवत्वेन ‘ब्रह्म पुच्छं प्रतिष्ठा’ इत्युच्यते, अन्नमयादीनामिव ‘इदं पुच्छं प्रतिष्ठा’ इत्यादि।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ब्रह्मणः प्रधानत्वं पुच्छ-श्रुति-विरुद्धम् इति शङ्कते  
 नन्व् इति ।
@@ -4446,9 +5748,14 @@ But, it may again be objected, Brahman is called the tail, i.e. a member of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 On what grounds, then, can we claim to know that Brahman (which is spoken of as a mere member, i.e. a subordinate matter) is in reality the chief matter referred to?
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Is it not a fact that in the text, “Brahman is the tail that supports” (Tai. II. v. 2), Brahman is spoken of as a limb of the Blissful One just as it is said in, “This is the tail that supports” in the cases of the food-self and the rest? That being so, how can it be known that Brahman appears here as an independent entity in Its own right?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4464,7 +5771,7 @@ On what grounds, then, can we claim to know that Brahman (which is spoken of as 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 From the fact, we reply, of Brahman being the general subject-matter of the chapter.
 </details>
@@ -4474,7 +5781,7 @@ From the fact, we reply, of Brahman being the general subject-matter of the chap
 प्रकृतत्वादिति ब्रूमः।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 अत्र ब्रह्म-शब्दात् प्रकृतस्व-प्रधान-ब्रह्मप्रत्यभिज्ञाने सति पुच्छ-शब्द-विरोध-प्राप्तौ, एकस्मिन् वाक्ये प्रथमचरमश्रुत-शब्दयोर् आद्यस्यानुपसञ्जात-विरोधिनो बलीयस्त्वात् , पुच्छ-शब्देन प्राप्त-गुणत्वस्य बाध इति मत्वाह  
 प्रकृतत्वाद् इति ।
@@ -4499,7 +5806,7 @@ From the fact, we reply, of Brahman being the general subject-matter of the chap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 But, it will again be said, that interpretation also according to which Brahman is cognised as a mere member of the ānandamaya does not involve a dropping of the subject-matter, since the ānandamaya himself is Brahman.
 </details>
@@ -4509,10 +5816,15 @@ But, it will again be said, that interpretation also according to which Brahman 
 नन्वानन्दमयावयवत्वेनापि ब्रह्मणि विज्ञायमाने न प्रकृतत्वं हीयते, आनन्दमयस्य ब्रह्मत्वादिति।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 प्रकरणस्यान्यथा-सिद्धिम् आह  
 नन्व् इति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+न च तत्रापि ब्रह्मविषयकाप्राप्त्याश्रयतया मनः प्रतिपादितमेवेति यथाकथञ्चिन्मनोविषयतया श्लोकस्य न नियमासिद्धिरिति वाच्यम् । तथासति प्रकृतेऽपि असन्नेव स भवतीति सैति शब्दपरामृष्टस्यानन्दमयस्य ब्रह्मविषयकसदसद्वेदनाभ्यां सदसत्त्वयोः प्रतिपादनमस्तीति श्लोकस्य यथाकथञ्चिदानन्दमयविषयत्वमस्त्येव । परं तु तद्ब्रह्मत्वसाधकमेव । न च विज्ञानमयकोश एव जीवरूपो निर्दिष्टः । ततोऽपि भिन्नत्वेनाम्नातस्यानन्दमयस्य कथं जीवत्वमिति वाच्यम् । बुद्धधुपाधिको जीवो विज्ञानमयपर्याये उक्तः । अज्ञानोपाधिकस्त्वानन्दमय इति विवक्षोपपत्तेः । यथा हि विज्ञानमयशब्दो जीवविषयो योऽयं विज्ञानमयः प्राणेष्वित्यादौ, तथानन्दमयशब्दोऽपि जीवपरो द्रष्टव्यः सुषुप्तस्थान एकीभूतः प्रज्ञानघन एवानन्दमयो ह्यानन्दभुगिति । अत्र च सुषुप्तिलिङ्गाज्जीव एवानन्दमयः । एष सर्वेश्वर इत्युत्तरत्र सर्वेश्वरत्वाद्याम्नानं तु जीवस्यैव सता आनन्दमयस्य तदभेददृष्टयभिप्रायम् । एवं अन्नमयप्राणमयनोमयविज्ञानमयानन्दमया मे शुध्यन्तां ज्योतिरिति जीवपर आनन्दमयशब्दः । शुद्धिर्हि प्रागशुद्धस्य सतोऽवगम्यते। अतः शुध्यन्तामित्युक्त्या अशुद्धेद्यौतनादानन्दमयो जीव एवे ति निर्धार्यते । अथवा विज्ञानमयशब्दो बुद्धिपर एव । बुद्धेरप्याधिदैविकविज्ञानविकारतया विज्ञानमयशब्दोपपत्तेः । एवं च सति जीवोपकरणीभूतमनोमयादिप्रायपाठो विज्ञानशब्देन तत्पर्यायाम्नातश्लोके तदभ्यासश्चोपपद्यते । विज्ञानशब्दो हि बुद्धावेव प्रायः श्रुतिषु प्रसिद्धः । बुद्धिं तु सारथिं विद्धीत्युक्त्वा विज्ञानसारथिर्यस्त्विति पुनस्तदनुकीर्तनात् ।
 </details>
 </details>
 
@@ -4525,7 +5837,7 @@ But, it will again be said, that interpretation also according to which Brahman 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 But, we reply, in that case one and the same Brahman would at first appear as the whole, viz. as the Self consisting of bliss, and thereupon as a mere part, viz. as the tail; which is absurd.
 </details>
@@ -4535,10 +5847,15 @@ But, we reply, in that case one and the same Brahman would at first appear as th
 अत्रोच्यते — तथा सति तदेव ब्रह्म आनन्दमय आत्मा अवयवी, तदेव च ब्रह्म पुच्छं प्रतिष्ठा अवयव इत्यसामञ्जस्यं स्यात्।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 एकस्यैवगुणत्वं प्रधानत्वं च विरुद्धमित्याह  
 अत्रोच्यत इति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+कथं तर्हि विज्ञानं यज्ञं तनुते । कर्माणि तनुतेऽपि चेति तस्य यज्ञादिकर्तृत्वप्रतिपादनम् । गुहाधिकरणोदाहरिष्यमाणपैङ्गिब्राह्मणवत् जीवस्य तदुपाधिककर्तृत्वबोधनोपयोगितया तच्छिरसि निक्षेपोपपत्तेः । अतो न विज्ञानमयकोशान्तरत्वमात्रेणानन्दमयस्य जीवभिन्नत्वं ब्रह्मत्वं वावगन्तुं शक्यते ननूपक्रान्तं ब्रह्मविदाप्नोति परमिति वेद्यं ब्रह्म पुच्छं प्रतिष्ठेत्यत्र प्रतिपाद्यते । तन्निरूपणायैव । पञ्च कोशा अवतारिता इत्युक्तम् । तथासति यदेवोपक्रमे प्रधानतयावगतं, तदेव कथं ब्रह्म पुच्छं प्रतिष्ठेत्यत्रानन्दमयशेषतया निर्दिश्यते । प्राधान्याप्राधान्ययोर्विरोधादित्यभिप्रायेण शङ्कते-नन्वानन्दमयस्यावयवत्वेनेति । उपक्रमावगतप्राधान्यानुसारेण अप्राधान्यद्योतकं पुच्छपदं तदानुगुण्येन व्याख्येयमित्यभिप्रायेण परिहरति - प्रकृतत्वादिति । ननूपक्रान्तं ब्रह्म आनन्दमय एवास्तु । ततश्च न पुच्छपदं यथाकथञ्चिद्वयाख्येयमित्यभिप्रायेण शङ्कते - नन्वान्दमयावयवत्वेनेति । एवं वदतापि ब्रह्मपुच्छं प्रतिष्ठेति वाक्यस्वारस्येन यदानन्दमयस्याब्रह्मत्वमवगम्यते, तत् बाधितमेव स्यात् । ततश्च पुच्छशब्दानुसारेण यदप्राधान्यमवगतं वर्तते, तदेव बाधनीयम् । तत्र च ब्रह्मशब्दानुसारेण प्रकृतब्रह्मप्रत्यभिज्ञानमनुकूलमित्याह-तथासतीति । एवमुपक्रमानुसारेण पुच्छशब्दावगतमप्राधान्यं बाध्यत इत्युक्तम् । इदानीमुपसंहारगतप्राधान्यद्योतकानेकप्रमाणानुसारेणापि तत् बाधनीयमित्याह-अपि चेति । असन्नेवेति मन्त्रो ब्रह्मपुच्छं प्रतिष्ठेति वाक्यनिर्दिष्टब्रह्मपरः । न त्वानन्दमयपरः । तद्प्रत्यभिज्ञानात् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -4564,7 +5881,7 @@ But, we reply, in that case one and the same Brahman would at first appear as th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 And as one of the two alternatives must be preferred, it is certainly appropriate to refer to Brahman the clause 'Brahman is the tail' which contains the word 'Brahman,' and not the sentence about the Self of Bliss in which Brahman is not mentioned.
 </details>
@@ -4574,7 +5891,7 @@ And as one of the two alternatives must be preferred, it is certainly appropriat
 अन्यतरपरिग्रहे तु युक्तम् ‘ब्रह्म पुच्छं प्रतिष्ठा’ इत्यत्रैव ब्रह्मनिर्देश आश्रयितुम् , ब्रह्मशब्दसंयोगात्। नानन्दमयवाक्ये, ब्रह्मशब्दसंयोगाभावादिति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अन्यतरेति ।**  
 तत्र विरोध-निरासायान्यतरसस्मिन् वाक्ये ब्रह्म-स्वीकारे पुच्छ-वाक्ये ब्रह्म स्वीकार्यमित्याह  
@@ -4611,7 +5928,7 @@ And as one of the two alternatives must be preferred, it is certainly appropriat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Moreover, Scripture, in continuation of the phrase, 'Brahman is the tail, the support,' goes on, 'On this there is also the following śloka: He who knows the Brahman as non-existing becomes himself non-existing. He who knows Brahman as existing him we know himself as existing.'
 </details>
@@ -4632,7 +5949,7 @@ Moreover, Scripture, in continuation of the phrase, 'Brahman is the tail, the su
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 As this śloka, without any reference to the Self of bliss, states the advantage and disadvantage connected with the knowledge of the being and non-being of Brahman only, we conclude that the clause, 'Brahman is the tail, the support,' represents Brahman as the chief matter (not as a merely subordinate matter).
 </details>
@@ -4640,6 +5957,11 @@ As this śloka, without any reference to the Self of bliss, states the advantage
 <details><summary>मूलम्</summary>
 
 अस्मिंश्च श्लोकेऽननुकृष्यानन्दमयं ब्रह्मण एव भावाभाववेदनयोर्गुणदोषाभिधानाद्गम्यते — ‘ब्रह्म पुच्छं प्रतिष्ठा’ इत्यत्र ब्रह्मण एव स्वप्रधानत्वमिति।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्ववाक्यस्वारस्येन ब्रह्माभिन्नतयावगते तस्मिन् ब्रह्मपदलक्षणाप्रसङ्गात् प्रियादिविशिष्टस्याहमिति प्रतीयमानस्यासत्त्वशङ्कानास्पदतया तच्छङ्कानिवारणार्थं प्रवृत्तस्य मन्त्रस्य तद्विषयत्वे आनर्थक्यं च स्यात् । ततश्चायं मन्त्रो ब्रह्मप्रधानः । तत्स्तुतिलिङ्गात् । न च पुच्छपदानुसारेणानन्दमयपुच्छस्तुतिरानन्दमये पर्यवसितेति वक्तुं शक्यम् । एकं पुच्छपदमनुसृत्य ब्रह्मपदाभ्यासस्य ब्रह्मसत्त्वासत्त्वयोर्गुणदोषाभिधानस्य चानेकस्य ब्रह्मप्राधान्यलिङ्गस्य स्वारस्यभङ्गायोगात् । अपिचैतस्य मन्त्रस्य पुच्छपदानन्दमयविषयत्वे स एवै. तन्मन्त्रे प्राधान्येन वेद्य इत्यसन्नेव भवतीति वेदनकर्तृत्वेन सर्वनाम्ना तस्य परामर्शोऽप्यसङ्गतस्स्यात् । वेदितृत्वस्य वेद्यत्वविरुद्धत्वात् । अस्मिन्मन्त्रे हि स इति पुल्लिङ्गं पूर्ववाक्यनिर्दिष्टानन्दमयपरामर्शकमेव । इदमपि च जीवत्वलिङ्गमिति ब्रह्मप्रधानेऽस्मिन् प्रकरणे जीवत्वमवगतं प्राधान्यं विहन्तीति नान, न्दमयप्रधानोऽयं श्लोकः । ततश्चैतन्मन्त्रात् पूर्वपठितमपि पुच्छपदं ब्रह्माप्राधान्य द्योतकम् । उत्तरभाविभिरपि बहुभिः प्राधान्यद्योतकैः अन्यथाक्रियते । उपक्र. मन्याथापेक्षयापि भूयोऽनुग्रहन्यायस्य प्रबलत्वात् । समसङ्ख्याकत्व एव हि उप, क्रमोपसंहारयोरुपक्रमप्राबल्यम् । पुच्छपदस्य गतिं वक्तुं शङ्कते-कथं पुनरिति । पुच्छपदमाधारत्वगुणयोगात् उपपद्यते । न च तथासति पुच्छपदेनैवा, धारत्वस्य लब्धतया प्रतिष्ठापदं व्यर्थमेव स्यादिति वाच्यम् । स्थितिहेतुत्वं प्रति, ष्ठापदार्थः ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -4659,9 +5981,18 @@ As this śloka, without any reference to the Self of bliss, states the advantage
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 About the being or non-being of the Self of bliss, on the other hand, a doubt is not well possible, since the Self of bliss distinguished by joy, satisfaction, &c., is well known to every one.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Śaṃkara: We say that this is known since Brahman forms the topic of discussion.
+
+Opponent: No harm accrues by way of Brahman ceasing to be the topic even if Brahman is known as a limb of the Blissful One; for the Blissful One is Brahman.
+
+Śaṃkara: To this we say: That will involve an illogicality inasmuch as the very same Brahman will become the whole Self, viz the Blissful One, and again It will become a part, viz the supporting tail. If either of the two has to be accepted, then it is reasonable to uphold the view that Brahman is referred to in this very text: “Brahman is the tail that supports”, for the word Brahman is present there; but it is not to be sought for in the sentence presenting the Blissful One, for we miss the word Brahman there. Besides, after the statement, “Brahman is the supporting tail”, it is said, “Apropos of this, here is a verse: ‘If anyone knows that Brahman is non-existent, then he himself becomes non-existent. If anyone knows that Brahman does exist, then they consider him to be existing by virtue of that knowledge’ ” (Tai. II. vi). Since in this verse the merit and demerit of believing in the existence and non-existence of Brahman alone is mentioned without bringing in the Blissful One, it can be understood that Brahman appears in Its own right in the text, “Brahman is the supporting tail”. And it is not logical to entertain any doubt about the existence or non-existence of the Blissful One; for as characterized by joy, enjoyment, etc., he is well known in the world.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4688,7 +6019,7 @@ About the being or non-being of the Self of bliss, on the other hand, a doubt is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 But if Brahman is the principal matter, how can it be designated as the mere tail of the Self of bliss ('Brahman is the tail, the support')?
 </details>
@@ -4698,7 +6029,7 @@ But if Brahman is the principal matter, how can it be designated as the mere tai
 कथं पुनः स्वप्रधानं सद्ब्रह्म आनन्दमयस्य पुच्छत्वेन निर्दिश्यते — ‘ब्रह्म पुच्छं प्रतिष्ठा’ इति ?
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 पुच्छ-शब्दस्य गतिं पृच्छति  
 कथं पुनर् इति ।
@@ -4719,9 +6050,14 @@ But if Brahman is the principal matter, how can it be designated as the mere tai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Its being called so, we reply, forms no objection; for the word tail here denotes that which is of the nature of a tail, so that we have to understand that the bliss of Brahman is not a member (in its literal sense), but the support or abode, the one nest (resting-place) of all worldly bliss.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: An independent entity as that Brahman is, why should It be presented as a limb of the Blissful One in the text, “Brahman is the supporting tail”?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4729,11 +6065,16 @@ Its being called so, we reply, forms no objection; for the word tail here denote
 नैष दोषः। पुच्छवत्पुच्छम् , प्रतिष्ठा परायणमेकनीडं लौकिकस्यानन्दजातस्य ब्रह्मानन्दः इत्येतदनेन विवक्ष्यते, नावयवत्वम्;
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 त्वयापि पुच्छ-शब्दस्य मुख्यार्थो वक्तुम् अशक्यः, ब्रह्मण आनन्दमय-लाङ्गूलत्वाभावात् । पुच्छ-दृष्टि-लक्षणायां चाधार-लक्षणा युक्ता, प्रतिष्ठापद-योगात् , ब्रह्म-शब्दस्य मुख्यार्थ-लाभाच् च । त्वत्-पक्षे ब्रह्म-पदस्याप्यवयव-लक्षकत्वाद् इत्याह  
 नैष दोष इति ।  
 पुच्छमित्याधारत्व-मात्रम् उक्तम् । प्रतिष्ठेत्वेकनीडत्वम् । एकं मुख्यं नीडमधिष्ठानं सोपादानस्य जगत इत्य् अर्थः ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+न च स्थितिहेतुत्वेनैवाधारत्वं लब्धमिति पुनःपुच्छपदेन किमर्थं तल्लक्षणेति वाच्यम् । ऽकस्मिन्वहमुत्क्रान्ते उत्क्रान्तो भविष्यामि कस्मिन्वा प्रतिष्ठिते प्रतिष्ठास्यामीऽति जीवरूपेण प्रविष्टस्य ब्रह्मणः स्थितिहेतुत्वेनाम्नातेऽपि प्राणे ब्रह्माधारत्वाभावात् । एवमाधारभूतानामपि पीठादिनामन्नादीवज्जीवनहेतुत्वाददर्शनात् पुच्छपदेनाधारे प्रतिपादितेऽपि प्रतिष्ठापदेन ऽको ह्येवान्यात् कः प्राण्यात् । यदेष आकाश आनन्दो न स्याऽदिति वाक्यावगतस्थितिहेतुत्वप्रतिपादने न काचिदनुपपत्तिः । तदाह-नैष दोष इति । प्रतिष्ठापदं व्याचष्टे । परायणमिति । पदद्वयलक्ष्यमर्थं कथयति- एकनीडमिति । एकनीडत्वं प्रकृते आनन्दमयोपादानत्वे सति तत्प्राणनादिहेतुत्वम् । एवमन्योऽन्तर आत्मानन्दमय इत्यत्र प्रकृतब्रह्मपर्यवसानमस्वीकृत्य ब्रह्मपुच्छं प्रतिष्ठेत्यत्र तदङ्गीकारे पुच्छपदावगतमप्राधान्यमनुपपन्नं स्यादिति स्वपक्षदोषं परिहृत्य पुनरप्यानन्दमयस्य ब्रह्मत्वाभ्युपगमे दूषणमाह- अपि चेति । ननु, सविशेषब्रह्मपरमेवेदं प्रकरणम् । न तु निर्विशेषब्रह्मपरम् । ऽयथाहाथ यदिदमस्मिन् ब्रह्मपुरे दहरं पुण्डरीकं वेश्मेऽत्यादौ हृदयपुण्डरीकान्तर्गततया ब्रह्म ध्येयमिति विवक्ष्यते, एवमिहापि विज्ञानमयान्तकोशरूपगुहान्तर्गततया ब्रह्मोपासनं विवक्षितम् । वेदेत्यस्य विधिविपरिणामोपपत्तेः। तत्र च सत्यत्वादयो गुणा विवक्षिताः । ये च ऽसोऽश्नुते सर्वान् कामानिऽति प्राप्यत्वेन कामा निर्दिश्यन्ते । तेऽप्युपास्यगुणा एव भविष्यन्ति । तत्क्रतुन्यायात् । एवं ऽ सोऽकामयतेऽ त्यादयो गुणा मध्येऽपि परामृश्यन्ते ; यथा भीषास्माद्वातः पवते ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -4756,7 +6097,7 @@ Its being called so, we reply, forms no objection; for the word tail here denote
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Analogously another scriptural passage declares, 'All other creatures live on a small portion of that bliss' (Br̥. Up. IV, 3, 32).
 </details>
@@ -4780,15 +6121,9 @@ Analogously another scriptural passage declares, 'All other creatures live on a 
 प्रियाद्य्-अवयवत्वेन स-विशेषं ब्रह्माभ्युपगन्तव्यम्।
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-हन्त - सूत्राणीमानि "जन्माद्य् अस्य यत" इत्य् आरभ्य सविशेषं सक्रियम् एवाभिदधति।  
-अत्राप्य् अधिकरणे तदीय-कामाद्य् उक्तम्। 
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Further, if by the Self consisting of bliss we were to understand Brahman we should have to assume that the Brahman meant is the Brahman distinguished by qualities (saviśesha), because it is said to have joy and the like for its members.
 </details>
@@ -4798,7 +6133,7 @@ Further, if by the Self consisting of bliss we were to understand Brahman we sho
 अपि चानन्दमयस्य ब्रह्मत्वे प्रियाद्यवयवत्वेन सविशेषं ब्रह्माभ्युपगन्तव्यम्।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ननु वृत्तिकारैर् अपि तैत्तिरीय-वाक्यं ब्रह्मणि समन्वितम् इष्टम् , तत्र किम् उदाहरणभेदेनेत्याशङ्क्याह  
 अपि चेति ।
@@ -4821,6 +6156,12 @@ Further, if by the Self consisting of bliss we were to understand Brahman we sho
 
 1. ಬ್ರಹ್ಮಕ ಮಯಪ್ರತ್ಯಯದ ವಿಕಾರಾದ್ಯರ್ಥಗಳು ಹೊಂದುವದಿಲ್ಲವಾದ್ದರಿಂದ ಮಯ ಎಂಬುದು ಸ್ವರೂಪಾರ್ಥಕವೆಂದು ಕಲ್ಪಿಸಬಹುದಾಗಿತ್ತು ಎಂದು ಭಾವ.
 </details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+हन्त - सूत्राणीमानि "जन्माद्य् अस्य यत" इत्य् आरभ्य सविशेषं सक्रियम् एवाभिदधति।  
+अत्राप्य् अधिकरणे तदीय-कामाद्य् उक्तम्। 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4837,14 +6178,9 @@ Further, if by the Self consisting of bliss we were to understand Brahman we sho
 इति ।
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-वाङ्-मनसोर् अगोचरत्वम् ब्रह्मण आनन्दस्योक्तम् इति रामानुजः। 
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 But this assumption is contradicted by a complementary passage (II, 9) which declares that Brahman is the object neither of mind nor speech, and so shows that the Brahman meant is the (absolute) Brahman (devoid of qualities), 'From whence all speech, with the mind, turns away unable to reach it, he who knows the bliss of that Brahman fears nothing.'
 </details>
@@ -4854,16 +6190,28 @@ But this assumption is contradicted by a complementary passage (II, 9) which dec
 निर्विशेषं तु ब्रह्म वाक्यशेषे श्रूयते, वाङ्मनसयोरगोचरत्वाभिधानात् — ‘यतो वाचो निवर्तन्ते। अप्राप्य मनसा सह। आनन्दं ब्रह्मणो विद्वान्। न बिभेति कुतश्चन’ (तै. उ. २। ९। १) इति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 यत्र सविशेषत्वं तत्र वाङ्मनस-गोचरत्वम् इति व्याप्तेर् अत्र व्यापकाभावोक्त्या निर्विशेषमुच्यत इत्य् आह  
 निर्विशेषम् इति ।  
 निवर्तन्ते अशक्ता इत्य् अर्थः । सविशेषस्य मृषात्वाद् अभयं चायुक्तम् । अतो निर्विशेष-ज्ञानार्थं पुच्छ-वाक्यम् एवोदाहरणम् इति भावः । प्राचुर्यार्थकमयटा सविशेषोक्तौ निर्विशेष-श्रुति-बाध उक्तः ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+आनन्दं ब्रह्मणो विद्वान् । न बिभेतीत्यादयो भूयांस उपसंहारेऽपि गुणा आम्नायन्ते । तद्विरोधे च ऽयतो वाचो निवर्तन्तऽ इति वाक्यं यथाकथञ्चित् ब्रह्मानन्दोऽपरिमित इत्येवमभिप्रायं सत् ब्रह्मानन्देयत्तापरिच्छेदकवाचां मनसा सह निवृत्तिप्रतिपादकं भविष्यति । अतः सविशेषपरत्वापादनं न दोष इत्यत आह- निर्विशेषमिति। अयमाशयः । यतो वाचो निवर्तन्त इति वाक्यं न ब्रह्मानन्देयत्तापरिच्छेदकवाङ्निवृत्तिप्रतिपादनद्वारा ब्रह्मानन्दस्यापरिमितत्वं प्रतिपादयति । तथासति वाच इति ब्रह्मानन्देयत्ताप्रतिपादकवाग्विषयकं सत् संकुचितार्थं स्यात् । निवर्तन्त इति च पदस्वारस्येन प्रवृत्तिरप्यवगम्यते । प्रवृत्तस्य हि निवृत्तिरियत्तापरिच्छेदिकानां च वाचां प्रवृत्तिर्नास्तीति तदपि पदमसङ्गतमेव स्यात् । ततश्च वाच इत्यसङ्कोचेन सर्ववाग्विषयम् । न च तवापि सगुणानां वाचां शबलितस्वरूपपर्यन्तं प्रवृत्तानां विशुद्धस्वरूपपर्यन्तमप्राप्य निवृत्तिर्मनसा सगुणवस्तुवगाहिज्ञानाश्रयेण सहेति वक्तुं शक्यत्वेऽपि निर्गुणप्रतिपादकवाचां तादृशमनसा सह प्रवृत्तानां निवृत्तिर्नास्तीति सगुणवाग्विषयतया वाच इति संकुचितार्थं वक्तव्यमेवेति वाच्यम् । निर्गुणप्रतिपादकवचनजातस्य गुणानप्रतिपाद्य विशुद्धस्वरूपमात्रप्रतिपादकत्वे सत्यपि निर्गुणवाक्यार्थगोचर साक्षात्कार पर्यन्तमौपाधिकगुणजातस्य विद्यमानतया तस्यां दशायां अधिष्ठानमात्रपरिशेषेण विशुद्धस्वरूपाभावात् तासामपि वाचां मुक्तिदशाभिव्यङ्ग्यं यादृशं विशुद्धं स्वरूपं, ततो निवृत्तिरस्त्येवेति न वाच इत्यस्य सङ्कोचः । न वा निवृत्तिपदस्वारस्यपरित्यागः ।
+
+न च प्रकरणाधीतानेकसगुणवाक्यानुसारेण ऽयतो वाचऽ इत्यस्य एकस्य यथाकथञ्चित् व्याख्याने न दोष इति वाच्यम् । तात्पर्यग्राहकलङ्गवतैकेनानेकबाधोपपत्तेः । इदं वाक्यमस्मिन् प्रकरणे द्विरभ्यस्यते मनोमयपर्याये भृगुवल्ल्यन्ते च । तत्र कथमेकरूपेण द्विरभ्यस्यमानस्य वाक्यस्यान्यथानयनम् । उपक्रमे चानन्त्यं प्रतिज्ञातम् । तदुपपादकतया सृष्टिवाक्यप्रवृत्तिः । तत्र सृष्टितदुपयोगिगुणमात्रप्रतिपादने वस्तुपरिच्छेदस्य प्रसक्तेरानन्त्यमप्रतिपादितमेव भवेदित्यस्मिन् प्रकरणे सृष्टिवाक्यजातमपवादमपेक्षमाणमेव भवतीति ‘यतोवाच’ इति वाक्यं तदनुगुणमेव । न तु तत्प्रतिकूलम् । तदुद्देश्यसिद्धयुपयोगित्वात् । तथा चोपक्रमोपसंहारैकरूप्यमपि तात्पर्यग्राहकं लिङ्गं यतो वाच इत्यस्य । मध्येऽपि चादृश्येऽनात्म्य’ इत्यादिरपवाद उपलभ्यते ‘उदरमन्तरं कुरुते’ इति च भेदनिन्दा । अतो निर्गुणप्रकरणेऽस्मिन् आनन्दमये सगुणे उपक्रान्तब्रह्मपर्यवसानं कर्तुमशक्यम् । आनन्दं ब्रह्मण इति षष्ठी च निर्गुणप्रकरणानुरोधात् ‘यदेष आकाश आनन्दो न स्यादित्यानन्दो ब्रह्मेति व्यजानात् इति च पूर्वोत्तरवाक्यपर्यालोचनया च घटस्य स्वरूपमित्यादिवदभेदसम्बन्धपरैव व्याख्येया । सोऽश्नुते सर्वान् कामान् सह । ब्रह्मणा विपश्चितेत्यत्रापि न सहार्थे तृतीया । सहेत्यस्य हि न ब्रह्मेत्यनेनान्वयः । वैदिकसम्प्रदायागतः सहेत्यत्र विरामो हि ब्रह्मेत्यनेनानन्वयं द्योतयति । ततश्च सहेत्येतत्सर्वान् कामानित्यनेनान्वेति । तथा च सहेति यौगपद्ये । ब्रह्मणेतीत्थंभावे तृतीया । तादात्म्येन च ब्रह्मानुभवानस्य लक्षणम् ।
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 पिऩ्ऩुळ्ळ वाक्यत्तिलो ‘ऎदिलिरुन्दु वाक्कुगळ् मऩसुडऩ् अडैयामल् तिरुम्बुगिऩ्ऱऩवो,' पिरह्मत्तिऩ् आऩन्दत्तै अऱिन्दवऩ् ऎदिलिरुन्दुम् पयप्पडमाट्टाऩ्' ऎऩ्ऱु वाक्कुक्कुम् मऩसिऱ्कुम् विषयमागात् तऩ्मै सॊल्लप्पट्टिरुप्पदिऩाल्, विसेषमऱ्ऱ (निर्गुण) पिरह्ममे सॊल्लप्पट्टिरुक्किऱदु।
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+वाङ्-मनसोर् अगोचरत्वम् ब्रह्मण आनन्दस्योक्तम् इति रामानुजः। 
 </details>
 </details>
 
@@ -4876,23 +6224,14 @@ But this assumption is contradicted by a complementary passage (II, 9) which dec
 प्राचुर्यस्य लोके प्रतियोग्य्-अल्पत्वापेक्षत्वात्।
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-> तत्-प्रचुरत्वं हि तत्-प्रभूतत्वम्,  
-तच् चेतरस्य सत्तां नावगमयति;  
-अपि तु तस्याल्पत्वं निवर्तयति। 
-
-इति रामानुजः। 
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Moreover, if we speak of something as 'abounding in bliss [fn_116],' we thereby imply the co-existence of pain; for the word 'abundance' in its ordinary sense implies the existence of a small measure of what is opposed to the thing whereof there is abundance.
 </details>
 
-<details><summary>Translation - Notes</summary>
+<details><summary>Thibaut - Note</summary>
 
 [fn_116]: 74:1 In which sense, as shown above, the word ānandamaya must be taken if understood to denote Brahman.
 </details>
@@ -4902,9 +6241,29 @@ Moreover, if we speak of something as 'abounding in bliss [fn_116],' we thereby 
 अपि चानन्दप्रचुर इत्युक्ते दुःखास्तित्वमपि गम्यते; प्राचुर्यस्य लोके प्रतियोग्यल्पत्वापेक्षत्वात्।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+तथा च ब्रह्मात्मना सर्वान् कामान्युगपदश्नुत इति प्रतिपादने प्रकरणानुगुण्यम् । ब्रह्मणा सहेति प्रतिपादने तु निर्गुणप्रकरणविरोधोऽपि स्यात् । उपक्रमोपसंहारैकरूप्यावधृतं निर्गुणप्रकरणं च प्रबलम् । ‘ब्रह्मविदाप्नोति पर’मिति प्राप्यप्रापकभावेन भेदनिर्देशस्त्वापाततः । आप्नोतीत्यस्य भवत्यर्थकत्वात् । ‘ब्रह्म वेद ब्रह्मैव भवती’ति हि श्रुत्यन्तरम् । अपि च ‘असतोमासद्गमय, तमसोमा ज्योतिर्गमय, मृत्योर्मामृतं गमये’ति मन्त्राः । तेषां च ब्राह्मणं–‘स यदाहासतोमासद्गमयेति मृत्युर्वा असत् सदमृतं मृत्योर्मामृतं गमय अमृतं माकुर्वित्येवैतदाह—तमसो मा ज्योतिर्गमयेति मृत्युर्वै तमो ज्योतिरममृतं मृत्योर्मामृतं गमय अमृतं माकुर्वित्येवैतदाह—मृत्योर्मामृतं गमयेति नात्र किञ्चन तिरोहितमिवास्तीति । अत्र मन्त्रद्वये गमयेत्यस्य कुर्वित्यर्थप्रदर्शनेन तृतीयमन्त्रे मृत्यादिपदानाभव्याख्येयत्वेऽपि गमयेत्यस्य कुर्वित्यर्थपरतया व्याख्येयत्वमस्तीति द्योतयितुं नात्र तिरोहितमिवेतीवशव्दः प्रयुक्तः । परं तु पूर्ववदेव गमयेत्येतद्व्याख्यातुं शक्यत इति स्पष्टतया न व्याख्यातम् । क्वचिद्व्युत्पत्तेर्द्रर्शितायाः सर्वत्रोहितुं शक्यत्वात् । एतत्पर्यालोचनया मोक्षप्रकरणे प्राप्त्यर्थकानि पदानि तद्भावापत्तिपराणीत्यवगम्यते अतो ऽब्रह्मविदाप्नोति परमिऽत्यादिः सन्दर्भः सर्वोऽपि निर्विशेषब्रह्मपर एवेति । ननु, आनन्दमय इत्यत्रविकारार्थमयडन्तत्वे प्रायपाठः प्रयोजक इत्युक्तं, तन्न सम्भवति । अन्नरसमय इत्यत्र नित्यशब्दस्य नित्यं वृद्धशरादिभ्य इति सूत्रगतस्य सामान्यापेक्षज्ञापकाश्रयणेन मयड्विकारार्थ इत्यस्तु ।
+
+अन्नात् पुरुष इति वाक्यान्नुसारात् ऽतत आगतऽ इत्यधिकारगतेन ऽमयट् चेऽति सूत्रेण वा भवतु । विकार एवागतत्वोपचाराश्रयणात् । विज्ञानमये तु किमर्थं एतादृशक्लेशानुसारेण विकारार्थमयडन्तता स्वीकर्तव्या । ततस्तत्र प्राचुर्यार्थ एव मयडस्तु । तथा च न विकारप्रायपाठ इत्यपि कश्चिद्वदेत् । तत्र यद्यपीत्थमपि वक्तुं शक्यम् । येनापि प्राचुर्ये मयट् स्वीकर्तव्यः तस्यापि क्लेशस्तदवस्थ एव । तथा हि यदि विज्ञानमयशब्दो जीवपरः, तदापि प्रचुरं विज्ञानं जीव इति वक्तुं न शक्यते । जीवोऽणुरिति मते व्याप्त्यात्मकस्य प्राचुर्यस्यासम्भवात् । प्रचुरं विज्ञानमस्मिन्नित्यपि वक्तुं न शक्यम् । जीवविज्ञानस्य संकुचितत्वात् । सिद्धान्तेऽप्यन्तःकरणोपाधिकस्य जीवस्य न प्रचुरविज्ञानरूपता । तस्य सामान्यतः शरीरमात्रपरिमाणत्वात् । विशेषतश्चान्तःकरणगोलकहृदयमात्रव्यापित्वात् । विज्ञानमयशब्देन च सिद्धान्ते बुद्धयुपाधिकस्यैव जीवस्य ग्रहणात् बुद्धिरूपः कोशस्तु परमते विज्ञानशब्दे ग्रहीतुमिष्ट एव न भवति । सिद्धान्ते तु यद्यपि तद्ग्रहणमिष्टं, तथापि न तत्प्रचुरता । गोलकमात्रवृत्तित्वात् । इन्द्रियप्रणालिकयापि विषयेष्वेव व्याप्तिः । न तु सर्वत्र । एवं प्रचुरविज्ञानाश्रयत्वमपि नास्ति । प्रस्तुतत्वं तु न जीवतद्बुद्धितज्ज्ञानानां सम्भवति । प्रस्तुतत्वं हि प्रकृतत्वम् । इह च ब्रह्मैव प्रकृतम् । न त्वन्यत् । प्रस्तुतत्वगर्भमेव च प्राचुर्यं मयडर्थः । ततश्च क्लेशस्य प्राचुर्यपक्षेऽपि तुल्यतया प्रायपाठानुरोधी विकारार्थ एव मयट् विज्ञानशब्दे भविष्यति । सामान्यापेक्षं च ज्ञापकमिह प्रकरणे अन्नरसमयकोशे लब्धवृत्तिकम् ।
+
+तथा चोपास्थितत्त्वात् ऽनित्यं वृद्धशरादिभ्य इत्यनेन मयड्ग्रहणे न क्लेशः । एवं ऽतत आगत इति मयड्ग्रहणेऽपि न क्लेशः । न हि विज्ञानमय इत्यत्रागतत्वेन विकार उपचर्यते । किं तु तत आगत इत्यत्रेव गौणमुख्यागतत्वं विवक्षितम् । ऽध्रुवमपायेऽपादानऽमिति सूत्र इवापायपदं गौणमुख्यापायपरम् । अतो विज्ञानमय इत्यत्रापि विकार एव मयट् । अथापि कश्चित् प्राचुर्य एव मयडिति निर्बध्नीयात् । तत्र च विज्ञानं प्रचुरमस्मिन्नित्यर्थं वदेत्, तदनुसारेणानन्दमय इत्यत्रापि तत्समानार्थतां वदेत्, तथापि न ब्रह्मपरत्वमित्याह— अपि चानन्दप्रचुर इत्युक्ते दुःखस्तित्वं गम्यत इति । अयं भावः । प्राचुर्यं ह्याधिक्येन व्याप्तिः । आधिक्यं च किञ्चिदवध्यपेक्षम्। यश्चावधिस्तस्याल्पत्वं द्योत्यते । तत्र विज्ञानमय इत्यत्र स्वसमानाधिकरणविजातीयाल्पत्वमादाय पर्यवसानं प्राचुर्यस्य वक्तव्यम् ।
+
+लोके ह्येषां ग्रामाणां मध्ये ब्राह्मणप्रचुरः को ग्राम इत्यत्र ग्रामान्तरगतब्राह्मणाल्पत्वं निरूपकमाधिक्यस्य प्रतीयते । तथैव प्रश्नतात्पर्यात् तदुत्तरेऽपि ब्राह्मणप्रचुरोऽयं ग्राम इति व्यधिकरणसमानजातीयाल्पत्वमेव निरूपकम् । एवं ब्राह्मणप्रचुरोऽयं ग्राम इत्यत्र तद्ग्रामगतशूद्राल्पत्वमपि वर्णितं भवति । तथा च तात्पर्यानुसारेण क्वचिद्व्यधिकरणसजातीयाल्पत्वनिरूपितं प्राचुर्यं, क्वचित् समानाधिकरणविजातीयाल्पत्वनिरूपितमिति द्वेधा सम्भवेऽपि विज्ञानमयशब्दस्य परमते जीवपरत्वान्न तत्र व्यधिकरणसजातीयाल्पत्वमादाय पर्यवसानमाधिक्यस्य । जीवभिन्नेश्वरगतज्ञानस्यैवाधिकत्वात् । अतः समानाधिकरणेच्छादिवृत्तीनामल्पत्वमादाय पर्यवसानं वक्तव्यम् । ततश्च विज्ञानमय इत्यत्र समानाधिकरणविजातीयाल्पत्वमादाय पर्यवसानस्य कृतत्वात्तत्प्राये पठितानन्दमयशब्दस्य प्राचुर्यार्थत्वपक्षे समानाधिकरणविजातीयाल्पत्वमादाय प्राचुर्यस्य पर्यवसानमायातीति नायं परमेश्वर इति।उपसंक्रामितव्यानामिति। तादात्म्यबुद्ध्युपगृहीतानां तत्परित्यागेनातिक्रमणीयानाम्। तस्माद्वा एतस्मादित्यत्र पुल्लिङ्गेनात्मशब्देनेति। उपलक्षणमेतत् । तस्यैष एव शारीर आत्मेति आनन्दमयपर्यायपठितेन श्लोकेनानन्दमयं प्रत्यात्मत्वेन ब्रह्मणः प्रस्तुतत्वात् । न चात्मशब्दो न ब्रह्मसाधारणः सर्वेष्वपि कोशेषु । तथा च न ब्रह्मणः पुल्लिङ्गेन स्वासाधारणशब्देन सन्निधानमिति वाच्यम्।‘असन्नेव स भवतीऽति मन्त्राम्नातस्य ब्रह्मपरत्वसिद्धौ ब्रह्मशब्दसमभिव्याहृतस्य तस्य ब्रह्मसाधारणत्वोपपत्तेः।
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 मेलुम्, आऩन्दम् अदिगमायुळ्ळदु ऎऩ्ऱु सॊऩ्ऩाल्, तुक्कम् इरुप्पदागवुम् तॆरिगिऱदु। उलगत्तिल् अदिगमायुळ्ळदु ऎऩ्बदु अदऩ् ऎदिरिडैयाऩ कॊञ्जमायुळ्ळदै अबेक्षिप्पदाल्।
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+> तत्-प्रचुरत्वं हि तत्-प्रभूतत्वम्,  
+तच् चेतरस्य सत्तां नावगमयति;  
+अपि तु तस्याल्पत्वं निवर्तयति। 
+
+इति रामानुजः। 
 </details>
 </details>
 
@@ -4921,7 +6280,7 @@ Moreover, if we speak of something as 'abounding in bliss [fn_116],' we thereby 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 But the passage so understood would be in conflict with another passage (Cḥ. Up. VII, 24), 'Where one sees nothing else, hears nothing else, understands nothing else, that is the Infinite;' which declares that in the Infinite, i.e. Brahman, there is nothing whatever different from it.
 </details>
@@ -4945,15 +6304,9 @@ But the passage so understood would be in conflict with another passage (Cḥ. U
 आनन्दमयस्यापि भिन्नत्वम्।
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-ब्रह्मणः प्रियम् इहोक्तम्, न जीवस्येति  
-नास्ति वस्तुतः प्रतिशरीरम् भेदः। 
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Moreover, as joy, &c. differ in each individual body, the Self consisting of bliss also is a different one in each body.
 </details>
@@ -4963,7 +6316,7 @@ Moreover, as joy, &c. differ in each individual body, the Self consisting of bli
 प्रतिशरीरं च प्रियादिभेदादानन्दमयस्यापि भिन्नत्वम्।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अपि चेति ।**  
 दोषान्तरम् आह  
@@ -4978,6 +6331,12 @@ Moreover, as joy, &c. differ in each individual body, the Self consisting of bli
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 तविरवुम्, ऒव्वॊरु सरीरत्तिलुम् पिरियम् मुदलाऩदु वेऱुबट्टिरुप्पदाल् आऩन्दमयत्तिऱ्कुम् वॆव्वेऱायिरुक्कुम् तऩ्मैयुण्डु।
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+ब्रह्मणः प्रियम् इहोक्तम्, न जीवस्येति  
+नास्ति वस्तुतः प्रतिशरीरम् भेदः। 
 </details>
 </details>
 
@@ -4997,9 +6356,14 @@ Moreover, as joy, &c. differ in each individual body, the Self consisting of bli
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Brahman, on the other hand, does not differ according to bodies; for the mantra at the beginning of the chapter declares it to be true Being, knowledge, infinite, and another passage says, 'He is the one God, hidden in all beings, all-pervading, the Self within all beings' (Śv. Up. VI, 11).
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Śaṃkara: That is no defect. The purpose is not to imply that Brahman is a limb, but to show that the Bliss, that Brahman is, is like a tail; It serves the purpose of a stabilizing (or supporting) tail. What is sought to be taught is that the Bliss, that Brahman is, is the acme and sole repository of all human joys, as is shown in another Upaniṣad, “On a particle of this very Bliss other beings live” (Bṛ. IV. iii. 32). Besides, if the Blissful One be Brahman, then a qualified Brahman, conditioned by such limbs as happiness etc., has to be accepted. But at the end of the text the absolute Brahman is heard of, It being spoken of as beyond speech and mind (in the verse): “The enlightened man is not afraid of anything after realizing that Bliss of Brahman, failing to reach which, words turn back along with the mind” (Tai. II. ix). Furthermore, the assertion of an abundance of Bliss implies the existence of sorrow as well; for in the world, abundance is dependent on the presence of a little of its opposite. And if that be admitted, then it will contradict the denial of anything except Itself in the infinite Brahman, as is stated in the text, “That is the Infinite where one sees nothing else, hears nothing else, and knows nothing else” (Ch. VII. xxiv. 1). Besides, from the difference among the various degrees of happiness in each body, it follows that the Blissful One (inside those bodies) is also different. But Brahman does not differ in different bodies, since the Upaniṣad declares Its infinitude in, “Brahman is Truth, Knowledge, Infinite” (Tai. II. i. 1); another Upaniṣad also says, “The same Deity, that is all-pervasive and the soul of all, remains hidden within all beings” (Śv. VI. 11).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5007,7 +6371,7 @@ Brahman, on the other hand, does not differ according to bodies; for the mantra 
 ब्रह्म तु न प्रतिशरीरं भिद्यते, ‘सत्यं ज्ञानमनन्तं ब्रह्म’ (तै. उ. २। १। १) इत्यानन्त्यश्रुतेः ‘एको देवः सर्वभूतेषु गूढः सर्वव्यापी सर्वभूतान्तरात्मा’ (श्वे. उ. ६। ११) इति च श्रुत्यन्तरात् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 किञ्च भिन्नत्वाद् घटवन्न ब्रह्मतेत्याह  
 प्रतिशरीरम् इति ।
@@ -5041,17 +6405,9 @@ Brahman, on the other hand, does not differ according to bodies; for the mantra 
 इति च।
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-> आनन्द-शब्देन आनन्दमय एव परामृश्यते,  
-यथा +++(पूर्वं दर्शितया रीत्या)+++ विज्ञान-शब्देन विज्ञानमयः।
-
-इति साध्व् आह रामानुजः। 
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Nor, again, does Scripture exhibit a frequent repetition of the word 'ānandamaya;' for merely the radical part of the compound (i.e. the word ānanda without the affix maya) is repeated in all the following passages; 'It is a flavour, for only after seizing flavour can any one seize bliss. Who could breathe, who could breathe forth, if that bliss existed not in the ether? For he alone causes blessedness;' 'Now this is an examination of bliss;' 'He who knows the bliss of that Brahman fears nothing;' 'He understood that bliss is Brahman.'
 </details>
@@ -5064,6 +6420,14 @@ Nor, again, does Scripture exhibit a frequent repetition of the word 'ānandamay
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 मेलुम्, आऩन्दमयत्तिऱ्कु' अप्यासम् (तिरुम्बच्चॊल्लुदल्) काणप्पडविल्लै। पिरादि पदिगम् (आऩन्दम् ऎऩ्ऱ मूल सप्तम्) विषयमाग मात्तिरम्दाऩ् 'अवर् रसमे; रसत्तैये अडैन्दु इवऩ् आऩन्द मुळ्ळवऩाग आगिऱाऩ्। इन्द पूर्णमाय् ऎङ्गुम् पिरगासिक्किऱ आऩन्दमिल्लै याऩाल्, ऎदुदाऩ् असैय मुडियुम्, ऎदुदाऩ् मूच्चु विडमुडियुम्’ ‘इदु आऩन्दत्तिऩ् विसारणैयाग इरुक्किऱदु’, 'पिरह्मत्तिऩ् आऩन्दत्तै अऱिन्दवऩ् ऎदिलिरुन्दुम् पयप्पडुवदिल्लै’, ‘आऩन्दम् पिरह्मम् ऎऩ्ऱु नऩ्गु अऱिन्दार्’ ऎऩ्ऱु तिरुम्बत्तिरुम्ब सॊल्लप्पट्टिरुक्किऱदु।
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+> आनन्द-शब्देन आनन्दमय एव परामृश्यते,  
+यथा +++(पूर्वं दर्शितया रीत्या)+++ विज्ञान-शब्देन विज्ञानमयः।
+
+इति साध्व् आह रामानुजः। 
 </details>
 </details>
 
@@ -5081,7 +6445,7 @@ Nor, again, does Scripture exhibit a frequent repetition of the word 'ānandamay
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 If it were a settled matter that Brahman is denoted by the term, 'the Self consisting of bliss,' then we could assume that in the subsequent passages, where merely the word 'bliss' is employed, the term 'consisting of bliss' is meant to be repeated; but that the Self consisting of bliss is not Brahman, we have already proved by means of the reason of joy being its head, and so on.
 </details>
@@ -5111,22 +6475,16 @@ If it were a settled matter that Brahman is denoted by the term, 'the Self consi
 न त्व् आनन्दमयाभ्यास इत्य् अवगन्तव्यम् ।
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-> अत एव 
-> 
-> > आनन्दं ब्रह्मणो विद्वान् (तै.आन.९.१) 
-> 
-> इति व्यतिरेक+++(→आनन्दमात्र)+++-निर्देशः।
-
-इति रामानुजोदाहृतम् अपि सङ्कलय्येदम् पुनर् अन्यथावगन्तव्यम्। 
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Hence, as in another scriptural passage, viz. 'Brahman is knowledge and bliss' (Br̥. Up. III, 9, 28), the mere word 'bliss' denotes Brahman, we must conclude that also in such passages as, 'If that bliss existed not in the ether,' the word bliss is used with reference to Brahman, and is not meant to repeat the term 'consisting of bliss.'
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Again, in the Upaniṣads it is not the repetition of the Blissful One that is met with, but rather the various synonyms of the substantive portion of the phrase (viz Bliss): “He is verily the rasa (source of joy); for one becomes happy by coming in contact with that source of joy. Who indeed will inhale or who will exhale, if this Bliss be not there in the supreme space (within the heart)? This One indeed enlivens people” (Tai. II. vii), “This then is an evaluation of Bliss” (Tai. II. viii), “The enlightened man is not afraid of anything after realizing that Bliss of Brahman”footnote{The Bliss that is Brahman, the “of” being used by fancying a difference, as in “The body of a building”.} (Tai. II. ix), “He knew Bliss as Brahman” (Tai. III. vi). Had the phrase "Blissful One" been definitely ascertained to mean Brahman, then one could fancy the repetition of the "Blissful One" even in the subsequent uses of the word Bliss alone. But the Blissful One, as pointed out by us, is not Brahman, because He has joy etc. as His head etc., and there are other reasons. Accordingly, from the use in another Upaniṣad of the substantive portion Bliss as a synonym for Brahman in the text, "Knowledge, Bliss, Brahman" (Bṛ. III. ix. 28.7), it follows that the word Bliss in such texts as, "if this Bliss be not there in the supreme space" (Tai. II. vii), refers to Brahman. But it is to be understood that the word Bliss is not a repetition of the phrase "Blissful One".
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5137,6 +6495,17 @@ Hence, as in another scriptural passage, viz. 'Brahman is knowledge and bliss' (
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 अदऩाल्दाऩ् वेऱु सुरुदियिल् 'विज्ञानम् आऩन्दम् पिरह्म’ (पिरुहत्। ३-९-२८) ऎऩ्ऱु आऩन्दमॆऩ्ऱ मूल सप्तत्तिऱ्कु पिरह्म विषयमाग पिरयोगम् काणुवदाल्, “इन्द नऩ्गु पिरगासिक्कुम् आऩन्दम् इल्लैयाऩाल्” ऎऩ्बदु मुदल् पिरह्म विषयमाऩ पिरयोगमे तविर आऩन्दमयत्तिऱ्कु अप्यासम् इल्लै ऎऩ्बदै अऱियवुम्।
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+> अत एव 
+> 
+> > आनन्दं ब्रह्मणो विद्वान् (तै.आन.९.१) 
+> 
+> इति व्यतिरेक+++(→आनन्दमात्र)+++-निर्देशः।
+
+इति रामानुजोदाहृतम् अपि सङ्कलय्येदम् पुनर् अन्यथावगन्तव्यम्। 
 </details>
 </details>
 
@@ -5153,19 +6522,16 @@ Hence, as in another scriptural passage, viz. 'Brahman is knowledge and bliss' (
 विकारात्मनाम् एवान्नमयादीनाम् अनात्मनाम् उपसङ्क्रमितव्यानां प्रवाहे पठितत्वात्।
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-> अन्नमय-प्राणमय-मनोमय विज्ञानमयशब्दाः तच्छरीरकपरमात्मपराः ।
-
-इति रङ्गरामानुजोक्त-रीत्या -  
-सर्वथाऽत्र पुर्वोक्तः परम एव "शारीर आत्मा" +प्रोक्तः। 
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 The repetition of the full compound, 'consisting of bliss,' which occurs in the passage, 'He reaches that Self consisting of bliss' (Taitt. Up. II, 8), does not refer to Brahman, as it is contained in the enumeration of Non-Selfs, comprising the Self of food, &c., all of which are mere effects, and all of which are represented as things to be reached.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+It was argued that the word ānanda (Bliss) is repeated together with the suffix mayaṭ in, "He attains the Blissful self" (Tai. II. viii). But this Blissful self does not refer to Brahman; for it occurs in a context of a succession of attainable selfs which are constituted by food etc.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5176,6 +6542,14 @@ The repetition of the full compound, 'consisting of bliss,' which occurs in the 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 “इन्द आऩन्दमयमाऩ आत्मावै अडैगिऱाऩ्" (तैत्तीरिय २-८) ऎऩ्ऱु ‘मय’ ऎऩ्बदै कडैसियिलुळ्ळ आऩन्द सप्तत्तिऱ्के अप्यासम् इरुक्किऱदे ऎऩ्ऱाल्, अदऱ्कु पिरह्मत्तै विषयमायुडैय तऩ्मै किडैयादु, माऱुदलै यडैयक्कूडियदायुम् आत्मावल्लाददुमाऩदुम् अडैय वेण्डियदायुमुळ्ळ अऩ्ऩमयम् मुदलियवैगळिऩ् पिरवाहत्तिल् सॊल्लप् पट्टिरुप्पदाल्।
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+> अन्नमय-प्राणमय-मनोमय विज्ञानमयशब्दाः तच्छरीरकपरमात्मपराः ।
+
+इति रङ्गरामानुजोक्त-रीत्या -  
+सर्वथाऽत्र पुर्वोक्तः परम एव "शारीर आत्मा" +प्रोक्तः। 
 </details>
 </details>
 
@@ -5189,7 +6563,7 @@ The repetition of the full compound, 'consisting of bliss,' which occurs in the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 But, it may be said, if the Self consisting of bliss, which is said to have to be reached, were not Brahman--just as the Selfs consisting of food, &c. are not Brahman--then it would not be declared (in the passage immediately following) that he who knows obtains for his reward Brahman.
 </details>
@@ -5197,6 +6571,11 @@ But, it may be said, if the Self consisting of bliss, which is said to have to b
 <details><summary>मूलम्</summary>
 
 नन्वानन्दमयस्योपसङ्क्रमितव्यस्यान्नमयादिवदब्रह्मत्वे सति नैव विदुषो ब्रह्मप्राप्तिः फलं निर्दिष्टं भवेत्।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+न च तथासति ऽअसन्नेव स भवतीऽति मन्त्रे वेदनक्रियाविशेषणस्य ब्रह्मणो न शाब्दं प्राधान्यं सम्भवतीति वाच्यम् । वेद्यत्वेनैवार्थप्राधान्योपपत्तेः । वेद्यत्वनिर्देशे हि कृत्स्नं प्रकरणं तद्वेदनोद्देशेन प्रवृत्तमित्युद्देश्यज्ञानविषयत्वरूपं प्राधान्यं प्राप्नोति। ऽतस्यैष एव शारीर आत्मेऽति मन्त्रेषु विशेष्यत्वेन निर्देशरूपमपि प्राधान्यमस्तीति सर्वनाम्ना परामर्शो न काचिदनुपपत्तिः । आनन्दमयपरामर्शवादिनापि आत्मशब्दो ऽनुसर्तव्यः ! आनन्दमयपदस्य यौगिकतया तत्रात्मशब्दस्यैवान्योऽन्तर आत्मानन्दमय इति पठितस्य विशेष्यसमर्पकत्वात् । अतो नोत्तरसन्दर्भपर्यालोचनयाप्यानन्दमयस्य ब्रह्मत्वम् । एवमन्योऽन्तर आत्मानन्दमय इति वाक्यमुदाहृत्यानन्दमयपदं ब्रह्मपरमिति वृत्तिकारमताधिकरणपर्यवसानं कृतं, तन्निरस्तम् । इदानीं स्वयं ब्रह्म पुच्छं प्रतिष्ठेति वाक्यमुदाहृत्य तद्वाक्यपर्यालोचनया ब्रह्मण आनन्दमयशेषत्वं न प्राप्नोतीत्येवमर्थपरतया सूत्रैरधिकरणमारचयति-सूत्राणि त्विति। अस्मिन् प्रकरणे हि कोशवाक्येषु तत्तत्कोशानां पक्षित्वेनोपासनं विवक्षितम् । भूमविद्यायां नाम ब्रह्मे त्युपासीतेत्यादौ यो नाम ब्रह्मेत्युपास्ते यावन्नाम्नो गतं, तत्रास्य यथाकामचारो भवतीति फलनिर्देशात्ख्यातयोस्सत्त्वेनोपासनाविवक्षावदिहापि ऽसर्वं वै तेऽन्नमाप्नुवन्ति । येऽन्नं ब्रह्मोपासत इत्यतयोः सत्त्वेनोपासनाविवक्षोपपत्तेः । तत्र च पुच्छशब्दः अन्नमयादिषु तत्तत्कोशै कदेशेषु पुच्छत्वदृष्ट्यभिप्रायः । नन्वन्नमयादयः पक्षित्वेन निरूपिताः । पक्षिणां च पुच्छं नास्ति । पश्चवयवविशेषवाची हि पुच्छशब्दः ।
 </details>
 
 <details><summary>सच्चिदानन्देन्द्रः (कन्नड)</summary>
@@ -5245,9 +6624,14 @@ But, it may be said, if the Self consisting of bliss, which is said to have to b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 This objection we invalidate by the remark that the text makes its declaration as to Brahman--which is the tail, the support--being reached by him who knows, by the very means of the declaration as to the attainment of the Self of bliss; as appears from the passage, 'On this there is also this śloka, from which all speech returns,' &c.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: If the Blissful self to be attained be not Brahman, then the result accruing from the attainment of Brahmanfootnote{Stated in that context of attainment (Tai. II). In reality, upasaṁkramaṇa means transcendence or sublation according to Śaṁkara, and not attainment.} will remain unspecified for the enlightened man.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5279,17 +6663,16 @@ This objection we invalidate by the remark that the text makes its declaration a
 नानन्दमयस्य ब्रह्मतां प्रतिबोधयति।
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-यदि तत्रोक्तं ब्रह्म त्वद्-उक्त-रीत्या निर्विशेषम्,  
-कथम् भो तस्यात्रोक्तेन कामेन सम्बन्धः?
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 With reference, again, to the passage, 'He desired: may I be many, may I grow forth,' which is found in proximity to the mention of the Self consisting of bliss, we remark that it is in reality connected (not with the Self of bliss but with) Brahman, which is mentioned in the still nearer passage, 'Brahman is the tail, the support,' and does therefore not intimate that the Self of bliss is Brahman.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Śaṁkara: That is no defect; for from the mention of the attainment of the Blissful One, the result achievable by the enlightened man, viz the attainment of the Brahman described as the stabilizing tail, becomes stated ipso facto. Besides, this result is elaborated by such texts as, "Expressive of this, there occurs this verse" (Tai. II. ix). And the text, "He wished, 'Let me become many, let me be born'" (Tai. II. vi. 2), occurring in the proximity of the Blissful One, was quoted by you. But this does not lead to the comprehension of the Brahmanhood of the Blissful One; for that text gets connected with the more proximate word Brahman, present in "Brahman is the supporting tail". And since the subsequent texts, as for instance, "That is verily the rasa (source of joy)" (Tai. II. vii), stem out of this text, they do not have the Blissful One as their purport.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5300,6 +6683,12 @@ With reference, again, to the passage, 'He desired: may I be many, may I grow fo
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 आऩन्दमयत्तिऱ्कु समीबत्तिल् "नाऩ् पलवाग आवेऩ्, पिऱप्पेऩ्, ऎऩ्ऱु अवर् आसैप्पट्टार्” ऎऩ्ऱु ऎन्द सुरुदि सॊल्लप्पट्टदो, अदु 'पिरुह्मम् आदारम् पिरदिष्टै' ऎऩ्ऱु इऩ्ऩमुम् अदिग समीबत्तिलिरुक्किऱ पिरह्मत्तुडऩ् सम्बन्दप्पडुवदु आऩन्दमयत्तिऱ्कु पिरह्मत्तऩ्मैयिल्लै ऎऩ्बदै पोदिक्किऱदु।
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+यदि तत्रोक्तं ब्रह्म त्वद्-उक्त-रीत्या निर्विशेषम्,  
+कथम् भो तस्यात्रोक्तेन कामेन सम्बन्धः?
 </details>
 </details>
 
@@ -5314,7 +6703,7 @@ With reference, again, to the passage, 'He desired: may I be many, may I grow fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 And, on account of its referring to the passage last quoted ('it desired,' &c.), the later passage also, 'That is flavour,' &c., has not the Self of bliss for its subject.
 </details>
@@ -5324,7 +6713,7 @@ And, on account of its referring to the passage last quoted ('it desired,' &c.),
 तदपेक्षत्वाच्चोत्तरस्य ग्रन्थस्य ‘रसो वै सः’ (तै. उ. २। ७। १) इत्यादेर्नानन्दमयविषयता।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **यदि चेति ।**  
 नन्वभ्यस्य मानानन्द-पदं लक्षणयानन्दमयपरमित्य् अभ्याससिद्धिरित्यत आह  
@@ -5367,9 +6756,14 @@ And, on account of its referring to the passage last quoted ('it desired,' &c.),
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 But, it may be objected, the (neuter word) Brahman cannot possibly be designated by a masculine word as you maintain is done in the passage, 'He desired,' &c.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: It is unjustifiable that "He" (saḥ, used in the masculine gender) in the text, "He wished" (Tai. II. vi. 2), should stand for Brahman (which is neuter).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5389,7 +6783,7 @@ But, it may be objected, the (neuter word) Brahman cannot possibly be designated
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 In reply to this objection we point to the passage (Taitt. Up. II, 1), 'From that Self sprang ether,' where, likewise, the masculine word 'Self' can refer to Brahman only, since the latter is the general topic of the chapter.
 </details>
@@ -5421,9 +6815,14 @@ In reply to this objection we point to the passage (Taitt. Up. II, 1), 'From tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 In the knowledge of Bhr̥gu and Varuṇa finally ('he knew that bliss is Brahman'), the word 'bliss' is rightly understood to denote Brahman, since we there meet neither with the affix 'maya,' nor with any statement as to joy being its head, and the like.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Śaṃkara: That is not damaging; for in the text, "From that Self was born space" (Tai. II. i. 2), Brahman is referred to by the word Self (ātmā) which has the masculine gender. On the contrary, in the section of the Taittirīya called "The knowledge received by Bhṛgu and imparted by Varuṇa" (III. vi), it is stated, "He knew Bliss as Brahman" (ibid.), where the suffix mayaṭ is not used, and joy etc. are not mentioned as the head etc. Hence it is but proper that Bliss should be Brahman. Accordingly, Brahman in Itself cannot reasonably have joy etc. as Its head etc. without assuming some conditioning factor, however tenuous it be. Nor is it the intention here to reveal the conditioned Brahman, for there is the text showing the transcendence of speech and mind (Tai. II. ix. 1), Accordingly, the mayaṭ in ānandamaya is used to imply modification just as much as in annamaya etc., but it is not used to imply plenitude.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5447,15 +6846,9 @@ In the knowledge of Bhr̥gu and Varuṇa finally ('he knew that bliss is Brahman
 वाङ्-मनस-गोचरातिक्रम-श्रुतेः।
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-"अणु-मात्रम् अपि विशेषम् अनाश्रित्य" अत्रोक्तः कामो ऽपि क्वोपपद्यते सुधीः?!  
-वाङ्-मनस-गोचरातिक्रम-श्रुतेः सविशेषब्रह्मविरोधो नेति पूर्वम् उक्तम्। 
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 To ascribe to Brahman in itself joy, and so on, as its members, is impossible, unless we have recourse to certain, however minute, distinctions qualifying Brahman; and that the whole chapter is not meant to convey a knowledge of the qualified (saviśesha) Brahman is proved by the passage (quoted above), which declares that Brahman transcends speech and mind.
 </details>
@@ -5474,6 +6867,12 @@ To ascribe to Brahman in itself joy, and so on, as its members, is impossible, u
 
 मेलुम् वाक्कु मऩसिऱ्कु विषयमायुळ्ळदैत् ताण्डिऩदु ऎऩ्ऱु सॊल्लुम् सुरुदियिऩाल्, इङ्गे विसेषत्तैयुडैय पिरह्मम् पिरदिबादिक्क उत्तेसिक्कप् पडविल्लै।
 </details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+"अणु-मात्रम् अपि विशेषम् अनाश्रित्य" अत्रोक्तः कामो ऽपि क्वोपपद्यते सुधीः?!  
+वाङ्-मनस-गोचरातिक्रम-श्रुतेः सविशेषब्रह्मविरोधो नेति पूर्वम् उक्तम्। 
+</details>
 </details>
 
 ### निगमनम्
@@ -5487,7 +6886,7 @@ To ascribe to Brahman in itself joy, and so on, as its members, is impossible, u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 We therefore must conclude that the affix maya, in the word ānandamaya, does not denote abundance, but expresses a mere effect, just as it does in the words annamaya and the subsequent similar compounds.
 </details>
@@ -5497,7 +6896,7 @@ We therefore must conclude that the affix maya, in the word ānandamaya, does no
 तस्मादन्नमयादिष्विवानन्दमयेऽपि विकारार्थ एव मयट् विज्ञेयः, न प्राचुर्यार्थः ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 यद् उक्तं पञ्चम-स्थान-स्थत्वाद् आनन्दमये ब्रह्म-वल्ली समाप्ता, भृगुवल्लीवदिति, तत्राह  
 यत्त्विति ।  
@@ -5524,18 +6923,23 @@ We therefore must conclude that the affix maya, in the word ānandamaya, does no
 The Sūtras are therefore to be explained as follows.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+So the aphorisms are to be explained thus:
+</details>
+
 <details><summary>मूलम्</summary>
 
 सूत्राणि त्व् एवं व्याख्येयानि —  
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 वेद-सूत्रयोर् विरोधे 'गुणे त्वन्याय्य-कल्पना' इति सूत्राण्य् अन्यथा नेतव्यानीत्याह  
 सूत्राणीति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 स्व-मते सूत्राणामननुगुणत्वम् आशङ्क्य तानि योजयितुम् उपक्रमते —  
 सूत्राणीति ।
@@ -5567,9 +6971,16 @@ The Sūtras are therefore to be explained as follows.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 There arises the question whether the passage, 'Brahman is the tail, the support,' is to be understood as intimating that Brahman is a mere member of the Self consisting of bliss, or that it is the principal matter.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: Is it the intention of the text, "Brahman is the tail that stabilizes" (Tai. II. v), to present Brahman as a limb of the Blissful One or as an independent entity?
+
+Opponent: The use of the word tail leads to the conclusion that It is intended as a limb.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5577,7 +6988,7 @@ There arises the question whether the passage, 'Brahman is the tail, the support
 सूत्राणि त्वेवं व्याख्येयानि — ‘ब्रह्म पुच्छं प्रतिष्ठा’ इत्यत्र किमानन्दमयावयवत्वेन ब्रह्म विवक्ष्यते, उत स्वप्रधानत्वेनेति।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **ब्रह्मेति ।**  
 व्याख्यामेवाख्यातुं विषयम् उक्त्वा पुच्छ-ब्रह्म-शब्दाभ्यां संशयम् आह —  
@@ -5608,15 +7019,9 @@ There arises the question whether the passage, 'Brahman is the tail, the support
 ‘ब्रह्म पुच्छं प्रतिष्ठा’ इति स्व-प्रधानम् एव ब्रह्मोपदिश्यते;
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-स्वत आदौ प्रतिपादितया रीत्या ऽनपेक्षिता ऽप्य्  
-अत्र लक्षणाश्रीता सूत्रार्थकरणे। 
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 If it is said that it must be considered as a mere member, the reply is, 'The Self consisting of bliss on account of the repetition.'
 
@@ -5628,14 +7033,14 @@ That means: Brahman, which in the passage 'the Self consisting of bliss,' &c., i
 पुच्छशब्दादवयवत्वेनेति प्राप्ते, उच्यते — आनन्दमयोऽभ्यासात् — आनन्दमय आत्मा इत्यत्र ‘ब्रह्म पुच्छं प्रतिष्ठा’ इति स्वप्रधानमेव ब्रह्मोपदिश्यते;
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 पूर्वम् ईक्षतेः संशयाभावाद् इति युक्त्या प्राय-पाठो न निश्चायक इत्य् उक्तम् । तर्ह्य्-अत्र पुच्छ-पदस्याधारावयवयोर् लक्षणासाम्यात् संशयो ऽस्तीत्य्-अवयव-प्राय-पाठो निश्चायक इति पूर्वाधिकरण-सिद्धान्त-युक्त्य्-अभावेन पूर्व-पक्षयति  
 पुच्छ-शब्दाद् इति ।  
 तथाच प्रत्युदा हरण-सङ्गतिः । पूर्व-पक्षे सगुणोपास्तिः, सिद्धान्ते निर्गुण-प्रमितिः फलम् । वेदान्त-वाक्य-समन्वयोक्तेः श्रुत्य्-आदि-सङ्गतयः स्फुटा एव । सूत्र-स्थानन्दमय-पदेन तद् वाक्यस्थं ब्रह्म-पदं लक्ष्यते । विक्रियते ऽनेनेति विकारो ऽवयवः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **इति प्राप्त इति ।**  
 पूर्व-पक्षमनूद्य सिद्धान्तयति —  
@@ -5700,6 +7105,17 @@ That means: Brahman, which in the passage 'the Self consisting of bliss,' &c., i
 काम्यत इति काम आनन्दः । तस्य ब्रह्मत्वदृष्टेर्नानुमानेनानन्दमयस्यापि ब्रह्मत्वम् अपेक्षितव्यम् । विकारार्थमयङ्विरोधादित्यर्थः ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+ऽपुच्छोऽ स्त्री लोम लांगूलऽमिति लांगूलापरपर्यायतया कोशकाराभिधानात् । तस्माद्वयांसि पुच्छेनैव प्रतितिष्ठन्तीत्यादिस्तु ऽअकच्छः पुच्छकच्छश्चेत्याऽदिवल्लम्बमानपश्वादवयवत्वेन गौणः प्रयोगः । अतः कथमिदं पुच्छं प्रतिष्ठेत्यादिभिर्वाक्यैः पुच्छत्वेनावयवविशेषनिरूपणमिति चेत, तर्हि प्रकृतेऽपि पश्चाल्लम्बमानावयवत्वेनैवावयवविशेषाणां निरूपणं पक्षित्वोपासनाङ्गं भविष्यति । तथा च प्रायपाठानुसारेण पक्षित्वेन निरूपिते आनन्दमये ब्रह्मपुच्छं प्रतिष्ठेति वाक्यं पश्चाल्लम्बमानावयवदृष्टिविधायकं सत् आनन्दमयगुणतयैव ब्रह्म प्रतिपादयतीति प्रतीयते, उपक्रमोपसंहारैकरूप्यावधृतप्राधान्यस्य ब्रह्मणः ब्रह्मपदेन प्रत्यभिज्ञानात् स्वप्राधान्येनैव ब्रह्म प्रतिपादयतीत्यपि प्रतीयते । ततश्च संशय इत्याह—किमानन्दमयस्यावयवत्वेनेति । ऽईक्षतेर्नाशब्दमित्यत्र प्रायपाठानुसारेणेक्षतिर्गौणोन भवति । श्रुत्यपेक्षया प्रायपाठस्य दुर्बलत्वादित्युक्तम् । इह तु सिद्धान्तेऽपि पुच्छशब्देनाधारत्वलक्षणात् प्रायपाठानुसारेण पश्चाल्लम्बमाना वयवत्वविवक्षायां न श्रुतिविरोध इति सङ्गतिः । ऽआनन्दमयोऽभ्यासाऽदित्यत्रानन्दमयपदं ब्रह्मपुच्छं प्रतिष्ठेति वाक्यं लक्षयति । प्राधान्येन ब्रह्मप्रतिपादकमिति साध्याध्याहारः । इदं च साध्यमभ्यासादिति हेतुबलादेव लभ्यते । तात्पर्यलिङ्गान्तर्गतस्याभ्यासस्य प्राधान्यसाधन एव स्वारस्यात् । आनन्दमयस्य ब्रह्मत्वसाधनपरतया सूत्रव्याख्याने चाभ्यासादिति हेतोः स्वारस्यं न लभ्येते। जैदानन्दविलक्षणत्वस्यापि ब्रह्मलिङ्गत्वेन तल्लिङ्गादित्येव निर्देशे तत्सङ्ग्रहोपपत्तेः ।
+
+तदभ्यासपर्यन्तधावनस्य निष्फलत्वात् । प्राधान्यरूपे च साध्ये आनन्दमयस्यानन्वयात् । तेन पदेन ब्रह्मपुच्छं प्रतिष्ठेतिवाक्यलक्षणायां न काचिदनुपपत्तिः । न हि यथाश्रुतसूत्रार्थो ग्राह्य इत्येतावन्मात्रमुत्सर्गमवलम्ब्य श्रुतिविरुद्धमपि आनन्दमयस्य स्वप्रधानत्वं वक्तुं शक्यम् । ब्रह्मपुच्छमभ्यासादित्येव वक्तुमुचितत्वेऽपि लाक्षणिकानन्दमयपदप्रयोगोऽर्थान्तरग्रहणेन शङ्काविशेषो निराकर्तव्य इति द्योतनार्थः । ब्रह्मपुच्छं प्रतिष्ठेत्यनेन स्वप्राधान्येन ब्रह्म प्रतिपाद्यते । न त्वानन्दमयशेषत्वेन । ऽअसन्नेव स भवतीऽति मन्त्रे अभ्यासानुसारेण ब्रह्मणः प्राधान्यावगमात् । इहापि तस्यैव प्रत्यभिज्ञानात् स्वप्रधानमेव ब्रह्म भविष्यतीत्युक्ते प्रायपाठसहकृतोपक्रमस्थपुच्छशब्दस्वारस्यानुसारेण ऽअसन्नेव स भवतिऽ तिमन्त्रे ब्रह्मपदमानन्दमयलक्षकमस्तु । ततश्चासिद्धो हेतुरिति शङ्कायां आनन्दमयो न निगमश्लोकप्रतिपाद्य इति साध्याध्याहारेण सूत्रयोजना । तत्र चाभ्यासादित्यनेन निगमश्लोके ब्रह्मपदाभ्यासात् तत्रैव स इत्येनेनमितिपदेनानन्दमयस्य ब्रह्मपदार्थगोचरसदसत्त्वज्ञानाधीनसदसत्त्वाश्रयतयाभ्यासाच्च नैकमुपक्रमस्थपुच्छपदमनुसृत्यानेकपद्बाधनेन निगमश्लोकस्यानन्दमयविषयत्वं कल्पनीयम्। भूयोऽनुग्रहन्न्यायादिति प्रतिपाद्यते । पुच्छशब्दस्य गतिं वक्तुम्-विकारशब्दान्नेति चेन्न प्राचुर्यात् । इति सूत्रम् । तत्र विकारपदमवयवपरतया व्याचष्टे-विकारशब्द इति । अवयवशब्दादित्येव वक्तव्ये विकारपदप्रयोगः सूत्रे शङ्कान्तरद्योतनार्थः ।
+
+इत्थं हि सिद्धान्ती वदति-ब्रह्म पुच्छं प्रतिष्ठेत्यत्र पुच्छपदमाधारलक्षकम् । तत्रेदं शङ्कान्तरं तथासति पुच्छपदस्याधारे निरर्थिका लक्षणा स्यात् । प्रयोजनं विना लक्षणाश्रयणं दोष इति आलङ्कारिका मन्यन्ते । अस्मिन्नर्थे विकारशब्दो दोषपरः । विपूर्वस्य कृञो विकृताननेत्यादौ दोषपरोऽपि प्रयोगो दृश्यते । प्राचुर्यादित्युत्तरम् । निरर्थिका लक्षणा न भवति । पूर्ववदानन्दमयेऽपि पक्षित्वेन निरूपिते किञ्चित् पुच्छं वक्तव्यमिऽति तत्सामान्यायान्नपुच्छपदप्रयोगः । तावताप्याधारो लक्षयितुं शक्यत इति । ननु, पूर्वत्रावयवपरः पुच्छशब्दः । इह त्वाधारतापर इति कथमर्थभेदे साम्यमवगम्यते । इहापि साम्यसिद्ध्यर्थमवयवलक्षणैवाश्रयणीयेति चेदिति पुनरपि शङ्का । विवक्षितार्थानुसारेण समानशब्दप्रयोगमात्रेण साम्यापादनसम्भवेऽपि विवक्षितविरुद्धार्थग्रहणेन साम्यापादनस्यानुचितत्वात् अर्थभेदेऽपि शब्दैक्यमात्रेण साम्यस्य प्राचुर्यादिति परिहारार्थः । अत्र हि ब्रह्मपुच्छं प्रतिष्ठेति पुच्छपदं न केवलं पूर्वपर्यायसाम्यमात्रार्थं प्रयुक्तम् । अपि तु शङ्काविशेषनिवृत्तयेऽपि । तथा ह्युपक्रमे ब्रह्मण आनन्त्ये प्रतिज्ञाते जडवर्गस्य तद्विवर्ततया वस्तुपरिच्छेदकत्वं नास्तीति सृष्टिवाक्यादवगमेऽपि जीवस्य ब्रह्मविवर्तत्वासम्भवेन तेन वस्तुपरिच्छेदशङ्कायां तस्यैव ब्रह्मणो गुहानिहितत्वं जीवरूपेणोक्तम् । तत्रापि ब्रह्मण एव गुहानिहितत्वोक्त्या जीवब्रह्मणोस्स्वरूपैक्यं कथं निर्धार्यते । उपक्रमे प्राप्यप्राप्तृभावेन निर्दिष्टयोर्जीवब्रह्मणोर्भेदावश्यंभावात् ।
+
+अशनायाद्यूर्भियुक्तस्य जीवस्य ब्रह्मणा स्वरूपैक्यासम्भवाच्चेति शङ्काद्वयं प्रसक्तम् । तत्रोपक्रमे प्राप्तिर्नगरादेरप्राप्तस्येव न ब्रह्मणोऽप्राप्तस्यैव विवक्षिता । अपि तु कण्ठचामीकरन्यायेन प्राप्तस्यैवाप्राप्तत्वभ्रमापोहेनेति द्योतयितुं ऽपरमे व्योमन्निऽति जीवाधारतया गुहायामेव ब्रह्मसन्निधानमुक्तम्। अशनायादयश्चोर्मयो न जीवस्य स्वाभाविकाः । अपि त्वन्नमयादिविज्ञानमयान्तकोशोपाधिका इति दर्शयितुं विज्ञानमयान्तान् कोशान्निरूप्य तच्छिरस्येव विज्ञानं यज्ञं तनुतैति कर्तृत्वं निक्षिप्तम् । ततश्चायमर्थो भवति । अन्नमयादिकोशविशिष्टं चैतन्यं जीव इत्युच्यते योऽहमिति प्रतीयते । तत्र च विशेष्यस्वरूपभूतं चैतन्यं ब्रह्मैवेति विशुद्धचैतन्यांशमादाय स्वरूपैक्ये न काचिदनुपपत्तिः । तत्रेयं शङ्कोन्मिषति । एवं तर्हि विशिष्टजीवस्वरूपान्तर्गतमेव ब्रह्म । ततश्च कथं जीवस्स्वान्तर्गते ब्रह्मणि परमव्योमशब्दिते विद्यत इति वक्तुं शक्यते । यावता आसनादीनामाधाराणां स्वानन्तर्गतत्वदर्शनात् । तन्निवृत्तिश्चानन्दमयस्य जीवस्य पक्षित्वकल्पनया ब्रह्मणश्च पुच्छत्वकल्पनया निर्वर्त्यते । पक्षिणो हि शिरःपक्षाद्यवयवावच्छिन्नस्य पुच्छं स्वान्तर्गतमेवाधारः । ऽतस्माद्वयांसि पुच्छेनैव प्रतिष्ठन्ति पुच्छेनैव प्रतिष्ठायात्पतन्ति । प्रतिष्ठा हि पुच्छमिऽति श्रुतेः । इदं च ब्रह्म पुच्छं प्रतिष्ठेत्यत्र पुच्छशब्देनाधारलक्षणायां प्रयोजनम् । पक्षिणः स्वान्तर्गतपुच्छ इव जीवस्य स्वान्तर्गते ब्रह्मणि स्थितिरित्यर्थद्योतनात् ।
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 'पुच्चम्' ऎऩ्ऱ सप्तमिरुप् पदिऩाल् अवयवमागत्ताऩ् ऎऩ्ऱु एऱ्पडुम् पोदु।
@@ -5708,6 +7124,12 @@ That means: Brahman, which in the passage 'the Self consisting of bliss,' &c., i
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 "आऩन्दमयऩ् अप्यासत्तिऩाल्" ऎऩ्ऱु सॊल्लप्पडुगिऱदु।
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+स्वत आदौ प्रतिपादितया रीत्या ऽनपेक्षिता ऽप्य्  
+अत्र लक्षणाश्रीता सूत्रार्थकरणे। 
 </details>
 </details>
 
@@ -5719,9 +7141,16 @@ That means: Brahman, which in the passage 'the Self consisting of bliss,' &c., i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 On account of the repetition; for in the memorial śloka, 'he becomes himself non-existing,' Brahman alone is reiterated.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Śaṃkara: This being the position, it is said, Ānandamayo'-bhyāsāt. (This means that) in the text, "The Blissful Self" etc., Brahman is referred to as an independent entity by saying, "Brahman is the tail that stabilizes". This is gathered from the repetition; for the absolute Brahman alone is referred to in the verse: "He becomes non-existing" etc. (Tai. II. vi. 1), which is a concluding reaffirmation (of what was started with).
+
+13. The interpretation of Vikāraśabdānneticenna prācuryāt is this:
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5729,7 +7158,7 @@ On account of the repetition; for in the memorial śloka, 'he becomes himself no
 अभ्यासात् ‘असन्नेव स भवति’ इत्यस्मिन्निगमनश्लोके ब्रह्मण एव केवलस्याभ्यस्यमानत्वात् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 इतो ऽपि नानन्दमयो ऽत्र प्रतिपाद्यते, पुच्छ-वाक्योक्ते ब्रह्मणि प्रतिबुद्धस्यानन्दमयस्य ‘यदा हि’ इत्य्-आदिना तत्-प्राप्ति-मोक्षाभिधानात् । तस्माद् आनन्दमय-शब्द-वाच्यस्याप्रतिपाद्यत्वात् तल्-लक्ष्यस्य ब्रह्मणो ऽव्यतिरेकात् पुच्छ-वाक्यस्थं ब्रह्मैवात्र स्व-प्रधानं प्रतिपाद्यम् इति तत्-प्रमित्या कैवल्यं फलतीत्याह —  
 अस्मिन्निति ।
@@ -5750,19 +7179,18 @@ On account of the repetition; for in the memorial śloka, 'he becomes himself no
 — विकार-शब्देनावयव-शब्दो ऽभिप्रेतः;
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-स्वत आदौ प्रतिपादितया रीत्या ऽनपेक्षिता ऽप्य्  
-अत्र लक्षणाश्रीता सूत्रार्थकरणे। 
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 'If not, on account of the word denoting a modification; not so, on account of abundance.'
 
 In this Sūtra the word 'modification' is meant to convey the sense of member.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+न विकारशब्दात् Not so owing to the use of a word denoting limb इति-चेत् if this be the objection, (then) न not so, प्राचुर्यात् (that word) having been used owing to continuous presence.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5773,6 +7201,12 @@ In this Sūtra the word 'modification' is meant to convey the sense of member.
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 “विगार सप्तमिरुप्पदिऩाल् इल्लै ऎऩ्ऱाल् इल्लै पिरासुर्यम् इरुप्पदाल्" विगार सप्तत्तिऩाल् अवयव सप्तम् अबिप्पिरायप्पडप्पडुगिऱदु।
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+स्वत आदौ प्रतिपादितया रीत्या ऽनपेक्षिता ऽप्य्  
+अत्र लक्षणाश्रीता सूत्रार्थकरणे। 
 </details>
 </details>
 
@@ -5787,7 +7221,7 @@ In this Sūtra the word 'modification' is meant to convey the sense of member.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 The objection that on account of the word 'tail,' which denotes a mere member, Brahman cannot be taken as the principal matter must be refuted.
 </details>
@@ -5811,12 +7245,12 @@ The objection that on account of the word 'tail,' which denotes a mere member, B
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 This we do by remarking that there is no difficulty, since a word denoting a member may be introduced into the passage on account of prācurya [fn_117].
 </details>
 
-<details><summary>Translation - Notes</summary>
+<details><summary>Thibaut - Note</summary>
 
 [fn_117]: 77:1 I.e. the word translated hitherto by abundance.
 </details>
@@ -5835,7 +7269,7 @@ This we do by remarking that there is no difficulty, since a word denoting a mem
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 Prācurya here means a phraseology abounding in terms denoting members.
 </details>
@@ -5845,7 +7279,7 @@ Prācurya here means a phraseology abounding in terms denoting members.
 प्राचुर्यं प्रायापत्तिः, अवयवप्राये वचनमित्यर्थः;
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 अवयव-क्रमस्य बुद्धौ प्राप्तिर् इत्यर्थः । अत्र हि प्रकृतस्य ब्रह्मणो ज्ञानार्थं कोशाः पक्षित्वेन कल्प्यन्ते, नात्र तात्पर्यम् अस्ति । तत्रानन्दमयस्यापि अवयवान्तरोक्त्य्-अनन्तरं कस्मिंश्चित्-पुच्छे वक्तव्ये प्रकृतं ब्रह्म पुच्छ-पदेनोक्तम् । तस्यानन्दमयाधारत्वेनावश्यंवक्तव्यत्वादित्यर्थः ।
 </details>
@@ -5867,14 +7301,30 @@ Prācurya here means a phraseology abounding in terms denoting members.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 After the different members, beginning with the head and ending with the tail, of the Selfs, consisting of food, &c. have been enumerated, there are also mentioned the head and the other limbs of the Self of bliss, and then it is added, 'Brahman is the tail, the support;' the intention being merely to introduce some more terms denoting members, not to convey the meaning of 'member,' (an explanation which is impossible) because the preceding Sūtra already has proved Brahman (not to be a member, but) to be the principal matter.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Your argument was that "Brahman is not an independent entity, because a limb is meant by the word vikāra.footnote{Lit. "modification", but here "modified form" in the derivative sense of "that form through which anything evolves".} Because the word tail, implying a limb, is used, Brahman cannot be an independent entity." That position has to be refuted. With regard to this we say: That is nothing damaging; for a word implying a limb can be justified from the standpoint of prācurya, which means the continuous presence (of an idea in the mind), that is to say, the persistent occurrence of the word in a context in which the limbs are predominantly in evidence. After describing the food-self etc., from the head to the tail, the turn came for the enumeration of the head and other limbs of the Blissful One; and the idea of limbs being predominant in the mind, the text said, "Brahman is the tail that stabilizes". This was not done from any motive of showing Brahman as a limb (but as a matter of habit), which fact becomes obvious from the affirmation of Brahman as an independent entity on the ground of repetition.
+
+14. The aphorism, Taddhetuvyapadeśācca, is to be explained thus:
 </details>
 
 <details><summary>मूलम्</summary>
 
 अन्नमयादीनां हि शिरआदिषु पुच्छान्तेष्ववयवेषूक्तेष्वानन्दमयस्यापि शिरआदीन्यवयवान्तराण्युक्त्वा अवयवप्रायापत्त्या ‘ब्रह्म पुच्छं प्रतिष्ठा’ इत्याह, नावयवविवक्षया; यत्कारणम् ‘अभ्यासात्’ इति स्वप्रधानत्वं ब्रह्मणः समर्थितम् ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+एतादृशशङ्कानिवारणार्थं आनन्दमयस्य पक्षित्वनिरूपणप्रसक्तौ तद्दृढीकरणाय पूर्वेषां कोशानां पक्षित्वं निरूप्य तदाश्रितं प्रसङ्गात् किञ्चिदुपासनमपि दर्शितम् । ततश्च पूर्वेषु पर्यायेषु पुच्छपदस्यावयवविशेषपरत्वेपीहाधारतैव पुच्छपदस्याश्रयणीया । दृश्येते चार्थभेदेऽपि शब्दसाम्येन प्रायपाठनिर्वाहः प्राचुर्येण । तद्यथा ऽइन्द्रियेभ्यः पराह्यर्थाऽ इत्यत्रेन्द्रियादीनामव्यक्तपर्यन्तानां परत्वं पूर्वपूर्वमपेक्ष्यानुमानिकाधिकरणे वक्ष्यमाणया रीत्या अन्यदेव अव्यक्तात् पुरुषः पर इत्यत्र तु पुरुषस्याव्यक्तात् परत्वं ऽसा काष्ठा सा परागतिऽरिति वाक्यशेषानुसारेण परमपुरुषार्थरूपत्वम् । एष सर्वेषु भूतेषु गूढोत्मा न प्रकाशते । दृश्यते त्वग्र्यया बुद्धयेति वाक्यशेषानुसारेण सर्वं प्रत्यात्मभूतत्वम् । अग्य्रबुद्धिग्राह्यत्वरूपं सूक्ष्मत्वम् । ऽअव्यक्तात्तु परः पुरुषो व्यापको लिङ्ग एवचेऽति वाक्यपर्यालोचनया व्यापकत्वरूपमेतत्सर्वमव्यक्तात् पुरुषः पर इत्यत्रोत्कर्षपरेण परशब्देन विवक्षितम् । ततश्च तस्य सन्दर्भस्य सोपानारोहणन्यायेन पूर्वस्मात् पूर्वस्मादुत्तरोत्तरस्य परत्वबोधनपूर्वकं सर्वतः ब्रह्मेति परं ब्रह्मेति बोधयितुं प्रवृत्तस्यार्थभेदे सत्यपि परशब्दसाम्यमात्रेण प्रायपाठो निर्वहणीयः । एवं गार्गिब्राह्मणे ओतप्रोतप्रक्रियायां एतस्मिन् खल्वक्षरे गार्ग्याकाश ओतश्च प्रोतश्चेऽति ब्रह्मणि सर्वपदार्थाश्रयस्याव्याकृताकाशस्यान्यदेव ब्रह्माधीनसत्तास्फूर्तिमत्त्वरूपमोतप्रोतत्वमवादिव्रह्मलोकान्तानामुत्तरोत्तरमन्यदेवोतप्रोतत्वम् । ततश्चार्थभेदे सत्यपि ओतप्रोतशब्दैक्यमात्रेण प्रायपाठो निर्वहणीयः ।
+
+तद्वत् प्रकृतेऽपि भविष्यति । तद्धेतुव्यपदेशाच्च । सर्वस्य विकारजातस्येति । अयं भावः । अन्नमयादिपर्यायेषु पुच्छशब्देनावयवलक्षणादिहापि ब्रह्मणः पुच्छशब्देनावयवत्वं कल्पनीयं साम्यसिद्ध्यर्थमिति यो वदति, तस्य वैषम्यान्तरं दुरुत्तरं प्राप्नोति । पूर्वेषु पर्यायेषु हि इदं पुच्छं प्रतिष्ठेति वाक्यैस्तत्तत्कोशै कदेश एव पुच्छत्वं निबद्धम् । न च मनोमयपर्याये ऽतस्य यजुरेव शिरऽ इत्यादिनानवयवेष्वेव शिर आदिपुच्छान्तदृष्टयस्सम्पादिताः । प्राणमयकोशे चाकाश आत्मा । पृथिवीपुच्छं प्रतिष्ठेत्यनवयव एवावयवात्मपुच्छत्वे सम्पादिते इति वाच्यम् । तत्रापि यजुरादिवृत्तिलक्षणोपपत्तेः । ब्रह्मणश्च नानन्दमयैकदेशत्वम्। तं प्रत्यपि कारणत्वाम्नानात् । ततश्च ब्रह्मपुच्छं प्रतिष्ठेत्यत्रानेकदेशेऽपि ब्रह्मण्यानन्दमयपुच्छत्वाभ्युपगमे पूर्वपर्यायवैषम्यं प्राप्तमेव । तदाधारतालक्षणाप्रयुक्तं वैषम्यं कुतो न सह्यते । यदि मनोमयप्राणमयपर्यायोर्यजुरादिशब्दा यथा श्रुता एव । तथासति क्वचिदनेकदेश एव शिरआदिदृष्टिः, क्वचिदेकदेश इति वैषम्यवत् क्वचित् पुच्छशब्दः अवयवविशेषलक्षकः । क्वचिदाधारतालक्षक इत्यपि वैषम्यमस्तु । एतद्द्योतनार्थः सूत्रे च शब्दः । ततश्चोपसंहारिकैः प्राधान्यलिङ्गैः एकं पुच्छपदमप्राधान्यद्योतकं तदानुगुण्येनार्थान्तरव्याख्येयमित्युक्तम् । इदानीमुपक्रमानुसारेणाप्यन्यथा व्याख्येयमित्याह - सूत्रकारः । मान्त्रवर्णिकमेव च गीयते । मन्त्रवर्णे हि ब्रह्म स्वप्रधानमवगम्यते । तदेव च ब्रह्मपुच्छं प्रतिष्ठेत्यत्र ब्रह्मपदेन प्रत्यभिज्ञायते ।
+
+अतश्चरमश्रुतं पुच्छपदं ब्रह्मपदानुसारेणाधारलक्षकं भविष्यति । नन्वानन्दमयं प्रति ब्रह्मणः पुच्छत्वेनावयवत्वाविवक्षायामानन्दमयोपासनं निरङ्गं स्यात् । पूर्वपर्यायेषूपासनाङ्गतया गौणलाङ्गूलत्वविवक्षादर्शनादित्यत आह - नेतरोऽनुपपत्तेः । आनन्दमय इह पर्याये उपास्यो न भवति । उपक्रमोपसंहारावधृतज्ञेयब्रह्मतात्पर्यके प्रकरणे उपासनाविवक्षानुपपत्तेरिति । ननु यथा ब्रह्मप्रकरणेऽप्यन्नमयादिकोषेष्ववान्तरोपासनानि विवक्षितानि, तद्वत् प्रकृतेऽपि किं न स्यादित्यत आह - भेदव्यपदेशाच्च । भेदो वैलक्षण्यम् । पूर्वेषु पर्यायेषु फलनिर्देशः । इह तु नास्तीति वैलक्षण्यम् । ततश्च फलनिर्देशान्यथानुपपत्त्या तत्रोपासनाविवक्षायामपि आनन्दमयस्य फलनिर्देशं विनैव व्यपदेशान्नेहोपासनाविवक्षा । कामाच्च नानुमानापेक्षा । पूर्ववत् सोऽकामयतेति कारणप्रतिपादकवाक्यस्य प्रधानपरत्वनिराकरणार्थत्वेन व्याख्येयम्। ननु, आनन्दमयपर्याये फलनिर्देशो नास्तीत्यसङ्गतम् । सर्वकामावाप्तिरूपमेवोपक्रा न्तं फलं तत्र भविष्यति । न च तत् ब्रह्मविद्याफलम् । नानन्दमयविज्ञानफलमि-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -5904,11 +7354,18 @@ After the different members, beginning with the head and ending with the tail, o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 'And because he is declared to be the cause of it.'
 
 That means: Brahman is declared to be the cause of the entire aggregate of effects, inclusive of the Self, consisting of bliss, in the following passage, 'He created all whatever there is' (Taitt. Up. II, 6).
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+च And तत्-हेतु-व्यपदेशात् owing to the presentation (of Brahman) as the cause of all that (creation, including the Blissful One).
+
+In the text, "He created all this that there is" (Tai. II. vi), Brahman is shown as the cause of all modifications inclusive of the Blissful One. Not that Brahman, which is the cause of Its own modification, viz the Blissful One, can be the latter's limb in any primary sense.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5916,12 +7373,12 @@ That means: Brahman is declared to be the cause of the entire aggregate of effec
 तद्धेतुव्यपदेशाच्च — सर्वस्य हि विकारजातस्य सानन्दमयस्य कारणत्वेन ब्रह्म व्यपदिश्यते — ‘इदँ सर्वमसृजत, यदिदं किञ्च’ (तै. उ. २। ६। १) इति।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 विकारस्यानन्दमयस्य ब्रह्म पुच्छमवयवश् चेत् कथं सर्वस्यास्य विकार-जातस्य सानन्दमयस्य ब्रह्म पुच्छं कारणमुच्येत “इदं सर्वम् असृजत । यद् इदं किञ्च”(तै. उ. २ । ६ । १) इति श्रुत्या । नह्यानन्दमयविकारावयवो ब्रह्म विकारः सन् सर्वस्य कारणम् उपपद्यते । तस्माद् आनन्दमयविकारावयवो ब्रह्मेति तद् अवयव-योग्यानन्दमयो विकार इह नोपास्यत्वेन विवक्षितः, किन्तु स्व-प्रधानम् इह ब्रह्म पुच्छं ज्ञेयत्वेनेति सिद्धम् ॥ १९ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तद्धेतुव्यपदेशाच् च ॥ १४ ॥**  
 तस्य ब्रह्मणः सर्व-कार्य-हेतुत्व-व्यपदेशात् । प्रियादि-विशिष्टत्वाकारेणानन्दमयस्य जीवस्य कार्यत्वात् तं प्रति शेषत्वं ब्रह्मणो न युक्तमित्य् अर्थः ।
@@ -5953,17 +7410,9 @@ That means: Brahman is declared to be the cause of the entire aggregate of effec
 मुख्यया वृत्त्या ऽवयव उपपद्यते।+++(5)+++
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-स्वत आदौ प्रतिपादितया रीत्या ऽनपेक्षिता ऽप्य्  
-लक्षणाम् आश्रीत्य  
-तद्-दुष्ट-मीमांसायाः समर्थनम्  
-अस्मिन् सूत्रय् आरोपयति।
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 And as Brahman is the cause, it cannot at the same time be called the member, in the literal sense of the word, of the Self of bliss, which is nothing but one of Brahman's effects.
 </details>
@@ -5977,6 +7426,14 @@ And as Brahman is the cause, it cannot at the same time be called the member, in
 
 “अदऩ् हेदुवाग कुऱिप्पिट्टिरुप्पदालुम्” आऩन्दमयमुळ्बड ऎल्ला विगारक्कूट्टत्तिऱ्कुम् पिरह्मम् कारणत्तऩ्मैयुडऩ् कुऱिप्पिडप्पडुगिऱदु, “इदु ऎदॆल्लाम् उण्डो इन्द ऎल्लावऱ्ऱैयुम् स्रुष्टित्तार्" (तैत्तिरीय २-६), ऎऩ्ऱु कारणमा यिरुक्कुम् पिरह्मम् तऩ्ऩुडैय विगारमाऩ आऩन्दमयत्तिऱ्कु, मुक्कियमाऩ मुऱैयिल्, अवयवमा यिरुप्पदु पॊरुन्दादु।
 </details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+स्वत आदौ प्रतिपादितया रीत्या ऽनपेक्षिता ऽप्य्  
+लक्षणाम् आश्रीत्य  
+तद्-दुष्ट-मीमांसायाः समर्थनम्  
+अस्मिन् सूत्रय् आरोपयति।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5985,22 +7442,21 @@ And as Brahman is the cause, it cannot at the same time be called the member, in
 यथा-सम्भवं पुच्छ-वाक्य-निर्दिष्टस्यैव ब्रह्मण उपपादकानि द्रष्टव्यानि ॥१२ – १९ ॥ +++(5)+++
 </details>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-"यथा-सम्भवम्" इति सूत्रपीडनकाठिन्यम्,  
-वस्तुतो ऽस्यार्थस्यारोपस्यासम्भवं चाङ्गीकरोति!
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Translation</summary>
+<details><summary>Thibaut</summary>
 
 The other Sūtras also (which refer to the Self of bliss [fn_118]) are to be considered, as well as they may, as conveying a knowledge of Brahman, which (Brahman) is referred to in the passage about the tail.
 </details>
 
-<details><summary>Translation - Notes</summary>
+<details><summary>Thibaut - Note</summary>
 
 [fn_118]: 77:2 See I, 1, 15-19.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The other aphorisms are also to be understood, as far as possible, as speaking of Brahman present in the sentence about the tail.footnote{The remaining sūtras are to be explained thus: 15. च And मान्त्रवर्णिकम् एव the very Brahman mentioned in the mantra गीयते is declared (in the portion about the tail). 16. न इतरः The other (Blissful One) is not meant, अनुपपत्तेः owing to impropriety. 17. च And भेदव्यपदेशात् owing to the teaching of difference between the two (viz that the Blissful One becomes joyous by getting the Bliss that is Brahman). 18. च And कामात् owing to the use of kāma (i.e. Bliss) in the sense of Brahman न no अनुमान-अपेक्षा need of inferring the Blissful One to be Brahman.}
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6008,13 +7464,13 @@ The other Sūtras also (which refer to the Self of bliss [fn_118]) are to be con
 अपराण्यपि सूत्राणि यथासम्भवं पुच्छवाक्यनिर्दिष्टस्यैव ब्रह्मण उपपादकानि द्रष्टव्यानि ॥१२ – १९ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 गुहानिहितत्वेन प्रतीचि 'स एकः' इत्य् उपसंहृते पुच्छ-वाक्योक्ते ब्रह्मण्य् अहम् एव परं ब्रह्मेति प्रबोधवत आनन्दमयस्य 'यदा हि' इति शास्त्रं ब्रह्म-भावं शास्ति, अतो निर्गुण-ब्रह्मैक्य-ज्ञानार्थं जीव-भेदानुवाद इत्य् अभिप्रेत्याह  
 अपराण्यपीति ॥ १९ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 तद् एतद् आह —  
 अपराण्यपीति ॥ १९ ॥
@@ -6033,6 +7489,11 @@ The other Sūtras also (which refer to the Self of bliss [fn_118]) are to be con
 
 **೬. ಆನಂದಮಯಾಧಿಕರಣ** ವೃತ್ತಿಕಾರರ ಮತದಂತೆ ವಿಷಯವೂ ಸಂಶಯವೂ : ತೈತ್ತಿರೀಯೋಪನಿಷತ್ತಿನಲ್ಲಿರುವ 'ಅನ್ನೋನ್ಯರ ಆತ್ಮಾನನ್ನ ಮಯ' (ತೈ. ೨-೫) ಎಂಬ ವಾಕ್ಯದ ಆನಂದಮಯನು ಪರಬ್ರಹ್ಮವೊ, ಅಥವಾ ಅನ್ನಮಯಾದಿಗಳಂತೆ ಬ್ರಹ್ಮಕ್ಕಿಂತ ಭಿನ್ನಪದಾರ್ಥವೊ ? ಪೂರ್ವಪಕ್ಷ : ಅಮುಖ್ಯಾತ್ಮರ ಸಾಲಿನಲ್ಲಿ ಹೇಳಿರುವದರಿಂದಲೂ ಪ್ರಿಯಾದ್ಯವಯವ ಗಳನ್ನು ತಿಳಿಸಿರುವದರಿಂದಲೂ ಶಾರೀರನೆಂದು ಕರೆದಿರುವದರಿಂದಲೂ 'ಆನಂದಮಯ' ಎಂದು ವಿಕಾರಾರ್ಥಮಯಟ್‌ಪ್ರತ್ಯಯದ ಪ್ರಯೋಗವಿರುವದರಿಂದಲೂ ಆನಂದಮಯನು ಅಬ್ರಹ್ಮವೇ. ಸಿದ್ಧಾಂತ : ಆನಂದಮಯನನ್ನು ಆನಂದವೆಂಬರ್ಥದ ಶಬ್ದಗಳಿಂದ ಮತ್ತೆಮತ್ತೆ ಕರೆದಿರುವದರಿಂದಲೂ ಆನಂದಕ್ಕೆ ಕಾರಣನೆಂದು ಹೇಳಿರುವದರಿಂದಲೂ ಉಪಕ್ರಮಮಂತ್ರದಲ್ಲಿ ಹೇಳಿರುವ ಬ್ರಹ್ಮವನ್ನೇ ಬ್ರಾಹ್ಮಣದಲ್ಲಿ ವಿಸ್ತರಿಸಿ ಉಪಸಂಹಾರಮಾಡಿದ ಎಂದಿಟ್ಟುಕೊಳ್ಳುವದೇ ನ್ಯಾಯವಾದ್ದರಿಂದಲೂ ಆನಂದಮಯನು ಬ್ರಹ್ಮವೇ. ಆನಂದಮಯ ಎಂಬಲ್ಲಿ ಮಯಪ್ರತ್ಯಯವು ವಿಕಾರಾರ್ಥದಲ್ಲಿ ಪ್ರಯೋಗಿಸಿಲ್ಲ, ಪ್ರಾಚುರ್ಯಾರ್ಥದಲ್ಲಿ ಪ್ರಯೋಗಿಸಿದ. ಪ್ರಿಯಾದಿಗಳನ್ನು ಹೇಳಿರುವದು ಉಪಾಧಿಯಿಂದ ಬಂದದ್ದು ; ಶಾರೀರನೆಂದು ಕರೆದಿರುವದು ಅನ್ನಮಯಾದಿಶರೀರ ಪರಂಪರೆಯಿಂದ ತಿಳಿಯತಕ್ಕವನೆಂಬ ಕಾರಣದಿಂದ, ಆದ್ದರಿಂದ ಆನಂದಮಯನು ಜೀವನಲ್ಲ, ಪ್ರಧಾನವೇ ಮುಂತಾದ ಜಡವಸ್ತುವೂ ಅಲ್ಲ ; ಉಪಾಸ್ಯವಾದ ಬ್ರಹ್ಮವೇ. ಭಾಷ್ಯಕಾರರ ಮತದಂತ ವಿಷಯವೂ ಸಂಶಯವೂ : “ಬ್ರಹ್ಮ ಪುಚ್ಚಂ ಪ್ರತಿಷ್ಠಾ' ಎಂಬಲ್ಲಿ ಬ್ರಹ್ಮವನ್ನು ಆನಂದ ಮಯನ ಅವಯವವಾಗಿ ಹೇಳಿದಯ ; ಸ್ವತಂತ್ರವಾಗಿಯೇ ಹೇಳಿದಯ ? ಪೂರ್ವಪಕ್ಷ : ಪುಚ್ಛವೆಂಬ ಶಬ್ದವಿರುವದರಿಂದ ಆನಂದಮಯನಿಗೆ ಬ್ರಹ್ಮವು ಅವಯವ ವೆಂದು ತಿಳಿಯಬೇಕು. ಸಿದ್ಧಾಂತ : ಮುಂದ “ಅಸನ್ನೇವ ಸ ಭವತಿ | ಅಸದ್ ಬ್ರಹ್ಮತಿ ವೇದ ಚೇತ್‌' ಎಂದು ಬ್ರಹ್ಮಶಬ್ದದ ಅಭ್ಯಾಸವೇ ಇರುವದರಿಂದಲೂ, ಅವಯವಗಳನ್ನು ಹೇಳುವದು ಪ್ರಚುರವಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಬ್ರಹ್ಮವನ್ನು ಪುಚ್ಛವೆಂದು ಕರೆದಿದೆಯೇ ಹೊರತು ಅದು ಆನಂದಮಯನ ಅವಯವವೇ ಎಂಬ ಅಭಿಪ್ರಾಯವಿಲ್ಲ ಎಂದೂ ಹೇಳಬಹುದಾದ್ದರಿಂದಲೂ, ಬ್ರಹ್ಮವು ಆನಂದಮಯಸಹಿತವಾದ ಜಗತ್ತೆಲ್ಲವನ್ನೂ ಸೃಷ್ಟಿಸಿತೆಂದು ಜಗದ್ಧತುತ್ವವಚನ ವಿರುವದರಿಂದಲೂ ಬ್ರಹ್ಮವು ಸ್ವಪ್ರಧಾನವೇ. ಬ್ರಹ್ಮವಿದಾಪ್ರೋತಿ ಪರಮ್'' ಎಂದು ಪ್ರಾರಂಭಿಸಿ “ಸತ್ಯಂ ಜ್ಞಾನಮನಂತಂ ಬ್ರಹ್ಮ'" ಎಂಬ ಮಂತ್ರದಲ್ಲಿ ಪ್ರಕೃತವಾಗಿರುವ ಬ್ರಹ್ಮವನ್ನೇ 'ಬ್ರಹ್ಮ ಪುಚ್ಚಂ ಪ್ರತಿಷ್ಠಾ' ಎಂದು ಸ್ವತಂತ್ರವಾಗಿ ಹೇಳಿದೆಯೆನ್ನುವದೇ ಯುಕ್ತವು. ಆನಂದಮಯಶಬ್ದದ ಅಭ್ಯಾಸವಿಲ್ಲದ್ದರಿಂದಲೂ ಆನಂದಮಯನಿಗಿಂತ ಭಿನ್ನವಾಗಿ ಬ್ರಹ್ಮವನ್ನು ಹೇಳಿರುವದರಿಂದಲೂ “ಸೋಕಾಮಯತ' ಎಂಬ ಪುಲ್ಲಿಂಗಶ್ರುತಿಯು ಆತ್ಮಶಬ್ದ ವಾಚ್ಯವಾದ ಬ್ರಹ್ಮಕ್ಕೂ ಆಗಬಹು ದಾದ್ದರಿಂದ ಅದನ್ನು ತಿಳಿದ ಮಾತ್ರದಿಂದಲೇ ಆನಂದಮಯನು ನಿರ್ವಿಶೇಷವಾದ ಬ್ರಹ್ಮದ ಸ್ವರೂಪವಾಗಿ ಅಭಯವನ್ನು ಪಡೆಯುವದಂದು ಶ್ರುತಿಯು ಹೇಳುವದರಿಂದಲೂ ಆನಂದ ಮಯನು ಬ್ರಹ್ಮವಲ್ಲ. ಆದ್ದರಿಂದ ಪುಚ್ಛವಾಕ್ಯದಲ್ಲಿ ಜ್ಞೇಯವಾದ ನಿರ್ವಿಶೇಷಬ್ರಹ್ಮವನ್ನು ಸ್ವಪ್ರಧಾನವಾಗಿ ಹೇಳಿದ.
 </details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+"यथा-सम्भवम्" इति सूत्रपीडनकाठिन्यम्,  
+वस्तुतो ऽस्यार्थस्यारोपस्यासम्भवं चाङ्गीकरोति!
 </details>
 
 <details><summary>Appendix</summary>
@@ -6045,4 +7506,5 @@ The other Sūtras also (which refer to the Self of bliss [fn_118]) are to be con
 - Notes: fn_104-109 (A), fn_110 (B), fn_111-114 (D), fn_115-118 (F). No notes in 13/14/18.
 - Translation files 12-19 fully covered in order. No missing SA. No extra EN beyond grouping.
 - Header sūtra block (lines 6-14, pre-existing विश्वास+मूलम् without Translation) given Translation 12 sutra-heading; counts now 138/138/138.
+</details>
 </details>

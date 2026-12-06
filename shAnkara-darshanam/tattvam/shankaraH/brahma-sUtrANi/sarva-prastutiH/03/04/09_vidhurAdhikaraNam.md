@@ -15,12 +15,21 @@ title = "०९ विधुराधिकरणम्"
 36. But also (persons standing) between (are qualified for knowledge); for that is seen (in scripture).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And (persons standing) in between (two Âsramas) are also (entitled to Knowledge), because such cases are seen.
+
+अन्तरा (Persons standing) in between (two Âsramas) च and अपि तु also तद्दृष्टेः such cases being seen.
+
+The question is raised whether persons of dubious position—who have not the means etc. to do the duties of an Âsrama, or who stand midway between two Âsramas, as for example a widower—are entitled to Knowledge or not. The opponent holds that they are not, since they cannot do the works of any Âsrama which are means to Knowledge. This Sutra says that they are entitled, for such cases are seen from the scriptures, as for example Raikva and Gârgi, who had the knowledge of Brahman. Vide Chh. 4. 1 and Brih. 3. 6 and 8.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्तरा चापि तु तद्दृष्टेः ॥ ३६ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 नास्त्यनाश्रमिणो ज्ञानमस्ति वा नैव विद्यते ॥  
 धीशुद्ध्यर्थाश्रमित्वस्य ज्ञानहेतोरभावतः ॥ १९ ॥  
@@ -29,17 +38,37 @@ title = "०९ विधुराधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(नवमे, अनाश्रमिणोऽपि ब्रह्मज्ञानाधिकरणे सूत्राणि - )  
+नवमाधिकरणमारचयति -  
+नास्त्यनाश्रमिणो ज्ञानमस्ति वा नैव विद्यते ॥  
+धीशुद्ध्यर्थाश्रमित्वस्य ज्ञानहेतोरभावतः ॥ १९ ॥  
+अस्त्येव सर्वसम्बन्धिजपादेश्चित्तशुद्धितः ॥  
+श्रुता हि विद्या रैक्वादेराश्रमे त्वतिशुद्धता ॥ २० ॥  
+पूर्वमाश्रमं परिसमाप्य केनापि कारणेनोत्तरमाश्रममप्रतिपन्नोऽनाश्रमी । स्नातकविधुरादिः । तस्य तत्त्वज्ञानं न सम्भाव्यते, बुद्धिशुद्धिहेतोराश्रमित्वस्याभावात् ॥  
+इति प्राप्ते, ब्रूमः - सम्भवत्यनाश्रमिणोऽपि ज्ञानम् । आश्रमनिरपेक्षस्य जपादेर्बुद्धिशुद्धिहेतुत्वात् ।  
+"जप्येनैव तु संसिध्येद्ब्राह्मणो नात्र संशयः" इति स्मृतेः ।  
+श्रुतश्च संवर्गविद्यायामधिकारोऽनाश्रमिणो विवाहार्थिनो रैक्वस्य । एवमाश्रमरहिता गार्ग्यादय उदाहार्याः । न च – एवं सत्याश्रमवैयर्थ्यम् , शुद्ध्यतिशयहेतुत्वात् । तस्मात् - अनाश्रमिणोऽपि सम्भवत्येव ज्ञानम् ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे अनाश्रमिकर्मणां जपादीनां विद्यासाधनत्वासिद्धिः, सिद्धान्ते तत्सिद्धिरिति फलभेदः । अत्र विधुराणां किं ब्रह्मविद्यायामधिकारोऽस्ति न वेति सन्देहे नास्तीति पूर्वः पक्षः । सिद्धान्तस्तु अन्तरा आश्रममन्तरा विना वर्तमानानामप्यस्यधिकारः । कुतः, तद्दृष्टेः । तस्य ब्रह्मविद्याधिकारस्यानाश्रमिणां रैका-
+दीनां श्रुतौ स्मृतौ च दर्शनादित्यर्थः ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यदि विद्या-सह-कारीण्याश्रमकर्माणि हन्त भो विधुरादीनामनाश्रमिणामनधिकारो विद्यायाम् , अभावात् सहकारिणाम् आश्रम् अकर्मणाम् इति प्राप्त उच्यतेनात्यन्तमकर्माणो विधुर-रैक्व-वाचक्रवी-प्रभृतयः । सन्ति हि तेषामनाश्रमित्वे ऽपि जपोपवास-देवताराधनादीनि कर्माणि । कर्मणां च सहकारित्वम् उक्तम् आश्रम् अकर्मणामुपलक्षणत्वाद् इति न तेषामनधिकारो विद्यासु ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 अनाश्रमिणां जपादि-कर्म-सत्त्वान्निन्दितत्वाच् च संशये सति आश्रम् अकर्मणाम् एव विद्या-हेतुत्व–श्रुतेर् अनाश्रमस्य निन्दितत्वाच्चानधिकार इति पूर्व-पक्षः । तत्रानाश्रमकर्मणां विद्या-हेतुत्वासिद्धिः । सिद्धान्ते तत्-सिद्धिर् इति फलम् ॥३६ ॥ ॥३७॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अन्तरेति ।**  
 आश्रम् अकर्मणां विद्योपायत्वे सत्य् अनाश्रमकर्मणां नैवम् इति मन्वानं प्रत्याह -  
@@ -49,6 +78,11 @@ title = "०९ विधुराधिकरणम्"
 अनाश्रमिणो विधुरादीन् विषयी-कृत्य तेषां कर्मित्व-प्रसिद्धेर् निन्दा-प्रसिद्धेश् च संशयम् आह -  
 विधुरेति ।  
 अत्रानाश्रमकर्मणाम् उक्त-विद्या-हेतुत्वोक्त्या पादादि-सङ्गतिः । पूर्व-पक्षे यथा विधुर-कर्मणां विद्या-हेतुत्वासिद्धिस् तथैवाश्रमकर्मणाम् अपि विद्या-हेतुत्वासिद्धिः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+१५ प्रकटार्थविवरणम् अन्तराचापि तु तद्दृष्टेः ॥ अपि च स्मर्यते ॥ एवं तावदाश्रमकर्मणां ज्ञानसाधनत्वमुक्त्वाधुनानाश्रमिकर्मणामपि ज्ञानसाधनत्वं दर्शयितुं विचारमारभते— विधुरादीनामिति ॥ अनाश्रमिणां २० कर्मित्वप्रसिद्धेः निन्दाप्रसिद्धेश्च संशये पूर्ववाद्याह— नास्तीति ॥ श्रुतिस्मृत्यवष्टम्भेन सिद्धान्तमाह— अन्तरा चापीति ॥ उत्तरसूत्रमवतारयति— ननु लिङ्गमिदमिति ॥ आश्रमधर्माभावेऽपि वर्णधर्मविशेषैः अनुग्रहः विद्यालाभः संभवतीत्यर्थः । मित्रे भवो मैत्रः; सर्वभूताहिंसाकर इति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -81,12 +115,17 @@ title = "०९ विधुराधिकरणम्"
 A doubt arises whether persons in want who do not possess means, &c., and therefore are not able to enter one or the other of the āśramas., standing between as it were, are qualified for knowledge or not.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The doubt arises as to whether the widowers and others, who do not remain affiliated to any order of life because of their lack of the requisites like wealth and other resources, have any competence for knowledge or not.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विधुरादीनां द्रव्यादिसम्पद्रहितानां च अन्यतमाश्रमप्रतिपत्तिहीनानामन्तरालवर्तिनां किं विद्यायामधिकारोऽस्ति, किं वा नास्ति — इति संशये,
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नास्तीत्यादिना ।**  
 सिद्धन्ते त्वाश्रमित्वस्य ज्यायस्त्वात्तत्कर्मणां सुतरां तत्-सिद्धिर् इति मन्वानः संशयम् अनूद्य पूर्वपक्षम् आह -  
@@ -99,6 +138,13 @@ A doubt arises whether persons in want who do not possess means, &c., and theref
 **एवम् इति ।**  
 अनाश्रमकर्मणां न विद्या-हेतुतेति पूर्व-पक्षम् अनूद्य सिद्धान्तयति -  
 एवम् इति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+अनन्तरातीताधिकरणे ऽसहकारित्वेन चेऽतिसूत्रोक्तं यदाश्रमकर्मणामेव विद्यासहकारित्वं, तद्विद्यार्थकर्मणामाश्रमकर्मभेदाशङ्कयाक्षिप्याभेदेन समाहितम्। अतः तदाश्रमकर्मणां विद्यासाधनत्व एवान्तर्भूतमिति व्यवहिताधिकरणेनास्य सङ्गतिः । तत्राश्रमकर्मापीत्युक्त्याश्रमकर्मबहिर्भूतानां विधुरादिकर्मणां विद्योपयोगो नास्तीति प्रतिभाति । तत्परिहारार्थत्वमस्येति सङ्गतिः । विधुरादीनामिति । विधुरोऽत्र मृतपत्त्नीकः । आदिपदेन सपत्नीक एवान्धपङ्ग्वादिरग्निहोत्रादिकर्मानधिकृतो विवक्षितः । अन्यतमाश्रमप्रतिपत्तिहीनानामित्यनेन समाप्तब्रह्मचर्या अकृतदारपरिग्रहाः स्नातका विवक्षिताः । किं विद्यायामधिकारोऽस्तीति । नन्वत्र यदि विद्यापदं निर्विशेषविद्याभिप्रायं, तर्हि सिद्धान्ते रैक्वोदाहरणमसङ्गतम् । तस्य सविशेषसंवर्गविद्यानिष्ठत्वात् । कीदृग्विधश्च विद्याधिकारो विवक्षितः । यदि विविदिषारूपः, स तु विधुराणामपि सम्भवति । वस्तुसौन्दर्यलभ्याया वेद्नेच्छाया नियन्तुमशक्यत्वात् । उत्कटेच्छापि तेषु जन्मान्तरानुष्ठितकर्मवशादस्मिन् जन्मनि अग्निहोत्राद्यभावेऽप्युपपद्यत इति न तेष्वग्निहोत्राद्यभावेन तस्यापवादो वक्तुं शक्यते । नापि विद्यानुष्ठानोपयुक्तविशेषणवत्त्वमधिकारः निर्विशेषविद्यायामुपपद्यते । तस्याननुष्ठेयत्वादिति चेत्, उच्यते । विद्यापदं सविशेषपनिर्विशेषविद्यासाधारणम् । विद्याधिकारश्च विद्याफलभाक्त्वम् । तत्र सविशेषविद्यायां सहकारीण्यग्निहोत्रादिकर्माणि । तेषां विधुरादेरधिकारासम्भवान्न विद्याफलभाक्त्वं वक्तुं शक्यते । निर्विशेषविद्योत्पत्त्युपयोगीनि चाग्निहोत्रादीनि श्रवणादीनि च । तान्यपि न विधुरादीनां सम्भवन्ति । अग्निहोत्रादिषु गृहस्थस्यैवाधिकारात् । निर्विशेषश्रवणादिषु यतेरेवाधिकारात् । तथा च निर्विशेषविद्योत्पत्तेरेव तत्रासम्भवादूरत एव विद्याफलम् । यद्यपि विधुरादीनां वर्णमात्राधिकारणी जपादिकर्माणि सम्भवन्ति , तथापि न तेषां विविदिषादिषूपयोगः । ऽअनाश्रमी न तिष्ठेत दिनमात्रमपि द्विजऽ इत्यादिनिषेधानुसारेण तेषां विद्याभावस्योन्नयनादिति पूर्वपक्षाभिप्रायः ।
+
+सुगमम् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -122,6 +168,11 @@ A doubt arises whether persons in want who do not possess means, &c., and theref
 <details><summary>Thibaut</summary>
 
 They are not qualified, the pūrvapakshin maintains. For we have ascertained that the works incumbent on the āśramas are the cause of knowledge, and those persons have no opportunity to perform those works.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: When under that doubt, the conclusion should be that they have no competence, since it has been emphasized that the duties of the stages of life are helpful to the rise of knowledge, and since these cannot possibly perform any duty prescribed for those stages.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -154,12 +205,19 @@ They are not qualified, the pūrvapakshin maintains. For we have ascertained tha
 To this the Sūtrakāra replies. 'But also between.' Even a person who because he does not belong to an āśrama stands between, as it were, is qualified for knowledge.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: This being the position, the answer is given by saying, "As a matter of fact, a person, standing in between two stages, is also entitled", even one occupying an intermediate stage, owing to being debarred from any one of them, is also entitled to knowledge.
+
+Why?
+</details>
+
 <details><summary>मूलम्</summary>
 
 इदमाह — अन्तरा चापि तु — अनाश्रमित्वेन वर्तमानोऽपि विद्यायामधिक्रियते।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अनाश्रमित्वेनेति ।**  
 प्रतिज्ञां व्याकरोति -  
@@ -188,6 +246,11 @@ To this the Sūtrakāra replies. 'But also between.' Even a person who because h
 <details><summary>Thibaut</summary>
 
 'For that is seen.' For we meet with scriptural passages declaring that persons of that class--such as Raikva and the daughter of Vacaknu--possessed the knowledge of Brahman (Cḥ. Up. IV, 1; Br̥. Up. III, 6, 8).
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+"Such cases being met with in the Upaniṣads"; for Vedic texts are noticeable which speak of the possession of the knowledge of Brahman by Raikva (Ch. IV. i. iii) Vācaknavī (or Gārgī) (Bṛ. III. vi. 1), and others who were in similar circumstances.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -225,12 +288,32 @@ To this the Sūtrakāra replies. 'But also between.' Even a person who because h
 37. This is stated in Smr̥ti also.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+The Smriti also records such cases.
+
+अपि च Further स्मर्यते the Smriti records such cases.
+
+Samvarta and other Rishis, without doing the works enjoined on the Âsramas, became great Yogis.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च स्मर्यते ॥ ३७ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+संवर्तप्रभृतीनामनाश्रमिणामपि योगित्वं स्मर्यत इत्यर्थः ।
+नन्वनाश्रमिणां विद्याहेतुकर्माभावाच्च तत्राधिकार इत्यत आह-
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+अन्तराऽऽश्रमराहित्येऽपि कर्मणां विद्योपयोगो रैकप्रभृतीनामनाश्रमिणामपि श्रुत्युक्तकर्माधीनविद्याप्राप्तिदर्शनात् ।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 श्रौतीं दृष्टिं शिष्ट्वा स्मार्तीमपि दर्शयति -  
 अपीति ॥ ३७ ॥
@@ -249,6 +332,11 @@ To this the Sūtrakāra replies. 'But also between.' Even a person who because h
 <details><summary>Thibaut</summary>
 
 It is recorded in itihāsas also how Saṁvarta and others who paid no regard to the duties incumbent on the āśramas, in going naked and so on, became great Yogins all the same.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Moreover, in the histories it is mentioned that Saṁvarta and others, who had nothing to do with the duties of the stages of life owing to such habits as remaining naked and so on, were still great Yogins.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -276,18 +364,23 @@ It is recorded in itihāsas also how Saṁvarta and others who paid no regard to
 But the instances quoted from scripture and Smr̥ti furnish merely indicatory marks;
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: These are mere indicatory marks found in the Vedas and Smṛtis that have been cited here. But what is the net result derived from them?
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु लिङ्गमिदं श्रुतिस्मृतिदर्शनमुपन्यस्तम्।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 रैक्वादीनां विद्यावत्त्व-लिङ्गस्य जन्मान्तराश्रमकर्मणान्यथा-सिद्धेर् अनाश्रमकर्मणो विद्यार्थत्व-प्रापकं मानान्तरं वाच्यम् इति शङ्कते -  
 ननु लिङ्गम् इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 श्रुति-स्मृतिभ्यां सिद्धे सिद्धान्ते ऽनन्तर-सूत्र-निरस्यं चोद्यम् आह -  
@@ -347,12 +440,40 @@ That conclusion is stated in the next Sūtra.
 38. And the promotion (of knowledge is bestowed on them) through special acts.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: That is being stated:
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And special works favour (Knowledge).
+
+विशेष-अनुग्रहः Favour due to special works च and.
+
+A widower, who cannot be said to be a householder in the proper sense of the word or a poor man who has not the means to perform the duties of the Âsrama, can attain Knowledge through special works like prayer, fasting, Japa etc., which are not opposed to the condition of those who do not belong to any Âsrama.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विशेषानुग्रहश्च ॥ ३८ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अनाश्रमिणामपि रैकादीनां जपोपवासदेवताराधनादिभिः कर्मविशेषैर्ज्ञानहेतुभिरस्ति विद्यायामनुग्रह इत्यर्थः ।
+नन्वनाश्रमिणामपि जपादिनैव यदि विद्या सिद्ध्येत्, तर्हि आश्रमित्वं न्यर्थं स्यात् । अत आह-
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+‘ जप्येनैव तु संसिध्येद्ब्राह्मणो नात्र संशयः । कुर्यादन्यन्न वा कुर्यान्मैत्रो ब्राह्मण उच्यते ॥ ’ इत्यनेनाऽऽश्रमकर्मनिरपेक्षजपमात्रस्यैव मोक्षरूपसिद्धिप्रयोजकत्वं स्मर्यतेऽपि ।
+
+दानेन तपसा चेत्यादितृतीयाश्रुत्या विशेषेण दानादिप्रत्येकनिष्ठतयाऽनुग्रहो विद्यासाधनत्वं बोध्यते । चोहेतौ ।
+नन्वेवं दानादिमात्रेणैव विद्यासंभवे आश्रमकर्मसु बह्वायासानर्थक्यं तत्राऽऽह—
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 आश्रम-धर्म-शून्यानां जपादिष्वपि शूद्रादिवन्नाधिकारोऽस्तीत्याशङ्क्याह -  
 तथाचेति ।  
@@ -380,11 +501,16 @@ Also for widowers, &c., the favour of knowledge is possible through special acts
 तेषामपि च विधुरादीनाम् अविरुद्धैः पुरुषमात्रसम्बन्धिभिर्जपोपवासदेवताराधनादिभिर्धर्मविशेषैरनुग्रहो विद्यायाः सम्भवति।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 अनाश्रमित्वाविरुद्धानां वर्ण-मात्र-प्राप्त-धर्माणां विद्यार्थत्वे मानम् आह -  
 तथा चेति ।  
 मैत्रो दयावान् इत्यर्थः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+तेषामपि च विधुरादीनाम् अविरुद्धैः पुरुषमात्रसंबन्धिभिर्जपोपवासदेवताराधनादिभिर्धर्मविशेषैरनुग्रहो विद्यायाः संभवति । तथा च स्मृतिः—
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -446,12 +572,28 @@ Moreover knowledge may be promoted by āśrama works performed in previous birth
 जन्मान्तरानुष्ठितैरपि च आश्रमकर्मभिः सम्भवत्येव विद्याया अनुग्रहः।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 न खलु विद्याकार्ये कर्मणाम् अपेक्षा । अपि तु उत्पादे । उत्पादयन्ति च विविदिषोपहारेण कर्माणि विद्याम् । उत्पन्न-विविदिषाणां पुरुष-धौरेयाणां विधुर-संवर्त-प्रभृतीनां कृतं कर्मभिः । यद्यपि चेह जन्मनि कर्माण्य् अननुष्ठितानि तथापि विविदिषातिशय-दर्शनात् प्राचि भवे ऽनुष्ठितानि तैरिति गम्यत इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+अन्तरा चापि तु तद्दृष्टेः ॥३६॥  
+आश्रमकर्मसापेक्षैव विद्या फलप्रदेति वदन्प्रष्टव्यः किं फले अपेक्षा, उतोत्पत्तौ, नाद्य इत्याह –  
+**न खलु विद्येति ।**  
+द्वितीयमाशङ्क्य परिहरति –  
+ननु यथेत्यादिना ।  
+प्रतिषेधाभावमात्रेणाप्यर्थिनमधिकरोतीति भाष्यमयुक्तम्, अप्रतिषिद्धानामपि केषांचिद् विद्योदयादर्शनादत आह –
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+अन्तरा चापि तु तद्दृष्टेः ॥३६॥  
+यदि नित्यानामेव यज्ञादीनां विनियोगभेदेन विद्यार्थत्वं , तर्हि तद्रहितानां विधुरादीनां न विद्याधिकार इति संगतिः । ते विद्यायामधिक्रियन्ते न वेति तेषां जपयज्ञदानादिकर्मसद्भावादनाश्रमित्वनिन्दनाच्च संशयः । तेषामाश्रमकर्माभावादनाश्रमिकर्मभ्योऽपि ब्रह्मविद्यासंभवे बह्वायाससाध्यानामाश्रमकर्मणां ब्रह्मविद्यार्थत्वेन विधानस्य वैयर्थ्यप्रसङ्गाच्च ते नाधिक्रियन्त इति पूर्वः पक्षः ।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **जन्मान्तरेति ।**  
 किञ्च नैयोगिक-फलेषु कर्मस्वानन्तर्यस्याचोदितत्वाद् अनियतकालत्वे नैयोगिक-कर्माभावेऽप्यामुष्मिकैर् एव कर्मभिर् विद्या भविष्यतीति सूत्रस्य व्याख्यान्तरम् आह -  
@@ -491,6 +633,15 @@ Thus Smr̥ti also declares, 'Perfected by many births he finally goes the highes
 तथा च स्मृतिः — ‘अनेकजन्मसंसिद्धस्ततो याति परां गतिम्’ (भ. गी. ६। ४५) इति जन्मान्तरसञ्चितानपि संस्कारविशेषान् अनुग्रहीतॄन् विद्यायां दर्शयति।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+इत्यसंभवदाश्रमकर्मणोऽपि जप्येऽधिकारं दर्शयति । जन्मान्तरानुष्ठितैरपि च आश्रमकर्मभिः संभवत्येव विद्याया अनुग्रहः; तथा च स्मृतिः—“ अनेकजन्मसंसिद्धस्ततो याति परां गतिम् ” इति जन्मान्तरसंचितानपि संस्कारविशेषान् अनुग्रहीतृन्विद्यायां दर्शयति । दृष्टार्था च विद्या प्रतिषेधाभावमात्रेणापि अर्थिनमधिकरोति श्रवणादिषु । तस्माद्विधुरादीनामप्यधिकारो न विरुध्यते ॥
+
+प्रकटार्थविवरणम् विशेषानुग्रहश्च ॥
+
+किंच नैयोगिकफलेषु कर्मसु न कालनियमोऽस्ति । “आनन्तर्यं ह्यचोदितम् [दना]” इत्युक्तम् । तत्रैहिकाश्रमकर्माभावेऽप्यामुष्मिकैर्भाविष्यति विद्यालाभ इत्याह—जन्मान्तरानुष्ठितैरपीति ॥ अनेकजन्मसु संचितसंस्कारैः संसिद्धः सम्यग्ज्ञानपरिपार्क प्राप्त इत्यर्थः ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 अप्पडिये स्मिरुदि “अनेग जऩ्माक्कळिल् नऩ्गु सित्तियडैन्दु पिऱगु उत्तममाऩ कदियै अडैगिऱाऩ्” (कीदै।VI-४५) ऎऩ्ऱु वेऱु जऩ्माक्कळिल् सेर्त्तु वैक्कप्पट्ट विसेष संस्कारङ्गळैयुम् वित्या विषयत्तिल् अऩुक्रहम् सॆय्बवैगळागक् काट्टुगिऱदु।
@@ -514,30 +665,54 @@ Moreover knowledge--as having a seen result (viz. the removal of ignorance)--qua
 [fn_201]: 316:1 I.e. any one who wishes to learn may do so, if only there is no obstacle in the way. No special injunction is wanted.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+In the case of those widowers and others also, it is possible for knowledge to be helped by such virtuous acts as repetition of mantras (japa), fasting, worship of gods, etc., which can be resorted to by men in general, and which do not clash with the fact of one's standing outside any stage of life. In support of this occurs the Smṛti, "A Brāhmaṇa can succeed merely through japa. There can be no doubt as regards this. A kind-hearted man is called a Brāhmaṇa irrespective of whether he does anything else or not" (Manu. II. 87), which shows that one can take up prayer even though the performance of the duties of any order of life may not be possible for him. Moreover, it is possible for knowledge to be helped by the virtuous deeds performed in the different stages of life in earlier lives, as is evident from the Smṛti: "The Yogin, gaining perfection through many births, reaches the highest goal" (Gītā, VI. 45), which shows that particular mental impressions acquired in past lives also help knowledge. And since knowledge has a directly perceptible result, the mere absence of any prohibition is enough to qualify an aspirant for liberation to undertake "hearing" etc.footnote{An injunction is necessary for unseen results like heaven etc., but not so for the immediately perceptible results like cessation of ignorance.} Hence nothing stands in the way of the widowers and others also becoming qualified for pursuing knowledge.
+</details>
+
 <details><summary>मूलम्</summary>
 
 दृष्टार्था च विद्या प्रतिषेधाभावमात्रेणापि अर्थिनमधिकरोति श्रवणादिषु।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 ननु यथाधीत-वेद एव धर्म-जिज्ञासायामधिक्रियते नानधीत-वेद इह जन्मनि । तथेह जन्मन्याश्रमकर्मोत्पादितविविदिष एव विद्यायामधिकृतो नेतर इत्य् अनाश्रमिणामनधिकारो विधुर-प्रभृतीनामित्यत आह –  
 दृष्टार्था चेति ।  
 अविद्या-निवृत्तिर् विद्याया दृष्टो ऽर्थः । स चान्वय-व्यतिरेक-सिद्धो न नियममपेक्षत इत्य् अर्थः । प्रतिषेधो विधातस् तस्याभाव इत्य्-अर्थः ॥ ३६ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**प्रतिषेधो विधात इति ।**  
+विघातः प्रतिबन्धः, तदभावादनुष्ठितसाधनस्य विद्योत्पद्यत इत्यर्थः । स्मृतौ मैत्र इत्यहिंसको ब्राह्मणः । ततश्च जपमात्रत्तस्य पुरुषार्थसिद्धिरित्यर्थः ॥३६॥३७॥३८॥३९॥  
+इति नवमं विधुराधिकरणम् ॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+**तदभावादनुष्ठितसाधनस्येति ।**  
+यदि जन्मान्तरानुष्ठितसाधनः प्रारब्धवशादात्यन्तिकहीनजातौ जातस्तस्यापि प्रतिबन्धाभावे विद्योत्पद्यत इत्यर्थः ॥३६॥३७॥३८॥३९॥  
+इति नवमं विधुराधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 नन्वनाश्रमिणां कर्म भवतु विद्या-हेतुस् तथापि तेषां न श्रवणादावधिकारः संन्यासाभावादित्यत आह -  
 दृष्टार्था चेति ।  
 बन्धकाज्ञान-ध्वस्ति-फलक-विद्या-कामस्य श्रवणे ऽधिकारः । संन्यासो ऽपि कदाचित् कृतो ज्ञान उपकरोति श्रवणं प्रत्यनङ्गत्वाद् इति भावः ॥३८॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 यथास्मिञ्जन्मन्यधीत-वेदो धर्म-जिज्ञा-साधिकारी तथास्मिन्नेव जन्मन्याश्रमधर्मैर् उत्पादित-विविदिषो विद्याधिकारी स्याद् इत्याशङ्क्याह -  
 दृष्टार्थेति ।  
 अविद्या-निवृत्तेर् दृष्ट-फलत्वान्नियमापेक्षाभावाद् विघातक-निषेधस्याभाव-मात्रेण तत्र पुरुषस्य प्रवृत्तिर् इत्यर्थः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+नन्वथशब्दोपात्तन्यायेन संन्यासिनामेव विद्यासाधनश्रवणादौ विधिः; तत्कथमन्येषामप्यधिकारो वर्ण्यते इत्याशङ्कयाह — दृष्टार्था च विद्येति ॥ संन्यासिनां श्रवणादिविधिर्नित्य एव, अकरणे प्रत्यवायश्रवणात्; इतरेषां तु काम्यो भविष्यति, विद्योद्देशेन श्रवणादिविधानात्, प्रतिषेधाभावाच्च; देवादीनामपि विद्योत्पादाङ्गीकाराच्च यदा कदाचित् संन्यासित्वेन भवितव्यमिति भावः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -563,10 +738,16 @@ Hence there is no contradiction in admitting qualification for knowledge on the 
 तस्मात् विधुरादीनामप्यधिकारो न विरुध्यते ॥ ३८ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 श्रुति-स्मृति-न्याय-सिद्धमर्थमुपसंहरति -  
 तस्माद् इति ॥ ३८ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+अयं भावः—सविशेषविद्यासु ह्यग्निहोत्रादिकर्मणां सहकारित्वं यथा दर्शपूर्णमासादिषु प्रयाजादीनामङ्गतया विशिष्य तदेकप्रयोगान्तर्गततया विधानात् भवति, नैवं विशेषेणविधिप्रयुक्तम्, अपि तु ऽविद्याञ्चाविद्याञ्च यस्तद्वेदोभयं सह । अविद्यया मृत्युं तीर्त्वा विद्ययामृतमश्नुते ऽ इति कर्मसामान्यस्य तत्तदधिकारोचितस्य पृथक्प्रयुक्तस्यैव विद्याप्रतिबन्धकीभूतपापनिर्हरणेन । तथा च विधुरादिकृतकर्मणामपि ऽधर्मेण पापमपनुदतीऽति शास्त्रानुसारेण पापनिवर्तकतायास्सिद्धतया विद्यासहकारित्वेन कृतानां विद्याप्रतिबन्धकीभूतपापनिवर्तकत्वोपपत्तेस्सम्भवति सविशेषविद्योपयोगः । विविदिषार्थत्वमपि यज्ञादिसामान्यस्यावगम्यते , न त्वग्निहोत्रादियज्ञस्यैव । सम्भवति च जपयज्ञादिकं दानादिकं च विधुरादौ । अतस्तेषां वि विदिषोत्पत्त्युपयोगिकर्मसु नानुपपत्तिः । ऽजप्येनैव तु संसिद्ध्येदिऽति वचनोदाहरणं तु जपादिषु ब्राह्मण्यमात्रस्यैवापेक्षा , न तु गार्हस्थ्याद्याश्रमविशेषापेक्षेति प्रदर्शयितुम् । तत्र मैत्र इत्यहिंसाप्रधानत्वात् सर्वसुहृत्त्वं जपमात्रनिष्ठस्य विवक्षितम् । विधुरादीनामास्मिन् जन्मनि विविदिषाप्रयुक्तकर्माभावमुपेत्याप्याह—जन्मान्तरानुष्ठितेरपीति । यद्यपि पूर्वपक्षिणोऽभिमतं निर्विशेषगोचरश्रवणादौ यतिमात्राधिकारे न विधुरादीनां प्राप्तिरिति, तत्राह-दृष्टार्था चेति । अयं भावः - यद्यपि मुख्योऽधिकारो यतीनां श्रवणादिषु । सन्न्यासनियमादृष्टोपबृंहितस्यैव श्रवणस्यापरोक्षज्ञानपर्यवसायित्वात् , तथापि त्रैवर्णिकानां तत्र प्रतिषेधाभावात् ज्ञानस्य दृष्टतया श्रवणादिभ्यस्तदर्थं तत्र प्रवृत्तौ नानुपपत्तिः । दृश्यते ह्युपनिषत्सु यतिव्यतिरिक्तानामपि निर्विशेषगोचरश्रवणादिकम् । परं तु तज्जन्मान्तरे अपरोक्षतापर्यवसायि भवतीति विशेषः ।
+अनाश्रमित्वनिन्दावचनस्य गतिं वक्तुं सूत्रम् -
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -589,19 +770,45 @@ Hence there is no contradiction in admitting qualification for knowledge on the 
 39. Better than this is the other (state of belonging to an āśrama), on account of the indicatory marks.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+“But as compared with this”, as compared with the fact of continuing in the intermediate stages, “the other one”, the other state of belonging to some stage of life, is “better” as a means to the rise of knowledge, because there occurs the indicatory sign in the Upaniṣad in, “Any other knower of Brahman, who has done good deeds and is identified with the supreme Light, also treads this path” (Bṛ IV. iv. 9), as also the indications in the Smṛti, contained in, “A twice-born man shall not stay outside the stages of life even for a day”, and “Should one stay outside the stages of life for a year, one should undertake some austerity (as a penance)”.
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+But better than this is the other (state of being in some Âsrama or other), (being maintained by the Sruti and the Smriti) and because of the indicatory marks (in the Sruti and the Smriti).
+
+अतः Than this तु but इतरत् the other ज्यायः better लिङ्गात् because of the indicatory marks च and.
+
+Though it is possible for one who stands between two Âsramas to attain Knowledge, yet both the Sruti and Smriti say directly and indirectly that it is a better means to Knowledge to belong to some Âsrama. "The Brâhmanas seek to know It through . . . sacrifices" etc. (Brih. 4. 4. 22)—this is a direct statement of the Sruti; "Any other knower of Brahman who has done good deeds" etc. (Brih. 4. 4. 9), and "Let not a Brâhmana stay even for a day outside the Âsrama"—these are indirect statements of the Sruti and Smriti respectively.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अतस्त्वितरज्ज्यायो लिङ्गाच्च ॥ ३९ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अतस्त्वनाश्रमित्वादितरदाश्रमित्वं ज्यायः शीघ्रमेव विद्यासाधनम् । कुतः, ऽतेनैति ब्रह्मवित् पुण्यकृत् तैजसश्चऽ (बृ. ४-४-९) इति श्रुतौ पुण्यकृत्त्वविशेषणरूपश्रुतिलिङ्गाच्चेत्यर्थः ।
+पूर्वं यथा अनाश्रमिणां कर्मणो विद्याहेतुत्वमुक्तं तथोत्तमाश्रमात् पूर्वाश्रमं प्राप्तस्य कर्मणां विद्याहेतुत्वमस्तीति दृष्टान्तसङ्गत्येदमाह-
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+तुशब्दान्नाऽऽनर्थक्यम् । चो हेतौ । यत आश्रमिकर्मातोऽनाश्रमकर्मणो ज्यायः शीघ्रं विद्यादायकं बहुत्वत् । ‘ अनाश्रमी न तिष्ठेत क्षणमात्रमपि द्विजः ’ इति सामर्थ्ये सत्याश्रमात्यागबोधकस्मृतिलिङ्गादपि नाऽऽनर्थक्यम् ।
+(९) अनाश्रमिण इवाऽऽश्रमभ्रष्टस्यापि कर्म विद्यां साधयतु, अनाश्रमिणोरैक्वादेरिव नैष्ठिकत्वादिश्च्युतस्य वेदव्यासादेरपि ब्रह्मवित्त्वदृष्टेः । न चाऽऽश्रमभ्रष्टः पतित इति वाच्यम् । ‘ संवत्सरमनाश्रमी स्थित्वा कृच्छ्रं द्वादशरात्रं चरेत् ’ इत्यनाश्रमस्थितिप्रायश्चित्तस्येव ये प्रत्यवसिता विप्राः प्रव्रज्याग्निजलादिभिः । आर्दांशुकादि संत्यज्य गृहस्थत्वं चिकीर्षवः ॥ तांश्चारयित्वा त्रीन्कृच्छ्रांस्त्रीणि चान्द्रायणानि च । जातकर्म्रादयः कार्या मतेनाऽऽनाङ्गिरसेन च ॥ इत्याश्रमभ्रष्टप्रायश्चित्तस्यापि सत्त्वात् । अग्निजलादीनि वानप्रस्थत्वोपलक्षणम् । इति प्रत्याह—
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यद्य् अनाश्रमिणामप्यधिकारो विद्यायां कृतं तर्ह्याश्रमैर् अतिबहुलायासैर् इत्य् आशङ्क्याह –  
 अतस्त्वितरज्-ज्यायो लिङ्गाच् च ।  
 स्वस्थेनाश्रमित्वमास्थेयम् । दैवात् पुनः पत्न्यादि-वियोगातः सत्यनाश्रमित्वे भवेद् अधिकारो विद्यायाम् इति श्रुति-स्मृति-सन्दर्भेण विविदिषन्ति यज्ञेनेत्यादिना ज्यायस्त्वावगतेः श्रुति-लिङ्गात् स्मृति-लिङ्गाच्चावगम्यते । तेनैति पुण्यकृद् इति श्रुति-लिङ्गम् , अनाश्रमी न तिष्ठेतेत्यादि च स्मृति-लिङ्गम् ॥ ३९ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अतस्त्व् इति ।**  
 वर्णोपाधावुक्त-धर्म-मात्राद् अपि विद्योत्पद्यते चेदाश्रमित्वमनर्थकमित्याशङ्क्याह -  
@@ -642,7 +849,7 @@ Hence there is no contradiction in admitting qualification for knowledge on the 
 अतस्तु अन्तरालवर्तित्वात् इतरत् आश्रमवर्तित्वं ज्यायो विद्यासाधनम् , श्रुतिस्मृतिसन्दृष्टत्वात्।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 तर्ह्याश्रमित्वं वृथेत्यत आह -  
 अतस्त्व् इति ।  
@@ -676,6 +883,21 @@ For scripture supplies an indicatory mark in the passage, 'On that path goes who
 श्रुतिलिङ्गाच्च — ‘तेनैति ब्रह्मवित्पुण्यकृत्तैजसश्च’ (बृ. उ. ४। ४। ९) इति ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+तेनैतीति । तस्मिञ्छुक्कमृत नीलमाहुः पिङ्गल हरितं लोहितं च एष पन्था ब्रह्मणा हानुवित्तस्तेनैति ब्रह्मवित् पुण्यकृत्तैजसश्चेतिऽ मन्त्रः । तत्र तेनेति पूर्ववाक्यप्रस्तुतोऽर्चिरादिमार्गो विवक्षितः। पुण्यकृत्तदनन्तरं तेजसः निर्धूतपापो ब्रह्मवित् अर्चिरादिमार्गेण याति। अत्र पुण्यस्य पापनिवर्तकताप्रतिपादनादनाश्रमिणां निन्दास्मृतेश्चाश्रमकर्मणामातिशयेन पापनिवर्तकता सूच्यते ।
+इति अन्तराधिकरणम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+अतस्तु अन्तरालवर्तित्वात् इतरत् आश्रमवर्तित्वं ज्यायो विद्यासाधनम्, श्रुतिस्मृतिसंहष्टत्वात्; श्रुतिलिङ्गाच्च- “तेनैति ब्रह्मवित्पुण्यकृत्तैजसश्च” इति; “अनाश्रमी न तिष्ठेत दिनमेकमपि द्विजः । संवत्सरमनाश्रमी स्थित्वा कृच्छ्रमेकं चरेत्” इति च स्मृतिलिङ्गात् ॥
+
+सन्त्यूर्ध्वरेतस आश्रमा इति स्थापितम्; तांस्तु प्राप्तस्य कथंचित् ततः प्रच्युतिरस्ति, नास्ति वेति संशयः । पूर्वधर्मस्वनुष्ठानचिकीर्षया
+
+नन्वनाश्रमिकर्मापि चेत् विद्यासाधनम्, व्यर्थं तर्ह्याश्रमित्वमनेकायामित्याशङ्कयाह - अतस्त्वितरदिति ॥ साधनोपचयादचिरेण विद्यासाधकत्वं ज्यायस्त्वं श्रुतिस्मृत्यनुगृहीतत्वादाश्रमित्वस्येत्यर्थः । श्रुतौ पुण्यकृत्त्वविशेषणलिङ्गाच्चाश्रमित्वं श्रेष्ठमित्याह - श्रुतिलिङ्गाच्चेति ॥ तेन अर्चिरादिमार्गेण एति गच्छति ब्रह्मवित् पुण्यं स्वाश्रमकर्म करोतीति पुण्यकृत् तेजसि परमात्मन्यात्मभावेन वर्तत इति तत्तैजस इत्यर्थः ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 “पुण्णि यम् सॆय्बवऩ् तैजसऩाग (सुत्तमाऩ पुत्तियुळ्ळ वऩाग) पिरह्मत्तै अऱिन्दवऩाग अन्द ञाऩत्ताल् (पिरह्मत्तै) अडैगिऱाऩ्" (पिरुहत्।IV-४\*९) ऎऩ्ऱ सुरुदि लिङ्गत्तिऩालुम्;
@@ -704,7 +926,7 @@ and Smr̥ti in the passage, 'Let a Brāhmaṇa stay not one day even outside the
 ‘अनाश्रमी न तिष्ठेत दिनमेकमपि द्विजः। संवत्सरमनाश्रमी स्थित्वा कृच्छ्रमेकं चरेत्’(द॰स्मृ॰ १-१०) इति च स्मृतिलिङ्गात् ॥ ३९ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 आश्रमित्वस्य श्रेष्ठत्वे स्मार्तम् अपि लिङ्गम् अनुकूलयति -  
 अनाश्रमीति ॥ ३९ ॥

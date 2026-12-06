@@ -15,12 +15,21 @@ title = "२३ व्यतिहाराधिकरणम्"
 37. There is exchange (of meditation), for the texts distinguish (two meditations); as in other cases.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(There is) reciprocity (of meditation), for the scriptures prescribe this, as in other cases.
+
+व्यतिहारः Reciprocity (of meditations) विशिंषन्ति (the scriptures) prescribe (this) हि for इतरवत् as in other cases.
+
+In the Aitareya Âraṇyaka we have, “What I am, that He is; what He is, that am I” (2. 2. 4. 6). The question here is whether the meditation is to be of a reciprocal nature, i.e. identifying the worshipper with the being in the sun, and then, inversely, identifying the being in the sun with the worshipper; or only in the first named way. The opponent holds that the meditation is to be one way only and not in the reverse way also. For the first meditation has a meaning, inasmuch as it raises the Jiva to the level of Brahman, but lowering Brahman to the Jiva state is meaningless. The present Sutra refutes this view and says that the meditation is to be both ways, for otherwise such a statement would be useless. Sruti expressly prescribes the reverse meditation, even as it prescribes elsewhere that the Lord is to be meditated upon as having true determination (Satya Sankalpa) and so on. This is not lowering Brahman, since He who has no body can be worshipped even as possessing a form.
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्यतिहारो विशिंषन्ति हीतरवत् ॥ ३७ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 व्यतिहारे स्वात्मरव्योरेकधा धीरुत द्विधा ॥  
 वस्त्व्-ऐक्याद् एक-धैक्यस्य दार्ढ्याय व्यतिहारगीः ॥ ४९ ॥  
@@ -29,20 +38,69 @@ title = "२३ व्यतिहाराधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(त्रयोविंशे देहादित्यमण्डलवर्त्युपासनाया विद्याभेदाधिकरणे सूत्रम् - )  
+त्रयोविंशाधिकरणमारचयति -  
+व्यतिहारे स्वात्मरव्योरेकधा धीरुत द्विधा ॥  
+वस्त्वैक्यादेकधैक्यस्य दार्ढ्याय व्यतिहारगीः ॥ ४९ ॥  
+ऐक्येऽपि व्यतिहारोक्त्या धीर्द्वेधेशस्य जीवता ॥  
+युक्तोपास्त्यै वाचनिकी मूर्तिवद्दार्ढ्यमार्थिकम् ॥ ५० ॥  
+ऐतरेयके पठ्यते - "तद्योऽहं सोऽसौ, योऽसौ सोऽहम्" इति । अस्यायमर्थः - 'य यष देहेन्द्रियसाक्षी जीवात्मा, स एवाऽऽदित्यमण्डलवर्ती परमात्मा, यो मण्डलवर्ती, स एवास्मद्देहादिवर्ती' इति । तत्र – स्वदेहरविमण्डलयोरन्योन्यव्यतिहारे श्रूयमाणेऽपि जीवब्रह्मैक्यलक्षणस्य वस्तुन एकत्वादेकधैव बुद्धिः कर्तव्या । न च व्यतिहारपाठवैयर्थ्यम् , एकस्यापि वस्तुनो दार्ढ्याय तदुपपत्तेः ॥  
+इति प्राप्ते, ब्रूमः - न खल्विदं तत्त्वावबोधप्रकरणम् । येनैकत्वप्रतिपत्तिर्दार्ढ्यमपेक्षते । किं तर्हि सगुणोपास्तिप्रकरणम् । उपास्तिश्च यथावचनमनुष्ठेया । ततो व्यतिहारेण द्वेधाबुद्धिः कर्तव्या । नन्वेवं सति जीवस्य ब्रह्मैक्यमुत्कर्षाय कल्पते, ब्रह्मणस्तु जीवैक्यमपकर्षाय स्यात् - इति चेत् । नायं दोषः, यथा देहादिरहितस्याप्युपासकचित्तस्थैर्यार्थ चतुर्भुजाष्टभुजादिमूर्त्युपदेशेऽपि नापकर्षः, तथा वचनबलादीशस्य जीवत्वोपासनेन तव का हानिः । यदि - उपासनाय व्यतिहारेऽनुष्ठीयमानेऽर्थाज्जीवब्रह्मणोरेकत्वप्रतिपत्तिर्दृढा भवेत् , तर्हि चरितार्थाः सम्पद्यामहे । तस्मात् - व्यतिहारेण द्विधाबुद्धिः कर्तव्या ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे मतेरैकरूप्ये लाघवं, सिद्धान्ते मतेर्द्वैरूप्ये व्यतिहारसार्थक्यमिति फलभेदः । ऐतरेयके श्रूयते — ऽतघोऽहं सोऽसौ योऽसौ सोऽहम्ऽ इति । तत्र किं व्यतिहारेण मतिरेकरूपा विधीयत उत द्विरूपेति विशये एकरूपेति पूर्वः पक्षः । सिद्धान्तस्तु व्यतिहारोऽत्रोपासनार्थमुपदिश्यते इतरवद्, यथेतरे सर्वात्मत्वादयो गुणा उपासनार्थमुपदिश्यन्ते तद्वत् । तथा हि विशिषन्ति समाम्नातारः ऽत्वमहमस्यहं च त्वमसिऽ इत्युभयोच्चारणेन । तच्च विशेषणं द्विरूपायां मतौ कर्तव्यायामर्थवद् भवति । अन्यथा हीदं विशेषणोभयाज्ञानमनर्थकं स्याद् । अतो मतिर्द्विरूपैवेति सिद्धम् ।
+२४ सत्याद्यधिकरणम्
+पूर्वं जीवब्रह्मणोर्व्यतिहारोक्तिभेदाद्विद्याद्वैरूप्यं यथाम्यधायि तथेहापि सत्यविद्यायां लोकाञ्जयति (बृ. ९-४-१) इति तदनन्तरविद्यायां ऽहन्ति पाप्मानम्ऽ (बृ. ५-९-३,४) इत्युभयत्र लोकजयपापनिवृत्तिरूपफलोक्तिभेदाद्विद्याभेद इति दृष्टान्तसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+अन्यथा भेदं विनाऽभ्यासरूपस्य भेदस्यानुपपत्तेरभ्यासाद्भेद इति चेन्न ‘ तत्त्वमसि ’ [ छा० ६ ।
+(२२)
+यथाऽभ्यास आदरार्थ उक्तस्तथा ‘ तद्योऽहं सोऽसौ योऽसौ सोऽहम् ’ इत्यैतरेयकवाक्ये ‘ त्वं वा अहमस्मि भगवो देवतेऽहं वै त्वमसि ’ इति जाबालवाक्ये च व्यतीहारोऽप्यादरार्थोऽस्तु । तथा च जीव एवेश्वरदृष्टिर्विधीयते न त्वीश्वरे जीवदृष्टिरुत्कृष्टे निकृष्टदृष्टिर्न फलवतीति लौकिकन्यायादिति प्रत्याह—
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 उत्कृष्टस्य निकृष्ट-रूपापत्तेर्नोभयत्रोभय-रूपानुचिन्तनम् । अपि तु निकृष्टे जीव उत्कृष्ट-रूपाभेद-चिन्तनम् । एवं हि निकृष्ट उत्कृष्टो भवतीति प्राप्तम् । एवं प्राप्त उच्यते इतरेतरानुवादेनेतरेतर-रूप-विधानाद् उभयत्राभय-चिन्तनं विधीयते । इतरथा तु योऽहं सोऽसावित्य् एतावदेवोच्येत । जीवात्मानमनूद्येश्वरत्वम् अस्य विधीयेत । न त्वीश्वरस्य जीवात्मत्वं योऽसौ सोऽहमिति । यथा तत्त्वम् असीत्यत्र । तस्माद् उभय-रूपम् उभयत्राध्यानायोपदिश्यते । नन्व् एवम् उत्कृष्टस्य निकृष्टत्व-प्रसङ्ग इत्य् उक्तं तत् किम् इदानीं सगुणे ब्रह्मण्य् उपास्यमाने ऽस्य वस्तुतो निर्गुणस्य निकृष्टता भवति । कस्मैचित्फलाय तथा ध्यान-मात्रं विधीयते न त्वस्य निकृष्टतामापादयतीति चेद् इहापि व्यतिहारानुचिन्तन-मात्रम् उपदिश्यते फलाय न तु निकृष्टता भवत्य् उत्कृष्टस्य । अन्वाचय-शिष्टं तु तादात्म्यदार्ढ्यं भवन्नोपेक्षामहे । सत्य-कामादि-गुणोपदेशैव तद् गुणेश्वर-सिद्धिर् इति सिद्धम् उभयत्रोभयात्मत्वाध्यानम् इति ॥ ३७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+व्यतिहारो विशिंषन्ति हीतरवत् ॥३७॥  
+पूर्वत्र विद्यैक्येऽप्यभ्यास आदरार्थ इत्युक्ते अयमपि तथेत्यभिसंधाय पूर्वपक्षमाह –  
+**उत्कृष्टस्येति ।**  
+ननु वचनवशादुभयत्रोभयचिन्तनाश्रयणे एकत्वदृढीकारः पूर्वपक्षाभिमतस्त्वयाऽपीष्टः स्यादत आह –  
+अन्वाचयशिष्टमिति ।  
+पश्चात्प्रतीतमित्यर्थः । जीवतादात्म्यस्यानेन प्रकरणेनानुचिन्त्यमानत्वादिति भाष्यम् । तस्यार्थः - जीवतादात्म्यस्येश्वरे शास्त्रादारोप्योपास्यत्वान्नेश्वरस्योत्कर्षनिवृत्तिरिति ॥३७॥  
+इति त्रयोविंशंव्यतिहाराधिकरणम् ॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+व्यतिहारो विशिंषन्ति हीतरवत् ॥३७॥  
+भाष्यकारैरधिकरणान्ते जाबालैरैतरेयिभिश्च प्रदर्शितस्य व्यतिहारस्य समाने विषये उपसंहारः कार्य इत्युक्तम् । तत्र समाने विषये इत्येतत्समानगुणविद्यान्तरविषयं सकलाहंग्रहोपासनापरं वा ॥३७॥  
+इति त्रयोविंशं व्यतिहाराधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 जीवेशयोर् मिथो विशेषण-विशेष्य-भावो व्यतिहारः, तस्य श्रुतत्वात्, उत्कृष्ट-दृष्टिर् निकृष्टे कृता फलवतीति न्यायाच् च संशये जीवे ईश्वरत्वमतिर् एव कार्या उक्त-न्यायात्, व्यति-हार-श्रुतिस् तु तस्या एव दृढी-करणार्थत्वेनाभ्यासवद् अन्यथा-सिद्धेति दृष्टान्तेन पूर्व-पक्षः । तत्र लाघवं फलं लिद्धान्ते तु श्रुत्य्-अर्थवत्त्वम् इति विवेकः । एकेनैव त्वम् अहम् अस्मीत्य्-उच्चारणेनैकत्व-मतेः कृतत्वाद् अहं त्वम् असि इति वृथा स्याद् इत्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 तत्त्वम् असीत्य् एकत्वोपदेशस्योपदेशान्तरवद् इत्य् अनेन सूत्रावयवेनोदाहृतत्वात् तत्-प्रसङ्गेनैकत्व-वादि-वाक्यान्तराणां तात्पर्यम् आह -  
 व्यतिहार इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+व्यतिहारो विशिंषन्ति हीतरवत् ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -80,12 +138,17 @@ The Aitareyins declare with reference to the person in the sun, 'What I am, that
 The doubt here arises whether the reflection founded upon this text is to be a double one 'by means of exchange' (i.e. whether the soul is to be meditated upon as āditya and āditya as the soul), or a simple one (the soul only being meditated upon as āditya).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: The Aitareyins have this text with regard to the Being in the solar orb, "Now, He is the same as I am, and I am the same as He is" (Ai. Ā. II. ii. 4.6), similarly the Jābālas have this, "O glorious Deity, I am what you are, and you are what I am". The doubt arises here: Should the conception have two forms involving a process of reciprocity or should it have one form alone?
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा — ‘तद्योऽहं सोऽसौ योऽसौ सोऽहम्’ (ऐ॰आ॰ २-२-४-६) इत्यादित्यपुरुषं प्रकृत्यैतरेयिणः समामनन्ति, तथा जाबालाः — ‘त्वं वा अहमस्मि भगवो देवतेऽहं वै त्वमसि’ इति। तत्र संशयः — किमिह व्यतिहारेण उभयरूपा मतिः कर्तव्या, उत एकरूपैवेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तद् इति ।**  
 ऐतरेयक-वाक्यं जाबाल-वाक्यं चोदाहरति -  
@@ -94,6 +157,16 @@ The doubt here arises whether the reflection founded upon this text is to be a d
 **तत्रेति ।**  
 वाक्य-द्वयम् अधिकृत्य व्यतिहारस्यान्योन्यं विशेषण-विशेष्यत्वस्य दृष्टेर् उत्कृष्ट-दृष्टिर् निकृष्टे फलवतीति न्यायाच् च संशयम् आह -  
 तत्रेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वत्र पृथगाम्नाने सत्यपि विद्यैक्यमित्युक्तं, तर्ह्यत्रापि ऽत्वं वा अहमस्मि भगवो देवते अहं वै त्वमसीऽ त्यादिपृथगाम्नाने सत्यपि एकरूपैव मतिः कर्तव्येति प्रत्यवस्थानात् सङ्गतिः । उभयरूपा मतिरिति । त्वं वा अहमस्मि योऽसौ सोऽहमित्यंशेन देवतोपसर्जना प्रत्यक्प्रधाना मतिः प्रतीयते । अहं वै त्वमसि योऽहं सोऽसावित्यंशेन च प्रत्यगुपसर्जना देवताप्रधाना मतिः । तथा च उपास्यदेवताप्रत्यग्भेदविषयत्वस्याविशिष्टत्वेऽपि प्रधानोपसर्जनभावभेदेन आम्नानात् द्विरूपता द्रष्टव्या । एकरूपैवेतीति । प्रत्यक्प्रधाना देवतोपसर्जनेत्यर्थः । ऐकात्म्यस्यैवानेन प्रकारेणेति । देवताया जीवत्वमापादितं स्यादित्यनेन किं विवक्षितं - देवताचैतन्यं प्रत्यक्चैतन्यं च एकतया ध्यातव्यं स्यादिति चेत्, इष्टत्वात् । उपासकस्य देवतया सह चैतन्यांशमादाय यद्वास्तवमैक्यमस्ति, तदेव ह्यहंग्रहोपासनेषु व्यतिहारेण ध्येयमिष्यते। देवतात्वावच्छेदेन जीवगतानां संसारित्वादीनां ध्यानं तु नेष्यते। येन देवताया निकर्ष आपादितस्स्यात् । अपि तु देवतागता अपहतपाप्मत्वादय एव उपासके ध्येया इष्यन्ते । ते तूत्कर्षापादका एवेति भावः । तद्गुणक ईश्वरस्सिध्यतीति । देवताधिकरणन्यायेनेति भावः । समाने च विषय इति । ऐतरेय कजाबालयोर्यामुपासनां प्रस्तुत्याम्नातः, तस्यामित्यर्थः । अथवा तत्तदुपास्यदेवताप्राप्तिफला या उपासनाः, तासु सर्वासपीत्यर्थः । ननु, तासामुपासनानामेतद्विकृतित्वाभावात्तत्र कथं व्यतिहारस्य प्राप्तिर्भवेत्, प्रयोजनानुसारादिति ब्रूमः । देवताप्राप्तिफलानि हि सर्वाण्युपासनानि । ऽदेवो भूत्वा देवानप्येतीऽति वचनानुसारादिहैवाभिमानिकदेवमावसंपूर्वाद्यानि । यद्यपि ऽदेवो भूत्वा देवानप्येतीऽति वचनं वाग्वै ब्रह्मेत्यादिना वागाद्युपाधिकब्रह्मविषयोपासनाविशेषान् प्रस्तुत्यैव समाम्नातं, तथापि तत्सामान्यनिर्देशसामर्थ्यात् सर्वविषयं प्रतीयमानं न प्रकरणानुसारेण सङ्कोचमर्हति । अत एव संवर्गविद्याप्रकरणे तदुपासनानिष्ठस्य ब्रह्मचारिणः क्वचिद्भिक्षार्थमागतस्य भिक्षाया अदाने वचनं श्रूयते - ऽयस्मै वा एतदन्नं तस्मा एतन्न दत्तमिति । प्राणार्थं ह्यन्नं पच्यते । अहं च प्राणः । अतः प्राणार्थैवान्नं न दत्तमिति । इदं च वाक्यं स्वात्मनि प्राणदेवताभेदाभिनिवेशं सूचयति । तथा च जाबालैतरेयकयोर्व्यतिहाराम्नानस्याभेदाभिमानप्रयोजनकत्वात् तत्प्रयोजनस्य च देवता प्राप्तिफलासूपासनासु सर्वत्राविशेषात् उपासनान्तरेषु दृष्टश्शास्त्रीय उपायः ततोऽन्यत्र ग्राह्यः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+विषयवाक्यं पठति-तद्योऽहमिति ॥ व्यतिहारस्येतरतरविशेषणविशेष्यभावस्य प्रतिभासादुत्कृष्टदृष्टिर्निकृष्टे फलवतीति लौकिकन्यायाच्च संशयमाहतत्रेति ॥ उभयरूपेति ॥ जीवे ब्रह्मदृष्टिः, ब्रह्मणि च जीवदृष्टिरित्यर्थः॥ एकरूपेति ॥ जीवे ब्रह्मदृष्टिरेवेत्यर्थः। पूर्वत्रैकार्थेऽप्यभ्यासोपपत्तिरुक्ता; तद्वदिहापि पुनरुक्त्युपपत्तेः वाक्यस्य चैकात्म्यपरत्वावगतेः जीवोद्देशेन ब्रह्ममतिः कर्तव्येत्याह-एकरूपैवेति ॥ विपक्षे लौकिकन्यायविरोध इत्याह-यदि चैवमित्यादिना ॥ उभयोच्चारणार्थपरत्वानुपपत्त्योभयरूपैव मतिः कर्तव्येत्याह -
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -130,12 +203,17 @@ The doubt here arises whether the reflection founded upon this text is to be a d
 The pūrvapakshin maintains the latter view; for, he says, the text cannot possibly propose as matter of meditation anything but the oneness of the individual soul with the Lord. For if we assumed that two different forms of meditation are intended, viz. firstly the soul's being the Self of the Lord, and, secondly, the Lord's being the Self of the soul, the soul indeed would be exalted by the former meditation, but the Lord, at the same time, be lowered by the latter one. We therefore conclude that the meditation is to be of one kind only, and that the double form, in which the text exhibits it, merely aims at confirming the oneness of the Self.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The opponent says in this matter that the conception should have one form only; for apart from thinking of one's Self as identical with God, there is nothing else to be thought of. If, however, any such speciality about the thought is to be imagined, viz that the transmigrating soul is identical with God and God is identical with the transmigrating soul, then the transmigrating soul will get some added excellence through its identity with God, whereas God will be reduced in stature by His identity with the transmigrating soul. Hence the conception is to be thought of as having one form (i.e. one-sided) only. As for the reciprocal reading in the scripture, it is meant for emphasizing the unity.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एकरूपैवेति तावदाह। न हि अत्र आत्मन ईश्वरेणैकत्वं मुक्त्वा अन्यत्किञ्चिच्चिन्तयितव्यमस्ति। यदि चैवं चिन्तयितव्यो विशेषः परिकल्प्येत, संसारिणश्च ईश्वरात्मत्वम् , ईश्वरस्य संसार्यात्मत्वमिति — तत्र संसारिणस्तावदीश्वरात्मत्वे उत्कर्षो भवेत्। ईश्वरस्य तु संसार्यात्मत्वे निकर्षः कृतः स्यात्। तस्मात् ऐकरूप्यमेव मतेः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **एकेति ।**  
 उषस्तक-होलयोर् विद्यैक्ये ऽपि यथादरार्थो ऽभ्यासस् तथायम् अपीति मत्वा पूर्व-पक्षयति -  
@@ -178,12 +256,19 @@ But has not the pūrvapakshin urged above that this your explanation involves a 
 Never mind, we reply; even in that way only the unity of the Self is meditated upon.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: This being the position, the aphorist refutes it: This reciprocity is spoken of in the scripture for the purpose of meditation, just as in the case of other attributes. As the other attributes like "being the Self of all" are spoken of for the sake of meditation, so also is the case here as well. For thus it is that by reciting this either way, "I am what you are, you are what I am", the reciters of the passage point this out distinctly; and that becomes meaningful if the meditation is to be resorted to in a twofold way; for otherwise this specific recitation in two ways becomes useless, one alone being enough.
+
+Opponent: Did we not point out that if the double reading be imagined to convey some special meaning, the Deity will become one with the transmigrating soul, and will thus become reduced in stature? Vedāntin: That is nothing damaging, since it is precisely this identity that is thought of through such a process. Opponent: In that case that very identity of the two (referred to by us) will become all the more strengthened. Vedāntin: We do not avoid this strengthening of identity. Object: What do you do then? Vedāntin: What we seek to establish is that on the strength of the text, the meditation is to be resorted to reciprocally (in a double way), and not in one way only. As a result the identity also becomes virtually confirmed. The point may be illustrated thus. Although such attributes as possession of inevitable desire etc. are prescribed for meditation, still God becomes established thereby as possessed of those attributes; similar is the case here. Hence this reciprocity is meant for meditation (that way); and this process has to be applied to similar (other) contexts (where only one way is stated).
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्यतिहाराम्नायस्तु एकत्वदृढीकारार्थ इत्येवं प्राप्ते, प्रत्याह — व्यतिहारोऽयम् आध्यानायाम्नायते। इतरवत् — यथा इतरे गुणाः सर्वात्मत्वप्रभृतयः आध्यानाय आम्नायन्ते, तद्वत्। तथा हि विशिंषन्ति समाम्नातारः उभयोच्चारणेन — ‘त्वमहमस्म्यहं च त्वमसि’ इति। तच्च उभयरूपायां मतौ कर्तव्यायाम् अर्थवद्भवति। अन्यथा हि इदं विशेषेणोभयाम्नानम् अनर्थकं स्यात् , एकेनैव कृतत्वात्। ननु उभयाम्नानस्य अर्थविशेषे परिकल्प्यमाने देवतायाः संसार्यात्मत्वापत्तेः निकर्षः प्रसज्येतेत्युक्तम् — नैष दोषः; ऐकात्म्यस्यैव अनेन प्रकारेणानुचिन्त्यमानत्वात् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **नन्व् इति ।**  
 उक्त-दोषं स्मारयति -  
@@ -198,7 +283,7 @@ Never mind, we reply; even in that way only the unity of the Self is meditated u
 नन्व् एवम् इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तस्माद् इति ।**  
 अन्योन्यात्मनानुचिन्तनस्यायुक्तत्वे फलितम् आह -  
@@ -230,6 +315,13 @@ Never mind, we reply; even in that way only the unity of the Self is meditated u
 तद् एव व्यतिरेकमुखेनाह -  
 अन्यथेति ।  
 जीवे ब्रह्मधीर् एकैव चेत् तदा त्वमहमित्य् एतावतैव सिद्धेर् उभयोच्चारणमनर्थकं तस्मात् तद् अर्थवत्त्वानुपपत्त्या मतिर् उभय-रूपैव कार्येत्यर्थः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् व्यतिहारोऽयमिति ॥ उक्तं स्मारयति - नन्विति ॥ वचनादन्यत्रैव लौकिको न्यायः सावकाशः - इति न्यायेन व्यतिहारवचनसामर्थ्यात् जीवब्रह्मणोरितरेतरात्मतादृष्टिः फलाय चोद्यते; न तु जीवगतनिकृष्टत्वानुचिन्तनमित्याह - नैष दोष इति ॥ जीवगतनिकृष्टत्वं चेन्नानुचिन्त्यते, तर्हि मदुक्तमेवायातमित्याह - नन्वेवं सतीति ॥ अभ्युपगम्य विरोधमाह - न वयमिति ॥ २५ सैंव हि सत्यादयः ॥ स यः कश्चित् ह किल एतन्महद्व्यापकं यक्षं पूज्यमप्रजं सब्रह्म व्योति सत्यं
+
+१५ प्रकटार्थविवरणम् ब्रह्म वेदोपास्ते तस्य लोकजयः फलमित्यर्थः । पूर्वोत्तरब्राह्मणयोः फलभेदात् "तद्यत्तत्सत्यम्" इति प्रकृताकर्षणाच्च संशयमाह—तत्रेति ॥ पूर्वाधिकरणोक्तस्य व्यतिहाराज्ञानस्याभेदहेतोरभावात् फलभेदाच्च भेद इत्याह—द्वे इति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -269,7 +361,7 @@ Hence the double relation enounced in the text has to be meditated upon, and is 
 ननु एवं सति स एव एकत्वदृढीकार आपद्येत — न वयमेकत्वदृढीकारं वारयामः — किं तर्हि ? — व्यतिहारेण इह द्विरूपा मतिः कर्तव्या वचनप्रामाण्यात् , नैकरूपेत्येतावत् उपपादयामः। फलतस्तु एकत्वमपि दृढीभवति। यथा आध्यानार्थेऽपि सत्यकामादिगुणोपदेशे तद्गुण ईश्वरः प्रसिध्यति, तद्वत्। तस्मादयमाध्यातव्यो व्यतिहारः समाने च विषये उपसंहर्तव्यो भवतीति ॥ ३७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **न वयम् इति ।**  
 मतेर् द्विरूपत्वं त्वद्-अनुक्तमस्माभिरुच्यते ध्यान-परं वाक्यम् इदम् एकत्वं तु मानान्तराविरोधात् सिध्यतीति समाधत्ते -  
@@ -280,7 +372,7 @@ Hence the double relation enounced in the text has to be meditated upon, and is 
 तस्माद् इति ॥३७॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 उक्तं स्मारयति -  

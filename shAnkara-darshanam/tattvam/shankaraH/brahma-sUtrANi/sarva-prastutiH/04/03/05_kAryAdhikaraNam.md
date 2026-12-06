@@ -15,12 +15,23 @@ title = "०५ कार्याधिकरणम्"
 7. To the effected (Brahman) (the souls are led); (thus opines) Bādari; because going to him is possible.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+The relative (Brahman) (is attained by the soul going by the path of the gods), (so says) Bâdari, on account of the possibility of its being the goal (of a journey).
+
+कार्यम् The relative (Brahman) बादरिः Bâdari अस्य its गति-उपपत्तेः on account of the possibility of being the goal.
+
+In the previous Sutra the way was discussed.
+
+Now from this Sutra onwards the discussion is about the goal reached. The Chhândogya text quoted in connection with the way, says, "Then a being who is not a man leads them to Brahman" (Chh. 5. 10. 1). The question is whether this Brahman is the Saguna Brahman or the Supreme Brahman. Bâdari says it is the Saguna Brahman, for such a journey is possible only with respect to the Saguna Brahman, which is finite and therefore occupies a particular place to which the souls may go. But it is not possible with respect to the Nirguna Brahman, which is all-pervading.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कार्यं बादरिरस्य गत्युपपत्तेः ॥ ७ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 परं ब्रह्माथ वा कार्यम् उदङ्मार्गेण गम्यते ॥  
 मुख्यत्वाद् अमृतत्वोक्तेर् गम्यते परम् एव तत् ॥ ९ ॥  
@@ -29,7 +40,40 @@ title = "०५ कार्याधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(पञ्चमे कार्यब्रह्मण एवोत्तरमार्गगम्यत्वाधिकरणे सूत्राणि - )  
+पञ्चमाधिकरणमारचयति -  
+परं ब्रह्माथ वा कार्यमुदङ्मार्गेण गम्यते ॥  
+मुख्यत्वादमृतत्वोक्तेर्गम्यते परमेव तत् ॥ ९ ॥  
+कार्यं स्याद्गतियोग्यत्वात्परस्मिंस्तदसम्भवात् ॥  
+सामीप्याद्ब्रह्मशब्दोक्तिरमृतत्वं क्रमाद्भवेत् ॥ १० ॥  
+"स एतान्ब्रह्म गमयति" इति श्रूयमाणं य़दुत्तरमार्गप्राप्यं वस्तु, तत्परं ब्रह्म भवितुमर्हति । कुतः - ब्रह्मशब्दस्य तत्र मुख्यत्वात् । "तयोर्ध्वमायन्नमृतत्वमेति" इत्यमृतत्वकथनाच्च ॥  
+इति प्राप्ते, ब्रूमः - सत्यलोकाख्यं कार्यं ब्रह्म, उपासकव्यतिरिक्तत्वात्परिच्छिन्नत्वाच्च गतिपूर्वकप्राप्तियोग्यम् , न तु तथा परं ब्रह्म, तस्य सर्वगत्वात् । उपासकस्वरूपत्वाच्च । ब्रह्मशब्दस्तु मुख्यार्थासम्भवेन सामीप्यसम्बन्धात्सत्यलोकमाचष्टे । समीपो हि सत्यलोकः परब्रह्मणः तल्लोकवासिनां तत्त्वज्ञानेऽवश्यम्भाविनि सति पुनर्जन्मव्यवधानमन्तरेण मोक्ष्यमाणत्वात् । अत एव स्मृतिराह -  
+"ब्रह्मणा सह ते सर्वे प्राप्ते च प्रतिसञ्चरे ॥  
+परस्यान्ते कृतात्मानः प्रविशन्ति परं पदम्" इति ।  
+एवं च सत्यमृतत्वश्रुतिः क्रममुक्त्यभिप्राया । तस्मात् - उत्तरमार्गेण प्राप्यं कार्यं ब्रह्म ॥
+</details>
+
+<details><summary>चित्सुखः - अधिकरणमञ्जरी (यान्त्रिक-पाठः)</summary>
+
+कार्यं ब्रह्मैव गन्तव्यं प्रतीकालम्बिनां न तु
+इत्यर्चिरादिपादेऽस्मिन्नयाः षडनुभाषिताः
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+गतिनिरूपणानन्तरं तद्विषयं गन्तव्यं निरूपयति । ‘स एनान् ब्रह्म गमयति’ इत्यत्र किं परमविकृतं ब्रह्म गमयति, आहो विकृतं कार्यमिति, अविकृतस्य गतिकर्मत्वसंभवासंभवाभ्यां संशयः ।
+नपुंसकान्तब्रह्मशब्दस्य परस्मिन्मुख्यत्वात् ‘तयोर्ध्वमायन्नमृतत्वमेति’ इति गतिफलत्वेनावगतस्य चामृतत्वस्य कार्यब्रह्मण्यसंभवात् परप्रकरणे च ‘प्रजापतेः सभां वेश्म प्रपद्ये’ इति प्रतिपत्त्यभिसंध्यादिश्रवणात् प्राप्तस्यापि पुनर्देशान्तरविशिष्टस्य प्राप्तिसंभवात् ब्रह्मलोकेष्विति बहुवचनस्य चैकस्मिञ्छब्दसाधुत्वमात्रार्थत्वात् लोकशब्दस्य लोकनं लोक इति यौगिकत्वात्, अर्चिरादिमार्गेण सत्यलोकमतिक्रम्य परं कारणं ब्रह्म प्राप्तस्य तत्रैव लिङ्गशरीरप्रलयान्मोक्ष इति प्राप्ते, उच्यते—
+जीवस्तावद्विद्योपाधिविभागो ज्ञानादविद्यानिवृत्तावात्मभूतमेव ब्रह्म प्राप्नोतीति तत्र तत्र श्रुतिस्मृतिन्यायैरुपपादितम् । तथा च न गतिपूर्विका ब्रह्मप्राप्तिः । सप्रपञ्चब्रह्मवादेऽपि जगदात्मकं ब्रह्म जीवैर्विकारैरवयवैरत्यन्तविभिन्नैर्वा नित्यप्राप्तमिति न गत्यपेक्षा । न च देशान्तरविशिष्टं गन्तव्यम्; विकारावयवपक्षयोस्तद्गतः स्थिरत्वेन तदभिन्नयोस्तदयोगात् । भेदाभेदपक्षस्य निरस्तत्वात् । अत्यन्तभेदपक्षे संयोगानित्यतया मोक्षानित्यत्वम् । अतः कार्यं ब्रह्मलोकं गमयति अमानवपुरुषः इति स्थिते, ब्रह्मपदं स्वार्थस्य वाक्यार्थेऽन्वयाभावादानर्थक्यहतं गौणम्; अमृतत्वं चापेक्षिकम्; प्रतिपत्त्याभिसंध्यादेश्च वाक्यादिना प्रकरणादुत्कर्षः अर्थवादता वा । तथा च लोकशब्दादि बहु समञ्जसं स्यादिति ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे मार्गस्य मुक्त्यर्थता, सिद्धान्ते भोगार्थतेति फलभेदः । ऽस एनान् ब्रह्म गमयतिऽ (छा. ४-१५-५) इत्यत्र किं परं ब्रह्म गन्तव्यमुत कार्यब्रह्मेति संशये परं ब्रह्मेति पूर्वः पक्षः । सिद्धान्तस्तु कार्यमेव ब्रह्म गन्तव्यमिति बादरिराचार्यो मन्यते । कुतः, अस्य कार्यस्य ब्रह्मणः परिच्छिन्नस्य गत्युपपत्तेर्गन्तव्योपपत्तेरित्यर्थः ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **परं जैमिनिर् मुख्यत्वात् ।**  
 पाठ-क्रमाद् अर्थ-क्रमो बलवान् इति यथार्थ-क्रमं पठ्यन्ते सूत्राणि –  
@@ -94,7 +138,108 @@ title = "०५ कार्याधिकरणम्"
 ग्रन्थ-योजना तु प्रत्यग्-आत्मत्वाच् च गन्तॄणां प्रतिप्रति अञ्चति गच्छतीति प्रत्यक्-प्रतिभाव-वृत्ति ब्रह्म तद् आत्मत्वाद् गन्तॄणां जीवात्मनाम् इति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+कार्यं बादरिरस्य गत्युपपत्तेः॥७॥ गतिनिरूपणानन्तरं गन्तव्यमिह निरूप्यते । पूर्वपक्षयति –  
+**मुख्यत्वादिति ।**  
+ब्रह्मशब्दस्येति शेषः ।  
+ननु ब्रह्मशब्देन ब्रह्मा कमलासनोऽप्यभिधीयतेऽत आह –  
+नपुंसकमिति ।  
+गुणकल्पनयेति ।  
+कारणवाचिशब्दस्य कोऽर्थ उपचारकल्पनयेत्यर्थः ।  
+अमृतत्वप्राप्तेरित्येतद्व्याचष्टे –  
+अपि चेति ।  
+परप्रकरणादपीत्येतद्व्याकरोति –  
+किंचेति ।  
+शाखामृगो वानरः ।  
+न्यग्रोधेऽपि न प्राप्तप्राप्तिरवयवानामप्राप्तानां पुनः प्राप्तेरित्याशङ्क्याह –
+
+**न चैते इति ।**  
+शाखामृगोऽवयवी न न्यग्रोधावयविना युज्येत, कुतस्तदवयवस्य शाखामृगावयवस्य न्यग्रोधावयवेन योगादित्यर्थः ।  
+ब्रह्मलोकमित्यत्र लोकशब्दविवरणम् –  
+स्वयंप्रकाशमिति ।  
+सिद्धान्तं संगृह्णाति –  
+कार्यमिति ।  
+अर्चिरादिगतिरुपासकान् कार्यब्रह्म प्रापयेत्तस्याप्राप्तपूर्वत्वेन गन्तुं योग्यत्वाद्, न तु परं ब्रह्म; तस्य जगदात्मकत्वेन प्राप्तत्वादित्यर्थः ।  
+ननु प्राप्तमपि परं ब्रह्मप्राप्यतां, न्यग्रोध इव शाखामृगेणेत्युक्तमित्याशङ्क्य विद्ययाऽविद्यादाहे भेदबाधादिह न तादृश्यपि गतिरित्याह –  
+तत्त्वमसीत्यादिना ।  
+प्राप्तप्राप्तिं दृष्टान्तेऽङ्गीकृत्य प्रकृते वैषम्यमुक्तमिदानीमनङ्गीकुर्वन्नाह –  
+न चेति ।  
+अप्राप्तस्य न्यग्रोधावयविन एवावयवान्तरोपहितस्य संबन्धितया उत्तरस्याः प्राप्तेरुपपत्तेरित्यर्थः ।  
+ननु तर्ह्यवयवपरंपरा परमाणुपर्यन्तं धावेदिति संयोगस्याप्रत्यक्षत्वमापादितम्, अत आह –  
+एतदपि चेति ।  
+काल्पनिकविभागमपेक्ष्य न्यग्रोधप्राप्त्यप्राप्ती । ते च वास्तवे ब्रह्मणि प्रतिबुद्धे न युक्ते इत्यर्थः ।  
+ननु ज्ञानोत्तरकालं देहधारणवदर्चिरादिगतिर्देशविशेषप्राप्तये किं न स्यादिति शङ्कते –  
+विदुषोऽपीति ।  
+अमृतत्वादिलिङ्गानां न्यायैः साकं विरोधिनाम् ।  
+दृढन्यायवतीर्वक्ति बाधिका विशदाः श्रुतीः॥  
+ब्रह्मैव सन्नित्यादीनां नोपायान्तरापेक्षेत्यभिसंधिः श्रुतेर्लक्ष्यत इति योजना ।  
+श्रुत्यनुग्राहकं न्यायमेव दर्शयति –  
+उपपन्नं चेति ।  
+लिङ्गाभासमणुः पन्था इत्याद्युद्धुष्य भास्करः । मोहयन्नपरान्मन्दाननेनैवानुकम्प्यते॥  
+यदुक्तं विदुषोऽपि सांसारिकधर्मानुवृत्तिवद् गत्युपपत्तिरिति, तत्राह –  
+न च छायामात्रेणेत्यादिना ।  
+यदा अश्वमेधादीनि कर्माण्यदृष्टार्थानि न फलन्ति, तदानीमदृष्टार्थानामर्चिरादिमार्गचिन्तनादीनां का कथेत्यर्थः ।  
+मा भूत् ज्ञानोत्तरकालमर्चिरादिमार्गचिन्तनमविदुषस्तु ब्रह्मप्राप्त्यर्थं तद्विधीयतामित्याशङ्क्याह –  
+न चार्चिरादीत्यादिना ।  
+अविदुष इति द्वितीयाबहुवचनम् ।  
+तमेव विदित्वेति ।  
+अनेनाहत्य ज्ञानातिरिक्तमार्गनिषेधादणुः पन्था इत्यादिषु ब्रह्मज्ञानमेव ब्रह्मप्राप्तिसाधनत्वात् पथ्यादिशब्दनिर्दिष्टमित्युक्तं भवति ।  
+यदुक्तं नपुंसकब्रह्मशब्दः परब्रह्मण्येव रूढ इति; तत्राह –  
+तस्मादिति ।  
+सामीप्यादिति ।  
+कार्यस्य कारणप्रत्यासत्तेरित्यर्थः ।  
+ननु ‘‘ब्रह्म वेद ब्रह्मैव भवती’’त्यादिश्रुतिसामर्थ्यैः कथं ‘‘स एतान् ब्रह्म गमयती’’ति ब्रह्मश्रुतिर्लक्षणया नीयेतेत्याशङ्क्य लोकादिश्रुतिवशादित्याह –  
+तथा च लोकेष्वितीति ।  
+ननु ब्रह्मलोकस्याप्येकत्वात् कथं बहुवचनोपपत्तिरत आह –  
+परस्य त्विति ।  
+अवयवद्वारेण सनिकृष्ट उपचारः स्यात्, परस्मिंस्तु विप्रकृष्टावयवानामपि कल्प्यत्वादित्यर्थः । अत्र भास्करः प्रललाप - यदि निर्गुणाया विद्याया गतिरनुपपन्ना, तर्हि सा सगुणास्वप्यनुपपन्नैव; सगुणस्यापि ब्रह्मणः तद्गुणानां च ज्ञानादीनाम् आकाशशब्दयोरिव व्यापित्वाद्, उपासकानामपीहैव तद्भावमापन्नानां तत्प्राप्तौ गत्यनपेक्षत्वात् । तत्र श्रुतिवशाद्यदि गतिः, तर्हि निर्गुणविद्याया किं न स्यात्? परप्रकरणेऽपि मुण्डकादौ ‘‘सूर्यद्वारेण ते विरजाः प्रयन्ती’’त्यादिभिर्गत्याम्नानात्, अङ्गीकृत्य च निर्गुणविद्यामिदमुक्तं, न तु निर्गुणं वस्त्वस्ति; यद्विद्या निर्गुणा स्यात्, ज्ञानादिभिर्गुणैर्ब्रह्मापि भिन्नाभिन्ना सगुणमेव –  
+इत्यादि, तत्राह –
+
+**अप्रमाणिकानां बहुप्रलापा इति ।**  
+अयमभिसंधिः – सगुणब्रह्मणः सविशेषत्वाद् ब्रह्मलोके एवोपासकान् प्रति गुणाभिव्यक्तिर्नेहेति सम्भवति । दृश्यते च पृथिवीत्वाविशेषेऽपि मलयशैलादेश्चन्दनगन्धाद्यभिव्यञ्जकत्वं शब्दस्य चाकाशगुणस्य वंशाकाशादिदेश एवाभिव्यक्तिर्न सर्वत्र परस्य तु ब्रह्मणो न गुणाः सन्ति, येषां देशविशेषेऽभिव्यक्तिः । न निर्गुणं वस्त्वस्तीति च दुर्लभम्; सत्तादेर्निर्गुणत्वान्न निर्गुणं द्रव्यमस्ति । ब्रह्मापि द्रव्यत्वात्सगुणमिति चेत्किं द्रव्यत्वं गुणवत्त्वम् उपादानकारणत्वं वा । न प्रथमोऽसिद्धेः । द्वितीये उपादानत्वं किं परिणामित्वं विवर्ताधिष्ठानत्वं वा । नाग्रिमोऽसिद्धेरेव । न चरमः; सत्तादेरप्यन्यापोहत्वमात्रसंबन्धत्वाद्यारोपाधिष्ठानत्वेनानैकान्त्यात्, उपासकानां त्विहोपास्याविर्भावः प्रतिभासमात्रम् अन्त्यकाल इव भाविकर्मफलस्य । यदि तु साक्षादाविर्भावः स्यात्, तर्हि गतिवैयर्थ्यं स्यात् । तस्माद् ब्रह्मैश्वर्याविर्भावो ब्रह्मलोक एव ‘‘नान्यः पन्था’’ इत्यादि बहुश्रुतिभिश्च निर्गुणप्रकरणाद्गतेरुत्कर्ष इति दिक् ।  
+प्रत्यगित्यात्मेति च शब्दयोरपुनरुक्तमर्थमाह –  
+प्रति प्रतीति ।  
+प्रतिभावमधिष्ठानत्वेन गतस्य ब्रह्मणो गन्तॄणामात्मत्वादिति भाष्यार्थः ।  
+ननु लोकश्रुतिर्लोकनं प्रकाशः स एव लोक इति ब्रह्मणि यौगिकी, कथं जौणत्वमत आह –  
+यौगिक्यपीति ।  
+योगरूपो गुणः प्रकाशः ब्रह्मैकरसता तदपेक्षयेत्यर्थः ।  
+अविशुद्धा अपीति ।  
+गुणत्रयमया अपीत्यर्थः । भाष्ये विकल्पितौ विकारावयवपक्षावन्यानन्यत्वाश्रयौ भेदाभेदाश्रयावित्यर्थः ।  
+अन्यो वा ततः स्यादिति भाष्येण चात्यन्तमन्यत्वं विकल्पितमित्याह –  
+अन्यो वेति ।  
+विकारपक्षेऽप्येतत्तुल्यमिति भाष्यं व्याचष्टे –  
+मृदात्मतयेति ।  
+मृदात्मत्वे हेतुमाह –
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+कार्यं बादरिरस्य गत्युपपत्तेः ॥७॥  
+न चैत इत्यादिग्रन्थेनोद्भाव्य निराकरणीयाम् अवयवसंयोगेनान्यथा-सिद्धाववयविसंयोगप्रत्याख्यानशङ्कां विवृणोति-  
+**शाखामृगोऽवयवीति।**  
+ननु अस्त्ववयविनः संयोगः अवयवे वाऽवयवान्तरावच्छिन्नत्वेनाप्राप्तः शाखामृगेण प्राप्यते अवयवविशेषो वा पूर्वमप्राप्तः प्राप्यत इति चेत्। एवं तर्हि ब्रह्मापि प्रदेशविशेषावच्छिन्नं तत्प्रदेशविशेषो वा मुच्यमानेन प्राप्यते प्रागप्राप्तत्वादिति तुल्यम्।  
+ननु तर्हीति।  
+अवयविसंयोगोपलक्षित इति भ्रान्त्या शङ्का।  
+काल्पनिकविभागमपेक्ष्येति।  
+अवयवभेदेनापि वास्तवोऽवयविभेदो वक्तुं न शक्यते न चावयविनि भेदाभावे तस्यैव प्राप्तिश्च समर्थयितुं शक्यते। अतो भेदस्याविद्याकल्पितत्वं काल्पनिकशब्देनोक्तम्।  
+यथाऽश्वमेधादीनीति।  
+अश्वमेधपर्यन्तान्यदृष्टार्थानि कर्माणि क्रियातत्फलादिस्वरूपसद्भावश्रद्धाहीनस्य ब्रह्मविदो न फलन्तीत्यश्रद्धस्य कृतं दत्तमित्यादिस्मृतिमुदाहृत्योक्तं प्रथमसूत्रे तदर्चिरादिगतिचिन्तनेऽपि तुल्यं अदृष्टार्थत्वाविशेषात् पुनः केन विशेषेणादृष्टार्थ-कर्मान्तरव्यावृत्तेनार्चिरादिगतिचिन्तनस्य वासनामात्रेण प्रवृत्तिमवलम्ब्य फल-पर्यवसानमाशङ्क्यत इत्यर्थः। अतश्च वासनावशात् प्रवृत्तं लौकिकं किंचित्फलतु मा वा वैदिकं तु किमपि न फलत्येवेति भावः। टीकायां का कथेत्येतत्कैमुति-कन्यायप्रदर्शनार्थं न भवति प्रकृतार्थे तदनन्वयात् किंत्वितरापेक्षयाऽर्चिरादिगति-चिन्तनस्य को विशेषः येनेतरेषामफलत्वेऽप्येतत्फलवत्स्यादित्येतद्दर्शयितुं कानि तान्यफलानीतराणीत्याकाङ्क्षायामाचार्यैरश्वमेधादीनि तानीत्युदाहृतानि।  
+अनेनाहत्येति।  
+नान्यः पन्था इत्यत्र पन्था इत्ययं शब्दोऽणुः पन्था इत्यादिश्रुत्यन्तरेषु पन्था इति श्रवणाद् ब्रह्मप्राप्तिसाधनत्वेनार्चिरादिमार्गो विवक्षित इति भ्रममपनेतुमेवेति भावः। ननु अणुः पन्था विततः पुराणो मां स्पृष्टोऽनुवित्तो मयैव। तेन धीरा अपियन्ति ब्रह्मविदः स्वर्गं लोकमिति ऊर्ध्वं विमुक्ता इति पथ इव ऊर्ध्वदेशवर्ति-स्वर्गलोकप्राप्तिसाधनत्वं श्रूयत इति चेत् तर्हि इतस्तृतीयलोकरूपस्वर्गलोकप्राप्तिरेव ब्रह्मविद उक्ता स्याद् न तु ब्रह्मलोकप्राप्तिः। स्वर्गशब्दस्य ब्रह्मलोके लक्षणाऽऽश्रीयत इति चेत् किमर्थं लक्षणाऽऽश्रयितव्या यन्न दुःखेन संभिन्नमिति श्रुत्यनुशिष्टो निरतिशयानन्द इह स्वर्गशब्दार्थोऽस्तु ततश्च निरतिशयानन्दप्रकाशरूपं ब्रह्मैव स्वर्गलोकशब्देन प्राप्यमुक्तं भवति। स्वर्गकामो यजेतेत्यादावपि ब्रह्मानन्द एव स्वर्गशब्दार्थः स्यादिति चेद् अस्तु को दोषः। अन्तःकरणशुद्धिद्वारा कर्मणामपि ब्रह्मप्राप्तिसाधनत्वसंभवात्। यः कामयेत सर्वमिदं भवेयमित्यादिब्रह्मप्राप्तिरूप-कर्मफलश्रवणानामेवोपपादनीयत्वात् दर्शपूर्णमासादिष्वपि दिवि ज्योतिरजरमारभेता-मित्यादिमन्त्रलिङ्गैः ब्रह्मप्राप्तिफलावगमाच्च। उक्तं च वार्तिके।  
+स्वर्गोऽयमेव प्रागुक्तः स्वर्गकामवचस्यपि।  
+कर्मभिस्तदसिद्धेर्हि वेदान्तज्ञानमिष्यते ॥  
+यद्वा निरतिशयब्रह्मानन्दवाचकस्य स्वर्गशब्दस्य स्वर्गकामादिवाक्यैनैक-मन्त्रलिङ्गाद्यवगतनाकपृष्ठभोग्यसुखविशेषे लक्षणाऽस्तु तत्प्रशंसार्थं तत्र तस्य लक्षणोपपत्तेः चन्दनं स्वर्गः सूक्ष्माणि वासांसि स्वर्ग इति सुखसाधनेऽपि प्रशंसार्थं तत्प्रयोगदर्शनात्। ऐहिकसुखापेक्षया नाकलोकभोग्यसुखे नितान्तोत्कर्षसत्वेन निरतिशयसुखवाचिना तत्प्रशंसौचित्याच्च। इह तु संकोचे कारणाभावाद् मोक्षप्रकरणाच्च परमानन्द एव स्वर्गशब्दार्थो ग्राह्यः न तु कर्मवाक्येष्विव परिच्छिन्नो लक्षणीयः। तदप्युक्तं वार्तिके।  
+परमानन्द एवातः स्वर्गशब्देन गृह्यते।
+
+**मोक्षप्रकरणान्नित्यः क्रियार्थोऽतो न गृह्यते ॥ इति।**  
+एवं च मन्त्रस्यायमर्थः। अणुः सूक्ष्मः दुर्विज्ञानः विततो विस्तीर्णः विस्पष्टतरणहेतुः पन्था ज्ञानरूपब्रह्मप्राप्त्युपायः पुराणश्चिरन्तनः श्रुतिसिद्धः मां स्पृष्टः मां स्पृष्टवान् मया स्पृष्ट इति वा मया लब्ध इति यावत्। मयानुवित्तः फलपर्य्यवसायिनीं परिपाकदशामानीतः मयेति शब्दो मन्त्रदृष्टऋषिपरामर्शी। तेन धीराः प्रज्ञावन्तः अन्येऽपि ब्रह्मविदः इतः शरीरपातादूर्ध्वं स्वर्गलोकमपियन्तीति।  
+ब्रह्म वेद ब्रह्मैव भवतीत्यादिश्रुतिसामर्थ्यैरिति।  
+यद्यप्युत्क्रान्तिप्रतिषेधश्रुतिरपि टीकायां ब्रह्मशब्दलक्षणाहेतुत्वेन विवक्षितेति वक्तुं शक्यं तथाप्युत्क्रान्तिप्रतिषेधतो गत्यभावसिद्धिः प्रतिषेधादिति चेदित्यधिकरणेन लब्धेति ब्रह्म वेदेत्यादिश्रुतिसामर्थ्यमात्रमेतदधिकरणप्रदर्शनीयमिति तदुपादानम् फलान्तरवत्त्वे काम्यत्वप्रसङ्गादिति। यदि प्राधान्येन नित्यनैमित्तिकानां फलान्तराभावेऽप्यन्वाधानप्रस्तरयागादीनाम् अङ्गानां करणमन्त्रप्रकाश्यं वर्चःपुष्ट्यायुः प्रजादिकमानुषङ्गिकं फलमस्तीति तदभिप्रायेण भाष्यकारैरापस्तम्बस्मृतिरुदाहृते-त्युच्येत तदा तेषां न काम्यत्वप्रसङ्गो नाप्यनुनिष्पादिफलानुत्पत्तिरिति द्रष्टव्यम्।  
+भावस्य विनाशप्रसङ्गादित्येतत्सोपपत्तिकं व्याचष्टे-
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 एवं मार्गं निरूप्य गन्तव्यं चिन्तयति -  
 कार्यं बादरिर् अस्य गत्य्-उपपत्तेः ।
@@ -136,19 +281,34 @@ Because the (ambiguous) word Brahman is used, and because scripture speaks of go
 The opinion of the teacher Bādari is that the person, who is not a man, leads them to the lower, qualified, effected Brahman; because it is possible to go to that. For the effected Brahman which occupies a definite place can be the goal of a journey. With the highest Brahman, on the other hand, we cannot connect the ideas of one who goes, or object of going, or act of going; for that Brahman is present everywhere and is the inner Self of all.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: With regard to the text, "He escorts them to Brahman" (Ch. IV. xv. 5), the point to be considered is whether this deity escorts them to the inferior, conditioned Brahman or to the superior, unconditioned Brahman Itself.
+
+Why should such a doubt arise?
+
+On account of the use of the word Brahman and the Upaniṣadic mention of progress.
+
+Bādari: As to that, the teacher Bādari thinks that they are led to the inferior, conditioned, and qualified Brahman alone.
+
+Why?
+
+"For It can logically be the goal." For this conditioned Brahman can properly be a goal to be reached, since It has a locus. But with regard to the supreme Brahman there can be no such conceptions as an approacher, a goal, and progress towards It, for the absolute Brahman is omnipresent and is also the inmost Self of the travellers.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘स एनान्ब्रह्म गमयति’ (छा. उ. ४। १५। ५) इत्यत्र विचिकित्स्यते — किं कार्यमपरं ब्रह्म गमयति, आहोस्वित्परमेवाविकृतं मुख्यं ब्रह्मेति। कुतः संशयः ? ब्रह्मशब्दप्रयोगात् , गतिश्रुतेश्च। तत्र कार्यमेव सगुणमपरं ब्रह्म एनान्गमयत्यमानवः पुरुष इति बादरिराचार्यो मन्यते। कुतः ? अस्य गत्युपपत्तेः — अस्य हि कार्यब्रह्मणो गन्तव्यत्वमुपपद्यते, प्रदेशवत्त्वात्। न तु परस्मिन्ब्रह्मणि गन्तृत्वं गन्तव्यत्वं गतिर्वा अवकल्पते, सर्वगतत्वात्प्रत्यगात्मत्वाच्च गन्तॄणाम् ॥ ७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 परं ब्रह्म गन्तव्यम् इति पूर्व-पक्षे मार्गस्य मुक्त्य्-अर्थता कार्यं ब्रह्मेति सिद्धान्ते भोगार्थतेति मत्वा प्रथमं सिद्धान्तम् आह -  
 तत्र कार्यम् एवेति ।  
 सर्व-गतस्यापि प्रदेशान्तर-विशिष्टत्वेनाकाशस्य गन्तव्यत्वं दृष्टम् , ब्रह्मणस् तु प्रत्यक्त्वान्न कथम् अपि गन्तव्यतेत्य् अर्थः ॥७॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **कार्यम् इति ।**  
 गति-निरूपणानन्तरं गन्तव्यं निरूपयति -  
@@ -210,12 +370,37 @@ The opinion of the teacher Bādari is that the person, who is not a man, leads t
 8. And on account of (the Brahman to which the Souls are led) being qualified (in another passage).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And on account of the qualification (with respect to this Brahman in another text).
+
+विशेषितत्वात् On account of the qualification च and.
+
+"And conducts them to the worlds of Brahman" (Brih. 6. 2. 15). The plural number is not possible with respect to the Supreme Brahman, while it is possible in the case of the Saguna Brahman, which may abide in different conditions.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विशेषितत्वाच्च ॥ ८ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ऽब्रह्मलोकान् गमयतिऽ (बृ. ६-२-१९) इति श्रुत्यन्तरे बहुवचनेन गन्तव्यब्रह्मणो विशेषितत्वात् । न परस्येति चकारार्थः ।
+ननु नपुंसकशब्दस्य परस्मिन्नैव मुख्यत्वात् कथं कार्यब्रह्मणि तद्व्यपदेशः, तत्राह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+कार्यमुपासनाविषयतत्तद्गुणविशिष्टं ब्रह्म प्राप्यमस्यैव गम्यत्वोपपत्तेः। निरू(रु)पाधिकस्य नित्यप्राप्तत्वात् ऽन तस्य प्राणा उत्क्रामन्तिऽ [ बृ० ४।
+
+ऽब्रह्मलोकान्गमयति ते तेषु ब्रह्मलोकेषु पराः परावतो वसन्तिऽ [ बृ० ६।
+१४ । १] ऽतं॒दैरंमदी॒यम्॒̐ सर॒स्तदश्वत्थः सोमसवन॒स्तद॒पराजि̍ता पूर्ब्रह्म̍णः प्रभुवि̍मितꣳ हिरण्यम॒यम्ऽ [ छा० ८।
+१० । १० ] इत्यादिना च विशेषितत्वात् । परावतः पराञ्छ्रेष्ठान्स्वोपासकानवतीति
+परावन्ब्रह्मा तस्य लोकेषु । अथ वा परावतः परवन्तः पराधीना ब्रह्मानुगता इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ब्रह्म-लोकेष्व् इति बहु-वचन–लोक-शब्दाधार-सप्तमी-श्रुतिभिर् गन्तव्यस्य परस्माद् व्यावृत्तत्वाच् च न परं गन्तव्यम् इत्याह -  
 विशेषितत्वाच् चेति ।  
@@ -224,7 +409,7 @@ The opinion of the teacher Bādari is that the person, who is not a man, leads t
 न चानावृत्ति-लिङ्गात् परस्य गन्तव्यता, क्रममुक्त्या लिङ्गस्यान्यथा-सिद्धेर् इति भावः ॥८॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 कार्य-ब्रह्म गन्तव्यमित्यत्र हेत्वन्तरम् आह -  
 विशेषितेति ।
@@ -260,17 +445,22 @@ For all these reasons the leading of the souls has the lower Brahman for its goa
 [^fn_229]: 390:1 Where the term 'world' is applied to the highest Brahman.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Since in another Upaniṣadic text a specific statement is made thus, "Then a being created from the mind (of Brahman, i.e. Hiraṇyagarbha) comes and conducts them to the worlds of Brahman. They attain perfection and live in these worlds of Brahman for a great many superfine years" (Bṛ. VI. ii. 15), therefore it can be understood that the path is related to the conditioned Brahman only. For it is improper to use the plural number (in "worlds") in the case of the supreme Brahman whereas this plural number quite befits the conditioned Brahman, since there can be such a thing as difference of states in It. Even the Upaniṣadic use of the word "world", constituting a place of experience with its multiple aspects, fits in well with a conditioned entity, whereas in the other case (of the absolute Brahman) the word can be used only in a figurative sense as in such texts, "O Emperor, this is Brahmaloka (the world that is Brahman Itself)" (Bṛ. IV. iv. 23). Again, to speak in terms of a container and a thing contained (as in, "In those worlds of Brahman") hardly fits in with the supreme Brahman. Hence this escorting relates to the conditioned Brahman alone.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘ब्रह्मलोकान्गमयति ते तेषु ब्रह्मलोकेषु पराः परावतो वसन्ति’ (बृ. उ. ६। २। १५) इति च श्रुत्यन्तरे विशेषितत्वात् कार्यब्रह्मविषयैव गतिरिति गम्यते। न हि बहुवचनेन विशेषणं परस्मिन्ब्रह्मण्यवकल्पते। कार्ये तु अवस्थाभेदोपपत्तेः सम्भवति बहुवचनम्। लोकश्रुतिरपि विकारगोचरायामेव सन्निवेशविशिष्टायां भोगभूमावाञ्जसी। गौणी त्वन्यत्र ‘ब्रह्मैव लोक एष सम्राट्’ इत्यादिषु। अधिकरणाधिकर्तव्यनिर्देशोऽपि परस्मिन्ब्रह्मणि अनाञ्जसः स्यात्। तस्मात् कार्यविषयमेवेदं नयनम् ॥ ८ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यौगिक्यपि हि योग-गुणापेक्षया गौण्येव ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **ब्रह्मेति ।**  
 सूत्रं व्याचष्टे -  
@@ -301,6 +491,11 @@ For all these reasons the leading of the souls has the lower Brahman for its goa
 तस्माद् इति ॥ ८ ॥
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+मार्गनिरूपणानन्तरं प्राप्यमिदानीं निरूप्यत इति सङ्गतिः । ऽगतेरर्थवत्त्वमुभयथेऽत्यत्र ऽप्रतिषेधादिति चेदिऽत्यत्र च निर्विशेषविद्भिः प्राप्यं परं ब्रह्म नोत्क्रान्ति पूर्विकां गतिमपेक्षत इति प्रतिपादितम् । अस्मिंस्त्वधिकरणे सविशेषविद्भिः गतिपूर्वकं प्राप्यं शुद्धं परं ब्रह्मैवेति शङ्क्यते । यद्यपि सिद्धान्तेऽपि दहरादिसविशेषविद्यानिष्ठानां क्रमेण परब्रह्मप्राप्तिरवश्यम्भाविनीत्युपेत एव, तथापि अर्चिरादिना क्रमेणैव परप्राप्तिरित्यत्राशङ्का । अस्मिंश्चाधिकरणे मतान्तरकथनव्याजेन पूर्वपक्षः प्रदर्शयिष्यते । प्रथमतो मतान्तरकथनव्याजेन सिद्धान्तः प्रदर्श्यते—कार्यमेवेत्यादिना । ननु, ब्रह्मशब्दस्य विशुद्धे ब्रह्मण्येव मुख्यत्वात् ऽस एनान् ब्रह्म गमयतीऽत्यत्र न सोपाधिकब्रह्मविवक्षा । तस्य परिच्छिन्नत्वेन निरङ्कुशब्रह्मत्वायोगादित्याशङ्क्य न केवलं गत्युपपत्तय एव सोपाधिकपरतोपेयते । ब्रह्म गमयतीति छान्दोग्यपाठस्थाने बृहदारण्यके ब्रह्मलोकान् गमयतीत्यादिसमाम्नानादपीत्याह—विशेषसत्त्वाच्चेति । ननु, लोकपदं न परब्रह्मविवक्षाविरोधि । ब्रह्मैव लोक इति कर्मधारयसम्भवात् इत्याशङ्क्य तथासति बहुवचनमनुपपन्नं स्यात् । ब्रह्मण एकत्वादित्याह— बहुवचनेनेति । तथा चार्चिरादिभोगस्थानभूतलोकविशेषप्राप्तेरवगमात् लोकविशेषोपाधिकब्रह्मणा सह भोगसाम्यमेव सविशेषनिष्ठैः प्राप्यं, न तु परामृतमिति भावः । गौणी त्वन्यत्रेति । लोकयत इति लोकः प्रकाशरूप इति यौगिकीति भावः ।
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 "पिरह्मलोगङ्गळै अडैविक्किऱाऩ्। अवर्गळ् अन्द पिरह्म लोगङ्गळिल् तीर्क्कायुसुळ्ळ पिरह्माविऩ् नीण्ड आयुट्कालम् वसिक्किऱार्गळ्" (पिरुहत्।VI-२-१५) ऎऩ्ऱु वेऱु सुरुदियिल् “कुऱिप्पिट्टिरुक् किऱबडियालुम्' अडैदल् कार्य पिरह्मत्तैये विषय मायुळ्ळदु ऎऩ्ऱु तॆरिगिऱदु। पलदैक् कुऱिप्पिडुम् सॊल्लाल् कुऱिप्पिडुवदु परप्पिरह्मत्तिल् पॊरुन्दा तल्लवा? कार्य पिरह्मत्तिलो निलैगळुडैय वेऱ्ऱुमै पॊरुन्दुमागैयाल्, पलवॆऩ्ऱु सॊल्वदु सम्बविक्कुम्। “लोगम्” ऎऩ्ऱ वार्त्तैयुम्गूड माऱुदलै विषयीगरिक्किऱ अमैप्पुडऩ्गूडिय पोग स्ताऩत्तिल् पॊरुन्दक्कूडियदु। मऱ्ऱविडङ्गळिलो कुणत्तिऩाल् सॊल्लप्पडुवदुदाऩ्। "हे, अरसऩे इन्द लोगम् पिरह्ममे" ऎऩ्ऱदु पोल, आदारमा यिरुप्पदु मेलालिरुप्पदु ऎऩ्ऱु (एऴाम् वेऱ्ऱुमैयाल्) कुऱिप्पिट्टिरुप्पदुम् मेलाऩ पिरह्मत्तिल् पॊरुत्त मल्लाददागुम्। आगैयाल् इन्द कॊण्डु पोय्च् चेर्प्पदु कार्य पिरह्मत्तैये विषयमायुळ्ळदु।
@@ -321,12 +516,17 @@ But even on this interpretation the word 'Brahman' is inappropriate, as it has b
 To this objection the next Sūtra replies.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: The word Brahman cannot be used even for the conditioned Brahman inasmuch as it was established earlier in the First Chapter that Brahman is the cause of the origin etc. of the whole universe (I. i. 1).
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु कार्यविषयेऽपि ब्रह्मशब्दो नोपपद्यते, समन्वये हि समस्तस्य जगतो जन्मादिकारणं ब्रह्मेति स्थापितम् — इत्यत्रोच्यते —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 ब्रह्म-शब्द-श्रुति-विरोधं शङ्कते -  
@@ -339,6 +539,13 @@ To this objection the next Sūtra replies.
 **अत्रेति ।**  
 सूत्रेण परिहरति -  
 अत्रेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+ननु कार्यविषयेऽपि ब्रह्मशब्दो नोपपद्यते, समन्वये हि समस्तस्य जगतो जन्मादिकारणं ब्रह्मेति स्थापितम्—इत्यतोच्यते— प्रकटार्थविवरणम् तादात्म्यलक्षणा वा? नाद्यः, सर्वगतत्वात् सदासंयोगात्; नापि द्वितीयः, प्रत्यगात्मत्वात् गन्तॄणां पूर्वमेव तादात्म्यसिद्धेरित्यर्थः ॥
+
+इतश्च कार्यब्रह्मविषया गतिरित्याह—विशेषितत्वाच्चेति ॥ ननु वाजसनेयके श्रूयमाणं बहुवचनं कार्यपक्षे वा कथं भवतीत्याशङ्कयाह—कार्ये त्विति ॥ भोगभूमिवाचकलोकश्रुतेश्च कार्यमेव गन्तव्यमित्याह—लोकश्रुतिरपीति ॥ लोक्यते ज्ञायते मुमुक्षुभिरिति यौगिकत्वमुक्तम्; ते तेषु ब्रह्मलोकेषु वसन्तीत्याश्रयाश्रयिभावोऽपि परब्रह्मणि मुख्यो नोपपद्यत इत्याह—अधिकरोति ॥ उत्तरसूत्रनिरस्याशङ्कामाह — ननु कार्यविषयेऽपीति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -359,9 +566,37 @@ To this objection the next Sūtra replies.
 9. But on account of its proximity (to the higher Brahman) there is designation (of the lower Brahman) as that.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: As to that the answer is:
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+But on account of the nearness (of the Saguna Brahman to the Supreme Brahman, it is) designated as that (Supreme Brahman).
+
+सामीप्यात् On account of the nearness तु but तद्व्यपदेशः (its) designation as that.
+
+‘But’ sets aside any doubt that may arise on account of the word ‘Brahman’ being used for the Saguna Brahman in the Chhāndogya text. This designation, the Sutra says, is because of the nearness of the Saguna Brahman to the Supreme Brahman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सामीप्यात्तु तद्व्यपदेशः ॥ ९ ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+तुश्चोद्यनिरासार्थः । परमेव हि ब्रह्म सत्यकामत्वादिभिर्युक्तं कार्यं ब्रह्मेति कथ्यते । तथा च कार्यब्रह्मणः कारणब्रह्मसामीप्यात् कारणे मुख्यस्य ब्रह्मशब्दस्य कार्यें व्यपदेशो लक्षणया प्रयोग इत्यर्थः, मुख्याभावादिति भावः ।
+ननु कार्यब्रह्मप्राप्तौ ऽतेषां न पुनरावृत्तिःऽ (बृ. ६-२-१५) इ(तरथा?ति) श्रुतिविरोधः । तत्राह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+यद्यपि ब्रह्मशब्दोऽनवच्छिन्ने ब्रह्मणि मुख्यस्तथाऽपि वास्तवतदभेदरूपात्सामीप्यादन्यथोक्तानुपपत्तेश्च ऽ स एतान्ब्रह्म गमयति ऽ [ छा० ४ ।
+१५ । ५ ] इत्यत्र तस्य सोपाधिकस्यैव व्यपदेशः । यद्वा सोपाधिकस्य पश्चान्निरुपाधिप्रापकत्वेन तत्सामीप्यात्तत्रे तद्व्यपदेशस्तदभेदोपचारः ।
+नन्वेवम् ऽएतेन प्रतिपद्यमाना इमं मानवमावर्तं नाऽऽवर्तन्तेऽ [ छा० ४ ।
+१५ । ५ ] ऽ तेषामिह न पुनरावृत्तिः ऽ [ बृ० ६ ।
 </details>
 </details>
 
@@ -382,12 +617,17 @@ The word 'but' indicates the setting aside of the doubt.
 As the lower Brahman is in proximity to the higher one, there is nothing unreasonable in the word 'Brahman' being applied to the former also. For when the higher Brahman is, for the purposes of pious meditation, described as possessing certain effected qualities--such as consisting of mind and the rest--which qualities depend on its connexion with certain pure limiting adjuncts; then it is what we call the lower Brahman.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The word "but" is used for removing the objection. Since the inferior Brahman is very close to the supreme Brahman, the use of the word Brahman with regard to the former creates no difficulty. The established practice is that the supreme Brahman Itself is called the inferior Brahman when It is conditioned by the pure adjuncts and is taught as though possessed of the attributes of being identified with the mind and such other features of creation for the sake of meditation by some aspirants under certain circumstances.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तुशब्द आशङ्काव्यावृत्त्यर्थः। परब्रह्मसामीप्यात् अपरस्य ब्रह्मणः, तस्मिन्नपि ब्रह्मशब्दप्रयोगो न विरुध्यते। परमेव हि ब्रह्म विशुद्धोपाधिसम्बन्धं क्वचित्कैश्चिद्विकारधर्मैर्मनोमयत्वादिभिः उपासनाय उपदिश्यमानम् अपरमिति स्थितिः ॥ ९ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 मनोमयत्वादयः कल्पनाः कार्याः ।  
 कार्यत्वाद् अविशुद्धा अपि श्रेयो-हेतुत्वाद् विशुद्धाः ।  
@@ -396,7 +636,7 @@ As the lower Brahman is in proximity to the higher one, there is nothing unreaso
 यस्य ब्रह्मणो नामाभिधानं यश इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तुशब्द इति ।**  
 मुख्यार्थायोगे यौगिकतयापि ब्रह्म-पदं नेयम् इति मत्वा व्याचष्टे -  
@@ -406,6 +646,16 @@ As the lower Brahman is in proximity to the higher one, there is nothing unreaso
 अविरोधं साधयति -  
 परमेवेति ।  
 विशुद्धोपाधि-सम्बन्धं सात्त्विकोपाधि-विशिष्टम् इति यावत् ॥ ९ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+अपरब्रह्मणः लोकविशेषोपाधिकस्येति यावत् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+तुशब्द आशङ्काव्यावृत्त्यर्थः; परब्रह्मसामीप्यात् अपरस्य ब्रह्मणः, तस्मिन्नपि ब्रह्मशब्दप्रयोगो न विरुध्यते । परमेव हि ब्रह्म विशुद्धोपाधिसंबन्धं क्वचित्कैश्चिद्विकारधर्मैर्मनोमयत्वादिभिः उपासनाय उपदिश्यमानम् अपरमिति स्थितिः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -438,12 +688,19 @@ But with the assumption of the lower Brahman there does not agree what scripture
 To this objection we make the following reply.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: On the supposition that the aspirants reach the conditioned Brahman, their non-return, as mentioned in the Upaniṣad, becomes untenable; for unless it be in the supreme Brahman there can be no such thing as eternal existence. As a matter of fact, the Upaniṣads show that an aspirant who goes along the path of the gods, does not return: "Those going by this path never return to this human cycle of birth and death" (Ch. IV. xv. 5), "For them there is no return here" (an echo of Bṛ. VI. ii. 15), "Going up through that nerve one attains immortality" (Ka. II. iii. 16, Ch. VIII. vi. 6).
+
+Vedāntin: To this we say,
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु कार्यप्राप्तौ अनावृत्तिश्रवणं न घटते। न हि परस्माद्ब्रह्मणोऽन्यत्र क्वचिन्नित्यतां सम्भावयन्ति। दर्शयति च देवयानेन पथा प्रस्थितानामनावृत्तिम् — ‘एतेन प्रतिपद्यमाना इमं मानवमावर्तं नावर्तन्ते’ (छा. उ. ४। १५। ५) इति, ‘तेषामिह न पुनरावृत्तिरस्ति — ‘तयोर्ध्वमायन्नमृतत्वमेति’ (छा. उ. ८। ६। ६) (क. उ. २। ३। १६) इति चेत्; अत्र ब्रूमः —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 ब्रह्म-शब्दस्य मुख्यार्थ-ग्रहे बहुतर–कार्य-लिङ्ग-भङ्गवत् कार्य-ग्रहे ऽपि तुल्यानावृत्ति-श्रुत्य्-अनुपपत्तिर् इति शङ्कते -  
@@ -460,6 +717,15 @@ To this objection we make the following reply.
 **अत्रेति ।**  
 क्रममुक्त्य्-अभिप्रायम् अनावृत्ति-श्रवणम् इति सूत्रेण प्रत्याह -  
 अत्रेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+ननु कार्यप्राप्तौ अनावृत्तिश्रवणं न घटते; न हि परस्माद्ब्रह्मणोऽन्यत्र क्वचिन्नित्यतां संभावयन्ति ; दर्शयति च देवयानेन पथा प्रस्थितानामनावृत्तिम्—‘‘एतेन प्रतिपद्यमाना इमं मानवमावर्तं नावर्तन्ते ’’ इति, तेषामिह न पुनरावृत्तिरस्ति—‘‘तयोर्ध्वमायन्नमृतत्वमेति ’’ इति च ; अत ब्रूमः—
+
+कार्यब्रह्मलोकप्रलयप्रत्युपस्थाने सति तत्रैव उत्पन्नसम्यग्दर्शनाः प्रकटार्थविवरणम् सामीप्यात्तु तद्व्यपदेशः ॥ यथा ‘अयो दहति’ इति दाहकसन्निधानादयःपिण्डेऽपि दग्धृत्वं व्यपदिश्यते, तथा परब्रह्मसन्निधानाल्लक्षणया कार्ये व्यपदेशोऽपि न विरुध्यते, मुख्यार्थपरिग्रहे बहुतरकार्यलिङ्गभङ्गप्रसङ्गादित्याह—सामीप्यादिति ॥
+
+तर्हि कार्यपरिग्रहेऽपि अमृतत्वश्रवणं विरुध्यत इत्याह— ननु कार्यप्राप्ताविति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -480,12 +746,33 @@ To this objection we make the following reply.
 10. On the passing away of the effected (world of Brahman) (the souls go) together with the ruler of that (world) to what is higher than that; on account of scriptural declaration.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+On the dissolution of the Brahmaloka (the souls attain), along with the ruler of that world, what is higher than that (i.e. the Supreme Brahman), on account of the declaration of the Sruti.
+
+कार्य-अत्यये On the dissolution of the Brahmaloka तत्-अध्यक्षेण सह along with the ruler of that world (i.e. Saguna Brahman) अतः परम् higher than that (i.e. the Supreme Brahman) अभिधानात् on account of the declaration of the Sruti.
+
+If the souls going by the path of the gods reach the Saguna Brahman, then how can a statement like “They no more return to this world” (Brih. 6. 2. 15) be made with respect to them, as there can be no permanency anywhere apart from the Supreme Brahman? This Sutra explains it saying that at the dissolution of the Brahmaloka the souls, which by that time have attained Knowledge, along with the Saguna Brahman attain what is higher than the Saguna Brahman, i.e. the Supreme Brahman. So the Sruti texts declare.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कार्यात्यये तदध्यक्षेण सहातः परमभिधानात् ॥ १० ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+कार्यब्रह्मलोकस्यात्यये नाशे सति तद्ध्यक्षेण तल्लोकस्वामिना हिरण्यगर्भेण सह अतः कार्यात् ब्रह्मणः परं ब्रह्म प्राप्नुवन्ति उपपन्नसाक्षात्कारा विद्वांस इत्यनावृत्तिश्रुत्यभिधानादवगन्तव्यामित्यर्थः ।
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+अभिधानादुक्तश्रुतेरतः कार्यब्रह्मणः परं ब्रह्म प्राप्यमिति यल्लभ्यते तत्कार्यस्य ब्रह्मलोकस्यात्यये प्रलये तदध्यक्षेण हिरण्यगर्भेण सह न तु द्रागेव तत्र तेषां भोगश्रुतेरमृतत्वाप्तिहेतुतत्त्वज्ञानार्थं तल्लोके वेदान्तश्रवणाद्यपेक्षणाच्च । अत एव ऽ आयन्नमृतत्वमेति ऽ इत्यत्र वर्तमानत्वमविवक्षितमायनामृतत्वाप्त्योरेककर्तृकत्वमात्रस्य विवक्षितत्वात् । तस्मात्कार्यब्रह्मणो गम्यत्वेऽप्यनावृत्त्यमृतत्वाप्तिश्रुतीनामविरोधः ।
+१ ] इत्युपक्रम्य ऽ एतान्ब्रह्म गमयति ऽ [ छा० ५ ।
+२ ] इत्युक्तेः ऽन तत्र दक्षिणा यन्ति नाविद्वांसस्तपस्विनः ऽ इति श्रुत्यन्तरमनुरुध्य श्रद्धात्तपःशब्दयोर्विद्यावन्मात्रपरत्वनिर्णयात्प्रतीकोपासकानामपि ब्रह्मलोकाप्तिरावश्यकी, अन्यथा तेषां विद्युल्लोकपर्यन्तगमनसिद्धान्तस्यापि दुर्लभत्वात्तत्राऽऽहतत्क्रतुश्चेति । ऽतं यथा यथोपासते तदेव भवन्ति ऽ इतिश्रुतेस्तस्मिन्कार्यब्रह्मणि क्रतुरुपासनं यस्य स एव तत्प्राप्तुमर्हति न तु तत्त्वेन मनआदेरुपासकः । चो हेतौ । तथा चोक्तश्रुतावेतानित्यस्य प्राधान्येन प्रक्रान्तपञ्चाग्निविदामेव परामर्शकत्वात् ऽ तद्वारोहन्ति यत्र कामाः परा गताः ऽ ऽ न तत्र दक्षिणा यन्ति ऽ इत्यादिसामान्यश्रुतेरपि तत्क्रतुन्यायमनुरुध्य देवयानारोहमात्रपरत्वेन प्रतीकोपासकानां न ब्रह्मलोकाप्तिरपि तु सामान्यश्रुत्यनुरुद्धविद्युल्लोकान्तर्गतमार्गाभिधायिच्छान्दोग्यश्रुतिबलाद्विद्युल्लोकपर्यन्तमेवयानारोहणम् । पञ्चाग्निविदां तु ब्रह्मलोकाप्तेर्वाचनिकत्वेन न तत्क्रतुन्यायबाध्यता । दक्षिणा दक्षिणा युक्तकर्मानुष्ठायिनः ।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **कार्येति ।**  
 सूत्राक्षराणि योजयति -  
@@ -494,6 +781,13 @@ To this objection we make the following reply.
 **नहीति ॥ १० ॥**  
 साक्षाद् एव ब्रह्म-प्राप्त्यानावृत्ति-सिद्धौ किम् इति परम्पराश्रयणं, तत्राह -  
 नहीति ॥ १० ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+कार्यात्यये तदध्यक्षेण सहातः परमभिधानात् ॥ क्रममुक्त्यभिप्रायेण अमृतत्वश्रवणं घटत इत्याह सूत्रेण—कार्यात्यय इति ॥
+
+भाष्यम्
 </details>
 </details>
 
@@ -512,9 +806,19 @@ To this objection we make the following reply.
 When the reabsorption of the effected Brahman world draws near, the souls in which meanwhile perfect knowledge has sprung up proceed, together with Hiraṇyagarbha the ruler of that world, to 'what is higher than that i.e. to the pure highest place of Vishnu. This is the release by successive steps which we have to accept on the basis of the scriptural declarations about the non-return of the souls. For we have shown that the Highest cannot be directly reached by the act of going.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The idea conveyed is that when the time for the final dissolution of the world of the inferior Brahman is imminent, the aspirants who have acquired full realization there itself attain thereafter, along with Hiraṇyagarbha, the ruler of that world, the supreme state of Viṣṇu which is absolutely pure. This kind of liberation by stages has to be admitted on the strength of the Upaniṣadic texts speaking of non-return etc. For we established earlier that it is incomprehensible that the supreme Brahman should be reached by any process of moving forward.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कार्यब्रह्मलोकप्रलयप्रत्युपस्थाने सति तत्रैव उत्पन्नसम्यग्दर्शनाः सन्तः, तदध्यक्षेण हिरण्यगर्भेण सह अतः परं परिशुद्धं विष्णोः परमं पदं प्रतिपद्यन्ते — क्रममुक्तिः अनावृत्त्यादिश्रुत्यभिधानेभ्योऽभ्युपगन्तव्या। न ह्यञ्जसैव गतिपूर्विका परप्राप्तिः सम्भवतीत्युपपादितम् ॥ १० ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+परब्रह्मप्राप्तिरिति पदाध्याहारेण सूत्रं व्याचष्टे—परिशुद्धं विष्णोः परमं पदमिति ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -535,12 +839,31 @@ When the reabsorption of the effected Brahman world draws near, the souls in whi
 11. And on account of Smr̥ti.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And on account of the Smriti (texts supporting this view).
+
+स्मृतेः On account of the Smriti च and.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्मृतेश्च ॥ ११ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ऽब्रह्मणा सह ते सर्वे सम्प्राप्ते प्रतिसञ्चरे । परस्यान्ते कृतात्मानः प्रविशन्ति परं पदम्ऽ इति स्मृतेरपि ब्रह्मलोकं प्राप्ताः क्रमेण मुक्तिं प्राप्नुवन्तीत्यवगन्तव्यमित्यर्थः ।
+इत्थं सिद्धान्तमभिधाय पूर्वपक्षमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+ऽ ब्रह्मणा सह ते सर्वे संप्राप्ते प्रतिसंचरे । परस्यान्ते कृतात्मानः प्रविशन्ति परं पदम् ऽ इति स्मृतेरप्येतदर्थनिश्चयः । प्रतिसंचरे प्रलये ।
+दूषयितुं जैमिनेः पूर्वपक्षं सूचयति-
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 क्रममुक्तौ स्मृतिं प्रमाणयति -  
 स्मृतेश् चेति ।
@@ -567,12 +890,19 @@ Smr̥ti also agrees with this view; cp. the following passage, 'When the pralaya
 The final conclusion (siddhānta) therefore is that the going of the souls, of which scripture speaks, has for its goal the effected Brahman.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The Smṛti also confirms this view: "When the time of final dissolution comes at the close of the life of Hiraṇyagarbha, all of them, with enlightenment already attained, enter into the supreme state along with Hiraṇyagarbha" (Kūrma-Purāṇa, Pūrva-bhāga, XII. 269). Hence the conclusion is that the Upaniṣadic mention about the progress (along a path) relates to the conditioned Brahman.
+
+Doubt: What was the objection in the background, in answer to which the conclusion is presented in the aphorisms starting with, "Bādari thinks that they are led to the conditioned Brahman" etc. (IV. iii. 7)?
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्मृतिरप्येतमर्थमनुजानाति — ‘ब्रह्मणा सह ते सर्वे सम्प्राप्ते प्रतिसञ्चरे। परस्यान्ते कृतात्मानः प्रविशन्ति परं पदम्’ इति। तस्मात्कार्यब्रह्मविषया एव गतिश्रुतयः इति सिद्धान्तः ॥ ११ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 प्रतिसञ्चरो महा-प्रलयः, तस्मिन् प्राप्ते परस्य हिरण्य-गर्भस्यान्ते समष्टि-लिङ्ग-शरीर-रूप-विकारावसाने ब्रह्म-लोक-निवासिनः कृतात्मानः शुद्ध-धियस् तत्रोत्पन्न-सम्यग्धियः सर्वे ब्रह्मणा मुच्यमानेन सह परं पदं प्रविशन्तीति योजना ।  
 एवं सिद्धान्तम् उक्त्वा तेन निरस्तं पूर्व-पक्षम् आह -  
@@ -580,7 +910,7 @@ The final conclusion (siddhānta) therefore is that the going of the souls, of w
 दहर-विद्यायां कठ-वल्लीषु पर-ब्रह्म-प्रकरणे च तयोर्ध्वम् आयन्न् इति गतिर् दर्शिता ॥१३॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **स्मृतिर् इति ।**  
 तामेवोदाहरति -  
@@ -594,6 +924,16 @@ The final conclusion (siddhānta) therefore is that the going of the souls, of w
 **दर्शनाच् चेति ।**  
 इतश् च मुख्यम् एव ब्रह्म गन्तव्यम् इत्याह -  
 दर्शनाच् चेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रतिसञ्चरे ब्राह्मप्रलये, कृतात्मानः साक्षात्कृतनिरुपाधिकात्मानः, परस्य ब्रह्मणः, अन्ते देहावसाने ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+स्मृतिरप्येतमर्थमनुजानाति—
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -615,6 +955,11 @@ The final conclusion (siddhānta) therefore is that the going of the souls, of w
 But what is the primā facie view, with regard to which this final conclusion has been established in Sutras 7-11?
 
 This required primā facie view is now set forth in the following Sūtras.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+That objection is now being shown by the aphorisms themselves.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -640,12 +985,34 @@ This required primā facie view is now set forth in the following Sūtras.
 12. To the highest (Brahman) (the souls are led); Jaimini (opines); owing to this being the principal sense (of the word 'Brahman').
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+The Supreme (Brahman) (is attained by the souls going by the path of the gods), (so says) Jaimini, on account of that being the primary meaning (of the word 'Brahman').
+
+परम् : The Supreme (Brahman) जैमिनिः (so says) Jaimini मुख्यत्वात् on account of that being the primary meaning (of the word 'Brahman').
+
+Sutras 12-14 give a prima facie view of the matter.
+
+Jaimini thinks that the word 'Brahman' in the Chhândogya text refers to the Supreme Brahman, as that is the primary meaning of the word.
+</details>
+
 <details><summary>मूलम्</summary>
 
 परं जैमिनिर्मुख्यत्वात् ॥ १२ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+नपुंसकब्रह्मशब्दस्य परस्मिन्नैव मुख्यत्वात् परमेव ब्रह्म गमयत्यमानव इति जैमिनिराचार्यो मन्यत इत्यर्थः ।
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+ऽब्रह्म गमयति ऽ [ छा० ४ ।
+१५ । ५ ] इत्यत्र गम्यं परं निरुपाधिकमेव तत्रैवानवच्छिन्नबोधकब्रह्मशब्दस्य मुख्यत्वादिति जैमिनिर्वक्ति ।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **कमिति ।**  
 उत्तर-सूत्राण्याकाङ्क्षा-पूर्वकम् अवतारयति -  
@@ -671,12 +1038,19 @@ This required primā facie view is now set forth in the following Sūtras.
 The teacher Jaimini is of opinion that the passage, 'He leads them to Brahman,' refers to the highest Brahman. For the highest Brahman constitutes the principal, primary sense, of the word 'Brahman,' which denotes the lower Brahman only in a secondary, metaphorical way. And where both senses are possible, the primary sense has to be preferred.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+But the teacher Jaimini thinks that in the text, "He escorts them to Brahman" (Ch. IV. xv. 6), what is meant is that he leads them to the supreme Brahman Itself.
+
+Why so? Since "that is the primary sense"; for the supreme Brahman is the primary meaning of the word "Brahman", the inferior one being its secondary meaning. And as between the primary and secondary meanings, one readily understands the primary one alone.
+</details>
+
 <details><summary>मूलम्</summary>
 
 जैमिनिस्त्वाचार्यः‘स एनान्ब्रह्म गमयति’ (छा. उ. ४। १५। ५) इत्यत्र परमेव ब्रह्म प्रापयतीति मन्यते। कुतः ? मुख्यत्वात्। परं हि ब्रह्म ब्रह्मशब्दस्य मुख्यमालम्बनम् , गौणमपरम्; मुख्यगौणयोश्च मुख्ये सम्प्रत्ययो भवति ॥ १२ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **जैमिनिस्त्विति ।**  
 तत्र प्रतिज्ञांं विभजते -  
@@ -693,6 +1067,16 @@ The teacher Jaimini is of opinion that the passage, 'He leads them to Brahman,' 
 **मुख्येति ॥ १२ ॥**  
 गौणस्यापि मुख्यवद् ब्रह्म-शब्दालम्बनत्वम् इष्टम् अविशेषाद् इत्याशङ्क्याह -  
 मुख्येति ॥ १२ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+परमेव ब्रह्म प्रापयतीति मन्यत इति । न च परस्य ब्रह्मणस्स्वरूपभूतत्वेन नित्यसन्निहिततया न गत्यपेक्षेति वाच्यम् । शास्त्रबलेनार्चिरादिना ब्रह्मलोकं गत्वा अविद्यां विधूय स्वरूपेणावस्थितो भवतीति कल्पनोपपत्तेः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+जैमिनिस्त्वाचार्यः ‘‘स एनान्ब्रह्म गमयति’’ इत्यत्र परमेव ब्रह्म प्रापयतीति मन्यते; कुतः ? मुख्यत्वात् । परं हि ब्रह्म ब्रह्मशब्दस्य मुख्यमालम्बनम्, गौणमपरम्, मुख्यगौणयोश्च मुख्ये संप्रत्ययो भवति ॥ प्रकटार्थविवरणम् स्मृतेश्च ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -713,15 +1097,34 @@ The teacher Jaimini is of opinion that the passage, 'He leads them to Brahman,' 
 13. And because scripture declares that.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And because the Sruti declares that.
+
+दर्शनात् On account of the Sruti texts च and.
+
+"Going upwards by that he reaches immortality" (Chh. 8. 6. 6; Kath. 2. 6. 16). This text says that the soul which passes out of the body by the nerve Sushumnâ reaches immortality, and this can be attained only in the Supreme Brahman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 दर्शनाच्च ॥ १३ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ऽतयोर्ध्वमायन्नमृतत्वमेतिऽ (छा. ८-६-६ । क. ६. १६) इति मुक्तेर्गतिपूर्वैकत्वदर्शनाच्च परमेव गमयतीत्यर्थः ।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 दर्शनं विभजते -  
 तयेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् दर्शनाच्च ॥
 </details>
 </details>
 
@@ -744,12 +1147,17 @@ The teacher Jaimini is of opinion that the passage, 'He leads them to Brahman,' 
 The text, 'Going upwards by that he reaches immortality,' declares that immortality is reached by going. But immortality is possible only in the highest Brahman, not in the effected one, because the latter is transitory. So scripture says, 'Where one sees something else, that is little, that is mortal' (Cḥ. Up. VII, 24, 1). According to the text of the Kaṭḥa-upanishad also the going of the soul is towards the highest Brahman; for after the highest Brahman has been introduced there as general subject-matter--in the passage, 'That which thou seest,' &c., I, 2, 14, no other kind of knowledge is taken up later on.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+And the text, "Going up through that nerve, one gets immortality" (Ka. II. iii. 16, Ch. VIII. vi. 6), shows that immortality is preceded by moving forward; and immortality is logically possible in the supreme Brahman, but not so in the conditioned Brahman, that being subject to destruction. For the Upaniṣadic text runs thus, "Again, that in which one perceives a second entity is limited, it is mortal" (Ch. VII. xxiv. 1). This movement is mentioned in the Kaṭha Upaniṣad in connection with the supreme Brahman; for no other knowledge is presented in that context, the topic of the supreme Brahman alone having been mooted with the text, "that which is different from virtue, different from vice" etc. (Ka. I. ii. 14).
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘तयोर्ध्वमायन्नमृतत्वमेति’ (छा. उ. ८। ६। ६) (क. उ. २। ३। १६) इति च गतिपूर्वकममृतत्वं दर्शयति। अमृतत्वं च परस्मिन्ब्रह्मण्युपपद्यते, न कार्ये, विनाशित्वात्कार्यस्य — ‘अथ यत्रान्यत्पश्यति … तदल्पं … तन्मर्त्यम्’ (छा. उ. ७। २४। १) इति वचनात्। परविषयैव च एषा गतिः कठवल्लीषु पठ्यते; न हि तत्र विद्यान्तरप्रक्रमोऽस्ति — ‘अन्यत्र धर्मादन्यत्राधर्मात्’ (क. उ. १। २। १४) इति परस्यैव ब्रह्मणः प्रक्रान्तत्वात् ॥ १३ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अमृतत्वं चेति ।**  
 आपेक्षिकं तत्-पक्षान्तरे ऽपि स्याद् इत्याशङ्क्य मुख्य-सम्भवे नैवमित्याह -  
@@ -766,6 +1174,16 @@ The text, 'Going upwards by that he reaches immortality,' declares that immortal
 **नहीति ॥ १३ ॥**  
 कथम् एतज् ज्ञातम् इत्याशङ्क्य प्रकरण-सामर्थ्याद् इत्याह -  
 नहीति ॥ १३ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+कठवल्लीषु पठ्यत इति । ऽशतं चैका च हृदयस्य नाड्यऽ इति वाक्यं हि कठवल्लीष्वपि पठ्यते । ननु नेदं प्रकृतोपन्यासार्हम् । अत्र हि सविशेषविद्यानां परप्रापकत्वं जैमिनिमते विवक्षितं, न तु निर्विशेषविद्याया गतिसापेक्षत्वम् । निर्विशेषविद्यायां गत्यपेक्षायाः प्रागेव निरस्तत्वादिति चेत्, उच्यते—सविशेषविद्यानामर्चिरादिना परप्रापकत्वं परस्य सर्वगततया अनुपपन्नमिति शङ्कायां यथा निर्विशेषविषयविद्यायाः परप्रापकत्वेन सम्मताया गत्यपेक्षा कठवल्लीपर्यालोचनया, एवं सविशेषविद्याया अपि किं न स्यादित्यभिप्रायः । निर्विशेषविद्याया गत्यपेक्षत्वे निराकृतेऽपि कठवल्लिगतस्य गतिवाक्यस्य गतिं प्रसङ्गाद्वक्तुमयमुपक्षेपः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+अमृतत्वफलश्रवणलिङ्गबलेनापि परमेव ब्रह्म गन्तव्यमित्याह—तयोर्ध्वमायन्निति ॥ प्रकरणादपि परब्रह्मविषयत्वं गतेरित्याह — परविषयैव चैषेति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -786,12 +1204,43 @@ The text, 'Going upwards by that he reaches immortality,' declares that immortal
 14. And the intention of entering (can) not (be referred) to the effected (Brahman).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And the desire to attain Brahman (which an Upâsaka has at the time of death can) not (be with respect to) the Saguna Brahman.
+
+न Not च and कार्ये in the Saguna Brahman प्रतिपत्ति-अभिसंधि: the desire to attain Brahman.
+
+"I come to the assembly-house of Prajâpati" (Chh. 8. 14. 1). This desire to attain 'the house' cannot be with respect to the Saguna Brahman, but is appropriate only with respect to the Supreme Brahman. For the text quoted says earlier, "And that within which these (names and forms) are contained is Brahman," where the Supreme Brahman is referred to.
+
+Sutras 12-14 give the opponent's view against what has been said in Sutras 7-11. The arguments of Sutras 12-14 are refuted thus: The Brahman attained by those who go by the path of the gods cannot be the Supreme Brahman. They attain only the Saguna Brahman. The Supreme Brahman is all-pervading, the Inner Self of all. Such a Brahman cannot be attained, for It is the Self of everyone. Journey or attainment is possible only where there is difference, where the attainer is different from the thing attained. What is called realization of the Supreme Brahman is nothing but the removal of ignorance about It. In such a realization there is no going or attaining. When the ignorance is removed Brahman manifests Itself. But the attainment of Brahman spoken of in the texts connected with the path of the gods is not merely the removal of ignorance but actual. Such an attainment is not possible with respect to the Supreme Brahman. Again the passage, "I enter the assembly-house of Prajâpati," etc., can be separated from what precedes and be connected with the Saguna Brahman. The fact that Chh. 8. 14. 1 says, "I am the glory of the Brâhmanas, of the kings" cannot make it refer to the Nirguna Brahman, for the Saguna Brahman can also be said to be the Self of all, as we find in texts like, "He to whom all works, all desires belong" etc. (Chh. 3. 14. 2). The reference to the journey to Brahman, which belongs to the sphere of relative knowledge, in a chapter which deals with Supreme Knowledge is only by way of glorification of the latter. Therefore the view expressed in Sutras 7-11 by Bâdari is the correct one.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न च कार्ये प्रतिपत्त्यभिसन्धिः ॥ १४ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ऽप्रजापतेः सभां वेश्म प्रपद्येऽ (छा ८-१४-१) इत्ययं प्रतिपत्त्यभिसन्धिर्वेश्मप्राप्तिसङ्कल्पो न कार्ये कार्यब्रह्मविषयको न भवति, अपि तु परब्रह्मविषयक एव। ऽते यदन्तरा तद्ब्रह्मऽ इति परस्यैव प्रकृतत्वादिति पूर्वः पक्षः। अस्मिन् पूर्वपक्षे ऽमुख्यत्वाद्ऽ ऽदर्शनाच्चेऽति हेतुद्वयमपार्गेवादूषि। प्रकरणाद्वेश्मप्राप्तिसङ्कल्पः परविषय इति, तन्न, ऽप्रजापतेः सभां वेश्म प्रपद्येऽ इति वाक्यश्रुतिभ्यां दुर्बलप्रकरणविच्छेदेन वेश्मप्राप्तिसङ्कल्पस्य कार्यब्रह्मविषयकत्वावगमाद्, अतः कार्यब्रह्मैव गन्तव्यमिति सिद्धम् ।
+६ अप्रतीकालम्बनाधिकरणम्
+इत्थमर्चिरादिगन्तव्यं निरूप्य गन्तॄणां बुद्धिस्थत्वाद् बुद्धिस्थत्वसङ्गत्या तान् निरूपयितुमिदमाह—
+
+अत्र पूर्वपक्षे उपासकमात्रस्योत्तरमार्गसिद्धिः। सिद्धान्ते तूभयथाभावसिद्धिरिति फलभेदः। किममानवः पुरुषः सर्वानुपासकान् ब्रह्मलोकं नयति उताप्रतीकालम्बनानिति सन्देहे नियामकाभावात् सर्वानिति पूर्वः पक्षः। सिद्धान्तस्तु अप्रतीकालम्बनान् प्रतीकोपासकभिन्नानुपासकान् नयत्यमानव इति बादरायण आचार्यो मन्यते। ननु तर्हि ऽअनियमः सर्वासाम्ऽ (ब्र. ३-३-३१) इत्यत्र सर्वोपासनेषु मार्गोपसंहारः कृतः। तद्विरोध इत्यत आह—उभयथादोषात्। कांश्चिदुपासकान् नयति कांश्चिन्नेत्युभयथाभ्युपगमे अदोषाद् दोषाभावाद्, अनियमन्यायस्य प्रतीकभिन्नविषयकत्वान्न तद्विरोधः। अत्र नियामकमाह—तत्क्रतुश्च तस्य कार्यब्रह्मणः क्रतुरुपासनं यस्य स तत्क्रतुरुपासकः। एवञ्च यो यद्विषयकोपास(न)कः स तत् प्राप्नोतीति श्रुतिस्मृतिसिद्धत्वात् तदुपासकानामेव कार्यब्रह्मप्राप्तिः। प्रतीकोपासनेषु ऽनामब्रह्मेऽत्यादिषु ब्रह्मणः प्रतीकं प्रति विशेषणत्वेन प्रतीकस्यैव प्राधान्यान्न तदुपासकानां ब्रह्मप्राप्तिः। पञ्चाग्न्युपासकानां त्वब्रह्मोपासकत्वेऽपि श्रुतिबलाद् ब्रह्मप्राप्तिरिति विवेकः ।
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+ऽ नामरूपयोर्निर्वहिता ते यदन्तरा तद्ब्रह्मऽ [ छा० ८ ।
+बादिरिमते स्वसंमतिपर्यवसानाय जैमिनिमतं दूषयति-
+
+१ ] इत्यादिना शुद्धब्रह्म प्रकृत्य ऽप्रजापतेः सभां वेश्म प्रपद्येऽ [ छा० ८ ।
+१ ] इत्यादिनाक्ताया वेश्मप्रतिपत्तेर्हार्दविद्यायां गतिमत्यां ऽ तदपराजिता पूर्ब्रह्मणः प्रभुविमितं हिरण्मयम् ऽ [ छा० ८ ।
+नैवम् । चो हेतौ । यतः कार्ये सोपाधिके ब्रह्मणि गम्येऽपि वेश्मप्रतिपत्त्यभिसंधानं संभवति । पूर्ववाक्यस्य शुद्धब्रह्मविषयस्य विच्छेदस्वीकारात्कठवल्लीषु च परविद्यास्तुत्यर्थमपरविद्यागतगत्युक्तेः ऽ विष्वङ्ङन्या उत्क्रमणे भवन्ति ऽ [ छा० ८ ।
+( ५)
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **न च कार्य इति ।**  
 एवं ब्रह्म-श्रुत्य्-अमृतत्व-लिङ्गाभ्यां प्रकरणाच् च पर-विषया गतिरित्युक्तम् , सम्प्रति प्रजापतेः सभां वेश्म प्राप्नुयाम् इति उपासकस्य मरण-काले कार्य-प्राप्ति-सङ्कल्प-श्रुतेर् न परं गन्तव्यम् इति शङ्कां निरस्यति -  
@@ -806,7 +1255,7 @@ The text, 'Going upwards by that he reaches immortality,' declares that immortal
 तेन पर-ब्रह्मण्य् अपि वेश्म-प्रतिपत्तिशब्द-सामान्याद् गतिपूर्वकत्वं तस्याः सिध्यतीत्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नचेति ।**  
 ब्रह्म-श्रुतेर् अमृतत्व–श्रुति-लिङ्गात् तयोर्ध्वम् आयन्न् इति प्रकरणाच् च पर-विषया गतिर् इत्य् उक्तम् ।  
@@ -871,6 +1320,11 @@ The text, 'Going upwards by that he reaches immortality,' declares that immortal
 पर-विषयगत्ययोगे फलितम् आह -  
 तस्माद् इति ।
 </details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+न च कार्ये प्रतिपत्त्यभिसन्धिः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -906,12 +1360,17 @@ The other (primā facie) view therefore is that all the passages about the soul'
 [^fn_230]: 393:1 I am not quite sure which passage in the daharavidyā is supposed to prove that the entering of Brahman's house is preceded by going. Probably VIII, 6, 5, 'He departs upwards; he is going to the sun.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+"Moreover, the firm resolution about attainment", expressed in the text, "May I attain the assembly hall in the palace of Prajāpati (lit. Hiraṇyagarbha)" (Ch. VIII. xiv. 1), is not directed towards the conditioned Brahman, for the supreme Brahman, as distinguished from the conditioned Brahman, forms the topic under consideration, as is clear from the preceding text, "He who is known as Space is the manifester of name and form. And Brahman is that in which are included these two" (ibid). This is also evident from the text, "May I become the fame (or glory) of the Brāhmaṇas, (the fame of the Kṣatriyas, the fame of the Vaiśyas)" (ibid), which presents Brahman as the Self of everything; for from the text, "That which is called the great fame has no parallel" (Śv. IV. 19), it is well known that the supreme Brahman alone is called "fame". This arriving at the palace, which must be preceded by movement, is described in connection with the meditation about the heart (Dahara-Vidyā) in the text, "There exists the palace of Brahman called Aparājitā (unconquerable), there exists the golden altar made specially by the Lord Himself" (Ch. VIII. v. 3). And since the root pad (as contained in pratipadye—may I arrive at) conveys the sense of motion, it also shows the necessity of taking the help of some path. So the other (opposite) view that can be held is that the Upaniṣadic texts, which speak of the progress along a path, are connected with the supreme Brahman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च ‘प्रजापतेः सभां वेश्म प्रपद्ये’ (छा. उ. ८। १४। १) इति नायं कार्यविषयः प्रतिपत्त्यभिसन्धिः, ‘नामरूपयोर्निर्वहिता ते यदन्तरा तद्ब्रह्म’ (छा. उ. ८। १४। १) इति कार्यविलक्षणस्य परस्यैव ब्रह्मणः प्रकृतत्वात्। ‘यशोऽहं भवामि ब्राह्मणानाम्’ (छा. उ. ८। १४। १) इति च सर्वात्मत्वेनोपक्रमणात्। ‘न तस्य प्रतिमाऽस्ति यस्य नाम महद्यशः’ (श्वे. उ. ४। १९) इति च परस्यैव ब्रह्मणो यशोनामत्वप्रसिद्धेः। सा चेयं वेश्मप्रतिपत्तिर्गतिपूर्विका हार्दविद्यायामुदिता — ‘तदपराजिता पूर्ब्रह्मणः प्रभुविमितँ हिरण्मयम्’ (छा. उ. ८। ५। ३) इत्यत्र। पदेरपि च गत्यर्थत्वात् मार्गापेक्षता अवसीयते। तस्मात्परब्रह्मविषया गतिश्रुतय इति पक्षान्तरम् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **पदेर् अपीति ।**  
 किञ्च पद गताविति धातुपाठाद्वेश्म प्रपद्ये इत्य् अत्र मार्गापेक्षा भातीत्याह -  
@@ -946,10 +1405,22 @@ The other (primā facie) view therefore is that all the passages about the soul'
 केचिद् इत्य् आदिना ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 पक्षान्तरम् अनुभाष्य दूषयति -  
 केचिद् इत्य् आदिना ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+अपिचेतिपदं शङ्काव्यावर्तनद्वारा मुख्यत्त्वादिहेतुसमुच्चयाय । नामरूपयोर्निर्वहितुः नामरूपासंसृष्टत्वस्य ते यदन्तरेत्यनेन विवक्षितत्वात् निरुपाधिकवस्तुगोचरेयं विद्येत्यवगमात् सभां प्राप्यविद्यां निवर्त्य परमेव ब्रह्मात्र प्राप्यम् । एवंसत्येव ऽयशोऽहं भवामि ब्राह्मणानाऽमित्यादिना यशःप्रकाशः साक्षिरूपो यो ब्राह्मणादीनां, तदहं भवामीति सर्वात्मतागोचरफलाभिसन्धिप्रतिपादनमुपपद्यत इति परिहाराभिप्रायः । एवं मतद्वयमुपन्यस्य बादरिमतस्य सिद्धान्तत्वे नियामकमह— तावेताविति । जैमिनिना मुख्यत्वं ऽतयोर्ध्वमायन्निऽति दर्शनं चोपन्यस्तम् । तत्र मुख्यत्वमप्रयोजकम् । अनुपपत्तौ अमुख्यअर्थग्रहणस्य न्यायसिद्धत्वादित्याह—न ह्यसत्यपीति । दहरविद्यागतं तयोर्ध्वमायन्निति दर्शनममृतत्वह्वानुषङ्गेति व्याख्यातमेव । कठवल्लीगतं तु सविशेषविद्यागतगत्यनुवादेन निर्विशेषविद्यास्तुत्यर्थं भविष्यति—सविशेषविद्याभिरुत्क्रान्तिगतिपूर्वकं क्लेशेनापि गौणमेवामृतत्वं प्राप्यम् । निर्विशेषविद्यया त्विहैवोत्क्रान्त्यादिक्लेशं विनैव परं प्राप्यमिति प्रशस्ता निर्विशेषविद्येति । इत्थमेव कर्मफलप्रापकनाडीकीर्तनस्य ऽविष्वङ्ङन्या उत्क्रमणे भवन्तीऽति अस्य गतिर्वक्तव्येत्याह-परविद्याप्रकरणेऽपि चेति । ऽआकाशो हवै नामेऽत्यादिवाक्यं यदि निरुपाधिकवस्तुगोचरं, तदा ऽप्रजापतेस्सभामिऽत्यादिवाक्यं तत उत्कृष्टव्यम् । निर्विशेषविद्ययेहैव ब्रह्मप्राप्तेः अनेकप्रमाणसिद्धतया प्रजापतिसभाप्राप्त्यपेक्षाविरहादित्याह—प्रजापतेस्सभामिति । वस्तुतस्तु ऽआकाशो ह वाऽ इत्यादिवाक्यं सविशेषविषयमेव । नामरूपासंसृष्टत्वकीर्तनं तु तत्र वस्तुगत्या ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रजापतेः सभां वेश्माहं प्रपद्ये प्राप्नुयामिति मरणकाले यः प्रत्य[प्रतिपत्त्य]भिसन्धिः प्राप्तिसंकल्पः स कार्यगोचर इति नाशङ्कनीयमित्याह—न च कार्य इति ॥ यश आत्मा ब्राह्मणानाम् अहं भवामि, यशो राज्ञाम्, यशो विशाम्— इति सर्वात्मत्वाज्ञानादपि न परिच्छिन्नकार्यापत्तिरित्यर्थः । ननु यशःशब्देन विश्रुतत्वमुच्यते, नात्मेत्याशङ्क्याह — न तस्य प्रतिमेति ॥ ननु भवतु प्रकरणाद्ब्रह्मविषयैव वेश्मप्रतिपत्त्यादिसंकल्पना; तथापि सा गतिपूर्विका
+
+वेश्मप्रतिपत्तिर्न भवति, किं तु स्तुतिमात्रमित्याशङ्क्याह - सा चेयमिति ॥ तत्तत्र ब्रह्मलोके केनापि ब्रह्मचर्यादिसाधनहीनेन न पराजितेत्यपराजिता पूर्विद्यते ब्रह्मणो हिरण्यगर्भस्य । प्रभुणा निर्मितं हिरण्मयं वेश्मास्ति तत्प्रतिपद्यते विद्वानिति दहरविद्यायां गतिपूर्विका वेश्मप्रतिपत्तिरुक्ता; अतः परब्रह्मण्यपि वेश्मप्रतिपत्तिसामान्यात् गतिपूर्वकत्वमेवेत्यर्थः । किंच “पद १५ गतौ” इति धातुस्मरणादपि प्राप्तेर्मार्गापेक्षावगम्यत इत्याह-पदेरपि चेति॥ यस्मात्परब्रह्मप्राप्तिरपि गतिपूर्विका, तस्मादित्युपसंहारः । उक्तं संक्षेपतो दर्शयति-तावेताविति॥ पक्षद्वयस्यापि उपपत्तिमत्त्वं चेत्तर्हि किं विनिगमनकारणम्, येनाद्यस्य सिद्धान्तत्वम्, अन्त्यस्य पूर्वपक्षत्वमिति तत्राह-तत्र गत्युपपत्त्यादय इति ॥ कथं गत्युपपत्त्यादयः शक्नुवन्ति मुख्यत्वादीनाभासीकर्तुमित्या - २० शङ्क्याह-न ह्यसत्यपीति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -988,18 +1459,39 @@ And although met with in a chapter that treats of the highest knowledge, the ref
 And with reference to the passage, 'I enter the hall of Prajāpati the house,' there is no reason why we should not separate that passage from what precedes and refer the intention of entering to the effected Brahman. And the qualified Brahman also may be spoken of as being the Self of all, as shown by other passages such as 'He to whom all works, all desires belong,' &c. (Cḥ. Up. III, 14, 2). The texts about the going therefore all belong to the lower knowledge.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: These two views have been presented by the teacher (Vyāsa) in these (two sets of) aphorisms. Of these the one view is contained in the aphorisms starting with "Bādari thinks...; for It alone can reasonably be the goal" (IV. iii. 7-11); and the other view is presented in the aphorisms beginning with "Jaimini thinks..., that being the primary meaning of the word Brahman" (IV. iii. 12-14). Of these two groups of aphorisms, the group commencing from "...for It alone can reasonably be the goal" can prove the falsity of the other group commencing with "that being the primary meaning", and not vice versa. So the earlier point of view has been explained as the acceptable position, whereas the second one is held by the opponents (of Vedānta). There can be none to command that one must stick to the primary sense alone (of the word "Brahman") even when there is no such possibility. Besides, with a view to eulogizing the superior knowledge, it is quite proper even in a context of the superior Brahman, to describe the path connected with the other kind of inferior knowledge, just as it is done in the text, "The other (nerves) that have different directions become the causes of death" (Ch. VIII. vi. 6). As for the text, "May I reach the hall in the palace of Prajāpati" (Ch. VIII. xiv. 1), it involves no contradiction to treat it separately from the earlier sentence so as to mean a resolution for attaining the conditioned Brahman. (From the standpoint of eulogy or meditation) it is quite in order to speak even of the qualified Brahman as being the Self of all, as is done in, "He who is possessed of all activities, possessed of all desires" (Ch. III. xiv. 2, 4). Hence the Upaniṣadic texts about movement are connected with the inferior (qualified) Brahman alone.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तावेतौ द्वौ पक्षावाचार्येण सूत्रितौ — गत्युपपत्त्यादिभिरेकः, मुख्यत्वादिभिरपरः। तत्र गत्युपपत्त्यादयः प्रभवन्ति मुख्यत्वादीनाभासयितुम् , न तु मुख्यत्वादयो गत्युपपत्त्यादीन् — इति आद्य एव सिद्धान्तो व्याख्यातः, द्वितीयस्तु पूर्वपक्षः। न ह्यसत्यपि सम्भवे मुख्यस्यैवार्थस्य ग्रहणमिति कश्चिदाज्ञापयिता विद्यते। परविद्याप्रकरणेऽपि च तत्स्तुत्यर्थं विद्यान्तराश्रयगत्यनुकीर्तनमुपपद्यते — ‘विष्वङ्ङन्या उत्क्रमणे भवन्ति’ (छा. उ. ८। ६। ६) इतिवत्। ‘प्रजापतेः सभां वेश्म प्रपद्ये’ (छा. उ. ८। १४। १) इति तु पूर्ववाक्यविच्छेदेन कार्येऽपि प्रतिपत्त्यभिसन्धिर्न विरुध्यते। सगुणेऽपि च ब्रह्मणि सर्वात्मत्वसङ्कीर्तनम् ‘सर्वकर्मा सर्वकामः’ इत्यादिवत् अवकल्पते। तस्मादपरविषया एव गतिश्रुतयः ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **पूर्व-वाक्य-विच्छेदेनेति ।**  
 श्रुति-वाक्ये बलीयसी प्रकरणात् ।
 
 **सगुणे ऽपि च ब्रह्मणीति ।**  
 प्रशंसार्थम् इत्य् अर्थः ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+अन्यथा नामरूपनिर्वहितृत्वप्रजापतिसभाप्राप्त्यादिकीर्तनासाङ्गत्यापातात्, तन्न यशोऽहमित्यादिसर्वात्मत्वकीर्तनं तु उपास्ये नानुपपन्नम् । सविशेषस्यापि सर्वात्मत्वानपायात् । फलं तु तस्य क्रममुक्त्या भविष्यतीत्याभिप्रेत्याह—सगुणेऽपि चेति । ततश्च तत्क्रतुन्यायेन गत्युपपत्त्यादिभिश्च सविशेषविदां सोपाधिकब्रह्मप्राप्तिस्साक्षात्, क्रमेण तु निरुपाधिकप्राप्तिरित्युपसंहरति—तस्मादपरेति । केचित्तु अर्चिरादिना कार्यं हिरण्यगर्भाख्यमेव ब्रह्म प्राप्यमिति बादरिंमतेन पूर्वपक्षं प्रदर्श्य अर्चिरादिना परमेव ब्रह्म प्राप्यमिति जैमिनिमतेन सिद्धान्तं वर्णयन्ति । तन्मतं दूषयितुमनुवदति—केचित्पुनरिति । अत्र परशब्देन प्राप्यं ब्रह्म किं निरुपाधिकं विवक्षितम्, उत सोपाधिकम् । नाद्य इत्याह—गन्तव्यत्वानुपपत्तेरिति । निर्विशेषं ब्रह्मापल्पन् पराशयस्थं द्वितीयं पक्षं शङ्कते—जगदुत्पत्तीति । अनन्यार्थत्वादिति । तथा च सप्रपञ्चत्वनिष्प्रपञ्चत्वप्रतिपादकश्रुतीनां विरोधे प्रसक्ते अनन्यार्थकनिष्प्रपञ्चत्वश्रुत्यनुसारेण सप्रपञ्चत्ववाक्यानि नेयानीति भावः । सृष्टिप्रतिपादकश्रुतीनां न सप्रपञ्चः परमात्मेत्येवं परता । तासां सृष्टिप्रतिपादनद्वारा कारणवस्तुमात्रसम्भावनायाः श्रुत्यैव प्रतिपादनादित्याह—प्रत्यक्षं त्विति । तत्राद्भिरन्ने जीर्णे सति यदेतत् शरीराख्यं शुङ्गं कार्यमुत्पतितं, नेदममूलमकारणकम् । अतोऽस्य मूलमन्नमेवेति दृष्टान्तमुक्त्वा यथात्र कार्यानुसारेणान्नस्वरूपं कारणमुपगतम्, ऽएवमेवेन सोम्य शुङ्गेन अपो मूलमन्विच्छ अद्भिरसोम्य शुङ्गेन तेजोमूलमन्विच्छ तेजसा सोम्य शुङ्गेन सन्मूलमन्विच्छेऽत्युपसंहृतम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+इदमीहाकूतम् - किमिदं ब्रह्मशब्दस्य मुख्यत्वम्, रूढत्वं यौगिकत्वं वा ? रूढत्वं चेदपरेऽपि समानम् ; “एतद्वै सत्यकाम परं चापरं च ब्रह्म" इति प्रयोगदर्शनात्; यौगिकत्वं चेत्, न, रूढार्थग्रहणे संभवति यौगिकग्रहणानुपपत्तेः; “रूढिर्योगमपहरति" इति न्यायात् । किं च यौगिकार्थग्रहणे ब्रह्म- २५
+
+प्रकटार्थविवरणम् लोकशब्दस्य भोगभूमिविशेषरूढस्य बहुवचनस्य अधिकरणाधिकर्तव्यनिर्देशशस्य "तृतीयास्यामितो दिवि" इति संख्याया द्युशब्दश्रवणस्य प्रजापतिसभावेश्मशब्दयोश्च विकारास्पृष्टे ब्रह्मण्यत्यन्तोपचरितार्थत्वप्रसङ्गः । तथा मंदी५ यस्य सरसोऽश्वत्थस्य सोमसवनस्य अपराजितायाः पुरः प्रभुनिर्मितस्य वेश्मनोऽर्णवयोः पर्यङ्कादेश्च भोग्यवस्तुजातस्य विकारास्पृष्टे ब्रह्मण्यत्यन्तासंभव एव । अतो बहूनां शब्दानांमर्थानां च उपकार[चार]कल्पनाद्वरमेकस्य शब्दस्य प्रयोगमुख्यत्वातिक्तिआर्थमुख्यत्वत्यागाङ्गीकरणम् । किंच पञ्चाग्निविदामपि परब्रह्मप्राप्तौ "तमेव विदित्वा" इत्यादिवहुशास्त्रविरोधः स्यात्; अप्राप्तौ १० "स एनान् ब्रह्म गमयति" इत्येतच्छब्दविरोधः; तेन प्राधान्येन प्रकृतपञ्चाग्निविद्यतिरिक्तानां ग्रहणाद्योगात् तेषामनिर्दिष्टगतित्वप्रसङ्गात् । किंच परब्रह्म प्राप्तानामुपचयापचितैश्वर्ये ब्रह्मणः सर्वेश्वरत्वविरोधः स्यात् । एकरूपैश्वर्ये गुणप्रत्ययवृत्त्युपचयापचयात्मकसाधनवैषम्यवैयर्थ्यं स्यात् । साधनोपचयापचयाभ्यां फलोपचयापचयदर्शनेन विरोधः स्यात् । किंच पर१५ ब्रह्मभूतस्य मनःशरीरवत्तया भोगसंबन्धाभ्युपगमे "अथायमशरीरोऽमृतः प्राणो ब्रह्मैव" इति श्रुतिविरोधः स्यात्, कलाप्रलयाधिकरणविरोधश्च । अशरीरत्वे "मनसैतान् कामान्" "स एकधा भवति" इत्यादिविरोधः स्यात् । किंच मुक्तस्य ब्रह्मभूतस्य पित्रादिसङ्कल्पैः भोगाभ्युपगमे ब्रह्मणः आप्तकामताश्रुतिविरोधः; अनभ्युपगमे "तेन पितृलोकेन संपन्नो महीयते" इत्यादि२० शास्त्रविरोधः । किंच वैश्वानराद्युपासनस्योपास्यत्रैलोक्यात्मत्वादिकफलप्राप्तौ विकारातिवर्तिब्रह्मप्राप्त्ययोगादप्राप्तौ "तं यथा यथोपासते तथैव भवति" इति विरोधात् विकारवर्तिब्रह्मप्राप्तिद्वारेण पुनर्विकारसंबन्धाभ्युपगमे विकारातिवर्तिगमनकल्पनं व्यर्थम् । किं च ब्रह्मणो भेदेनावस्थाने "ब्रह्मैव भवति" इति श्रुतिविरोधः, गन्तृर्गम्येनाभेदश्च न युज्यते । "जगद्व्यापारवर्जम्" "भोग२५ मात्रसाम्यलिङ्गात्" इत्यादिसूत्राणां चात्यन्तासंबन्धः । यदि मुक्तस्य सर्वजीवात्मतावाप्तेः हिरण्यगर्भादिजीवे गतानां भोगैश्वर्याणां तस्मिन्नन्वयात् मुख्यभोगैश्वर्यवचनानामुपपत्तिः, तर्हि तिर्यङ्नारकस्थावरादिजीवापत्तेस्तद्गत-
+
+प्रकटार्थविवरणम् दुःखानैश्वर्याद्यवि[द्यपि]मुक्तस्य स्यादित्यपुरुषार्थः स्यात्। अथ मुक्तौ निरतिशयानन्दमात्मानं प्राप्नुवन् तदानन्दपरिच्छदत्वाद्विषयानन्दानपि प्राप्नुवन् मित्रादिभिर्भुक्त इत्युपचर्यते, न, एकस्य ब्रह्मशब्दस्य मुख्यार्थलोभेन सर्वासां परिच्छिन्नभोगेश्वर्यश्रुतीनां उपचरितार्थत्वकल्पनायोगात् ; कार्ये तु ब्रह्मणि गन्तव्ये सर्वासां मुख्यार्थत्वमुपपद्यत इति । यच्च काठकादिषु परविद्याप्रकरणेऽपि गत्यनुकीर्तनमुक्तम्, तत्राह - परविद्याप्रकरणेऽपीति ॥ अयमाशयः-प्रकरणात्निर्गुणविद्यया गतेः संबन्धोऽवगतः; भोगैश्वर्यलक्षणार्थसामर्थ्यलिङ्गाद्भोगैश्वर्यफलवत्त्वादहराद्युपासनेन च संबन्धोऽवगतः; तत्रोभयविधप्रमाणानुग्रहाय शरीरेन्द्रियादिभोगशून्ये निर्गुणज्ञाने स्तुतित्वेनान्वयः, विशिष्टभोगसंबन्धिनि दहराद्युपासने फलत्वेनान्वय इति। किं च "विष्वङ्ङन्या उत्क्रमणे भवन्ति" इति यथा नाड्यन्तराणां परविद्याप्रकरणे सङ्कीर्तनमात्रेण न परविद्यासंबन्धः, किंतु व्यवहितेनापि योग्यविद्याकर्मादिना, तथा मूर्धन्यनाड्या अपि भविष्यतीत्यर्थः । यच्चोक्तं परविद्याप्रकरणाच्च कार्ये प्रतिपत्त्यभिसन्धिरिति, तत्राहप्रजापतेरिति ॥ "तस्मात्पूषा प्रपिष्टभागः" इतिवत् प्रकरणादुत्कर्षेण पूर्वप्रकरणस्थदहरविद्यासंबन्धात् कार्यब्रह्मगोचरतैव प्राप्तेरित्याभिसंधिरित्यर्थः । यच्चोक्तम् ऽयशोऽहं भवामिऽ इत्यादिसर्वात्मत्वकीर्तनम्, तत्राह - सगुणेऽपि चेति ॥ यस्मात् सर्वश्रुतिव्याकोपपरिहाराय कार्यमेव ब्रह्म गमनाईम्, तस्मादित्युपसंहारः ॥
+
+प्रकटार्थविवरणम्
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1029,19 +1521,24 @@ And with reference to the passage, 'I enter the hall of Prajāpati the house,' t
 Others again, in accordance with the general principle that the earlier Sūtras set forth the primā facie view, while the later ones contain the siddhānta view, maintain that the passages about the soul's going fall within the sphere of the higher knowledge. But this is impossible, because nothing may go to the highest Brahman. 'Omnipresent and eternal like the ether;' 'The Brahman which is visible, not invisible, the Self that is within all' (Br̥. Up. III, 4, 1); 'Self only is all this' (Cḥ. Up. VII, 25, 2); 'Brahman only is all this, it is the best' (Mu. Up. II, 2, 11): from all these passages we ascertain that the highest Brahman is present everywhere, within everything, the Self of everything, and of such a Brahman it is altogether impossible that it ever should be the goal of going. For we do not go to what is already reached; ordinary experience rather tells us that a person goes to something different from him.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+In pursuance of the usual practice, however, some would ascribe the earlier aphorisms to the opponent, and the latter ones to themselves. In accordance with such an arrangement, they would prove that the texts connected with movement are concerned with the supreme Brahman Itself. But that is improper since Brahman cannot logically be a goal to be attained. The supreme Brahman can never become a goal to be achieved which pervades everything, which is inside everything, which is the Self of all, and whose characteristics have been thus indicated by the Upaniṣads: "All-pervasive like space and eternal", "That which is Brahman, immediate and direct, that is the Self within all" (Bṛ. III. iv. 1), "The Self Itself is all this" (Ch. VII. xxv. 2), "This world is nothing but Brahman the highest" (Mu. II. ii. 11). For one cannot reach where one already is. The well-known fact in the world is that one thing is reached by something else.
+</details>
+
 <details><summary>मूलम्</summary>
 
 केचित्पुनः पूर्वाणि पूर्वपक्षसूत्राणि भवन्ति उत्तराणि सिद्धान्तसूत्राणि — इत्येतां व्यवस्थामनुरुध्यमानाः परविषया एव गतिश्रुतीः प्रतिष्ठापयन्ति; तत् अनुपपन्नम् , गन्तव्यत्वानुपपत्तेर्ब्रह्मणः। यत्सर्वगतं सर्वान्तरं सर्वात्मकं च परं ब्रह्म ‘आकाशवत्सर्वगतश्च नित्यः’ ‘यत्साक्षादपरोक्षाद्ब्रह्म’ (बृ. उ. ३। ४। १) ‘य आत्मा सर्वान्तरः’ (बृ. उ. ३। ४। १) ‘आत्मैवेदँ सर्वम्’ (छा. उ. ७। २५। २) ‘ब्रह्मैवेदं विश्वमिदं वरिष्ठम्’ (मु. उ. २। २। १२) इत्यादिश्रुतिनिर्धारितविशेषम् — तस्य गन्तव्यता न कदाचिदप्युपपद्यते। न हि गतमेव गम्यते। अन्यो ह्यन्यद्गच्छतीति प्रसिद्धं लोके ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 सर्वगतस्य स्वात्म-भूतस्यापि ब्रह्मणः संसार-देशाद् देशान्तरेण तत्-कालात् कालान्तरेण विशिष्टतया गन्तव्यत्वं स्याद् इति पृथिवी-वयो-दृष्टान्ताभ्यां शङ्कते -  
 नन्व् इति ।  
 यत्नं विनैव प्राप्तम् अनन्यत्वम्, अवस्था-तद्वतोरभेदात् स्वात्म-भूतत्वम् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यद् इति ।**  
 ब्रह्मणो गन्तव्यत्वानुपपत्तिम् उपपादयति -  
@@ -1136,6 +1633,11 @@ Others again, in accordance with the general principle that the earlier Sūtras 
 कस्माद् इति ।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+एवं स्वाभिप्रायेणाधिकरणं व्याख्याय पराभिप्रायमनूद्य दूषयति - केचित्पुनरित्यादिना ॥ न पूर्वत्वमुत्तरत्वं वा पूर्वपक्षत्वे सिद्धान्तत्वे वा प्रयोजकम्, किंतु न्यायाघातासहिष्णुत्वं तत्सहिष्णुत्वं च ; न च ब्रह्मणो गन्तव्यत्वं न्यायसहम् । तथा हि—परं ब्रह्म न गन्तव्यम्, सर्वगतत्वात्, सर्वान्तरत्वाद्वा, न १५ यदेवं न तदेवम्, यथा नगरम् । यदत्र भास्करेणापि शुना बुबुक्के, ऽयदि सर्वगतत्वाद्ब्रह्मणो गन्तव्यत्वानुपपत्तिः, तर्हि कार्यब्रह्मणोऽपि सर्वगतत्वाविशेषात् गन्तव्यता न स्यात् । अथ लिङ्गानवच्छिन्नस्य तत्र गमनमवकल्पते, तर्हि तथात्रापि भविष्यतिऽ इति, तदशोभनम् । तथा हि-लिङ्गाभावे किं पुष्कलकारणम्? विद्या वा अमानवकरस्पर्शो वा, विकारवर्तिब्रह्मप्राप्तिर्वा ? विद्या चेत्, अन्त्यकाले स्यात् २० लिङ्गवियोगः ; पुष्कलकारणे सत्यपि कार्यं नोत्पद्यते; कालान्तरे तूत्पद्यत इति कल्पनानुपपत्तेः । अमानवकरस्पर्शश्चेत् वैद्युते स्यात्, तत ऊर्ध्वं निरुपाधिकगमनानुपपत्तेः । विकारावर्तिब्रह्मप्राप्तिश्चेत्, तत्र विकारावर्तीति कोऽर्थः ? किं विकारदोषास्पृष्टम्, किं वा विकारदेशाद्देशान्तरवर्ति? प्रथमे नभोवत् स्वभाव विशेषादत्रापि तद्दोषास्पृष्टमिति गमनायोगः ; चरमे स्वतः परिच्छिन्नत्वेना२५ नित्यत्वादिक्षेषः; सगुणस्य तु स्वरूपेण सर्वगतस्यापि भोगदेहस्य देशान्तरवर्तित्वाद्गमनमुपपद्यते । तर्हि इहापि स्वरूपेण सर्वगतस्य देशान्तरावच्छिन्नं रूपं गन्तव्यं भविष्यतीत्याह - ननु लोके गतस्यापीति ॥ ब्रह्मणो निरस्तसमस्त-
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 सिलर्गळो मुऩ्ऩाल् उळ्ळवै पूर्वबक्ष सूत्रङ्गळ्, मेलुळ्ळवैगळ् सित्तान्द सूत्तिरङ्गळ् ऎऩ्ऱ इन्द कोट्पाट्टै अऩुसरित्तु कदियै सॊल्लुम् सुरुदिगळ् परबिरह्मत्तै विषयमायुळ्ळ वैदाऩ् ऎऩ्ऱु स्ताबिक्किऱार्गळ्। अदु पॊरुन्दादु, पिरह्मत्तिऱ्कु अडैयप्पडुम् तऩ्मै पॊरुन्दादिऩाल्। ऎन्द परबिरह्मम् ऎङ्गुमुळ्ळदाय् ऎल्लावऱ्ऱिऱ्कुम् उळ्ळेयिरुप्पदाय् ऎल्ला स्वरूबमायुळ्ळदो “आगासम् पोल ऎङ्गुमिरुप्पदायुम् नित्यमायुम्" "ऎदु नेऱे पिरत्यक्षमो अदु पिरह्मम्” (पिरुहत् III ४-१) “ऎन्द आत्मा ऎल्लावऱ्ऱिऱ्कुम् उळ्ळेयिरुप्पदो" (पिरुहत् III४-१) “इदु ऎल्लाम् आत्मादाऩ्” (सान्। VII-२५-२), “इन्द जगत् पिरह्ममे, इदु मिगवुम् मेलाऩदु"।(मुण्डग।II-२-११) ऎऩ्बदु मुदलाऩ सुरुदिगळाल् तीर्माऩिक्कप्पट्ट विसेष मुळ्ळदो अदऱ्कु अडैयप्पडुम् तऩ्मै ऒरुक्कालुम् कूड पॊरुत्तमागादु। अडैन्दिरुप्पदुवे अडैयप् पडुगिऱदिल्लैयल्लवा? वेऱॊऩ्ऱु मऱ् ऱॊऩ्ऱै अडैगिऱदु ऎऩ्ऱल्लवा उलगत्तिल् पिरसित्ति।
@@ -1168,12 +1670,19 @@ But we observe in ordinary experience also that something already reached may be
 This may not be, we reply, because scripture expressly negatives Brahman's possessing any distinctive qualities.--'Without parts, without actions, tranquil, without fault, without taint' (Śvet. Up. VI, 19); 'Neither coarse nor fine, neither short nor long' (Br̥. Up. III, 8, 8); 'He who is without and within, unproduced '(Mu. Up. II, 1, 2); 'This great, unborn Self, undecaying, undying, immortal, fearless, is indeed Brahman' (Br̥. Up. IV, 4, 25); 'He is to be described by No, no!' (Br̥. Up. III, 9, 26); from all these scriptural texts, as well as from Smr̥ti and reasoning, it follows that the highest Self cannot be assumed to possess any differences depending on time or space or anything else, and cannot therefore become the object of going. The cases of places on the earth and of the different ages of man are by no means analogous; for they are affected by differences of locality and so on, and therefore can be gone to or reached.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: In ordinary life, a place already reached can still be reached again in terms of change of environment, as for instance, a man already on this earth may still reach it in terms of altered position. Similarly a boy who continues to be the same person may be noticed in terms of change in the period of life to be progressing towards old age occurring to himself. So also Brahman may somehow become a goal to be approached by virtue of Its being equipped with all kinds of power.
+
+Vedāntin: Not so, for all distinctions are ruled out from Brahman in accordance with such Upaniṣadic and Smṛti texts and logic as, “Without parts, without action, calm, free of blemishes, free of taints” (Śv. VI. 19), “It is neither gross nor minute, neither short nor long” (Bṛ. III. viii. 8), “Since He is coextensive with all that is internal and external, and since He is birthless” (Mu. II. i. 2), “That great birthless Self is undecaying, immortal, undying, fearless, and Brahman (i.e. infinite)” (Bṛ. IV. iv. 25), “This is the Self, which has been described as ‘Not this’, ‘Not this’ ” (Bṛ. III. ix. 26), according to which it cannot be imagined that the supreme Self can have any connection with any distinct time, space, etc., so as to be reached on the analogy of a particular place on the earth or a stage of life. The earth or age can well become the goal to be reached in terms of particular place or time, since they can have distinct localities and periods.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु लोके गतस्यापि गन्तव्यता देशान्तरविशिष्टस्य दृष्टा — यथा पृथिवीस्थ एव पृथिवीं देशान्तरद्वारेण गच्छति, तथा अनन्यत्वेऽपि बालस्य कालान्तरविशिष्टं वार्धकं स्वात्मभूतमेव गन्तव्यं दृष्टम् , तद्वत् ब्रह्मणोऽपि सर्वशक्त्युपेतत्वात् कथञ्चित् गन्तव्यता स्यादिति — न, प्रतिषिद्धसर्वविशेषत्वाद्ब्रह्मणः। ‘निष्कलं निष्क्रियं शान्तं निरवद्यं निरञ्जनम्’ (श्वे. उ. ६। १९) ‘अस्थूलमनण्वह्रस्वमदीर्घम्’ (बृ. उ. ३। ८। ८) ‘सबाह्याभ्यन्तरो ह्यजः’ (मु. उ. २। १। २) ‘स वा एष महानज आत्माजरोऽमरोऽमृतोऽभयो ब्रह्म’ (बृ. उ. ४। ४। २५) ‘स एष नेति नेत्यात्मा’ (बृ. उ. ३। ९। २६) इत्यादिश्रुतिस्मृतिन्यायेभ्यो न देशकालादिविशेषयोगः परमात्मनि कल्पयितुं शक्यते, येन भूप्रदेशवयोवस्थान्यायेनास्य गन्तव्यता स्यात्। भूवयसोस्तु प्रदेशावस्थादिविशेषयोगादुपपद्यते देशकालविशिष्टा गन्तव्यता ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **ननु गतस्यापि पारमार्थिकी गन्तव्यता देशान्तर-विशिष्टस्येति ।**  
 चोदयति –  
@@ -1185,7 +1694,7 @@ This may not be, we reply, because scripture expressly negatives Brahman's posse
 न । प्रतिषिद्ध–सर्व-विशेषत्वाद् ब्रह्मण इति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **सर्व-शक्तीति ।**  
 ननु युक्तं भूवयसोः प्राप्तयोर् अपि देशान्तर-कालान्तर-विशिष्टत्वेन गन्तव्यत्वं तयोर् गन्तृ-भिन्नत्वात्, ब्रह्मणस् तु गन्त्र-भिन्नस्य कथं गन्तव्यत्वं तत्राह -  
@@ -1223,12 +1732,25 @@ But in the same way also those passages which state the origination and so on of
 This is not so, we reply; for what they aim at teaching is the absolute oneness of Brahman. For texts which by means of the simile of the lump of clay, &c., teach that only that which is, viz. Brahman, is true, while everything effected is untrue, cannot aim at teaching the origination, &c. of the world.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Brahman can have different powers since the Upaniṣads show It to be the cause of the origin, continuance, and dissolution of the universe.
+
+Vedāntin: Not so, since the Upaniṣadic texts denying distinctive attributes cannot be interpreted in any other way.
+
+Opponent: In the same way the texts about origin etc. cannot be interpreted otherwise.
+
+Vedāntin: Not so, for their purpose is to establish unity. The scripture that propounds the reality of Brahman, existing alone without a second, and that proves the unreality of all modifications with the help of the illustrations like clay, cannot be meant for establishing the truth of origin etc.
+
+Opponent: Why again should the texts about origin etc. be subservient to the texts denying distinction and not the other way round?
+</details>
+
 <details><summary>मूलम्</summary>
 
 जगदुत्पत्तिस्थितिप्रलयहेतुत्वश्रुतेरनेकशक्तित्वं ब्रह्मण इति चेत् , न, विशेषनिराकरणश्रुतीनामनन्यार्थत्वात्। उत्पत्त्यादिश्रुतीनामपि समानमनन्यार्थत्वमिति चेत् , न, तासामेकत्वप्रतिपादनपरत्वात्। मृदादिदृष्टान्तैर्हि सतो ब्रह्मण एकस्य सत्यत्वं विकारस्य च अनृतत्वं प्रतिपादयत् शास्त्रं नोत्पत्त्यादिपरं भवितुमर्हति ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **जगद्-उत्पत्ति-स्थिति-प्रलय-हेतुत्व-श्रुतेर् इति ।**  
 अयम् अभिसन्धिः यथातथा न्यग्रोधावयवी परिणामवान् उपजनापाय-धर्मभिः कर्मजैः संयोग-विभागैः संयुज्यताम् अयं पुनः परमात्मा निरस्त-निखिल-भेद-प्रपञ्चः कूटस्थ-नित्यो न न्यग्रो धवत्संयोग-विभाग-भाग् भवितुम् अर्हति ।  
@@ -1248,10 +1770,15 @@ This is not so, we reply; for what they aim at teaching is the absolute oneness 
 तस्मान्न गतिस्तात्त्विकी ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 सगुणम् एव ब्रह्म सूत्रात्मापेक्षया परं गन्तव्यम् , निर्विशेषं तु नास्त्य् एवेति शङ्कते -  
 जगद्-उत्पत्तीति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् विशेषत्वाद्देशान्तरावच्छिन्नं रूपं कल्पितमेव गन्तव्यं स्यादित्याह-न प्रतिषिद्धेति ॥ प्रतिषिद्धसर्वविशेषत्वमसिद्धमित्याह - जगदुत्पत्तीति ॥ प्रतिषिद्धसर्वविशेषं ब्रह्म न भवति चेत् तदा विशेषाविशेषनिराकरणश्रुतीनामन्य- २० स्यार्थस्यासंभवात् वैयर्थ्यमापद्यत इत्याह - न विशेषेति ॥ तर्ह्युत्पत्त्यादिश्रुतीनामप्यन्योऽर्थो नास्तीति वैयर्थ्यं समानमित्याह - उत्पत्त्यादीति ॥ उत्पत्त्यादिश्रुतीनामर्थान्तरमाह सिद्धान्ती - न तासामिति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1298,12 +1825,17 @@ But why should the passages about the origination, &c. of the world be subordina
 Because, we reply, the texts which negative all difference effect the cessation of all desire. For when the absolute oneness, permanence, and purity of the Self have once been apprehended, we cognize that the highest aim of man has been attained, and therefore conceive no further desires. Compare the following texts: 'What trouble, what sorrow can there be to him who beholds that unity?' (Īśā-up. 7); 'Thou hast reached fearlessness, O Janaka'(Br̥. Up. IV, 2, 4); 'He who knows does not fear anything; he does not distress himself with the thought, Why did I not do what is good? Why did I do what is bad?' (Taitt. Up. II, 9.) This also follows from our observing that those who know realise contentment of mind; and from the fact that scripture blames the false notion of (the reality of) effects, 'From death to death goes he who sees here any difference' (Ka. Up. II. 4, 10). The texts negativing all difference cannot therefore be understood as subordinate to other texts.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: The answer is that this is so because the texts denying distinction lead to a knowledge which is complete by itself (and leaves behind no more curiosity to be satisfied). For when one has realized that the Self is one, eternal, pure, and so on, one cannot have any more curiosity to be satisfied as a result of the rise in him of the conviction that the highest human goal has been reached, as is known from such Upaniṣadic passages as, "then what sorrow and what delusion can there be for that seer of oneness?" (Iś , 7), "You have attained that which is free from fear, O Janaka" (Bṛ. IV. ii. 4), "The enlightened man is not afraid of anything. Him indeed this remorse does not afflict, 'Why did I not perform good deeds, and why did I perform bad deeds?' " (Tai. II. ix. 1). This is confirmed equally by noticing the contentment of the enlightened ones, and from the condemnation of the pursuit of unreal modifications in, "He who sees as though there is difference here goes from death to death" (Ka. II. i. 10). Accordingly, the texts denying distinctions cannot be understood to be subservient to others. But the texts about origin etc. cannot give rise to any such self-contained knowledge (that allays further curiosity). As a matter of fact, they are seen to aim at something else. Thus it is that (in the Chāndogya Upaniṣad) the start is made with, "O amiable one, know this sprout (that this body is) to have come out of something; for it cannot be without a root" (VI. viii. 3); and then the Upaniṣad says later (in "with the help of that sprout try to find out the root that is Existence" VI. viii. 6) that Existence alone which is the source of the universe has to be known. Similar also is the text, "Crave to know that from which indeed all these creatures originate, by which they are sustained after birth, towards which they advance, and into which they merge. That is Brahman" (Tai. III. i. 1), (where also the reality to be known is Brahman alone). Thus since the texts about creation etc. are meant for imparting the knowledge of oneness, Brahman cannot be possessed of many powers and hence also It cannot reasonably be a goal to be reached. Any travelling towards Brahman is denied in the text, "His organs do not depart. Being but Brahman, he is merged in Brahman" (Bṛ. IV. iv. 6). This fact was explained under the aphorism, "For in the case of the followers of one recension there is a clear denial of the soul's departure" (IV. ii. 13).
+</details>
+
 <details><summary>मूलम्</summary>
 
 कस्मात्पुनरुत्पत्त्यादिश्रुतीनां विशेषनिराकरणश्रुतिशेषत्वम् , न पुनरितरशेषत्वमितरासामिति, उच्यते — विशेषनिराकरणश्रुतीनां निराकाङ्क्षार्थत्वात्। न हि आत्मन एकत्वनित्यत्वशुद्धत्वाद्यवगतौ सत्यां भूयः काचिदाकाङ्क्षा उपजायते, पुरुषार्थसमाप्तिबुद्ध्युपपत्तेः, ‘तत्र को मोहः कः शोक एकत्वमनुपश्यतः’ (ई. उ. ७) ‘अभयं वै जनक प्राप्तोऽसि’ (बृ. उ. ४। २। ४) ‘विद्वान्न बिभेति कुतश्चन। एतँ ह वाव न तपति। किमहँ साधु नाकरवम्। किमहं पापमकरवम्’ (तै. उ. २। ९। १) इत्यादिश्रुतिभ्यः, तथैव च विदुषां तुष्ट्यनुभवादिदर्शनात् , विकारानृताभिसन्ध्यपवादाच्च — ‘मृत्योः स मृत्युमाप्नोति य इह नानेव पश्यति’ इति। अतो न विशेषनिराकरणश्रुतीनामन्यशेषत्वमवगन्तुं शक्यते ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **नेति ।**  
 किं निर्विशेषस्यासत्त्वं मानाभावात् सविशेष-श्रुति-विरोधाद् वा । नाद्य इत्याह -  
@@ -1326,7 +1858,7 @@ Because, we reply, the texts which negative all difference effect the cessation 
 उच्यत इत्यादिना ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **उच्यत इति ।**  
 नियामकं दर्शयति -  
@@ -1380,6 +1912,11 @@ Because, we reply, the texts which negative all difference effect the cessation 
 अतश् चेति ।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् पूर्ववादी विनिगमनकारणं पृच्छति—कस्मात्पुनरिति ॥ "फलवत्सन्निधावफलं तदङ्गम्" इति न्यायेन विशेषनिराकरणश्रुतीनां निराकाङ्क्षपुरुषार्थपर्यवसायित्वात् शेषित्वमित्याह—उच्यत इत्यादिना ॥ उत्पत्त्यादिश्रुतीनामर्थान्तरमाह । प्रतिबद्धं किंचित्फलं न श्रूयत इत्येतावदेव न भवति, किं तु साक्षाच्छ्रत्यै वोत्पत्त्यादिप्रतिपादनस्यान्यशेषत्वमुक्तमित्याह-प्रत्यक्षं त्विति ॥ फलितमाह-एवमुत्पत्त्यादिश्रुतीनामिति ॥ श्रुतिरपि परमार्थस्य ब्रह्मणो गन्तव्यतां वारयतीत्याह—न तस्येति ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 उत्पत्ति मुदलाऩ सुरुदिगळुक्कु विसेषङ्गळै मऱुक्कुम् सुरुदिगळुडैय अङ्गमायिरुक्कुम् तऩ्मै, मऱ्ऱवैगळुक्कु मऱ्ऱदिऩ् अङ्गमायिरुक्कुम् तऩ्मै किडैयादु ऎऩ्बदु ऎन्द कारणत्तिऩाल्? सॊल्गिऱोम्, विसेषङ्गळै मऱुक्कुम् सुरुदिगळुक्कु वेऱु ऎदैयुम् ऎदिर्बाराद अर्त्तमुळ्ळ तऩ्मैयिरुप्पदिऩाल्। आत्मा विऩुडैय ऒऩ्ऱायिरुक्कुम् तऩ्मै, नित्यमायिरुक्कुम् तऩ्मै, सुत्तमायिरुक्कुम् तऩ्मै मुदलियदिऩ् अऱिवु एऱ्पट्टुविट्टाल्, पुरुषार्त्तम् निऱैन्दुविट्टदॆऩ्ऱ ऎण्णम् एऱ्पडुमाऩदाल् मऱुबडियुम् एदेऩुम् ऎदिर्बार्त् तल् एऱ्पडुवदु किडैयादल्लवा? “अदऩ् विषयत्तिल् ऒऩ्ऱायिरुक्कुम् तऩ्मैयै पार्क्किऱवऩुक्कु मोहम् एदु, सोगम् एदु?” (ईसा ७);"हे जऩग, पयमऱ्ऱदै यल् लवा अडैन्दिरुक्किऱाय्" (पिरुहत्।IV-२-४), “वित्वाऩ् ऎदिलिरुन्दुम् पयप्पडमाट्टाऩ् ; नाऩ् एऩ् नल्ल कार्यम् सॆय्यविल्लै, नाऩ् एऩ् पाबत्तै सॆय्देऩ्, ऎऩ्बदु इवऩै तुऩ्बप्पडुत्तवेबडुत्तादु” (तैत्तिरिय ११९-१ऎऩ्बदु मुदलाऩ सुरुदिगळाल्। अप्पडिये वित्वाऩ्ग ळुक्कु सन्दोषत्तिऩ् अऩुबवम् मुदलियदुम् काणप्पडुवदाल्। कार्यमायुळ्ळ पॊय्याऩदिल् पऱ्ऱुदल् निन्दिक्कप्पट्टिरुप्पदालुम् “ऎवऩ् इदिल् पलबोल पार्क्किऱाऩो अवऩ् मरणत्तिलिरुन्दु मरणत्तै अडैगिऱाऩ्” ऎऩ्ऱु। आगैयाल् विसेषङ्गळै मऱुक्कुम् सुरुदिगळुक्कु मऱ्ऱॊऩ्ऱिऩ् अङ्गमायिरुक्कुम् तऩ्मै अऱियमुडियादु।
@@ -1423,7 +1960,7 @@ And, as already explained under IV, 2, 13, also the text Br̥. Up. IV, 4, 6 ('Of
 नैवमुत्पत्त्यादिश्रुतीनां निराकाङ्क्षार्थप्रतिपादनसामर्थ्यमस्ति। प्रत्यक्षं तु तासामन्यार्थत्वं समनुगम्यते। तथा हि — ‘तत्रैतच्छुङ्गमुत्पतितँ सोम्य विजानीहि नेदममूलं भविष्यति’ (छा. उ. ६। ८। ३) इत्युपन्यस्य उदर्के सत एवैकस्य जगन्मूलस्य विज्ञेयत्वं दर्शयति; ‘यतो वा इमानि भूतानि जायन्ते। येन जातानि जीवन्ति। यत्प्रयन्त्यभिसंविशन्ति। तद्विजिज्ञासस्व। तद्ब्रह्म’ (तै. उ. ३। १। १) इति च। एवमुत्पत्त्यादिश्रुतीनाम् ऐकात्म्यावगमपरत्वात् नानेकशक्तियोगो ब्रह्मणः। अतश्च गन्तव्यत्वानुपपत्तिः। ‘न तस्य प्राणा उत्क्रामन्ति’ (बृ. उ. ४। ४। ६) ‘ब्रह्मैव सन्ब्रह्माप्येति’ इति च परस्मिन्ब्रह्मणि गतिं निवारयति। तद्व्याख्यातम् ‘स्पष्टो ह्येकेषाम्’ (ब्र. सू. ४। २। १३) इत्यत्र ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **प्रत्यक्षं त्विति ।**  
 न केवलं न्यायाच्छेषता किन्तु श्रुत्यापीत्याह -  
@@ -1440,7 +1977,7 @@ And, as already explained under IV, 2, 13, also the text Br̥. Up. IV, 4, 6 ('Of
 न तस्येति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **न तस्येति ।**  
 इतश् च पर-विषये न गतिर् इत्याह -  
@@ -1486,12 +2023,23 @@ We reply as follows. If, in the first place, the soul is a part of Brahman, it c
 The same objection lies against the hypothesis of the soul being an effect of Brahman; for also that which passes over into an effect is permanently reached by the effect. A jar made of clay does not exist apart from the clay which constitutes its Self; were it so apart it would cease to be. And on both hypotheses, as that to which the parts or the effects would belong, i.e. Brahman is altogether unchanging, its entering into the Saṁsāra state could not be accounted for.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+On the supposition, again, that there is such a thing as travelling, the travelling soul must be a part or a transformation of Brahman, or something different from it; for travelling is impossible in a case of total unity.
+
+Opponent: Even if it be so, what does it amount to?
+
+Vedāntin: The answer is that if it be a part, then since the whole (Brahman) is a goal ever attained by that part, there can be no such thing as going to Brahman. Moreover, since Brahman is well known to be partless, it is improper to imagine such things in Brahman as a part and a whole. The position is the same even in case the soul be a transformation; for the transformed thing is ever present in the material of which it is a transformation. An earthen pot can never exist unless it be in identity with the earth, for it will cease to exist when it is not so identified. Again, even if the soul be either an effect or a part (of Brahman), then since Brahman, the possessor of such transformations or parts, remains unchanged, there can be no possibility of the soul's entering into the transmigratory state (for the parts of an inert stone cannot move, nor can a frog be confined within it). If the soul be different from Brahman, it must be either atomic or all-pervasive, or of an intermediate size. If it be all-pervasive, there can be no travelling. If it be of a medium size (indeterminate size changing with the body), it will become impermanent. If it be atomic, any feeling of sensation all over the body will be inexplicable. Besides, the views about the atomic and medium sizes were previously refuted (under the aphorism II. iii. 29) in an elaborate way. If the soul be different from the supreme Brahman, such scriptural declarations as, "That thou art" (Ch. VI. viii. 7) will be nullified. This defect is equally in evidence even if the soul be either a transformation or a part.
+
+Opponent: Since the source and its modifications and parts are the same (constituting a single whole), no defect arises from these two points of view.
+</details>
+
 <details><summary>मूलम्</summary>
 
 गतिकल्पनायां च गन्ता जीवो गन्तव्यस्य ब्रह्मणः अवयवः विकारो अन्यो वा ततः स्यात् , अत्यन्ततादात्म्ये गमनानुपपत्तेः। यद्येवम् , ततः किं स्यात् ? उच्यते — यद्येकदेशः, तेन एकदेशिनो नित्यप्राप्तत्वात् न पुनर्ब्रह्मगमनमुपपद्यते। एकदेशैकदेशित्वकल्पना च ब्रह्मण्यनुपपन्ना, निरवयवत्वप्रसिद्धेः। विकारपक्षेऽप्येतत्तुल्यम् , विकारेणापि विकारिणो नित्यप्राप्तत्वात्। न हि घटो मृदात्मतां परित्यज्य अवतिष्ठते, परित्यागे वा अभावप्राप्तेः। विकारावयवपक्षयोश्च तद्वतः स्थिरत्वात् ब्रह्मणः संसारगमनमपि अनवकॢप्तम् ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **गति-कल्पनायां चेति ।**  
 अपि चेयं गतिर् न विचारं सहत इत्याह –  
@@ -1507,7 +2055,26 @@ The same objection lies against the hypothesis of the soul being an effect of Br
 अन्यानन्यत्वे अपि चैकस्य विरोधाद् असम्भवन्ती इति भावः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**तदभाव इति ।**  
+ननु विकारिणोऽवयविनश्च स्थिरत्वेऽपि ताभ्यां भिन्नभिन्नौ विकारवयवौ, तत्र भिन्नत्वांशेनास्थिरत्वात्तयोर्गमनमित्याशङ्क्याह –  
+अन्यानन्यत्वे अपीति ।  
+अथान्य एव जीवो ब्रह्मण इत्येतदन्तमाशङ्काभाष्यं, सोऽणुरित्यादि तु विकल्पपरमिति ज्ञापनार्थमाह –  
+तथा चेति ।  
+भेदाभेदेऽप्येकत्वं न मुख्यमेव, किंतु भेदसत्त्वमात्रमतो भाष्यानुपपत्तिरित्याशङ्क्याह –  
+भेदाभेदयोरिति ।  
+बुद्धिव्यपदेशभेदादिति भेदप्रमाणोपन्यासः ।  
+प्रमिते च भेदे विरोधादभेदानुपपत्तौ विकारस्यावयवस्य वा जीवस्य तत्त्वमसीति ब्रह्मसामानाधिकरण्यं गौणं स्यादित्याह –  
+अयुतसिद्धतयेति ।  
+परिणामेति ।  
+विकारः परिणामः । क्षेतुं नाशयितुं ।  
+नित्यनैमित्तिकानां नित्येहिता दुरितनिवृत्तिः प्रत्यवायानुत्पत्तिर्वा फलं युज्यते, फलान्तरवत्त्वे काम्यत्वप्रसङ्गादित्यप्रेत्याह –  
+अभ्युच्चयमात्रमाहेति ।  
+क्रियाभोगशक्त्योः सत्योरपि तत्प्रतिबन्धात्कार्यानुदयः संभवति; तैलकलुषितशालिबीजादङ्कुरानुदयनियमवत्, अतो यथाश्रुतं भाष्यमनुपपन्नमित्याशङ्क्य व्याचष्टे –
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **गति-कल्पनायां चेत्यादिना ।**  
 एवं गन्तव्यालोचनया गतिं निरस्य गन्त्रालोचनयापि निरस्यति -  
@@ -1542,7 +2109,7 @@ The same objection lies against the hypothesis of the soul being an effect of Br
 नेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **गतीति ।**  
 गन्तव्य-रूपालोचनया गतिर् अयुक्तेत्य् उक्तम् । अधुना गन्तृ-रूपालोचनयापि सा न युक्तेति वक्तुं विकल्पयति -  
@@ -1616,6 +2183,16 @@ The same objection lies against the hypothesis of the soul being an effect of Br
 नेति ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+यतो वेत्यादिवाक्येऽपि यत्पदेन कारणत्वादेर्वस्तूपलक्षकत्वमेव प्रतिपादिता, न तु कारणत्वमेव वस्तुस्वरूपमिति प्रतिपादितमित्याह—यतो वा इमानीति । तथा च सृष्टिवाक्यानां वस्तुसम्भावनयोपलक्षणमात्रपरत्वात् ऽअथात आदेशो नेति नेतिऽ ऽसत्यं ज्ञानऽ मित्यादिखरूपनिष्ठवाक्यविरोधे व्यावहारिकसृष्ट्यादिपरतैवोपेयेत्युपसंहरति—एवमिति । अवयवो विकारोऽन्यो वेति । यद्यपि विकारावयवविकल्पेऽप्यन्यत्वमविशिष्टं, तथापि तयोर्विकल्पयोर्जीवोऽयुतसिद्धो ब्रह्मणो भवति । अन्य इति विकल्पस्तु विश्लिष्टत्वाभिप्रायः । ब्रह्मप्राप्तिर्हि मुक्तिः । तथा च संसारो ब्रह्मप्राप्त्या व्यवस्थापनीयः । विकारावयवपक्षयोश्च तदवयवशालिनो ब्रह्मणो नित्यं विद्यमानतया जीवस्य ब्रह्मवियोगासम्भवात् संसारानुपपत्तिरित्याह—विकारावयवपक्षयोश्चेति । अनन्यत्वाददोष इति चेदिति । अयुतसिद्धत्वात्तत्त्वमस्यादिवाक्यं नानुपपन्नमित्यर्थः । तत्त्वमस्यादिवाक्यानि नायुतसिद्धत्वं जीवब्रह्मणोः प्रतिपादयन्ति, अपि तु स्वरूपैक्यम् । तथा च परस्य तद्विरोध इति परिहरति—मुख्यैकत्वानुपपत्तेरिति । जीवस्य संसारित्वमग्न्यौष्ण्यवत् स्वभावः । तन्मोक्षदशायामवतिष्ठते वा, अपगच्छति वा । आद्यं दूषयति-सर्व्वेषु चैतेष्विति । निवृत्तौ वेति । सति धर्मिणि स्वभावनाशादर्शनात् स्वभावनाशो धर्मिणा सहैव भवेदिति भावः । प्रसङ्गान्मतान्तरमनूद्य दूषयति - यत्तु कौश्चिदिति । फलान्तरस्याप्यनुनिष्पादिन इति । अग्न्वन्वाधानप्रस्तरप्रहरणाङ्गभूतमन्त्रप्रकाशितानि फलानि असत्यामपि कामनायां भवन्तीत्यभ्युपगमान्नित्येष्वपि कर्मस्वस्ति आनुषङ्गिकं फलमित्यभिप्रा यः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् पूर्वं गन्तव्यस्वभावपर्यालोचनया गमनानुपपत्तिमुक्त्वा अधुना गन्तृस्वभावपर्यालोचनयापि गमनानुपपत्तिरित्याह—गतिकल्पनायां चेत्यादिना ॥ एकैकपक्षे दोषमुक्त्वा उभयत्र साधारणं दोषमाह—विकारावयवपक्षयोश्चेति ॥ यथा विदेहावयवेषु मलसंस्पृष्टेषु अवयवी देहो मलिनो भवति,यथा वा पटे मलिने तन्तवः,तद्वतः संसारिविकारावयववतो ब्रह्मणः स्थितत्वादिति विकारावयवानुगतत्वेन स्थितत्वात् संसारगमनमनवकॢप्तमघटमानं प्रसज्येतेत्यर्थः । तृतीयविकल्पमनूद्य दूषयति—अंथान्य एवेत्यादिना ॥ एकत्वप्रतिपादकशास्त्रविरोध-
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 तविरवुम् कदियै कल्बऩै सॆय्वदायिरुन्दाल्, पोगिऱ जीवऩ् अडैयप्पडुम् पिरह्मत्तिऩुडैय अवयवमागवावदु कार्यमागवावदु, वेऱु एदागवावदु इरुक्कवेण्डुम्, पूरावुम् ऒरे तऩ्मैयुळ्ळदाऩाल् पोगिऱदॆऩ्बदे पॊरुन्दादागैयाल्। अप्पडियिरुन् दाल् अदिऩाल् ऎऩ्ऩ एऱ्पडुम्? अदिल् सॊल्गिऱोम्। अदु ऒरु अंसमायिरुक्कुमाऩाल्, अदिऩालेये अंसमुडैयवर् ऎप्पॊऴुदुम् अडैयप्पट्टिरुप्पदिऩाल् मऱुबडियुम् पिरह्मत्तै अडैवदु ऎऩ्बदु पॊरुत्त मागादु। अंसम् अंसमुडैयवर् ऎऩ्ऱ कल्बऩैये पिरह्मत्तिल् पॊरुन्दादु। अवयवमऱ्ऱदॆऩ्ऱु पिरसित्तमायिरुप्पदाल्। कार्यमॆऩ्ऱ पक्षत्तिल्गूड इदु समाऩम्, कार्यत्तिऩालुम् कार्यमुळ्ळदु ऎप्पॊऴुदुम् अडैयप्पट्टदायिरुप्पदिऩाल्। कुडम् मण् स्वरूबत्तै विट्टु इरुप्पदु किडैयादल्लवा? विट्टुविट्टालो इल्लामैये एऱ्पडुमादलाल्। कार्यम्, अवयवम् ऎऩ्ऱ इरण्डु पक्षङ्गळिलुम् अवैगळैयुडैय पिरह्मम् स्तिरमायिरुप्पदाल् संसारत्तैयडैवदुम् उसिदमागादु।
@@ -1650,7 +2227,7 @@ From all those three theories it moreover equally follows that the soul cannot o
 अथ अन्य एव जीवो ब्रह्मणः, सोऽणुः व्यापी मध्यमपरिमाणो वा भवितुमर्हति। व्यापित्वे गमनानुपपत्तिः। मध्यमपरिमाणत्वे च अनित्यत्वप्रसङ्गः। अणुत्वे कृत्स्नशरीरवेदनानुपपत्तिः। प्रतिषिद्धे च अणुत्वमध्यमपरिमाणत्वे विस्तरेण पुरस्तात्। परस्माच्च अन्यत्वे जीवस्य ‘तत्त्वमसि’ (छा. उ. ६। ८। ७) इत्यादिशास्त्रबाधप्रसङ्गः। विकारावयवपक्षयोरपि समानोऽयं दोषः। विकारावयवयोस्तद्वतोऽनन्यत्वात् अदोष इति चेत् , न, मुख्यैकत्वानुपपत्तेः। सर्वेष्वेतेषु पक्षेषु अनिर्मोक्षप्रसङ्गः, संसार्यात्मत्वानिवृत्तेः; निवृत्तौ वा स्वरूपनाशप्रसङ्गः, ब्रह्मात्मत्वानभ्युपगमाच्च ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **अथान्य एव जीवो ब्रह्मणः ।**  
 तथाच ब्रह्मण्य् असंसरत्य् अपि जीवस्य संसारः कल्पत इति ।
@@ -1672,7 +2249,7 @@ From all those three theories it moreover equally follows that the soul cannot o
 सर्वेष्व् एतेष्व् इति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **सर्वेष्व् इति ।**  
 किञ्च पक्ष-त्रयम् अप्य् अयुक्तं संसारित्वस्य तात्त्विक-जीव-भावस्य नाशे तात्त्विव जीव–स्वरूप-नाश-प्रसङ्गात् ।  
@@ -1684,7 +2261,7 @@ From all those three theories it moreover equally follows that the soul cannot o
 यत्त्वित्यादिना ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **सर्वेष्व् इति ।**  
 किञ्च पक्ष-त्रये ऽपि संसारित्वस्य तात्त्विकत्वात् तस्यात्यन्तिक-नाशे जीव-रूप-नाशाद-युक्तं पक्ष-त्रयम् अपीत्याह -  
@@ -1693,6 +2270,11 @@ From all those three theories it moreover equally follows that the soul cannot o
 **ब्रह्मेति ।**  
 संसारित्वे निवृत्ते ऽपि सिद्धान्तवन्न जीव-रूप-नाश-प्रसक्तिर् इत्य् आशङ्क्याह -  
 ब्रह्मेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+१० प्रकटार्थविवरणम् लक्षणोऽयं दोषः समान इत्युक्तम् । तत्र भेदाभेदवाद्याह—विकारावयवयोरिति ॥ "तत्त्वमसि" इति सामानाधिकरण्यमेकद्रव्यनिष्ठम्, अकार्यकारणद्रव्याभिधायिसामानाधिकरण्यात्, ऽसोऽयं देवदत्तःऽ इति सामानाधिकरण्यवत् । भेदाभेदे तु न मुख्यं द्रव्यैक्यमिति भवति शास्त्रविरोध इत्याह— १५ न मुख्यैकत्वेति ॥ विकारावयवात्यन्तभेदपक्षे तु दोषान्तरमाह—सर्वेषु चेति ॥ स्वाभाविकसंसारित्वस्य ज्ञानेन निवृत्त्यनुपपत्तेः स्वाभाविकस्यापि प्रकारान्तरेण निवृत्तौ वा जीवस्वरूपनाशप्रसङ्गः, औष्ण्यप्रकाशविगम इवाग्नेरित्यर्थः । ननु तवापि स्वाभाविकमेव संसारित्वम्, सादित्वे संसारित्वस्य मुक्तबन्धप्रसङ्गादित्यावयोः समानगतित्वमित्याशङ्कयाह—ब्रह्मात्मत्वानभ्युपग२० मादिति ॥ चित्प्रतिबिम्बस्य जीवस्य स्वाभाविकी बिम्बभूतब्रह्मात्मता, अनाद्यविद्योपाधिकं संसारित्वम्; तस्य विद्यया निवृत्तौ स्वरूपावस्थानमुपपद्यते ॥ यत्तु संसारिव्यतिरिक्तब्रह्मात्मानभ्युपगमेऽपि प्रकारान्तरेण मोक्षोपपत्तिरिति कर्ममीमांसकाः तन्मतं प्रसङ्गादुद्भावयति-यत्तु कैश्चिदित्यादिना ॥ अती-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1734,12 +2316,19 @@ Self being identical with Brahman's Self.
 All this is inadmissible, we reply, because there is no proof of it. For scripture nowhere teaches that he who desires release should conduct himself in the way described. To say that because the Saṁsāra state depends on works, it will cease when works are absent, is an altogether arbitrary style of reasoning.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: Not so, because (in that case) unity in the primary sense becomes impossible. Besides, from all these points of view there arises the predicament of liberation being entirely ruled out, owing to the non-eradication of the notion of the identity of the soul with its transmigratory state. Or even if that identity should cease, the soul will lose its innate nature (by merging in Brahman), since its identity with Brahman is denied (by the opponent).
+
+There are some people who prattle thus: The obligatory and occasional rites are performed for the sake of avoiding evil, the optional and prohibited rites are given up for avoiding heaven and hell, and the results of works which are to be experienced in the present body get exhausted by experiencing them; so that when the present body falls, at the same time that there is nothing to connect the soul with a fresh body, a man who proceeds in this way will achieve liberation consisting in the continuance in his own real natural state even without having realized the unity of the individual Self with Brahman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यत्तु कैश्चिज्जल्प्यते — नित्यानि नैमित्तिकानि च कर्माण्यनुष्ठीयन्ते प्रत्यवायानुत्पत्तये, काम्यानि प्रतिषिद्धानि च परिह्रियन्ते स्वर्गनरकानवाप्तये, साम्प्रतदेहोपभोग्यानि च कर्माण्युपभोगेनैव क्षप्यन्ते — इत्यतो वर्तमानदेहपातादूर्ध्वं देहान्तरप्रतिसन्धानकारणाभावात् स्वरूपावस्थानलक्षणं कैवल्यं विनापि ब्रह्मात्मतया एवंवृत्तस्य सेत्स्यतीति — तदसत् , प्रमाणाभावात्। न ह्येतत् शास्त्रेण केनचित्प्रतिपादितम् — मोक्षार्थी इत्थं समाचरेदिति। स्वमनीषया तु एतत्तर्कितम् — यस्मात्कर्मनिमित्तः संसारः तस्मान्निमित्ताभावान्न भविष्यतीति ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **यत्तु कैश्चिज्-जल्प्यते विनैव ब्रह्म-ज्ञानं नित्य-नैमित्तिकानीति ।**  
 मतान्तरम् उपन्यस्यति दूषयितुम् –  
@@ -1756,12 +2345,12 @@ All this is inadmissible, we reply, because there is no proof of it. For scriptu
 शास्त्रं खल्व् अस्मिन् प्रमाणं तच् च मोक्षमाणस्यात्म-ज्ञानमेवोपदिशति नतूक्तमाचारम् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 एवं-वृत्तं मोक्ष-हेतुर् इत्यस्मिन्नर्थे मानाभावाद् इत्य् अर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यत्त्विति ।**  
 संसारस्य कर्म-निमित्तत्वात् तद् अभावे ऽभावान् मुक्तिर् अनायास-सिद्धेति मतं दर्शयति -  
@@ -1904,18 +2493,25 @@ All this is inadmissible, we reply, because there is no proof of it. For scriptu
 And (whether arbitrary or not) this reasoning falls to the ground, because the absence of the cause is something that cannot be ascertained. It may be supposed that each living being has, in its former states of existence, accumulated many works which have part of them pleasant, part of them unpleasant results. As these works are such as to lead to contrary results, which cannot be enjoyed all of them at the same time, some works whose opportunity has come, build up the present state of existence; others sit inactive waiting for a place, a time, and operative causes (favourable to them). As these latter works cannot thus be exhausted in the present state of existence, we cannot definitely assert, even in the case of a man who conducts himself as described above, that at the end of his present bodily existence all cause for a new bodily existence will be absent. The existence of a remainder of works is, moreover, established by scriptural and Smr̥ti passages, such as, 'Those whose conduct has been good' (Cḥ. Up. V, 10, 7); 'Then with the remainder.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+This is not correct on account of the absence of any valid evidence; for it is not established by any scripture that a man wanting liberation should act thus. This is a position born out of one's own intellectual cognition only that the transmigratory state is a creation of rites, so that it can cease to exist in the absence of these rites. This, again, is not even a matter for inferential reasoning, inasmuch as the absence of the causes of the transmigratory state is beyond (such) determination. There may be many results of works accumulated in past lives by each creature, which have good or bad fruits in store for them. But since they cannot be experienced simultaneously owing to their results being opposed to one another, some of them which get a suitable opportunity produce this life, while others wait for the adequate space, time, and cause. And since these remaining ones cannot be exhausted by the experiences in the present life, it cannot be asserted that, after the fall of the present body, a man will get freed from the causes calculated to produce fresh bodies, even though he has followed the course of life described earlier (by the opponent). That the results of past works persist (even after death) is proved on the authority of such Upaniṣadic and Smṛti texts as, "Those who perform virtuous deeds here (obtain excellent births)" (Ch. V. x. 7), "With the residual results of these".
+
+Opponent: It may well be that the obligatory and occasional duties will eject them (i.e. the residual results).
+</details>
+
 <details><summary>मूलम्</summary>
 
 न च एतत् तर्कयितुमपि शक्यते, निमित्ताभावस्य दुर्ज्ञानत्वात्। बहूनि हि कर्माणि जात्यन्तरसञ्चितानि इष्टानिष्टविपाकानि एकैकस्य जन्तोः सम्भाव्यन्ते। तेषां विरुद्धफलानां युगपदुपभोगासम्भवात् कानिचिल्लब्धावसराणि इदं जन्म निर्मिमते, कानिचित्तु देशकालनिमित्तप्रतीक्षाण्यासते — इत्यतः तेषामवशिष्टानां साम्प्रतेनोपभोगेन क्षपणासम्भवात् न यथावर्णितचरितस्यापि वर्तमानदेहपाते देहान्तरनिमित्ताभावः शक्यते निश्चेतुम्। कर्मशेषसद्भावसिद्धिश्च ‘तद्य इह रमणीयचरणाः’ ‘ततः शेषेण’ इत्यादिश्रुतिस्मृतिभ्यः ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 न चात्रोपपत्तिः प्रभवति संसारस्यानादितया कर्माशयस्याप्य् असङ्ख्येयस्यानियत-विपाक-कालस्य भोगेनोच्छेत्तुम् अशक्यत्वाद् इत्याह –  
 न चैतत्-तर्कयितुम् अपीति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **न चैतत्तर्कयितुम् इति ।**  
 तर्क एव मानमित्यत आह -  
@@ -1924,6 +2520,11 @@ And (whether arbitrary or not) this reasoning falls to the ground, because the a
 **कर्मशेष-सद्-भाव-सिद्धिश् चेति ।**  
 ननु तवाप्य् एतत् तर्क-मात्रम् एकस्मिञ् जन्मन्य् अनेक-विरुद्ध-फलानां कर्मणां भोगायोगाद् अस्त्य् अवशिष्टं कर्म जन्मान्तरस्य निमित्तम् इत्याशङ्क्य तत्र मानम् आह -  
 कर्मशेष-सद्-भाव-सिद्धिश् चेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् न्द्रियेऽर्थे शास्त्रमेव शरणं वेदवादिनाम्, न त्वस्मिन्नर्थे किमपि शास्त्रमस्तीत्याहतदस दिति ॥ कथं तर्हि वेदवादिभिरेव कैश्चिदुक्तम् “मोक्षार्थी न प्रवर्तेत तत्र काम्यनिषिद्धयोः” इत्यादि, तत्राह-स्वमनीषिकयेति ॥ दुर्ज्ञानत्वं विवृणोतिबहूनि कर्माणीत्यादिना ॥ ननु तवाप्येतत्तर्कमात्रम्, बहूनां विरुद्धफलानां एकस्मिन्देहे भोगासंभवादस्ति कर्मावशिष्टमिति, नेत्याह-कर्मशेषसद्भावसिद्धिश्चेति ॥ अनारब्धफलानि कर्माणि सन्तु; तेषां नित्यानुष्ठानात् क्षयो भविष्यतीत्याह-स्यादेतदिति ॥ जन्मान्तरसञ्चितानां [तानां शुभानां] नित्यानुष्ठानेन क्षयः उत अशुभानाम् ? तत्राद्यं निराचष्टे-तन्न विरोधाभावादिति ॥ ततः द्वितीयमनुजानाति-दुरितानां त्विति ॥ नित्यानुष्ठानादशुभक्षयमभ्युपगम्य; तथापि
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1957,12 +2558,17 @@ But may not, an objection is raised, those remaining works be wiped out (even in
 This may not be, we reply, because the two sets of works are not of contrary nature. Where there is contrariety of nature, one thing may be wiped out by another; but good deeds performed in previous states of existence, and works of permanent obligation and so on (performed in the present life), are both of them equally pure and therefore not of opposite nature. Bad works indeed, as being of impure nature, are opposed to works of permanent obligation, &c., and therefore may be extinguished by the latter. But even from this admission it does not follow that the causes for a new embodied existence are altogether absent; for those causes may be supplied by good deeds, and we do not know that the evil works have been extinguished without a remainder. Nor is there anything to prove that the performance of works of permanent obligation, &c., leads only to the non-origination of harm, and not at the same time to the origination of new results (to be extinguished in future states of existence); for it may happen that such new results spring up collaterally. Thus Āpastamba says, 'When a mango tree is planted for the sake of its fruits, it in addition gives shade and fragrance; thus additional advantages spring from the performance of religious duty.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: That cannot be, because there is no opposition between them. In a case of opposition alone can something be ejected by something else. But the accumulated virtues of past lives are not antagonistic to the obligatory and occasional duties, since both are equally meant for purification. As for the vices, they may be ejected when they stand in opposition, for they are impure by nature; but that does not prove the absence of the causes of rebirth, since the virtues can well constitute such a cause, and since the vices even are not known to be totally eliminated. Besides, there is no proof to show that the performance of the obligatory and occasional duties produce no other result apart from hindering the emergence of evil; for it is quite possible that a concomitant by-product will come into being, as Āpastamba mentions in his Smṛti, "Just as when a mango tree is planted for its fruits, its shade and sweet aroma are produced as by-products, so also when virtuous deeds are done, other factors come out as by-products". Moreover, until complete enlightenment comes, nobody can make a promise of remaining totally free from the optional and prohibited acts in the period between birth and death, for subtle lapses are noticed in the cases of the most careful men. Maybe all this will be considered a doubtful contingency. Even so, it becomes difficult to be convinced that no cause for rebirth remains. Besides, unless it is admitted that the soul's identity with Brahman is a truism realizable through knowledge, it is idle to expect liberation for a soul which is (believed to be) an agent and an experiencer by nature; for one's nature can never be given up like heat by fire.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्यादेतत् — नित्यनैमित्तिकानि तेषां क्षेपकाणि भविष्यन्तीति — तत् न, विरोधाभावात्। सति हि विरोधे क्षेप्यक्षेपकभावो भवति। न च जन्मान्तरसञ्चितानां सुकृतानां नित्यनैमित्तिकैरस्ति विरोधः, शुद्धिरूपत्वाविशेषात्। दुरितानां तु अशुद्धिरूपत्वात् सति विरोधे भवतु क्षपणम्। न तु तावता देहान्तरनिमित्ताभावसिद्धिः, सुकृतनिमित्तत्वोपपत्तेः, दुरितस्याप्यशेषक्षपणानवगमात्। न च नित्यनैमित्तिकानुष्ठानात् प्रत्यवायानुत्पत्तिमात्रम् , न पुनः फलान्तरोत्पत्तिः इति प्रमाणमस्ति, फलान्तरस्याप्यनुनिष्पादिनः सम्भवात्। स्मरति हि आपस्तम्बः — ‘तद्यथा आम्रे फलार्थे निमिते छायागन्धावनूत्पद्येते एवं धर्मं चर्यमाणम् अर्था अनूत्पद्यन्ते’ (आ. ध. सू. १। ७। २०। ३) इति ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **स्याद् एतद् इति ।**  
 चोदयति –  
@@ -1980,7 +2586,7 @@ This may not be, we reply, because the two sets of works are not of contrary nat
 न च नित्य-नैमित्तिकानुष्ठानाद् इति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **स्याद् एतद् इति ।**  
 सन्त्वनारब्ध-फलानि पुण्य-पापानि तेषां नित्याद्य्-अनुष्ठानेन क्षयान् न जन्मान्तरम् इति शङ्कते -  
@@ -1998,6 +2604,11 @@ This may not be, we reply, because the two sets of works are not of contrary nat
 
 **तद् यथेति ।**  
 निर्मिते आरोपिते सतीत्यर्थः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+तव नाभिमतसिद्धिरित्युक्तम् । इदानीं नित्यानुष्ठानान्निश्शेषपापक्षयो भवतीत्यत्रापि न प्रमाणमित्याह- दुरितस्यापीति ॥ यच्चोक्तम्- "नित्यनैमित्तिके कुर्यात्प्रत्यवायजिहासया" इति, तत्राह-न च नित्येति ॥ नित्यानुष्ठाने क्रियमाणे तावत् प्रत्यवायप्रागभावस्वीकारः फलान्तरं च अनु पश्चात् देहपातादूर्ध्वं निष्पद्यते "कर्मणा पितृलोकः" इति श्रुतेः । तत्संभवान्न यथोक्तचरितस्य मोक्षोपपत्तिरित्यर्थः । फलान्तरसंभवे स्मृतिमपि प्रमाणयति-स्मरतीति ॥ निमित्ते निर्मिते । यथोक्तं [श्चोक्तं] काम्यप्रतिषिद्धवर्जं [र्जमिति] तत्राह-न चासतीति ॥ ननु क्रियत एव काम्यादीत्यपि निश्चयो नास्तीत्याशङ्कयाह-संशयितव्यं त्विति ॥ यच्चोक्तं विनापि ब्रह्मात्मतया कैवल्यं सेत्स्यतीति, तत्राह-न चानभ्युपगम्यमान इति ॥ कर्तृत्वादिकं नात्मनः स्वभावः, किं तु स्वाभाविककर्तृत्वादिशक्तिमद्रव्यमात्मा । तत्र कर्तृत्वाद्यभ्युपगमेऽपि द्रव्यरूपेणावस्थानं मोक्ष इत्याह-स्यादेतदिति ॥ शक्तिमत्त्वे-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2039,12 +2650,19 @@ But, an objection is raised, what is of disadvantage to the soul is the state of
 This also, we reply, is not true: for as long as the potentiality exists it will inevitably produce the actuality.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: It may well be that it is an evil for the soul to act as an agent and an experiencer, but not so is the power itself for the action and the experience, so that liberation may come when the expression of the power (in the form of action) is stopped while the latency remains.
+
+Vedāntin: That too is wrong, for so long as the potentiality remains, the manifestation of the power becomes irresistible.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न च असति सम्यग्दर्शने सर्वात्मना काम्यप्रतिषिद्धवर्जनं जन्मप्रायणान्तराले केनचित्प्रतिज्ञातुं शक्यम् , सुनिपुणानामपि सूक्ष्मापराधदर्शनात्। संशयितव्यं तु भवति। तथापि निमित्ताभावस्य दुर्ज्ञानत्वमेव। न च अनभ्युपगम्यमाने ज्ञानगम्ये ब्रह्मात्मत्वे कर्तृत्वभोक्तृत्वस्वभावस्य आत्मनः कैवल्यमाकाङ्क्षितुं शक्यम् , अग्न्यौष्ण्यवत् स्वभावस्यापरिहार्यत्वात्। स्यादेतत् — कर्तृत्वभोक्तृत्वकार्यम् अनर्थः, न तच्छक्तिः, तेन शक्त्यवस्थानेऽपि कार्यपरिहारादुपपन्नो मोक्ष इति — तच्च न। शक्तिसद्भावे कार्यप्रसवस्य दुर्निवारत्वात् ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **न चासति सम्यग्-दर्शने इति ।**  
 सम्यग्दर्शी हि विरक्तः काम्यनिषिद्धे वर्जयन्नपि प्रमादाद् उपनिपतिते तेनैव सम्यग्-दर्शनेन क्षपयति ।  
@@ -2071,7 +2689,37 @@ This also, we reply, is not true: for as long as the potentiality exists it will
 कर्तृत्व-भोक्तृत्वयोर् निमित्त-सम्बन्धस्य च शक्ति-द्वारेण नित्यत्वाद् भविष्यति कदाचिदेषां समुदाचारो यतः सुख-दुःखे भोज्येते इति सम्भावनातः कुतः कैवल्य-निश्चय इत्य् अर्थः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**कर्तृत्वभोक्तृत्वे इति ।**  
+ताभ्यां शक्तिनिर्देशः समाक्षिप्तक्रियाभोगे इति कार्यकथनं, ततश्च कार्यशक्त्योरेकप्रहारेणैव दूषणमुच्यते सशक्तिके कर्तृत्वभोक्तृत्वे स्वभावावस्वभावौ वाऽऽत्मनः । न चरमः; तथा सति हि तयोरात्मनि समवायो वाच्यः ; स च द्वितीये दूषितः ।  
+न प्रथम इत्याह –  
+ततो न शक्याविति ।  
+अवरोपयितुम् उत्तारयितुं निवर्तयितुमित्यर्थः । स्वरूपाभावे आत्मन एव नाशप्रसङ्गादित्यर्थः ।  
+क्रियाभोगयोरात्मस्वरूपत्वे दूषणमुक्त्वाऽन्यत्वमभ्युपेत्यापि दोषमाह –  
+न च भोगोऽपीति ।  
+क्रियाया अप्युपलक्षणम् । क्रियाभोगयोः सत्त्वं स्वभावश्चेदसत्त्वं न स्यात्, कालभेदेन सदसत्त्वव्यवस्था चारम्भणाधिकरणे बभञ्जे । धर्मश्चेत्संबन्धो दुर्निरूपः ।  
+यथोक्तमेवेति ।  
+विकल्पमकृत्वेत्यर्थः । भविष्यति कदाचिदेषां समुदाचार आविर्भावो नित्यत्वादात्मनस्तद्गतशक्तेः कदाचिदुद्भवः संभवति, तैललिप्तस्य तु शालिबीजस्याल्पकालस्थायित्वाच्छक्तावनुद्भूतायामेव नाश इत्यङ्कुराद्यनुदय इत्यर्थः ।  
+निरस्तमपीति ।  
+प्राचीनेषु बहुष्वधिकरणेष्वित्यर्थः । एष ब्रह्मलोकः । हे सम्राडिति याज्ञवल्क्यस्य जनकं प्रति संबोधनम् । न तत्र च ब्रह्मैव लोक इति परं ब्रह्म विवक्षितम् । न च कार्ये इति सूत्रं सभादिनिर्देशात्कार्यविषया प्राप्तिरिति शङ्काया उत्तरम् । भाष्यगतोऽपिचनिर्देशः समुच्चयार्थः । एतच्छङ्कानिराकरणोपपत्तिसाहित्यं प्राचीनोपपत्तीनामाह - यशःप्रकाश आत्मा ब्राह्मणानामात्मा भवामीत्युपासकस्य स्वानुभवोक्तिः । ब्राह्मणानामित्युपलक्षणं सर्वेषामात्मा भवामीत्यर्थः । तस्य ब्रह्मणः प्रतिमा सदृशं वस्त्वन्तरं नास्ति यस्य यश इति महन्नामाभिधानम् । तत्तत्र ब्रह्मलोके परैरपराजिता पूः पुरमस्ति प्रभुणा हिरण्यगर्भेण विमितं निर्मितं वेश्म विद्यते । एतं ब्रह्मविदमन्तकाले न तपत्येव पुण्यं पापं च केन प्रकारेण, तमाह - अहमेतावन्तं कालं किं साधु नाकरवं किमिति च पापमकरवमित्येवंप्रकारेण न तपति न तापयतीत्यर्थः । शुङ्गं कार्यम् । अयनाय मोक्षगमनाय ॥७॥८॥९॥१०॥११॥१२॥१३॥१४॥  
+इति पञ्चमं कार्याधिकरणम्॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+**स्वरूपाभाव इति।**  
+आत्मस्वरूपभूतयोः कर्तृत्वभोक्तृत्वयोर्नाशे आत्मस्वरूपमेव नश्येदित्यर्थः।  
+विकल्पमकृत्वेति।  
+स्वभावास्वभावविकल्पमकृत्वा यथाश्रुतशङ्कां परिगृह्य दूषणं वक्तीत्यर्थः।  
+कल्पकालस्थायित्वादिति।  
+नित्यस्य तु शक्तिमतः कदाचन शक्तिराविर्भवेदिति भावः। न च कार्ये प्रतिपत्त्यभिसंधि (ब्र. अ. ४ पा. ३ सू. १४) रिति सूत्रं गतेः कार्यविषयत्वशङ्का-निराकरणार्थम्। अतस्तत्सूत्रव्याख्यानारम्भभाष्ये पूर्वोक्तस्वतन्त्रयुक्तिभिः समुच्चया-र्थोऽपिशब्दो नोपपद्यत इति शङ्कायां तदुपपादनार्थो न च कार्य इति सूत्रमित्यादिः प्राचीनोपपत्तीनामाहेत्यन्तो ग्रन्थः। पूर्वं भाष्यगतशब्दव्याख्यानावसरालाभादिह तत्सूत्रभाष्योदाहृताया यशोऽहं भवामीत्यादिश्रुतेर्व्याख्यानावसरे तदुपपादनमनेन ग्रन्थेन कृतम्। तत्रोपपत्तीनामिति बहुवचनेन मुख्यत्वं तयोर्ध्वमायन्निति दर्शनं सोऽध्वनः पारमाप्नोतीति दर्शनं च संगृहीतम्। आहेत्यस्यापि न च शब्दनिर्देश इति कर्त्राऽन्वयः।  
+यशः प्रकाश आत्मेति।  
+यशोनामकपरब्रह्मप्रकाशरूपो ब्राह्मणादीनां य आत्मा स भवामीत्यर्थः ॥७॥८॥९॥१०॥११॥१२॥१३॥१४॥  
+इति पञ्चमं कार्याधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **संशयितव्यं त्विति ।**  
 तथापि काम्यादि-कर्म-सत्तानिश्चयो नास्त्यत आह -  
@@ -2119,15 +2767,27 @@ This also, we reply, is not valid; for the co-operative causes also are, potenti
 --an identity to be realised by knowledge--there is not any chance of its obtaining final release. Scripture, moreover (in the passage, 'There is no other way to go,' Svet. Up. III, 8), denies that there is any other way to release but knowledge.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: In that case it may well be that the power by itself cannot accomplish anything without the aid of other causes, so that even when that power abides (potentially) alone, it cannot run into evil.
+
+Vedāntin: That also is wrong since the other causes (like adṛṣṭa—unseen potentiality of past action, as also the potential results) ever remain associated (with the soul) through their association with the latency (of agentship and experience). Hence there can be no hope of liberation so long as a soul persists to be by nature an agent and experiencer when at the same time that its identity with Brahman, realizable through knowledge, does not exist. And the Upaniṣad denies that there can be any other path of liberation except knowledge, "There is no other path to reach the goal" (Śv. III. 8).
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथापि स्यात् — न केवला शक्तिः कार्यमारभते अनपेक्ष्य अन्यानि निमित्तानि। अत एकाकिनी सा स्थितापि नापराध्यतीति — तच्च न, निमित्तानामपि शक्तिलक्षणेन सम्बन्धेन नित्यसम्बद्धत्वात्। तस्मात् कर्तृत्वभोक्तृत्वस्वभावे सति आत्मनि, असत्यां विद्यागम्यायां ब्रह्मात्मतायाम् , न कथञ्चन मोक्षं प्रति आशा अस्ति। श्रुतिश्च — ‘नान्यः पन्था विद्यतेऽयनाय’ (श्वे. उ. ३। ८) इति ज्ञानादन्यं मोक्षमार्गं वारयति ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 आत्मनि कर्तृत्वादेर् आरोपितत्वे ज्ञानाद् एव तन्-निवृत्तेर् न कर्म-साध्या मुक्तिर् इत्य् उपेत्य ज्ञान-मात्रायत्ता सेत्य्-अत्र मानम् आह -  
 श्रुतिश् चेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् त्कारणमस्ति, कार्यमपि कदाचिद्भविष्यतीति न मोक्ष इत्याह—तच्च नेति ॥ शक्तिमदपि कारणं सहकार्यर्थाभावे कार्यं न जनयतीत्याह—अथापि स्यादिति ॥ सहकार्याभावः कुतः सिद्ध इत्याह—तच्च नेति ॥ कर्तृत्वादिकार्येण निमित्तानां देशकालादीनां सदाशक्तिसंबन्धेन संबद्धत्वात् स्यादेव कार्यमित्यर्थः । प्रासङ्गिकं मतान्तरदूषणमुपसंहरपि—तस्मादिति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2162,19 +2822,26 @@ But if the soul is non-different from the highest Brahman, all practical existen
 Not so, we reply. Practical life will hold its place even then, just as dreamlife holds its place up to the moment of waking. Scripture, after having said that perception and the rest are operative in the sphere of those who have not reached true knowledge ('For where there is duality, as it were, there one sees the other,' &c.; Br̥. Up. IV, 5, 15), goes on to show that those means of knowledge do not exist for those who possess that knowledge ('But when the whole of him has become the Self, whereby should he see another,' &c.). As thus for him who knows the highest Brahman all cognition of something to be gone to, &c. is sublated his going cannot in any way be shown to be possible.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Even if the soul be non-different from the supreme Brahman, this will only result in the annulment of all human dealings (including the scriptural instruction), for then there can be no application of the means of knowledge like perception etc.
+
+Vedāntin: Not so, for that is possible before enlightenment like the behaviour in a dream before awakening. The scripture also speaks of the use of perception etc. in the case of the unenlightened man in the text, "Because when there is duality, as it were, then one sees something" (Bṛ. II. iv. 14, IV. v. 15); and then it shows the absence of this in the case of an enlightened man, "But when to the knower of Brahman everything has become the Self, then what should one see and through what?" (ibid) etc. Thus since the notion of Brahman as a goal to be reached and such other ideas are eliminated for one who has realized the supreme Brahman, any movement cannot be asserted in his case in any way.
+</details>
+
 <details><summary>मूलम्</summary>
 
 परस्मादनन्यत्वेऽपि जीवस्य सर्वव्यवहारलोपप्रसङ्गः, प्रत्यक्षादिप्रमाणाप्रवृत्तेरिति चेत् — न, प्राक्प्रबोधात् स्वप्नव्यवहारवत् तदुपपत्तेः। शास्त्रं च ‘यत्र हि द्वैतमिव भवति तदितर इतरं पश्यति’ (बृ. उ. २। ४। १४) इत्यादिना अप्रबुद्धविषये प्रत्यक्षादिव्यवहारमुक्त्वा, पुनः प्रबुद्धविषये — ‘यत्र त्वस्य सर्वमात्मैवाभूत्तत्केन कं पश्येत्’ (बृ. उ. २। ४। १४) इत्यादिना तदभावं दर्शयति। तदेवं परब्रह्मविदो गन्तव्यादिविज्ञानस्य वाधितत्वात् न कथञ्चन गतिरुपपादयितुं शक्या ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 भूयो निरस्तम् अपि मतिद्रढिम्ने पुनर्-उपन्यस्य दूषयति –  
 परस्माद् अनन्यत्वे ऽपीति ।  
 शेषम् अतिरोहितार्थम् ॥ ७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तच्चेत्यादिना ।**  
 कार्य-गम्यायाः शक्तेः कार्यस्यात्यन्तानुत्पादे सत्त्वमयुक्तम् अतः शक्ति-सत्त्वे तद् विषयस्य कार्यस्यादृष्ट-देश-कालादि-निमित्तानां चात्मना शक्ति-द्वारा नित्य-सम्बद्धत्वान् मोक्षो न स्याद् इति परिहरति -  
@@ -2197,7 +2864,7 @@ Not so, we reply. Practical life will hold its place even then, just as dreamlif
 अपि चेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **परस्माद् इति ।**  
 प्रासङ्गिके परमते पराकृते मोक्ष-सिद्धये जीवस्य ब्रह्मात्मत्वोपगमे ऽपि तुल्या ऽनुपपत्तिर् इति शङ्कते -  
@@ -2315,6 +2982,11 @@ Not so, we reply. Practical life will hold its place even then, just as dreamlif
 तस्माद् इति ॥ १४ ॥
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+मोक्षसिद्धये जीवस्य ब्रह्मात्मताभ्युपगमेऽप्यनुपपत्तिरस्तीत्याह—परस्मादनन्यत्वेऽपीति ॥ परिहृतमपि चोद्यं पुनः परिहरति तदनुस्मरणदार्थ्याय— न प्रागित्यादिना ॥ प्रासङ्गिकं परिहृत्य प्रकृतं निगमयति—तदेवमिति ॥ एवं
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 जीवऩुक्कु परमात्मावैविड वेऱायिरुक्कुम् तऩ्मैयिल्लैयाऩाल् ऎल्ला व्यवहारङ्गळुक्कुम् इल्लामै एऱ्पट्टुविडुम्, पिरत्यक्षम् मुदलाऩ पिरमाणङ्गळुक्कु पिरविरुत्तियिल्लाददाल्, ऎऩ्ऱाल् सरियल्ल आत्म साक्षात्कारम् एऱ्पडुवदऱ्कुमुऩ् (विऴित्तुक्कॊळ्वदऱ्कुमुऩ्) स्वप्ऩत्तिलुळ्ळ वियव हारत्तैप् पोल, इरुक्कक्कूडियदिऩाल्। सास्तिरमुम् “ऎङ्गे इरण्डावदुबोल इरुक्किऱदो, अङ्गे यल्लवा ऒरुवऩ् मऱ्ऱदै पार्क्किऱाऩ्” (पिरुहत् II४-१४;IV ५-१५) ऎऩ्बदु मुदलाऩदिऩाल् ञाऩमेऱ्पडादवऩ् विषयत्तिल् पिरत्यक्षम् मुदलिय व्यवहारत्तैच् चॊल्लिविट्टु, मऱुबडियुम् अऱिवु एऱ्पट्टवरिऩ् विषयत्तिल् “ऎन्द निलैयिल् इवऩुक्कु ऎल्लाम् आत्मावागवेयिरुक्कुमो, अप्पॊऴुदु ऎदिऩाल् ऎदै पार्प्पाऩ्" (पिरुहत् II ४-१४) ; IV ५-१५) ऎऩ्बदु मुदलाऩ तिऩाल् अदऩ् (व्यवहारत्तिऩ्) इल्लामैयैक् काट्टुगिऱदु। आगवे इव्विदम् परबिरह्मत्तैयऱिन् दवऩुक्कु अडैयप्पडुम् तऩ्मै मुदलिय ऎण्णम् पादिक्कप्पट्टुविडुवदाल्, ऎव्विदत्तिलुम् कदि उण् डॆऩ्ऱु काट्टमुडियादु।
@@ -2348,9 +3020,21 @@ To what sphere then belong the scriptural texts about the soul's going?
 To the sphere of qualified knowledge, we reply. Accordingly the soul's going is mentioned in the chapter treating of the knowledge of the five fires, in the chapter treating of the knowledge of Brahman's couch, in the chapter treating of the knowledge of Agni Vaiśvānara (Cḥ. Up. V, 3-10; Kau. Up. I; Cḥ. Up. V, 11-24). And where the soul's going is spoken of in a chapter treating of Brahman--(as e.g. in the passages, 'He leads them to Brahman,' &c., Cḥ. Up. IV, 15, 6, in a chapter treating of Brahman, as shown by 'Breath is Brahman,' &c., IV, 10, 5; and 'He departs upward,' &c., Cḥ. Up. VIII, 6, 5, in the chapter beginning 'There is this city of Brahman,' VIII, 1, 1)--such attributes as 'vāmanī,' i.e. Leader of blessings (Cḥ. Up. IV, 15, 3), and 'satyakāma,' i.e. having true wishes, show that there the qualified Brahman has to be meditated upon, and to that Brahman the soul can go. No passage, on the other hand, speaks of the soul's going to the highest Brahman; while such going is specially denied in the passage, 'Of him the prāṇas do not depart.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Where then can the texts about movement find proper scope?
+
+Vedāntin: The answer is that their scope is limited within the meditations based on attributes. Thus it is that the pursuit of a path is sometimes spoken of in connection with the meditation on the five fires, and sometimes with the meditation on the couch (of Brahman) or on Vaiśvānara. Even where a movement is spoken of in connection with Brahman, as in "Prāṇa (lit. vital force) is Brahman, Bliss is Brahman, Space is Brahman" (Ch. IV. x. 4), and "Then the tiny lotus of the heart that exists as a place in this city that this body is" (Ch. VIII. i. 1), there also a movement is possible, because what is meditated on there is but the qualified Brahman Itself, possessed of the attributes of being "the ordainer of the results of works", "the possessor of all true desires", and so on. But nowhere is any movement indicated in connection with the supreme Brahman in the same way as it is denied in, "his organs do not depart" (Bṛ. IV. iv. 6). Since even in passages like, "The knower of Brahman attains the Highest" (Tai. II. i. 1), where the root-meaning of "attainment" implies movement, there is no possibility of reaching anywhere according to the reasons already adduced, therefore it is the very realization of one's own nature that is spoken of as this attainment from the standpoint of erasing out this universe of name and form superimposed through ignorance. And it is to be understood as having been said in the same sense as, "Having been Brahman, he attains Brahman" (Bṛ. IV. iv. 6) and similar texts. Again, even if movement has to be explained in connection with the supreme Brahman, it must be held to have been asserted either by way of inducing the aspirant or for meditation. Now, no inducement can be generated by speaking of movement to one who has realized Brahman, since that is already an accomplished fact for him by his having become established in his own Self, which consummation is brought about by the knowledge of Brahman, and which is directly (and not mediately) self-evident to himself. Moreover, it does not stand to reason that the realization of Brahman, which is not productive of any result, but merely presents liberation as an ever accomplished fact, should depend in any way on the reflection about a course to be followed. Accordingly, movement is possible only in relation to the inferior Brahman. That being so, it is only through a failure to distinguish between the superior Brahman and inferior Brahman that the texts about travelling that refer to the inferior Brahman are ascribed to the superior Brahman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 किंविषयाः पुनर्गतिश्रुतय इति, उच्यते — सगुणविद्याविषया भविष्यन्ति। तथा हि — क्वचित्पञ्चाग्निविद्यां प्रकृत्य गतिरुच्यते, क्वचित्पर्यङ्कविद्याम् , क्वचिद्वैश्वानरविद्याम्। यत्रापि ब्रह्म प्रकृत्य गतिरुच्यते — यथा ‘प्राणो ब्रह्म कं ब्रह्म खं ब्रह्म’ (छा. उ. ४। १०। ४) इति ‘अथ यदिदमस्मिन्ब्रह्मपुरे दहरं पुण्डरीकं वेश्म’ (छा. उ. ८। १। १) इति च, तत्रापि वामनीत्वादिभिः सत्यकामादिभिश्च गुणैः सगुणस्यैव उपास्यत्वात् सम्भवति गतिः। न क्वचित्परब्रह्मविषया गतिः श्राव्यते। तथा गतिप्रतिषेधः श्रावितः — ‘न तस्य प्राणा उत्क्रामन्ति’ (बृ. उ. ४। ४। ६) इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+रुपपादयितुं शक्या । किंविषयाः पुनर्गतिश्रुतय इति, उच्यते—सगुणविद्याविषया भविष्यन्ति । तथा हि—क्वचित्पञ्चाग्निविद्यां प्रकृत्य गतिरुच्यते, क्वचित्पर्यङ्कविद्याम्, क्वचिद्वैश्वानरविद्याम् ; यत्रापि ब्रह्म ५ प्रकृत्य गतिरुच्यते—" यथा प्राणो ब्रह्म कं ब्रह्म खं ब्रह्म " इति " अथ यदिदमस्मिन्ब्रह्मपुरे दहरं पुण्डरीकं वेश्म " इति च, तत्रापि वामनीत्वादिभिः सत्यकामादिभिश्च गुणैः सगुणस्यैव उपास्यत्वात् संभवति गतिः । न क्वचित्परब्रह्मविषया गतिः श्राव्यते, यथा गतिप्रतिषेधः श्रावितः—" न तस्य प्राणा उत्क्रामन्ति " इति । " ब्रह्म१० विदाप्नोति परम् " इत्यादिषु तु, सत्यपि आप्नोतेर्गत्यर्थत्वे, वर्णितेन न्यायेन देशान्तरप्राप्त्यसंभवात् स्वरूपप्रतिपत्तिरेवेयम् अविद्याध्यारोपितनामरूपप्रविलयापेक्षया अभिधीयते—" ब्रह्मैव सन्ब्रह्माप्येति " इत्यादिवत् इति द्रष्टव्यम् । अपि च परविषया गतिर्व्याख्यायमाना प्ररोचनाय वा स्यात्, अनुचिन्तनाय वा; तत्र प्ररोचनं तावत् ब्रह्मविदो १५ न गत्युक्त्या क्रियते, स्वसंवेद्येनैव अव्यवहितेन विद्यासमर्पितेन स्वास्थ्येन तत्सिद्धेः; न च नित्यसिद्धनिःश्रेयसनिवेदनस्य असाध्यफलस्य विज्ञानस्य गत्यनुचिन्तने काचिदपेक्षा उपपद्यते; तस्मादपरब्रह्मविषया
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2384,10 +3068,20 @@ For all these reasons the soul's going falls within the sphere of the lower know
 ‘ब्रह्मविदाप्नोति परम्’ (तै. उ. २। १। १) इत्यादिषु तु, सत्यपि आप्नोतेर्गत्यर्थत्वे, वर्णितेन न्यायेन देशान्तरप्राप्त्यसम्भवात् स्वरूपप्रतिपत्तिरेवेयम् अविद्याध्यारोपितनामरूपप्रविलयापेक्षया अभिधीयते — ‘ब्रह्मैव सन्ब्रह्माप्येति’ (बृ. उ. ४। ४। ६) इत्यादिवत् इति द्रष्टव्यम्। अपि च परविषया गतिर्व्याख्यायमाना प्ररोचनाय वा स्यात् , अनुचिन्तनाय वा ? तत्र प्ररोचनं तावत् ब्रह्मविदो न गत्युक्त्या क्रियते, स्वसंवेद्येनैव अव्यवहितेन विद्यासमर्पितेन स्वास्थ्येन तत्सिद्धेः। न च नित्यसिद्धनिःश्रेयसनिवेदनस्य असाध्यफलस्य विज्ञानस्य गत्यनुचिन्तने काचिदपेक्षा उपपद्यते। तस्मादपरब्रह्मविषया गतिः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 अनुचिन्तन-पक्षं प्रत्याह -  
 न च नित्य-सिद्धेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+तच्च न निमित्तानामपीति । अदृष्टादीनां क्रियानिमित्तानां शक्त्यात्मना कर्त्रा सम्बध्यमानेन स्वरूपेण नित्यमवस्थितत्वादित्यर्थः । यत्रापि ब्रह्म प्रकृत्येति । वैश्वानरपर्य्यङ्कविद्ययोस्तावत् ब्रह्म प्रकृत्यैव गतिरुक्ता । अन्यत्रापि यत्र ब्र ह्म प्रकृत्य गतिरुच्यत इत्यर्थः । परविषया निर्विशेषविषया । तत्र प्ररोचनं तावदिति। कठवल्लीगतगतिप्रतिपादनस्य प्ररोचनार्थतया अत्रैवोकत्वात्प्ररोचनार्थत्वाभावे नातीव तात्पर्यमिति द्रष्टव्यम् । एतद्वै सत्यकामेति । यद्यप्यस्यां श्रुतौ हिरण्यगर्भोऽपरं ब्रह्म, बिम्बरूपं परं ब्रह्मेति विवक्षितम् । प्रकृते तु सोपाधिकं बिम्बरूपम् अपरं, निरुपाधिकमेव परमिति विभागो विवक्षितः, तथापि यथास्यां श्रुतौ एकस्यैव चैतन्यस्य परापरभावो विवक्षितः, एवमिहापि एकस्यैवेश्वरस्य सोपाधिकत्वनिरुपाधिकत्वाभ्यां परापरभावो विवक्षित इति तात्पर्यम् । इति बादर्यधिकरणम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+परमतं निराकृत्य स्वमतं पूर्वोक्तं प्रश्नपूर्वकं विवृणोति — किंविषयाः पुन२० रित्यादिना ॥ नन्वाप्नोतेः गत्यर्थत्वात् परब्रह्मविद्याप्रकरणेऽपि गतिः श्रूयत इत्याशङ्क्याह—ब्रह्मविदाप्नोतीति ॥ अब्रह्मत्वभ्रमव्यावृत्त्यपेक्षया प्राप्यभिधानमौपचारिकमित्यर्थः । सर्वथानुपयोगादपि न परविषयत्वमित्याह—अपि चेति ॥ यत्साध्यफलं विज्ञानं तत्र गत्यनुचिन्तनमुपयुज्यते, न तु तत्सिद्धमेव निःश्रेयसं समर्पयतीत्याह — न च सिद्धेति[नित्यसिद्धेति] ॥ ननु सर्वथा परविषयत्वं
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2428,12 +3122,25 @@ What then is the higher Brahman, and what the lower?
 Listen! Where the texts, negativing all distinctions founded on name, form, and the like, designate Brahman by such terms as that which is not coarse and so on, the higher Brahman is spoken of. Where, again, for the purpose of pious meditation, the texts teach Brahman as qualified by some distinction depending on name, form, and so on, using terms such as 'He who consists of mind, whose body is prāṇa, whose shape is light' (Cḥ. Up. III. 14, 2), that is the lower Brahman.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Are there then two Brahmans—one superior and the other inferior?
+
+Vedāntin: Quite so; for we come across such texts as, "This very Brahman, O Satyakāma, that is inferior and superior is but this Om" (Pr. V. 2).
+
+Opponent: Which again is the superior Brahman and which the inferior?
+
+Vedāntin: The superior Brahman is spoken of where It is indicated by such terms as "not gross" through a negation of all the distinctions of names, forms, etc. called up by nescience. That very Brahman becomes the inferior Brahman where It is taught as possessed of some distinct name, form, etc. for the sake of meditation, as in such words as, "Identified with the mind, having prāṇa (i.e. the subtle body) as his body, and effulgence as his form" (Ch. III. xiv. 2).
+
+Opponent: In that case the texts about non-duality will be compromised.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्र परापरब्रह्मविवेकानवधारणेन अपरस्मिन्ब्रह्मणि वर्तमाना गतिश्रुतयः परस्मिन्नध्यारोप्यन्ते। किं द्वे ब्रह्मणी परमपरं चेति ? बाढं द्वे — ‘एतद्वै सत्यकाम परं चापरं च ब्रह्म यदोंकारः’ (प्र. उ. ५। २) इत्यादिदर्शनात्। किं पुनः परं ब्रह्म किमपरमिति, उच्यते — यत्र अविद्याकृतनामरूपादिविशेषप्रतिषेधेन अस्थूलादिशब्दैर्ब्रह्मोपदिश्यते, तत्परम्। तदेव यत्र नामरूपादिविशेषेण केनचिद्विशिष्टम् उपासनायोपदिश्यते — ‘मनोमयः प्राणशरीरो भारूपः’ (छा. उ. ३। १४। २) इत्यादिशब्दैः, तदपरम् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तत्र परापरेति ।**  
 कथं तर्हि कैश्चित् पर-विषयत्वं गतेर् उक्तम् इत्याशङ्क्य भ्रान्त्येत्याह -  
@@ -2442,6 +3149,11 @@ Listen! Where the texts, negativing all distinctions founded on name, form, and 
 **किं द्वे इत्य् आदिना ।**  
 प्रश्न-पूर्वकं परापर-ब्रह्म-विभागं वदन्नपर-ब्रह्मणि गतेरर्थवत्त्वम् आह -  
 किं द्वे इत्य् आदिना ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् गतिश्रुतेर्नोपपद्यते; किंत्वपरविषयत्वमेव इति चेत्, कथं तर्हि कैश्चित्परविषयत्वमुक्तमित्याशङ्कयाह—तत्र परापरेति ॥ परापरविभागे प्रमाणाभावात् न तदवधारणं भ्रमकारणमित्याह—किं द्वे इति ॥ परिहरति—बाढमिति ॥ परापरविभागं प्रश्नपूर्वकं विवृणोति-किं पुनरित्यादिना ॥ उक्तमपि विस्मृत्य यच्चोदयति स तदेव स्मारणीयो न तूपेक्षणीयः शिष्य इत्याचार्यधर्मं दर्शयन् चोद्यमिव कृत्वा परिहरति-नन्वेवमित्यादिना ॥ भवत्वेवं मिथ्या परापरविभागः; ततः किं सिद्धमित्याशङ्कयाह-तस्य चेत्यादिना ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2483,12 +3195,17 @@ Not so, we reply. That objection is removed by the consideration that name and f
 For all these reasons the view of Bādari as set forth in Sūtra 7 is the final one; while Sūtra 12, which states Jaimini's opinion, merely sets forth another view, to the end of the illumination of the learner's understanding.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: Not so, for that objection was met from the point of view of the limiting adjuncts created by name and form which spring up from nescience. The results accruing from that meditation on the qualified Brahman, mentioned in the relevant contexts and consisting in the divine powers over the world and so on as heard of in such texts as, "Should he be desirous of the world of the manes, the manes come to him at his very will" (Ch. VIII. ii. 1), however, are confined within the transmigratory state itself on account of the continuance of ignorance. Since this result is associated with some particular space, any travelling for Its attainment involves no contradiction. Even though the Self is omnipresent, we said earlier under the aphorism, "On account of its having for its essence the qualities of that intellect" (II. iii. 29), that a movement comes to be perceived when the limiting adjuncts like the intellect move, just as much as space appears to be moving when vessels etc. containing it move. Hence the view that stands well established is "Bādari thinks that they are led to the conditioned Brahman" etc. (B. S. IV. iii. 7). And the view contained in, "Jaimini says that the supreme Brahman is attained" etc. (IV. iii. 12), is presented merely as an apparent, alternative view by way of helping the (student's) development of the power of intellect. This is how it is to be understood.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु एवमद्वितीयश्रुतिरुपरुध्येत — न, अविद्याकृतनामरूपोपाधिकतया परिहृतत्वात्। तस्य च अपरब्रह्मोपासनस्य तत्सन्निधौ श्रूयमाणम् ‘स यदि पितृलोककामो भवति’ (छा. उ. ८। २। १) इत्यादि जगदैश्वर्यलक्षणं संसारगोचरमेव फलं भवति, अनिवर्तितत्वादविद्यायाः। तस्य च देशविशेषावबद्धत्वात् तत्प्राप्त्यर्थं गमनमविरुद्धम्। सर्वगतत्वेऽपि च आत्मनः, आकाशस्येव घटादिगमने, बुद्ध्याद्युपाधिगमने गमनप्रसिद्धिः इत्यवादिष्म ‘तद्गुणसारत्वात्’ (ब्र. सू. २। ३। २९) इत्यत्र। तस्मात् ‘कार्यं बादरिः’ (ब्र. सू. ४। ३। ७) इत्येष एव स्थितः पक्षः। ‘परं जैमिनिः’ (ब्र. सू. ४। ३। १२) इति तु पक्षान्तरप्रतिभानमात्रप्रदर्शनं प्रज्ञाविकासनायेति द्रष्टव्यम् ॥ १४ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 व्यापिनो जीवस्य कथं गतिस् तत्राह -  
 सर्वगतत्वे ऽपीति ॥१४॥

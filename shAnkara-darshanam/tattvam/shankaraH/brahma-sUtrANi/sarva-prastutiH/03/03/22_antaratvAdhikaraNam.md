@@ -15,12 +15,21 @@ title = "२२ अन्तरत्वाधिकरणम्"
 35. As the Self is within all, as in the case of the aggregate of the elements, (there is oneness of vidyā).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+The same Self (is taught) as being the innermost of all, as in the case of the elements.
+
+अन्तरा As being innermost of all भूतग्रामवत् as in the case of the elements स्वात्मनः (teaching) of the same Self.
+
+In the Brihadâranyaka we find Ushasta questioning Yâjnavalkya thus: "Explain to me the Brahman that is immediate and direct—the self that is within all"; and Yâjnavalkya replies: "That which breathes through Prâna is your self, that is within all" (Brih. 3. 4. 1). In the same Upanishad 3. 5. 1, to the same question put by Kahola, Yâjnavalkya replies: "That which transcends hunger and thirst, grief and delusion, decay and death. Knowing this very Self" etc. The opponent holds that these two are separate Vidyâs, because the answers given being different, the objects referred to must be different. The Sutra refutes this and says that the object is one, the Supreme Self, for it is impossible to conceive two Selves being simultaneously innermost of all in the same body, even as none of the five elements constituting the body can be the innermost of all in the true sense of the term, though relatively one element can be inside another. Similarly one Self alone can be the innermost of all. Therefore the same Self is taught in both the answers.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्तरा भूतग्रामवत्स्वात्मनः ॥ ३५ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 विद्या-भेदो ऽथ विद्यैक्यं स्यादुषस्तकहोलयोः ॥  
 समानस्य द्विराम्नानाद् विद्या-भेदः प्रतीयते ॥ ४७ ॥  
@@ -29,20 +38,99 @@ title = "२२ अन्तरत्वाधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(द्वाविंशे, उषस्त – कहोलयोर्विर्द्यैक्याधिकरणे सूत्रे - )  
+द्वाविंशाधिकरणमारचयति -  
+विद्याभेदोऽथ विद्यैक्यं स्यादुषस्तकहोलयोः ॥  
+समानस्य द्विराम्नानाद्विद्याभेदः प्रतीयते ॥ ४७ ॥  
+सर्वान्तरत्वमुभयोरस्ति विद्यैकता ततः ॥  
+शङ्काविशेषनुत्यै द्विःपाठस्तत्त्वमसीतिवत् ॥ ४८ ॥  
+"यत्साक्षादपरोक्षाद्ब्रह्म य आत्मा सर्वान्तरः" इत्येकस्यां शाखायामेवोषस्तब्राह्मणे कहोलब्राह्मणे च पठितम् । 'अपरोक्षात्' इत्यत्र विभक्तिव्यत्ययेन 'अपरोक्षम्' इत्यर्थः । तयोरुभयोर्ब्राह्मणयोरन्यूनानतिरिक्ततया पठितस्य वाक्यस्य पौनरुक्त्यपरिहाराय विद्याभेदः ॥  
+इति प्राप्ते, ब्रूमः - द्वयोरपि ब्राह्मणयोः सर्वान्तरत्वं प्रतिपाद्यते । तच्चैकस्मिन्नेव वस्तुनि सम्भवति । द्वयोस्तु वस्तुनोरेकतरस्य बहिर्भावोऽवश्यम्भावी । तस्मात् - सर्वान्तरस्य वेद्यस्यैकत्वान्न विद्याभेदः । न च – पुनरूक्तिः, यथा शाखान्तरे तद्विशेषशङ्कापनुत्त्यर्थम् "तत्त्वमसि" इति नवकृत्व उपन्यस्तम् , तथाऽत्राप्युपपत्तेः । उषस्तब्राह्मणेन देहाद्यात्मत्वशङ्काऽपोद्यते, कहोलब्राह्मणेन देहादिव्यतिरिक्तस्य ब्रह्मत्वमापाद्यते । वाक्यशेषयोस्तथादर्शनात् । तस्मात् - एका विद्या ॥
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+फलवद्विद्यासंनिधिपठितस्य अफलमन्त्रादेस्तदङ्गत्वम् । तत्र यद्यपि विद्यायाः स्वाङ्गैरेव निराकाङ्क्षत्वम्, तथापि मन्त्रकर्माणिफलाकाङ्क्षाणि संनिहितविद्यान्वयमाकाङ्क्षन्ते । न च साकाङ्क्षाणामन्येषामनाकाङ्क्षया विद्यया संबन्धः इति-तस्या अप्याकाङ्क्षामुत्थापयन्ति; उत्थाप्य च तयैकवाक्यतामुपयन्ति ; उपकार्योपकारकत्वमन्तरेण चैकवाक्यत्वायोगात् असमर्थस्य चोपकारकत्वानुपपत्तेः सामर्थ्यं कल्पयन्ति ; न च समर्थानामपि श्रुतिमन्तरेण तार्दर्थ्यमिति विनियोजिकां श्रुतिं कल्पयित्वा विद्याङ्गत्वं प्रतिपद्यन्ते । अत्राभिधीयते— शीघ्रं कर्मान्वये जाते मन्त्रादेर्वाक्यलिङ्गतः । विद्ययापि न संबन्धः संनिधानाद्विलम्बितात् ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे मिथो धर्मोपसंहारः, सिद्धान्ते तूपसंहार इति फलभेदः । बृहदारण्यके (३-४-१, ३-९-१) ऽयत् साक्षादपरोक्षाद् ब्रह्म य आत्मा सर्वान्तरऽ इति द्विरान्नायते । तत्र किमनयोर्ब्राह्मणयोर्विद्याभेद उत विद्यैक्यमिति विशये भेद इति पूर्वः पक्षः । सिद्धान्तस्तु आमननादिति पदस्यानुषङ्गः । ब्राह्मणद्वयेऽपि स्वात्मनः सर्वान्तरत्वामननाद्विद्यैक्यं विज्ञेयम्, एकस्मिन् देहे द्वयोर्मुख्यतः सर्वान्तरत्वायोगाद् भूतग्रामवद्, यथा भूतसमूहात्मकस्थूलदेहे पृथिव्यपेक्षया जलमान्तरं जलापेक्षया तेज इत्यादिक्रमेणापेक्षिकं भूतानामान्तरत्वं न मुख्यं तद्वत् । अथ वा ऽएको देवः सर्वभूतेषु गूढःऽ (श्वे. ६-११) इत्यादिश्रुत्यन्तरे सर्वेषु भूतग्रामेषु सर्वान्तर एक एवात्मान्नायते, तद्वदनयोर्ब्राह्मणयोरित्यर्थः । एवं च वेदैक्याद्विद्यैक्यमिति सिद्धम् ।
+पूर्वपक्षबीजमनूद्य दूषयति—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+विद्योत्पत्तिसमय एव मन्त्रद्वयेऽपि द्वाविति पिबन्ताविति च द्वित्वरूपेयत्तामननात्तदवगतविद्यैक्यानुसारेणान्यस्य नेयत्वात्प्रतिपादनप्रकारापेक्षया वाक्यार्थपर्यालोचनयाऽशनायाद्यतीतब्रह्मस्वरूपत्वेन प्रतिपाद्यजीवात्मक रूपैक्यस्यान्तरङ्गत्वाच्च विद्यैक्यमेवेति । कठवल्ल्यादिस्येन ऽ अन्यत्र धर्मात् ऽ [ कठ० १ ।
+( २१) अर्थैक्याद्विद्यैक्यमुक्तम् ऽ अथ हैनमुषस्तश्चाक्रायणः पप्रच्छ याज्ञवल्क्येति होवाच यत्साक्षादपरोक्षाद्ब्रह्म य आत्मा सर्वान्तरस्तं मे व्याचक्ष्वेत्येष त आत्मा सर्वान्तरः कतमो याज्ञवल्क्य सर्वान्तरो यः प्राणेन प्राणिति स त आत्मा सर्वान्तरो योऽपानेनापानीति यो व्यानेन व्यानीति ऽ [ बृ० ३ ।
+
+मैवं वाच्यम् । यत उभयोः प्रतिपाद्यत्वे सर्वान्तरत्वमुच्यमानमुभयोरनुपपन्नमिति स्वात्मनो जीवस्यान्तरा सर्वान्तरत्वं भूतग्रामस्यैवौपचारिकं स्यात् । तस्मान्मुख्यत्वानुरोधाद्यद्देवत्येकस्यैवान्तरत्वश्रुतेः प्रकृतप्रश्नप्रतिवचनयोरज्ञातब्रह्मपरत्वेनोक्तोपास्यत्वविध्यसंभवात् ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 कौषीतकेयक-होल-चाक्रायणोषस्त-प्रश्नोपक्रमयोर् विद्योर् नैरन्तर्येणाम्नातयोः किम् अस्ति भेदो न वेति विशये भेद एवेति भ्रूमः । कुतः यद्यप्य् उभयत्र प्रश्नोत्तरयोर् अभेदः प्रतीयते, तथापि तत्स्यैवैकस्य पुनः श्रुतेर् अविशेषाद् आनर्थक्य-प्रसङ्गाद् यजत्य् अभ्यासवद् भेदः प्राप्तः । न चैकस्यैव ताण्डिनां नव-कृत्व उपदेशे ऽपि यथा भेदो न भवति “स आत्मा तत्त्वम् असि श्वेतकेतो”(छा. उ. ६ । १४ । ३) इत्य्-अत्र तथेहाप्यभेद इति युक्तम् । भूय एव मा भगवान् विज्ञापयतु, इति हि तत्र श्रूयते तेनाभेदो युज्यते । न चेह तथास्ति । तेन यद्य् अपीह वेद्याभेदो ऽवगम्यते तथाप्य् एकत्र तस्यैवाशनायादि-मात्रात्ययोपाधेर् उपासनाद् एकत्र च कार्य-करण-विरहोपाधेर् उपासनाद् विद्याभेद एवेति प्राप्ते प्रत्युच्यते । नैतद्-उपासना-विधान-परम् अपि तु वस्तु-स्वरूप-प्रतिपादन-परं प्रश्न-प्रतिवचना-लोचनेनोपलभ्यते । किमतो यद्य् एवम् । एतदतो भवति-विधेरप्राप्त-प्रापणार्थत्वात् प्राप्ताव् अनुपपत्तिः । वस्तु-स्वरूपं तु पुनः-पुनरुच्यमानम् अपि न दोषमावहति शत-कृत्वो ऽपि हि पथ्यं वदन्त्याप्ताः । विशेषतस् तु वेदः पितृभ्याम् अप्य् अभ्यर्हितः । न च सर्वथा पौनरुक्त्यम् । एकत्राशनायाद्य्-अत्ययाद् अन्यत्र च कार्य-कारण-प्रविलयात् । तस्माद् एका विद्या प्रत्यभिज्ञानात् । उभाभ्याम् अपि विद्याभ्यां भिन्न आत्मा प्रतिपाद्यते इति यो मन्यते पूर्व-पक्षैक-देशी तं प्रति सर्वान्तरत्व-विरोधो दर्शितः ॥ ३५ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+अन्तरा भूतग्रामवत्स्वात्मनः ॥३५॥ बृहदारण्यके पञ्चमेऽध्याये ‘‘अथ हैनं याज्ञवल्क्यमुषस्तश्चाक्रायणः पप्रच्छ यत् साक्षादपरोक्षाद् ब्रह्म य आत्मा सर्वान्तरस्तं मे व्याचक्ष्वे’’त्युपक्रममेकं ब्राह्मणम् । ‘‘अथ हैनं कहोलः कौषीतकेयः पप्रच्छ यदेव साक्षीदि’’त्याद्यपरम् । उषस्त इति नामतः । चक्रस्यापत्यं चाक्रः । चाक्रस्यापत्यं चक्रस्य युवा चाक्रायणः । कहोल इत्यपि नामतः । कुषीतकस्यापत्यं कौषीतकः । तस्यापत्यं कुषीतकस्य युवा कौषीतकेयः । घटादीनां हि वृत्तिकर्मत्वेनापरोत्वम् , ब्रह्म तु साक्षात्स्वत एवापरोक्षादपरोक्षमित्यर्थः ।  
+तदेव ब्रह्म प्रत्यगात्मेत्याह –
+
+**य आत्मेति ।**  
+स च सर्वान्तरः ; ब्रह्मणि सिद्धस्य सर्वान्तरत्वस्यात्मनि निर्देशादात्मनि स्थितस्य चापरोक्षत्वस्य ब्रह्मणि संकीर्तनादुभयोरेकत्वं सुदृढीकृतम् ।  
+अत्राभ्यासात्सर्वान्तरत्वप्रत्यभिज्ञानाच्च संशयमाह –
+
+**किमस्ति भेद इति ।**  
+पूर्वत्र पिबन्तावित्यस्य लाक्षणिकत्वमुपादाय मन्त्रद्वयेऽपि भोक्त्रभोक्तृपरत्वेनार्थैक्याद्विद्यैक्यमुक्तम् , इह त्वर्थैक्येऽपि न विद्यैक्यमभ्यासादिति पूर्वपक्षमाह –  
+भेद एवेति ।  
+न चेह तथास्तीति ।  
+यदेव साक्षादित्येवकारो यत्साक्षादपरोक्षादेव न कदाचिदपि परोक्षमित्येवं योज्यत इति मन्यते , सिद्धान्ते तु व्यवहितान्वयप्रसङ्गान्नेयं साध्वी योजनेति प्रक्रान्तस्यैवानुवृत्त्यर्थ एवकार इत्युक्तं भाष्ये ।  
+नन्वपरोक्षत्वादिरूपविद्यैक्यप्रत्यभिज्ञाने कथं विद्याभेदस्तत्राह –  
+तेनेति ।  
+उषस्तिब्राह्मणे कार्यकारणविरहः प्रतिपाद्यः ; प्राणेन प्राणितीत्यादिनिर्देशात् । कहोलब्राह्मणेऽशनायादिविरहः । अयं चाभ्याससिद्धोपासनभेदनिर्वाहक उपाधिः समिदादीनामिव देवतादिः ।  
+प्रश्नप्रतिवचनालोचनेनेति ।  
+तन्मे व्याचक्ष्वेति हि प्रवृत्तिरुपलभ्यते । प्रतिवचनस्य च न दृष्टेर्द्रष्टारं पश्येरित्यविषयवस्तुप्रतिपादनपरत्वं दृश्यते न तूषस्तिपरत्वमिति ।  
+ननु सिद्धवस्तुप्रतिपादनपरत्वेऽप्यभ्यासवैयर्थ्यस्य का गतिरिति परिचोद्यं परिहरति –  
+किमत इत्यादिना ।  
+समिधो यजति इत्यादौ विधेः प्रवृत्त्युत्पादकत्वात् ज्ञाते च स्वत एव प्रवृत्तेर्विधिवैयर्थ्यादज्ञातं वस्तु ज्ञाप्यम् , सिद्धवस्तुज्ञापनं तु प्राप्तेप्यर्थे श्रोतुरादरार्थं पुनः पुनः कृतमपि प्रमित्यतिशयफलत्वाददुष्टमित्यर्थः । पितृभ्यां मातापितृभ्याम् । ननु यद्यस्मिन्नधिकरणेऽभ्यासाद्विद्याभेद इति पूर्वः पक्षः । तर्ह्यन्तराम्नानाविशेषादिति सिद्धान्ते हेतुर्न वक्तव्यः ।  
+अर्थैक्यस्याभ्याससाधकत्वेन पूर्वपक्षानुगुण्यादत आह –  
+उभाभ्यामपीति ।  
+प्रथमं सूत्रं पूर्वपक्षैकदेशिमतनिरासार्थं , साक्षात्पूर्वपक्षसिद्धान्तौ तून्नीतौ भाष्यटीकाभ्यामवगन्तव्यावित्यर्थः । तथा च पूर्वपक्षभाष्यमभ्याससामर्थ्यादित्यादि वस्तुस्वरूपं त्वित्यादिका च सिद्धान्तटीका । तत्र वस्तुस्वरूपं त्वित्यादिनाऽभ्यासहेतोरन्यथासिद्धिरुक्ता । न च सर्वथा पौनरुक्त्यमित्यादिनाभ्यास एवासिद्धोऽर्थभेदादित्युक्तम् ॥३५॥  
+नन्वेकविधेऽपि तत्त्वमसीतिवत्पुनःश्रुत्युपपत्तेर्न द्वितीयसूत्रगतशङ्काभागस्योत्थानमित्याशङ्क्याह –  
+अस्य त्विति ।  
+भूय एव मा भगवान्विज्ञापयत्विति वाक्यात् , तत्र विद्यैक्यं नात्र तदिति पूर्वपक्षाभिप्रायो दर्शित इत्यर्थः । यदेव साक्षादित्येवकारादत्रापि वद्यैक्यमिति भगवता भाष्यकारेण प्रतिपादितं , तत् स्फुटमिति न व्याख्यायत इत्याह – सुगममन्यदिति ॥३६॥  
+इति द्वाविंशमन्तरत्वाधिकरणम् ॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+अन्तरा भूतग्रामवत्स्वात्मनः ॥३५॥  
+**युवेति ।**  
+"अपत्यं पौत्रप्रभृति गोत्रं" "जीवति तु वंश्ये युवे"ति पाणिनीयोक्तलक्षणं युवापत्यमित्यर्थः ।  
+अपरोक्षादिति ।  
+व्यत्ययो बहुलमिति छान्दसेन विभक्तिव्यत्ययेन प्रथमार्थे पञ्चमी ।  
+अभ्यासात्सर्वान्तरत्वप्रत्यभिज्ञानाच्चेति ।  
+ननु द्वावत्र पूर्वपक्षौ । उभयत्र वेद्यभेद इत्येकः । वेद्याभेदेऽप्यभ्यासाद्विद्याभेद इति द्वितीयः । तत्राद्यनिराकरणएव सर्वान्तरत्वप्रत्यभिज्ञायुक्तिः , न द्वितीयनिराकरणे ; सर्वान्तरत्वप्रत्यभिज्ञानस्याविशेषपुनःश्रवणरूपाभ्यासोपपादकतया द्वितीयपक्ष एवोपपादकत्वस्याचार्यैरग्रे वक्ष्यमाणत्वात् । तस्य तु निराकरणम् अभ्यासासिद्ध्यन्यथासिद्धिभ्यां करिष्यते । सत्यम् ; प्रथमपूर्वपक्षनिराकरणयुक्तिरेवात्र सिद्धान्तकोट्युपपादकयुक्तित्वेन लिखिता , द्वितीयपूर्वपक्षे निराकरणयुक्तिस्तु वक्ष्यमाणा ज्ञातुं शक्येति न लिखिता ॥३५॥३६॥  
+इति द्वाविंशमन्तरत्वाधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 घटादिकं चिद्-विषयत्वेनापरोक्षं, ब्रह्म तु साक्षाद् अविषयत्वेनापरोक्षम् इति । प्रथमार्थे पञ्चमि । अत्र श्रुताव् आत्म-धर्मो ऽपरोक्षत्वं ब्रह्मण्य् उक्तं, ब्रह्म-धर्मः सर्वान्तरत्वमात्मन्युक्तं, तेन तयोर् ऐक्यं दृढीकृतं मन्तव्यं, तन्मे व्याचक्ष्व् एत्य् उषस्त-प्रश्ने याज्ञवल्क्येन प्राणादि-प्रेरको दृष्ट्यादि-साक्षी प्रतिपादितः । तथैव 'यद् एव साक्षाद् अपरोक्षाद् ब्रह्म य आत्मा सर्वान्तरस्तन्मे व्याचक्ष्व' इति कहोल-प्रश्ने ऽशनायाद्य्-अतीतः प्रतिपादितः । तत्र ब्राह्मण-द्वये ऽपि प्रश्नाद् अभ्यासात् सर्वान्तरत्व-प्रत्यभिज्ञानाच् च संशये मन्त्रयोर्वेद्यैक्यादस्तु विद्यैक्यं, इह तु ब्राह्मण्योर् वेद्यैक्ये ऽपि अभ्यासाद् विद्या-भेदः, यजत्य् अभ्यासात् प्रयाजभेदवदिति प्रत्युदाहरणेन पूर्वपक्षः, तत्र मिथो धर्मानुपसंहारः फलं, सिद्धान्ते तूपसंहार इति विवेकः । द्वयोः सर्वान्तरत्वानुपपत्त्या तावद्ब्राह्माणयोर् एकवस्तुपरत्वं सिद्धम् । तथाच वेद्यैक्यान् निर्गुण-विद्यैक्ये न विवादः ॥३५॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 मन्त्रयोर् अर्था-भेदोक्ति-प्रसङ्गेन ब्राह्मणयोर् अपि तुल्यार्थताम् आह -  
 अन्तरेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+अन्तरा भूतग्रामवत्स्वात्मनः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -78,12 +166,17 @@ The question here presents itself whether the two sections introduced by the que
 Two separate vidyās, the pūrvapakshin maintains; owing to the force of repetition. For if the second passage added nothing to--or took nothing away from--the contents of the first, the repetition would be altogether meaningless. We therefore conclude that the repetition intimates the separateness of the two vidyās, just as in the Pūrva Mīmāṁsā repetition shows two sacrificial actions to be separate.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: The Vājasaneyins recite the text, "Explain to me the Brahman that is immediate and direct, the Self that is within all" (Bṛ. III. iv. 1, III. v. 1), twice, just one after the other, in course of the question of Uṣasti and Kahola. The doubt arises there whether the conceptions are the same or they are different.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘यत्साक्षादपरोक्षाद्ब्रह्म य आत्मा सर्वान्तरः’ (बृ. उ. ३। ४। १) (बृ. उ. ३। ५। १) इत्येवं द्विः उषस्तकहोलप्रश्नयोः नैरन्तर्येण वाजसनेयिनः समामनन्ति। तत्र संशयः — विद्यैकत्वं वा स्यात् , विद्यानानात्वं वेति। विद्यानानात्वमिति तावत्प्राप्तम् , अभ्याससामर्थ्यात्। अन्यथा हि अन्यूनानतिरिक्तार्थे द्विराम्नानम् अनर्थकमेव स्यात्। तस्मात् यथा अभ्यासात्कर्मभेदः, एवमभ्यासाद्विद्याभेद इत्येवं प्राप्ते,
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यद् इति ।**  
 बृहद्-आरण्यके पाञ्चमिकं ब्राह्मण-द्वयमुदाहरति -  
@@ -115,6 +208,17 @@ Two separate vidyās, the pūrvapakshin maintains; owing to the force of repetit
 **एवम् इति ।**  
 सिद्धान्ते तद् ऐक्यात् तद् उपसंहार-सिद्धिर् इति सिद्धवत्-कृत्य सिद्धान्तयति -  
 एवम् इति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+तुल्यार्थाम्नानं विद्यैक्यावगमकमित्युक्तम् । तदिहोदाहरणविशेष आक्षिप्य समाधीयत इति सङ्गतिः । ननु, ऽअथ हैनमुषस्तश्चाक्रायणः पप्रच्छ याज्ञवल्क्येति होवाच यत्साक्षादपरोक्षाद्ब्रह्म य आत्मा सर्वान्तरः तन्मे व्याचक्ष्वेऽति प्रथममुषस्तप्रश्नः । पुनश्च ऽअथहैनं कहोलः कौषीतकेयः पप्रच्छ याज्ञवल्क्येति होवाच यदेव साक्षादपरोक्षात् ब्रह्म य आत्मा सर्वान्तरः तन्मे व्याचक्ष्वेऽति कहोलप्रश्नः । तयोस्तुल्यार्थयोरभ्यासाद्विद्याभेदशङ्कायां सिद्धान्तेऽपि तुल्यार्थतैव सर्वान्तरवस्तुप्रतिपादकत्वाविशेषेण दृढीक्रियते । कथमयमभ्यासमूलकविद्याभेदपूर्वपक्षपरिहारो भवेत्, उच्यते—ऽद्वावत्र पूर्वपक्षौ-एकस्तावदुषस्तप्रश्नो जीवविषयकः,
+शेन प्रतिपादयितुमशक्यस्स इति तदभिप्रायः । अतः ऽयः प्राणेन प्राणिति यश्च दृष्टेर्द्रष्टेऽतिलक्षणमुखेनैव स प्रतिपाद्यत इति । अत उषस्तप्रश्नस्य जीवविषयत्वात् कहोलप्रश्नस्य च परमात्मविषयतया विद्याभेद इति । अमुं पूर्वपक्षं निराकरोति—अन्तराम्नानाविशेषादिति । पूर्वसूत्रात् आमननादित्यनुवर्तते । अन्तरापदं सप्तम्यन्तं, छान्दसस्सप्तम्या आडादेशः । तथा च उषस्तकहोलप्रश्नयोः सर्वाभ्यन्तरे आत्मन आम्नानेनैकार्थत्वं प्रत्यभिज्ञायते । इदं ब्रह्मत्वसाक्षादपरोक्षत्वयोरप्युपलक्षणम् । उत्तरसूत्रादन्यथानुपपत्तिरित्यपकृष्य सर्वान्तरत्वस्येति च पदमध्याहृत्य भूतग्रामवदिति पदं व्याचष्टे—तदा ह्येकस्येत्यादिना । अयमत्र परिहाराभिप्रायः — प्रश्नद्वयस्याप्येकरूप्येण एकार्थत्वं परमात्मविषयत्वं च स्वरसतोऽवगम्यते । अत्र च प्रश्नद्वयेऽपि प्रत्यग्भेदेनैव परमात्मा जिज्ञासितः । सर्वान्तरत्वरूपपरमात्मलिङ्गेनैव सह साक्षादपरोक्षत्वस्य जीवलिङ्गस्योपन्येषात् । एवं च सत्युपस्तब्राह्मणे प्राणनादिद्रष्टृत्वादिकजीवलिङ्गोपन्यासो न परमात्मपरत्वविरोधी । अभेदस्य प्रकृते विवक्षितत्वात् । तस्माद्वैद्यैकत्वाद्विद्यैकत्वमिति । अत्रेयं शङ्का—यदि प्रत्यगभिन्नं ब्रह्म विवक्षितं, तर्ह्येकेनैव ब्राह्मणेन तदर्थस्य सिद्धत्वात् पुनस्तत्प्रतिपादनं कहोलब्राह्मणे असङ्गतमिति ॥ इमामाशङ्कामनूद्य निराकर्तुम्—
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+यथा घटादेः स्वातिरेकसंविन्निबन्धनमापरोक्ष्यं न तथेति साक्षात्त्वत एव यदपरोक्षं ब्रह्म, य आत्मा सर्वान्तरः तं मे व्याचक्ष्वेति द्विराम्नानं विषयः; तत्र सर्वान्तरत्वश्रवणादभ्यासाच्च संशयमाह-तत्रेति ॥ पूर्वत्र वेद्याभेदात् विद्यैक्यमुक्तम् । इह त्वेकत्र जीवाभिधानमपरत्राशनायाद्यतीतपरमात्माभिधानमिति वेद्यभेदात् भेद इत्याह-विद्यानानात्वमिति ॥ किंच यत्साक्षाद्यदेव साक्षादित्येकस्यां शाखायामभ्यासाद्यजत्यभ्यासवत् भेद इत्याह- अभ्याससामर्थ्यादिति ॥ द्वयोः सर्वान्तरत्वानुपपत्त्या रूपैक्यावगतेः विद्यैक्यमित्याहअन्तराम्नानेत्यादिना ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -154,12 +258,23 @@ Two separate vidyās, the pūrvapakshin maintains; owing to the force of repetit
 To this we make the following reply. As both texts equally declare the Self to be within all, they must be taken as constituting one vidyā only. In both passages question and answer equally refer to a Self which is within everything. For in one body there cannot be two Selfs, each of which is inside everything else. One Self indeed may without difficulty be within everything, but of a second one this could not be predicated, not any more than of the aggregate of the elements; i.e. the case of that second Self is analogous to that of the aggregate of the five elements, i.e. the body. In the body the element of water is indeed within the element of earth, and the element of fire within the element of water; but each of these elements is 'within all' in a relative sense only, not in the literal sense of the phrase.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: The conceptions must be different.
+
+Why?
+
+By reason of the repetition; for otherwise it would be meaningless to speak twice of the very same thing, neither more nor less. Hence just as rites differ in a case of repetition, so also must these conceptions differ for the very same reason of repetition.
+
+Vedāntin: That being the position, the aphorist utters the refutation: That conception is the same on account of absence of any distinction in the presentation of one's own Self as the inmost entity. It is one's own Self, that is also the inmost Self, that is questioned about and explained without any distinction in both the places. For two Selfs cannot both be the inmost in the selfsame body. In that case (that is to say, if there be two Selfs), one of the Selfs alone can feasibly be conceived of as being the inmost, while the other cannot be the inmost, even as it is the case with the assemblage of elements. As in the body, constituted by the five elements, water is inner than earth, fire is inner than water, and so on, and thus there can be such a thing as existence inside in a relative sense, though none can be the inmost in the primary sense, so also is the case here. Or "bhūtagrāmavat—just as it is shown to be the Self of all" may refer to another Upaniṣadic text, "The one Deity remains hidden in all beings. He is all-pervasive and the inmost Self of all bhūtas (beings)" (Śv. VI. 11), in which mantra the selfsame Self is spoken of as existing as the inmost Self of all beings. As it is the case there, so also is it in both these brāhmaṇas (of the Bṛhadāraṇyaka). Hence, from the identity of the entity that is to be known, it follows that the knowledge also is the same.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रत्याह — अन्तरा आम्नानाविशेषात् स्वात्मनः विद्यैकत्वमिति। सर्वान्तरो हि स्वात्मा उभयत्राप्यविशिष्टः प्रत्युच्यते च। न हि द्वावात्मानौ एकस्मिन्देहे सर्वान्तरौ सम्भवतः। तदा हि एकस्य आञ्जसं सर्वान्तरत्वमवकल्पेत, एकस्य तु भूतग्रामवत् नैव सर्वान्तरत्वं स्यात्। यथा च पञ्चभूतसमूहे देहे — पृथिव्या आपोऽन्तराः, अद्भ्यस्तेजोऽन्तरमिति — सत्यप्यापेक्षिकेऽन्तरत्वे, नैव मुख्यं सर्वान्तरत्वं भवति, तथेहापीत्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **सर्वेति ।**  
 पूर्व-सूत्र-स्थमामननाद् इति-पदमिहानुषक्तमित्य् अङ्गीकृत्य स्वात्मनो ऽन्तराम्नानाविशेषाद् इत्युक्तं तद् एव स्फुट-यति -  
@@ -177,6 +292,11 @@ To this we make the following reply. As both texts equally declare the Self to b
 **यथेति ।**  
 भूत-ग्राम-दृष्टान्तं व्याचष्टे -  
 यथेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+भाष्यम् प्रत्युच्यते च; न हि द्वावात्मानौ एकस्मिन् देहे सर्वान्तरौ संभवतः; तदा हि एकस्य आञ्जसं सर्वान्तरत्वमवकल्पेत, एकस्य तु भूतग्रामवत् नैव सर्वान्तरत्वं स्यात् ; यथा च पञ्चभूतसमूहे देहे—पृथिव्या आपोऽन्तराः, अद्भ्यस्तेजोऽन्तरमिति—सत्यप्यापेक्षिकेऽन्तरत्वे, नैव मुख्यं ५ सर्वान्तरत्वं भवति, तथेहापीत्यर्थः । अथवा भूतग्रामवदिति श्रुत्यन्तरं निदर्शयति ; यथा “एको देवः सर्वभूतेषु गूढः सर्वव्यापी सर्वभूतान्तरात्मा” इत्यस्मिन्मन्त्रे समस्तेषु भूतग्रामेष्वेक एव सर्वान्तर आत्मा आम्नायते—एवमनयोरपि ब्राह्मणयोरित्यर्थः। तस्माद्ध्येयैक्याद् विद्यैकत्वमिति ॥ १०
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -208,7 +328,7 @@ Or else the 'like the aggregate of the elements (or beings)' of the Sūtra has t
 अथवा भूतग्रामवदिति श्रुत्यन्तरं निदर्शयति। यथा — ‘एको देवः सर्वभूतेषु गूढः सर्वव्यापी सर्वभूतान्तरात्मा’ (श्वे. उ. ६। ११) इत्यस्मिन्मन्त्रे समस्तेषु भूतग्रामेष्वेक एव सर्वान्तर आत्मा आम्नायते — एवमनयोरपि ब्राह्मणयोरित्यर्थः। तस्मात् वेद्यैक्यात् विद्यैकत्वमिति ॥ ३५ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अथवेति ।**  
 तम् एवानूद्य विधान्तरेण व्याकरोति -  
@@ -242,24 +362,39 @@ Or else the 'like the aggregate of the elements (or beings)' of the Sūtra has t
 36. If it be said that otherwise the separation (of the statements) cannot be accounted for; we reply that it is (here) as in the case of other instructions.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+If it be said (that the two Vidyâs are separate, for) otherwise the repetition cannot be accounted for, (we say) not so; (it is) like (the repetition) in another instruction (in the Chhândogya).
+
+अन्यथा Otherwise भेद-अनुपपत्तिः the repetition cannot be accounted for इति चेत if it be said न not so उपदेशान्तरवत् like another instruction (in the Chhândogya).
+
+An objection is raised that unless the two texts refer to two different Selves, the repetition of the same subject would be meaningless. This Sutra says that it is not like that. The repetition has a significance. It is intended to make the student understand the subject more convincingly from different angles, and so the repetition does not justify us to take that two different Selves are taught here, even as the repetition of the teaching ‘Thou art That’ nine times does not entitle us to take the whole teaching in the Chhândogya as more than one Vidyâ. The difference in answer is due to the fact that the second answer tells something special about the Self. In the first it is taught that the Self is different from the body; in the second, that It is beyond relative attributes.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्यथा भेदानुपपत्तिरिति चेन्नोपदेशान्तरवत् ॥ ३६ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अन्यथा विद्याभेदानङ्गीकारे आम्नानभेदस्याभ्यासस्यानुपपत्तिः प्रयोजनाभावादिति चेन्न । उपदेशवदभ्यासस्योपपत्तिः । तथा हि—यथा छान्दोग्ये (६-८-७) ऽतत्त्वमसीऽत्युपदेशे नवकृत्वोऽभ्यस्यमानेऽपि न विद्या भिद्यत उपक्रमोपसंहारयोरविशेषात्, तद्वद् ब्राह्मणद्वयेऽपि प्रश्नरूपोपक्रमस्य ऽअतोऽन्यदार्तम्ऽ (बृ. ३-४२, ३-९-१) इत्युपसंहारस्य चाविशेषान्न विद्याभेद इति सिद्धम् ।
+पूर्वे यथाभ्यासस्यादरार्थत्वेन मतेरैक्यमवादि, तथा व्यतिहारोपदेशस्यादरार्थत्वान्मतेरेकरूपत्वमस्तीति दृष्टान्तसङ्गत्येदमाह—
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अस्य तु पूर्व-पक्ष-तत्त्वाभिप्रायो दर्शितः । सुगमम् अन्यत् ॥ ३६ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ननु  
 अन्यथा  
 विद्यैक्याङ्गीकारे अभ्यासानुपपत्तिर् इति चेदुच्यते स एवाभ्यासः कर्म-भेदको यो निरर्थकः, इह तूषस्त-ब्राह्मणोक्तात्मन एवाशनायाद्य्-अत्यय-रूप-विशेष-कथनार्थत्वाद् अभ्यासो ऽन्यथा-सिद्धो न विद्याभेदक इति समुदायार्थः ॥३६॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 पूर्व-पक्ष-बीजम् अनूद्य दूषयति -  
 अन्यथेति ।
@@ -284,12 +419,19 @@ Or else the 'like the aggregate of the elements (or beings)' of the Sūtra has t
 We yet have to refute the remark made by the pūrvapakshin that, unless the separateness of the two vidyās be admitted, the separation of the two statements cannot be accounted for. We do this by pointing to analogous cases. In the sixth prapāṭḥaka of the upanishad of the Tāṇḍins the instruction conveyed in the words, 'That is the Self, thou art that, O Śvetaketu,' is repeated nine times, and yet the one vidyā is not thereby split into many. Similarly in our case.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+And the argument was advanced that unless the conceptions be admitted to be different, the separate (repetitive) statements cannot be explained. That objection has to be met. With regard to this it is said that it does not constitute a defect, since this can be reasonably so like some instruction elsewhere. In the sixth part of the Upaniṣad of the Tāṇḍins, it is taught nine times, "That is the Self, That thou art O Śvetaketu" (Ch. VI. viii. 7); still the knowledge does not differ. So also must be the case here.
+
+Opponent: How again does not the knowledge differ even though imparted nine times?
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथ यदुक्तम् — अनभ्युपगम्यमाने विद्याभेदे आम्नानभेदानुपपत्तिरिति, तत्परिहर्तव्यम्; अत्रोच्यते — नायं दोषः। उपदेशान्तरवदुपपत्तेः। यथा ताण्डिनामुपनिषदि षष्ठे प्रपाठके — ‘स आत्मा तत्त्वमसि श्वेतकेतो’ (छा. उ. ६। ८। ७) इति नवकृत्वोऽप्युपदेशे न विद्याभेदो भवति, एवमिहापि भविष्यति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अथेति ।**  
 तत्रानुवादं व्याकरोति -  
@@ -306,6 +448,13 @@ We yet have to refute the remark made by the pūrvapakshin that, unless the sepa
 **यथेति ।**  
 तद् एव विवृणोति -  
 यथेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+अथ यदुक्तम् — अनभ्युपगम्यमाने विद्याभेदे आम्नानभेदानुपपत्तिरिति, तत्परिहर्तव्यम् ; अत्रोच्यते—नायं दोषः; उपदेशान्तरवदुपपत्तेः ; यथा ताण्डिनामुपनिषदि षष्ठे प्रपाठके—“स आत्मा १५ तत्त्वमसि श्वेतकेतो” इति नवकृत्वोऽप्युपदेशे न विद्याभेदो भवति, एवमिहापि भविष्यति । कथं च नवकृत्वोऽप्युपदेशे विद्याभेदो न भवति ? उपक्रमोपसंहाराभ्यामेकार्थावगमात्—“ भूय एव मा भगवाग्विज्ञापयतु” इति च एकस्यैवार्थस्य पुनः पुनः प्रतिपिपादयिषितत्वेन उपक्षेपात् आशङ्कान्तरनिराकरणेन च असकृदुपदेशोपपत्तेः । २० एवमिहापि प्रश्नरूपाभेदात् , “अतोऽन्यदार्तम्” इति च परिसमाप्त्यविशेषात् उपक्रमोपसंहारौ तावदेकार्थविषयौ दृश्येते ; “यदेव साक्षाद-
+
+प्रकटार्थविवरणम् अन्यथा भेदानुपपत्तिरिति चेन्नोपदेशान्तरवत् ॥ पूर्वपक्षबीजमुच्छिनत्ति—अथ यदुक्तमित्यादिना ॥ अभ्यासस्य विशेष- २५ विधानार्थत्वेनोपपत्तेर्न भेदकत्वमित्यर्थः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -343,7 +492,7 @@ Because, we reply, the introductory and concluding clauses show that all those p
 कथं च नवकृत्वोऽप्युपदेशे विद्याभेदो न भवति ? उपक्रमोपसंहाराभ्यामेकार्थतावगमात् — ‘भूय एव मा भगवान्विज्ञापयतु’ (छा. उ. ६। ५। ४) इति च एकस्यैवार्थस्य पुनः पुनः प्रतिपिपादयिषितत्वेन उपक्षेपात् आशङ्कान्तरनिराकरणेन च असकृदुपदेशोपपत्तेः। एवमिहापि प्रश्नरूपाभेदात् , ‘अतोऽन्यदार्तम्’ (बृ. उ. ३। ४। २) इति च परिसमाप्त्यविशेषात् उपक्रमोपसंहारौ तावदेकार्थविषयौ दृश्येते ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **कथञ्चेति ।**  
 दृष्टान्तो ऽपि संमतो नेति शङ्कते -  
@@ -364,6 +513,17 @@ Because, we reply, the introductory and concluding clauses show that all those p
 **एवम् इति ।**  
 दार्ष्टान्तिकम् आह -  
 एवम् इति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+आशङ्कान्तरनिराकरणेन चासकृदुपदेशोपपत्तेरिति । अयमर्थः—सुषुप्त्यादिषु येन सद्गापेण जीवस्सम्पन्नो भवति, तदेव सर्वात्मकं ब्रह्म त्वमसीति प्रथमतस्तत्त्वमसीति प्रतिपादिते ऽभूय एव मा भगवान् विज्ञापयत्विऽति पुनःपुनः प्रश्नाः शङ्काविशेषगर्भीताः । ताश्च शङ्कास्तत्तत्सन्दर्भपर्यालोचनयावगन्तुं शक्यन्ते । तथाहि—प्रथमप्रश्नस्य यदि सर्वाः प्रजास्सुप्तौ सति सम्पन्नाः, तर्हि ताः किमिति न जानन्ति—सति सम्पन्ना वयमितीति शङ्कागर्भत्वं नानावृक्षानीयतैर्मकरन्दैर्मधुकरसम्पादितं मधु प्रस्तुत्य समाम्नातेन ऽते यथा तत्र न विवेकं लभन्ते अमुष्याहं वृक्षस्य रसोऽस्मि, अमुष्याहं वृक्षस्य रसोऽस्मीत्येवमेव खलु सोम्येमास्सर्वाः प्रजास्सति सम्पद्य न विदुरिऽति वाक्येनावगम्यते । तदनन्तरप्रश्नस्य सति सम्पन्नानां विवेकाभावात् मास्तु सुप्तिकाले सति सम्पन्ना इति ज्ञानं, तत उत्थितानां तु सतो वयमुत्थिता इति जाग्रद्दशायां ज्ञानेन भवितव्यमित्यभिप्रायकत्वं जलधरैस्समुद्रजलमाकृष्य वृष्टिरूपेण भूमौ निक्षिप्य तेन जलेन संवर्धिता नदीः प्रस्तुत्य ता यथा तत्र न विवेकं लभन्ते इयमहमस्मि समुद्रादहमागतास्मीति एवमेव खलु सोम्येमाः सर्वाः प्रजास्सतः आगम्य न विदुहिऽति वाक्यपर्यालोचनयावगम्यते । एवमुत्तरेष्वपि प्रश्नेषु शङ्काविशेषगर्भत्वं तत्तत्सन्दर्भपर्यालोचनया अवगम्यते । एवं च यथा छान्दोग्ये षष्ठाध्यायगतो नवकृत्वस्तत्त्वमसीति प्रत्यगभिन्नपरमात्मोपदेशश्शङ्काविशेषनिराकरणाय, एवमिहाप्युषस्तब्राह्मणेन प्रत्यगभिन्ने परमात्मनि प्रतिपादितेऽपि अशनायादिमता जीवेन सह कथं परमात्मन एकत्वमिति मनसि निधाय उषस्तदृष्ट्यार्थस्य एवकारगर्भितेन वाक्येन कहोलेन प्रश्ने कृते याज्ञवल्क्येन तदीय मभिप्रायमवगम्य एषत आत्मासर्वान्तर इति पूर्वोक्तमर्थमुपक्षिप्य तस्यैतत्पदनिर्दिष्टस्य ऽयोऽशनायापिपासे शोकं मोहं जरां मृत्युमत्येतीऽ त्यशनायादेः परमार्थगत्या निषेधो दर्शितः । अतः पुनराम्नानस्य प्रयोजनान्तरार्थत्वान्नार्थक्यमूलकाभ्यास न्यायः प्रकृते प्रवर्तते ।
+इति अन्तराभूतग्रामाधिकरणम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम्
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -392,12 +552,17 @@ Moreover, in the second question the text adds the word: 'just' (eva), 'Tell me 
 The two sections, therefore, form one vidyā only.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: Since the identity of the knowledge can be understood from the introduction and the conclusion, since with a view to expounding the very same subject, over and over again, it is reopened time and again with the (very same) request, "Sir, explain this to me again" (Ch. VI. v. 4), and since a repetition of the explanation more than once can be justified on the ground of removing fresh doubts. Here also the beginning and end are seen to be concerned with the same subject since the form of the question is identical and the end is made in a similar way with the words, "everything else but this is perishable" (Bṛ. III. iv. 2, III. v. 1). And by using the word "eva" (very) in "the very Brahman that is immediate and direct" (Bṛ. III. v. 1), in the second question (of Kahola) as well, the Upaniṣad shows that the subject-matter of the first question is alluded to in the second. Besides, in the earlier Brāhmaṇa (III. iv), the existence of the Self beyond cause and effect (or body and organs) is spoken of, whereas in the latter that very Self is spoken of as having the distinction of being beyond such worldly characteristics as hunger etc. Thus the unity of purport comes out logically, and hence the knowledge is the same.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘यदेव साक्षादपरोक्षाद्ब्रह्म’ (बृ. उ. ३। ५। १) इति द्वितीये प्रश्ने एवकारं प्रयुञ्जानः पूर्वप्रश्नगतमेवार्थम् उत्तरत्रानुकृष्यमाणं दर्शयति। पूर्वस्मिंश्च ब्राह्मणे कार्यकरणव्यतिरिक्तस्य आत्मनः सद्भावः कथ्यते। उत्तरस्मिंस्तु तस्यैव अशनायादिसंसारधर्मातीतत्वं कथ्यते — इत्येकार्थतोपपत्तिः। तस्मात् एका विद्येति ॥ ३६ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यद् एवेति ।**  
 इहेति ब्राह्मण-द्वयोक्तिः । एव कार-सामर्थ्याद् अपि विद्यैक्यमित्याह -  

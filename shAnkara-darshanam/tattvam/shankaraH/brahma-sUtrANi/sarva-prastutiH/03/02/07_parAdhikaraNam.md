@@ -15,12 +15,21 @@ title = "०७ पराधिकरणम्"
 31. Beyond (Brahman, there is something) further, on account of the designations of bank, measure, connexion, separation.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(There is something) superior to this (Brahman), on account of terms denoting a bank, measure, connection, and difference (used with respect to It).
+
+परम् Greater अतः than this (Brahman) सेतु-उन्मान-सम्बन्ध-भेद-व्यपदेशेभ्यः on account of terms denoting a bank, measure, connection, and difference.
+
+To say that there is nothing except Brahman is objectionable, for we find that there is something besides Brahman on account of Its being designated as a bank separating things other than Itself in texts like, "That self is a bank, a boundary" etc. (Chh. 8. 4. 1); as having size and therefore limited in texts like, "That Brahman has four feet" (Chh. 3. 18. 2)—it is well known that whatever is limited is limited by some other object; as being connected with other objects : “The embodied self when embraced by the Supreme Self” (Brih. 4. 3. 21), which shows that there is something else than Brahman; and as being different : “The Atman is to be seen,” thereby hinting a seer and seen. All these show that Brahman is not one without a second.
+</details>
+
 <details><summary>मूलम्</summary>
 
 परमतः सेतून्मानसम्बन्धभेदव्यपदेशेभ्यः ॥ ३१ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 वस्त्व् अन्यद् ब्रह्मणो नो वा विद्यते ब्रह्मणो ऽधिकम् ॥  
 सेतुत्वोन्मानवत्त्वाच् च सम्बन्धाद् भेदवत्त्वतः ॥ १३ ॥  
@@ -29,19 +38,78 @@ title = "०७ पराधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(सप्तमे ब्रह्मातिरिक्तवस्तुनिराकरणाधिकरणे सूत्राणि - )  
+सप्तमाधिकरणमारचयति -  
+वस्त्वन्यद्ब्रह्मणो नो वा विद्यते ब्रह्मणोऽधिकम् ॥  
+सेतुत्वोन्मानवत्त्वाच्च सम्बन्धाद्भेदवत्त्वतः ॥ १३ ॥  
+धारणात्सेतुतोन्मानमुपास्त्यै भेदसङ्गती ॥  
+उपाध्युद्भवनाशाभ्यां नान्यदन्यनिषेधतः ॥ १४ ॥  
+यदेतद्ब्रह्म "नेति नेति" इति दृश्यप्रतिषेधेन व्यवस्थापितम् , तस्मादपि ब्रह्मणोऽन्यद्वस्त्वस्ति - इत्यभ्युपगन्तव्यम् । कुतः - सेतुत्वादिव्यपदेशेभ्यः । "अथ य आत्मा स सेतुर्विधृतिः" इति सेतुत्वं व्यपदिश्यते । तत्र यथा लोके पारावारवाञ्जलस्य विधारकः सेतुः, तं च सेतुं तीर्त्वा द्वितीयं जाङ्गलं प्रतिपद्यते । तथा - ब्रह्मणोऽपि सेतुत्वेन जगद्विधारकत्वाद्ब्रह्म तीर्त्वा गन्तव्येनान्येन केनचिद्भवितव्यम् । तथा - उन्मानव्यपदेशोऽपि ब्रह्मणः श्रूयते - "चतुष्पाद्ब्रह्म, षोडशकलं ब्रह्म" इति । तच्चोन्मानं सद्वितीये गवादौ दृष्टचरम् , न त्वद्वितीये कुत्रचित् । तथा - सम्बन्धव्यपदेशोऽपि ब्रह्मणः श्रूयते - "सता सोम्य तदा सम्पन्नो भवति" इति । स च सम्बन्धः सद्रूपाद्ब्रह्मणोऽन्यस्य विद्यमानतायामवकल्प्यते । तथा - "आत्मा वा अरे द्रष्टव्यः" इति द्रष्टृद्रष्टव्यभेदव्यपदेशोऽपि । तस्मात् - नाद्वितीयं ब्रह्म ॥  
+इति प्राप्ते, ब्रूमः - न तावद्ब्रह्मणः सेतुत्वं मुख्यं सम्भवति, मृद्दारुमयत्वप्रसङ्गात् । केनचित्सेतुसामान्येन सेतुत्वविवक्षायां विधारकत्वमात्रं विवक्षितम् । न तु - सद्वितीयत्वम् , "सेतुर्विधृतिः" इति श्रवणात् । उन्मानं तूपास्त्यै व्यपदिश्यते, तत्प्रकरणत्वात् । न तु तत्त्वावबोधार्थम् । भेदव्यपदेशश्चोपाध्युद्भवमपेक्ष्य घटाकाशमहाकाशवदुपपद्यते । सम्बन्धव्यपदेशश्चोपाधिनाशमपेक्ष्य घटभङ्गे घटाकाशमहाकाशवदुपचर्यते । तस्मात् - ब्रह्मव्यतिरिक्तवस्तुसाधकहेतूनामन्यथासिद्धत्वात् "एकमेवाद्वितीयं ब्रह्म" इत्यन्यवस्तुनिषेधाच्चाद्वितीयमेव ब्रह्म ॥
+</details>
+
+<details><summary>चित्सुखः - अधिकरणमञ्जरी (यान्त्रिक-पाठः)</summary>
+
+इति तृतीयस्य द्वितीयः पादः
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+‘आत्मा सेतुः’ ‘ब्रह्म चतुष्पात्’ ‘सता सोम्य तदा संपन्नो भवति’ ‘अन्तरादित्ये पुरुषः’ इत्यादिश्रुतिभिः सेतुपरिमाणसंबन्धभेदविषयाभिः ब्रह्मव्यतिरिक्तमस्तीति गम्यते ; ‘यस्मात्परं नापरमस्ति’ इत्यादिना च नास्तीति; द्युभ्वाद्यधिकरणे हि सेतुशब्दस्य पूर्वपक्षेऽप्यमुख्यार्थत्वात् विधरणवत्त्वमर्थ आश्रितः, इह तु उन्मानादिव्यपदेशानां मुख्यार्थलाभः पूर्वपक्षे, अतस्तेषां समाधानाय पुनरारम्भः । पूर्वत्र प्रतिषेधात्, अन्यत्र ब्रह्मणः श्रुत्या उक्तत्वात्, अस्ति ब्रह्मेत्युक्तम् ; तर्हि ब्रह्मव्यतिरिक्तमप्यस्ति, श्रुत्युक्तत्वात्—
+ब्रह्म कुतश्चिद्व्यतिरिक्तम्, सेतुत्वात्, परिमितत्वात्, संबन्धवत्त्वात्, आधेयवत्त्वात्, संमतसेतुवत्; न च ऽयस्मात्परं नास्तिऽ इति निषेधात् ब्रह्मव्यतिरिक्ताभावः ; तस्य प्रसक्तिसापेक्षस्य विधेर्दुर्बलत्वात् । अत एव पूर्वाधिकरणे श्रुतिसिद्धब्रह्मणः श्रुत्या निषेधायोगवत्, श्रुतिसिद्धब्रह्मातिरिक्तवस्तुनः श्रुत्या न निषेध इति संगतिरप्यन्या संपद्यते; निषेधस्तु ब्रह्मस्तुत्यर्थ इति प्राप्ते, अभिधीयते—
+प्रत्यक्षे ह्यन्यप्रतिषेधे सति न सेतुत्वनिर्देशसामर्थ्यादन्यकल्पनं युक्तम्; ततश्च जगद्धारकत्वं सेतुत्वम्, तत्परनिषेधविरोधादेवोपाधिकृतम्; तदुन्मानमुपास्तिपरवाक्यैरभिहितम्; आधाराधेयभावेन भेदश्च उपाधिकृतो ध्यानार्थमारोपितः ; उपाधिनाशादुपहितजीवस्य ब्रह्मतादात्म्यं संबन्धः ऽस्वमपीतःऽ इत्युक्तः । न च प्रतिषेधस्य प्राप्तेर्दौर्बल्यम्; प्रत्यक्षत्वतत्परत्वाभ्यां प्राबल्यस्य वर्णितत्वात्, तत्प्रतिषेधस्य चानारोपितत्वात् । अत्रोक्तोन्मानाधारादिनिर्देशगमनिकां सिद्धवत्कृत्य ऽअन्तस्तद्धर्मोपदेशात्ऽ इत्याद्यधिकरणप्रवृत्तिः, अन्यत्र चावान्तरसूत्रेष्वनुवाद इत्यवधातव्यम् ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्ष उन्मानादिश्रुतीनां मुख्यत्वात् सविशेषं ब्रह्मेति फलं, सिद्धान्ते तूक्ताद्वितीयब्रह्मसिद्धिरिति विवेकः । अत्र ब्रह्मातिरिक्तं वस्त्वस्ति न वेति सन्देहे पूर्वः पक्षः । अतोऽस्माद् ब्रह्मणः सकाशात् परं वस्त्वस्ति, ऽअथ य आत्मा स सेतुःऽ (छा. ८-४-१) इति ब्रह्मणः सेतुत्वव्यपदेशात्, तथा ऽब्रह्म चतुष्पाद्ऽ (छा. ३- १८-२) इति श्रुतावुन्मानव्यपदेशादेतावदिदमिति परिच्छिन्नत्वव्यपदेशात्, सुषुप्तौ ऽप्राज्ञेनात्मना शारीरः सम्परिष्वक्तःऽ (बृ. ४-३-२१) इत्यादिना ब्रह्मणः सम्बन्ध- व्यपदेशाद्, आदित्ये हिरण्मयं पुरुषमीश्वरं व्यपदिश्य ततो भेदेनाक्षिस्थपुरुषस्य व्यपदेशात् सद्वितीयं ब्रह्मेति सिद्धम् ।
+एवं पूर्वपक्षे सिद्धान्तः—
+
+तुशब्दः पूर्वपक्षनिरासार्थः । सृद्दार्वादिमये हि सेतुशब्दो रूढो लोके । न हि ब्रह्मणस्तादृशं सेतुत्वमस्ति । यथा सेतोर्जलव्यवस्थापकत्वम् एवं ब्रह्मणोऽपि जगन्मर्यादाव्यवस्थापकत्वेन प्रसिद्धसेतुसामान्यात् साम्यात् सेतुत्वव्यपदेश इ- त्यर्थः ।
+उन्मानव्यपदेशोऽपि न मुख्य इत्याह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+अतो ब्रह्मणः परमपि वस्तु सत्यमस्ति । ऽ य आत्मा स सेतुः ऽ [ छा० ८ ।
+प्रत्याह-
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यद्यपि श्रुति-प्राचुर्याद् ब्रह्म-व्यतिरिक्तं तत्त्वं नास्तीत्यवधारितं तथापि सेत्वादि-श्रुतीनाम् आपाततस् तद् विरोध-दर्शनात् तत्-प्रतिसमाधानार्थम् अयम् आरम्भः । जाङ्गलं स्थलम् । प्रकाशवद् अनन्तवज्ज्योतिष्मदायतनवदिति पादा ब्रह्मणश् चत्वारस्तेषां पादानाम् अर्धान्य् अष्टौ शफाः । ते ऽष्टावस्य ब्रह्मण इत्य् अष्टशफं ब्रह्म । षोडश कला अस्येति षोडश-कलम् । तद् यथा प्राची प्रतीची दक्षिणोदीचीति चतस्रः कला अवयवा इव कलाः स प्रकाशवान् नाम प्रथमः पादः । एतद् उपासनायां प्रकाशवान् मुख्यो भवतीति प्रकाशवान् पादः । अथापराः पृथिव्य्-अन्तरिक्षं द्यौः समुद्र इति चतस्रः कला एष द्वितीयः पादो ऽनन्तवान् नाम । सो ऽयमनन्तवत्त्वेन गुणेनोपास्यमानो ऽनन्तत्वमुपासकस्यावहतीति अनन्तवान् पादः । अथाग्निः सूर्यश् चन्द्रमा विद्युद् इति चतस्रः कलाः स ज्योतिष्मान् नाम पाद-स्तृतीयस् तद् उपासनाज्ज्योतिष्मान् भवतीति ज्योतिष्मान् पादः । अथ घ्राणश् चक्षुः श्रोत्रं वागिति चतस्रः कलाश् चतुर्थः पाद आयतनवान् नाम । एते घ्राणादयो हि गन्धादि-विषया मन आयतनम् आश्रित्य भोग-साधनं भवन्तीत्यायतनवान् नाम पादः । तद् एवं चतुष्पाद् ब्रह्माष्ट-शफं षोडशकलमुन्मिषितं श्रुत्या । अतस्ततो ब्रह्मणः परमन्यद् अस्ति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+परमतः सेतून्मानसंबन्धभेदव्यपदेशेभ्यः ॥३१॥ नेति नेत्यपूर्वमनपरमेकमेवाद्वितीयमित्यादिवाक्यैरद्वितीयत्वं ब्रह्मणः साधितम् ।  
+कथमिह ब्रह्मव्यतिरिक्तवस्त्वस्तित्वमाशङ्क्यते ? न च सेतुशब्दादाशङ्का ; द्युभ्वाद्यधिकरणे (ब्र.सू.अ.१.पा.३.सू.१) तस्य नीतत्वादित्याशङ्कामुद्भाव्य निरस्यति –
+
+**यद्यपीति ।**  
+द्युभ्वाद्यधिकरणे हि सेतुशब्दस्य पूर्वपक्षेऽप्यमुख्यार्थत्वाद्विधरणत्वमर्थ आश्रितः , इह तून्मानसंबन्धभेदव्यपदेशाना पूर्वपक्षे मुख्यार्थलाभात्तेषां वक्ष्यमाणा गतीरजानतः पूर्वपक्ष इत्यर्थः ।  
+तदिदमुक्तं –  
+सेत्वादिश्रुतीनामिति ।  
+आदिशब्देन न केवलं सेतुश्रुतिस्तदाद्या अन्या अपि सन्त्यनिर्णीतार्था इत्यर्थः । पूर्वं च प्रतिषेधादन्यस्य ब्रह्मणः श्रुत्योक्तत्वादस्ति ब्रह्मेत्युक्तम् । अस्मिन् ब्रह्मव्यतिरिक्तस्यापि श्रुत्योक्तत्वाद् ब्रह्मव्यतिरिक्तमस्तीति प्रत्यवस्थीयते । जाङ्गलं वातभूयिष्ठम् इति वैद्योक्तत्वाद्वातबहुलदेशो जाङ्गलम् ।  
+भाष्ये –  
+तुल्यन्यायत्वात्स्थलमात्रमुक्तमित्याह – स्थलमिति ।  
+उन्मानव्यपदेशविवरणार्थं ब्रह्म चतुष्पादित्यादि भाष्यं , तच्छान्दोग्यश्रुत्युक्तषोडशकलविद्यासंबन्धिपादशफोदाहरणेन व्याचष्टे –  
+प्रकाशवदित्यादिना ।  
+गवां हि पादेषु पुरतो द्वौ खुरौ पृष्ठतश्च द्वे पार्ष्ण्यौ भवतः । तत्र पुरतोऽर्धं पश्चादर्धं च शफशब्देनोच्यते । ततोऽष्टाशफम् । एकैकस्मिन् पादे कलाचतुष्टयमिति षोडशकलम् ।  
+पादस्य प्रकाशवत्त्वसमाख्यायां हेतुमाह –  
+एतदुपासनायामिति ।  
+प्रकाशवान्भवतीति फलश्रुतिं व्याचष्टे –
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 यद् उक्तं नेति नेतीत्यादि-श्रुतिभिः ब्रह्मातिरिक्तं वस्तु निषिध्यत इति, तदयुक्तम् । सेत्वादि-श्रुतिभिर् वस्त्व्-अन्तरास्तित्व-भानाद् इत्याक्षिपति -  
 परमत इति ।  
 यद्यपि द्युभ्वाद्य्-अधिकरणे सेतु-शब्दो विधारकत्वेन गौणो व्याख्यातस्तथाप्य् उन्मानादि-श्रुतीनां गतिम् अजानतो ऽयं पूर्व-पक्षः, तत्रोन्मानादि-श्रुतीनां मुख्यत्वात्, सद्वयं ब्रह्मेति फलं सिद्धान्ते तूक्ताद्वितीय तत्-पद-लक्ष्य-सिद्धिर् इति विवेकः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 नेति नेतीति ब्रह्मातिरिक्तं सर्वं निषेध्यमित्य् उक्तं तदयुक्तं सेत्वादि-व्यपदेशेभ्यो वस्त्वन्तर-सत्त्वावगमात् । द्युभ्वाद्य्-अधिकरणे सेतु-व्यपदेशस्य प्रतिनीतत्वे ऽपि भेदादि-व्यपदेशानां गतिमजानन्नाशङ्कते -  
 परम् इति ।
@@ -73,12 +141,19 @@ title = "०७ पराधिकरणम्"
 With reference to this Brahman which we have ascertained to be free from all plurality there now arises the doubt--due to the conflicting nature of various scriptural statements--whether something exists beyond it or not. We therefore enter on the task of explaining the true meaning of those scriptural passages which seem to indicate that there is some entity beyond, i.e. apart from Brahman.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+From the fact that the Upaniṣads are at variance a doubt arises as to whether any reality exists or does not exist which is higher than this Brahman that is ascertained to be devoid of the entire variety of phenomenal manifestations. Certain sentences, when taken in an apparent sense, seem to prove some other entity higher even than Brahman. This is an attempt at refuting those texts.
+
+Opponent: There should be an entity higher than this Brahman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदेतत् निरस्तसमस्तप्रपञ्चं ब्रह्म निर्धारितम् , अस्मात्परम् अन्यत्तत्त्वमस्ति नास्तीति श्रुतिविप्रतिपत्तेः संशयः। कानिचिद्धि वाक्यानि आपातेनैव प्रतिभासमानानि ब्रह्मणोऽपि परम् अन्यत्तत्त्वं प्रतिपादयन्तीव। तेषां हि परिहारमभिधातुमयमुपक्रमः क्रियते —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यद् इति ।**  
 विषयोक्ति-पूर्वकं सबीजं संशयम् आह -  
@@ -88,6 +163,11 @@ With reference to this Brahman which we have ascertained to be free from all plu
 सर्व-श्रुति-विप्रतिपत्तिनिरासेनाद्वयं ब्रह्मैव वस्तु नान्यदिति स्थिते कथम् अयम् आरम्भः स्याद् इत्याशङ्क्याह -  
 कानिचिदिति ।  
 मन्दाशङ्कानिरासाय तत्-पद-लक्ष्यस्याद्वयत्व-प्रपञ्चार्थो ऽयमारम्भस् ततो ऽस्य पादादि-सङ्गति-सौलभ्यम् । पूर्व-पक्षे सद्वितीयत्वाद् ब्रह्मणो द्वितीय-निषेधासिद्धिः । सिद्धान्ते तस्याद्वयत्वाद् द्वैत-निषेधोपपत्तिः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+सिद्धान्तमाह-पूर्ववद्वेति ॥ सबीजं संशयमाह - यदेतदिति ॥ ननु पूर्वं सकलश्रुतिविप्रतिषेधनिरासेनाद्वयं ब्रह्मैव वस्तु नान्यदिति साधितम् । किमर्थः पुनरारम्भः इत्या-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -130,19 +210,26 @@ The pūrvapakshin maintains that some entity must be admitted apart from Brahman
 As a bank it is spoken of in the passage, Cḥ. Up. VIII, 4, 1, 'That Self is a bank, a boundary.' The word 'bank' (setu) ordinarily denotes a structure of earth, wood and the like, serving the purpose of checking the flow of water. Here, being applied to the Self, it intimates that there exists something apart from the Self, just as there exists something different from an ordinary bank. The same conclusion is confirmed by the words, 'Having passed the bank' (VIII, 4, 2). For as in ordinary life a man after having crossed a bank reaches some place which is not a bank, let us say a forest; so, we must understand, a man after having crossed, i.e. passed beyond the Self reaches something which is not the Self.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Why?
+
+Because of the reference (in the Upaniṣad) to embankment, magnitude, connection, and difference. Of these the mention of the term embankment occurs in, "Now then, that which is the Self is an embankment, a sustainer (or impounder)" (Ch. VIII. iv. 1), where Brahman, referred to by the word Self, is declared to be an embankment. And the word embankment is in vogue in the world in the sense of a barrage of earth and timber to check the flow of a current of water. Here also the word embankment, having been used for the Self, leads us to understand that, as in the case of the ordinary embankment, something other than it exists, so also something other than the Self, called the embankment, does exist. This is confirmed by the use of the term "crossing over" in, "having crossed over the embankment" (Ch. VIII. iv. 2), from which it is gathered that just as in life somebody crosses (a stream) over the embankment to reach solid ground, which is other than the embankment, so also one crosses over this embankment, that is the Self, to reach something that is not the embankment of the Self.
+</details>
+
 <details><summary>मूलम्</summary>
 
 परम् अतो ब्रह्मणः अन्यत्तत्त्वं भवितुमर्हति। कुतः ? सेतुव्यपदेशात् उन्मानव्यपदेशात् सम्बन्धव्यपदेशात् भेदव्यपदेशाच्च। सेतुव्यपदेशस्तावत् — ‘अथ य आत्मा स सेतुर्विधृतिः’ (छा. उ. ८। ४। १) इत्यात्मशब्दाभिहितस्य ब्रह्मणः सेतुत्वं सङ्कीर्तयति। सेतुशब्दश्च हि लोके जलसन्तानविच्छेदकरे मृद्दार्वादिप्रचये प्रसिद्धः। इह तु सेतुशब्दः आत्मनि प्रयुक्त इति लौकिकसेतोरिव आत्मसेतोरन्यस्य वस्तुनोऽस्तित्वं गमयति । ‘सेतुं तीर्त्वा’ (छा. उ. ८। ४। २) इति च तरतिशब्दप्रयोगात् — यथा लौकिकं सेतुं तीर्त्वा जाङ्गलमसेतुं प्राप्नोति, एवमात्मानं सेतुं तीर्त्वा अनात्मानमसेतुं प्राप्नोतीति गम्यते ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ब्रह्म सद्वयं, सेतुत्वात्, लौकिकसेतुवत् । तीर्णत्व-श्रुतेश् चेत्याह -  
 सेतुं तीर्त्वेति ।  
 जाङ्गलं वात-भूयिष्ठम् इति वैद्योक्तेः वात-प्रचुरो देशो जाङ्गलं, इह तु देश-मात्रं ग्राह्यम् । दिशश्चतस्रः कलाः प्रकाशवान् नाम पादः, पृथिव्यन्तरिक्षं द्यौः समुद्र इत्यनन्तवान् नाम पादः, अग्निः सूर्यश्चन्द्रो विद्युद् इति ज्योतिष्मान् नाम पादः, चक्षुः श्रोत्रं वाङ्मन इत्यायतनवान् नाम पाद इति चतुष्पाद् ब्रह्मेति पादानाम् अर्धानि अष्टौ शफा अस्येत्यष्टाशफं, पादेषु चतुर्षु प्रत्येकं चतस्रः कला इति षोडश-कलम् इत्यर्थः । षोडशपण-परिमितं ताम्रं कार्षापण-संज्ञं भवति तद्वत् सद्वयं ब्रह्म, परिमितत्वादित्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **परमित्यादिना ।**  
 अन्यस्य निषेधाद् ब्रह्मणश् च श्रुतत्वात् तद् अस्ति चेद् ब्रह्मातिरिक्तस्यापि श्रुत्योक्तत्वाद् अस्तितेति मत्वा पूर्व-पक्ष-सूत्रं योजयति -  
@@ -168,6 +255,13 @@ As a bank it is spoken of in the passage, Cḥ. Up. VIII, 4, 1, 'That Self is a 
 कथम् एतावता वस्त्व्-अन्तरास्तित्वं, तत्राह -  
 यथेति ।  
 जाङ्गलं वात-भूयिष्ठमित्य् उक्तत्वाद् वात-बहुलो देशो जाङ्गलम् । इह तु न्याय-साम्येन स्थल-मात्रम् उक्तम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+परम् अतो ब्रह्मणः अन्यत्तत्त्वं भवितुमर्हति ; कुतः ? सेतुव्यपदेशात् उन्मानव्यपदेशात् संबन्धव्यपदेशात् भेदव्यपदेशाच्च । सेतुव्यपदेशस्तावत्— “अथ य आत्मा स सेतुर्विधृतिः” इत्यात्मशब्दाभिहितस्य ब्रह्मणः सेतुत्वं संकीर्तयति ; सेतुशब्दश्च हि लोके जलसंतानविच्छेदकरे मृद्दारर्वादिनिचये प्रसिद्धः ; इह तु सेतुशब्द आत्मनि प्रयुक्त इति लौकिकसेतोरिव आत्मसेतोरन्यस्य वस्तुनोऽस्तित्वं गमयति ; “सेतुं तीर्त्वा” इति च तरतिशब्दप्रयोगात्—यथा लौकिकं सेतुं तीर्त्वा जाङ्गऌअमसेतुं प्राप्नोति, एवमात्मानं सेतुं तीर्त्वा अनात्मानमसेतुं प्राप्नोतीति गम्यते । उन्मानव्यपदेशश्च भवति—तदेतद्ब्रह्म चतुष्पादष्टाशफं षोडशकलमिति ;
+
+प्रकटार्थविवरणम् शङ्कयाह—कानिचिद्धीति ॥ मन्दाशङ्कापाकरणेन तत्पदलक्ष्यस्य अद्वितीयत्वप्रपञ्चार्थ एवायमारम्भ इत्यर्थः ॥ परमतः सेतून्मानसम्बन्धभेदव्यपदेशेभ्यः ॥ पूर्वपक्षसूत्रं योजयति—परमत इत्यादिना ॥ ब्रह्म सद्वितीयम्, सेतुत्वात्, लौकिकसेतुवदित्युक्तम् । इदानीं प्रकारान्तरमाह—सेतुं तीर्त्वेति चेति ॥ जाङ्गलं तटम् । सेतुव्यपदेशं व्याख्यायोन्मानव्यपदेशमाह—उन्मानेति ॥ प्राची प्रतीची दक्षिणोदीचीति चतस्रः कलाः ; प्रकाशवान् पादः ; पृथिव्यन्तरिक्षं द्यौः समुद्र इत्यनन्तवान् ; अग्निः सूर्यश्चन्द्रमा विद्युतिति ज्योतिष्मान् ; चक्षुः
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -205,26 +299,67 @@ As having size Brahman is spoken of in the following passages, 'This Brahman has
 Brahman is declared to be connected in the following passages, 'Then he is united with the True' (Cḥ. Up. VI, 8, 1), and 'The embodied Self is embraced by the highest Self (Br̥. Up. IV, 3, 21). Now we observe that non-measured things are connected with things measured, men, e.g. with a town. And scripture declares that the individual souls are, in the state of deep sleep, connected with Brahman. Hence we conclude that beyond Brahman there is something unmeasured.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+There occurs also the mention of measurement (i.e. limited size) as in, "This Brahman, that is such, has four feet" (Ch. III. xviii. 2), "Brahman has eight hoofs, sixteen parts"footnote{The first part consists of the four directions; the second of earth, sky, heaven, and sea; the third of fire, sun, moon, and lightning; the fourth of eye, ear, speech, and mind. Each foot has two hoofs; thus there are eight hoofs, and each foot has four parts, thus making up sixteen parts. The feet are called bright, unlimited, luminous, and spacious respectively.} (Ch. IV. v). It is also seen in common life that whatever can be measured (or counted) to be so much, as for instance (the coins called) kārṣāpaṇas, presupposes the existence of something other than itself; so also as Brahman has been measured, there must be something other than Itself.
+
+Thus also there is the mention of connection: "O amiable one, the individual soul then becomes unified with Existence" (Ch. VI. viii. 1), "the embodied soul" (Tai. II. iii. 1), "fully embraced by the supreme Self" (Bṛ. IV. iii. 21). And limited things are seen to come into contact with a limited thing, as for instance human beings with a city. The Upaniṣad mentions the connection of the individuals with Brahman in sleep. Therefore it is understood that there is something unlimited which is superior to Brahman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उन्मानव्यपदेशश्च भवति — तदेतद्ब्रह्म चतुष्पात् अष्टाशफं षोडशकलमिति। यच्च लोके उन्मितम् एतावदिदमिति परिच्छिन्नं कार्षापणादि, ततोऽन्यद्वस्त्वस्तीति प्रसिद्धम्। तथा ब्रह्मणोऽप्युन्मानात् ततोऽन्येन वस्तुना भवितव्यमिति गम्यते। तथा सम्बन्धव्यपदेशोऽपि भवति — ‘सता सोम्य तदा सम्पन्नो भवति’ (छा. उ. ६। ८। १) इति, ‘शारीर आत्मा’ (तै. उ. २। ३। १) ‘प्राज्ञेनात्मना सम्परिष्वक्तः’ (बृ. उ. ४। ३। २१) इति च। मितानां च मितेन सम्बन्धो दृष्टः, यथा नराणां नगरेण। जीवानां च ब्रह्मणा सम्बन्धं व्यपदिशति सुषुप्तौ। अतः ततः परमन्यदमितमस्तीति गम्यते ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 स्याद् एतत् । अस्ति चेत् परिसङ्ख्यायोच्यताम् एतावद् इति । अत आह –  
 अमितम् अस्तीति ।  
 प्रमाण-सिद्धम् । न त्वेतावद् इत्यर्थः । भेद-व्यपदेशश् च त्रि-प्रकार आधारतश्चातिदेशतश्चावधितश् च ॥ ३१ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**मुख्य इति ।**  
+कीर्तिमान् हि सर्वत्र मुख्यो भवतीत्यर्थः ।  
+प्राण इति ।  
+प्राण इह घ्राणेन्द्रियम् ; तस्य प्राणसहचरस्य गान्धग्राहकत्वात् ।  
+मन आयतनमाश्रित्येति ।  
+गन्धादिविषयज्ञानाश्रयमाश्रित्यैतेनाधिष्ठितानि भूत्वेत्यर्थः । अतः परमन्यदमितमस्तीति भाष्यं , तदनुपपन्नमिव ; अन्यत्वे सत्यमितत्वानुपपत्तेः ।  
+अत उचितशङ्कां कृत्वा अवतारयति –  
+स्यादेतदस्तिचेदिति ।  
+अस्ति चेदन्यदित्यनुषङ्गः । परिसंख्याय गणयित्वा ।  
+भाष्ये गम्यते इति पदं व्याचष्टे –  
+प्रमाणसिद्धमिति ।  
+संख्यातुमशक्यानि वस्तूनि ब्रह्मणोऽन्यानि सन्तीति भाष्यार्थमाह –  
+न त्वेतावदिति ।  
+अथ य एषोऽन्तरादित्य इत्यथ य एषोक्षणीति च भेदव्यपदेशं व्याचष्टे –
+
+**आधारत इति ।**  
+तस्यैतस्य तदेव रूपं यदमुष्य रूपमित्यादिभेदव्यपदेशं व्याकरोति –  
+अतिदेशात् इति ।  
+ये वाऽमुष्मात्पराञ्चो लोका इत्यादिभेदव्यपदेशं व्याख्याति – अवधितश्चेति ॥३१॥  
+न केवलं जगत उपादानत्वेन ब्रह्म धारकम् , किंतु नियन्तृत्वेनापीत्याह –  
+तन्मर्यादानाम् चेति ।  
+अतिचपला अनियतचेष्ठाः स्थूलाश्च बलवन्तश्च कल्लोलास्तरङ्गास्तेषां मालास्ताभिः कलिलः क्षोभितो जलनिधिः स इलापरिमण्डलं भूमण्डलमवगिलेद् प्रसेद् यदि ब्रह्मभुवं न धारयेदित्यर्थः । यदि च ब्रह्म जगन्न धारयेत् , तर्हि स्फूर्जन्त्यो दीप्यमाना ज्वालारूपा जटा यस्य स व वाग्निर्वा जगद्भस्मासाद्भावयेत् कुर्यादिति । अकाण्डमिति । अनवसरो यथा भवति तथा अकाले इत्यर्थः । प्रलयकालो हि विघटनावसरः ॥३२॥  
+पादवदिति सूत्रावयवव्याख्यानार्थं भाष्यं - यथा मन आकाशयोरध्यात्ममधिदैवं चेत्यादि , तद्व्याचष्टे –  
+मनस इत्यादिना ।  
+ब्रह्मप्रतीकस्येत्येतस्य व्याख्यानम् –  
+आरोपितब्रह्मभावस्येति ।  
+प्राण इति घ्राणमुक्तम् ।  
+वागादीनां मनःपादत्वे हेतुमाह –  
+मनो हीति ।  
+संचरणसाधारणतयेति ।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 संबन्धित्वाच् च नगर-वद् इत्याह -  
 तथा संबन्धेति ।  
 अन्यदमितम् इति असङ्ख्यातमित्यर्थः । अन्य-स्पर्शे अल्पत्वेन मितत्व-नियमाद् इति मन्तव्यम् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **उन्मानेति ।**  
 द्वितीयं हेतुं व्याकरोति -  
@@ -255,6 +390,11 @@ Brahman is declared to be connected in the following passages, 'Then he is unite
 **अत इति ।**  
 विमतं सद्वितीयं, सम्बन्धवत्त्वात् , नगरवद् इत्याह -  
 अत इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् श्रोत्रं वाङ्मन इत्यायतनवान्; एते चत्वारः पादा अस्येति चतुष्पात्; पादानामर्धानि अष्टौ शफा अस्येत्यष्टाशफम्; चतस्रश्चतस्रः कला एकैकस्य पादस्येति षोडशकलमित्यर्थः । ततः किमित्यत आह - यच्च लोक इति ॥ कार्षापण इति षोडशपणानां संज्ञा । ब्रह्म सद्वितीयम्, संबन्धव्यपदेशवत्त्वात्, नगरवदित्याह- तथा सम्बन्धेति ॥ तथा ब्रह्म सद्वितीयम्, भेदव्यपदेशवत्त्वात्, घटवदित्याह-भेदव्यपदेशश्चैनमित्यादिना ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -297,19 +437,24 @@ The same conclusion is finally confirmed by those texts which proclaim differenc
 [^fn_122]: 176:1 Which would be unnecessary if the two were not distinct.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The mention of difference also leads to the same idea. Thus in the text, "Now then the golden (effulgent) infinite Being that is seen in the sun" (Ch. I. vi. 6), the Lord residing in the sun is mentioned; and then the Lord residing in the eye is mentioned separately in, "And the infinite Being that is seen in the eye" (Ch. I. vii. 5). Then the forms etc. of the Being in the sun are ascribed to the Being in the eye as well: "Of this latter one the form is the same as of the former; He has the same knuckles as the former, and the same name as His" (ibid.). The text also refers to the limited Godhood of both of them: of the former it is spoken in, "And He rules over the worlds that are above the sun, and the things dear to the gods" (Ch. I. vi. 8); of the latter it is shown in, "And He rules over the worlds that are below (the earth) and the things dear to men" (Ch. I. vii. 6). This is like saying, “This is the domain of the king of Magadha, and this of the king of Videha”. Vedāntin: The conclusion having been drawn from these references to embankment etc. that there is some entity superior to Brahman, it is being explained.
+</details>
+
 <details><summary>मूलम्</summary>
 
 भेदव्यपदेशश्च एतमेवार्थं गमयति। तथा हि — ‘अथ य एषोऽन्तरादित्ये हिरण्मयः पुरुषो दृश्यते’ (छा. उ. १। ६। ६) इत्यादित्याधारमीश्वरं व्यपदिश्य, ततो भेदेन अक्ष्याधारमीश्वरं व्यपदिशति — ‘अथ य एषोऽन्तरक्षिणि पुरुषो दृश्यते’ (छा. उ. १। ७। ५) इति। अतिदेशं च अस्य अमुना रूपादिषु करोति — ‘तस्यैतस्य तदेव रूपं यदमुष्य रूपं यावमुष्य गेष्णौ तौ गेष्णौ यन्नाम तन्नाम’ (छा. उ. १। ७। ५) इति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 भेदेनोक्तत्वाच् च घटवद् इत्याह -  
 भेद-व्यपदेशश् चेति ।  
 अस्याक्षिस्थस्यामुनादित्यस्थेन सहेति यावत् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **भेदेति ।**  
 चतुर्थं हेतुं विवृणोति -  
@@ -359,13 +504,13 @@ From all this it follows that there exists something different from Brahman.
 सावधिकं च ईश्वरत्वमुभयोर्व्यपदिशति — ‘ये चामुष्मात्पराञ्चो लोकास्तेषां चेष्टे देवकामानां च’ (छा. उ. १। ६। ८) इत्येकस्य, ‘ये चैतस्मादर्वाञ्चो लोकास्तेषां चेष्टे मनुष्यकामानां च’ (छा. उ. १। ७। ६) इत्येकस्य, यथा इदं मागधस्य राज्यम् , इदं वैदेहस्येति। एवमेतेभ्यः सेत्वादिव्यपदेशेभ्यो ब्रह्मणः परमस्तीति ॥ ३१ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 आधारतो ऽतिदेशतश् च भेदम् उक्त्वावधितो ऽपि तम् आह -  
 सावधिकं चेति ॥३१॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **सावधिकं चेति ।**  
 अवधितो ऽपि भेदोक्तिं साधयति -  
@@ -414,20 +559,40 @@ From all this it follows that there exists something different from Brahman.
 32. But (Brahman is called a bank &c.) on account of (a certain) equality.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+But (Brahman is called a bank) on account of similarity.
+
+तु But सामान्यात् on account of similarity.
+
+‘But’ refutes the position taken in the previous Sutra. There can exist nothing different from Brahman. It is called a bank, not because there exists something beyond It, as in the case of a bank, but on account of a similarity. The similarity is this : Just as a bank keeps back water and marks the boundary of adjacent fields, even so Brahman maintains the world and its boundaries. “Having passed the bank” (Chh. 8. 4. 2) means, having attained Brahman fully and not having crossed it, even as we say he has passed in Grammar, meaning thereby that he has mastered it.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सामान्यात्तु ॥ ३२ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+विधारकत्वसामान्यमादाय सेतुत्वव्यपदेशस्तु शब्दात्सेतुत्वादेरतात्त्वि-
+कत्वेऽपि न तन्निर्देशानुपपत्तिर्जडत्वादिनो चोक्तानुमानमुपाध्यादिव्याहतम् ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 जगतस् तन्-मर्यादानां च विधारकत्वं च सेतु-सामान्यम् । यथा हि तन्तवः पटं विधारयन्ति तद् उपादानत्वाद् एवं ब्रह्मापि जगद्-विधारयति तद् उपपादकत्वात् । तन्-मर्यादानां च विधारकं ब्रह्म । इतरथाति चपल-स्थूल-बलवत् कल्लोल-मालाकलिलो जल-निधिर् इलापरिमण्डलमवगिलेत् । वड-वानलो वा विस्फुर् जित-ज्वाला-जटिलो जगद्-भस्मसाद्भावयेत् । पवनः प्रचण्डो वाकाण्डम् एव ब्रह्माण्डं विघटयेद् इति । तथाच श्रुतिः “भीषास्माद् वातः पवते”(तै. उ. २ । ८ । १) इत्य्-आदिका ॥ ३२ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 पूर्वपक्षमुपसंहरति -  
 एवम् इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+२० प्रकटार्थविवरणम् सामान्यात्तु ॥ आधारभेदो रूपभेद ऐश्वर्यभेदश्चेति त्रिविधो भेदव्यपदेशो दर्शित इति सिद्धान्तसूत्रं व्याचष्टे-तुशब्देनेत्यादिना ॥ यदन्यत् तत्किंसद्ब्रह्मादिवासादेः वस्त्वन्तरत्वेन प्रमाणमित्याह - प्रमाणाभावादिति ॥ द्वितीयं २५ दूषयति-न च ब्रह्मव्यतिरिक्तमिति ॥ आगमविरुद्धकालात्ययापदिष्टत्वान्नानुमानाद्यङ्गं धारयतीत्यर्थः । इदानीं सेत्वादिव्यपदेशानामुपचरितार्थत्वेन हेतूनां स्वरूपासिद्धिप्रदर्शनायोपक्रमते-ननु सेत्वादिव्यपदेशा इत्यादिना ॥
 </details>
 </details>
 
@@ -455,12 +620,17 @@ There can exist nothing different from Brahman, since we are unable to observe a
 Nor can there exist, apart from Brahman, something which has no beginning, since scripture affirms that 'Being only this was in the beginning, one, without a second.' The promise moreover that through the cognition of one thing everything will be known, renders it impossible that there should exist anything different from Brahman.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The use of the word “but” rules out the conclusion shown. Nothing whatsoever can exist separately from Brahman, for that lacks proof. As a matter of fact, we do not find any proof of the existence of anything else. For it has been ascertained that anything that has an origin derives its birth etc. from Brahman. An effect is non-different from a cause; and nothing apart from Brahman can exist that is birthless, because it is definitely stated thus: “O amiable one, before creation all this was but Brahman, one without a second” (Ch. VI. ii. 1). And because the assertion is made by the Upaniṣads that all can be known when the One is known, nothing can be conceived of as existing apart from Brahman. Opponent: Was it not pointed out by us that the references to embankment etc. indicate the existence of some entity different from Brahman? Vedāntin: In answer it is said, no. As for the reference to the embankment, it cannot prove the existence of anything outside Brahman; for the text simply says that the Self is an embankment, but it does not also aver that there is something beyond It. Now the ground for your assumption of something superior is that the idea of embankment cannot arise unless there is something different from it. But this is not logical. This queer assumption of something unknown is sheer dogmatism. Moreover, if on finding the Self being referred to as an embankment, one can assume something outside this embankment on the analogy of the commonly known embankment, then one may as well assume earth and timber as the constituents of this embankment (which is the Self). But this is not proper, since that would contradict the texts about birthlessness etc. So the proper position that emerges is that the word embankment is used with regard to the Self on account of Its similarity with the embankment, the point of similarity of the Self with the embankment being that the Self holds together the world (as its Inner Ruler) and maintains its boundaries (of norms, duties, etc.). In this way the Self under discussion is praised by saying that it is like an embankment. As for the expression, "having crossed over the embankment" (Ch. VIII. iv. 2), the literal sense of going beyond being impossible here, the meaning that stands out is that of "attaining", as for instance the expression, "He has crossed over grammar" means "He has mastered it", but not gone beyond.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तुशब्देन प्रदर्शितां प्राप्तिं निरुणद्धि। न ब्रह्मणोऽन्यत् किञ्चिद्भवितुमर्हति, प्रमाणाभावात् — न ह्यन्यस्यास्तित्वे किञ्चित्प्रमाणमुपलभामहे। सर्वस्य हि जनिमतो वस्तुजातस्य जन्मादि ब्रह्मणो भवतीति निर्धारितम् , अनन्यत्वं च कारणात् कार्यस्य। न च ब्रह्मव्यतिरिक्तं किञ्चित् अजं सम्भवति, ‘सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम्’ (छा. उ. ६। २। १) इत्यवधारणात्। एकविज्ञानेन च सर्वविज्ञानप्रतिज्ञानात् न ब्रह्मव्यतिरिक्तवस्त्वस्तित्वमवकल्पते ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तुशब्देनेत्यादिना ।**  
 सिद्धान्त-सूत्रं व्याचष्टे -  
@@ -472,7 +642,7 @@ Nor can there exist, apart from Brahman, something which has no beginning, since
 उक्तानुमानानाम् आगम-बाध इति भावः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **एवम् इति ।**  
 ब्रह्मणः सद्वितीयत्वे ततो ऽन्यस्य निषेध्यत्वोक्तिर-युक्तेति वक्तुम् इतीत्युक्तम् । पूर्व-पक्षम् अनूद्य सिद्धान्तयति -  
@@ -544,7 +714,7 @@ No, we reply; the passages quoted by the pūrvapakshin have no power to prove hi
 ननु सेत्वादिव्यपदेशाः ब्रह्मव्यतिरिक्तं तत्त्वं सूचयन्तीत्युक्तम्; नेत्युच्यते — सेतुव्यपदेशस्तावत् न ब्रह्मणो बाह्यस्य सद्भावं प्रतिपादयितुं क्षमते। सेतुरात्मेति हि आह, न ततः परमस्तीति। तत्र परस्मिन् असति सेतुत्वं नावकल्पत इति परं किमपि कल्प्येत। न चैतत् न्याय्यम्। हठो हि अप्रसिद्धकल्पना। अपि च सेतुव्यपदेशादात्मनो लौकिकसेतुनिदर्शनेन सेतुबाह्यवस्तुतां प्रसञ्जयता मृद्दारुमयतापि प्रासङ्क्ष्यत। न चैतन्न्याय्यम् , अजत्वादिश्रुतिविरोधात् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **ननु सेत्व् इत्य्-आदिना ।**  
 उक्तं स्मारयित्वा हेतु-नाम-सिद्धिम् आह -  
@@ -564,7 +734,7 @@ No, we reply; the passages quoted by the pūrvapakshin have no power to prove hi
 विधारकत्वं तु कल्पित-द्वितीयापेक्षयापि युज्यत इति भावः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 ब्रह्मणः सद्वितीयत्वे मानान्युक्तानीति शङ्कते -  
@@ -597,6 +767,11 @@ No, we reply; the passages quoted by the pūrvapakshin have no power to prove hi
 **नचेति ।**  
 यावति स्वीकृते श्रुतिर् न विरुध्यते तावद् एव स्वीकर्तव्यं तस्या निर्दोषत्वेन बलवत्तरत्वाद् इत्याह -  
 नचेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वाधिकरणेन सङ्गतिमाह - यदेतन्निरस्तेति । ननु, सर्वद्वैतविवर्जितं सर्वाधिष्ठानभूतं परमात्मतत्त्वमिति सकलश्रुतिस्मृतितद्नुगुणन्यायैर्व्यवस्थापितम् । तथा च ततः परमपि किञ्चित्तत्त्वमस्त्विति शङ्कायाः कथमुन्मेष इत्याशङ्कयाह - कानिचिद्वाक्यानीति । सेत्वादिव्यपदेशानां ब्रह्मणि गतिं वक्तुम् अयमारम्भ इति भावः । यद्यपि ऽतमेवैकं जानथ आत्मानमन्या वाचो विमुञ्चथ अमृतस्यैष सेतुरिऽति मन्त्रगतस्य सेतुशब्दस्य ब्रह्मणि गतिर्व्युत्पादितेव । तेनैव न्यायेन ऽएष सेतुर्विधरण ऽ इत्यादावपि सेत्तुपद्गतिर्वक्तुं शक्यत एव, तथापि तस्मिन्नधिकरणे सेतुपदस्य ब्रह्मण्येव गतिप्रतिपादनं नावश्यकम् । पूर्ववाक्यप्रस्तुत इतरवाग्विमोकपूर्वके आत्मज्ञानेऽपि तदृष्टेरुपपत्तेः । अतोऽस्मिन्नधिकरणे ब्रह्मणोऽन्यत्र नेतुमशक्यानां सेतुपदानां या गतिः वक्तव्या, सा तत्रानूदितेत्येव वक्तुं शक्यम् । उन्मानादिव्यपदेशानां च तत्र गतिर्नोक्ता । अतस्सेतून्मानसम्बन्धभेदव्यपदेशानां ब्रह्मणोऽन्यदपि किञ्चित्तत्त्वमस्तीति सूचयतां गतिं वक्तुमिदमधिकरणमारम्भणीयम् । जलसन्तानविच्छेदकरे मृद्वार्वादिप्रचय इति । जलगतिविच्छेदहेतुभूते संस्थानविशेषेण परागर्वाक्तिरस्संस्पृष्टतया स्थिते मृदादिसमुदाय इत्यर्थः । जाङ्गलं परतीरगतं भूविशेषम् । उन्मानं कैश्चिदवयवैरवच्छिन्नतया प्रतिपादनम् । चतुष्पादिति । गवादीनां चतुर्षु पादेषु प्रत्येकमग्रतो द्वौ, पश्चाच्च द्वौ खुराविति षोडशकलत्वम् । खुरद्वयमेकैकं शफमिति अष्टाशफत्वं च अवयवविशेषैः प्रसिद्धम् । तेभ्यश्च गवादिभ्योऽन्यदपि तत्त्वं प्रसिद्धम् । एवं ब्रह्मण्यपि चतुष्पादष्टाशफं षोडशकलमिति व्यपदेशात्त्स्य सावयवत्वम् । ततश्चान्यत् किञ्चित्तत्त्वमस्तीत्युपेतव्यम् । कार्षापणादीति । वराटकानामशीत्यैकः पणः । षोडश पणाः कार्षापणम् । सेतुव्यपदेशबलात् ब्रह्मातिक्रम्य प्राप्तव्यमन्यत् तत्त्वमस्तीति गम्यते । ब्रह्मणश्चतुष्पात्त्वादिव्यपदेशबलादतोऽधिकं किञ्चिद्वस्त्वस्तीति गम्यते । जीवब्रह्मणोस्सम्बन्धाभिधानात् ब्रह्मणोऽन्यत् जीवाख्यं तत्त्वमस्तीति गम्यते । अन्तरादित्यवाक्यपर्यालोचनया ब्रह्मणोऽन्यदृक्ष्याधारं किञ्चित्तत्त्वमस्तीति गम्यते । अतोऽद्वितीयं ब्रह्मतत्त्वमिति सिद्धान्तो न सङ्गच्छत इति पूर्वपक्षः ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -633,13 +808,13 @@ In the clause quoted above, 'having passed that bank,' the verb 'to pass' cannot
 सेतुसामान्यात्तु सेतुशब्द आत्मनि प्रयुक्त इति श्लिष्यते। जगतस्तन्मर्यादानां च विधारकत्वं सेतुसामान्यमात्मनः। अतः सेतुरिव सेतुः — इति प्रकृत आत्मा स्तूयते। ‘सेतुं तीर्त्वा’ इत्यपि तरतिः अतिक्रमासम्भवात् प्राप्नोत्यर्थ एव वर्तते — यथा व्याकरणं तीर्ण इति प्राप्तः उच्यते, न अतिक्रान्तः, तद्वत् ॥ ३२ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 तीर्णत्व-हेतुर् अप्य् असिद्ध इत्याह -  
 सेतुं तीर्त्वेति ॥३२॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **सेतु-सामान्याद् इति ।**  
 सेतु-शब्दस्य तर्हि का गतिर् इत्य् आशङ्क्य सूत्र-योजनया दर्शयति -  
@@ -662,6 +837,16 @@ In the clause quoted above, 'having passed that bank,' the verb 'to pass' cannot
 **यथेति ॥ ३२ ॥**  
 ब्रह्मविदाप्नोतीतिवदुपपत्तावपि नात्र तरतिस् तद् अर्थो वृद्ध-प्रयोगानुपलब्धेर् इत्य् आशङ्क्याह -  
 यथेति ॥ ३२ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+सेतुसामान्यात् ब्रह्मणि सेतुशब्दोपपत्तेर्नानेकश्रुतिसिद्धं ब्रह्मणोऽद्वितीयत्वं हातव्यमिति सूत्रं योजयन् सिद्धान्तमाह-तुशब्देनेत्यादिना । ननु, विधारकत्वगुणेन सेतुश्रुतेर्ब्रह्मण्युपपत्तावपि सेतुं तीर्त्वेति ब्रह्मणोऽतिक्रमणीयत्वमवगम्यते । अतः कथं तस्यापरिच्छिन्नत्वमित्याशङ्कयाह -तरतिरतिक्रमासम्भवादिति । आनन्त्यश्रुतिविरोधात् अतिक्रमणीयत्वानुपपत्तिरिति भावः । प्राप्तिरपि सगुणस्य देशविशेषोपाधिकभेदनिबन्धना, निर्विशेषे तु प्राप्तिश्रवणमभेदाभिप्रायमेवेति द्रष्टव्यम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+भाष्यम् इत्यपि तरतिः अतिक्रमासंभवात्प्राप्नोत्यर्थ एव वर्तते—यथा व्याकरणं तीर्ण इति प्राप्त उच्यते, न अतिक्रान्तः तद्वत् ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -687,24 +872,44 @@ In the clause quoted above, 'having passed that bank,' the verb 'to pass' cannot
 33. (The statement as to Brahman having size) subserves the purpose of the mind; in the manner of the four feet (quarters).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(Brahman is depicted as having size) for the sake of easy comprehension (i.e. Upâsanâ) ; just like four feet.
+
+बुद्धयर्थः For the sake of easy comprehension पादवत् just like (four) feet.
+
+The statements as to the size of Brahman, 'Brahman has four feet', 'It has sixteen digits', etc. are meant for the sake of Upâsanâ ; for it is difficult to comprehend the Infinite, all-pervading Brahman. Just as mind conceived as the personal manifestation of Brahman is imagined to have the organ of speech, nose, eyes, and ears as its four feet, so also Brahman is imagined as having size etc. for the sake of Upâsanâ, but not in reality.
+</details>
+
 <details><summary>मूलम्</summary>
 
 बुद्ध्यर्थः पादवत् ॥ ३३ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ऽब्रह्म चतुष्पाद्ऽ (छा. ३-१८-२) इति श्रुतावुन्मानव्यपदेशो बुद्ध्यर्थ उपासनार्थः । निर्विशेषस्य बुद्धिस्थत्वायोगादुपाधिकल्पनाद्वारा बुद्धिस्थत्वादस्योन्मानव्यपदेशो न मुख्यः पादवद्, यथा ब्रह्मप्रतीकस्य मनसो वाग्घ्राणचक्षुश्श्रोत्राणामुपासनार्थं पादत्वेन व्यपदेशस्तद्वदित्यर्थः ।
+सम्बन्धभेदव्यपदेशावपि न मुख्यावित्याह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+यथा व्यवहारार्थं कार्षापणादेः पादादिविभागस्तथोपासनादिरूपबुद्धिवृत्यथश्चतुष्पात्त्वादिव्यपदेशः ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 मनसो ब्रह्म-प्रतीकस्य समारोपित-ब्रह्म-भावस्य वाग्घ्राणश्चक्षुः श्रोत्रम् इति चत्वारः पादाः । मनो हि वक्तव्य-घ्रातव्य-द्रष्टव्य-श्रोतव्यान् गोचरान् वागादिभिः सञ्चरतीति सञ्चरण-साधारणतया मनसः पादस् तद् इदम् अध्यात्मम् । आकाशस्य ब्रह्म-प्रतीकस्याग्निर् वायुर् आदित्यो दिश इति चत्वारः पादाः । ते हि व्यापिनो नभस उदर इव गोः पादा विलग्ना उपलक्ष्यन्त इति पादास् तद् इदम् अधिदैवतम् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 परिमितत्वमप्यसिद्धमित्याह -  
 बुद्ध्य्-अर्थ इति ।  
 वाक्-प्राण-चक्षुःश्रोत्राणि मनसः पादा अग्निवाय्वादित्य-दिश आकाशस्य पादा ध्यानार्थं कल्पितास् तद्वद् ब्रह्मण उन्मानम् इत्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 सेतु-व्यपदेशवद् द्वितीयं हेतुं निरस्यति -  
 बुद्ध्य्-अर्थ इति ।
@@ -732,12 +937,21 @@ But how can the cognition of something consisting of four, or eight, or sixteen 
 Through its modifications (effects), we reply, Brahman is assumed to be subject to measure. For as some men are of inferior, others of middling, others again of superior intelligence, not all are capable of fixing their mind on the infinite Brahman, devoid of all effects.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+As for the argument that something superior exists on account of the mention of magnitude, our answer is this: Even the reference to measure is not meant for conveying the idea of some entity other than Brahman.
+
+What is it meant for then?
+
+It is meant for intellectual grasp, that is to say, for the sake of meditation. How can a man ever have any steady idea that Brahman is possessed of four feet, eight hoofs, and sixteen parts? Hence it is (for the sake of meditation) that some magnitudes are merely fancied about Brahman with the help of changeful things. Not that all men can fix their minds steadily on Brahman, changeless and infinite as It is, for men's intellects may be sharp, mediocre, or dull. It is like the imagination of the four feet, as it is in the case of mind and space, which are mentioned as the two symbols of Brahman on the corporeal and divine planes. As speech (nose, eye, ear), etc. are fancied as the four feet in the case of mind, and fire, (air, sun, and direction), etc. as the four feet in the case of space, so also is the case here. Or pādavat means like quarters. As in the case of (the coin called) kārṣāpaṇa, it is fancied to be divided into four quarters in order to facilitate transaction through it, inasmuch as all cannot use a whole kārṣāpaṇa in all kinds of dealing everywhere, the volumes of sale and purchase being variable, similarly in the infinite Brahman (magnitude is imagined for the sake of meditation).
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदप्युक्तम् — उन्मानव्यपदेशादस्ति परमिति, तत्राभिधीयते — उन्मानव्यपदेशोऽपि न ब्रह्मव्यतिरिक्तवस्त्वस्तित्वप्रतिपत्त्यर्थः। किमर्थस्तर्हि ? बुद्ध्यर्थः, उपासनार्थ इति यावत्। चतुष्पादष्टाशफं षोडशकलमित्येवंरूपा — बुद्धिः कथं नु नाम ब्रह्मणि स्थिरा स्यादिति — विकारद्वारेण ब्रह्मण उन्मानकल्पनैव क्रियते। न हि अविकारेऽनन्ते ब्रह्मणि सर्वैः पुम्भिः शक्या बुद्धिः स्थापयितुम् , मन्दमध्यमोत्तमबुद्धित्वात् पुंसामिति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यद् अपीति ।**  
 व्यावर्त्यम् अनूद्य व्यावर्तकं सूत्रम् आदाय विभजते -  
@@ -751,6 +965,16 @@ Through its modifications (effects), we reply, Brahman is assumed to be subject 
 **नहीति ।**  
 शुद्धं ब्रह्म हित्वा सोपाधिके किम् इति तत्र बुद्धिः स्थिरीक्रियते, तत्राह -  
 नहीति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+चतुष्पादष्टाशफं षोडशकलमिति ब्रह्मणि कल्पना विकारद्वारोपासनार्थेति श्रुतिवशादेवावगम्यते । तथा हि-ऽचतस्रो दिशः प्राच्यादयश्चतस्रः कलाऽ इत्युक्त्वा ऽएष वै सोम्य चतुष्कलः पादो ब्रह्मणः प्रकाशवान्नाम स य एतमेवं चतुष्कलं पादं ब्रह्मणः प्रकाशवानित्युपास्तऽ इति पृथिव्यन्तरिक्षद्युसमुद्राश्चतस्रः कला उक्त्वैष वै सोम्य चतुष्कलः पादो ब्रह्मणः अनन्तवान्नाम स य एतमेवं विद्वानन्तवानित्युपास्तऽ इत्यग्निसूर्यचन्द्रविद्युतश्चतस्रः कला इत्युक्त्वा ऽएष वै सोम्य ज्योतिष्मान्नाम स य एतमेवं विद्वान् ज्योतिष्मानित्युपास्तऽ इति प्राणचक्षुश्श्रोत्रमनांसि चतस्रः कला उक्त्वा ऽएष सोम्यायतनवान्नाम स य एतमेवं विद्वानुपास्तऽ इति च विकारद्वारकचतुष्मत्त्वेनैवोपास्यत्वश्रवणात् । पादवदिति श्रौतार्थनिदर्शनाभिप्रायेण व्याचष्टे-यथा मनआकाशयोरिति । ऽमनो ब्रह्मेत्युपासीतेत्यध्यात्ममथाधिदैवतमाकाशो ब्रह्मेति तदेतत् ब्रह्म चतुष्पादिऽत्युपक्रम्याध्यात्मं वाक्प्राणचक्षुश्श्रोत्राणि चत्वारः पादा अधिदैवतं अग्निवाय्वादित्यदिशश्चत्वारः पादा आम्नाताः । लौकिकनिदर्शनाभिप्रायेण व्याचष्टे-अथवेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+यदप्युक्तम्—उन्मानव्यपदेशादस्ति परमिति, तत्राभिधीयते— उन्मानव्यपदेशोऽपि न ब्रह्मव्यतिरिक्तवस्त्वस्तित्वप्रतिपत्त्यर्थः; किमर्थस्तर्हि ? बुद्ध्यर्थः, उपासनार्थ इति यावत्; चतुष्पादष्टाशफं षोडशकलमित्येवंरूपा—बुद्धिः कथं नु नाम ब्रह्मणि स्थिरा स्यादिति— विकारद्वारेण ब्रह्मण उन्मानकल्पनैव क्रियते; न हि अविकारेऽनन्ते ब्रह्मणि सर्वैः पुंभिः शक्या बुद्धिः स्थापयितुम्, मन्दमध्यमोत्तमबुद्धित्वात् पुंसामिति । पादवत्—यथा मनआकाशयोरध्यात्ममधिदैवतं च ब्रह्मप्रतीकयोराम्नातयोः, चत्वारो वागादयो मनःसंबन्धिनः पादाः कल्प्यन्ते, चत्वारश्च अग्नयादय आकाशसंबन्धिनः—आध्यानाय— तद्वत् । अथवा पादवदिति—यथा कार्षापणे पादविभागो व्यवहारप्राचुर्याय कल्प्यते—न हि सकलेनैव कार्षापणेन सर्वदा सर्वे जना व्यवहर्तुमीशते, क्रयविक्रये परिमाणानियमात्—तद्वदित्यर्थः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -781,7 +1005,7 @@ Or else the phrase, 'in the manner of the four quarters,' may be explained as fo
 पादवत् — यथा मनआकाशयोरध्यात्ममधिदैवतं च ब्रह्मप्रतीकयोराम्नातयोः, चत्वारो वागादयो मनःसम्बन्धिनः पादाः कल्प्यन्ते, चत्वारश्च अग्न्यादय आकाशसम्बन्धिनः — आध्यानाय — तद्वत्। अथवा पादवदिति — यथा कार्षापणे पादविभागो व्यवहारप्राचुर्याय कल्प्यते — न हि सकलेनैव कार्षापणेन सर्वदा सर्वे जना व्यवहर्तुमीशते, क्रयविक्रये परिमाणानियमात् — तद्वदित्यर्थः ॥ ३३ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **अथवा पादवदिति ।**  
 तद् अनेन पादवदिति वैदिकं निदर्शनं व्याख्याय लौकिकं चेदं निदर्शनमित्याह –  
@@ -791,7 +1015,7 @@ Or else the phrase, 'in the manner of the four quarters,' may be explained as fo
 इहापि मन्द-बुद्धीनामाध्यान-व्यवहारायेत्यर्थः ॥ ३३ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अथवेति ।**  
 लौकिकं दृष्टान्तम् आह -  
@@ -803,7 +1027,7 @@ Or else the phrase, 'in the manner of the four quarters,' may be explained as fo
 कार्षापणस्य व्यवहाराय पाद-कल्पनावत्मन्दधियां ध्यान-व्यवहाराय ब्रह्मण उन्मान-कल्पनेत्यर्थः ॥३३॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **पादवद् इत्य्-आदिना ।**  
 उत्तम् अबुद्धीनां झटित्य्-अनौपाधिके ब्रह्मणि बुद्धि-प्रवेशे ऽपीतरेषां तदभावात्तेषामपि सङ्ग्रहार्थ सोपाधिके ब्रह्मणि स्थिरीक्रियते बुद्धिर् इति फलितं वक्तुम् इतीत्युक्तम् । सूत्र-भागम् आदाय वैदिकोदाहरणत्वेन व्याकरोति -  
@@ -846,24 +1070,39 @@ Or else the phrase, 'in the manner of the four quarters,' may be explained as fo
 34. (The statements concerning connexion and difference) are due to difference of place; in the manner of light and so on.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(The statements about connection and difference with respect to Brahman) are on account of special places ; as in the case of light etc.
+
+स्थानविशेषात् On account of special places प्रकाशादिवत् like light etc.
+
+The statements regarding difference are made with reference to limiting adjuncts only and not to any difference in Brahman's nature. We speak of light inside a chamber and light outside it, though in reality light is one, the distinction being due to limiting adjuncts. So also all statements about connection are made with reference to the removal of the adjuncts, when connection with the Supreme Self is said to take place metaphorically, even as on the destruction of the chamber the light inside it may be said to be united with light in general.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्थानविशेषात्प्रकाशादिवत् ॥ ३४ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+स्थानविशेषात्, स्थानमुपाधिर्बुद्ध्यादि, तद्विशेषात् प्रासस्य भेदस्योपाध्युपशमाद्य उपशमः, स एव प्राज्ञेनात्मना जीवस्य सुषुप्तौ सम्बन्ध इत्युपाध्यपेक्षयोपचर्यते । अक्ष्यादित्यपुरुषयोर्भेदव्यपदेशोऽप्यक्ष्यादित्यरूपस्थानविशेषापेक्षयोपचर्यते प्रकाशादिवद्, यथा सौरालोकादेरेङ्गुल्याद्युपाधियोगादुपजातभेदस्योपाध्युपशमात् सम्बन्धव्यपदेश उपाधिभेदाच्च भेदव्यपदेशः, तद्वदित्यर्थः ।
+ननु मुख्यावेव सम्बन्धभेदौ किं न स्यातामित्यत आह—
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 बुद्ध्याद्य्-उपाधि-स्थान-विशेष-योगाद् उद्भूतस्य जाग्रत्स्वप्नयोर् विशेष-विज्ञानस्योपाध्य्-उपशमे ऽभिभवे सुषुप्तावस्थानम् इति । तथा भेद-व्यपदेशो ऽपि त्रिविधो ब्रह्मण उपाधिभेदापेक्षयेति । यथा सौध-जाल-मार्ग-निवेशिन्यः सवितृ-भासो जाल-मार्गोपाधि-भेदाद् भिन्ना भासन्ते तद् विगमे तु गभस् तिमण्डलेनैकीभवन्त्यतस् तेन सम्बध्यन्त एवम् इहापीति ॥ ३४ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 संबन्ध-भेदौ कल्पितौ न सत्य-द्वितीय-साधकावित्याह -  
 स्थानेति ।  
 स्थानम् उपाधि-बुद्ध्यादिः । एकस्यैवोपाधिना भिन्नस्योपाधिशान्तौ सत्यां संबन्ध उपचर्यते । यथा सौरालोकादेरङ्गुल्याद्य्-उपाधिना भिन्नस्योपाधि-वियोगे महालोकाद्य् आत्मना संबन्धोपचारस् तद्वत्तथादित्य चक्षुषोः स्थानयोर् भेदाद्धिरण्मय-पुरुष-भेद-कल्पनेत्य् अर्थः ॥३४॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 अवशिष्टं हेतु-द्वयं निराचष्टे -  
 स्थानेति ।
@@ -890,7 +1129,7 @@ The present Sūtra refutes the allegation that something different from Brahman 
 इह सूत्रे द्वयोरपि सम्बन्धभेदव्यपदेशयोः परिहारोऽभिधीयते। यदप्युक्तम् — सम्बन्धव्यपदेशात् भेदव्यपदेशाच्च परमतः स्यादिति, तदप्यसत्; यत एकस्यापि स्थानविशेषापेक्षया एतौ व्यपदेशावुपपद्येते। सम्बन्धव्यपदेशे तावदयमर्थः — बुद्ध्याद्युपाधिस्थानविशेषयोगादुद्भूतस्य विशेषविज्ञानस्य उपाध्युपशमे य उपशमः, स परमात्मना सम्बन्धः — इत्युपाध्यपेक्षया उपचर्यते, न परिमितत्वापेक्षया ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **इहेति ।**  
 सूत्र-तात्पर्यम् आह -  
@@ -908,6 +1147,16 @@ The present Sūtra refutes the allegation that something different from Brahman 
 **सम्बन्धेति ।**  
 द्वयोर् अपि परिहारं सङ्क्षिप्य विभज्य दर्शयन्नादौ सम्बन्ध-व्यपदेशं प्रत्याह -  
 सम्बन्धेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+सुप्तौ ऽसता सोम्येतिऽ निर्दिश्यमाना सत्सम्पत्तिरभेदरूपा, न भेदघटितसम्बन्धरूपा । येनातिरिक्तवस्त्वस्तित्वशङ्का स्यात् । अभेदस्य स्वाभाविकत्वेऽपि सुप्तावेव विशिष्य निर्देशस्तु भेदोपाधेस्तदानीमुपशान्तत्वादित्याह-सम्बन्धव्यपदेशे तावदयमर्थ इति । ऽय एषोऽन्तरादित्ये य एषोऽक्षिणीऽत्यादिनावगम्यमानो भेदोऽपि मण्डलाद्युपाधिनिबन्धन इति प्रतिपादयति-तथाभेदव्यपदेशोऽपीति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+इह सूत्रे द्वयोरपि संबन्धभेदव्यपदेशयोः परिहारोऽभिधीयते । यदप्युक्तम्—संबन्धव्यपदेशात् भेदव्यपदेशाच्च परमतः स्यादिति, तदप्यसत् ; यत एकस्यापि स्थानविशेषापेक्षया एतौ व्यपदेशावुपपद्येते । संबन्धव्यपदेशे तावदयमर्थः—बुद्ध्याद्युपाधिस्थानविशेषयोगादुद्भूतस्य प्रकटार्थविवरणम् बुद्ध्यर्थः पादवत् ॥ स्थानविशेषात् प्रकाशादिवत् ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -943,12 +1192,17 @@ In the same way, all statements regarding difference have reference to the diffe
 All this is analogous to the case of light and the like. For the light of the sun or the moon also is differentiated by its connexion with limiting adjuncts, and is, on account of these adjuncts, spoken of as divided, and, when the adjuncts are removed, it is said to enter into connexion (union). Other instances of the effect of limiting adjuncts are furnished by the ether entering into connexion with the eyes of needles and the like.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The two objections about the mention of connection and difference are met in this aphorism. The statement, too, that was made that from the references to connection and difference it follows that something superior to Brahman exists, is wrong, for these references can be possible for the very same thing from the points of view of particular situations. As for the text referring to connection, it means this: Particularized knowledge arises from the contact of the Self with particular environments consisting of such limiting adjuncts as the intellect. When that particularized knowledge ceases on the cessation of the limiting adjuncts, that cessation is metaphorically spoken of as the (individual soul's) contact with the Self; this is spoken from the point of view of the limiting adjunct, but not from any idea of limitation. So also the reference to difference is made from the point of view of the diversity of the limiting adjuncts of Brahman, but not from Its own point of view. "As in the case of light etc." is said by way of furnishing an illustration. Just as a single light, be it of the sun or the moon, undergoes diversity owing to contact with conditioning factors, but it is said to become united with its source when the conditioning factors are removed, and the same light is said to be different owing to the difference in the conditioning factors, so also is the case here. Or it is like the mention of connection and difference from the point of view of mere limiting adjuncts in such cases as the spaces within the eye of a needle, a loop etc.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा भेदव्यपदेशोऽपि ब्रह्मण उपाधिभेदापेक्षयैव उपचर्यते, न स्वरूपभेदापेक्षया। प्रकाशादिवदिति उपमोपादानम् — यथा एकस्य प्रकाशस्य सौर्यस्य चान्द्रमसस्य वा उपाधियोगादुपजातविशेषस्य उपाध्युपशमात्सम्बन्धव्यपदेशो भवति, उपाधिभेदाच्च भेदव्यपदेशः। यथा वा सूचीपाशाकाशादिषूपाध्यपेक्षयैवैतौ सम्बन्धभेदव्यपदेशौ भवतः — तद्वत् ॥ ३४ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तथेति ।**  
 भेद-व्यपदेशे ऽपि स्थान-विशेषाद् इति पदं योजयति -  
@@ -965,6 +1219,11 @@ All this is analogous to the case of light and the like. For the light of the su
 **तद्वद् इति ॥ ३४ ॥**  
 एवम् एकस्मिन्नपि ब्रह्मण्य्-उपाध्य्-अपेक्षाव् एतौ व्यपदेशावित्याह -  
 तद्वद् इति ॥ ३४ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+भाष्यम् विशेषविज्ञानस्य उपाध्युपशमे य उपशमः, स परमात्मना संबन्धः— इत्युपाध्यपेक्षया उपचर्यते, न परिमितत्वापेक्षया । तथा भेदव्यपदेशोऽपि ब्रह्मण उपाधिभेदापेक्षयैव उपचर्यते, न स्वरूपभेदापेक्षया । ५ प्रकाशादिवदिति उपमोपादानम्—यथा एकस्य प्रकाशस्य सौर्यस्य चान्द्रमसस्य वा उपाधियोगादुपजातविशेषस्योपाध्युपशमात्संबन्धव्यपदेशो भवति, उपाधिभेदाच्च भेदव्यपदेशः; यथा वा सूचीपाशाकाशादिषूपाध्यपेक्षयैवैतौ संबन्धभेदव्यपदेशौ भवतः—तद्वत् ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -990,26 +1249,64 @@ All this is analogous to the case of light and the like. For the light of the su
 35. And because (only such a connexion) is possible.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And it is reasonable.
+
+उपपत्तेः From reasoning च and.
+
+This Sutra explains further that connection and difference are not to be taken as real, but only metaphorically. The connection of the Jiva with Brahman in deep sleep cannot be real. "It merges in its Self" (Chh. 6. 8. 1), shows that the connection of the soul with Brahman is a natural, inherent identity, and not as between two things. Similarly the difference referred to is not real, but due to ignorance, as can be gathered from hundreds of texts.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उपपत्तेश्च ॥ ३५ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+न मुख्यः सम्बन्धो जीवपरयोः सुषुप्तौ भवति ऽस्वमपीतो भवतिऽ (छा. ६-८-१) इति स्वरूपस्यैव सम्बन्धत्वव्यपदेशोपपत्तेः, तथा भेदोऽपि न मुख्यः श्रुतिसहस्रविरोधादित्युपपत्तेश्चेत्यर्थः ।
+इत्थं सेतुत्वादीन् हेतून् निराकृत्य ब्रह्मणोऽद्वितीयत्वं हेत्वन्तरेणाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+स्थानमवस्थानं तद्विशेषं ब्रह्मावस्थानमादाय संबन्धव्यपदेशः सौरप्रकाशादेरिवौपाधिकः साधारत्वव्यपदेशः ।
+कथमेवं व्यपदेशस्यातात्त्विकविषयकत्वं गौणत्वं च तत्राऽऽह-
+
+प्रकृतसेतुत्वादेरध्यस्तत्वेन मुख्यतावच्छेदकशून्यत्वेन चातात्त्विकं गौणं तमादायैव व्यपदेशोपपत्तेः ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 स्याद् एतत् । एकीभावः कस्माद् इह सम्बन्धः कथञ्चिद् व्याख्यायते न मुख्य एवेत्येतत् सूत्रेण परिहरति –  
 उपपत्तेश् च ।  
 स्वम् अपीत इति हि स्वरूप-सम्बन्धं ब्रूते । स्वभावश्चेदनेन सम्बन्धत्वेन स्पृष्टस् ततः स्वाभाविकस्तादात्म्यान्नातिरिच्यत इति तर्क-पाद उपपादितमित्यर्थः । तथा भेदो ऽपि त्रि-विधो वान्यादृशः स्वाभाविक इत्य् अर्थः ॥ ३५ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**संचर्यत एभिरिति संचरणाः । तद्रूपत्वेन प्रसिद्धपादसाधारणतया वागादयो मनसः पादा इति ।**  
+आध्यात्मिकं मनश्चतुष्पाद्व्याख्यायाधिदैविकमाकाशं चतुष्पादं व्याचष्टे –  
+आकाशस्येत्यादिना ।  
+भाष्ये कार्षापण इति षोडशपणाः कपर्दक उक्ताः । ताम्नकर्षमितः क्रयसाधनमुद्राविशेषो वा । सौधं इर्म्यं तस्य जालं गवाक्षं तन्मार्गनिवेशिन्यः ॥३३॥ यः संबन्धः स एकीभाव इति कथंचित्कस्माद्व्याख्यायत इत्यर्थः ।  
+ननु स्वरूपसंबन्धः समवायोऽपि संभवति , कथं जीवस्य ब्रह्मतादात्म्यसिद्धिरत आह –  
+स्वभावश्चेदिति ।  
+अनेन संबधत्वेन संबन्धभावेन स्वभावश्चेत् स्पृष्टः स्वभावसंबन्ध इति चेदुच्यत इत्यर्थः । ततः स्वाभाविकः संबन्धस्तादात्म्यानातिरिच्यते ; सम दित्युक्तं तर्कयादे इत्यर्थः ॥३४॥३५॥३६॥  
+भास्करेणानेन सर्वगतत्वमिति सूत्रं प्रसङ्गादात्मसर्वगतत्वप्रतिपादकम् , नात्र पूर्वपक्षाशङ्का निरस्यत इत्युक्तम् , तत्सूत्राभिप्रायानवबोधादिति दर्शयन्नाशङ्कामाह –  
+ब्रह्माद्वैतसिद्धावपीति ।  
+ब्रह्मव्यतिरिक्तवस्त्वभावे सर्वाभावादेव सर्वसंबन्धात्मकसर्वगतत्वासिद्धिरतश्चाकाशवत् सर्वगत इत्यादिश्रुतिविरोधः । तस्मात्सर्वगतत्वार्थं ब्रह्मातिरिक्तवस्त्वपेक्षणात्परमत इति पूर्वपक्ष उन्मज्जतीति शङ्का । न वास्तवं सर्वगतत्वं किंतु प्रपञ्चेन मिथ्यातादात्म्यमित्याह – अद्वैते इति ॥३७॥  
+इति सप्तमं पराधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 मुख्यावेव संबन्ध-भेदौ किं न स्याताम् इत्य् अत्र सूत्रम् -  
 उपपत्तेश् चेति ॥३५॥  
 स्वरूपेण ब्रह्मणा जीवस्य संबन्धो भेद-निवृत्ति-रूपो युज्यते न मुख्यः संयोगादिः वस्तुद्वया सत्त्वात् तथा भेदो ऽपि न स्वत एकत्व-श्रुतेर् इत्यर्थः ॥३६॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 मुख्ये व्यपदेश-द्वये सम्भवति कुतस् तद् औपचारिकमुच्यते, तत्राह -  
 उपपत्तेश् चेति ।
@@ -1034,12 +1331,21 @@ Moreover, only such a connexion as described above is possible. For scriptural p
 Similarly the difference spoken of by scripture cannot be real, but only such as is due to Nescience; for many texts declare that there exists only one Lord. Analogously, scripture teaches that the one ether is made manifold as it were by its connexion with different places 'The ether which is outside man is the ether which is inside man, and the ether within the heart' (Cḥ. Up. III, 12, 7 ff.).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Or the two aphorisms can be explained in another way:
+
+For this further reason, God as He is conceived by the sophists has no logical justification. In this world, a king, having the support of a body, is seen to rule over a kingdom, but not so without a physical support. Therefore, if anyone wants to fancy an unseen God by drawing upon that analogy, one will have to imagine some body as the seat of the sense-organs of God. But such a conception is impossible, since a body comes into being after creation starts; it is not possible before creation. And if God has no physical support, He cannot be a director. For this is what accords with experience.
+
+And this kind of connection alone, and not of any other kind, is logically sustainable; for it is self-identity that is spoken of as this relation in, "He attains his own Self" (Ch. VI. viii. 1). And this is so, since one's own nature is inalienable. The relation here cannot be like that between a man and a town. But precisely because the true nature has a covering of limiting adjuncts, the text, "He attains his own Self", can be logically sustained. So also the difference cannot be of any other kind, for that would contradict the oneness of God well recognized in numerous Upaniṣadic passages. It is thus also that the Upaniṣad explains how there can be a mention of difference in the case of the very same space owing to differences of environment, in such texts as, "The space that is outside a man" (Ch. III. xii. 7), "The space that is within a man" (Ch. III. xii. 8), and "The space that is within the heart" (Ch. III. xii. 9).
+</details>
+
 <details><summary>मूलम्</summary>
 
 उपपद्यते च अत्र ईदृश एव सम्बन्धः, नान्यादृशः — ‘स्वमपीतो भवति’ (छा. उ. ६। ८। १) इति हि स्वरूपसम्बन्धमेनमामनन्ति; स्वरूपस्य च अनपायित्वात् न नरनगरन्यायेन सम्बन्धो घटते। उपाधिकृतस्वरूपतिरोभावात्तु ‘स्वमपीतो भवति’ (छा. उ. ६। ८। १) इत्युपपद्यते। तथा भेदोऽपि नान्यादृशः सम्भवति, बहुतरश्रुतिप्रसिद्धैकेश्वरत्वविरोधात्। तथा च श्रुतिरेकस्याप्याकाशस्य स्थानकृतं भेदव्यपदेशमुपपादयति — ‘योऽयं बहिर्धा पुरुषादाकाशः’ (छा. उ. ३। १२। ७) ‘योऽयमन्तः पुरुष आकाशः’ (छा. उ. ३। १२। ८) ‘योऽयमन्तर्हृदय आकाशः’ (छा. उ. ३। १२। ९) इति ॥ ३५ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **उपपद्यते चेति ।**  
 तत्र सम्बन्ध-व्यपदेशे सूत्रं योजयति -  
@@ -1067,6 +1373,16 @@ Similarly the difference spoken of by scripture cannot be real, but only such as
 तथाचेति ॥ ३५ ॥
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+ऽसता सोम्येऽत्यभेदप्रतिपादनमेवेत्यत्रोपपत्तिमाह - स्वमपीतो भवतीति । भेदनिर्देशोऽप्यौपाधिक इत्यत्रोपपत्तिमाह - तथाभेदोऽपीति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+१० उपपद्यते च अत्र ईदृश एव संबन्धः, नान्यादृशः—“स्वमपीतो भवति” इति हि स्वरूपसंबन्धमेनमामनन्ति; स्वरूपस्य च अनपायित्वात् न नरनगरन्यायेन संबन्धो घटते; उपाधिकृतस्वरूपतिरोभावात्तु “स्वमपीतो भवति” इत्युपपद्यते । तथा भेदोऽपि नान्यादृशः संभवति, बहुतरश्रुतिप्रसिद्धैकेश्वरत्वविरोधात्; तथा च श्रुति१५ रेकस्याप्याकाशस्य स्थानकृतं भेदव्यपदेशमुपपादयति— “योऽयं बहिर्धा पुरुषादाकाशः” “योऽयमन्तः पुरुष आकाशः” “योऽयमन्तर्हृदय आकाशः” इति ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 इङ्गु इव्विद सम्बन्दम्दाऩ् पॊरुन्दुम्; वेऱु विदमायुळ्ळदु, पॊरुन्दादु। “तऩ्ऩै अडैन्दवऩाग आगिऱाऩ्" (सान्।VI;८\*१) ऎऩ्ऱु इन्द सम्बन्दत्तै स्वरूबसम्बन्दमागवल्लवा सॊल्गिऱार्गळ्। स्वरूबम् विलगमुडियाददिऩाल्? मऩुषियऩुक्कुम्, नगरत्तिऱ्कु मुळ्ळ नियायप्पडि इङ्गु सम्बन्दम् पॊरुन्दादु। उबादियिऩाल् एऱ्पट्ट स्वरूबम् मऱैवदिऩाल् ताऩ्। “तऩ्ऩै अडैन्दवऩाग आगिऱाऩ्" (सान्।VI;८-१) ऎऩ्बदु पॊरुत्तमागुम्।
@@ -1090,17 +1406,32 @@ Similarly the difference spoken of by scripture cannot be real, but only such as
 36. (The same thing follows) from the express denial of other (existences).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+Similarly on account of the express denial of all other things (there is nothing but Brahman).
+
+तथा Similarly अन्य-प्रतिषेधात् on account of the express denial of all other things.
+
+A further reason is given to show that there is nothing but Brahman. "The Self is all this" (Chh. 7. 25. 2); "All this is Brahman alone" (Mu. 2. 2. 11) etc. deny the existence of anything else besides Brahman. Therefore Brahman is one without a second.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथाऽन्यप्रतिषेधात् ॥ ३६ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+यथा सेतुत्वादिहेतुभ्यो न वस्त्वन्तरप्रतिपत्तिः, तथा ऽआत्मैवाधस्तात्ऽ (छा. ७-२५-२) इत्यादिवाक्यैरन्यस्य वस्तुनः प्रतिषेधादद्वितीयमेव ब्रह्मेत्यर्थः ।
+ननु ब्रह्मणोऽद्वितीयत्वे कथं सर्वगतत्वमत आह—
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 सुगमेन भाष्येण व्याख्यातम् ॥ ३६ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 स्व-पक्षे हेत्वन्तरम् आह -  
 तथेति ।
@@ -1135,12 +1466,17 @@ Having thus refuted the arguments of the pūrvapakshin, the Sūtrakāra in concl
 And that there is no other Self within the highest Self, follows from that scriptural passage which teaches Brahman to be within everything (Br̥. Up. II, 5, 19).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Having thus set at naught all the reasons, like the use of terms like embankment, that were advanced by the opponent, the aphorist now concludes by supporting his own position by another reason: "Similarly from the denial of everything else", too, it is understood that there is nothing else superior to Brahman. Thus there are the texts, "It is He who exists below, it is I who exist below" (Ch. VII. xxv. 1), "It is the Self that is below" (Ch. VII. xxv. 2), "All oust one who knows it as different from the Self" (Bṛ. II. iv. 6), "All this is but Brahman" (Mu. II. ii. 11), "All this is but the Self" (Ch. VII. xxv. 2), "There is no diversity whatever in It" (Bṛ. IV. iv. 19), "That beyond which there is nothing either superior or inferior (prior or posterior)" (Śv. III. 9), "That Brahman is without prior or posterior, without interior or exterior" (Bṛ. II. v. 19). These and such other texts, which occur in the contexts dealing with Brahman Itself and cannot be interpreted otherwise, rule out any thing other than Brahman. And from the text that Brahman is in all creatures (Ka. II. ii. 9-11, Bṛ. II. v. 19) it is understood that there is no other Self within the supreme Self.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं सेत्वादिव्यपदेशान् परपक्षहेतूनुन्मथ्य सम्प्रति स्वपक्षं हेत्वन्तरेणोपसंहरति। तथाऽन्यप्रतिषेधादपि न ब्रह्मणः परं वस्त्वन्तरमस्तीति गम्यते। तथा हि — ‘स एवाधस्तात्’ (छा. उ. ७। २५। १) ‘अहमेवाधस्तात्’ (छा. उ. ७। २५। १) ‘आत्मैवाधस्तात्’ (छा. उ. ७। २५। २) ‘सर्वं तं परादाद्योऽन्यत्रात्मनः सर्वं वेद’ (बृ. उ. २। ४। ६) ‘ब्रह्मैवेदं सर्वम्’ ‘आत्मैवेदँ सर्वम्’ (छा. उ. ७। २५। २) ‘नेह नानास्ति किञ्चन’ (बृ. उ. ४। ४। १९) ‘यस्मात्परं नापरमस्ति किञ्चित्’ (श्वे. उ. ३। ९) ‘तदेतद्ब्रह्मापूर्वमनपरमनन्तरमबाह्यम्’ (बृ. उ. २। ५। १९) इत्येवमादीनि वाक्यानि स्वप्रकरणस्थानि अन्यार्थत्वेन परिणेतुमशक्यानि ब्रह्मव्यतिरिक्तं वस्त्वन्तरं वारयन्ति। सर्वान्तरश्रुतेश्च न परमात्मनोऽन्यः अन्तरात्मा अस्तीत्यवधार्यते ॥ ३६ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **एवम् इति ।**  
 सूत्र-तात्पर्यम् आह -  
@@ -1186,6 +1522,20 @@ And that there is no other Self within the highest Self, follows from that scrip
 सर्वान्तरेति ॥ ३६ ॥
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+स एवाधस्तादित्यादौ एवकारबलात् अन्यप्रतिषेधोऽवगम्यते । यस्मात् परमात्मनः उत्कृष्टं निकृष्टं वा अन्यत् किञ्चिन्नास्ति , तेनेदं पूर्णं पुरुषेण सर्वमित्यन्वयः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+एवं सेत्वादिव्यपदेशान् परपक्षहेतून्मथ्य संप्रति स्वपक्षं हेत्वन्तरे२० णोपसंहरति । तथान्यप्रतिषेधादपि न ब्रह्मणः परं वस्त्वन्तरमस्तीति प्रकटार्थविवरणम्
+
+वागादय इति वाक्प्राणचक्षुःश्रोत्राणि । अग्न्यादय इति अग्नर्वायुरा२५ दित्यो दिश इत्येवम् ॥
+
+भाष्यम् गम्यते ; तथा हि—" स एवाधस्तात् " " अहमेवाधस्तात् " " आत्मैवाधस्तात् " " सर्वं तं परादाद्योऽन्यत्रात्मनः सर्वं वेद " " ब्रह्मैवेदं सर्वम् " " आत्मैवेदं सर्वम् " " नेह नानास्ति किंचन " " यस्मात्परं नापरमस्ति किंचित् " " तदेतद्ब्रह्मापूर्वमनपरमनन्तरमबाह्यम् " इत्येवमादीनि वाक्यानि स्वप्रकरणस्थानि अन्यार्थत्वेन परिणेतुमशक्यानि ब्रह्मव्यतिरिक्तं वस्त्वन्तरं वारयन्ति । सर्वान्तरश्रुतेश्च न परमात्मनोऽन्यः अन्तरात्मा अस्तीत्यवधार्यते ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 इव्विदम् वेऱु उण्डॆऩ्ऱ पिऱरुडैय पक्षत्तिऱ्कु कारणमायिरुन्द सेदु मुदलाऩ कुऱिप्पिडुदल्गळै निरागरित्तुविट्टु। इप्पॊऴुदु वेऱु कारणत्तैक् कॊण्डु तऩ् पक्षत्तै मुडिक्किऱार्। “अप्पडिये वेऱै मऱुप्पदिऩालुम्" पिरह्मत्तिऱ्कु मेलाग वेऱु वस्तु किडैयादु ऎऩ्ऱु तॆरिगिऱदु। अप्पडिये “अवरेदाऩ् कीऴे (सान्।VII;२५-१) नाऩे ताऩ् कीऴे (सान्।VII;२५-१)”, “आत्मादाऩ् कीऴे" (सान्।VII;२५-२)। "ऎवऩ् आत्मावैविड वेऱाग ऎल्लावऱ्ऱैयुम् अऱिगिऱाऩो, अवऩै अन्द ऎल्लाम् कैविट्टुविडुम्” (पिरुहत्।II;२-४), "पिरह्ममेदाऩ् इदु ऎल्लाम्”, “आत्मावेदाऩ् इदु ऎल्लाम् " (सान्।VII;२५-२), “इदऩिडत्तिल् पलवॆऩ्बदु ऎदुवुम् किडैयादु” (पिरुहत्।IV;४-१९)। "ऎदऱ्कु मेलेयुम्, कीऴेयुम् ऎदुवुम् किडैयादो” (सुवेदा।III;९), “अन्द इन्द पिरह्मम् मुऩ्ऩुळ्ळदिल्लै, पिऩ्ऩुळ्ळदिल्लै, उळ् उळ्ळ तिल्लै, वॆळि उळ्ळदिल्लै,” (पिरुहत्।II;५-१२) ऎऩ्बदु मुदलाऩ वाक्यङ्गळ्, तम् तम् पिरगरणङ्गळिल् इरुप्पवै वेऱु विषयत्तैच् चेर्न्दवैयॆऩ्ऱु माऱ्ऱिच् चॊल्वदऱ्कु मुडियामल् इरुप्पवैगळ्, पिरह्मत्तिऱ्कु वेऱाग इऩ्ऩॊरु वस्तुवै मऱुक्किऱदु।
@@ -1209,26 +1559,52 @@ And that there is no other Self within the highest Self, follows from that scrip
 37. Thereby the omnipresence (of Brahman is established), in accordance with the statements about (Brahman's) extent.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+By this (is established) the all-pervadingness (of Brahman), as is known from scriptural statements etc. regarding (Brahman's) extent.
+
+अनेन By this सर्वगतत्वम् all-pervadingness आयामशब्दादिभ्यः as is known from scriptural statements etc. regarding (Brahman's) extent.
+
+This Sutra explains the all-pervadingness of Brahman, which follows from the fact that It is one without a second. By saying that texts describing Brahman as a bank etc. are not to be taken literally, and by denying all other things, it is proved that Brahman is all-pervading. If they were taken literally, then Brahman would be limited and not all-pervading and consequently not eternal. That Brahman is all-pervading is known from such Sruti texts as, "He is omnipresent like ether, and eternal" (Sat. Br. 10. 6. 3. 2). See also Gîtâ 2. 24.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अनेन सर्वगतत्वमायामशब्दादिभ्यः ॥ ३७ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अनेन सेतुत्वादिव्यपदेशो मुख्यत्वस्य वस्त्वन्तरस्य च प्रतिषेधेन ब्रह्मणः सर्वगतत्वं सिद्धम् । अप्रतिषेधे प्रसिद्धसेतुवद् ब्रह्मणोऽसर्वगतत्वं प्रसज्येत । कस्मात् पुनः सर्वगतत्वम् । आयामशब्दादिभ्यः । आयामशब्दो व्यापकत्ववाचकः
+ऽआकाशवत् सर्वगतश्च नित्यःऽ इत्यादिशब्दः । आदिशब्देन ऽनित्यः सर्वगतः स्थाणुः (गी. २-२४) इत्यादिरुक्तः । तस्मादद्वितीयस्य ब्रह्मण आविद्यकं सर्वमा-दाय श्रुतिस्मृतिभ्यां सर्वगतत्वं सिद्धम् ।
+८ फलाधिकरणम्
+ननु ब्रह्मातिरिक्तस्य वस्तुनो निषेधे ब्रह्मणो निर्विशेषत्वेन फलदातृत्वं न स्यादित्याक्षेपसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+‘ स एवाधस्तात् ’ [ छा० ७ ।
+ननु सेतुत्वादेरतात्त्विकत्वेऽपि ‘ यावान्वाऽयमाकाशस्तावनेषोऽन्तर्हृदय आकाशः ’ ( छा० ८ ।
+
+आयामादिबोधकतावानित्यादिशब्दलब्धं सर्वगतत्वमप्यनेन प्रकारेण साधारत्वपरिच्छिन्नत्वा\({}^\)दिनिषेधपर्यवसितमेव न तु तात्त्विकसर्वसंबद्धत्वरूपमित्यर्थः ।
+( ७ ) तत्पदस्य लक्ष्यं निरूप्य वाच्यं निरूपयितुं यद्यपि ब्रह्मान्यदसत्तथाऽपि व्यावहारिकं ब्रह्मणः फलदातृत्वमव्याहतमित्याह-
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 ब्रह्माद्वैत-सिद्धाव् अपि न सर्व-गतत्वं सर्व-व्यापिता सर्वस्य ब्रह्मणा स्वरूपेण रूपवत्त्वं सिध्यतीत्यत आह –  
 अनेन सेत्वादि-निराकरणेन ।  
 पर-हेतु-निराकरणेनान्य-प्रतिषेध-समाश्रयणेन च स्व-साधनोपन्यासेन च सर्वगतत्वमप्यात्मनः सिद्धं भवति । अद्वैते सिद्धे सर्वो ऽयमनिर्वचनीयः प्रपञ्चावभासो ब्रह्माधिष्ठान इति सर्वस्य ब्रह्म-सम्बन्धाद् ब्रह्म सर्व-गतम् इति सिद्धम् ॥ ३७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ननु द्वितीयाभावे सर्व-गतत्व-श्रुति-विरोध इत्य् अत आह -  
 अनेन सर्व-गतत्वम् इति ।  
 द्वितीयं सत्यं चेत्सेत्वादिवद्ब्रह्मणो ऽल्पता स्यात् 'यत्रान्यत् पश्यति तद् अल्पम्' इति श्रुतेः किञ्च निरवय-वासंग-ब्रह्मणः सत्य-प्रपञ्च-संबन्धा-योगात्तवैव सर्व-गतत्व-श्रुति-विरोध इति भावः अधिष्ठानेनाध्यस्तं जगद्-व्याप्त-मध्यस्तत्वात् रज्ज्वा व्याप्त-सर्पवत्, इति न्यायः ॥३७॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अनेनेति ।**  
 ब्रह्मणो ऽद्वयत्वे ऽपि सर्वगतत्वं सर्वात्मत्वं च कथं, तत्राह -  
@@ -1266,7 +1642,7 @@ The preceding demonstration that the texts calling Brahman a bank, and so on, ar
 अनेन सेत्वादिव्यपदेशनिराकरणेन अन्यप्रतिषेधसमाश्रयणेन च सर्वगतत्वमप्यात्मनः सिद्धं भवति। अन्यथा हि तन्न सिध्येत्। सेत्वादिव्यपदेशेषु हि मुख्येष्वङ्गीक्रियमाणेषु परिच्छेद आत्मनः प्रसज्येत, सेत्वादीनामेवमात्मकत्वात्। तथा अन्यप्रतिषेधेऽप्यसति, वस्तु वस्त्वन्तराद्व्यावर्तत इति परिच्छेद एव आत्मनः प्रसज्येत ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **सेत्वादीति ।**  
 तत्र सेत्वादि-व्यपदेशानिरासे सर्व-गतत्वासिद्धिं स्फुटयति -  
@@ -1275,6 +1651,16 @@ The preceding demonstration that the texts calling Brahman a bank, and so on, ar
 **तथेति ।**  
 पर-निषेधानाश्रयणे ऽपि तदसिद्धि साधयति -  
 तथेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+तथान्यप्रतिषेधे ह्यसतीति । नन्वन्यवस्तुप्रतिषेधेन त्रिविधपरिच्छेदशून्यातारूपमानन्त्यमुपपद्यतां नाम, सर्वगतत्वं सर्ववस्तुभिस्तादात्म्येन सम्बद्धत्वं, तत्तु द्वितीयस्य वस्तुनोऽसत्त्वे कथमुपपद्यत इति चेन्न । न ह्यन्यप्रतिषेधेन द्वितीयवस्तुनोऽत्यन्तासत्त्वं ब्रूमः, अपि त्वारोपितत्वम् । ततश्चाधिष्ठानस्य ब्रह्मणस्स्वस्मिन्नारोपितेन द्वैतजातेन तादात्म्योपपत्तेस्सर्वगतत्वमुपपद्यत इति तात्पर्यं सूत्रभाष्ययोः । अणुत्वे सर्ववस्तूपादानत्वानुपपत्तिः, मध्यमपरिमाणत्वे सावयवत्वमिति परिशेषात् सर्वगतत्वसिद्धिरिति न्यायः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+अनेन सेत्वादिव्यपदेशनिराकरणेन अन्यप्रतिषेधसमाश्रयणेन च सर्वगतत्वमप्यात्मनः सिद्धं भवति; अन्यथा हि तन्न सिद्धयेत् । सेत्वादिव्यपदेशेषु हि मुख्येष्वङ्गीक्रियमाणेषु परिच्छेद आत्मनः प्रसज्येत, सेत्वादीनामेवमात्मकत्वात्; तथा अन्यप्रतिषेधेऽप्यसति, वस्तु वस्त्वन्तराद्व्यावर्तेत इति परिच्छेद एवात्मनः प्रसज्येत । सर्वगतत्वं च अस्य आयामशब्दादिभ्यो विज्ञायते । आयामशब्दो व्याप्तिवचनः शब्दः " यावान्वा अयमाकाशस्तावानेषोऽन्तर्हृदय आकाशः" " आकाशवत्सर्वगतश्च नित्यः " " ज्यायान्दिवः " " ज्यायानाकाशात् " " नित्यः सर्वगतः स्थाणुरचलोऽयं सनातनः " इत्येवमादयो हि श्रुतिस्मृतिन्यायाः सर्वगतत्वमात्मनोऽवबोधयन्ति ॥ प्रकटार्थविवरणम् अनेन सर्वगतत्वमायामशब्दादिभ्यः ॥ अद्वितीयत्वं प्रपञ्च्य सर्वगतत्वं दर्शयति—अनेन सर्वगतत्वमिति ॥ अन्यथा हीति ॥ सेत्वादिव्यपदेशस्य मुख्यत्वे सति तत्सर्वगतत्वं न सिध्येदित्यर्थः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1303,12 +1689,17 @@ The preceding demonstration that the texts calling Brahman a bank, and so on, ar
 That the Self is omnipresent follows from the texts proclaiming its extent, &c., cp. Cḥ. Up. VIII, 1, 3, 'As large as this ether is, so large is that ether within the heart;' 'Like the ether, he is omnipresent and eternal;' 'He is greater than the sky, greater than the ether' (Śat. Br. X, 6, 3, 2); 'He is eternal, omnipresent, firm, immoveable' (Bha. Gītā II, 24); and other similar passages from Śruti and Smr̥ti.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+"Hereby", that is to say, from the refutation of (the arguments based on) the mention of terms like embankment etc., and with the help of the negation of all other things, "is also established the omnipresence of the Self". For it cannot be proved otherwise, since on the assumption that the terms like embankment etc. are mentioned in a literal sense, the Self will become a limited entity, inasmuch as the embankments etc. are themselves limited in that sense. Similarly, if the denial of all other things (by the scriptures) be not a fact, the Self will become a limited entity, since one thing becomes delimited by another. And the omnipresence of the Self is known from such terms as extensiveness, the word extension being used in the sense of pervasiveness. Texts like the following, "The Space (Brahman) within the heart is as extensive as the Space outside" (Ch. VIII. i. 3), "He is omnipresent like space and eternal", "He is greater than heaven" (Ch. III. xiv. 3), "greater than space" (Ś. B. X. vi. 3.2.), "This one is eternal, omnipresent, steady, unchanging” (Gītā, II. 24), and similar Upaniṣadic and Smṛti texts, as well as logic, teach the omnipresence of the Self.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वगतत्वं च अस्य आयामशब्दः व्याप्तिवचनः शब्दः । ‘यावान्वा अयमाकाशस्तावानेषोऽन्तर्हृदय आकाशः’ (छा. उ. ८। १। ३) ‘आकाशवत्सर्वगतश्च नित्यः’ ‘ज्यायान्दिवः’ (छा. उ. ३। १४। ३) ‘ज्यायानाकाशात्’ (श. ब्रा. १०। ६। ३। २) ‘नित्यः सर्वगतः स्थाणुरचलोऽयं सनातनः’ (भ. गी. २। २४) इत्येवमादयो हि श्रुतिस्मृतिन्यायाः सर्वगतत्वमात्मनोऽवबोधयन्ति ॥ ३७ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 परिच्छेद-प्रसक्तिरिष्टैवेत्याशङ्क्यावशिष्टं व्याचष्टे -  
 सर्वेति ।  

@@ -15,12 +15,21 @@ title = "११ सम्बन्धाधिकरणम्"
 20. Thus in other cases also, on account of the connexion (of particulars with one and the same vidyā).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+In other cases also (e.g. in the Vidyâ of the Satya Brahman) on account of the connection (i.e. the object of the meditation being the Satya Brahman) (we have to combine particulars) like this (i.e. as in the Sândilya Vidyâ).
+
+संबन्धात् On account of the connection एवम् like this अन्यत्र in other cases अपि also.
+
+This Sutra sets forth the view of the opponent. “Satya is Brahman. . . . That which is Satya is that sun—the being who is in that orb and the being who is in the right eye” (Brih. 5. 5. 1-2). This gives the abode of the Satya Brahman with respect to the gods and the body, and two secret names of the Satya Brahman are also taught in connection with these abodes; the former is ‘Ahar’ and the latter ‘Aham’. Now on the analogy of the Sândilya Vidyâ, since the object of meditation is one, viz. the Satya Brahman, we must combine the particulars. Therefore both the names ‘Ahar’ and ‘Aham’ have to be combined with respect to Satya Brahman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सम्बन्धादेवमन्यत्रापि ॥ २० ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 संहारः स्याद् व्यवस्था वा नाम्नोरहर् अहं त्विति ॥  
 विद्यैकत्वेन संहारः स्याद् अध्यात्माधिदैवयोः ॥ २३ ॥  
@@ -29,17 +38,50 @@ title = "११ सम्बन्धाधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(एकादशे नाम्नोर्व्यवस्थाधिकरणे सूत्राणि - )  
+एकादशाधिकरणमारचयति -  
+संहारः स्याद्व्यवस्था वा नाम्नोरहरहं त्विति ॥  
+विद्यैकत्वेन संहारः स्यादध्यात्माधिदैवयोः ॥ २३ ॥  
+तस्योपनिषदित्येवं भिन्नस्थानत्वदर्शनात् ॥  
+स्थितासीनगुरूपास्त्योरिव नाम्नोर्व्यवस्थितिः ॥ २४ ॥  
+बृहदारण्यके सत्यविद्यायामाधिदैविकस्य पुरुषस्याऽऽदित्यस्य 'अहः' इत्येतन्नाम ध्यानायोपदिश्यते । आध्यात्मिकस्य त्वक्षिपुरुषस्य 'अहम्' इत्येतन्नाम । तत्र – विद्यैकत्वेन द्वयोर्नाम्नोः पुरुषद्वय उपसंहारः ॥  
+इति प्राप्ते, ब्रूमः - "य एष तस्मिन्मण्डले पुरुषः" इत्युपक्रम्य "तस्योपनिषदहः" इति तच्छब्देन मण्डलस्थमेव परामृश्य तस्यैव नामविशेष उपदिष्टः । तथा - "योऽयं दक्षिणेऽक्षन्पुरुषः" इत्युपक्रम्य "तस्योपनिषदहम्" इति तच्छब्देनाक्षिनिष्ठमेव परामृश्य नामविशेष उपदिष्टः । अतो विद्यैकत्वेन वेद्यस्य सत्याख्यस्य ब्रह्मण एकत्वेऽपि स्थानविशेषे कटाक्षेण नामविधानादाध्यात्मिकाधिदैविकयोर्व्यवस्थिते नामनी । न तु तयोरुपसंहारोऽस्ति । यथा लोके गुरोरुपास्यस्यैकत्वेऽपि तिष्ठतो गुरोर्य उपचारः, नासावासीनस्य युज्यते । आसीनस्य य उपचारः पादाभ्यङ्गादिः, नासौ तिष्ठतो भवति, तद्वत् ॥ तस्मात् - नाम्नोर्व्यवस्था द्रष्टव्या ॥
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+बृहदारण्यके ‘सत्यं ब्रह्म’ इत्युपक्रम्य सत्यस्य ब्रह्मण आयतनभेदेन द्वे नामनी आदिश्येते— ‘तद्यत्तत्सत्यमसौ स आदित्यो य एष एतस्मिन्मण्डले पुरुषस्तस्योपनिषदहरित्यधिदैवतम्, अथाध्यात्मं यश्चायं दक्षिणेऽक्षन्पुरुषस्तस्योपनिषदहम’ इति । तत्र संशयः— किमुभे अप्युपनिषदावुभयत्र ध्यातव्ये, उत एका अधिदैवतमेका अध्यात्ममिति ; सत्यस्य ब्रह्मणएकत्वात् , अध्यात्माधिदैवतस्थानभेदाच्च । पूर्वत्रैकशाखायामभ्यासात् शाण्डिल्यविद्याभेदप्रसक्तावपि प्रत्यभिज्ञानाद्विद्यैक्ये गुणोपसंहार उक्तः ; तर्हीहापि सत्यस्य ब्रह्मणो मण्डलद्वयवर्तिनः ऐक्यादुपनिषदोरपि उभयत्र चिन्तनम् ॥
+सत्यस्यैव प्रधानस्य तच्छब्देनाभिधानतः । तस्यैक्यादुभयत्रापि नामद्वयमुपास्यताम् ॥
+यद्यप्यध्यात्माधिदैवतस्थानविशिष्टपुरुषोऽनन्तरनिर्दिष्टः, तथापि स्थानद्वयं तद्वैशिष्ट्यं वा पुरुषं प्रत्युपसर्जनभूतं
+तच्छब्देन न परामृश्यते; अपि तु प्रधानपुरुष एव सत्यशब्दवाच्यः । स चोभयत्रापि एक इति तद्धर्मयोरुपनिषदोः संकर इति प्राप्ते, अभिधीयते—
+सत्यं न गुणभूतं स्थानमात्रं तच्छब्देन परामृश्यते, नापि तद्वैशिष्ट्यं धर्मः, किंतु स्थानविशिष्टं ब्रह्म, ‘य एष एतस्मिन्मण्डले पुरुषः’ इति तस्यैव प्रकृतत्वात् । तथा च विशिष्टस्य विशिष्टान्तरेऽननुगमात् नोभयत्र उभयनामचिन्तनेति ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे प्रतिस्थानं नामद्वयानुष्ठानं, सिद्धान्ते यथाश्रुत्येकैकनामानुष्ठानमिति फलभेदः । बृहदारण्यके सत्यविद्यायामाधिदैविकपुरुषस्यादित्यस्याहरित्येतन्नाम ध्यानायोपदिष्टम्, आध्यात्मिकस्य त्वक्षिपुरुषस्याहमित्येतन्नामेति । तत्र किमस्यां सत्यविद्यायां नाम्नोर्घ्यवस्थया ध्यानं कर्तव्यमुत नामद्वयस्य प्रतिस्थानं ध्यानमिति संशये यथा शाण्डल्यविद्यायामेकशाखायां विभागेनाधीतायामेकविद्यात्वसम्बन्धादन्योन्यं गुणोपसंहारः पूर्वमुक्तः, एवमन्यत्रापि सत्यविद्यायां भवितुं युक्तम् एकविद्यात्वसम्बन्धादिति पूर्वः पक्षः ।
+सिद्धान्तस्तु—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+पूर्वं प्रत्यभिज्ञानाद्यथा विद्यैक्यमुक्तमेवं सत्यस्य ब्रह्मणो नामिन एकस्यैवोभयत्रापि संबन्धात्प्रत्यभिज्ञायमानत्वेनैकाय तनावच्छेदेनेवान्यायतनावच्छेदेनापि नाम चिन्त्यम् ।
+प्रत्याह-
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यद्येकस्याम् अपि शाखायां तत्त्वेन प्रत्यभिज्ञानाद् उपासनस्य तत्र विहितानां धर्माणां सङ्करः । तथा सति सत्यस्यैकसस्याभेदान् मण्डलद्वयवर्तिन उपनिषदोर् अपि सङ्कर-प्रसङ्गात् । तस्येति च प्रकृत-परामर्शित्वाद् भेदः । सत्यस्य च प्रधानस्य प्रकृतत्वाद् अधिदैवम् इत्यस्य विशेषणतयोपसर्जनत्वेनाप्रस्तुतत्वात् प्रस्तुतस्य च सत्यस्याभेदात् पूर्ववद्-गुण-सङ्करः ॥ २० ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 सद्भूत-त्रयं त्यद्वाय्व्-आकाशात्मकं, सत्यं परोक्ष-भूतात्मकं हिरण्य-गर्भाख्यं ब्रह्मोपक्रम्य, तद् उक्तं यत् सत्यं तत् स योऽसावादित्यः किं मण्डलं न तत्र स्थाने पुरुषः करणात्मकः स एवाध्यात्म-मक्षिस्थानस्थ इत्य् उपदिश्य 'तस्य भूर् इति शिरो भुव इति बाहुः स्वर् इति पादौ' इति व्याहृति-रूपं शरीरम् उक्त्वा द्वे उपनिषदौ रहस्य-देवतानामनी उपदिश्येते तस्यादित्य-मण्डल-स्थस्याहरिति नाम प्रकाशकत्वात् तस्याक्षिस्थस्याहम् इति नाम प्रत्यक्त्वाद् इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 विद्यैक्ये गुणोपसंहारम् उक्त्वा तदैक्ये ऽपि तद् अनुपसंहार-स्थलं वदन्पूर्व-पक्षयति -  
 सम्बन्धाद् इति ।
@@ -73,12 +115,17 @@ title = "११ सम्बन्धाधिकरणम्"
 We read in the Br̥had-āraṇyaka (V, 5), 'The true is Brahman,' and, further on, 'Now what is the true, that is the Āditya, the person that dwells in yonder orb, and the person in the right eye.' Having thus declared the different abodes of that true Brahman with reference to the gods and with reference to the body, and having, in what follows, identified its body with the sacred syllables (bhūḥ, &c.), the text teaches its two secret names (upanishad), 'Its secret name is ahar' with reference to the gods;
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: In the Bṛhadāraṇyaka Upaniṣad the beginning is made with “Satyafootnote{Sat means the imperceptible elements—earth, water and fire; tyat means air and space. So Satya means Brahman as Hiraṇyagarbha identifying Himself with the imperceptible five elements.} is Brahman” (V. v. 1); and then it is said, “That which is Satya is that sun—the Being who is in that orb and the Being who is in the right eye” (V. v. 2), where the particular abodes of that very Satya-Brahman is taught in the divine and corporeal contexts. Then after the vyāhṛtis (mystic syllables—bhūḥ, bhuvaḥ, and svaḥ) are conceived of as His body (V. v. 3), two secret (mystic) names are taught, “His secret name is Ahar.” This is in the divine context (V. v. 3), “His secret name is Aham (I).”footnote{Ahar is derived from han or hā meaning to kill or shun (evil); and Aham points to the inmost Self.} This is in the corporeal context (V. v. 4). Now the doubt arises: Are these secret names to be understood jointly in both the places, or are they to be understood separately, one in the divine context and the other in the corporeal?
+</details>
+
 <details><summary>मूलम्</summary>
 
 बृहदारण्यके ‘सत्यं ब्रह्म’ (बृ. उ. ५। ५। १) इत्युपक्रम्य, ‘तद्यत्तत्सत्यमसौ स आदित्यो य एष एतस्मिन्मण्डले पुरुषो यश्चायं दक्षिणेऽक्षन्पुरुषः’ (बृ. उ. ५। ५। २) इति तस्यैव सत्यस्य ब्रह्मणः अधिदैवतमध्यात्मं च आयतनविशेषमुपदिश्य, व्याहृतिशरीरत्वं च सम्पाद्य, द्वे उपनिषदावुपदिश्येते — ‘तस्योपनिषदहः’ इति — अधिदैवतम् ,
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **बृहद् इति ।**  
 विषयम् आह -  
@@ -89,6 +136,18 @@ We read in the Br̥had-āraṇyaka (V, 5), 'The true is Brahman,' and, further o
 तत्-तत्रैवं सति यत् तत् सत्यं ब्रह्म सोऽसावादित्यो विधेयापेक्षया पुंलिङ्ग-प्रयोगः । किं मण्डलमेवादित्यो नेत्याह -  
 य इति ।  
 तस्य स्थानभेदेनादित्य-चाक्षुष-पुरुषात्मनावस्थानम् उक्त्वा तावेतावन्योन्यस्मिन् प्रतिष्ठितौ रश्मिभिर् एषो ऽस्मिन्प्रतिष्ठितः प्राणैर् अयम् अमुष्मिन् प्रतिष्ठित इत्य् अन्योन्य-व्यतिषङ्गम् उक्त्वाद् इत्य् अपुरुषस्य य एष एतस्मिन् मण्डले पुरुषस् तस्य भूर् इति शिरो भुव इति बाहू स्वर् इति प्रतिष्ठेति व्याहृति-देहत्वं सम्पाद्य तस्योपनिषद्-अहरित्यादित्य-पुरुषस्याहर्नामत्वम् उक्तम् । अनन्तरं च योऽयं दक्षिणेऽक्षन्पुरुषस् तस्य भूर् इति शिर इत्य्-आदिना व्याहृति-देहत्वं सम्पाद्य तस्योपनिषदहमित्य् अहं-नामत्वम् उक्तम् । उपनिषद् इति देवताम् उपगमयतीति तत्-प्रकाशकं रहस्यं नामोच्यते ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+बृहदारण्यके सप्तमप्रपाठके ऽस योहैतन्महद्यक्षं प्रथमजं वेद सत्यं ब्रह्मेऽति हिरण्यगर्भोपासनां विधाय सत्यपदोदितस्य हिरण्यगर्भस्याञ्च उत्पत्तिं निरूप्य सत्यनामाक्षरोपासनं च तदङ्गभूतं विधाय तदेवोपास्यं सत्यमनिवृत्ताधिकारं ऽतद्यत्तत्सत्यमसौ स आदित्यो य एष एतस्मिन्मण्डले पुरुषो यश्चायं दक्षिणेऽक्षन् पुरुषऽ इत्यादित्यमण्डलाक्षस्थानगततयोपदिश्य पुनश्चादित्यस्थानगतं तमेवऽय एष एतस्मिन्मण्डले पुरुषऽ इत्यनुकृष्य तस्य शिरोबाहुपादरूपाणि त्रीण्यङ्गानि भूंर्भुवस्सुवर्व्याहृतिरूपाणि प्रतिपाद्य ऽतस्योपनिषदहरिऽत्यहर्नाम प्रदर्श्य पुनश्च ऽय एषोऽक्षिणि पुरुषो दृश्यतऽ इत्यक्षिस्यं तमेवाधिकृत्य पूर्ववदेव त्रीण्यङ्गानि व्याहृ तित्रयात्मकानि निरूप्य ऽतस्योपनिषदहमितिऽ त्यहंनामोक्तम् । अमुमर्थं संगृह्णाति—बृहदारण्यक इत्यादिना । उपक्रमाभेदादिति । उपक्रमे उपासनोत्पत्तिविधेरभेदादित्यर्थः । व्यतिषक्तपाठादिति । आदित्याक्षिरुषौ क्रमेण पाठेऽवानन्तरमादित्यपुरुषधर्मान्निरूप्य पुनरक्षिपुरुषमुपक्षिप्य तद्धर्मान्नानात परस्परं सङ्कीर्णतया अक्ष्यादित्यपुरुषयोराम्नानमवगम्यते । यदि ह्यक्षिपुरुषविद्यादित्यपुरुषविद्यातो भिन्ना स्यात्, तदा यथोद्गीथे प्राणदृष्टिविधिं कृत्स्नं परिसमाप्य तत्रैवाकाशदृष्टिविधिराम्नातः, न तु व्यतिषक्ततया, एवमत्रापि विद्याभेदविवक्षायां भवेदिति भावः । नन्वस्तु उपासनैक्यमुपास्यैक्यं च, तथापि अहरहंनाम्नोर्न सङ्करः। आदित्यमण्डलमुपक्रम्याहर्नाम्नः प्रतिपादनात्, अक्षिस्थानं च उपक्रम्य अहंनाम्नः प्रतिपादनात् । अतः स्थानभेदाद्व्यवस्था भविष्यति । उपासनैक्येऽपि स्थानभेदात् प्रयोगावृत्तिरपेक्षिता । तथा चादित्यमण्डलगधपुरुषोपासनाप्रयोगे अहर्नाम ध्येयम्, अक्षिगततयोपासनाप्रयोगेऽहंनाम ध्येयमिति चेत्, न । तस्योपनिषदिति तच्छब्दः सर्वनाम्नां प्रधानपरामर्शकत्वव्युत्पत्तिबलात् पुरुषस्योपनिषदा सम्बन्धमाह, न तु स्थानस्य, अप्रधानत्वात् । अत एकस्य पुरुषस्य नामद्वयसम्बन्धावगमात् पुरुषस्य च प्रयोगद्वयेऽप्यनुस्यूततया प्रधानानुसारेण गुणभूतयोर्नाम्नोः प्रयोगद्वयेऽप्यावृत्तिरिति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् सम्बन्धादेवमन्यत्रापि ॥ विषयं दर्शयितुमुपक्रमवाक्यं पठति - बृहदारण्यक इति ॥ अधिदैवे मण्डलम् अध्यात्मे चाक्षि दक्षिणमुपासनायायतनविशेषमुपदिश्य "तस्य भूरिति शिरः" इत्यादिना व्याहृतिशरीरत्वं च संपाद्य द्वे उपनिषदौ रहस्ये उपदिश्येते इत्यर्थः । तच्छब्देन स्वरूपं परामृश्यते, विशिष्टं वेत्यनिश्चयात् संशयमाह - तत्रेति ॥ पूर्वाधिकरणन्यायेन पूर्वपक्ष इत्याह - यथेति ॥ तच्छब्दस्य प्रकृतपरामर्शकत्वात् सत्याख्यब्रह्मण एवोपनिषद्वयसम्बन्धः ; तथाविशिष्टं स्थानभेदेऽपीत्युपनिषद्वयमुभयत्रोपसंहर्तव्यमिति भावः ॥
+
+प्रकटार्थविवरणम्
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -130,12 +189,17 @@ A doubt here arises whether these two secret names are both to be applied to the
 The above Sūtra maintains the pūrvapaksha view. Just as certain particulars though recorded elsewhere are yet to be combined with the Sāṇḍilya-vidyā, so we have to proceed in other cases also, as e.g. the one under discussion, because the particulars mentioned are all connected with one vidyā. The vidyā of the True with its double reference to the Devas and to the body is one only, as we infer from the fact of its having one exordium only ('The true is Brahman'), and from the way in which the text interconnects Āditya and the person in the eye. Why then should an attribute belonging to one of the latter not belong to the other also? For, to quote an analogous case, certain rules of life which are prescribed for a teacher--as e.g. having a following of pupils--remain equally valid whether the teacher be in a village or in a wood. For these reasons both secret names equally belong to the Āditya as well as to the person within the eye.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: With regard to this, it is thus surmised by the aphorism itself: Just as in the case of the “meditation of Śāṇḍilya”, a combination of attributes has been spoken of although the meditation itself is stated separately in two places, similar must be the case elsewhere also where the subject-matter is similar; for they (the traits) are connected with the same meditation. For this meditation on Satya, recited under the divine and corporeal contexts, is but one, owing to the non-difference of the introduction and the mention of the two in an intermixed manner. Why should not an attribute mentioned therein belong to that very meditation? For any code of conduct that is enjoined in relation to a teacher, for instance in the matter of serving him, is equally applicable whether he (the teacher) be in a village or in a forest. Hence both the secret teachings (about the names) are to be understood at both the places.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘तस्योपनिषदहम्’ इति — अध्यात्मम्। तत्र संशयः — किमविभागेनैव उभे अपि उपनिषदावुभयत्रानुसन्धातव्ये, उत विभागेन — एका अधिदैवतम् , एका अध्यात्ममिति। तत्र सूत्रेणैवोपक्रमते — यथा शाण्डिल्यविद्यायां विभागेनाप्यधीतायां गुणोपसंहार उक्तः, एवमन्यत्रापि एवंजातीयके विषये भवितुमर्हति, एकविद्याभिसम्बन्धात् — एका हि इयं सत्यविद्या अधिदैवतम् अध्यात्मं च अधीता, उपक्रमाभेदात् व्यतिषक्तपाठाच्च। कथं तस्यामुदितो धर्मः तस्यामेव न स्यात्। यो ह्याचार्ये कश्चिदनुगमनादिराचारश्चोदितः, स ग्रामगतेऽरण्यगते च तुल्यवदेव भवति। तस्मात् उभयोरप्युपनिषदोः उभयत्र प्राप्तिरिति ॥ २० ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तत्रेति ।**  
 इदं नाम-द्वयं विषयस्तत्र नामिनः सत्याख्यस्य ब्रह्मण एकत्वात् स्थानभेदोक्तेश्च संशयम् आह -  
@@ -156,7 +220,7 @@ The above Sūtra maintains the pūrvapaksha view. Just as certain particulars th
 यो हीति ॥२०॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तस्येत्यादिना ।**  
 अहः-शब्दः प्रकाशवचनो ऽहं-शब्दः प्रत्यग्-आत्म-वाची तद् आह -  
@@ -221,7 +285,7 @@ This view the next Sūtra refutes.
 एवं प्राप्ते, प्रतिविधत्ते —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 सिद्धान्तयति -  
 एवम् इति ।
@@ -245,22 +309,52 @@ This view the next Sūtra refutes.
 21. Or this is not so, on account of the difference (of place).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: This being the position (of the opponent), the refutation is stated in:
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+Rather not (so) on account of the difference (of abode).
+
+न वा Rather not विशेषात् on account of difference.
+
+This Sutra refutes the view of the previous Sutra. Though the Vidyâ is one, still owing to difference in abodes the object of meditation becomes different; hence the different names. Therefore these cannot be exchanged or combined.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न वा विशेषात् ॥ २१ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+नैवोभयोरुभयत्रोपसंहारः । कुतः, विशेषात् । ऽतस्याहरिऽति ऽतम्याहमिऽति चायतनविशेषणव्यपाश्रयेणैवोपनिषदोर्विशेषोपदेशात् ।
+किञ्च—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+वाऽवधारणे । एवं नैव । विशेष्यस्य सत्यस्यैकत्वेऽपि तत्तदायतनावच्छिन्नत्वेन विशेषाद्भेदात् ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 इति प्राप्त उच्यते –  
 न वा विशेषात् ।  
 सत्यं यत्र स्वरूप-मात्र-सम्बन्धो धर्माणां श्रूयते तत्रैवं स्वरूपस्य सर्वत्र प्रत्यभिज्ञायमानत्वात् तन्-मात्र-सम्बन्धित्वाच् च धर्माणाम् । यत्र तु सविशेषणं प्रधानम् अवगम्यते तत्र सविशेषणस्यैव तस्य धर्माभिसम्बन्धो न निर्विशेषणस्य नाप्य् अन्य-विशेषण-सहितस्य । नहि दण्डिनं पुरुषमानयेत्युक्ते दण्ड-रहितः कमण्डलुमानानीयते । तस्माद् अधिदैवं सत्यस्योपनिषद्-उक्ता न तस्यैवाध्यात्मं भवितुम् अर्हति । यथा चाचार्यस्य गच्छतो ऽनुगमनं विहितं न तिष्ठतो भवति, तस्मान्नोपनिषदोः सङ्करः किन्तु व्यवस्थितिः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 वा-शब्दस्यावधारणार्थत्वम् उपेत्य प्रतिज्ञां विभजते -  
 न वेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+न वा विशेषात् ॥
 </details>
 </details>
 
@@ -286,19 +380,32 @@ This view the next Sūtra refutes.
 The two secret names do not apply quite equally to the two persons mentioned, because they are connected with different places in the vidyā. For the clause, 'Its secret name is ahar,' the text exhibits in connexion with the person in the solar orb, while the clause, 'Its secret name is aham,' occurs in connexion with the person in the eye. Now the pronoun 'its' always refers to something mentioned close by; we therefore conclude that the text teaches each secret name as belonging to one special abode of Brahman only. How then can both names be valid for both?
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Rather both the secret names are not to be added to both.
+
+Why?
+
+Because of a distinction, because they are firmly associated with (two) distinct places of meditation.
+
+Opponent: How is there an association with distinct places?
+
+Vedāntin: The answer is this: The Upaniṣad introduces the Person (Puruṣa) in the divine plane with the words, "Of this Being who is in the solar orb" (Bṛ. V. v. 3), and then recites, "His secret name is Ahar" (ibid.). Again, introducing the Being in the corporeal plane with the words, "Of this Being who is in the right eye" (Bṛ. V. vi. 4), the Upaniṣad recites, "His secret name is Aham" (Ibid.). Now the pronominal form "of this" refers to a proximate object. Hence these secret names are taught in connection with particular abodes alone. So how can both be added to both the places?
+</details>
+
 <details><summary>मूलम्</summary>
 
 नैव उभयोः उभयत्र प्राप्तिः। कस्मात् ? विशेषात् , उपासनस्थानविशेषोपनिबन्धादित्यर्थः। कथं स्थानविशेषोपनिबन्ध इति, उच्यते — ‘य एष एतस्मिन्मण्डले पुरुषः’ (बृ. उ. ५। ५। ३) इति हि आधिदैविकं पुरुषं प्रकृत्य, ‘तस्योपनिषदहः’ इति श्रावयति । ‘योऽयं दक्षिणेऽक्षन्पुरुषः’ (बृ. उ. ५। ५। ४) इति च आध्यात्मिकं पुरुषं प्रकृत्य, ‘तस्योपनिषदहम्’ इति। तस्येति च एतत् सन्निहितावलम्बनं सर्वनाम। तस्मात् आयतनविशेषव्यपाश्रयेणैव एते उपनिषदावुपदिश्येते। कुत उभयोरुभयत्र प्राप्तिः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 नाम्यैक्यात् नाम-संकरो युक्तः, तथा चाक्षिस्थोऽहरिति नामवान् सत्य-ब्रह्मत्वाद् आदित्यस्थवदिति प्राप्ते सिद्धान्त-सूत्रं योजयति -  
 न वेति ।  
 नाम्नोरूपासन-स्थान-विशिष्ट-संबन्धित्वादित्यर्थः । तस्योपनिषद् अहर् अहम् इति च वाक्य-द्वयेन तच्छब्दपरामृष्टयोः संनिहित-स्थान-विशिष्टयोः पुरुषयोर् नाम-संबन्ध-परेणोपसंहारानुमानं बाध्यम् इति भावः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **कस्माद् इति ।**  
 ध्येयाभेदे ध्यान-भेदात् किम् इति न प्राप्तिर् इत्याह -  
@@ -325,6 +432,18 @@ The two secret names do not apply quite equally to the two persons mentioned, be
 **तस्माद् इति ।**  
 तच्छब्दस्य विशिष्टार्थत्वे फलितम् आह -  
 तस्माद् इति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+अयमभिप्रायः-यद्यपि सर्वनाम प्रधानपरामर्शकं, तथापि येन रूपेण प्रधानं प्रस्तुतं, तद्रूपविशिष्टस्य परामर्शकम् । तथैव व्युत्पत्तेः । तथा च ऽतस्योपनिषदहरिऽत्यत्रादित्यमण्डलविशिष्टस्यैव प्रस्तुततया तथाभूतं परामृश्य स्थानविशेषोपाधिकतयैवाहर्नाम निर्दिशति । एवं ऽतस्य उपनिषदहमितिऽ त्यत्रापि विशिष्टपरामर्शादुपनिषद्सस्थानविशेषोपाधिकता द्रष्टव्या । अत एव व्यवस्थिततया तस्योपनिषदहः, तस्योपनिषदहमिति निर्देशोऽपि सङ्गच्छते । अन्यथा तस्योपनिषदरहमित्येव स्यात् । अतो व्यवस्थोपनिषदोरिति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+सिद्धान्तसूत्रं व्याचष्टे—न वोभयोरिति ॥ "तस्योपनिषदहः" "तस्योपनिषदहम्" इति वाक्यद्वयेन तच्छब्दाभ्यां प्रकृतविशिष्टानुवादेनोपनिषदोः स्थानद्वयविशिष्टे ब्रह्मणि व्यवस्थया संकीर्तनपरेणोपसंहारानुमानबाधादुपनिषद्वयं व्यवस्थयोपास्यमिति भावः ॥
+
+२० प्रकटार्थविवरणम्
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -358,18 +477,55 @@ The comparison, on the other hand, instituted by the pūrvapakshin is ill chosen
 Hence the two secret names have to be held apart.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Is not the infinite Being the selfsame entity on the divine and corporeal planes; for two abodes are spoken of with regard to the selfsame Satya-Brahman (Hiraṇyagarbha)?
+
+Vedāntin: This is quite so. Yet since particular secret names have been taught for the same Being in relation to the particular modes of that Being, the names must belong to Him under those particular modes alone. We have a parallel instance of this. Although the teacher continues to be the selfsame person, the service rendered to him while he is seated cannot be the same while he keeps standing, and what is meant for him while he is standing cannot be the same when he is sitting. As for the illustration of the same conduct towards the teacher whether he be in a village or a forest, that is beside the point. Since the personality of the teacher does not differ in the village and the forest, and so no difference in the attributes associated with his personality is brought by the village or the forest, the service is the same at both the places. Hence the two secret names have to be dealt with separately (by restricting each to its own place).
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु एक एवायम् अधिदैवतमध्यात्मं च पुरुषः, एकस्यैव सत्यस्य ब्रह्मण आयतनद्वयप्रतिपादनात्। सत्यमेवमेतत्। एकस्यापि तु अवस्थाविशेषोपादानेनैव उपनिषद्विशेषोपदेशात् तदवस्थस्यैव सा भवितुमर्हति। अस्ति चायं दृष्टान्तः — सत्यपि आचार्यस्वरूपानपाये, यत् आचार्यस्य आसीनस्य अनुवर्तनमुक्तम् , न तत् तिष्ठतो भवति। यच्च तिष्ठत उक्तम् , न तदासीनस्येति। ग्रामारण्ययोस्तु आचार्यस्वरूपानपायात् तत्स्वरूपानुबद्धस्य च धर्मस्य ग्रामारण्यकृतविशेषाभावात् उभयत्र तुल्यवद्भाव इति अदृष्टान्तः सः। तस्मात् व्यवस्था अनयोरुपनिषदोः ॥ २१ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 तद् इदम् उक्तं –  
 स्व-रूपानपायाद् इति ॥ २१ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+संबन्धादेवमन्यत्रापि ॥२०॥ ‘आप एवेदमग्र आसुः ता आपः सत्यमसृजन्त’ ।  
+**सत्यमिति ।**  
+हिरण्यगर्भ उच्यते । तच्च सत्यं ब्रह्म महद् इत्युपक्रम्य तत्रैवं सति यत्तत्सत्यं हिरण्यगर्भाख्यं सोऽसावादित्यापेक्षया पुल्लिङ्गप्रयोगः । क आदित्यः ? किं मण्डलमेव ? न । किं तर्हि ? ‘य एष एतस्मिन्मण्डले पुरुषो यश्चायं दक्षिणेऽक्षन् पुरुष’ इति तस्यैव सत्यस्य ब्रह्मणोऽधिदैवतमध्यात्मं चादित्यचाक्षुषपुरुषरूपेणावस्थानमुक्त्वा ‘तावेतावन्योन्यस्मिन्प्रतिष्ठितौ रश्मिभिरेषोऽस्मिन्प्रतिष्ठितः प्राणैरयममुष्मिन्निति’ इतरेतरव्यतिषक्तत्वमुक्त्वाऽऽदित्यपुरुषस्य य एष एतस्मिन्मण्डले पुरुषस्तस्य भूरिति शिरः , भुव इति बाहू , सुवरिति प्रतिष्ठा , पादावित्यर्धः , इति व्याहृतिशरीरत्वमुक्त्वा तस्योपनिषदहरित्यादित्यपुरुषस्याहर्नामत्वमुक्तम् । अनन्तरं योऽयं दक्षिणेऽक्षन् पुरुषस्तस्यापि भूरिति शिर इत्यादिना व्याहृतिशरीरत्वमुक्त्वा तस्योपनिषदहमित्यहंनामत्वमुक्तम् ।  
+उपनिषदिति ।  
+देवतामुपनिगमयतीति देवताप्रकाशकं रहस्यं नाम भण्यते । अहःशब्दः प्रकाशवचनः । अहंशब्दः प्रत्यगात्मत्ववाची । एते उपनिषदौ सत्यस्य ब्रह्मणः स्थानभेदेन व्यवस्थयाऽनुचिन्तनीये , उत द्वे अप्युभयत्रेति स्थानभेदात्सत्यब्रह्मैक्याच्च संशये संगतिगर्भं पूर्वपक्षमाह-यद्येकस्यामपीति ।  
+ननु तस्योपनिषदहमिति चादित्यमण्डलाक्षिस्थानविशिष्टस्य सत्यब्रह्मणः परामर्शात्कथमुपनिषदोः संकर इति सिद्धान्ताशयमाशङ्क्याह –  
+तस्येति चेति ।  
+तस्येति शब्दस्य प्रकृतपरामर्शित्वात्स्थानावच्छिन्नस्य च प्रकृतत्वादुपनिषदोर्मिथोऽसंकर इति हि सिद्धान्ताशय इत्यर्थः ।  
+एवमनूदितसिद्धान्ताशयं दूषयति –  
+सत्यस्य चेति ।  
+सत्यं प्रकृतावलम्बि सर्वनाम , प्रकृतमिति च प्राधान्येन पूर्वमवगतमुच्यते , अतः सत्यं ब्रह्मैव प्रधानं परामृश्यते , न गुणभूतः स्थानविशेषः । नापि तद्वैशिष्ठ्यम् ; तस्यापि स्वरूपधर्मत्वेनोपसर्जनत्वात् , तथा च सत्यस्यैक्यादुपनिषदोः संकरः इत्यर्थः ।  
+पूर्ववदिति ।  
+शाण्डिल्यविद्यावदित्यर्थः ॥२०॥  
+सत्यं न गुणभूतं स्थानमात्रं तच्छब्देन परामृश्यते , नापि तद्वैशिष्ठ्यं धर्मः , किं तु स्थानविशिष्टं ब्रह्मैव ; य एष एतस्मिन्मण्डले पुरुष इति तथैव प्रकृतत्वात् , तथा च विशिष्टस्य विशिष्टान्तरेऽननुगमान्नोभयत्रोभयत्रोभयनामचिन्तनमिति सिद्धान्तयति –  
+सत्यं यत्रेत्यादिना ।  
+तत्त्वे हीति ।  
+विशिष्टयोरेकत्वेऽन्तरादित्येऽन्तरक्षिणीत्युपदिष्टहिरण्मयपुरुषयोरेकत्वाद् रूपाद्यतिदेशो न स्यादतिदेशस्य भिन्नाधिष्ठानत्वादित्यर्थः । ।२१॥२२॥  
+इत्येकादशं संबन्धाधिकरणम् ॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+संबन्धादेवमन्यत्रापि ॥२०॥ विषयशुद्ध्यर्थं विद्योपक्रमश्रुतिमुदाहृत्य विवृणोति –  
+**आप इति ।**  
+आपोऽत्र पञ्चाग्निविद्यायामापः पुरुषवचसो भवन्तीत्यत्रेहामुत्र च संचरतां जीवानामिव प्रथमजीवस्य हिरण्यगर्भस्य शरीरारम्भार्थं भूतान्तरसहिता आप उच्यन्ते । सूक्ष्मावस्थास्ता एव इदं सर्वं व्याकृतं समस्तं जगद्धिरण्यगर्भशरीररूपम् अग्रे नामरूपव्याकरणात्प्राक् आसुः नान्यद्विकारजातमासीदित्यर्थः । तावेतावादित्याक्षिपुरुषावन्योन्यस्मिन्नादित्यपुरुषोऽक्षिपुरुषेऽक्षिपुरुषश्चादित्यपुरुषे परस्परोपकारं कुर्वन्तौ प्रतिष्ठितौ । एष आदित्यपुरुषः अस्मिन्नक्षिपुरुषे रश्मिभिः प्रकाशदानेनानुग्रहं कुर्वन्प्रतिष्ठितः । अक्षिपुरुषः अमुष्मिन्नादित्यपुरुषे प्राणैरनुग्रहं कुर्वन् प्रतिष्ठितः । प्राणैरादित्यपुरुषस्यानुग्रहस्तस्य प्राणसूक्ष्मरूपत्वात्तथात्वं च तस्य पुरुषविद्याधिकरणे अक्षितमसीत्यादिमन्त्रत्रयव्याख्यानेन स्पष्टीकरिष्यते ॥२०॥२१॥२२॥  
+इत्येकादशं संबन्धाधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **नन्व् इत्यादिना ।**  
 विशेष्यैक्यान् नाम-संकर इत्य् आशङ्क्य स्थान-भेदेन विशिष्ट-पुरुष-भेदान् नाम-व्यवस्थाम् आह -  
@@ -384,7 +540,7 @@ Hence the two secret names have to be held apart.
 ग्रामेति ॥२१॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 विशेषण-भेदे ऽपि विशेष्य-भेदाद् उपसंहारः स्याद् इति शङ्कते -  
@@ -435,27 +591,47 @@ Hence the two secret names have to be held apart.
 22. (Scripture) also declares that.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(The scripture) also declares (that).
+
+दर्शयति (The scripture) declares च also.
+
+The scripture distinctly states that the attributes are not to be combined, but kept apart; for it compares the two persons, the person in the sun and in the right eye. If it wanted the particulars to be combined, it would not institute such a comparison.
+</details>
+
 <details><summary>मूलम्</summary>
 
 दर्शयति च ॥ २२ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+विद्यान्तरे ऽहिरण्यश्मश्रुरिऽत्यादिनादित्यपुरुषस्य रूपमुक्त्वा तद्रूपमक्षिपुरुषेऽतिदिशति ऽतस्यैतस्य तदेव रूपं यदमुष्य रूपम्ऽ (छा. १-७-५) इति । सोऽयमतिदेशो विद्यास्थले स्थानभेदात्रोपसंहार इति दर्शयति । इतरथायमतिदेशो निरर्थक एव स्यात् । अतो नाम्नोर्घ्यवस्थेति सिद्धम् ।
+पूर्वोक्तन्यायमतिदिशति—
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अतिदेशाद् अप्येवम् एव तत्त्वे हि नातिदेशः स्याद् इति ॥ २२ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 उक्त-नाम-व्यवस्थायामतिदेशो लिङ्गमित्याह -  
 दर्शयति चेति ।  
 विद्यैक्याद् एवोपसंहार-सिद्धाव् अतिदेशो वृथा स्यात् तस्माद् एक-विद्यायाम् अपि स्थानभेदेनोक्त-गुणानां विनाति-देशमनुपसंहार इति सिद्धम् ॥२२॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 उपनिषदोर् व्यवस्थितत्वे हेत्वन्तरम् आह -  
 दर्शयति चेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+दर्शयति च ॥
 </details>
 </details>
 
@@ -483,12 +659,17 @@ By expressly transferring the attributes of the person within the sun to the per
 The conclusion therefore is that the two secret names are to be held apart.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Moreover, signs indicative of the separate treatment of such attributes are in evidence thus: "Of this one the form is the same as of the other one, this one has the same knuckles as the other one, the same name as the other one" (Ch. I. vii. 5). Opponent: How can this be an indicator? Vedāntin: That is being shown: Noticing that the attributes differ according to the difference of the solar orb and the eye, and so cannot be combined with each other (naturally), the text resorts here to the process of extending (notionally) the attributes of the Being in the solar orb to the Being in the eye by saying, "Of this one the form is the same as of that one" (ibid.) etc. Hence the conclusion is that these two secret names are to be dealt with separately.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च एवंजातीयकानां धर्माणां व्यवस्थेति लिङ्गदर्शनं भवति — ‘तस्यैतस्य तदेव रूपं यदमुष्य रूपं यावमुष्य गेष्णौ तौ गेष्णौ यन्नाम तन्नाम’ (छा. उ. १। ७। ५) इति। कथमस्य लिङ्गत्वमिति ? तदुच्यते — अक्ष्यादित्यस्थानभेदभिन्नान् धर्मान् अन्योन्यस्मिन्ननुपसंहार्यान् पश्यन् इह अतिदेशेन अक्षिपुरुषे उपसंहरति — ‘तस्यैतस्य तदेव रूपम्’ (छा. उ. १। ७। ५) इत्यादिना। तस्माद्व्यवस्थिते एव एते उपनिषदाविति निर्णयः ॥ २२ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अपि चेति ।**  
 तद् एव व्याकरोति -  
@@ -505,6 +686,17 @@ The conclusion therefore is that the two secret names are to be held apart.
 **तस्माद् इति ॥ २२ ॥**  
 उपनिषदोस् त्व् अतिदेशाभावाद् व्यवस्थैवेत्युपसंहरति -  
 तस्माद् इति ॥ २२ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+नन्वादित्याक्षिगततयोद्गीथाध्यायाम्नातमुपासनमुपास्यं च भिन्नमेव । उभौ स गायतीत्युपास्यद्वित्वप्रतिपादनात् उपासनेक्ये प्रमाणाभावाच्च । अतस्तत्रादित्यपुरुषे आम्नातानां धर्माणामाक्षिपुरुषे अप्राप्तेरतिदेशस्सार्थकः । स कथमुपास्योपासनयोरैक्ये धर्मासाङ्कर्ये लिङ्गं भवेदित्यभिप्रेत्य शङ्कते-कथमस्य लिङ्गत्वमिति । तदुच्यत इति । उपासनायाः भेदो न सम्भवति । ऽ य एवंविद्वान् साम गायतीऽत्युत्पत्तिविधेरेकत्वात् उपास्यस्य परमेश्वरस्योभयत्राप्यैक्यमावश्यकम् । उभाविति निर्देशस्तु स्थानभेदोपाधिक इति भावः ।
+इति सम्बन्धाधिकरणम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+अतिदेशसामर्थ्ये लिङ्गमपि बाधकमाह—अपि चैवमिति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

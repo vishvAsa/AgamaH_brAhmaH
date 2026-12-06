@@ -15,22 +15,73 @@ title = "१३ उत्क्रान्तिगत्यधिकरणम�
 19. (On account of the scriptural declarations) of (the soul's) passing out, going and returning, (the soul is of atomic size).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: Now is being considered the dimensions of the individual soul—whether it is atomic, or of an intermediate size, or vast (infinite).
+
+Objection: Has it not been said that the soul has no origin and that it is eternal consciousness? From this it follows that the individual soul is none other than the supreme Self; and it is stated in the scripture that the supreme Self is infinite. So how can any question be broached about the dimensions of the soul?
+
+Doubt: This is truly so. But the Vedic texts about the soul's leaving (the body), its movement to the other world, and return to this world lead to a limitation in dimensions. Again, the Vedic texts sometimes speak of its atomic size in clear words. So this discussion has to be started for resolving these conflicts.
+
+Opponent: That being the position, the conclusion to be derived from the Vedic texts about leaving the body, going to, and coming from the other world is that the individual soul is limited and atomic in size. Of these the text about departure is: "When he departs from this body, he departs together with all these" (senses etc.) (Kau. III. 3); about going elsewhere: "Those people whoever depart from this world, go to the moon indeed" (Kau. I. 2); and about coming: "From that world they return to this world for (fresh) work" (Bṛ. IV. iv. 6). From the Vedic mention of their death, going (i.e. following a course), and returning, it is understood that the individual soul is limited; for no movement can be imagined for one that is infinite. And limitation being accepted, the soul must be atomic, for its correspondence to the size of the body (i.e. medium size) was discarded in the course of examining the Jaina view.
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(As the Sruti texts declare the soul's) passing out, going (to other spheres) and returning (thence), (the soul is not infinite in size).
+
+उत्क्रान्ति-गति-आगतीनाम् Passing out, going, and returning.
+
+From this up to Sutra 32 the question of the size of the soul—whether it is atomic, medium-sized or infinite—is discussed. We have in the Svetâsvatara Upanishad: "He is the one God . . . all-pervading" (6. 11); and again, "This Âtman is atomic" (Mu. 3. 1. 9). The two texts contradict each other and we have to arrive at a decision on the point. Sutras 20-28 set forth the prima facie view. The opponent says, we find in the scriptures texts mentioning the soul's passing out of the body, going to heaven etc., and returning from there. This is possible only if the soul is atomic, and not infinite or all-pervading; for to an infinite soul there can be no going and coming. Therefore the soul is atomic.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उत्क्रान्तिगत्यागतीनाम् ॥ १९ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
+
+(त्रयोदशे जीवस्य सर्वगतत्वाधिकरणे सूत्राणि - )  
+त्रयोदशाधिकरणमारचयति -  
+जीवोऽणुः सर्वगो वा स्यादेषोऽणुरिति वाक्यतः ॥  
+उत्क्रान्तिगत्यागमनश्रवणाच्चाणुरेव सः ॥ २६ ॥  
+साभासबुद्ध्याऽणुत्वेन तदुपाधित्वतोऽणुता ॥  
+जीवस्य सर्वगत्वं तु स्वतो ब्रह्मत्वतः श्रुतम् ॥ २७ ॥  
+"एषोऽणुरात्मा चेतसा वेदितव्यः" इत्युणुत्वं श्रुतम् । "अस्माच्छरीरादुत्क्रामति" इत्युत्क्रान्तिः । "चन्द्रमसमेव ते सर्वे गच्छन्ति" इति गतिः । "तस्माल्लोकात्पुनरैति" इत्यागमनम् । नह्युत्क्रान्त्यादयः सर्वगतस्योपपद्यन्ते । मध्यमपरिमाणस्य तदुपपत्तावप्यणुश्रुतिर्विरुध्यते । अनित्यत्वं च दुर्वारम् । तस्मात् - अणुर्जीवः ॥  
+इति प्राप्ते, ब्रूमः - चैतन्यप्रतिबिम्बसहिता बुद्धिरसर्वगता । तदुपाधिकत्वाज्जीवस्याणुत्वोत्क्रान्त्यादय उपपन्नाः । स्वतस्तु जीवस्य ब्रह्मरूपत्वात्सर्वगतत्वम् । "स वा एष महानज आत्मा" "सर्वव्यापी सर्वभूतान्तरात्मा" इत्यादौ सर्वगतत्वं श्रुतम् । तस्मात् - सर्वगतो जीवः ॥
+</details>
+
+<details><summary>चित्सुखः - अधिकरणमञ्जरी (यान्त्रिक-पाठः)</summary>
+
+ईशावेशश्चोत्तरेषां प्रतिलोमाच्छुगो जनेः
+खसृष्ट्योक्रमाबाधो नाद्यन्तौ पुंसि देहगौ
+नापि सर्गे विसर्गोऽस्य तस्य चैतन्यरूपता
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+‘एषोऽणुरात्मा चेतसा वेदितव्यः’ ‘स यदास्माच्छरीरादुत्क्रामति सहैव चैतैः सर्वैरुत्क्रामति’ ‘ये के चास्माल्लोकात्प्रयन्ति चन्द्रमसमेव ते सर्वे गच्छन्ति तस्माल्लोकात्पुनरेति अस्मै लोकाय कर्मणेऽ इत्याद्यणुत्वश्रुतीनाम्, ‘स वा एष महानज आत्मा योऽयं विज्ञानमयःऽ इत्यादिमहत्वश्रुतीनां च विरोधः । पूर्वत्र स्वप्रकाशो जीव इत्युक्तम् ; तद्युक्तम् ; अणोर्जीवस्य मनोवत् स्वप्रकाशत्वायोगात् इत्येकदेशी प्रत्यवतिष्ठते । तथाहि—
+उत्क्रान्त्यादेः परिच्छिन्नधर्मत्वादणुशब्दतः । अणुर्जीवो महत्तास्य प्रकृत्यैक्यविवक्षया ॥
+विभागसंयोगोत्पादौ हि उत्क्रान्त्यादीनां फलम् । न च सर्वगतस्य तौ स्तः । सर्वगतत्वं हि सर्वत्र नित्यव्याप्तत्वम्, सर्वात्मत्वं वा; उभयथापि न तत्त्वतः संयोगाद्युपपत्तिः । यत्तु जीवस्य महत्वाम्नानम्, तत् प्रकृतिगतं विकारे जीवे उपचरितम् । विकाराणामुपादानाद्वस्तुतोऽनन्यत्वादिति प्राप्ते, अभिधीयते—
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 स्व-प्रकाशत्वाद् आत्म-स्वरूपादीषद्-बहिष्ठं परिमाणम् एवाश्रिताश्रयत्वेनान्तर्-बहिर्-भावेन वा सङ्गत्या विचारयति -  
 उत्क्रान्ति-गत्यागतीनाम् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 ब्रह्मैक्य-योग्यत्वायात्मनः स्व-प्रकाशत्वम् उक्तम् ।  
 इदानीं तस्य स्वाभाविकाणुत्व-निरासेन वस्तुतो महत्त्वं चैतन्यादीषद्-बहिष्ठं साधयति -  
 उत्क्रान्तीति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+अत्र सूत्रे श्रवणादितिपदमणुरितिपदं चाध्याह्रियते । अयञ्चाध्याहारो ‘नाणुरतच्छ्रुते’ रित्युत्तरसूत्रपर्यालोचनया लभ्यते । तत्र हि महत्त्वश्रुतेरणुत्वं निषिध्यते । तच्च तदैव सम्भवति । यदि कयाचिच्छ्रुत्या अणुत्वं प्रागुक्तं भवेत् । ‘ततश्च एषोऽणुरात्मा चेतसा वेदितव्य इति ‘अङ्गुष्ठमात्रो रवितुल्यरूप’ इति ‘स वा एष महानज आत्मे’ ति च विरुद्धपरिमाणप्रतिपादकानां श्रुतीनामुपलम्भादप्रामाण्येन पूर्वपक्षे मध्यमपरिमाणत्वोपगमेऽनित्यत्वप्रसङ्गात् व्यापित्वोपगमे चोत्क्रान्त्याद्यनुपपत्तेरुत्क्रान्त्यादिश्रवणात् अणुर्जीवोऽङ्गीकर्तव्य इत्येकदेशिमतप्रतिपादकमिदं सूत्रमित्यभिप्रेत्याहौत्क्रान्तिगत्यागतीनां श्रवणात् परिच्छिन्नोऽणुपरिमाणो जीव इतीति । स जीवः, सहैवैतैः इन्द्रियैस्सह । अत्र तदेत्यध्याहारः ।
 </details>
 </details>
 
@@ -44,12 +95,34 @@ title = "१३ उत्क्रान्तिगत्यधिकरणम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+The extension (of the quality of intelligence) beyond (the soul, in which it inheres) is like odour (which extends beyond the fragrant object).
+
+व्यतिरेक: The extension beyond (the object i.e. the soul) गन्धवत् like odour.
+
+We find that the sweet odour of flowers extends beyond them to the surrounding region. Even so the intelligence of the soul, which is atomic, extends beyond the soul and pervades the whole body.
+</details>
+
 <details><summary>मूलम्</summary>
 
 जीवोऽणुः सर्वगो वा स्यादेषोऽणुरिति वाक्यतः ॥  
 उत्क्रान्तिगत्यागमनश्रवणाच्चाणुरेव सः ॥ २५ ॥  
 साभासबुद्ध्याऽणुत्वेन तदुपाधित्वतोऽणुता ॥  
 जीवस्य सर्वगत्वं तु स्वतो ब्रह्मत्वतः श्रुतम् ॥ २६ ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र ऽसर्वव्यापीऽ (श्वे. ६-११) इति सर्वगतत्वश्रुतेः ऽएषोऽणुरात्माऽ (मु. ३. १. ९) इत्यणुत्वश्रुत्या विरोधोऽस्ति न वेति सन्देहे अस्तीति पूर्वः पक्षः। कस्माद्, जीवस्य ऽअस्माच्छरीरादुत्क्रामतिऽ (कौ ३. ३) ऽचन्द्रमसमेव ते सर्वे गच्छन्तिऽ (कौ. १.२) तस्माल्लोकात् पुनरैतिऽ (बृ. ४. ४. ६) इत्युत्क्रान्तिगत्यागतीनां श्रवणादणुर्जीवः। अतोऽस्ति विरोध इत्यर्थः ।
+अपि च –
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+आत्माऽणुरित्या (त्थ ) ध्याह्रियते नाणुरित्याद्यग्रिमानुसारात् । ऽ स यदाऽस्माच्छरीरादुत्क्रामति सहैवैतैः सर्वैरुत्क्रामति ऽ [ कौषी० ३ । ३ ] इत्युत्क्रान्तेः ऽये वै केचनास्माल्लोकात्प्रयन्ति चन्द्रमसमेव ते सर्वे गच्छन्ति [ कौषी० १ । २ ] इति गतेः ऽ तस्माल्लोकात्पुनरेत्यस्मै लोकाय कर्मणे ऽ
+[ बृ० ४ ।
+ननु गत्यागती तत्तद्देहाभिमानस्तन्नाशश्चोत्क्रान्तिः स च सर्वगेऽप्यक्षतस्तत्राऽऽह-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -92,12 +165,17 @@ But, it has been shown above that the soul is not a product and that eternal int
 True, we reply; but certain scriptural passages which speak of the soul's passing out, going and returning, establish the primā facie view that the soul is of limited size, and moreover in some places scripture expressly declares it to be of atomic size. The present discussion is therefore begun for the purpose of clearing up this doubtful point.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: It can be possible like the light of a lamp. Objection: No, for that too is considered to be a substance, for a luminous substance in a state of compactness (of its particles) is the lamp, and that very luminous substance in a state of diffusion is light. Opponent: Hence the reply is being given:
+</details>
+
 <details><summary>मूलम्</summary>
 
 इदानीं तु किंपरिमाणो जीव इति चिन्त्यते — किमणुपरिमाणः, उत मध्यमपरिमाणः, आहोस्वित् महापरिमाण इति। ननु नात्मोत्पद्यते नित्यचैतन्यश्चायमित्युक्तम्। अतश्च पर एव आत्मा जीव इत्यापतति। परस्य च आत्मनोऽनन्तत्वमाम्नातम्। तत्र कुतो जीवस्य परिमाणचिन्तावतार इति। उच्यते — सत्यमेतत्; उत्क्रान्तिगत्यागतिश्रवणानि तु जीवस्य परिच्छेदं प्रापयन्ति। स्वशब्देन च अस्य क्वचिदणुपरिमाणत्वमाम्नायते। तस्य सर्वस्यानाकुलत्वोपपादनायायमारम्भः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **इदानीम् इति ।**  
 विषय-संशयौ दर्शयति -  
@@ -112,7 +190,7 @@ True, we reply; but certain scriptural passages which speak of the soul's passin
 स्व-शब्देनेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **इदानीम् इति ।**  
 अधिकरणस्य विषय-संशयौ दर्शयति -  
@@ -152,6 +230,11 @@ True, we reply; but certain scriptural passages which speak of the soul's passin
 **स्व-शब्देनेति ।**  
 न केवलं श्रुतार्थापत्ति-सिद्धम् आत्मनो ऽणुत्वं किन्तु श्रौतम् अपीत्याह -  
 स्व-शब्देनेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् अन्यथा परामर्शांयोगात्। एतेन विषयविधुरं ज्ञानं नास्तीति प्रत्युक्तम्। नन्वात्मा न स्वप्रकाशः, वस्तुत्वात्, घटवदिति वैशेषिकादितर्कोऽस्तीत्याशङ्कयाह— वैशेषिकादितर्कश्चेति ॥ सुषुप्तह्यन्यनुपपत्तिलाघवतर्कानुगृहीतस्वयंविशेषणविशिष्टज्योतिष्ट्वश्रुतिविरोधेऽनुमानमाभासीभवतीत्यर्थः ॥ उत्क्रान्तिगत्यागतीनाम् ॥ पुनर्जीवस्य परिच्छेदकविरोधापाकरणाय विचारमारभते— इदानीं त्विति ॥ विचारारम्भमाक्षिपति — ननु नात्मोत्पद्यत इति ॥ अर्धाङ्गीकारेण समाधत्ते—सत्यमेवमिति ॥ “श्रवणात्” इति पदमध्याहृत्य पूर्वपक्षसूत्रं योजयति—तत्र प्राप्तं तावदित्यादिना ॥ एतैः सर्वैः प्राणैः तस्माच्चन्द्रलोकात्पुन-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -208,12 +291,21 @@ True, we reply; but certain scriptural passages which speak of the soul's passin
 The pūrvapakshin maintains that, on account of its being said to pass out, go and return, the soul must be held to be of limited, atomic size. Its passing out is mentioned (Kau. Up. III, 3), 'And when he passes out of this body he passes out together with all these;' its going (Kau. Up. I, 3), 'All who depart from this world go to the moon;' its returning (Br̥. Up. IV, 4, 6), 'From that world he returns again to this world of action.' From these statements as to the soul's passing out, going and returning it follows that it is of limited size. For motion is impossible in the case of an all-pervading being. And a limited size being once admitted, we have to conclude more especially that the size is atomic, since the hypothesis of the soul being of the same size as the body has already been refuted in our examination of the Ārhata-system.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+As smell, for instance, which is a quality, can have existence separately from the odorous substance, since the smell is perceived even when the odorous things like flower etc. are nowhere in view, similarly though the soul is atomic, its quality of sentience can remain detached from it. Hence this ground for inference that a quality cannot be detached from its substance, it being a quality like colour (or form) etc., has no invariable application, since smell, which is a quality, is seen to exist in isolation from its substance. Objection: Even in the case of smell, the fact is that it gets detached from its substance together with a part of it (viz particles of matter). Opponent: No, for the main source from which this detachment will occur would in that case become attenuated; but it is seen to continue undiminished from its previous state; for else it would become diminished in weight (mass) etc. as compared with its earlier state. Objection: It may be that the detached particles on which smell rests are so few in number (and minute in size) that their detachment goes undetected. The minute atoms of smell spread all around and give rise to the perception of smell by entering into the nostrils. Opponent: No, for the atoms are supersensuous (and so the nose cannot perceive the atoms of smell), at the same time that a distinct strong fragrance is felt in the case of such flowers as Nāgakeśara. The experience in common life is not of the form, "A substance with aroma has been smelt", but the common people experience thus: "It is the aroma itself that has been smelt".
+
+Objection: Since it is not a matter of experience that form (or colour) etc. can exist apart from their substances, it is also improper to think that smell can exist separately from its substance.
+
+Opponent: No, for this being a matter of experience, inference can have no scope here. Accordingly, things are to be accepted by the seekers of truth, just as they are actually perceived, for no such rule can be (inferentially) arrived at, that because the quality of taste is felt by the tongue, therefore all the qualities starting from colour should be perceived by the tongue itself.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्र प्राप्तं तावत् — उत्क्रान्तिगत्यागतीनां श्रवणात्परिच्छिन्नोऽणुपरिमाणो जीव इति। उत्क्रान्तिस्तावत् — ‘स यदास्माच्छरीरादुत्क्रामति सहैवैतैः सर्वैरुत्क्रामति’ (कौ. उ. ३। ४) इति; गतिरपि — ‘ये वै के चास्माल्लोकात्प्रयन्ति चन्द्रमसमेव ते सर्वे गच्छन्ति’ (कौ. उ. १। २) इति; आगतिरपि — ‘तस्माल्लोकात्पुनरैत्यस्मै लोकाय कर्मणे’ (बृ. उ. ४। ४। ६) इति; आसामुत्क्रान्तिगत्यागतीनां श्रवणात्परिच्छिन्नस्तावज्जीव इति प्राप्नोति — न हि विभोश्चलनमवकल्पत इति। सति परिच्छेदे, शरीरपरिमाणत्वस्यार्हतपरीक्षायां निरस्तत्वात् अणुरात्मेति गम्यते ॥ १९ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **ननु चेति ।**  
 यद्यप्य् अविकृतस्यैव परमात्मनो जीव-भावस् तथा चानणुपरिमाणत्वं, तथाप्य् उत्क्रान्ति-गत्यागतीनां श्रुतेश् च साक्षाद् अणुपरिमाण-श्रवणस्य चाविरोधार्थम् इदम् अधिकरणम् इत्याक्षेप-समाधानाभ्याम् आह  
@@ -227,7 +319,7 @@ The pūrvapakshin maintains that, on account of its being said to pass out, go a
 सर्वत्र नित्य-प्राप्तस्य वा सर्वात्मकस्य वा तदसम्भावाद् इति ॥ १९ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 पूर्वपक्षे जीवस्याणुत्वाद् ब्रह्मैक्यासिद्धिः, सिद्धान्ते तत्-सिद्धिर् इति मत्वा सूत्रं व्याकुर्वन् पूर्वपक्षम् आह -  
 तत्र प्राप्तमित्यादिना ।  
@@ -236,7 +328,7 @@ The pūrvapakshin maintains that, on account of its being said to pass out, go a
 स मुमूर्षुः जीव एतैर् बुद्ध्यादिभिस् तस्माच् चन्द्र-लोकादिमं लोकं प्रति कर्म कर्तुम् आयातीत्यर्थः ॥१९॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तस्येति ।**  
 आत्माणुत्व-श्रुति-कलापस्य तद् आनन्त्य-श्रुति-जातस्य वाऽनाकुलत्वम् अन्योन्यम् अविरुद्धत्वं तत्-प्रतिपादनेनापरिच्छिन्ने ब्रह्मणि समन्वय-साधकम् अधिकरणम् अर्थवदित्युपसंहरति -  
@@ -274,6 +366,11 @@ The pūrvapakshin maintains that, on account of its being said to pass out, go a
 सतीति ॥ १९ ॥
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् रागच्छतीमं लोकं प्रति कर्मकरणायेत्यर्थः। सर्वगतस्य स्वाश्रयसंयोगविभागहेतुभूतं चलनं नभोवन्न घटते चेन्मा घटिष्ट; तथापि कुतोऽणुत्वमित्याशङ्क्य परिशेषादित्याह—सति परिच्छेद् इति ॥ स्वात्मना चोत्तरयोः ॥ वैशेषिका मन्यन्ते—नात्मनो देहादपसर्पणमुत्क्रमणम्; किं तु स्वाम्यनिवृत्तिमात्रम्; मन एव तूत्क्रम्य भोगदेशं गच्छतीति; तदपाकरोति—उत्क्रान्तिरिति ॥ प्रामा[श्रुतिप्रामा]ण्याद्गत्यागत्योः जीवेनैव संबन्धो वक्तव्यः, तदा च जीवोऽणुः, अमध्यमपरिमाणत्वे सति गत्यागतिमत्त्वात्, परमाणुवदित्याह-अमध्यमपरिमाणस्य चेति ॥ पूर्वं स्वाम्यनिवृत्तिमात्रमुत्क्रमणमित्यभ्युपगम्य दूषणमभाणि; तदपीदानीं नास्तीत्याह-सत्योश्चेति ॥ इतश्च देहादपसर्पणमेवोत्क्रमण-
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 पूर्वबक्षम्: वॆळिक्किळम्बुवदु, पोवदु, वरुवदु इवै सॊल्लप्पडुवदाल् अळवुक्कुळ्बट्टु अणु अळ वुळ्ळवऩ् जीवऩ् ऎऩ्ऱु अव्विषयत्तिल् एऱ्पडुगिऱदु। वॆळिक्किळम्बुवदु “अवऩ् ऎप्पॊऴुदु इन्द सरीरत्ति लिरुन्दु वॆळिक्किळम्बुगिऱाऩो अप्पॊऴुदु इवै ऎल्लावऱ्ऱिऩ्गूडवे वॆळिक्किळम्बुगिऱाऩ्”(कौषीदगी। III।३) ऎऩ्ऱु पोवदुम् “ऎन्द ऎवर्गळॆल्लाम् इन्द लोगत्तिलिरुन्दु पोगिऱार्गळो, अवर्गळॆल्लाम् सन्दिरऩैये अडैगिऱार्गळ्” (कौषीदगी। १-२) ऎऩ्ऱु वरुवदुम्, “अन्द लोगत्तिलिरुन्दु मऱुबडियुम् कर्मा वुक् कागइन्द लोगत्तिऱ्कु वरुगिऱार्गळ्" (पिरुहत्। IV।४-६) ऎऩ्ऱु। इन्द वॆळिक्किळम्बुदल्, पोदल्, वरुदल् ऎऩ्बवै सॊल्लप्पडुवदाल्, जीवऩ् अळवुक्कुट् पट्टवऩे ऎऩ्ऱु एऱ्पडुगिऱदु। वियाबगमायिरुप्पदऱ्कु सलऩम् पॊरुन्दादल्लवा, ऎऩ्ऱु अळवुक्कुट्पडुवदा यिरुन्दाल्, सरीरत्तिऩ् अळवैयेयुळ्ळदॆऩ्बदु आर्हद (जैऩ) मदत्तै विसारित्तबोदु निरागरिक्कप्पट्टु विट्टबडियाल्, आत्मा अणु ऎऩ्ऱु तॆरिगिऱदु।
@@ -292,12 +389,32 @@ The pūrvapakshin maintains that, on account of its being said to pass out, go a
 20. And on account of the two latter (i.e. going and returning) being connected with their Self (i.e. the agent), (the soul is of atomic size).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And the latter two (the going and coming) (being connected) directly with their agent (the soul), (it is of atomic size).
+
+स्वात्मना (Being connected) directly with their agent च and उत्तरयोः the latter two.
+
+Even if the soul is infinite, still it can be spoken of as passing out of the body, if by that term is meant ceasing to be the ruler of the body. But the two latter activities, viz. the going and coming, are not possible for an entity that is all-pervading. So the soul is atomic in size.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वात्मना चोत्तरयोः ॥ २० ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+यद्यप्युत्क्रान्तिर्देहस्वाम्यनिवृत्तिरूपा विभुत्वे सम्भवति तथाप्युत्तरयोर्गत्यागत्योः स्वात्मना जीवात्मना सम्बन्धात् ते आत्मनोऽणुत्वे सम्भवत इत्यर्थः ।
+तर्हि सर्वगतत्वश्रुतिविरोध इत्याशङ्क्य समाधत्ते —
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+स्वात्मना स्वस्वरूपेण समवायिनोत्तरयोर्जन्ययोर्विभागसंयोगयोः सतोरेवोत्क्रान्त्यादिमत्त्वमात्मनः संभवति विभागावच्छिन्नक्रियाया उत्क्रान्तित्वादुत्तरसंयोगावच्छिन्नक्रियाया गत्यागतित्वात् । अभिमानादेश्च न मुख्यमुत्क्रान्त्यादित्वमिति भावः ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 उत्क्रमणं हि मरणे निरूढम् ।  
 तच्चाचलतो ऽपि तत्र सतो देह-स्वाम्य-निवृत्त्योपपद्यते न तु गत्यागती ।  
@@ -307,7 +424,90 @@ The pūrvapakshin maintains that, on account of its being said to pass out, go a
 गत्यागतिभ्यां च प्रादेशिकत्व-सिद्धौ मरणम् अपि देहाद् अपसर्पणम् एव जीवस्य न तु तत्र सतः स्वाम्य-निवृत्ति-मात्रम् इति सिद्धमित्याह
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+उत्कान्निगत्यागतीनाम् ॥२९॥ अणुरिति श्रुतेरिति चोत्तरसूत्रादाकृष्याणुर्जीव उत्क्रान्त्यादीनां श्रुतेरिति योजना॥१९॥  
+**तच्चाचलतोऽपीति ।**  
+देहस्वामित्वं हि देहाभिमान इत्युक्तमध्यासे । तदेव च जीवनं तन्निवृत्तिश्च मरणमित्यचलतोऽपि तत्संभव इत्यर्थः । कर्तृस्थो भवतीति भावः । फलं संयोगविभागाख्यं ययोस्ते गत्यागती कर्तृस्थभावे तयोरित्यर्थः ।  
+तयोर्व्यापिन्यसंभवादित्येतान्निगमयति –  
+गत्यागती चेति ।  
+अपि सापादानेति ।  
+अपिश्चार्थे सापादाना च सतीति हेत्वन्तरसमुच्चयः । अनेन सौत्रश्चशब्दो व्याख्यातः ।  
+न केवलमिति ।  
+चक्षुष्टो वा मूर्ध्नो वा निष्कामतीति शरीरैकदेशानामुत्क्रान्तावुपादानत्वश्रुतेरेव केवलमुत्क्रान्तिरणुत्वसाधनमित्येतदेव न , किंतु शरीरप्रदेशानां हृदयादीनां गन्तव्यत्वश्रुतेरप्युत्क्रान्तिरणुत्वसाधनमित्यर्थः । स आत्मा एतास्तेजस उपलक्षितभूतमात्रा भूतकार्याणीन्द्रियाण्याददानो हृदयं पुण्डरीकमन्ववक्रामति अवक्रामन् लिङ्गशरीरमनु तदुपाधिरवक्रामति प्राप्नोति उत्क्रान्तौ । सुषुप्तः पुनः शुक्रं शोचिष्मन्तमिन्द्रियसमुदायमादाय जागरितस्थानमेति आगच्छतीति श्रुतेरर्थः॥१९॥२०॥ इतराधिकारादिति सूत्रमयुक्तम् ; जीवपरयोरभेदादित्याशङ्क्याह – यत उत्क्रान्त्यादीति॥२१॥  
+उद्धृत्येति ।  
+अवयविनोऽवयवमुद्धृत्य विभज्यमानमुन्मानमित्यर्थः ।  
+वालाग्रदृष्टान्तेऽपि व्याचष्टे –  
+आराग्रादिति ।  
+अत्र मोत्रेत्यध्याहारः । आराग्रस्य तोत्राग्रप्रोतलोहाग्रस्य मात्रेव मात्रा परिमाणं यस्य सोऽवरो जीवो दृष्ट इति श्रुतेरर्थः॥२२॥२३॥  
+एकदेशस्थस्य व्यापि कार्यं न संभवतीति न व्याप्तिश्चन्दनादौ व्यभिचारादित्युक्ते दृष्टान्तः प्रत्यक्ष इत्युक्त्या न परिहार इत्याशङ्क्याह –  
+यस्य त्विति ।  
+शरीरैकदेशमात्रवृत्तित्वेनाप्रमितत्वे सति शरीरव्यापिकार्यकारित्वात्त्वग्वदात्मनः सकलशरीरव्यापित्वमनुमीयत इत्यर्थः ।  
+प्रतिदृष्टान्तसंभवेनेति ।  
+उक्तमार्गेण प्रतिदृष्टान्तसंभवेनेत्यर्थः ।  
+अनैकान्तिकत्वादिति ।  
+चन्दनदृष्टान्तस्यानिर्णायकत्वादित्यर्थः ।  
+शरीरैकदेशमात्रवृत्तित्वेनाप्रमितत्वं हेतुविशेषणसिद्धम् ; हृदि ह्येष आत्मेत्यादिश्रुतिभिरेकदेशस्थत्वस्य प्रमितत्वादिति परिहरतीत्याह –  
+शङ्कामिमामिति ।  
+ननूत्क्रान्त्यादिश्रुतिभिरेवात्मनोऽणुत्वैकदेशस्थत्वयोः सिद्धौ किमितीह श्रुत्यन्तरमुदाह्रियते ? अत आह – यद्यपीति॥२४॥२५॥ सर्वथा यदक्षीयमाणं , तर्हि गुरुत्वादिहानानुपपत्तिरित्याशङ्क्य व्याचष्टे – क्षयस्येति॥२६॥२७॥२८॥  
+ननु यदि त्वक्वण्टकसंयोगस्य यावत्त्वग्व्यपित्वात्तज्जं दुःखं सर्वाङ्गीणं स्यात् , तर्हि तव मतेऽपि जीवस्य सकलशरीरव्यापित्वात्त्वाजीवकण्टकयोगस्यापि यावज्जीवव्यापित्वात्कण्टकतोजनितवेदनायाः सकलशरीरव्यापितोपलम्भप्रसङ्गस्तत्राह –  
+महदल्पयोरिति ।  
+कण्टकावच्छेदकल्पिते जीवैकदेशे जीवकण्टकसंयोगो वर्तते न सर्वत्रेत्यर्थः । अवरूध्यते अवरुणद्धि ।  
+तर्हि ममापि त्वक्वण्टसंयोगस्त्वक्प्रदेशे वर्तेतेति साम्यमिति च न शङ्क्यम् ; तथा सति त्वग्जीवसंयोगस्यापि जीवानुरोधित्वापत्तौ त्वग् द्वारा सकलशरीरव्यापिवेदनोपलम्भाऽलाभेन वृद्धिमिष्टवतो मूलमपि नष्टमिति कष्टतरप्रसरादित्याह –  
+न चाणोरिति ।  
+चस्त्वर्थः । न त्वित्यर्थः । अनन्तरदोषान्निस्तारेऽपि प्रस्तुतं न निर्वहेदित्यर्थः ।  
+ननु यदि महदल्पयोः संयोगोऽल्पानुरोधी , तर्हि जीवमनःसंयोगोऽपि मनोऽनुरुन्धीतेति न तद्वारा सर्वाङ्गीणशैत्योपलम्भस्तत्राह –  
+यद्यपीति ।  
+ननु त्वङ्मनःसंबन्धोपि त्वदेकदेशवृत्तिः , सत्यं मनोऽधिष्ठितत्वम् त्वचोऽपेक्षितं दंडवत् , व्यापिवेदनोपलब्धो तु त्वगात्मसंयोगो हेतुरित्याह –  
+एकदेशेऽप्यधिष्ठितेति ।  
+न चाणोर्जीवस्येत्येतद्विवृणोति –  
+अणुस्त्विति ।  
+तदिति ।  
+दुःखादीत्यर्थः ।  
+तस्येति ।  
+जीवस्येत्यर्थः ।  
+महदल्पयोरित्यादिग्रन्थेनोक्तमर्थं निगमयति –  
+कण्टकतोदनस्य त्विति ।  
+यदुक्तं गन्धवदवयवानां परमसूक्ष्मत्वत्तद्गतरूपादिवद् गन्धोपि नोपलभ्येतोपलभ्यमानो वा सूक्ष्म उपलभ्येत , स्थूलस्तूपलभ्यमानो द्रव्यं मुक्त्वैव गच्छति गन्ध इति न द्रव्यदेशत्वनियम इति , तत्राह –  
+अत एव हीति ।  
+यत एव द्रव्यदेशत्वनियमो यत एव चैकार्थसमवेतगुणानां मध्ये कस्यचिदुद्भवः कस्यचिच्च नेति संभवति अत एवेत्यर्थः । विषक्ताः । विप्रकीर्णाः , अवयवा यस्य तदाप्यद्रव्यं तथा । अतिसान्द्रेऽतिघने । न चात्रापि विप्रतिपत्तव्यम् ; कुङ्कुममृगमदादिवच्छीतस्पर्शोपलम्भसमये जलावयविनो देशान्तरस्थस्यानुपलम्भात् ।  
+एतदपि विप्रतिपन्नमिति न वाच्यम् ; सर्वत्र सूक्ष्महिमकणप्रसरस्य कालविशेषादुपपत्तेरित्यभिप्रेत्योक्तं –
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+उत्क्रान्तिगत्यागतीनाम् ॥ १९ ॥  
+**अचलतोऽपीति ।**  
+यद्यप्यवयव्युत्पत्तौ उत्क्रमणमूर्ध्वदेशाक्रमणरूपं चलत एव भवति तथापि जीववैभववादिनो जीवस्य तदसंभवादुत्क्रमणशब्दस्य देहाभिमाननिवृत्तिमात्रं मरणमिति तत्र रूढिं मन्यन्ते तदाशयानुरोधेनाचलतोपि तत्संभव इत्युक्तम् ।  
+सापादाना च सतीति ।  
+उत्कान्तिर्देहादपसृप्तिरूपा साक्षादणुत्वसाधनमित्यत्र गत्यागतिश्रवणमिव विश्लेषावधिरूपापादानश्रवणमपि हेतुस्तत्समुच्चयार्थ इत्यर्थः ।  
+उत्क्रान्तिरपीत्यपि-शब्दस्य भिन्नक्रमतां विनोत्क्रान्त्यन्वयोपि घटते गत्यागतिवदुत्क्रान्तिरपि गत्यागतिशिरस्कत्वात्सापादानत्वाच्च देहादपसृप्तिरूपा सत्यणुत्वसाधनमिति न केवलमुपादानश्रुतेरित्यादिटीकाग्रन्थं योजयन्नेव तस्य तात्पर्यमाह-
+
+**चक्षुष इति ।**  
+केवलमुत्क्रान्तिरणुत्वसाधनमित्येतदपादानश्रुतेरेव न भवति किंतु हृदयादीनां गन्तव्यत्वश्रुतेरपि । यद्यपि हृदयगमनं ततो जागरिते पुन: चक्षुरादिस्थानगमनं च साक्षादणुत्वसाधनं तथापि तथाभूतयेारेव पूर्वोदाहृतगत्यागत्येारुत्क्रान्तेर्देहादपसृप्तिरूपत्वगमकतया तस्य अणुत्वसाधन-तासिद्धाविवानयोरपि तत्सिद्धावुपयोगो युज्यत इति तात्पर्यम् ।  
+सुषुप्तः पुनरिति ।  
+सुषुप्तशब्दस्योत्तरवाक्येऽन्वयः । न तु व्याप्नोति सुषुप्त इति पूर्ववाक्ये । स एव तास्तेजोमात्रा इत्यादिवाक्यं मुमूर्षुविषयं शुक्रमादाय पुनरेति स्थानं हिरण्मयः पुरुष एकहंस इति मन्त्रः सुषुप्तविषय इति भेदात् ॥१९॥२०॥२१॥
+
+**अत्र मात्रेत्यध्याहार इति ।**  
+आराग्रमिति प्रथमान्ते आराग्रमिति मात्रेत्यंशाध्याहार इत्यर्थः ॥२२॥२३॥  
+उक्तमार्गेणेति ।  
+त्वगिन्द्रियोदाहरणे नेत्यर्थः ॥२४॥२५॥२६॥२७॥२८॥  
+तथा सति त्वग्जीवसंयोगस्यापीति ।  
+महदल्पयोः संयोगोऽल्पानुरोधीति सिद्धान्तिनेवार्णोर्जीवस्य सकलशरीर-व्यापिनीं वेदनां समर्थयमानेन पूर्वपक्षिणा वक्तुं न शक्यमिति भावः ।  
+ननु जीवमनःसंयोगस्य मनोऽनुरोधित्वेऽपि मन:संयुक्तायास्त्वचः सर्वशरीरव्यापित्वा-त्सर्वाङ्गीणशैत्योपलब्धिरित्ययुक्तं जीवमनःसंयोगवन् मनोनुरोधित्वादित्याशङ्कते-  
+ननु त्वङ्मनःसंबन्धोऽपीति ।  
+दण्डवदिति ।  
+यथैकदेशे गृहीते दण्ड: पुरुषेणाधिष्ठीयते तथेत्यर्थः । ननु- जीवमनःसंयोगो ज्ञानासमवायिकारणं तस्य प्रादेशिकत्वे कथं ज्ञानं व्यापीति शङ्कावारणार्थम्- असमवायिकारणस्य प्रादेशिकत्वेऽपि कार्यमप्रादेशिकं तन्तुसंयोगस्य तन्त्वेकदेशस्थत्वेऽपि पटस्य तन्तुव्यापित्वादिति- केषुचिद्ग्रन्थेष्वधिकः पाठः । यद्यप्यन्तःकरणमण्वित्यादिटीकावाक्यं तद्व्याख्यानं च- मनोऽणु तस्यात्मना संयोगश्च ज्ञानाद्यसमवायिकारणमिति नैयायिकपक्ष-माश्रित्य यदि सिद्धान्तानुसारेण पाञ्चभौतिकं मनः प्रदीपप्रभावत्संकोचविकास-शीलतत्संयोगश्च नासमवायिकारणं तदा नैवात्र परिहरणीया शङ्काऽस्ति।  
+न चाणोरिति ।  
+न चाणोर्जीवस्येति पूर्ववाक्योक्तमर्थं विवृणोतीत्यर्थः ।  
+नन्वत एव हीत्यादिग्रन्थो न युक्तः समीपे स्थितस्यैव गन्धवद्द्रव्यस्येव शीतद्रव्यस्यापि सन्निहितदेशस्थितस्य व्यापको गुण उपलभ्यत इति वक्तुं शक्यत्वादित्याशङ्क्याह-  
+न चात्रापि विप्रतिपत्तव्यमिति ।  
+तत्प्रापणविषयमित्याहेति ।  
+प्रापणग्रहणं सुषुप्तेरप्युपलक्षणं तथैवाग्रिमभाष्यदर्शनात् ॥२९॥३०॥३१॥३२॥  
+इति त्रयोदशम् उत्क्रान्त्यधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 उत्क्रान्तिरात्मनो देहान्निर्गमो न भवति येनाणुत्वं स्यात् किन्तु स्वामित्व-निवृत्तिर् इति केचित् ।  
 तद् अङ्गीकृत्याप्य् अणुत्वम् आवश्यकम् इत्याह -  
@@ -315,7 +515,7 @@ The pūrvapakshin maintains that, on account of its being said to pass out, go a
 उत्क्रान्तेर् उत्तरयोर्गत्यागत्योः स्वात्मना कर्त्रा सम्बन्धादणुत्वम् इति सूत्र-योजना ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 नात्मनो देहाद् अपसर्पणम् उत्क्रमणं किन्तु स्वाम्य-निवृत्ति-मात्रम् ।  
 मन एव तूत्क्रम्य भोग-देशं गच्छतीत्येके ।  
@@ -342,12 +542,17 @@ We admit that 'passing out' might possibly be attributed to the soul even if it 
 [^fn_23]: 36:1 Going is known to be an activity inherent in the agent, from the fact of its producing effects inherent in him, such as his conjunction with--or disjunction from--other things.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+As for leaving (or giving up), it may sometimes be imagined as occurring to the unmoving soul through a cessation of its mastery over the body owing to exhaustion of results of work, just like the cessation of one's ownership over a village. But the latter two—viz going elsewhere and coming back—cannot happen to a soul that does not move; and yet their relation is with the soul itself; for the root "gam (to go)" indicates an action inhering in the agent. Now, since the soul is not (admitted to be) of medium dimension, its going (by following a course), and coming can be possible only if it be atomic in size. And going and coming being granted, it becomes obvious that (leaving the body or) death also is a moving away from the body, because going and coming are not possible for a soul that has not moved out of the body. Again, this is so, because particular parts of the body are mentioned as the places of departure, as in, "The soul departs through the eye, or from the head or from other parts of the body" (Bṛ. IV. iv. 2). There are also movements of the soul even inside the body, as stated in, "completely withdrawing these particles of light, he comes to the heart" (Bṛ. IV. iv. 1), "And taking the shining organs with him, he comes again to the waking state" (Bṛ. IV. iii. 11). Hence also is proved its atomicity.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उत्क्रान्तिः कदाचिदचलतोऽपि ग्रामस्वाम्यनिवृत्तिवद्देहस्वाम्यनिवृत्त्या कर्मक्षयेणावकल्पेत। उत्तरे तु गत्यागती नाचलतः सम्भवतः। स्वात्मना हि तयोः सम्बन्धो भवति, गमेः कर्तृस्थक्रियात्वात्। अमध्यमपरिमाणस्य च गत्यागती अणुत्वे एव सम्भवतः। सत्योश्च गत्यागत्योरुत्क्रान्तिरप्यपसृप्तिरेव देहादिति प्रतीयते ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **गमेरिति ।**  
 पाकानाश्रयस्य पक्तृत्ववद् गत्य्-अनाश्रयस्यापि गन्तृत्वोक्तिः किं न स्यादित्यत आह -  
@@ -364,7 +569,7 @@ We admit that 'passing out' might possibly be attributed to the soul even if it 
 न स्वाम्य-निवृत्ति-मात्रम् उत्क्रान्तिर् इत्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **उत्क्रान्तिर् इति ।**  
 सूत्रं व्याचिख्यासुः स्वाम्य-निवृत्ति-मात्रमुत्क्रमणमित्य् अङ्गीकरोति -  
@@ -395,6 +600,11 @@ We admit that 'passing out' might possibly be attributed to the soul even if it 
 स्वाम्य-निवृत्ति-मात्रम् उत्क्रान्तिरित्युपेत्योक्तम् ।  
 सम्प्रति सूत्रोक्तोत्क्रान्तेस् तर्हि पूर्वोत्तर-पक्षानुपयोगितेत्य् आशङ्क्याह -  
 सत्योश् चेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+अचलतोऽपीति । यद्यप्युत्क्रान्तिरूद्ध्वर्गमनरूपा क्रिया नाचलतः सम्भवति, तथापि ग्रामादयमुत्क्रान्त इति ग्रामस्थ एव स्वाम्यनिवृत्तिमात्रेण प्रयोगदर्शनात् स्वाम्यनिवृत्तिरेवोत्क्रान्तिशब्दार्थ इति कश्चिद्वेत्, तदम्युपेत्यैवाणुत्वसाधनाय इदं सूत्रम् । वस्तुतस्तु उत्क्रान्तिरूद्ध्वंगमनक्रियैव । ग्रामादुत्क्रान्त इति प्रयोगस्तु गौण इति द्रष्टव्यम् । गमेः कर्तृस्थक्रियत्वादिति । कर्तृगतोत्तरदेशसंयोगाधायिका क्रिया केवलस्य गमेरर्थः । आङ्पूर्वकस्य तु पूर्वदेशसंयोगाधायिका क्रियार्थः । तथा च कर्तृगतसंयोगाधायिका क्रिया प्रतिपाद्या यस्य, तत्त्वादित्यर्थः । गत्यागत्युपपादकतयाम्नाता मरणकालोत्क्रान्तिरपि क्रियारूपेत्याह-सत्योश्चेति । उत्क्रान्तेः क्रियारूपत्वे हेत्वन्तरमाह— देहमदेशानां चेति । ‘एष आत्मा निष्क्रामती’ त्युपक्रम्य चक्षुषो वेत्यादिवाक्यमाम्नातम् । उत्क्रान्तेस्स्वाम्यनिवृत्तिरूपत्वे हि चक्षुरादीनामवधित्वं न स्यात् । स एता इति । मरणकाले तेजोमात्रा इन्द्रियाणि गृहीत्वा हृदयदेशं प्राप्नोति जीव इति शरीरमध्ये हृदयदेशे गतिश्श्रूयते । शुक्रमादायेति । स्वप्नकाले इन्द्रियगणमादाय नाडीप्रविष्टस्य जीवस्य पुनर्जाग्रदारम्भे शुक्लं भास्वरमिन्द्रियगणमादाय पुनस्स्थानं चक्षुरादिगोलकरूपमेतीति आगतिः शरीरमध्ये प्रतिपाद्यते । एते अपि गत्यागती अणुत्वसाधिके ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -428,7 +638,7 @@ Thereby the atomic size of the soul is established as well.
 न हि अनपसृप्तस्य देहाद्गत्यागती स्याताम् — देहप्रदेशानां च उत्क्रान्तावपादानत्ववचनात् — ‘चक्षुष्टो वा मूर्ध्नो वान्येभ्यो वा शरीरदेशेभ्यः’ (बृ. उ. ४। ४। २) इति । ‘स एतास्तेजोमात्राः समभ्याददानो हृदयमेवान्ववक्रामति’ (बृ. उ. ४। ४। १) ‘शुक्रमादाय पुनरैति स्थानम्’ (बृ. उ. ४। ३। ११) इति चान्तरेऽपि शरीरे शारीरस्य गत्यागती भवतः। तस्मादप्यस्याणुत्वसिद्धिः ॥ २० ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **देह-प्रदेशानाम् इति ।**  
 इतश् च देहाद् अपसर्पणम् एव जीवस्य मरणम् इत्याह  
@@ -440,7 +650,7 @@ Thereby the atomic size of the soul is established as well.
 स एतास् तेजो-मात्रा इति ॥ २० ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **देह-प्रदेशानाम् इति ।**  
 देहान्निर्गम एवोत्क्रान्तिरित्यत्र लिङ्गान्तरम् आह -  
@@ -454,7 +664,7 @@ Thereby the atomic size of the soul is established as well.
 इन्द्रियाणि गृह्णन्स्वापादौ हृदयं स जीवो गच्छति शुक्रं प्रकाशकम् इन्द्रिय-ग्रामम् आदाय पुनर् जागरित-स्थानम् आगच्छतीत्यर्थः ॥२०॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नहीति ।**  
 तत्र हेतुः -  
@@ -477,6 +687,15 @@ Thereby the atomic size of the soul is established as well.
 तस्माद् इति ॥ २० ॥
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+भाष्यम् त्यागती स्याताम्—देहप्रदेशानां चोत्क्रान्तावपादानत्ववचनात्— “चक्षुषो वा मूर्ध्नो वान्येभ्यो वा शरीरदेशेभ्यः” इति; “स एतास्तेजोमात्राः समभ्याददानो हृदयमेवान्ववक्रामति” “शुक्रमादाय पुनरैति स्थानम्” इति चान्तरेऽपि शरीरे शारीरस्य गत्यागती भवतः; तस्मादप्यस्याणुत्वसिद्धिः ॥
+
+अथापि स्यात्—नाणुरयमात्मा; कस्मात् ? अतच्छ्रुतेः; अणुत्वविपरीतपरिमाणश्रवणादित्यर्थः; “स वा एष महानज आत्मा योऽयं विज्ञानमयः प्राणेषु” “आकाशवत्सर्वगतश्च नित्यः” “सत्यं ज्ञानमनन्तं ब्रह्म” इत्येवंजातीयका हि श्रुतिरात्मनोऽणुत्वे विप्रतिषिध्येतेति चेत्, नैष दोषः; कस्मात् ? इतराधिकारात्—परस्य ह्यात्मनः प्रक्रियायामेषा परिमाणान्तरश्रुतिः, परस्यैवात्मनः प्राधान्येन वेदान्तेषु वेदि-
+
+प्रकटार्थविवरणम् मित्याह—देहप्रदेशानां चेति ॥ उपादानत्वं विश्लेषावधित्वम्। अन्येभ्यो वा मुखादिभ्यः तं जीवमुत्क्रामन्तं प्राणोऽनूत्क्रामतीत्यर्थः। किञ्च शरीरमध्येऽपि गत्यागतिभावाज्जीवः परिच्छिन्न इत्याह—स एता इति ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 तेहत्तिलिरुन्दु किळम्बाददऱ्कु पोवदुम्, वरुवदुम् इरुक्कमुडियादल्लवा? वॆळिक्किळम्बुवदिल् तेहत्तिलुळ्ळ इडङ्गळुक्कु अबादाऩत् तऩ्मै सॊल्लियिरुप्पदालुम्, 'कण्णिलिरुन्दो, सिरसिलि रुन्दो, वेऱु सरीरत्तिलुळ्ळ इडङ्गळिलिरुन्दो' (पिरुहत्। IV।४-२) ऎऩ्ऱु ‘अवऩ् इन्द तेजो मात्तिरैगळै (इन्दिरियङ्गळै) ऎडुत्तुक्कॊण्डु ह्रुदयत्तैयेयडैगिऱाऩ्' (पिरुहत्। IV।४-१) ऎऩ्ऱुम् पिरगासमाऩ इन्दिरियक्कूट्टत्तै ऎडुत्तुक्कॊण्डु मऱुबडियुम् जागरिदस्ताऩत्तिऱ्कु वरुगिऱाऩ्। (पिरुहत्। IV। ३-११) ऎऩ्ऱुम् सरीरत्तिऱ्कु उळ्ळेयुम्गूड सारीरऩुक्कु पोदल्, वरुदल् इरुक्किऩ्ऱऩ। आगैयिऩालुम् इवऩुक्कु अणुत्तऩ्मै सित्तिक्किऱदु।
@@ -495,22 +714,47 @@ Thereby the atomic size of the soul is established as well.
 21. If it be said that (the soul is) not atomic, on account of scriptural statements about what is not that (i.e. what is opposed to atomic size); we deny that, on account of the other one (the highest Self) being the subject-matter (of those passages).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+If it be said (that the soul is) not atomic, as the scriptures state it to be otherwise (i.e. all-pervading), (we say) not so, for (the one) other than the individual soul (i.e. Supreme Brahman) is the subject-matter (in those texts).
+
+न अणु: Not atomic अतत्-श्रुतेः as the scriptures state it to be otherwise इति चेत् if it be said न not so इतराधिकारात् owing to a principle other than the individual soul being the subject-matter (in these texts).
+
+Śruti texts like, “He is the one God . . . all-pervading” (Svet. 6. 11), refer not to the individual soul, but to the Supreme Lord, who is other than the individual soul and forms the chief subject-matter of all the Vedânta texts; for that is the one thing that is to be known, and is therefore propounded by all the Vedânta texts.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नाणुरतच्छ्रुतेरिति चेन्नेतराधिकारात् ॥ २१ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+नायं जीवोऽणुः अतच्छ्रुतेः अनणुत्वश्रुतेः ऽसर्वव्यापीऽ (श्वे. ६. ११) इत्यादिना सर्वगतत्वश्रुतेरिति चेन्न, इतराधिकारात् इतरस्य ब्रह्मणः सर्वेषु वेदान्तेषु प्रधानतया ज्ञेयत्वेन प्रकृतत्वात् तस्यैव सर्वगतत्वश्रुतिर्न जीवस्येत्यर्थः ।
+जीवस्य त्वणुत्वश्रुतिरस्तीत्याह —
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+अतच्छ्रुतेः ऽमहानज आत्माऽ ( बृ० ४ ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यत उत्क्रान्त्यादि-श्रुतिभिर् जीवानाम् अणुत्वं प्रसाधितं ततो व्यापकात् परमात्मनस् तेषां तद् विकारतया भेदः ।  
 तथाच महत्त्वानन्त्यादि-श्रुतयः परमात्म-विषया न जीव-विषया इत्य् अविरोध इत्य् अर्थः ।  
 यदि जीवा अणवस् ततो “योऽयं विज्ञानमयः प्राणेषु”(बृ. उ. ४ । ३ । ७) इति कथं शारीरो महत्त्व-सम्बन्धित्वेन प्रतिनिर्दिश्यते इति चोदयति
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 सर्व-गतत्व-श्रुति-विरोधम् आशङ्क्य विषयान्तरोक्त्या प्रत्याह -  
 नाणुरिति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+नाणुरतच्छ्रुतेरिति चेन्नेतराधिकारात् ॥
 </details>
 </details>
 
@@ -536,12 +780,29 @@ Nevertheless, it may be objected, the soul cannot be of atomic size, because the
 This objection, the pūrvapakshin replies, is not valid 'on account of the other one forming the subject of discussion.' For those statements about a size different (from the atomic one) occur under the heading of the highest Self which on account of its pre-eminence constitutes the general object of knowledge in all Vedānta-texts; and moreover the passage, 'It is spotless, beyond the ether' (Br̥. Up. IV, 4, 20), specially proves that the highest Self constitutes the subject-matter (in the passage quoted above from the Br̥. Up.). Thus with regard to the other passages also.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: Somebody may, however, object that the soul is not atomic.
+
+Why?
+
+Because it is heard of in the Vedas as not being so, that is to say, because its size is heard of to be the opposite of that of the atom. For the texts like the following will be contradicted if the soul be atomic: "That Self is verily great and birthless that remains identified with the intellect and in the midst of the organs" (Bṛ. IV. iv. 22), "And it is all-pervasive like space and eternal", "Brahman is Truth, Knowledge, Infinite" (Tai. II. i. 1).
+
+Opponent: That creates no difficulty.
+
+How?
+
+Because that topic is about the other (supreme Self). For this other kind of dimension is mentioned only in a context dealing with the supreme Self, inasmuch as it is the supreme Self that is (most often) presented in the Upaniṣads as the chief reality to be known. And from such texts as, "The Self is spotless, beyond space" (Bṛ. IV. iv. 20), it is known that the supreme Self is the special subject-matter of those texts.
+
+Objection: In the passage, "The Self that remains identified with the intellect and in the midst of the organs" (Bṛ. IV. iv. 22) etc., it is the embodied soul itself that is indicated as possessed of vast dimension (in the sentence, "That Self is great and birthless" (Bṛ. IV. iv. 22).
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथापि स्यात् — नाणुरयमात्मा। कस्मात् ? अतच्छ्रुतेः; अणुत्वविपरीतपरिमाणश्रवणादित्यर्थः । ‘स वा एष महानज आत्मा, योऽयं विज्ञानमयः प्राणेषु’ (बृ. उ. ४। ४। २२) ‘आकाशवत्सर्वगतश्च नित्यः’ (शत. ब्रा. १०। ६। ३। २) ‘सत्यं ज्ञानमनन्तं ब्रह्म’ (तै. उ. २। १। १) इत्येवंजातीयका हि श्रुतिरात्मनोऽणुत्वे विप्रतिषिध्येतेति चेत् , नैष दोषः। कस्मात् ? इतराधिकारात् — परस्य हि आत्मनः प्रक्रियायामेषा परिमाणान्तरश्रुतिः, परस्यैवात्मनः प्राधान्येन वेदान्तेषु वेदितव्यत्वेन प्रकृतत्वात् , ‘विरजः पर आकाशात्’ इत्येवंविधाच्च परस्यैवात्मनस्तत्र तत्र विशेषाधिकारात् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **इतराधिकारात् ।**  
 ब्रह्म-प्रकरणात् ।
@@ -556,7 +817,7 @@ This objection, the pūrvapakshin replies, is not valid 'on account of the other
 निर्दोष इत्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अथापीति ।**  
 चोद्यं विवृणोति -  
@@ -588,6 +849,16 @@ This objection, the pūrvapakshin replies, is not valid 'on account of the other
 विरज इति ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+नन्वाकाशाद्विवदिति । ‘सत्यं ज्ञानमनन्तमि’ ति वाक्यद्वयं परविषयमस्तु, ‘स वा एष महानज आत्मे’ ति तु कथं परविषयम् । अवस्थाद्युपन्यासलिङ्गेन जीवस्यैव तत्र प्रस्तुतत्वादित्याशङ्क्य परमेश्वरोऽपि तत्र प्रस्तुतो᳙ वर्तत इत्यभिप्रेत्याह—विरजः पर इति । ननु, ‘विरजः पर आकाशा’दित्यत्र परमात्मनः प्रस्तुतत्वेऽपि ‘स वा एष महानज आत्मे’त्यत्र तद्ग्रहणं नोचितम् । ‘स वा एष महानज आत्मा योऽयं विज्ञानमयः प्राणेष्वि’ति जीवस्यैव तत्राम्नानादिति शङ्कते—ननु, योऽयं विज्ञानमय इति । परिहरति—शास्त्रदृष्ट्येति । ननु, सिद्धान्ते जीवब्रह्मणोरभेदोपगमात् परमार्थगत्या ब्रह्मात्मस्वरूपतया जीवो व्यापक इतीदं वाक्यं शास्त्रदृष्ट्या योजयितुं शक्यम् । अणुत्ववादिना तु अभेदो जीवपरयोर्नाङ्गीक्रियते । कथं तन्मते शास्त्रदृष्ट्यापि जीवे महत्त्वं वक्तुं शक्यमिति चेत्; उच्यते—केचित् किलैकदेशिनो मुक्तौ जीवब्रह्मणोरभेद इति मन्यमाना जीववाचकैश्शब्दैः ब्रह्म लक्षयितुं शक्यमिति मन्यते । तन्मतानुसरणे मुक्तौ ब्रह्माभेदो भविष्यतीति शास्त्रदृष्टिमनुसृत्य वामदेवपदेन तदभेदं प्राप्स्यमानं ब्रह्म लक्षयित्वा यथा सर्वात्मकं निर्दिश्यते, एवमिहापि विज्ञानमयादिपदैः ब्रह्म लक्षयित्वा महत्त्वनिर्देश इत्यर्थो ग्राह्यः । अन्ये तु शरीरवाचकानां शरीरिपर्यन्तताव्युत्पत्तेः जीवस्यापि ब्रह्मशरीरतया तद्वाचकैः विज्ञानमयादिपदैर्वामदेवपदेनैव ब्रह्म लक्ष्यत इति ब्रह्मण एवायं महत्त्वोपदेशः । जीवादिपदानां ब्रह्मपर्यन्तताज्ञानमेव शास्त्रदृष्टिरिति मन्यन्ते ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+तेजोमात्राः चक्षुरादीन्द्रियाणि गृहीत्वा हृदयं विशति। शुक्लं शोचिष्मत्करणेजातमादाय पुनरागच्छति जागरितस्थानमित्यर्थः। सर्वगतत्वश्रुतिविरोधमाशङ्कयाणुवादी परमात्मविषयत्वाभिधानेन परिहरति—नाणुरिति ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 आऩालुम् इन्द आत्मा अणुवल्ल एऩ्? “अदिल्लैयॆऩ्ऱु सॊल्लियिरुप्पदाल्”, अणुत्तऩ् मैक्कु नेर्माऱाऩ अळवु सॊल्लियिरुप्पदाल् ऎऩ्ऱु अर्त्तम्। “अन्द इन्द आत्मा, ऎवर् पिराणऩ्गळिल् विज्ञानमयरायिरुक्किऱरो अवर्, पॆरियवर्, पिऱप्पऱ् ऱवर्” (पिरुहत्।IV।४-२२), "आगासत्तैप्पोल ऎङ्गु मुळ्ळवर्, नित्यमाऩवर्”, "सत्यम् ञाऩम् ऎल्लैयऱ्ऱदु पिरह्मम्” (तैत्तिरीय।II।१-१) ऎऩ्बदु पोलुळ्ळ सुरुदि, आत्मावुक्कु अणुत्तऩ्मै इरुक्कुमेयाऩाल्, विरोदप् पडुमे? ऎऩ्ऱाल्, इदु तोषमल्ल एऩ्? मऱ्ऱवरिऩ् पिरगरणमायिरुप्पदाल् इन्द वेऱु अळवैच् चॊल्लुम् सुरुदि परमात्मावैच् चॊल्लुम् पिरगरणत्तिल् अल्लवा इरुक्किऱदु? उबनिषत्तुक्कळिल् मुक्कियमाग अऱियत्तक् कदाग परमात्मावे पिरगिरुदमाय् इरुप्पदाल् आगासत् तिऱ्कु मेले तोषमऱ्ऱवर् ऎऩ्ऱु अङ्गङ्गु परमात्मा विऩुडैयवे विसेषमाऩ पिरगरणमायिरुप्पदाल्।
@@ -614,12 +885,17 @@ As therefore the statements of a different size refer to the highest Self (prāj
 [^fn_24]: 37:1 Who 'paramārthadr̥shṭyā' identifies himself with everything in the universe, (R̥g-veda Saṁhita IV, 26. 1 ff.).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: But this mention is to be understood as made from the scriptural point of view as in the case Vāmadeva (B. S. I. i. 30). Accordingly, the atomic size of the soul is not contradicted, since the mention of other dimension in the Vedas relates to the conscious (supreme) Self.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु ‘योऽयं विज्ञानमयः प्राणेषु’ (बृ. उ. ४। ४। २२) इति शारीर एव महत्त्वसम्बन्धित्वेन प्रतिनिर्दिश्यते — शास्त्रदृष्ट्या तु एष निर्देशो वामदेववद्द्रष्टव्यः। तस्मात्प्राज्ञविषयत्वात्परिमाणान्तरश्रवणस्य न जीवस्याणुत्वं विरुध्यते ॥ २१ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 परिहरति  
 शास्त्र-दृष्ट्या  
@@ -627,7 +903,7 @@ As therefore the statements of a different size refer to the highest Self (prāj
 यथा हि गर्भस्थ एव वामदेवो जीवः परमार्थ-दृष्ट्य्-आत्मनो ब्रह्मत्वं प्रतिपेदे, एवं विकाराणां प्रकृतेर् वास्तवादभेदात् तत्-परिमाणत्व-व्यपदेश इत्य् अर्थः ॥ २१ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **नन्व् इति ।**  
 विज्ञानमयश्रुत्या प्रकरणं बाध्यम् इति शङ्कते -  
@@ -638,7 +914,7 @@ As therefore the statements of a different size refer to the highest Self (prāj
 शास्त्रेति ॥२१॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 परिमाणान्तर-श्रुतेः श्रुत्या जीवगामित्वे सिद्धे प्रकरणस्य दौर्बल्यान्न पर-विषयतेति शङ्कते -  
@@ -652,6 +928,11 @@ As therefore the statements of a different size refer to the highest Self (prāj
 **तस्माद् इति ॥ २१ ॥**  
 परिमाणान्तर-श्रुतेर् अन्य विषयत्वाज्जीवस्याणुत्वं युक्तमित्युपसंहरति -  
 तस्माद् इति ॥ २१ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् परमात्मविषयत्वं महत्त्वश्रुतेराक्षिपति - ननु योऽयमिति ॥ परिहरत्यणुवादी शास्त्रदृष्ट्या ; परमार्थभेददृष्ट्या जीवस्यैष महत्त्वनिर्देशो यथा वामदेवस्य गर्भस्थस्यैव "अहं मनुरभवं सूर्यश्च" इति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -672,12 +953,33 @@ As therefore the statements of a different size refer to the highest Self (prāj
 22. And also on account of direct statement, and of inference.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And on account of direct statements (of the Sruti texts as to the atomic size) and infinitesimal measure (the soul is atomic).
+
+स्वशब्द-उन्मानाभ्याम् From direct statements (of the Sruti texts) and infinitesimal measure च and.
+
+“This Âtman is atomic” (Mu. 3. 1. 9). Again we have, “That individual soul is to be known as part of the hundredth part of the tip of a hair divided a hundred times” (Svet. 5. 9), which shows that the soul is smaller than even the smallest. Hence the soul is atomic in size.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वशब्दोन्मानाभ्यां च ॥ २२ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ऽएषोऽणुरात्माऽ (मु. ३. १. ९) इति स्वस्याणुत्वस्य वाचक एतच्छब्दः। ऽबालाग्रशतभागस्यऽ (श्वे. ५. ९) इत्युन्मानमुद्धृत्य सर्वेभ्यः स्थूलपरिमाणेभ्यो मानमुन्मानम् अत्यन्तापकृष्टपरिमाणमिति यावत्। ताभ्यां जीवोऽणुरेवेत्यर्थः ॥
+नन्वात्मनोऽणुत्वे जाह्नवीतोयनिमग्नस्य देहव्यापिशैत्योपलब्धिविरोध इत्यत आह —
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+स्वस्याणुत्वस्य ऽएषोऽणुरात्माऽ [ मु० ३ ।
+अथाणुत्वे जीवस्य स्वाभाविक नानाविषयाणां युगपत्स्वस्वसंबद्धसाक्षिभास्यत्वं न स्यात् । न स्याच्च हस्तादेर्जीवे युगपज्जायमाननानासुखाद्यवच्छेदकत्वं युगपज्जीवासंबन्धात्तत्राऽऽह-
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 एवमुत्क्रान्त्यादि-श्रुत्याणुत्वमनुमितम् , तत्र श्रुतिमप्याह -  
 स्व-शब्देति ।  
@@ -686,11 +988,16 @@ As therefore the statements of a different size refer to the highest Self (prāj
 तस्माद् उद्धृता मात्रा मानं यस्य स जीवस् तथा ॥२२॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 गत्य्-आदि-श्रुत्य्-अनुपपत्तेर् अनुमानस्य च श्रुत्य्-अन्तर-विरोध-निरासेनाणुत्व-साधकत्वम् उक्तम् ।  
 इदानीं तत्रैव श्रुतिम् आह -  
 स्व-शब्देति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+स्वाब्दोन्मानाभ्यां च ॥
 </details>
 </details>
 
@@ -715,12 +1022,17 @@ The soul is of atomic size for that reason also that scripture contains a direct
 Inference also favours the conclusion that the soul is of atomic size; i.e. we infer that from such passages as 'That living soul is to be known as part of the hundredth part of the point of a hair divided a hundred times' (Śve. Up. V, 9), and, 'That lower one also is seen small even like the point of a goad.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The soul is atomic for this further reason that the Upaniṣad directly uses a word implying atomicity: "The atomic Self into which the vital force has entered in five ways has to be comprehended through the intellect"footnote{For Śaṅkara's interpretation, see his commentary on the Upaniṣad. 31} (Mu. III. i. 9). From the association with the vital force it is understood that it is the individual soul that is here referred to as atomic. Similarly the infinitesimally small dimension of the individual soul mentioned in, "That soul is to be known as a hundredth part of the hundredth part of the tip of a hair" (Śv. V. 9), makes us understand that it is atomic in nature. And there is another illustration of infinitesimality in, "That inferior (individual) soul is seen to be finer than the tip of the iron piece at the head of a goading stick" (Śv. V. 8).
+</details>
+
 <details><summary>मूलम्</summary>
 
 इतश्चाणुरात्मा, यतः साक्षादेवास्याणुत्ववाची शब्दः श्रूयते — ‘एषोऽणुरात्मा चेतसा वेदितव्यो यस्मिन्प्राणः पञ्चधा संविवेश’ (मु. उ. ३। १। ९) इति। प्राणसम्बन्धाच्च जीव एवायमणुरभिहित इति गम्यते। तथोन्मानमपि जीवस्याणिमानं गमयति — ‘बालाग्रशतभागस्य शतधा कल्पितस्य च। भागो जीवः स विज्ञेयः’ (श्वे. उ. ५। ९) इति; ‘आराग्रमात्रो ह्यवरोऽपि दृष्टः’ (श्वे. उ. ५। ८) इति च उन्मानान्तरम् ॥ २२ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **साक्षाद् एवेति ।**  
 स्व-शब्दं विभजते  
@@ -733,7 +1045,7 @@ Inference also favours the conclusion that the soul is of atomic size; i.e. we i
 आराग्राद् उद्धृतं मानम् आराग्र-मात्रम् इति ॥ २२ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **इतश् चेति ।**  
 चशब्दं योजयति -  
@@ -759,6 +1071,17 @@ Inference also favours the conclusion that the soul is of atomic size; i.e. we i
 तदुदाहरति -  
 वालेति ।  
 आराग्राद् उद्धृतं मानं मात्रा यस्य स जीवस् तथा ॥ २२ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वमुत्क्रान्त्याद्यनुपपत्त्या जीवस्याणुत्वमुक्तम् । अनेन सूत्रेण साक्षादेवाणुत्वप्रतिपादिका श्रुतिरुपन्यस्यते । महतोऽवयविनः सकाशात् अल्पमवयवमुद्धृत्य मानमुन्मानम् । तदाह—वालाग्रेति । बालः केशः । आराग्रेति । आरा सूचीविशेषः, तदग्रं प्रमाणमस्य स आराग्रमात्रः ।
+उत्तरसूत्रमवतारयति—नन्वणुत्वे सत्येकदेशस्थस्येति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वं गत्यादिश्रुत्यनुपपत्त्या अनुमानेन चाणुत्वं प्रसाध्य इदानीं श्रुतिरेवास्तीत्याह-स्वशब्देति ॥ ननु दुर्ज्ञानत्वाभिप्रायेण परमात्मैवाणुरिवाणुरुक्त इत्याशङ्क्याह-प्राणसंबन्धाच्चेति ॥ वृत्तिभेदेन पञ्चधा प्राणो यस्मिन् सन्निविष्टः स प्राणाधारो जीव एवोक्त इत्यर्थः । उद्धृतं मानमुन्मानम्, अत्यन्तापकृष्टपरिमाणमित्यर्थः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -787,12 +1110,17 @@ But, an objection may here be raised, if the soul is assumed to be of atomic siz
 To this objection the following Sūtra replies.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: If the soul be atomic (and consequently located in one place), will this not involve a contradiction for it to have perceptions all over the body while remaining at one place? It is a matter of common experience that people remaining immersed in the Gaṅgā or some lake feel a coolness in every part of the body, while in summer they feel a heat all over the body.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नन्वणुत्वे सति एकदेशस्थस्य सकलदेहगतोपलब्धिर्विरुध्यते। दृश्यते च जाह्नवीह्रदनिमग्नानां सर्वाङ्गशैत्योपलब्धिः, निदाघसमये च सकलशरीरपरितापोपलब्धिरिति — अत उत्तरं पठति —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 सूत्रान्तरार्थं शङ्कते -  
@@ -805,6 +1133,11 @@ To this objection the following Sūtra replies.
 **अत इति ।**  
 देह-व्यापि-कार्यान्यथानुपपत्त्या जीवो नाणुरिति चोद्यं सूत्रेण प्रत्याह -  
 अत इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+भाष्यम् नन्वणुत्वे सत्येकदेशस्थस्य सकलदेहगतोपलब्धिर्विरुध्यते; दृश्यते च जाह्नवीह्रदनिमग्नानां सर्वाङ्गशैत्योपलब्धिः निदाघसमये च सकलशरीरपरितापोपलब्धिरिति-अत उत्तरं पठति-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -825,12 +1158,38 @@ To this objection the following Sūtra replies.
 23. There is no contradiction, as in the case of sandal-ointment.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Hence the answer is given (by the opponent):
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+There is no contradiction, like sandal-paste.
+
+अविरोधः No contradiction चन्दनवत् like sandal-paste.
+
+Even as sandal-paste applied to any particular part of the body gives an agreeable sensation all over the body, even so the soul, though of atomic size and therefore occupying only one part of the body, may experience happiness and misery extending over the entire body.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अविरोधश्चन्दनवत् ॥ २३ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+यथा चन्दनबिन्दुः शरीरैकदेशस्थः शरीरव्यापि सुखं जनयति, तथा जीवोऽपि देहव्यापिनं शैत्यानुपलम्भं करिष्यतीत्यविरोध इत्यर्थः ।
+दृष्टान्तदार्ष्टान्तिकयोर्वैषम्यमाशङ्क्च परिहरति —
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+यथा कस्मिंश्चिदवयवे स्थितो हरिचन्दनबिन्दुरन्येष्वप्यवयवेषु परम्परया संबन्धे ( द्धे ) षु सुखस्य निमित्तं तथा तत्तद्वृत्तिविशेषद्वारा
+संबद्धं विषयमणुरपि जीवोऽपरोक्षी करिष्यति । संभत्स्यते चावयवान्तरमपि परम्परया । सुखादेर्मनोनिष्ठत्वान्मनसश्च स्थूलत्वाद्युगपत्तत्संबद्धहस्ताद्यवच्छेदकत्वे बाधकाभावश्चेति नोक्तविरोधः ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 त्वक्-संयुक्तो हि जीवः त्वक् च सकल-शरीर-व्यापिनीति त्वग्-व्याप्यात्म-सम्बन्धः सकल-शैत्योपलब्धौ समर्थ इत्य् अर्थः ॥ २३ ॥
 </details>
@@ -852,12 +1211,17 @@ To this objection the following Sūtra replies.
 Just as a drop of sandal-ointment, although in actual contact with one spot of the body only, yet produces a refreshing sensation extending over the whole body; so the soul, although abiding in one point of the body only, may be the cause of a perception extending over the entire body. And as the soul is connected with the skin (which is the seat of feeling), the assumption that the soul's sensations should extend over the whole body is by no means contrary to reason. For the connexion of the soul and the skin abides in the entire skin, and the skin extends over the whole body.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Just as a drop of yellow sandal paste, coming in contact with a particular part of the body, produces a delightful sensation all over the body, similarly the soul, though located at one part of the body, will have perception all over the body. And a perception (or feeling) all over the body is not opposed to the soul's nature, since it is in contact with the organ of touch for the contact of the soul with the organ of touch exists all over the skin, and the skin spreads over the whole body.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा हि हरिचन्दनबिन्दुः शरीरैकदेशसम्बद्धोऽपि सन् सकलदेहव्यापिनमाह्लादं करोति, एवमात्मापि देहैकदेशस्थः सकलदेहव्यापिनीमुपलब्धिं करिष्यति। त्वक्सम्बन्धाच्चास्य सकलशरीरगता वेदना न विरुध्यते। त्वगात्मनोर्हि सम्बन्धः कृत्स्नायां त्वचि वर्तते। त्वक्च कृत्स्नशरीरव्यापिनीति ॥ २३ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 आत्म-संयुक्तायास् त्वचो देह-व्यापिस्पर्शोपलब्धि-करणस्य महिम्नात्मनो-व्यापिकार्य-कारित्वमविरुद्धम् ।  
 -  
@@ -865,7 +1229,7 @@ Just as a drop of sandal-ointment, although in actual contact with one spot of t
 सम्बन्धस्य त्वग्-अवयविनिष्ठत्वाद् अवय-विनश्चैकत्वाद् आत्म-संयोगस्य कृत्स्नत्व-निष्ठतेत्य् अर्थः ॥२३॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यथेति ।**  
 परिच्छिन्नस्यापि स्वभाव-वशाद् व्यापि कार्यं स्याद् इत्य् अन्यथोपपत्तिं दर्शयन्दृष्टान्तं व्याचष्टे -  
@@ -890,6 +1254,16 @@ Just as a drop of sandal-ointment, although in actual contact with one spot of t
 अर्थापत्तेर् अन्यथाऽप्युपपत्तिं दृष्टान्तेनोक्तामुपसंहर्तुम् इति-शब्दः ॥ २३ ॥
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+सौत्रं दृष्टान्तं व्याख्याय स्वयं प्रकारान्तरेण सर्वाङ्गीणशैत्याद्युपलब्धिधमण्यत्वपक्ष उपपादयति—त्वक्सम्बन्धाच्चेति । त्वचात्मसंयोगो हि सुखादौ कारणं, तस्य त्वग्द्वारा कृत्स्नशरीरगतत्वात् कारणानुसारेण सर्वाङ्गीणवेदनादिकमुपपद्यत इत्यर्थः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+यथा हरिचन्दनविन्दुः शरीरैकदेशसंबद्धोऽपि सन् सकलदेहव्यापिनमाह्लादं करोति, एवमात्मापि देहैकदेशस्थः सकलदेहव्यापिनीमुपलब्धिं करिष्यति; त्वक्संबन्धाच्चास्य सकलशरीरगता वेदना न विरुद्धयते; त्वगात्मनोर्हि संबन्धः कृत्स्नायां त्वचि वर्तते; त्वक्च कृत्स्नशरीरव्यापिनीति ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 हरिसन्दऩत्तिऩ् तुळि सरीरत्तिल् ऒरु इडत्तुडऩ् सम्बन्दप्पट्टिरुन्द पोदिलुम्ऎप्पडि सरीरम् मुऴुवदैयुम् वियाबिक्किऱ सन्दोषत्तैच् चॆय्गिऱदो, अप्पडिये आत्मावुम् सरीरत्तिल् ऒरु इडत्तिल् इरुन्द पोदिलुम् तेहम् मुऴुवदिलुम् वियाबिक्किऱ उणर्च्चियै एऱ्पडुत्तलाम्। त्वगिन्दिरियत्तुडऩ् सम्बन्दप्पट्टिरुप्प तिऩालुम्, इवऩुक्कु तेहम् मुऴुवदुम् उणर्च्चि एऱ्पडुवदु विरोदमिल्लै; त्वक्कुक्कुम् आत्मावुक्कु मुळ्ळ सम्बन्दम् तोल् पूऱाविलुम् इरुक्किऱदु; तोलो सरीरम् मुऴुवदैयुम् वियाबिक्किऱदु, ऎऩ्बदिऩाल्।
@@ -908,21 +1282,47 @@ Just as a drop of sandal-ointment, although in actual contact with one spot of t
 24. If it be said (that the two cases are not parallel), on account of the specialisation of abode (present in the case of the sandal-ointment, absent in the case of the soul); we deny that, on account of the acknowledgment (by scripture, of a special place of the soul), viz. within the heart.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+If it be said that on account of the particular position (of the sandal-paste in the body the analogy is not just), (we say) not so, on account of the admission (by the scriptures of a special seat for the soul, viz.) in the heart alone.
+
+अवस्थिति-वैशेष्यात् On account of the particular position इति चेत् if it be said न not so अभ्युपगमात् on account of the admission हृदि in the heart हि indeed.
+
+A possible objection is raised by the opponent against his own view. In the case of the sandal-paste we see that it occupies a particular part of the body and yet gladdens the whole body. But in the case of the soul we do not know that it occupies a particular place, and in the absence of that we cannot infer that like the sandal-paste it must occupy a particular portion of the body and therefore be atomic. For even an all-pervading soul or a soul pervading the whole body like the skin can give rise to the same result. So in the absence of any proof it is difficult to settle the size of the soul. This objection the opponent refutes by saying that such Sruti texts as, "The self-effulgent one within the heart" (Brih. 4. 3. 7) declare that the soul has a particular abode in the body, viz. the heart, and hence it is atomic.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अवस्थितिवैशेष्यादिति चेन्नाभ्युपगमाद्धृदि हि ॥ २४ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+नात्र चन्दनहष्टान्तः अवस्थितिवैशेष्यात् प्रत्यक्षेण चन्दनबिन्दोरेकदेशेऽवस्थितिर्ज्ञायते जीवस्य तु नैवामित्यतुल्यत्वादिति चेन्न, कुतः, अभ्युपगमाज्जीवाणुत्वस्य । तत् कस्माद्, हृदि हि, यस्मादल्पपरिमाणे हृदि जीवः पठ्यते ऽहृद्यन्तर्ज्योतिःऽ (बृ. ४-३-७) इत्यादौ, तस्माज्जीवस्याणुत्वमभ्युपगम्यत इति न दृष्टान्ते वैषम्यमित्यर्थः ।
+ननु सावयवतया चन्दनबिन्दोः सर्वशरीरव्यापित्वम् । न तथा जीवस्याणोः सावयवत्वं, येन शरीरव्यापित्वं स्यादित्यपरितुष्टा पक्षान्तरमाह —
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+चन्दनबिन्दोरेकदेशावस्थितिः प्रत्यक्षा जीवस्य तु कुत्रावयवे कदाऽवस्थितिरिति वक्तुमशक्यमतोऽवस्थितौ विशेषात्रोक्तदृष्टान्त इति चेन्न । हि यस्मात् ऽ स वा एष आत्मा हृदि ऽ [ छा०८ ।
+ननु युगपत्पादाद्यवच्छेदेन जायमानानां सुखादीनां युगपत्त्भाक्ष्यसंबन्धाद्भानानुपपत्तिर्बहिर्विषयाणामिव तेषामिन्द्रियजन्यवृत्तिविषयत्वानभ्युपगमान्मानसानन्तवृत्तीनां तासु मनःकरणकत्वस्य च कल्पनाद्वरमणुत्वश्रुतेर्गौणत्वं तत्राऽऽह-
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 चन्दन-बिन्दोः प्रत्यक्षतो ऽल्पीयस्त्वं बुद्ध्वा युक्ता कल्पना भवति, यस्य तु सन्दिग्धमणुत्वं सर्वाङ्गीणं च कार्यम् उपलभ्यते तस्य व्यापित्वमौत्सर्गिकम् अपहाय नेयं कल्पनावकाशं लभत इति शङ्कार्थः ।  
 न च हरिचन्दन-बिन्दु-दृष्टान्तेनाणत्वानुमानं जीवस्य, प्रतिदृष्टान्त-सम्भवेनानैकान्तिकत्वाद् इत्याह
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 वैषम्यं शङ्कित्वा प्रत्याह -  
 अवस्थितीति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+अत्राह-यदुकमविरोधश्चन्दनवदिति, तदयुक्तम्, दृष्टान्तदार्ष्टान्तिप्रकटार्थविवरणम् उत्तरसूत्रनिरस्याशङ्कामाह - नन्वणुत्वे सतीति ॥ सकलदेहव्यापिकार्यान्थानुपपत्त्या नाणुपरिमाणो जीव इत्यर्थः ॥ अविरोधश्चन्दनवत् ॥ परिच्छिन्नस्यापि स्वभाववशात् व्यापि कार्यं संभवतीति अन्यथायुपपत्ति दृष्टान्तेनाह-यथा हरिचन्दनेति ॥ इतश्चाणोरपि व्यापि कार्यं संभवतीत्याह-त्वक्संबन्धाच्चेति ॥ त्वचः स्वरूपेणात्मसम्बन्धो न प्रदेशेनेत्यभिप्रायः ॥ अवस्थितिवैशेष्यादिति चेन्नाभ्युपगमाद्धृदि हि ॥ दृष्टान्तदार्ष्टान्तिकयोः वैषम्यं शङ्कते - अत्राहैत्यादिना ॥ अणुपरिमाणत्वोद्देवैकदेशवर्तित्वमनुमेयमिति न शक्यं वक्तुम्, अणुपरिमाणत्वस्य सन्दि-
 </details>
 </details>
 
@@ -948,12 +1348,23 @@ Should it be said that the latter point must be settled by inference, we reply t
 [^fn_25]: 39:1 We cannot reason as follows, 'The soul is atomic because it produces effects extending (over the whole body), like a drop of sandal-ointment;' for that reasoning would apply to the sense of touch (the skin) also, which we know not to be of atomic size.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: Someone may make the rejoinder that the statement, "No contradiction is involved as in the case of sandal paste", is illogical, for the illustration and the thing illustrated are not similar. The illustration of the sandal paste will apply only if it can be proved that the soul exists merely in a part of the body; but the peculiarity of the location, viz existence in one part of the body, in the case of the sandal paste, as well as its imparting delight to the whole body, is a matter of direct perception; while in the case of the soul what is perceived is only its awareness over the whole body, but not its particular location. If it be said (by the opponent) that this is inferable, then (we say that) an inference is inadmissible here, for the following doubts cannot be removed (even by such an inference): Does the awareness pertaining to the whole body arise because the soul spreads over the whole body like the sense of touch, or because it is all-pervasive like space, or because it is atomic in size and exists at one place only?
+
+Opponent: To this we say, this creates no difficulty.
+
+Why?
+
+Because that is the admitted fact; for it is admitted even in the case of the soul that, like a drop of sandal paste, it exists at a particular part of the body; it has a peculiarity of location.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत्राह — यदुक्तमविरोधश्चन्दनवदिति, तदयुक्तम् , दृष्टान्तदार्ष्टान्तिकयोरतुल्यत्वात्। सिद्धे हि आत्मनो देहैकदेशस्थत्वे चन्दनदृष्टान्तो भवति, प्रत्यक्षं तु चन्दनस्यावस्थितिवैशेष्यमेकदेशस्थत्वं सकलदेहाह्लादनं च। आत्मनः पुनः सकलदेहोपलब्धिमात्रं प्रत्यक्षम् , नैकदेशवर्तित्वम्। अनुमेयं तु तदिति यदप्युच्येत — न च अत्रानुमानं सम्भवति — किमात्मनः सकलशरीरगता वेदना त्वगिन्द्रियस्येव सकलदेहव्यापिनः सतः, किं वा विभोर्नभस इव, आहोस्विच्चन्दनबिन्दोरिवाणोरेकदेशस्थस्य इति संशयानतिवृत्तेरिति।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **सिद्धे हीति ।**  
 न तु सिद्धमित्य् अतुल्यतेत्यर्थः ।  
@@ -966,7 +1377,7 @@ Should it be said that the latter point must be settled by inference, we reply t
 न चात्रानुमानम् इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अत्रेति ।**  
 तत्र शङ्कां विवृणोति -  
@@ -1009,6 +1420,16 @@ Should it be said that the latter point must be settled by inference, we reply t
 अत्रेति ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+सूत्रव्यावर्त्यां शङ्कामाह- अत्राहेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+कयोरतुल्यत्वात्; सिद्धे ह्यात्मनो देहैकदेशस्थत्वे चन्दनदृष्टान्तो भवति, प्रत्यक्षं तु चन्दनस्यावस्थितिवैशेष्यमेकदेशस्थत्वं सकलदेहाह्लादनं च; आत्मनः पुनः सकलदेहोपलब्धिमात्रं प्रत्यक्षम्, नैकदेशवर्तित्वम्; अनुमेय तदिति यद्युच्येत—न चात्रानुमानं संभवति—किमात्मनः सकलशरीरगता वेदना त्वगिन्द्रियस्येव सकलदेहव्यापिनः सतः, किंवा विभोर्नभस इव, आहोस्विच्चन्दनविन्दोरिवाणोरेकदेशस्थस्येति संशयानतिवृत्तेरिति; अत्रोच्यते—नायं दोषः; कस्मात् ? अभ्युपगमात् । अभ्युपगम्यते ह्यात्मनोऽपि चन्दनस्येव देहैकदेशवृत्तित्वमवस्थितिवैशेष्यम्; कथमिति, उच्यते—हृदि ह्येष आत्मा पठ्यते वेदान्तेषु, "हृदि ह्येष आत्मा" "स वा एष आत्मा हृदि" "कतम आत्मेति योऽयं विज्ञानमयः प्राणेषु हृद्यन्तर्ज्योतिः पुरुषः" इत्याद्युपदेशेभ्यः । तस्माद्दृष्टान्तदार्ष्टान्तिकयोर्वैषम्याद्युक्तमेवैतत्—" अविरोधश्चन्दनवत्" इति ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 इङ्गु सॊल्गिऱाऩ्; "विरोदमिल्लै, सन्दऩम् पोल” ऎऩ्ऱु ऎदु सॊल्लप्पट्टदो, अदु युक्तमिल्लै, तिरुष्टान्दमुम् तार्ष्टान्दिगमुम् समाऩमाय् इल्ला तदिऩाल्। तेहत्तिऩ् ऒरु इडत्तिल् आत्मा इरुक्किऱ तॆऩ्ऱु सित्तमायिरुन्दाल् अल्लवा सन्दऩम् ऎऩ्ऱ तिरुष्टान्दम् पॊरुन्दुम्। सन्दऩत्तिऱ्को इरुप्पिल् विसेषमाऩ ऒरु इडत्तिल् इरुक्कुम् तऩ्मैयुम् पूरा तेहत्तै सन्दोषप् पडुत्तुवदुम् पिरत्यक्षमागत् तॆरिगिऱदु; आत्मावुक्को पूरा तेहत्तिल् एऱ्पडुम् उणर्च्चि मात्तिरम् पिरत्यक्षम्, ऒरु इडत्तिल् इरुक्कुम् तऩ्मै पिरत्यक्षमिल्लै। अदु ऊगिक्कत्तक्कदु, ऎऩ्ऱु सॊऩ्ऩाल्, इव्विषयत्तिल् अऩुमाऩम् सम्बविक्कादु। आत्मावुक्कु पूरा सरीरत्तिलुम् उळ्ळ उणर्च्चि, त्वक् इन्दिरियत्तैप्पोल, सरीरम् पूरावुम् वियाबित्तिरुप्पदि ऩाला, अल्लदु आगासम्बोल् वियाबगमायिरुप् पदिऩाला, अल्लदु सन्दऩ पिन्दुवैप्पोल अणुवाग ऒरु इडत्तिलिरुप्पदिऩाला ऎऩ्ऱ सन्देहम् निविरुत्तियागाददिऩाल्, ऎऩ्ऱु।
@@ -1041,25 +1462,30 @@ This objection, the pūrvapakshin replies, is unfounded 'on account of the ackno
 He who is within the heart, surrounded by the Prāṇas, the person of light, consisting of knowledge.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+How? The answer is: Because this soul is mentioned in the Upaniṣads as existing in the heart, as is evident from such instructions as, “For this Self is (i.e. resides) in the heart” (Pr. III. 6), “That Self, that is such, is in the heart” (Ch. VIII. iii. 3), “Which is the Self? This infinite entity (Puruṣa) that remains identified with the intellect and is in the midst of the organs, the (self-effulgent) light within the heart” (Bṛ. IV. iii. 7). Hence from the absence of any disparity between the illustration and the thing illustrated it is but logical to conclude that no contradiction is involved, as in the case of a drop of sandal paste.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत्रोच्यते — नायं दोषः। कस्मात् ? अभ्युपगमात्। अभ्युपगम्यते हि आत्मनोऽपि चन्दनस्येव देहैकदेशवृत्तित्वमवस्थितिवैशेष्यम्। कथमिति, उच्यते — हृदि ह्येष आत्मा पठ्यते वेदान्तेषु, ‘हृदि ह्येष आत्मा’ (प्र. उ. ३। ६) ‘स वा एष आत्मा हृदि’ (छा. उ. ८। ३। ३) ‘कतम आत्मेति योऽयं विज्ञानमयः प्राणेषु हृद्यन्तर्ज्योतिः पुरुषः’ (बृ. उ. ४। ३। ७) इत्याद्युपदेशेभ्यः। तस्माद्दृष्टान्तदार्ष्टान्तिकयोरवैषम्यात् युक्तमेवैतत् — ‘अविरोधश्चन्दनवत्’ इति ॥ २४ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 शङ्कामिमाम् अपाकरोति  
 अत्रोच्यत इति ।  
 यद्यपि पूर्वोक्ताभिः श्रुतिभिर् अणुत्वं सिद्धम् आत्मनस् तथापि वैभवाच् छ्रुत्य्-अन्तरम् उपन्यस्तम् ॥ २४ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 पूर्वोक्त-श्रुतिभिर् जीवस्याणुत्व-निश्चयाद्धृदिस्थत्व-श्रुतिभिर् एक-देश-स्थत्व-निश्चयाच् च न दृष्टान्त-वैषम्यम् इति परिहार-भागार्थम् आह -  
 अत्रोच्यत इति ॥२४॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **कथम् इति ।**  
 प्रत्यक्षानुमानयोर् अभावाद् आत्मनो देहैक-देश-स्थत्वं निरस्तम् इति शङ्कते -  
@@ -1098,24 +1524,42 @@ He who is within the heart, surrounded by the Prāṇas, the person of light, co
 25. Or on account of (its) quality (viz. intelligence), as in cases of ordinary experience.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+Or owing to (its) quality (viz. intelligence) as in the world.
+
+गुणात् Owing to (its) quality वा or लोकवत् as in the world.
+
+This Sutra gives another argument to show how an atomic soul can have experience throughout the body. In the world we find that a light placed in one corner of a room illumines the whole room. So also the soul, though atomic and therefore occupying a particular portion of the body, may, because of its quality of intelligence, which pervades the whole body, experience pleasure and pain throughout the body.
+</details>
+
 <details><summary>मूलम्</summary>
 
 गुणाद्वा लोकवत् ॥ २५ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+आत्मनोऽणुत्वेऽपि तन्निष्ठज्ञानगुणस्य व्यापकत्वाङ्गीकाराद् व्यापकगुणाद्व्यापि कार्यं भविष्यति लोकवद्, यथा लोके गृहनिष्ठपदीपस्याल्पत्वेऽपि प्रभात्मक(गुण) वशाद् गृहव्यापि प्रकाशादि कार्यं सम्भवति, तद्वदित्यर्थः ।
+ननु गुणिव्यतिरेकेण गुणस्य वृत्तेरन्यत्रादर्शनात् तत् कथमित्याशङ्क्याह—
+
+यथा गुणस्यापि सतो गन्धस्य गुणिव्यतिरेकेण वृत्तिः पुष्पवाटिकापरिसरे पर्यटतः पुंसो गन्धोपलम्भदर्शनात्, तद्वद् गुणिव्यतिरेको ज्ञानस्येत्यर्थः ।
+अधुना ज्ञानेनैवात्मनो देहव्यापित्वमित्यत्र श्रुतिमाह —
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 ये तु सावयवत्वाच् चन्दन-बिन्दोर् अणुसञ्चारेण देह-व्याप्तिर् उपपद्यते न त्वात्मनो ऽनवयवस्याणुसञ्चारः सम्भवी, तस्माद् वैषम्यम् इति मन्यन्ते तान् प्रतीदमुच्यते गुणाद् वा लोक-वद् इति ।  
 तद् विभजते
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 आत्मवत् तद् धर्म-ज्ञानस्याप्यणुत्वं स्वतः, कादाचित्कं तु देह-परिमाणत्वमित्य् उक्त्वा स्वत एव व्यापित्वम् इति मतान्तरम् आह -  
 गुणाद्वेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 अणोर् आत्मनश् चैतन्यं स्वभावतो ऽणुपरिमाणं देहतुल्योपलब्ध्याकार-परिणतम् इत्य् उक्त्वा पक्षान्तरम् आह -  
 गुणाद्वेति ।
@@ -1140,24 +1584,31 @@ That the soul although atomic produces effects extending over the whole body, is
 This Sūtra has the purpose of removing the doubts of those who might object that sandal-ointment, because consisting of parts, may perhaps refresh the entire body by the diffusion of imperceptible particles; that, however, the soul as a mere atom does not possess any parts by means of which it could diffuse itself through the whole body.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Or because the quality of sentience (or intelligence) of the soul is pervasive, therefore, though the soul is atomic, still there is no incongruity if its action (of perception) spreads over the whole body. This is just like what is observed in common life; for instance the light of a gem or a lamp, occupying only a corner of an inner apartment, spreads over the whole apartment and does its work everywhere in the apartment.
+
+It might be objected that since the sandal paste consists of parts, it can produce delight in the whole body by scattering its minute particles; but the atomic soul has no particles through which it can spread over the entire body. Having this misconception in view, the aphorism says, “through the quality of sentience”.
+</details>
+
 <details><summary>मूलम्</summary>
 
 चैतन्यगुणव्याप्तेर्वा अणोरपि सतो जीवस्य सकलदेहव्यापि कार्यं न विरुध्यते — यथा लोके मणिप्रदीपप्रभृतीनामपवरकैकदेशवर्तिनामपि प्रभा अपवरकव्यापिनी सती कृत्स्नेऽपवरके कार्यं करोति — तद्वत्। स्यात् कदाचिच्चन्दनस्य सावयवत्वात्सूक्ष्मावयवविसर्पणेनापि सकलदेह आह्लादयितृत्वम्। न त्वणोर्जीवस्यावयवाः सन्ति, यैरयं सकलदेहं विप्रसर्पेत् — इत्याशङ्क्य ‘गुणाद्वा लोकवत्’ इत्युक्तम् ॥ २५ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यद्यप्य् अणुर् जीवस् तथापि तद् गुणश् चैतन्यं सकल-देह-व्यापि ।  
 यथा प्रदीपस्याल्पत्वेऽपि तद् गुणः प्रभा सकल-गृहोदर-व्यापिनीति ॥ २५ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 वाशब्देन चन्दन-दृष्टान्तापरितोषः सूचितस् तम् आह -  
 स्याद् इति ॥२५॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **चैतन्येति ।**  
 प्रतिज्ञां व्याचष्टे -  
@@ -1174,6 +1625,17 @@ This Sūtra has the purpose of removing the doubts of those who might object tha
 **न त्विति ॥ २५ ॥**  
 जीवस्यापि स्वावयवद् वारा सर्व-देह-विप्रसर्पणम् आशङ्क्य तद् अवयवानाम् अचेतनत्वे तद् अयोगाच् चैतन्ये ऽपि प्रत्येकं चैतन्ये युगपदेकस्यान् एकभोक्त्र्-अधिष्ठितस्य देहस्या-व्यवस्था-पातान् मिलित-चैतन्ये मेलनस्यावयवान् अतिरेकात्तेषां वा चैतन्यान्न जीवस्य स्वावयवैर्देहे विप्रसर्पणम् इति मत्वाह -  
 न त्विति ॥ २५ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+चैतन्यगुणव्याप्तेर्वाणोरपि सतो जीवस्य सकलदेहव्यापि कार्यं न विरुध्यते—यथा लोके मणिप्रदीपप्रभृतीनामपवरकैकदेशवर्तिनामपि प्रभापवरकव्यापिनी सती कृत्स्नेऽपवरके कार्यं करोति—तद्वत् । स्यात्कदाचिच्चन्दनस्य सावयवत्वात्सूक्ष्मावयवविसर्पणेनापि सकलदेह आह्ला-
+
+ग्धत्वादित्याह-अनुमेयं तदित्यादिना ॥ अणुवादी वैषम्यं परिहरतिअत्रोच्यत इत्यादिना ॥ यथा प्रत्यक्षेण चन्दनबिन्दोरेकदेशावस्थानं सिद्धम्, तथागमादात्मनोऽप्येकदेशावस्थानं सिद्धमित्यर्थः ॥
+
+सकलदेहव्यापि कार्यं मतान्तरेणाह-गुणाद्वेति ॥ मतान्तरपरिग्रहे पूर्वत्रापरितोषमाह-स्यात्कदाचिदित्यादिना ॥
+
+भाष्यम् दयितृत्वम् ; न त्वणोर्जीवस्यावयवाः सन्ति, यैरयं सकलदेहं विप्रसर्पेत्— इत्याशङ्क्य “गुणाद्वा लोकवत्” इत्युक्तम् ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1203,12 +1665,17 @@ But how can a quality extend beyond that in which it inheres, and abide elsewher
 The reply to this objection is given in the next Sūtra.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: How again can an attribute exist elsewhere than in the substance (in which it inheres), for the whiteness of a cloth is not seen to exist somewhere other than the cloth?
+</details>
+
 <details><summary>मूलम्</summary>
 
 कथं पुनर्गुणो गुणिव्यतिरेकेणान्यत्र वर्तेत ? न हि पटस्य शुक्लो गुणः पटव्यतिरेकेणान्यत्र वर्तमानो दृश्यते। प्रदीपप्रभावद्भवेदिति चेत् , न; तस्या अपि द्रव्यत्वाभ्युपगमात् — निबिडावयवं हि तेजोद्रव्यं प्रदीपः, प्रविरलावयवं तु तेजोद्रव्यमेव प्रभा इति, अत उत्तरं पठति —
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **कथम् इति ।**  
 उत्तरसूत्रव्यावर्त्यं शङ्कते -  
@@ -1220,7 +1687,7 @@ The reply to this objection is given in the next Sūtra.
 गुणस्य द्रव्य-व्यतिरेक आश्रय-विश्लेषः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **कथम् इति ।**  
 सूत्रान्तरम् अवतारयितुम् आक्षिपति -  
@@ -1247,6 +1714,17 @@ The reply to this objection is given in the next Sūtra.
 अत इति ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकारान्तरानुसरणं किमर्थमित्याकाङ्क्षायां चन्दनदृष्टान्ते अस्वरसं दर्शयति-स्यात्कदाचिदिति । ननु, ज्ञानगुणस्य सर्वशरीरव्याप्त्या सर्वाङ्गीणोपलब्ध्युपपत्तावपि सुखादीनां कथं सर्वाङ्गीणत्वाभ्युपपत्तिरिति चेत्, एवं मन्यते-यथा सिद्धान्ते अन्तःकरणं सङ्कोचविकासशीलं सुखादिपरिणाम्युपेयते, एवमात्मनि ज्ञानाख्यो गुणः सङ्कोचविकासशीलः सुखादिपरिणाम्युपेयत इति तस्य सुखाद्यात्मना सर्वाङ्गीणविकासादिकमुपपद्यते ।
+तेजोद्रव्यमेव प्रभेत्यत उत्तरं पठतीति । यद्यप्येकदेशिना ज्ञानस्य संकोचादिपरिणामाभ्युपगमात् तदपि प्रभावत् द्रव्यमेवेत्यपि वक्तुं शक्यम् । गुणत्वव्यवहारस्तु तस्यात्मपरतन्त्रतामात्रेण, तथापि गुणस्य द्रव्यश्लेषो नास्तीति तार्किककपरिभाषा अप्रयोजिकैवेति प्रदर्शयितुं गुणत्वमुपेत्यैव परिहरति-
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+कथं पुनर्गुणो गुणिव्यतिरेकेणान्यत्र वर्तेत ? न हि पटस्य शुक्लो गुणः पटव्यतिरेकेणान्यत्र वर्तमानो दृश्यते । प्रदीपप्रभावद्भवेदिति चेत्, न; तस्या अपि द्रव्यत्वाभ्युपगमात्—निविडावयवं हि तेजोद्रव्यं प्रदीपः, प्रविरलावयवं तु तेजोद्रव्यमेव प्रभेति, अत उत्तरं पठति—
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 कुणम् ऎऩ्बदु कुणत्तैयुडैयदै विट्टु वेऱाग वेऱु इडत्तिल् ऎप्पडि इरुक्क मुडियुम्? वस्ति रत्तिऩुडैय वॆळुप्पु कुणम् वस्तिरत्तिऱ्कु वेऱाग वेऱॆङ्गेयुम् इरुप्पदागक् काणप्पडुवदिल्लैये। तीबत्तिऩ् वॆळिच्चम् पोल् इरुक्कलाम् ऎऩ्ऱाल् सरि यल्ल, अदऱ्कुम् तिरवियत्तऩ्मै ऒप्पुक्कॊळ्ळप्पडुगिऱ पडियाल्। नॆरुङ्गिऩ अवयवङ्गळोडु कूडिऩ तेजो तिरवियम् तीबम्; नऩ्गु सिदऱियुळ्ळ अवयवङ्गळोडु कूडिऩ तेजो तिरवियमे वॆळिच्चम् ऎऩ्बदिऩाल्, \_ इदऱ्कु पदिल् सॊल्गिऱार्।
@@ -1270,7 +1748,7 @@ The reply to this objection is given in the next Sūtra.
 व्यतिरेको गन्धवत् ॥ २६ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 एतद् अपि शङ्काद् वारेण दूषयित्वा दृष्टान्तान्तरमाह  
 व्यतिरेको गन्धवत् ।
@@ -1302,7 +1780,7 @@ The objection that odour also separates itself from its substance only with the 
 यथा गुणस्यापि सतो गन्धस्य गन्धवद्द्रव्यव्यतिरेकेण वृत्तिर्भवति, अप्राप्तेष्वपि कुसुमादिषु गन्धवत्सु कुसुमगन्धोपलब्धेः। एवमणोरपि सतो जीवस्य चैतन्यगुणव्यतिरेको भविष्यति। अतश्चानैकान्तिकमेतत् — गुणत्वाद्रूपादिवदाश्रयविश्लेषानुपपत्तिरिति। गुणस्यैव सतो गन्धस्य आश्रयविश्लेषदर्शनात्। गन्धस्यापि सहैवाश्रयेण विश्लेष इति चेत् , न; यस्मान्मूलद्रव्याद्विश्लेषः तस्य क्षयप्रसङ्गात्। अक्षीयमाणमपि तत्पूर्वावस्थातो गम्यते। अन्यथा तत्पूर्वावस्थैर्गुरुत्वादिभिर्हीयेत ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ननु विश्लिष्टावयवानाम् अल्पत्वाद् द्रव्य-क्षयो न भातीत्यत आह -  
 अक्षीयमाणम् अपीति ।  
@@ -1310,7 +1788,7 @@ The objection that odour also separates itself from its substance only with the 
 विमतमविश्लिष्टावयवम् , पूर्वावस्थातो गुरुत्वाद्य्-अपचय-हीनत्वात् , सम्मतवदिति भावः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यथेति ।**  
 दृष्टान्तं व्याचष्टे -  
@@ -1345,6 +1823,15 @@ The objection that odour also separates itself from its substance only with the 
 अक्षीयमाणम् इति ।  
 तथात्वेनानुभूयमानम् इति यावत् ।  
 विमतमवियुक्तावयवं, पूर्वावस्थातो गुरुत्वाद्य्-अपचय-हीनत्वात् , संमतवद् इत्यर्थः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+यथा गुणस्यापि सतो गन्धस्य गन्धवद्द्रव्यव्यतिरेकेण वृत्तिर्भावति, अप्राप्तेष्वपि कुसुमादिषु गन्धवत्सु कुसुमगन्धोपलब्धेः; एवमणोरपि सतो जीवस्य चैतन्यगुणव्यतिरेको भविष्यति । अतश्चानैकान्तिकमेतत्—गुणत्वाद्रूपादिवदाश्रयविश्लेषानुपपत्तिरिति, गुणस्यैव सतो गन्धस्याश्रयविश्लेषदर्शनात् । गन्धस्यापि सहैवाश्रयेण विश्लेष इति चेत्, तन्न; यस्मान्मूलद्रव्याद्विश्लेषः तस्य क्षयप्रसङ्गात्; अक्षी-
+
+सूत्रान्तरमवतारयितुमुक्रमक्षिप्तति—कथं पुनरिति ॥ चैतन्यं न गुणिनोऽन्यत्र वर्तते, गुणत्वात्, शौक्ल्यवदित्यर्थः ॥
+
+अनैकान्तिकत्वाभिधानेन परिहरति—व्यतिरेको गन्धवदिति ॥ गन्धस्यापि पक्ष[सपक्ष]त्वान्नानौकान्तिकत्वमित्याह-गन्धस्यापि सहैवेति॥ अणुवादी परिहरति-तन्न यस्मादिति॥ यथैकत्वं चा[कतन्त्व]पचये पटस्यापक्षयः[पचयः] पूर्वपरिमाणादिहानिर्वा भवति तथा स्यादित्यर्थः। पूर्वपरिमाणादिहानिः भवेत्येव,
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1382,7 +1869,7 @@ This we cannot admit, because the atoms are suprasensible, and because in some c
 स्यादेतत् — गन्धाश्रयाणां विश्लिष्टानामवयवानामल्पत्वात् सन्नपि विशेषो नोपलक्ष्यते। सूक्ष्मा हि गन्धपरमाणवः सर्वतो विप्रसृता गन्धबुद्धिमुत्पादयन्ति नासिकापुटमनुप्रविशन्त इति चेत् , न; अतीन्द्रियत्वात्परमाणूनाम् , स्फुटगन्धोपलब्धेश्च नागकेसरादिषु। न च लोके प्रतीतिः — गन्धवद्द्रव्यमाघ्रातमिति; गन्ध एव आघ्रात इति तु लौकिकाः प्रतियन्ति ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **स्याद् एतद् इति ।**  
 क्षयस्यातिसूक्ष्मतयानुपलभ्यमान-क्षयम् इति शङ्कते  
@@ -1399,7 +1886,7 @@ This we cannot admit, because the atoms are suprasensible, and because in some c
 शेषम् अतिरोहितार्थम् ॥ २६ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **स्याद् एतद् इति ।**  
 शङ्कते -  
@@ -1418,7 +1905,7 @@ This we cannot admit, because the atoms are suprasensible, and because in some c
 अतो गन्धस्य पुष्पादि-स्थस्यैव गुण-व्यतिरेको वाच्य इति भावः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **स्याद् इति ।**  
 हेतोर् अन्यथा-सिद्धिर् इति शङ्कते -  
@@ -1450,6 +1937,11 @@ This we cannot admit, because the atoms are suprasensible, and because in some c
 गन्ध इति ।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् किंत्वल्पत्वान्नोपलभ्यत इत्याह-स्यादेतदिति ॥ तर्हि परमाणुरूपाप्रत्यक्षत्ववत् गन्धोऽपि प्रत्यक्षो न स्यादित्याह-नानीन्द्रियत्वादिति ॥ किं च भवन्नपि गन्धोपलम्भः स्फुटो न स्यात् ; भवति च नागकेसरादिषु पुष्पविशेषेषु; ततो न गन्धवन्तः परमाणवः समायान्ति वाताहता इत्यर्थः । किं च द्रव्यगमनकल्पनं नानुभवारूढमपीत्याह-न च लोक इति ॥ यद्यनुभवाभावेऽप्यनुमीयते, तदानुभवबाध एव भवतीत्याह-रूपादिष्वित्यादिना ॥ अन्यथातिप्रसङ्गोऽपि भवतीत्याह-न हि रस इति ॥ तस्मादनुभवानुसारेण गन्धस्य गुणिं विनापि वृत्तेश्चैतन्यस्यापि वृत्तिसंभवाद्दणुपरिमाणत्वेऽपि सकलशरीरवेदनानुसन्धानं न विरुध्यत इति स्थितम् ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 इदु इरुक्कलाम्: कन्दत्तिऱ्कु आसिरयमायिरुन्दु पिरिन्दु पोगुम् अवयवङ्गळ् अल्बमायिरुप्पदाल्, वित्तियासम् इरुन्दुम् तॆरियविल्लै। सूक्ष्ममायुळ्ळ कन्दबरमाणुक्कळ् ऎल्ला पक्कत्तिलुम् परवि मूक्कु नुऩियिल् नुऴैन्दु कन्दम् ऎऩ्ऱ ऎण्णत्तै उण्डु पण्णुगिऩ्ऱऩ ऎऩ्ऱाल् सरियल्ल। परमाणुक्कळ् इनदिरि यङ्गळुक्कु ऎट्टाददिऩालुम्, नागगेसरम् मुदलियदु कळिल् तॆळिवाग कन्दत्तिऩ् अऱिवु एऱ्पडुवदालुम् मेलुम् उलगत्तिल् कन्दमुळ्ळ तिरवियम् मुगरप्पट्टदु ऎऩ्ऱ उणर्च्चि किडैयादु; आऩाल् कन्दम्दाऩ् अऱियप्पट्टदु ऎऩ्ऱु उलगत्तार् ऎण्णुगिऱार्गळ्।
@@ -1477,7 +1969,7 @@ The objection that, because we do not perceive colour and so on to extend beyond
 रूपादिष्वाश्रयव्यतिरेकानुपलब्धेर्गन्धस्याप्ययुक्त आश्रयव्यतिरेक इति चेत् , न; प्रत्यक्षत्वादनुमानाप्रवृत्तेः। तस्मात् यत् यथा लोके दृष्टम् , तत् तथैव अनुमन्तव्यं निरूपकैः, नान्यथा। न हि रसो गुणो जिह्वयोपलभ्यत इत्यतो रूपादयोऽपि गुणा जिह्वयैवोपलभ्येरन्निति नियन्तुं शक्यते ॥ २६ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **रूपेति ।**  
 गन्धो न गुणिविश्लिष्टः गुणत्वात् , रूपवद् इति शङ्कते -  
@@ -1488,7 +1980,7 @@ The objection that, because we do not perceive colour and so on to extend beyond
 नेति ॥२६॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **रूपेति ।**  
 गन्धो नाश्रयाद् अन्यत्र वर्तते, गुणत्वात् , रूपादिवदित्य् अनुमानान् नेदं व्यभिचार-स्थलम् इति शङ्कते -  
@@ -1526,18 +2018,44 @@ The objection that, because we do not perceive colour and so on to extend beyond
 27. And thus (scripture also) declares.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+Thus also (the Sruti) declares.
+
+तथा Thus च also दर्शयति (the Sruti) shows or declares.
+
+The Sruti also declares that it is by the quality of intelligence that the atomic soul pervades the whole body. For instance, it says: "Just so has the intelligent self penetrated this body up to the very hairs and the finger nails" (Kau. 4. 20).
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा च दर्शयति ॥ २७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+हृदयायतनत्वमणुपरिमाणत्वं चात्मनोऽभिधाय तस्यैव ऽआ लोमभ्य आ नखाग्रेभ्यःऽ (छा. ८.८.१) इति श्रुतिर्ज्ञानेन समस्तशरीरव्यापित्वं दर्शयतीत्यर्थः ॥ तत्रैव हेत्वन्तरमाह —
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+यथा लोके दीपादिः स्वगुणेन प्रभया संबद्धं भासयति तथा जीवोऽपि चैतन्यगुणेन देहव्यापकेन संबद्धं सुखादीति भावः ।
+ननु चैतन्यगुणस्य जीव एव समवायात्पादाद्यवच्छिन्नसुखादिभिः संबन्धासंभवः । प्रभावत्तेजोविशेषो न गुणस्तत्राऽऽह-
+
+यथा गन्धसंबद्धे घ्राणे गन्धसमवायस्य व्यतिरेकस्तथा चैतन्यसंबद्धेऽपि सुखादौ तत्समवायस्य । तथा च स्वसंयुक्तसमवायेन यथा गन्धस्य घ्राणं ग्राहकं तथा विषयविषयिभावेन चैतन्यं सुखादेर्व्यवहारजनकमिति तस्य तत्रासमवायेऽपि न क्षतिरिति भावः ।
+नन्वेवं जीवस्यैव विषयतासंबन्धः सुखादौ कुतो नाभ्युपेयते तत्राऽऽह-
+
+नेदमस्माभिः कल्प्यते किंतु हृदायतनत्वाणुत्वे उपक्रम्य ऽ आ लोमभ्य आ नखाग्रेभ्यः ऽ [ छा० ८ ।
+कुतः श्रुतेस्तथाऽर्थनिर्णयस्तत्राऽऽह-
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 आत्मनश् चैतन्य-गुणेनैव देह-व्याप्तिर् इत्य् अत्र श्रुतिम् आह सूत्र-कारः -  
 तथा च दर्शयतीति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 गन्धस्य गुणिनं विनापि वृत्तेश् चैतन्यस्यापि तद् योगाद् अणुत्वे ऽपि देह-व्यापिकार्य-सिद्धिर् इत्य् उक्तम् ।  
 इदानीं चैतन्येनैवात्मनो देह-व्याप्तिर् इत्य् अत्र श्रुतिम् आह -  
@@ -1557,21 +2075,36 @@ The objection that, because we do not perceive colour and so on to extend beyond
 Scripture also, after having signified the soul's abiding in the heart and its atomic size, declares by means of such passages as 'Up to the hairs, up to the tips of the nails' (Kau. Up. IV, 20; Br̥. Up. I. 4, 7), that the soul pervades the entire body by means of intelligence which is its quality.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+After stating that the soul resides in the heart and that it has the size of an atom the Upaniṣad shows in the text, "up to the tip of the hair, up to the tip of the nail" (Ch. VIII. viii. 1, Bṛ. I. iv. 7, Kau. IV. 20), that through the quality of sentience, that very soul pervades the whole body.
+</details>
+
 <details><summary>मूलम्</summary>
 
 हृदयायतनत्वमणुपरिमाणत्वं च आत्मनः अभिधाय तस्यैव ‘आ लोमभ्य आ नखाग्रेभ्यः’ (छा. उ. ८। ८। १) इति चैतन्येन गुणेन समस्तशरीरव्यापित्वं दर्शयति ॥ २७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 तद् व्याचष्टे -  
 हृदयेति ॥२७॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 सूत्रं व्याचष्टे -  
 हृदयेति ॥ २७ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+चैतन्येन गुणेनेति । अणोर्हृदायतनस्य स्वत एव लोमनखाग्रव्याप्तेरसम्भवादिति भावः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+हृदायतनत्वमणुपरिमाणत्वं चात्मनोऽभिधाय तस्यैव “आ लोमभ्य आ नखाग्रेभ्यः” इति चैतन्येन गुणेन समस्तशरीरव्यापित्वं दर्शयति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1597,12 +2130,24 @@ Scripture also, after having signified the soul's abiding in the heart and its a
 पृथगुपदेशात् ॥ २८ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ऽप्रज्ञया शरीरं समारुह्यऽ (कौ. ३.६) इत्यात्मज्ञानयोः कर्तृकरणभावेन पृथगुपदेशाद् गुणद्वारास्य शरीरव्यापित्वं गम्यते । तथा च व्यापकं ज्ञानं जीवस्त्वणुरित्यणुत्वश्रुत्या सर्वगतत्वश्रुतेर्विरोध इति पूर्वः पक्षः ।
+सिद्धान्तस्तु —
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+‘प्रज्ञया शरीरं समारुह्य’ [कौषी० ३।६] इति श्रुत्या वक्तुर्जीवात्पृथक्त्वेन प्रज्ञाशब्देन करणचैतन्यस्य निर्देशात् ।
+जीवाणुत्वं प्रत्याह-
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 निगद-व्याख्यातम् अस्य भाष्यम् ॥ २८ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 तत्रैव श्रुत्य्-अन्तरार्थं सूत्रम् -  
 पृथग् इति ।  
@@ -1610,7 +2155,7 @@ Scripture also, after having signified the soul's abiding in the heart and its a
 एतं चैतन्य-गुण-व्याप्ति-गोचरमभिप्रायम् ॥२८॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 चैतन्य-गुणेनात्मनो देह-व्याप्तौ हेत्वन्तरम् आह -  
 पृथग् इति ।
@@ -1640,7 +2185,7 @@ From the passage 'Having by knowledge taken possession of the body' which repres
 ‘प्रज्ञया शरीरं समारुह्य’ (कौ. उ. ३। ६) इति च आत्मप्रज्ञयोः कर्तृकरणभावेन पृथगुपदेशात् चैतन्यगुणेनैव अस्य शरीरव्यापिता गम्यते । ‘तदेषां प्राणानां विज्ञानेन विज्ञानमादाय’ (बृ. उ. २। १। १७) इति च कर्तुः शारीरात्पृथग्विज्ञानस्योपदेशः एतमेवाभिप्रायमुपोद्बलयति। तस्मादणुरात्मेति ॥ २८ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **प्रज्ञयेति ।**  
 सूत्रं व्याचष्टे -  
@@ -1653,6 +2198,17 @@ From the passage 'Having by knowledge taken possession of the body' which repres
 **तस्माद् इति ॥ २८ ॥**  
 एतम् एवाभिप्रायं चैतन्येनात्मनो देह-व्यापित्व-विषयं बाघकाभावं साधक-भावं च परामृश्य पूर्वपक्षमुपसंहरति -  
 तस्माद् इति ॥ २८ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+नन्वात्मप्रज्ञयोः पृथगुपदेशमात्रेण कथं गुणेनैव व्यापित्वं सिध्यतीत्याशङ्क्य नात्र पृथगुपदेशमात्रं हेतुः, अपि तु प्रज्ञायाः शरीरसमारोहणरूपायां व्याप्तौ करणत्वेन पृथगुपदेशो हेतुर्विवक्षित इत्याह- प्रज्ञया शरीरमिति । तदेषां प्राणानामिति । स्वापकाले प्राप्ते स्वप्नदशायां विज्ञानेन स्वधर्मेण प्राणानामिन्द्रियाणां विज्ञानशक्तिं गृहीत्वा विज्ञानपरिशेषेणैवेन्द्रियकवृत्तित्वमपाद्येति यावत् । ऽय एषोऽन्तर्हृदय आकाशस्तस्मिञ्छेतेऽ इति वाक्यशेषः। नन्वत्र वाक्ये ज्ञानगुणेनात्मनो व्याप्तिरिति न प्रतिपादितमत आह-एतमेवाभिमायामिति । अनेन वाक्येनात्मनो
+ज्ञानाख्यः कश्चित् गुणः करणभूतोऽस्तीति सिध्यति । तथा च तेनैव सर्वशरीरव्याप्त्यादिकमपि सिध्यतीत्यर्थाल्लभ्यत इत्यर्थः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+“प्रज्ञया शरीरं समारुह्य” इति चात्मप्रज्ञयोः कर्तृकरणभावेन पृथगुपदेशाच्चैतन्यगुणेनैवास्य शरीरव्यापिता गम्यते । “तदेषां प्राणानां विज्ञानेन विज्ञानमादाय” इति च कर्तुः शारीरात्पृथग्विज्ञानस्योपदेश एतमेवाभिप्रायमुपोद्बलयति । तस्मादणुरात्मेति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1678,7 +2234,7 @@ The reply to all this is as follows.
 एवं प्राप्ते, ब्रूमः —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 तद् अनुवादेन सिद्धान्तं सूत्रयति -  
 एवम् इति ।
@@ -1702,9 +2258,30 @@ The reply to all this is as follows.
 29. But it is designated thus (i.e. as atomic), on account of its having for its essence the qualities of that (i.e. the buddhi); as in the case of the intelligent Self (i.e. Brahman).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+But that declaration (as to the atomic size of the soul) is on account of its having for its essence the qualities of that (viz. the Buddhi), even as the Intelligent Lord (Brahman, which is all-pervading, is declared to be atomic).
+
+तद्गुणसारत्वात् On account of its having for its essence the qualities of that (viz. the Buddhi) तु but तद्व्यपदेशः that declaration (as to its atomic size) प्राज्ञवत् even as the Intelligent Lord (is declared to be atomic).
+
+The word 'but' refutes all that has been said in Sutras 19-28, and decides that the soul is all-pervading, because the all-pervading Brahman Itself is said to have entered the universe as the individual soul, which again is stated to be identical with It. How then is the soul declared to be atomic? Such declarations are on account of its preponderating in the qualities of the Buddhi (intellect) so long as it is imagined to be connected with the latter and in bondage. Passing out, going, and coming are qualities of the Buddhi and are only imputed to the individual soul. For the same reason also, i.e. limitation of the intellect, is the Âtman regarded as atomic. It is like imagining the all-pervading Lord as limited for the sake of Upâsanâ, devout meditation.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तद्गुणसारत्वात्तु तद्व्यपदेशः प्राज्ञवत् ॥ २९ ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+तुशब्दः पूर्वपक्षव्यावृत्त्यर्थः । नैवाणुर्जीवः सर्वगतस्यैव ब्रह्मणो जीवभावेन प्रवेशश्रवणात् तादात्म्योपदेशाच्च । कथं तर्हि जीवेऽणुत्वव्यपदेशः, तद्गुणसारत्वात् तस्या बुद्धेर्गुणा अणुत्वोत्क्रान्तिगत्यागतिसुखदुःखादयः, ते गुणाः सारं प्रधानं यस्य जीवस्य स तथा, तस्य भावस्तत्त्वं, तस्मात् तद्व्यपदेशोऽणुत्वादिव्यपदेशः न स्वाभाविकः प्राज्ञवद्, यथा प्राज्ञस्य परमात्मनः सगुणोपासनेषु दहराद्युपाधिवशादणुत्वादिकं व्यपदिश्यते तद्वदित्यर्थः ।
+नन्वात्मन्यणुत्वादिसंसारस्य बुद्ध्युपाधिकत्वे कदाचित् बुद्ध्या वियोगे संसारो न स्यादित्यत आह –
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+यथा हृदयाकाशदहरत्वमादाय प्राज्ञस्येशस्य दहरत्वे व्यपदेशो ‘दहरोऽस्मिन्नन्तराकाशः’ [छा०८।
+ननु चेदुपाधिगतसंसार एव जीवस्य तर्ह्युपाधिना कदाचिद्वियोगे बन्धदशायामपि संसारो न प्रतीयते तत्राऽऽह-
 </details>
 </details>
 
@@ -1739,7 +2316,7 @@ On that view all the statements about the all-pervadingness of the soul made in 
 तुशब्दः पक्षं व्यावर्तयति। नैतदस्ति — अणुरात्मेति। उत्पत्त्यश्रवणात् परस्यैव तु ब्रह्मणः प्रवेशश्रवणात् तादात्म्योपदेशाच्च परमेव ब्रह्म जीव इत्युक्तम्। परमेव चेद्ब्रह्म जीवः, तस्माद्यावत्परं ब्रह्म तावानेव जीवो भवितुमर्हति। परस्य च ब्रह्मणो विभुत्वमाम्नातम्। तस्माद्विभुर्जीवः। तथा च ‘स वा एष महानज आत्मा योऽयं विज्ञानमयः प्राणेषु’ (बृ. उ. ४। ४। २२) इत्येवंजातीयका जीवविषया विभुत्ववादाः श्रौताः स्मार्ताश्च समर्थिता भवन्ति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तुशब्द इत्य् आदिना ।**  
 तत्रात्माणुत्व-विभुत्व श्रुतीनां विरोधाद् अप्रामाण्य-प्राप्तावणुत्वं जीवस्य विभुत्वम् ईश्वरस्येत्य् अविरोध इत्य् एकदेशिपक्षो दर्शितः ।  
@@ -1768,7 +2345,7 @@ On that view all the statements about the all-pervadingness of the soul made in 
 नेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तुशब्द इति ।**  
 तद् अक्षरार्थम् आह -  
@@ -1802,6 +2379,20 @@ On that view all the statements about the all-pervadingness of the soul made in 
 तत्त्वमस्यादिप्रधान-वाक्याज्जीवस्य महत्त्वं तद् अणुत्वार्थ-गुण-भूत-वाक्यानां श्रुति-लिङ्गानां च तद् विरोधाद् औपाधिकार्थत्व-सिद्धेर् इति भावः ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+तथा च स वा एष महानज आत्मेति । यथा च यावन्मुक्ति जीवब्रह्मणोर्भेदः, मुक्तौ त्वभेद इत्येकदेशिप्रक्रिया, शरीरवाचकानां शरीरिपर्यन्तत्वव्युत्पत्तिश्च निर्मूला , तथा प्रथमाध्याय एव विवेचितम् । अपि चेह प्राणेषु हृदीत्यादिजीवलिङ्गानुसारेण योऽयं विज्ञानमय इत्युपक्रमगतजीवपरवाक्यसाम्येन चास्य वाक्यस्य जीवपरत्वमेव वक्तव्यम् । तत्र सर्ववशित्वादिप्रतिपादनं तु ब्रह्माभेदविवक्षयेति ऽसुषुप्त्युत्क्रान्त्योर्भेदेनेऽत्यत्र प्रतिपादितम् । अतः स वा एष महानज इति न परमेश्वरस्य महत्त्वं प्रतिपादयति । कण्टकतोदनेऽपीति । यदि हि त्वगात्मसंयोगस्य दुःखादिकारणस्य त्वग्द्वारा कृत्स्नशरीरव्यापितया जाह्नवीह्रदनिमज्जनादिस्थले सर्वाङ्गीणसुखादिकं समर्थ्येत, तथासति कण्टकत्वक्संयोगस्यापि दुःखनिमित्तस्य त्वग्द्वारा कृत्स्नशरीरव्यापितया सर्वाङ्गीणवेदना स्यात् । अतो यदवच्छेदेनात्मन इष्टानिष्टवस्तुसंयोगः, तदवच्छेदेनैव शरीरे सुखदुःखाद्युत्पत्तिस्समर्थनीया । तथाभ्युपगमे तु नाणुवादिनो जाह्नवीह्रदनिमज्जनस्थले सर्वाङ्गीणसुखोत्पत्तिस्समर्थयितुं शक्यते । अणोरात्मनः सर्वाङ्गावच्छेदेन जाह्नवीजलसंयोगासम्भवादिति भावः । बुद्धेर्गुणेनेति ! आराग्रमात्रत्वस्यावरत्वस्य च जीवगतस्य बुद्धिगुणाराग्रमात्रत्वावरत्वोपाधिकतया बुद्धेर्गुणेनेति व्यपदेशः । आत्मसत्ताधीनत्वाच्च आत्मगुणेनेति व्यवहारः । चक्षुराद्यनवगाह्यत्वेनेति । ऽन चक्षुषा गृह्यते नापि वाचा नान्यैर्देवैस्तपसा कर्मणा वा । ज्ञानप्रसादेन विशुद्धसत्त्वस्ततस्तु तं पश्यते निष्कलं ध्यायमानः । एषोऽणुरात्मा चेतसा वेदितव्यऽ इति पाठक्रमः । ततश्च ऽयस्मिन् प्राणः पञ्चधा संविवेशेऽति जीवलिङ्गं भेदाभिप्रायम् । अतोऽणुत्वव्यपदेशोऽन्तःकरणोपाधिक एव । अत ऽएवेषोऽणुरात्मा चेतसा वेदितव्यऽ इति मन्त्रे उत्तरार्धे ऽप्राणैश्चित्तं सर्वमोतं प्रजानां यस्मिन्विशुद्धे विभवत्येष आत्मेऽ ति विशुद्धेऽन्तःकरणे आत्मनो व्यापकत्वं दर्शयति । विपूर्वस्य भवेतेर्व्याप्त्यर्थत्वात् । यथा प्राज्ञस्य परमात्मन इति । यथा हि परमात्मनोऽणीयस्त्वम् ऽअणीयान् व्रीहेर्वेऽत्यादौ श्रूयते, एवमुत्क्रान्तिरपि श्रूयते - ऽतद्यथानःसुसमाहितमुत्सर्जद्यायादेवमेवायमात्मा प्राज्ञेनात्मनान्वारूढ उत्सर्जन् यातीऽ ति हि जीवेन सह प्राज्ञशब्दोदितपरमात्मन उत्क्रान्तिराम्नाता । तथा ‘गुहां प्रविष्टावि’ त्यादौ परमात्मनो गुहाप्रवेशोऽप्याम्नातः । न ह्येतत्सर्वं मुख्यमात्मनि सम्भवति । यदि तु परमात्मनोऽणुत्वाभ्युपगमे तस्य सर्वोपादानत्वं न सम्भवतीति तदौपाधिकमुपेयते, तर्हि जीवस्यापि सर्वाङ्गीणसुखादिकमणुत्वे न सम्भवतीति तदौपाधिकमस्तु । ननु, सिद्धान्ते न सुखादिकं जीवस्य धर्मः, अपि त्वन्तःकरणस्य । एकदेशिमतेऽपि आत्मधर्मभूतनित्यज्ञानधर्मः। तयोश्च सङ्कोचविकासशीलतया सर्वाङ्गीणविक्रासे तादृक्सुखादिकमणोरपि जीवस्योपपद्यत इति चेत्, अहं सुखीत्यात्मधर्मतया प्रतीयमानं सुखादिकं अन्तःकरणादेर्धर्म इति आत्मनो निर्विकारत्वसमर्थनाय वक्तव्यम् । तथासति ब्रह्मैक्याय जीवस्यानन्त्यमुपेयमित्यणुत्वादिव्यादा अप्यौपाधिका एवोपगन्तव्याः । अपि चाणोरीश्वरस्य सर्वोपादानत्वमुपपद्यत एव । न हि निर्विकारस्य परमात्मनः साक्षात् परिणामित्वमेकदेशिना वक्तुं शक्यम् । अपि तु तच्छक्तिभूतमायाया विकारित्वं, परमात्मनस्तु विकारिमायाधारतयोपादानत्वमुपेयम् । ततश्चाणुत्वेऽपि परमात्मनो जीवस्येव सङ्कोचविकासशीलस्वधर्मभूतज्ञानं प्रति दीपप्रभान्यायेन परिणामिमायां प्रति आधारतोपपत्तेः सर्वोपादानत्वसिद्ध्यर्थं महत्त्वस्याप्यनपेक्षणात् । यदि तु सिद्धान्तानुसारेण सर्वाधिष्ठानत्वं सर्वोपादानत्वं विकाराव्यापिन आत्मनो न सम्भवतीत्युच्यते, तथासत्यहं सुखीति प्रतीत्यात्मन्यपि सुखाद्यधिष्ठानत्वस्यावश्यकतया अव्यापिनस्तदसम्भवात् तस्यापि विभुत्वमुपेयमेव । अतो जीवविभुत्वप्रतिपादकानां वचनानां जीवब्रह्मैक्योपपादनायाम्नातानामन्यथानेतुमशक्यतया अणुत्वादिवादा औपाधिका एव व्याख्येयाः । न च तेषाम् औपाधिकत्वाभ्युपगमे ‘तमुत्क्रामन्तं प्राणोऽनूत्क्रामति प्राणमनूत्क्रामन्तं सर्वे प्राणा अनूत्क्रामन्ती’ति प्राणोत्क्रान्तिव्यतिरेकेण पृथगुत्क्रान्त्याम्नानमनुपपन्नं स्यात् । न हि विभोर्जीवस्य स्वातन्त्र्येणोत्क्रान्तिस्सम्भवतीति वाच्यम् । न ह्यत्र विशुद्धस्यैव जीवस्य तमुत्क्रामन्तमित्युत्क्रान्तिराम्नायते, अपि तु बुद्धिविशिष्टस्यैव । प्राणोऽनूत्क्रामतीति उत्तरवाक्ये प्राणवायोर्बाहेन्द्रियाणामेव च ग्रहणोपपत्तेः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+तुशब्दः पक्षं व्यावर्तयति । नैतदस्ति—अणुरात्मेति; उत्पत्त्यश्रवणाद्धि परस्यैव तु ब्रह्मणः प्रवेशश्रवणत्तादात्म्योपदेशाच्च परमेव ब्रह्म
+
+पुनश्चैतन्ये̍नैव सकलकलेवराकल्पनं कल्पयति सूत्राभ्याम्—तथा चेत्यादिना ॥ प्राणानां चक्षुरादीनाम् ; विज्ञानं ग्राहकशक्तिम्; विज्ञानेनादायेत्यपि चैतन्ये̍नैवानुसन्धानं द्रढयतीर्थः ॥
+
+सिद्धान्तसूत्रगतं तुशब्दं व्याचष्टे—तुशब्द इत्यादिना ॥ न केवलं सर्वगतब्रह्माभेदात् जीवस्य स्वाभाविकं सर्वगतत्वम्, श्रुतिस्मृतिप्रामाण्यादपीत्याह-
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 “आऩाल्” ऎऩ्ऱ सप्तम् पक्षत्तै मऱुक्किऱदु। आत्मा अणु ऎऩ्ऱ इदु इल्लैयॆऩ्ऱु। उत्पत्ति सॊल्लप्पडाददिऩालुम् परबिरह्मत्तिऱ्के पिरवेसम् सॊल्लप्पट्टिरुप्पदिऩालुम्, अदे स्वरूबमॆऩ्ऱु उबदेसिप्पदिऩालुम्, परबिरह्मम्दाऩ् जीवऩ् ऎऩ्ऱु सॊल्लप्पट्टदु। परबिरह्ममे जीवऩ् ऎऩ्ऱिरुन्दाल् अदिऩाल् परबिरह्मम् ऎव्वळवो अव्वळवे जीवऩुम् इरुक्कवेण्डियदु न्यायम्। परबिरह्मत्तिऱ्को वियाबगत्तऩ्मै सॊल्लप्पट्टिरुक्किऱदु; अदिऩाल् जीवऩुम् वियाबगऩ्। अप्पडियाऩाल् ताऩ् “पिराणऩ् कळिल् ऎन्द इवऩ् विज्ञानमयऩो, अन्द इन्द आत्मा पॆरियवर्, पिऱप्पऱ्ऱवर्" (पिरुहत्। IV। ४-२२) ऎऩ्बदु पोलुळ्ळ जीवविषयमाग वियाबगत्तऩ्मैयैच् चॊल्गिऱ वेदत्तिलुळ्ळदुम् स्मिरुदिगळिल् उळ्ळदुमाऩ वार्त्तैगळ् समर्त्तऩम् सॆय्यप्पट्टदाग आगिऩ्ऱऩ।
@@ -1827,12 +2418,17 @@ Nor again could the soul, if it were of atomic size, experience sensations exten
 Nor again is it possible that a quality of an atom should diffuse itself beyond the atom. For qualities occupy the same place with the substances of which they are qualities, and a quality not abiding in its substance would no longer be a quality. Concerning the light emitted from a lamp we have already shown that it is, not a quality, but rather a different kind of substance.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The word "but" overrules the opposing point of view. It is not a fact that the soul is atomic. It has been said that the soul is none other than the supreme Brahman, for there is no mention of its origin in the Vedas, while the entry of the supreme Brahman is mentioned there and the identity of the two is taught. Now if the individual soul be none other than the supreme Brahman, then the soul should have the same magnitude as the supreme Brahman; and as it is mentioned in the scripture that the supreme Brahman is omnipresent, so the soul also must be omnipresent. Thus only will those statements stand vindicated that are made in such texts of the Vedas and Smṛtis about the omnipresence of the soul as: "That Self is great and birthless which remains identified with the intellect and in the midst of the organs" (Bṛ. IV. iv. 22). Moreover, it does not stand to reason that an atomic soul should have a feeling of pain all over the body. Opponent: This can be so owing to its contact with the organ of touch. Vedāntin: No, for in that case, even when a thorn pricks the skin, one should feel the pain all over the body, since the contact between the thorn and the skin is a contact with the skin as a whole, which spreads over the whole body. But as a matter of fact, a man pricked by a thorn under the foot feels the pain in the sole of the foot only. It is not also possible for any quality of the atom to spread out (beyond the substratum), since the quality exists where its substance is.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न च अणोर्जीवस्य सकलशरीरगता वेदनोपपद्यते। त्वक्सम्बन्धात्स्यादिति चेत् , न; कण्टकतोदनेऽपि सकलशरीरगतैव वेदना प्रसज्येत — त्वक्कण्टकयोर्हि संयोगः कृत्स्नायां त्वचि वर्तते — त्वक्च कृत्स्नशरीरव्यापिनीति। पादतल एव तु कण्टकनुन्ना वेदनां प्रतिलभन्ते। न च अणोर्गुणव्याप्तिरुपपद्यते, गुणस्य गुणिदेशत्वात्। गुणत्वमेव हि गुणिनमनाश्रित्य गुणस्य हीयेत। प्रदीपप्रभायाश्च द्रव्यान्तरत्वं व्याख्यातम् ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **कण्टक-तोदने ऽपीति ।**  
 महद्-अल्पयोः संयोगोऽल्पमवरुणद्धि न महान्तं, न जातु घट-करकादि-संयोगा न भसो नभो व्यश्नुवते ऽपित्वल्पानेव घट-करकादीन् , इतरथा यत्र नभस् तत्र सर्वत्र घट-करकाद्य्-उपलम्भ इति, ते ऽपि नभःपरिमाणाः प्रसज्येरन्निति ।  
@@ -1850,7 +2446,26 @@ Nor again is it possible that a quality of an atom should diffuse itself beyond 
 न च स्वभावस्य व्यापित्वे भावस्याव्यापित्वं, तत्त्व-प्रच्युतेरित्याह
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**हेमन्ते इति ।**  
+दार्ष्टान्तिकमाह –  
+तथेति ।  
+कालपरिवासः कालात्ययः ; पर्युषितमिति यातयामे प्रयोगात् ।  
+बुद्धेरप्रकृतत्वात् सूत्रगततच्छब्देन परामर्शायोगमाशङ्क्याह –  
+आत्मनेति ।  
+ननु तद्गुणसारत्वादिति हेतुरसिद्धः ; स्वत एवाणुरात्मेति वदन्तं पूर्वपक्षिणं प्रत्यात्मनि बुद्धिगुणाध्यारोपासिद्धेरहमिति चात्मनो विवेकग्रहणात्तस्मिन्नारोपायोगाच्चेति , अत आह –  
+न हीति ।  
+अहमिति प्रतिभासेऽप्यनवच्छिन्नानन्दस्वभावस्यात्मतत्त्वस्याऽननुभवादारोपसंभव इत्यर्थः ।  
+ननु किमवच्छिन्नस्वभावत्वेन स्वत एव जीव इच्छादिमानस्तु , तत्राह –  
+न च ब्रह्मस्वभावस्येति ।  
+तत्त्वमसीत्युपदेशात् ब्रह्मैव जीव इत्यर्थः । बुद्धिगुणानां तेषां तस्या बुद्धेरात्मना सहाऽभेदाध्यासेन तद्धर्मवत्त्वाध्यासः ,तद्धर्मवानात्मेत्येवं प्रतिभास इत्यर्थः ।  
+एवं हेतुं समर्थ्य हेतुमन्तं परिमाणारोपमाह –  
+तथा चेति ।  
+भाष्ये बुद्धिवियोगे सत्यात्मनोऽसत्त्वमुक्तं , तत्प्रायणविषयमित्याह –
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **पाद-तल एवेति ।**  
 प्रसङ्गस्येष्टत्वं निरस्यति -  
@@ -1867,7 +2482,7 @@ Nor again is it possible that a quality of an atom should diffuse itself beyond 
 न चाणोरिति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नचेति ।**  
 किञ्च
@@ -1911,6 +2526,11 @@ Nor again is it possible that a quality of an atom should diffuse itself beyond 
 प्रदीपेति ।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् १५ तथा च स वा इति ॥ उक्तं च दोषं स्मारयति-न चाणोरित्यादिना ॥ यथा पादतले कण्टकसंबंधाद्वेद नोपलम्भः, तथा सकलशरीरे तव कण्टकसंबंधाद्वेदनोपलम्भः प्रसज्येतेत्युक्तम् । सोऽपि भवत्वित्याशङ्कयाह--पादतल एव त्विति ॥ कण्टकनुन्नां कण्टकतोदनिमित्तां वेदनां पादतले एव प्रतिजानन्ति । ततः प्रदेशवृत्तित्तिरेव संयोग इति भावः । यच्चोक्तं गुणद्वारेणाणोरप्यनु२० सन्धानमिति तद्दूषयति न चाणोरिति ॥ यच्चोक्तं गन्धोऽपि सपक्ष एवेति तदपि न सुस्थमित्याह-गन्धोऽपीति ॥ न च प्रत्यक्षविरोधः प्रत्यक्षेणाश्रयशून्यताया अग्रहणात् महतां च त्रसरेणूनामनुद्भूतरूपस्पर्शानामागमनमिति स्फुटोपलम्भसंभवः । तस्माद्गन्धवन्तः पार्थिवावयवा एवागच्छन्तीति न व्यभिचारः । पार्थिवावयवगमने संवादमाह- तथा चोक्तमिति ॥ पूर्वं चैतन्यस्य
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 अणुवायुळ्ळ जीवऩुक्कु सरीरम् मुऴुवदिलुमुळ्ळ उणर्च्चि पॊरुत्तमागादु। तोलिऩ् सम्बन्दत्तिऩाल् इरुक्कलामेयॆऩ्ऱाल सरियल्ल। मुळ् कुत्तिऩालुम्गूड पूरा सरीरत्तिलुमेयिरुप्पदाग उणर्च्चि एऱ्पड वेण्डि वरुम्, तोलुक्कुम्, मुळ्ळुक्कुम् सम्बन्दमो पूरात् तोलुडऩ् इरुक्किऱदु। तोलुम् पूरा सरीरत्तैयुम् वियाबित्तिरुक्किऱदु ऎऩ्बदिऩाल्। आऩाल् मुळ् कुत्तप् पट्टवऩ् काल्दळत्तिल्दाऩ् उणर्च्चियै अडैगिऱाऩ्।
@@ -1939,12 +2559,17 @@ Nor again is it possible that a quality of an atom should diffuse itself beyond 
 Hence odour also, being avowedly a quality, can exist in so far only as it inheres in its substance; otherwise it would cease to be odour. Thus the reverend Dvaipāyana also says, 'Having perceived odour in water some unthinking people ascribe it to the latter; but know that it is in the earth only, and (merely) passes over into air and water.' If the intelligence of the soul pervades the whole body, the soul cannot be atomic; for intelligence constitutes the soul's proper nature, just as heat and light constitute that of fire. A separation of the two as quality and that which is qualified does not exist. Now it has already been shown (II, 2, 34) that the soul is not of the same size as the body; the only remaining alternative therefore is that it is all-pervading (infinite).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Unless the quality subsists in its own substance, it will cease to be a quality at all. And it was explained how the light of a lamp is but a separated substance (and not a mere quality). Smell also, which is understood to be a quality, can move out only when carried on its substance (particles), for else it may as well cease to be a quality. Thus it has been said by the adored Dvaipāyana, "After perceiving smell in water, should some inexperienced people say that it belongs to water, still one should know that smell belongs to earth, though it floats on water and air". If the intelligence of the soul spreads over the entire body, then the soul cannot be atomic; (for) intelligence must be the soul's very nature like heat and light of fire. No such distinction as between a quality and its substance can exist here. And the view was refuted that the soul is of the size of the body. As a last resort, the soul is omnipresent. To explain how in that case there can be any mention of atomicity etc., the aphorism says, "But the soul comes to have such appellations because of the dominance of the modes of that intellect". Desire, dislike, happiness, sorrow, etc. are the modes of that intellect. These modes constitute the essence or chief factors in the attainment of the state of transmigratoriness by the soul. For unless it be through the modes of the intellect there can be no transmigratory state for the absolute Self.
+</details>
+
 <details><summary>मूलम्</summary>
 
 गन्धोऽपि गुणत्वाभ्युपगमात्साश्रय एव सञ्चरितुमर्हति, अन्यथा गुणत्वहानिप्रसङ्गात्; तथा चोक्तं द्वैपायनेन — ‘उपलभ्याप्सु चेद्गन्धं केचिद्ब्रूयुरनैपुणाः। पृथिव्यामेव तं विद्यादपो वायुं च संश्रितम्’ इति। यदि च चैतन्यं जीवस्य व्याप्नुयात् , नाणुर्जीवः स्यात्; चैतन्यमेव हि अस्य स्वरूपम् , अग्नेरिवौष्ण्यप्रकाशौ — नात्र गुणगुणिविभागो विद्यत इति। शरीरपरिमाणत्वं च प्रत्याख्यातम्। परिशेषाद्विभुर्जीवः ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तथा चोक्तम् इति ।**  
 गन्धो नाश्रयाद् विश्लिष्टः, गुणत्वात् , रूपवद् इत्य-त्रागमम् आह -  
@@ -1956,7 +2581,7 @@ Hence odour also, being avowedly a quality, can exist in so far only as it inher
 यदि च चैतन्यम् इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **गन्धो ऽपीति ।**  
 यत्तु व्यतिरेको गन्धवद् इति, तत्राह -  
@@ -1993,6 +2618,11 @@ Hence odour also, being avowedly a quality, can exist in so far only as it inher
 **परिशेषाद् इति ।**  
 परिमाण-द्वयायोगे परिशिष्टम् आह -  
 परिशेषाद् इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् गुणत्वमभ्युपगम्य गुणस्य गुणिनं विहायान्यत्र गमनानुपपत्तेः सकलशरीरवेदनानुसन्धानानुपपत्तेः नाणुर्जीव इत्युक्तम् ; इदानीं गुणत्वमपि नास्तीत्याहयदि च चैतन्यमिति ॥ उक्तरीत्याणुपरिमाणत्वं न घटते चेत्तर्हि मध्यमपरिमाणत्वं भवत्वित्यपि नाशङ्कनीयमित्याह-शरीरपरिमाणत्वं चेति ॥ परिशिष्टचोद्यांशापाकरणाय सूत्रभागमवतार्य व्याचष्टे-कथं तर्हीत्यादिना ॥ "अन्तरा विज्ञानमनसी" इत्यत्रोक्तां बुद्धिं तच्छब्देन परामृशति । परोपाधिकमणुत्वम्, स्वतस्त्वानन्त्यमित्यत्र श्रुतिसंमतिमाह-तथा चेति ॥ नन्वणुत्वा-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2037,7 +2667,7 @@ It is designated as such 'on account of being of the nature of the essence of th
 कथं तर्हि अणुत्वादिव्यपदेश इत्यत आह — तद्गुणसारत्वात्तु तद्व्यपदेश इति। तस्या बुद्धेः गुणास्तद्गुणाः — इच्छा द्वेषः सुखं दुःखमित्येवमादयः — तद्गुणाः सारः प्रधानं यस्यात्मनः संसारित्वे सम्भवति, स तद्गुणसारः, तस्य भावस्तद्गुणसारत्वम्। न हि बुद्धेर्गुणैर्विना केवलस्य आत्मनः संसारित्वमस्ति। बुद्ध्युपाधिधर्माध्यासनिमित्तं हि कर्तृत्वभोक्तृत्वादिलक्षणं संसारित्वम् अकर्तुरभोक्तुश्चासंसारिणो नित्यमुक्तस्य सत आत्मनः। तस्मात्तद्गुणसारत्वाद्बुद्धिपरिमाणेनास्य परिमाणव्यपदेशः, तदुत्क्रान्त्यादिभिश्च अस्योत्क्रान्त्यादिव्यपदेशः, न स्वतः ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **तद् गुण-सारत्वाद् इति ।**  
 तद् एवं श्रुति-स्मृतीतिहास-पुराण-सिद्धे जीवस्याविकारितया परमात्मत्वे, तथा श्रुत्यादितः परम-महत्त्वे च, या नामाणुत्व-श्रुतयस् तास् तद् अनुरोधेन बुद्धि-गुण-सारतया व्याख्येया इत्याह  
@@ -2056,14 +2686,21 @@ It is designated as such 'on account of being of the nature of the essence of th
 प्रायणे ऽसत्त्वमसंसारित्वं वा, ततश् च कृत-विप्रणाशाकृताभ्यागम् अप्रसङ्गः ॥ २९ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**प्रायण इति ।**  
+बुद्धिवियोगे चेदात्मनो मरणं , तर्ह्यसत्त्वम् ; अथ वियोगेनावस्थानं , तर्ह्यसंसारित्वं ; तथा च को दोषस्तत्राह – ततश्चेति॥२९॥३०॥३१॥  
+अनुबुभूषाशुश्रूषे , साश्रये , गुणत्वाद् , रूपवद् , यस्तयोराश्रयस्तन्मन इत्युक्तेऽर्थान्तरतामाशङ्क्याह –
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 उत्सूत्रं विभुत्वं प्रसाध्याणुत्वाद् युक्तेर् गतिप्रदर्शनार्थं सूत्रं व्याचष्टे -  
 कथम् इत्यादिना ।  
 'अन्तरा विज्ञानमनसी हृदि हि' इति च प्रकृता बुद्धिर् योग्यत्वात्तच्छब्देन परामृश्यते ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **कथम् इति ।**  
 विभुत्वे जीवस्याणुत्वादिव्य-पदेशासिद्धिर् इत्य् उक्तम् अनुस्मारयति -  
@@ -2120,12 +2757,17 @@ It is designated as such 'on account of being of the nature of the essence of th
 The Self is here said to be of the nature of the essence of the mind's (buddhi) qualities, because those qualities, such as desire, aversion, pleasure, pain and so on, constitute the essence, i.e. the principal characteristics of the Self as long as it is implicated in transmigratory existence. Apart from the qualities of the mind the mere Self does not exist in the saṁsāra state; for the latter, owing to which the Self appears as an agent and enjoyer, is altogether due to the circumstance of the qualities of the buddhi and the other limiting adjuncts being wrongly superimposed upon the Self. That the non-transmigrating eternally free Self which neither acts nor enjoys is declared to be of the same size as the buddhi, is thus due only to its having the qualities of the buddhi for its essence (viz. as long as it is in fictitious connexion with the buddhi). Moreover we have the scriptural passage, 'That living soul is to be known as part of the hundredth part of the point of a hair, divided a hundred times, and yet it is to be infinite' (Śve. Up. V, 9), which at first states the soul to be atomic and then teaches it to be infinite. Now this is appropriate only in the case of the atomicity of the soul being metaphorical while its infinity is real; for both statements cannot be taken in their primary sense at the same time.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Though the Self is not an agent and experiencer, and though It has no transmigratoriness and is ever free, still It comes to have the states of being an agent and an experiencer, this being caused by the superimposition of the modes of the intellect acting as a limiting adjunct. Hence owing to the predominance of the modes of that intellect, the soul is said to have a dimension corresponding to that of the intellect. And it is said that it departs from the body and so on, in accordance as the intellect does so; but the soul does not do so naturally. Thus it is that after speaking of the atomicity of the soul, the Upaniṣad speaks of infinitude about that very soul in, "The soul is to be known as a hundredth part of a hundredth part of a hair's end, into which it can be fancied to be divided. And that soul again is infinite” (Śv. V. 9). This can be reasonably reconciled only if the atomic size of the individual soul be owing to limiting adjuncts, but infinitude be its innate nature; for both these cannot be thought of to be true in the primary sense. Nor can it be understood that is has infinitude in a figurative sense, since it is the identity of the individual soul with Brahman that is sought to be taught in all the Upaniṣads. So also in another declaration of infinitesimality, “The soul appears to be inferior and of the size of the tip of a goading stick, owing to the appearance of the modes of the intellect as its own attributes” (Śv. V.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा च — ‘वालाग्रशतभागस्य शतधा कल्पितस्य च। भागो जीवः स विज्ञेयः स चानन्त्याय कल्पते’ (श्वे. उ. ५। ९) इत्यणुत्वं जीवस्योक्त्वा तस्यैव पुनरानन्त्यमाह। तच्चैवमेव समञ्जसं स्यात् — यद्यौपचारिकमणुत्वं जीवस्य भवेत् , पारमार्थिकं च आनन्त्यम्। न हि उभयं मुख्यमवकल्पेत ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 बुद्धि-गुणानाम् आत्मन्यध्यासाद् अणुत्वाद् युक्तिर् न स्वतः, आनन्त्य-श्रुति-विरोधाद् इत्याह -  
 तथा चेति ।  
@@ -2133,7 +2775,7 @@ The Self is here said to be of the nature of the essence of the mind's (buddhi) 
 उक्तं चैतद्-अङ्गुष्ठाधिकरणे 'प्रतिपाद्यविरुद्ध-मुद्देश्य-गत-विशेषणम् अविवक्षितम्' इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तथाचेति ।**  
 किञ्च जीवस्याणुत्ववादीनि यानि वाक्यान्युक्तानि तान्यपि पौर्वापर्य-पर्यालोचनायां महत्त्वम् एव तस्य गमयन्तीति मत्वोन्मानश्रुतिं प्रत्याह -  
@@ -2183,7 +2825,7 @@ The other passage also (Śve. Up. V, 8) which treats of the measure of the soul,
 न च आनन्त्यमौपचारिकमिति शक्यं विज्ञातुम् , सर्वोपनिषत्सु ब्रह्मात्मभावस्य प्रतिपिपादयिषितत्वात्। तथेतरस्मिन्नप्युन्माने ‘बुद्धेर्गुणेनात्मगुणेन चैव आराग्रमात्रो ह्यवरोऽपि दृष्टः’ (श्वे. उ. ५। ८) इति च बुद्धिगुणसम्बन्धेनैव आराग्रमात्रतां शास्ति, न स्वेनैवात्मना । ‘एषोऽणुरात्मा चेतसा वेदितव्यः’ (मु. उ. ३। १। ९) इत्यत्रापि न जीवस्य अणुपरिमाणत्वं शिष्यते, परस्यैवात्मनश्चक्षुराद्यनवग्राह्यत्वेन ज्ञानप्रसादगम्यत्वेन च प्रकृतत्वात् , जीवस्यापि च मुख्याणुपरिमाणत्वानुपपत्तेः। तस्माद्दुर्ज्ञानत्वाभिप्रायमिदमणुत्ववचनम् , उपाध्यभिप्रायं वा द्रष्टव्यम् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तथेतरस्मिन्नपीति ।**  
 बालाग्र-वाक्यम् आराग्र-वाक्यं चेत्य् उन्मान-द्वयम् उक्तम् ।  
@@ -2199,7 +2841,7 @@ The other passage also (Śve. Up. V, 8) which treats of the measure of the soul,
 जीवस्यापीति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नचेति ।**  
 कल्पान्तरं निराह -  
@@ -2233,6 +2875,11 @@ The other passage also (Śve. Up. V, 8) which treats of the measure of the soul,
 **उपाधीति ।**  
 अणुशब्दस्यात्यन्तसूक्ष्मे प्रयोगात् कथम् उक्तार्थतेत्य् आशङ्क्याह -  
 उपाधीति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+नन्त्यश्रुत्योर्विरोधे किमित्यानन्त्यमेवामुख्यं न भवतीत्याशङ्क्याह—न चानन्त्यमिति ॥ ‘सोऽयं देवदत्तः’ इतिवत् “तत्त्वमसि” इति त्वमर्थोद्देशेनानन्तब्रह्मभावस्य विधित्सितत्वात् विधित्सितानन्त्यविरोधात् उद्देश्यगतमेवाणुत्वमविवक्षितमिति भावः । द्वितीयमुन्मानं दूषयति—तथेतरस्मिन्नपीति ॥ बुद्धेर्गुणेनेति बुद्धिगुणसन्निधानेनात्मनि मिथ्यागुणान्तरमुत्पद्यते । तेनात्मगुणेन चोभयोः तादात्म्येनाव्रपरिमाणोऽपकृष्टश्च दृष्ट इत्यर्थः । आराग्रपरिमाणत्वं चाल्पत्वाभिप्रायम्, न तु परमाणुसमानपरिमाणार्थम्; यतः बुद्धेरपि भौतिकत्वे मध्यमपरिमाणत्वमेवाभ्युपगम्यते । यच्चोक्तम्—स्वशब्दातिति, तद्दूषयति—एषोऽणुरात्मेति ॥ यच्च सूत्रद्वयेनाणोरेव चैतन्यगुणेन शरीरव्यापकत्वमित्युक्तं तद्दूषयति—तथा प्रज्ञयेति ॥ प्रज्ञाशब्देन चैतन्यपरिग्रहेऽपि व्यपदेशमात्रमुपचारमात्रं वा द्रष्टव्यमित्यर्थः । ननु गुणगुणिभावेन मुख्यार्थत्वे संभवति किमित्युपचार इत्याशङ्क्याह—न ह्यत्रेति ॥ विज्ञान-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2270,12 +2917,19 @@ That also the soul's passing out and so on depend on the limiting adjuncts, is s
 [^fn_28]: 45:1 So that the distinction insisted on in Sūtra 20 is not valid
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+8), the soul is declared to have the dimension of the tip of a goading stick owing to its contact with the attributes of the intellect, but not naturally in itself. Even in the text, “This atomic (subtle) Self is to be realized through the intellect” (Mu. III. i. 9), it is not taught that the individual soul is atomic in dimension, for it is the supreme Self that has been introduced in that context as something to be known through the favourableness (i.e. purity) of the intellect, It being beyond the grasp of the eye etc.footnote{The previous verse being, “It is not comprehended through the eye, nor through speech, nor through the other senses.... Since one becomes purified in mind through the favourableness of the intellect, therefore can one see that indivisible Self through meditation” (Mu. III. i. 8).} Moreover, atomicity in the literal sense is inadmissible even for the individual soul. Hence it is to be understood that the mention of atomicity is intended to convey the idea that the Self is inscrutable or that this is done from the point of view of the limiting adjunct. Similarly in such texts as, “Presiding over the body through intelligence” (Kau. III. 6), where a separation (between soul and intellect) is spoken of, the sentence is to be construed to mean that the soul presides over the body through the intellect alone which is its limiting adjunct.
+
+The mere statement (of difference) here is like talking of the body of a stone pestle (where the “body” and the “stone” are non-different); for it has been already stated that there is no such division here as between quality and substance. As for the statement that the heart is the residence of the soul, that too is made from the standpoint of the intellect, for the intellect resides in the heart. So also in the following texts it is shown that such actions as departure from the body are dependent upon limiting adjuncts: "He deliberated, 'As a result of whose departure shall I rise up (from the body)? And as a result of whose continuance shall I remain established?' He created Prāṇa" (i.e. energy that is non-different from intelligence) (Pr. VI. 3-4). And from the absence of its death, it is gathered that the going to and coming back from the other world are also (intrinsically) absent in the soul. For unless one has got detached from the body, there can be no following a course or returning. Thus since in the case of the individual soul, there is a predominance of the attributes of its adjuncts, it has the appellations of atomicity etc., "as in the case of Prājña (the supreme Self)". Even as in the case of Prājña, who is the supreme Self, there is a mention of atomicity etc. in connection with Its meditation as a qualified entity, where the attributes of the limiting adjuncts dominate, as for instance in, "Minuter than a grain of paddy or barley" (Ch. III. xiv.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा ‘प्रज्ञया शरीरं समारुह्य’ (कौ. उ. ३। ६) इत्येवंजातीयकेष्वपि भेदोपदेशेषु — बुद्ध्यैवोपाधिभूतया जीवः शरीरं समारुह्य — इत्येवं योजयितव्यम् , व्यपदेशमात्रं वा — शिलापुत्रकस्य शरीरमित्यादिवत्। न ह्यत्र गुणगुणिविभागोऽपि विद्यत इत्युक्तम्। हृदयायतनत्ववचनमपि बुद्धेरेव तदायतनत्वात्। तथा उत्क्रान्त्यादीनामप्युपाध्यायत्ततां दर्शयति — ‘कस्मिन्न्वहमुत्क्रान्त उत्क्रान्तो भविष्यामि कस्मिन्वा प्रतिष्ठिते प्रतिष्ठास्यामीति’ (प्र. उ. ६। ३) । ‘स प्राणमसृजत’ (प्र. उ. ६। ४) इति; उत्क्रान्त्यभावे हि गत्यागत्योरप्यभावो विज्ञायते। न हि अनपसृप्तस्य देहाद्गत्यागती स्याताम् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तथा प्रज्ञयेति ।**  
 यद् उक्तं पृथग्-उपदेशाच् चैतन्य-गुणेनैवात्मनो देह-व्याप्तिर् इति, तत्राह -  
@@ -2296,7 +2950,7 @@ That also the soul's passing out and so on depend on the limiting adjuncts, is s
 हृदयेत्यादिना ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तथेति ।**  
 यत्तु पृथगुपदेशाद् इति, तत्राह -  
@@ -2484,6 +3138,11 @@ That also the soul's passing out and so on depend on the limiting adjuncts, is s
 परमानन्दस्यातिरिक्तस्यापेक्षकत्वम् आशङ्क्याह -  
 एषो ऽस्येति ।
 </details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+गोऽपि विद्यत इत्युक्तम् । हृदयायतनत्ववचनमपि बुद्धेरेव तदायतनत्वात् । तथोत्क्रान्त्यादीनामप्युपाध्यायत्ततां दर्शयति—"कस्मिन्नु अहमुत्क्रान्त उत्क्रान्तो भविष्यामि कस्मिन्वा प्रतिष्ठिते प्रतिष्ठास्यामीति" "स प्राणमसृजत" इति; उत्क्रान्त्यभावे हि गत्यागत्योरप्यभावो विज्ञायते; न ह्यनपसृप्तस्य देहाद्गत्यागती स्याताम् । एवमुपाधिगुणसारत्वाज्जीवस्याणुत्वादिव्यपदेशः, प्राज्ञवत् । यथा प्राज्ञस्य परमात्मनः सगुणेषूपासनेषूपाधिगुणसारत्वादणीयस्त्वादिव्यपदेशः—"अणीयान् व्रीहेर्वा यवाद्वा" "मनोमयः प्राणशरीरः सर्वगन्धः सर्वरसः सत्यकामः सत्यसंकल्पः" इत्येवंप्रकारः—तद्वत् ॥ स्यादेतत्—यदि बुद्धिगुणसारत्वादात्मनः संसारित्वं कल्प्येत, ततो बुद्ध्यात्मनोर्भिन्नयोः संयोगावसानमवश्यंभावीत्यतो बुद्धिवियोगे सत्यात्मनो विभक्तस्यानालक्ष्यत्वादसत्त्वमसंसारित्वं वा प्रसज्येतेति— अत उत्तरं पठति—
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2503,12 +3162,17 @@ That also the soul's passing out and so on depend on the limiting adjuncts, is s
 As thus the soul (as long as involved in (the saṁsāra) has for its essence the qualities of its limiting adjuncts it is spoken of as minute. The case is analogous to that of Brahman (prājña). Just as in those chapters whose topic is the meditation on the qualified Brahman, the highest Self is spoken of as possessing relative minuteness and so on, because it has the qualities of its limiting adjuncts for its essence (cp. 'Smaller than a grain of rice or barley;' 'He who consists of mind, whose body is prāṇa,' &c., Cḥ. Up. III, 14, 2; 3); so it is also with the individual soul.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+3), "He is identified with the mind and has the vital force as His body, all (good) smells are His, all (good) tastes are His, all (good) desires are His. His resolves are true" (Ch. III. xiv. 2), and so on, so also is the case with the individual.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवमुपाधिगुणसारत्वाज्जीवस्याणुत्वादिव्यपदेशः, प्राज्ञवत्। यथा प्राज्ञस्य परमात्मनः सगुणेषूपासनेषु उपाधिगुणसारत्वादणीयस्त्वादिव्यपदेशः — ‘अणीयान्व्रीहेर्वा यवाद्वा’ (छा. उ. ३। १४। ३) ‘मनोमयः प्राणशरीरः ... सर्वगन्धः सर्वरसः’ ‘सत्यकामः सत्यसङ्कल्पः’ (छा. उ. ८। ७। १) इत्येवंप्रकारः — तद्वत् ॥ २९ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 सौत्रं दृष्टान्तं विवृणोति -  
 यथेति ।  
@@ -2546,12 +3210,17 @@ To this objection the next Sūtra replies.
 [^fn_29]: 45:2 Katham asativaṁ svarūpena sattvād ity āsaṅkhyāha saṁsāritvaṁ veti. Ān. Gi.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: It may be objected thus: If the soul be thought of as attaining the worldly state (of transmigration) under the dominance of the modes of the intellect, then a cessation of the conjunction between the soul and the intellect, which are divergent, must be inevitable. Thus when the intellect gets detached, the soul will become undiscernible, and hence there will arise the predicament of its becoming non-existent or ceasing to be a transmigratory soul.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्यादेतत् — यदि बुद्धिगुणसारत्वादात्मनः संसारित्वं कल्प्येत, ततो बुद्ध्यात्मनोर्भिन्नयोः संयोगावसानमवश्यंभावीत्यतो बुद्धिवियोगे सति आत्मनो विभक्तस्यानालक्ष्यत्वादसत्त्वमसंसारित्वं वा प्रसज्येतेति — अत उत्तरं पठति —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **स्याद् एतद् इति ।**  
 सूत्रन्तर् अनिरस्या शङ्कामाह -  
@@ -2587,6 +3256,18 @@ To this objection the next Sūtra replies.
 <details><summary>मूलम्</summary>
 
 यावदात्मभावित्वाच्च न दोषस्तद्दर्शनात् ॥ ३० ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+बुद्धिसंयोगस्य यावदात्मनः सम्यग्दर्शनेन संसारो न निवर्तते तावद्भावित्वगन्योक्तदोषः । तत् कस्मात्, तद्दर्शनाद् देहवियोगेऽपि तस्य बुद्धिसंयोगस्य ऽस समानः सन्नुभौ लोकावनुसञ्चरतिऽ (बृ. ४-३-७) इत्यादिश्रुतौ दर्शनादित्यर्थः ।
+नन्वु सुषुप्तौ ब्रह्मसम्पत्तिकार्यनाशयोरभ्युपगमान्न बुद्धिसंयोगस्य यावदात्मभावित्वमित्यत आह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+यावदात्मा जीवस्तत्त्वज्ञानानुत्पत्तिविशिष्टस्तावद्भावित्वादुपाधिसंबन्धस्य नोक्तदोषः ‘स समानः सन्नुभौ लोकावनुसंचरति ध्यायतीव लेलायतीव’ [बृ० ४।
+ननु सुषुप्तिप्रलययोरन्तःकरणसंबन्धोऽस्त्येवान्यथा तदानीं तद्धर्मोपलम्भापत्तेस्तत्राऽऽह-
 </details>
 </details>
 
@@ -2624,19 +3305,19 @@ Why?--'On account of the existence of the connexion of the soul with the buddhi,
 नेयमनन्तरनिर्दिष्टदोषप्राप्तिराशङ्कनीया। कस्मात् ? यावदात्मभावित्वाद्बुद्धिसंयोगस्य — यावदयमात्मा संसारी भवति, यावदस्य सम्यग्दर्शनेन संसारित्वं न निवर्तते, तावदस्य बुद्ध्या संयोगो न शाम्यति। यावदेव चायं बुद्ध्युपाधिसम्बन्धः, तावदेवास्य जीवत्वं संसारित्वं च। परमार्थतस्तु न जीवो नाम बुद्ध्युपाधिपरिकल्पितस्वरूपव्यतिरेकेणास्ति। न हि नित्यमुक्तस्वरूपात्सर्वज्ञादीश्वरादन्यश्चेतनो धातुर्द्वितीयो वेदान्तार्थनिरूपणायामुपलभ्यते — ‘नान्योऽतोऽस्ति द्रष्टा श्रोता मन्ता विज्ञाता’ (बृ. उ. ३। ७। २३) ‘नान्यदतोऽस्ति द्रष्टृ श्रोतृ मन्तृ विज्ञातृ’ (छा. उ. ३। ८। ११) ‘तत्त्वमसि’ (छा. उ. ६। ८। ७) ‘अहं ब्रह्मास्मि’ (बृ. उ. १। ४। १०) इत्यादिश्रुतिशतेभ्यः ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यावत्-संसार्यात्म-भावित्वादित्य् अर्थः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ननु स्वतः संसारित्वम् अस्तु किं बुद्ध्य्-उपाधिनेत्यत आह -  
 यावद् एव चायम् इति ।  
 समानो बुद्धि-तादात्म्यापन्नः सन् विज्ञानं ब्रह्म तन्मयो विकारोऽणुरित्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नेयम् इति ।**  
 न दोष इति प्रतिज्ञात्वेन योजयति -  
@@ -2669,6 +3350,13 @@ Why?--'On account of the existence of the connexion of the soul with the buddhi,
 **नेत्यादिना ।**  
 लक्ष्यस्य ब्रह्माव्यतिरेके वेदान्तार्थ-निरूपणायामित्यत्र सूचितं हेतुम् आह -  
 नेत्यादिना ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+नेयमनन्तरनिर्दिष्टदोषप्राप्तिराशङ्कनीया; कस्मात् ? यावदात्मभावित्वाद्वुद्धिसंयोगस्य—यावदयमात्मा संसारी भवति, यावदस्य सम्यग्दर्शनेन संसारित्वं न निवर्तते, तावदस्य बुद्ध्या संयोगो न शाम्यति;
+
+घन एवेत्यवधारणादित्यर्थः । अन्यदपि पूर्वोक्तं दूषयति—हृदायतनत्वेत्यादिना ॥ "प्राज्ञवत्" इति सौत्रदृष्टान्तं विवृणोति—यथेति ॥ उत्तरसूत्र[सूत्रनिरस्या]शङ्कामाह—स्यादेतदिति ॥ यावदात्मभावित्वाच्च न दोषस्तद्दर्शनात् ॥ सूत्रं योजयति—नेयमित्यादिना ॥ एवं तावत् श्रुत्यवष्टम्भेन बुध्द्यवियोगमुक्त्वा, अधुना बुद्धिसंबन्धे कारणस्वभावपर्यालोचनयापि न प्राक् सम्यग्ज्ञाना-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2710,7 +3398,7 @@ We reply: because that is seen (viz. in scripture). For scripture makes the foll
 कथं पुनरवगम्यते यावदात्मभावी बुद्धिसंयोग इति ? तद्दर्शनादित्याह। तथा हि शास्त्रं दर्शयति — ‘योऽयं विज्ञानमयः प्राणेषु हृद्यन्तर्ज्योतिः पुरुषः स समानः सन्नुभौ लोकावनुसञ्चरति ध्यायतीव लेलायतीव’ (बृ. उ. ४। ३। ७) इत्यादि। तत्र विज्ञानमय इति बुद्धिमय इत्येतदुक्तं भवति, प्रदेशान्तरे ‘विज्ञानमयो मनोमयः प्राणमयश्चक्षुर्मयः श्रोत्रमयः’ इति विज्ञानमयस्य मनआदिभिः सह पाठात्। बुद्धिमयत्वं च तद्गुणसारत्वमेवाभिप्रेयते — यथा लोके स्त्रीमयो देवदत्त इति स्त्रीरागादिप्रधानोऽभिधीयते, तद्वत् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 किं न स्यादित्यत आह -  
 प्रदेशान्तर इति ।  
@@ -2718,7 +3406,7 @@ We reply: because that is seen (viz. in scripture). For scripture makes the foll
 केन समान इत्याकाङ्क्षायाम् इति शेषः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **कथम् इति ।**  
 सूत्रावयवमाकाङ्क्षाद् वारा निक्षिपति -  
@@ -2744,6 +3432,11 @@ We reply: because that is seen (viz. in scripture). For scripture makes the foll
 **यथेति ।**  
 कथं विकारार्थस्य मयटो ऽर्थान्तरं शङ्क्यते, तत्राह -  
 यथेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+सन्निधानादिति । योऽयं विज्ञानमय इति पूर्ववाक्ये विज्ञानपदेन बुद्धेरूपादानान्माध्यन्दिनशाखायां च ‘सधीस्स्वप्नो भूत्वा इमं लोकमतिक्रामती’ति उत्तरवाक्येऽपि बुद्धिराम्नायते । अतस्सैव स समान इत्यत्राकाङ्क्षानिवृत्तये सम्बध्यते । लेलायति चेष्टते । ननु, ध्यायती’ वेतिवाक्ये आत्मनो ध्यानादिकर्तृसादृश्यं प्रतिपाद्यते, तावता कथमेतस्य वाक्यस्य यावदात्मभावि मन इत्येतदुपपादकता भवेदित्याशङ्कयाह—<ब् एतदुक्तं भवतीति ।</ब् ध्यातर्येव जीवे ध्यातृसादृश्योपपादनं तस्य ध्यातृत्वाभावविवक्षयैव । यथा स्वप्नवृत्तान्तकथनपरे अद्राक्षमिव गिरिशृङ्गममित्यादौ । तथा च ध्यातृत्वाभावतात्पर्येणानेन वाक्येन ध्यातृत्वस्य मिथ्यात्वसूचनात् अस्वाभाविके तस्मिन्नुपाध्यपेक्षायामान्तःकरणमेव ‘स समान’ इति वाक्येनोपाधिः समर्प्यते । ध्यातृत्वादेश्च यावन्मोक्षमनुवर्तनात्तदुपाधेरपि भवति यावन्मोक्षमनुवर्तनमिति ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2777,12 +3470,12 @@ Further, such modes of expression, 'as if thinking,' 'as if moving,' lead us to 
 ‘स समानः सन्नुभौ लोकावनुसञ्चरति’ इति च लोकान्तरगमनेऽप्यवियोगं बुद्ध्या दर्शयति — केन समानः ? — तयैव बुद्ध्येति गम्यते, सन्निधानात्। तच्च दर्शयति — ‘ध्यायतीव लेलायतीव’ (बृ. उ. ४। ३। ७) इति। एतदुक्तं भवति — नायं स्वतो ध्यायति, नापि चलति, ध्यायन्त्यां बुद्धौ ध्यायतीव, चलन्त्यां बुद्धौ चलतीवेति ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 बुद्ध्या समानः तद् गुण-सारत्वाद् इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **स समान इति ।**  
 इह लोके बुद्ध्यवियोगेऽप्यात्मनो लोकान्तर-सञ्चारे तद् वियोगः स्याद् इत्य् आशङ्क्याह -  
@@ -2834,7 +3527,7 @@ Moreover, the connexion of the Self with the buddhi, its limiting adjunct, depen
 अपि च मिथ्याज्ञानपुरःसरोऽयमात्मनो बुद्ध्युपाधिसम्बन्धः। न च मिथ्याज्ञानस्य सम्यग्ज्ञानादन्यत्र निवृत्तिरस्तीत्यतो यावद्ब्रह्मात्मतानवबोधः, तावदयं बुद्ध्युपाधिसम्बन्धो न शाम्यति। दर्शयति च — ‘वेदाहमेतं पुरुषं महान्तमादित्यवर्णं तमसः परस्तात्। तमेव विदित्वाति मृत्युमेति नान्यः पन्था विद्यतेऽयनाय’ (श्वे. उ. ३। ८) इति ॥ ३० ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **अपि च मिथ्याज्ञानेति ।**  
 न केवलं यावत्संसार्यात्म-भावित्वम् आगमतः, उपपत्तितश् चेत्यर्थः ।
@@ -2847,7 +3540,7 @@ Moreover, the connexion of the Self with the buddhi, its limiting adjunct, depen
 तम् एव विदित्वा साक्षात्कृत्य मृत्युम् अविद्यामत्येतीति योजना ॥ ३० ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अपि च मिथ्येति ।**  
 श्रुति-बलाद् बुद्धेर् यावत्-संसार्यात्म-भावित्वम् उक्तम् , सति मूले कार्यस्य वियोगासम्भवाच् चेति युक्त्याप्याह -  
@@ -2861,7 +3554,7 @@ Moreover, the connexion of the Self with the buddhi, its limiting adjunct, depen
 तमसः परस्ताद् अज्ञानास्पृष्टमित्यर्थः ॥३०॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अपि चेति ।**  
 न केवलम् आगमाद् बुद्धि-सम्बन्धस्य यावत्-संसार्यात्म-भावित्वं किन्तु युक्तेर् अपीत्याह -  
@@ -2875,6 +3568,13 @@ Moreover, the connexion of the Self with the buddhi, its limiting adjunct, depen
 सम्यग्-ज्ञानाद् एव मिथ्या-ज्ञान-निवृत्तिर् इत्य् अत्र मानम् आह -  
 दर्शयतीति ।  
 आदित्यवर्णं प्रकाश-रूपं तमसः परस्ताद् अविद्या-संस्पर्श-शून्यमित्यर्थः ॥ ३० ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् बुद्धिवियोग इत्याह—अपि च मिथ्याज्ञानपुरःसर इति ॥ ज्ञानादेवाज्ञानाद्यनिर्व्वाच्यजीवोपाध्यज्ञाननिवृत्तौ बुद्धिवियोग इत्यत्र श्रुतिं प्रमाणयति-दर्शयति नेति ॥
+
+भाष्यम्
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2908,7 +3608,7 @@ To this objection the following Sūtra replies.
 ननु सुषुप्तप्रलययोर्न शक्यते बुद्धिसम्बन्ध आत्मनोऽभ्युपगन्तुम् , ‘सता सोम्य तदा सम्पन्नो भवति स्वमपीतो भवति’ (छा. उ. ६। ८। १) इति वचनात् , कृत्स्नविकारप्रलयाभ्युपगमाच्च। तत्कथं यावदात्मभावित्वं बुद्धिसम्बन्धस्येति, अत्रोच्यते —
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 यावद्-आत्म-भावित्वस्यासिद्धिं शङ्कते -  
 नन्व् इति ।  
@@ -2916,7 +3616,7 @@ To this objection the following Sūtra replies.
 प्रलये तत्सत्त्वे प्रलय-व्याहतिर् इत्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 यावद्-आत्म-भावित्वहेतोरसिद्धिं शङ्कते -  
@@ -2933,6 +3633,17 @@ To this objection the following Sūtra replies.
 **अत्रेति ।**  
 परिहरत्वेन सूत्रम् अवतारयति -  
 अत्रेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+ननु सुषुप्तप्रलययोर्न शक्यते बुद्धिसंबन्ध आत्मनोऽभ्युपगन्तुम्, “सता सोम्य तदा संपन्नो भवति स्वमपीतो भवति” इति वचनात्, कृत्स्नविकारप्रलयाभ्युपगमाच्च; तत्कथं यावदात्मभावित्वं बुद्धिसंबन्धस्येति, अत्रोच्यते—
+
+यथा लोके पुंस्त्वादीनि बीजात्मना विद्यमानान्येव बाल्यादिष्वनुपलभ्यमानान्यविद्यमानवदभिप्रेयमाणानि यौवनादिष्वाविर्भवन्ति; नाविद्यमानान्युत्पद्यन्ते, षण्डादीनामपि तदुत्पत्तिप्रसङ्गात्—एवमयपि बुद्धिसंबन्धः शक्त्यात्मना विद्यमान एव सुषुप्तप्रलययोः पुनः प्रबोधप्रसवयोराविर्भवति; एवं ह्येतद्युज्यते; न ह्याकस्मिकी कस्यचिदुत्पत्तिः संभवति, अतिप्रसङ्गात् । दर्शयति च सुषुप्तादुत्थानमविद्यात्मकबीजसद्भावकारितम्—“सति संपद्य न विदुः सति संपद्यामह इति”, “त इह व्याघ्रो वा सिंहो वा” इत्यादिना । तस्मात्सिद्धमेतत्—यावदात्मभावी बुद्ध्याद्युपाधिसंबन्ध इति ॥
+
+आदित्यवर्णमिति ज्योतीरूपम्; तमसः अज्ञानात्; परस्तादिति अज्ञानासंस्पृष्टमित्यर्थः ॥
+
+यावदात्मभावित्वादित्यस्यासिद्धिं शङ्कते—ननु सुषुप्तेति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2953,16 +3664,51 @@ To this objection the following Sūtra replies.
 31. On account of the appropriateness of the manifestation of that (connexion) which exists (potentially); like virile power.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: The answer is thus:
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+On account of the manifestation (of the connection with the intellect in the awakened state) being possible only on its existing (potentially in Sushupti), like virility etc.
+
+पुंस्त्वादिवत् Like virility etc. तु verily अस्य its (i. e. of the connection with the intellect) सतः existing अभिव्यक्तियोगात् on account of the manifestation being possible.
+
+An objection is raised that in Sushupti or deep sleep there can be no connection with the intellect, for it is said, "Then he becomes united with the True, he is gone to his own" (Chh. 6. 8. 1); how then can it be said that this connection lasts so long as the individualized state exists.
+
+This Sutra refutes it and says that even in Sushupti this connection exists in a fine or potential form. But for this it could not have become manifest in the awakened state. Virile power becomes manifest in youth only if it exists in a potential condition in the child. So this connection with the intellect lasts so long as the individualized state exists.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पुंस्त्वादिवत्त्वस्य सतोऽभिव्यक्तियोगात् ॥ ३१ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+यथा बाल्ये पुंस्त्वादेः सत एव यौवनेऽभिव्यक्तिस्तद्वत् तस्य बुद्धिसंयोगादेः सुषुप्तौ सूक्ष्मात्मना सत एवाभिव्यक्तिसम्भवाद् यावदात्मभावित्वं न विरुध्यत इत्यर्थः ।
+नन्वु बुद्ध्यपरपर्यायान्तःकरणे किं प्रमाणं, यत्प्रयुक्तः संसारः स्यादित्यत आह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+यथा पुंस्त्वादेर्बाल्यादा सतोऽपि सहकार्यभावान्न कार्यविशेषजनकत्वरूपाभिव्यक्तिः स्यात् । स्याच्चान्यदा तथा सूक्ष्मरूपेण सत एवान्तःकरणस्य सुषुप्त्यादौ न सा स्यात्स्याच्चान्यदा न त्वत्यन्तं तत्संबन्धस्तद्वेति भावः ।
+नन्वन्तःकरणमेव नास्ति कस्तद्धर्मं आरोप्येत तत्राऽऽह-
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अनुशय-बीज-परिहारः अत्रोच्यते  
 पुंस्त्वादिवत् त्वस्य सतो ऽभिव्यक्ति-योगात् ।  
 निगद-व्याख्यातम् अस्य भाष्यम् ॥ ३१ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+पुंस्त्वादिवत्त्वस्य सतोऽभिव्यक्तियोगात् ॥
+
+अनभिव्यक्तरूपेण सुषुप्तादावप्यस्ति बुद्धिसंबन्धः वर्ती असिद्धो हेतुरित्याह—पुंस्त्वादिवत्त्विति ॥
 </details>
 </details>
 
@@ -2995,12 +3741,17 @@ This explanation is appropriate, because nothing can be assumed to spring up unl
 It is therefore a proved matter that the connexion of the soul with the buddhi and the other adjuncts lasts as long as the soul (in its saṁsāra-state).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+We see in the world that manhood etc. though existing all the time in a latent state, are not perceived during boyhood etc. and are thus treated as though non-existent, but they become manifest in youth etc.; and it is not a fact that they evolve out of nothing, for in that case even a eunuch should grow those (moustaches etc.). Similarly, too, the contact with the intellect etc. remains in a state of latency during sleep and dissolution and emerges again during waking and creation. For thus alone it becomes logical. Nothing can possibly be born capriciously, for that would lead to unwarranted possibilities (of effects being produced without causes). The Upaniṣad also shows that this waking from sleep is possible because of the existence of ignorance in a seed form (remaining dormant in sleep): “Though unified with Existence (Brahman) in sleep, they do not understand, ‘We have merged in Existence.’ They return here as a tiger or a lion” (just as they had been here before) (Ch. VI. ix. 3) etc. Hence it is proved that the contact with the intellect etc. persists as long as the individuality of the soul lasts.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा लोके पुंस्त्वादीनि बीजात्मना विद्यमानान्येव बाल्यादिष्वनुपलभ्यमानान्यविद्यमानवदभिप्रेयमाणानि यौवनादिष्वाविर्भवन्ति। न अविद्यमानान्युत्पद्यन्ते, षण्डादीनामपि तदुत्पत्तिप्रसङ्गात् — एवमयमपि बुद्धिसम्बन्धः शक्त्यात्मना विद्यमान एव सुषुप्तप्रलययोः पुनः प्रबोधप्रसवयोराविर्भवति। एवं हि एतद्युज्यते। न हि आकस्मिकी कस्यचिदुत्पत्तिः सम्भवति, अतिप्रसङ्गात्। दर्शयति च सुषुप्तादुत्थानमविद्यात्मकबीजसद्भावकारितम् — ‘सति सम्पद्य न विदुः सति सम्पद्यामह इति ।’ (छा. उ. ६। ९। २) ‘त इह व्याघ्रो वा सिँहो वा’ (छा. उ. ६। ९। ३) इत्यादिना। तस्मात्सिद्धमेतत् — यावदात्मभावी बुद्ध्याद्युपाधिसम्बन्ध इति ॥ ३१ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **पुंस्त्वेति ।**  
 स्थूल-सूक्ष्मात्मना बुद्धेर् यावद् आत्म-भावित्वमस्तीत्याह -  
@@ -3016,7 +3767,7 @@ It is therefore a proved matter that the connexion of the soul with the buddhi a
 ते व्याघ्रादयः पुनर्-आविर्भवन्ति इत्य् अभिव्यक्ति-निर्देशः ॥३१॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यथेति ।**  
 तत्र दृष्टान्तं व्याचष्टे -  
@@ -3060,6 +3811,11 @@ It is therefore a proved matter that the connexion of the soul with the buddhi a
 तस्माद् इति ॥ ३१ ॥
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+<ब् अविद्यात्मकबीजेति ।</ब् ‘सति सम्पद्य न विदुः’त्यत्र जाग्रद्देशोत्पत्स्यमानज्ञानप्रागवस्थारूपस्यावेदनस्य तत्र दर्शिततया तदात्मना सर्वेषां कारणानामवस्थानमुपपद्यत इति भावः ।
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 उलगत्तिल् पीजरूबमाग इरुन्दु कॊण्डे यिरुक्किऱ पुरुषत्तऩ्मै मुदलियवै, पाल्यम् मुदलाऩ पर्वङ्गळिल् काणप्पडामल् इल्लादवै पोलवे ऎण्णप्पडुबवैगळ्, यौवऩम् मुदलाऩ पर्वङ्गळिल् ऎप्पडि वॆळिवरुगिऩ्ऱऩवो, इल्लामलिरुप्पवै उण्डागादु नबुंसगऩ् मुदलाऩवर्गळुक्कुम् अदु उण्डागुम्बडि एऱ्पडुमाऩदिऩाल्-इव्विदम् इन्द पुत्तियिऩ् सम्बन्दमुम्, नल्ल तूक्कत्तिलुम्, पिरळयत् तिलुम् सक्ति स्वरूबमाय् इरुप्पदुदाऩ् मऱुबडियुम् विऴिप्पु स्रुष्टि समयङ्गळिल् वॆळिप्पडुगिऱदु। इव्विदम् ताऩ् इदु पॊरुत्तमागुम्; कारणमऩ्ऩियिल् ऎदऱ्कुम् उत्पत्ति एऱ्पडादल्लवा, अदिबिरसङ्गम् एऱ्पडुमाऩ तिऩाल्? नल्ल तूक्कत्तिलिरुन्दु ऎऴुन्दिरुप्पदु अवित्यास्वरूबमायुळ्ळ पीजत्तिऩ् इरुप्पिऩाल् सॆय्यप्पट्टदु ऎऩ्ऱुम् काट्टुगिऱदु। “सत्तिल् सेर्न्दु विट्टु सत्तिल् सेरुगिऱोम् ऎऩ्ऱु अऱिगिऱार्गळिल्लै” "अवर्गळ् इङ्गे वेङ्गैयो, सिम्हमो”(सान्।VI।९-३) ऎऩ्बदु मुदलियदाल्।
@@ -3088,7 +3844,21 @@ It is therefore a proved matter that the connexion of the soul with the buddhi a
 नित्योपलब्ध्यनुपलब्धिप्रसङ्गोऽन्यतरनियमो वान्यथा ॥ ३२ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+इदमन्तःकरणमवश्यमभ्युपगन्तव्यम् । अन्यथानभ्युपगमे सर्वेषामिन्द्रियाणां स्वस्वविषयसन्निधानदशायां नित्योपलब्धिप्रसङ्गः युगपत् सर्वविषयोपलब्धिप्रसङ्गः मनोव्यतिरिक्तज्ञानसामग्रचाः सत्त्वात् । यदि सत्यामपि सामग्रचां ज्ञानाभावः, तदा नित्यमनुपलब्धिप्रसङ्गः । कस्याप्युपलब्धिर्न स्यात् । अथवैकस्योपलब्धिमि-
+तरेषामनुपलब्धिमिच्छता ज्ञानसामग्रीमध्येऽन्यतरस्यात्मन इन्द्रियस्य वा नियमः शक्तिप्रतिबन्धोऽङ्गीकर्तव्यः । स न सम्भवति निर्धर्मे आत्मनि शक्तेरभावात् । नापीन्द्रियस्य शक्तिः आन्तरत्वेन तद्धर्मत्वायोगात् । तस्माद्यासङ्गस्थल इच्छैव नियामिका । तस्याश्च मनोधर्मत्वेन तदन्यथानुपपत्त्या ऽकामः सङ्कल्पःऽ (बृ. १-५-३) इत्यादिश्रुत्या च सिद्धमन्तःकरणं, तत्प्रयुक्तश्चात्मन्यणुत्वादिसंसार इति । तस्मादौपाधिकाणुत्वश्रुत्या न वास्तवसर्वगतत्वश्रुतेर्विरोध इति सिद्धम् ।
+१४ कर्त्रधिकरणम्
+इत्थमणुत्वं पराणुद्य सर्वगतत्वं स्वयञ्ज्योतिष्ठादिवद् बहिष्ठं प्रतिष्ठापितम् । अधुना ततो बहिष्ठं कर्तृत्वं बुद्धिकर्तृत्वव्यासेधेन साधयतीत्यान्तरबहिर्भावसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+वृत्तिं विना चेद्विषयभासकं चैतन्यं स्यात्तस्य नित्यं सदोपलब्धिः स्याद्वृत्तेरपेक्षगे च तत्परिणामिनोऽन्तःकरणस्यानङ्गीकारे तदसंबवाद्नुपलब्धिः स्यात् । अथाऽऽत्मन एवाऽऽगन्तुको धर्मो वृत्तिः कल्प्योऽविद्याया वा परिणामः । तत्र च मनःपरिणामादिनियामकत्वेन त्वदभिमतमेवास्तु नियामकूमिति चेत् । तथाऽपि ‘मनसा ह्येव पश्यति मनसा शृणोति’ [ बृ० १ ।
+(१३) ‘असङ्गो ह्ययं पुरुषः’ [ बृ० ४ ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 स्याद् एतत् ।  
 अन्तःकरणे ऽपि सति तस्य नित्य-संनिधानात्कस्मान्नित्योपलब्ध्य्-अनुपलब्धी न प्रसज्येते ।  
@@ -3096,17 +3866,22 @@ It is therefore a proved matter that the connexion of the soul with the buddhi a
 तावसत्य् एवान्तःकरणे आत्मनो वेन्द्रियाणां वा स्तां, तत् किम् अन्तर्गडुनान्तःकरणेनेति चोदयति
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 बुद्धि-सद्-भावे मानम् आह सूत्र-कारः -  
 नित्येति ।  
 'मनसा ह्येव पश्यति', 'बुद्धिश् च न विचेष्टति', 'विज्ञानं यज्ञं तनुते', 'चेतसा वेदितव्यः', 'चित्तं च चेतयितव्यम्' इति तत्र तत्र श्रुतिषु मनआदि-पद-वाच्यं तावद् बुद्धि-द्रव्यं प्रसिद्धमित्य् अर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 बुद्धि-सद्-भावे मानम् आह -  
 नित्येति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् नित्योपलब्ध्यनुपलब्धिप्रसङ्गोऽन्यतरनियमो वान्यथा ॥
 </details>
 </details>
 
@@ -3136,7 +3911,7 @@ Now we must necessarily acknowledge the existence of such an internal organ; bec
 तच्चात्मन उपाधिभूतम् — अन्तःकरणं मनो बुद्धिर्विज्ञानं चित्तमिति च अनेकधा तत्र तत्राभिलप्यते। क्वचिच्च वृत्तिविभागेन — संशयादिवृत्तिकं मन इत्युच्यते, निश्चयादिवृत्तिकं बुद्धिरिति। तच्चैवंभूतमन्तःकरणमवश्यमस्तीत्यभ्युपगन्तव्यम् , अन्यथा ह्यनभ्युपगम्यमाने तस्मिन्नित्योपलब्ध्यनुपलब्धिप्रसङ्गः स्यात् — आत्मेन्द्रियविषयाणामुपलब्धिसाधनानां सन्निधाने सति नित्यमेवोपलब्धिः प्रसज्येत। अथ सत्यपि हेतुसमवधाने फलाभावः, ततो नित्यमेवानुपलब्धिः प्रसज्येत। न चैवं दृश्यते ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **क्वचिच् चेति ।**  
 कथम् एकस्यानेकधोक्तिः, तत्राह -  
@@ -3148,7 +3923,7 @@ Now we must necessarily acknowledge the existence of such an internal organ; bec
 तच्चेत्यादिना ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तच्-चेति ।**  
 तद् व्याख्यातुम् अन्तः-करणगतानवान्तर-भेदानाह -  
@@ -3169,6 +3944,18 @@ Now we must necessarily acknowledge the existence of such an internal organ; bec
 अथ यथोक्तम् अन्तःकरणम् एव नास्ति ।  
 न च श्रुत्या तदस्तित्वं, तत्-प्रामाण्ये ऽपि केषाञ्चिद्विसंवादात् , तत्राह -  
 तच्-चेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+<ब् अनेकधा तत्रतत्रेति ।</ब् ‘बुद्धिं तु सारथिं विद्धि मनः प्रग्रहमेव च ’। विज्ञानसारथिर्यस्तु’, ‘चित्तं वाव सङ्कल्पाद्भूय’ इत्यादौ । संशयादिवृत्तिकं मन इति । ‘कामस्सङ्कल्प’ इत्युपक्रम्यैतत्सर्वं मन एवेत्यत्र । एवं निश्चयवृत्तिर्बुद्धिरित्यत्रापि यथासम्भवं वचनमुदाहार्यम् । ननु , विषयेन्द्रियसन्निकर्षे सत्यपि ज्ञानकादाचित्कत्वदर्शनात् यत्समवधानाभावात् ज्ञानकादाचित्कत्वं , तन्मन इत्यभ्युपगन्त्रापि इन्द्रियमनस्संयोगस्य कादाचित्कत्वमदृष्टविशेषायत्तमित्येव वक्तव्यम् । तथा च ज्ञानकादाचित्कत्वस्यापि तेनैवोपपत्तेः किमित्यलौकिकं किञ्चिदन्तःकरणं कल्पनीयमित्यत आह—<ब् तथा च श्रुतिरिति ।</ब् तथा च ज्ञानकादाचित्कत्वस्यान्तःकरणसमवधानासमवधानाभ्यां श्रुत्यैव प्रतिपादनात् नात्र किञ्चिदाशङ्कनीयं भवतीति तात्पर्यम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+ननु मनो नाम द्रव्यं नास्तीति बौद्धाः । बुद्धिश्च द्रव्यं न भवतीति वैशेषिकाः प्रतिपेदिरे, “बुद्धिरुपलब्धिर्ज्ञानमित्यनर्थान्तरम्” इति सूत्रात्। अतः कथं मनआद्यभियोगः साध्यत इत्याशङ्क्याह—तच्चात्मन इति ॥ “बुद्धेर्गुणेन” “बुद्धिश्च नेङ्गते तत्र” “विज्ञानेन विज्ञानमादाय” “मनसा ह्येव पश्यति” “चेतसा वेदितव्यः” इत्यादिप्रदेशेषु गुणवत्त्वक्रियावत्त्वादिकद्रव्यलिङ्गत्वत्या मनोबुद्ध्यादिशब्दवाच्यमन्तःकरणं सिद्धम् । अतः कथं बुद्धिर्द्रव्यं न भवति, मनो वा नास्तीति शक्यं वदितुमित्यर्थः । अन्तःकरणस्यैवावान्तरविभागमाह—क्वचिच्चेति ॥ यद्यपि नित्यानुभवगम्यं मन इति स्वरहस्यम्, तथापि तदपलापिनं प्रति युगपत् ज्ञानानुत्पत्त्यन्यथानुपपत्तिगम्यमिति सूत्रार्थमाह— तच्चैवंभूतमिति ॥ नित्यमेवोपलब्धिरिति ॥ कदलीफलादौ हस्तगृहीते युगपद्रूपगन्धस्पर्शाद्युपलब्धिः प्रसज्येतेत्यर्थः । नित्यानुपलब्धिप्रसङ्गं विवृणोति— अथ सत्यपीति ॥ ननु करतलानलसंयोगे कदाचित् स्फोटो न जायत इत्येता-
+
+प्रकटार्थविवरणम्
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -3209,7 +3996,7 @@ Or else we should have to assume that there are obstacles in the way of the ener
 अथवा अन्यतरस्यात्मन इन्द्रियस्य वा शक्तिप्रतिबन्धोऽभ्युपगन्तव्यः। न च आत्मनः शक्तिप्रतिबन्धः सम्भवति, अविक्रियत्वात्। नापि इन्द्रियस्य। न हि तस्य पूर्वोत्तरयोः क्षणयोरप्रतिबद्धशक्तिकस्य सतोऽकस्माच्छक्तिः प्रतिबध्येत। तस्मात् यस्यावधानानवधानाभ्यामुपलब्ध्यनुपलब्धी भवतः, तन्मनः। तथा च श्रुतिः — ‘अन्यत्रमना अभूवं नादर्शमन्यत्रमना अभूवं नाश्रौषम्’ (बृ. उ. १। ५। ३) इति, ‘मनसा ह्येव पश्यति मनसा शृणोति’ (बृ. उ. १। ५। ३) इति च; कामादयश्चास्य वृत्तय इति दर्शयति — ‘कामः सङ्कल्पो विचिकित्सा श्रद्धाऽश्रद्धा धृतिरधृतिर्ह्रीर्धीर्भीरित्येतत्सर्वं मन एव’ (बृ. उ. १। ५। ३) इति। तस्माद्युक्तमेतत् — तद्गुणसारत्वात्तद्व्यपदेश इति ॥ ३२ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **अथवान्यतरस्यात्मन इति ।**  
 अथवेति सिद्धान्तं निवर्तयति ।  
@@ -3229,7 +4016,16 @@ Or else we should have to assume that there are obstacles in the way of the ener
 तथा चेति ॥ ३२ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**न चैते इति ।**  
+स्तां तर्हि घटादेरनुबुभूषाशुश्रूषे , नेत्याह –  
+न च ते इति ।  
+बाह्ये इति सप्तमी॥३२॥  
+इति त्रयोदशमुत्क्रान्त्यधिकरणम्॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अन्यथेति ।**  
 सूत्रं योजयति -  
@@ -3273,7 +4069,7 @@ Or else we should have to assume that there are obstacles in the way of the ener
 तस्माद् इति ॥३२॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अन्यथेति ।**  
 तत्र हेतुत्वेन सूत्रवयवं व्याकरोति -  
@@ -3322,6 +4118,11 @@ Or else we should have to assume that there are obstacles in the way of the ener
 **तस्माद् इति ॥ ३२ ॥**  
 बुद्धि-सद्-भावस्य मान-युक्ति-सिद्धत्वे फलितम् आह -  
 तस्माद् इति ॥ ३२ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+वता सदैव न भविष्यतीति किं नियन्तुं पार्यत इत्याशङ्क्य तद्गदेव दोषप्रतिबन्धो वक्तव्य इत्याह—अथ वेति ॥ अस्तु तर्हि प्रतिबन्धकल्पनमित्याशङ्कयाह— न चात्मन इति ॥ अविक्रियत्वादात्मनः शक्तिरेव नास्ति, कुतस्तरां प्रतिबन्धवार्तावतार इति भावः । तर्हीन्द्रियस्य शक्तिमत्त्वादस्तु प्रतिबन्ध इत्याशङ्कयाह—नापीति ॥ न तावन्मण्यादिवद्दृष्टं प्रतिबन्धकं दृश्यते । अदृष्टं तु पूर्वक्षणेऽप्यासीदिति नाकस्मात्तस्य प्रतिबन्धकत्वसंभव इत्यर्थः । यस्मात् युगपद्ज्ञानानुत्पत्तेः नान्या गतिरस्ति तस्मादित्युपसंहारः । अवधानं तत्परता; अनवधानं व्यग्रता । उक्तेऽर्थे श्रुतिसंवादमाह—तथा चेति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

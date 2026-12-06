@@ -15,19 +15,49 @@ title = "१४ कर्त्रधिकरणम्"
 33. (The soul is) an agent, on account of scripture having a purport (thereby).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+In continuation of the topic dealing with the qualities of the intellect as mainly influencing the soul, another attribute of the soul is being elaborated: “This individual soul must also be an agent.”
+
+Why?
+
+“For thus only the scriptures become purposeful.” In this way only, such texts about injunction as, “One should perform a sacrifice”, “One should pour an oblation”, “One should make gifts”, etc. become purposeful. Otherwise they become meaningless. For they enjoin particular duties for an agent whose presence is a reality; and that kind of injunction can have no sense if there be no (soul with) agentship. Similarly, it is only thus that this text becomes meaningful: “And this one is the seer, feeler, hearer, thinker, ascertainer, doer—the Puruṣa that is a knower by nature” (Pr. IV. 9).
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(The soul is) an agent, on account of scriptural (injunctions) having a meaning on that ground only.
+
+कर्ता Agent शास्त्रार्थवत्त्वात् in order that the scriptures may have a meaning.
+
+The question as regards the size of the soul has been settled. Now another characteristic of the soul is taken up for discussion. The individual soul is an agent for only on that basis do scriptural injunctions like, “He is to sacrifice” etc. have a sense. In these the Sruti enjoins certain acts to be done by the agent and if the soul be not an agent these injunctions would become meaningless.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कर्ता शास्त्रार्थवत्त्वात् ॥ ३३ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
+
+(चतुर्दशे जीवस्य कर्तृत्वाधिकरणे सूत्राणि - )  
+चतुर्दशाधिकरणमारचयति -  
+जीवोऽकर्ताऽथवा कर्ता धियः कर्तृत्वसम्भवात् ॥  
+जीवकर्तृतया किं स्यादित्याहुः साङ्ख्यमानिनः ॥ २८ ॥  
+करणत्वान्न धीः कर्त्री यागश्रवणलौकिकाः ॥  
+व्यापारा न विना कर्त्रा तस्माज्जीवस्य कर्तृता ॥ २९ ॥  
+"बुद्धेः परिणामित्वेन क्रियावेशात्मकं कर्तृत्वं सम्भवति, न त्वसङ्गस्याऽऽत्मनः" - इति यत्साङ्ख्यैरुक्तम् ।  
+तदसङ्गतम् । करणत्वेन क्लृप्तशक्तिकाया बुद्धेः कर्तृशक्तिर्न कल्पयितुं शक्या, कुठारादावदर्शनात् । बुद्धेः कर्तृत्वे करणान्तरस्य कल्पनीयत्वाच्च । न च – मा भूत्कर्ता - इति वाच्यम् , पूर्वकाण्डोक्तयागादिव्यापाराणामुत्तरकाण्डोक्तश्रवणादिव्यापाराणां लौकिककृष्यादिव्यापाराणां च कर्तृसापेक्षत्वात् । तस्मात् - जीवः कर्ता ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 एवम् आत्मन्य् अणुत्वाध्यासोक्त्या स्वाभाविकं महत्त्वं स्थापितम् ।  
 सम्प्रति ततो बहिष्ठं कर्तृत्वं साधयति -  
 कर्ता शास्त्रार्थवत्त्वात् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 स्वाभाविकमणुत्वं पराणुद्य वस्तुतो महत्त्वं चैतन्यादीषद्-बहिष्ठं प्रतिष्ठापितम् ।  
 इदानीं ततो ऽपि बहिष्ठं कर्तृत्वं बुद्धि-कर्तृत्व-व्यावर्तनेनात्मनि साधयति -  
@@ -45,12 +75,33 @@ title = "१४ कर्त्रधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+On account of the separate teaching (of the Sruti) (that the soul so pervades the body owing to its quality of intelligence).
+
+पृथक् Separate उपदेशात् on account of the teaching.
+
+A further argument is given to establish the proposition of the last Sutra. The text, "Having by Prajnâ (intelligence) taken possession of the body" (Kau. 3. 6), shows that intelligence is different from the soul, being related as instrument and agent, and that with this quality the soul pervades the whole body.
+</details>
+
 <details><summary>मूलम्</summary>
 
 जीवोऽकर्ताऽथवा कर्ता धियः कर्तृत्वसम्भवात् ॥  
 जीवकर्तृतया किं स्यादित्याहुः साङ्ख्यमानिनः ॥ २७ ॥  
 करणत्वान्न धीः कर्त्री यागश्रवणलौकिकाः ॥  
 व्यापारा न विना कर्त्रा तस्माज्जीवस्य कर्तृता ॥ २८ ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र तद्गुणसारत्वस्यैव प्रपञ्चनादत्र मिथः श्रुत्योर्विरोधपरिहारौ न विचारयितव्यौ, किन्त्वात्मनः कर्तृत्वाकर्तृत्वे । तत्र किं बुद्धिः कर्त्री उत जीवः कर्तेति सन्देहे परिणामित्वाद् बुद्धिरिति पूर्वः पक्षः । सिद्धान्तस्तु आत्मैव कर्ता न बुद्धिः, कुतः, कर्तुरपेक्षितोपायबोधकविधिशास्त्रस्यार्थवत्त्वात् । यदि बुद्धिः कर्त्री फलभोक्ता चात्मेत्युच्येत तर्हि ताहशविधिशास्त्रमनर्थकमापद्येत । अतो न केवलबुद्धेः कर्तृत्वम्, अपि त्वात्मन इति ।
+किञ्च—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+जीवः कर्तैव शास्त्रबोधेययागादिफलभाक्त्वात् । ‘शास्त्रफलं प्रयोक्तरि तल्लक्षणत्वात्’ [ जै० अ० ३ पा० ७ अ० ८ सू० १८ ] इति
+जैमिनिसूत्रस्य विधेः प्रयोक्तृगतफलसाधनतालक्षणत्वात्प्रयोक्त्र्येव फलमित्यर्थकत्वात् । तथा च यथा बुद्धिनिष्ठस्यापि सुखादिलक्षणफलस्य चिदात्मना संबन्धं विना मानानुपपत्त्या तत्र तस्याऽऽरोपितसंबन्धवत्त्वं तथा कर्तृत्वस्यापि । विधीनां तु तत्त्वावेदकत्वरूपप्रामाण्याभावादारोपितकर्तृत्वपरत्वेऽपि क्षत्यभाव इति भावः ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -96,12 +147,17 @@ The individual soul is an agent, because thus scripture has a purport. For only 
 On that supposition a meaning belongs to the following passage also, 'For it is he who sees, hears, perceives, conceives, acts, he the person whose Self is knowledge' (Pr. Up. IV, 9).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+From the text, "presiding over the body with the help of intelligence" (Kau. III. 6), where the soul and intelligence are spoken of separately as having the relationship of the agent and the instrument (respectively), it is understood that the soul pervades the body through its quality of intelligence. And in the text, "it absorbs at the time (of sleep) the power of perception of the organs through its own consciousness" (Bṛ. II. i. 17), there occurs an instruction about consciousness existing separately from the agent, the embodied soul; and this instruction only confirms this very idea. Hence the soul is atomic. Vedāntin: This being the position, we say:
+</details>
+
 <details><summary>मूलम्</summary>
 
 तद्गुणसारत्वाधिकारेणैवापरोऽपि जीवधर्मः प्रपञ्च्यते। कर्ता च अयं जीवः स्यात्। कस्मात् ? शास्त्रार्थवत्त्वात् — एवं च ‘यजेत’ ‘जुहुयात्’ ‘दद्यात्’ इत्येवंविधं विधिशास्त्रमर्थवद्भवति। अन्यथा तदनर्थकं स्यात्। तद्धि कर्तुः सतः कर्तव्यविशेषमुपदिशति। न च असति कर्तृत्वे तदुपपद्येत। तथेदमपि शास्त्रमर्थवद्भवति — ‘एष हि द्रष्टा श्रोता मन्ता बोद्धा कर्ता विज्ञानात्मा पुरुषः’ (प्र. उ. ४। ९) इति ॥ ३३ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 ननु “तद् गुण-सारत्वात्”(ब्र. सू. २ । ३ । २९) इत्य् अनेनैव जीवस्य कर्तृत्वं भोक्तृत्वं च लब्धमेवेति तद् व्युत्पादनमनर्थकमित्यत आह  
 तद् गुण-सारत्वाधिकारेणेति ।  
@@ -118,7 +174,19 @@ On that supposition a meaning belongs to the following passage also, 'For it is 
 अविद्यावद् विषयत्वं च शास्त्रस्योपपादितम् अध्यास-भाष्य इति सर्वम् अवदातम् ॥ ३३ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+कर्ता शास्त्रार्थवत्त्वात्॥३३॥ अत्राऽसङ्गो ह्ययं पुरुष इत्यादिश्रुतीनां विध्यादिश्रुतीनां चात्मकर्तृत्वाऽकर्तृत्ववादिनीनां बन्धमोक्षावस्थाविषयत्वेन विरोधः परिह्रियते । क्रियाश्रयत्वे नित्यत्वप्रसङ्गादकर्ताऽऽत्मेति पूर्वपक्षमाह –
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+कर्ता शास्त्रार्थवत्त्वात् ॥ ३३ ॥  
+**बन्धमोक्षावस्थाविषयत्वेनेति ।**  
+बन्धावस्थायामाध्यामिकं कर्तृत्वं मोक्षावस्थायां स्वाभाविकमकर्तृत्वमित्येवं विषयभेदेनेत्यर्थः । यद्यपि जीवस्याल्पपरिमाणवत्कर्तृत्वमपि बुद्द्युपाधिकमिति वक्तुं शक्यं तथापि शास्त्रप्रतिपन्नं कर्तृत्वं किमर्थमस्वाभाविकमङ्गीकरणीयं बुद्धेरेव तत्स्वाभाविको धर्मः जीवस्त्वकर्तेति विषयभेदेन विरोधपरिहारोऽस्तु । अथवा- जीवस्यैव संसारदशायां फलमुखकर्तृत्वं न मुक्तिदशायामवस्थाभेदेन तत्परिहारोऽस्त्विति शङ्काद्वयनिराकरणार्थोऽधिकरणद्वयारम्भः ।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तद् गुणेति ।**  
 स नित्यश् चिद्-रूपो महानात्मा कर्ता न वेत्यसङ्गत्व-श्रुतीनां विध्यादि-श्रुतीनां च विप्रतिपत्त्या संशये बुद्धि-कर्तृत्वेनैव विध्यादि-शास्त्रोपपत्तेर् अकर्तात्मेति साङ्ख्य-पक्ष-प्राप्तौ सिद्धान्तयन्नैव तद् गुण-सारत्वोक्त्यात्मनि कर्तृत्वाध्यासस्यापि सिद्धत्वात् पुनर् उक्तिम् आशङ्क्य साङ्ख्य-पक्ष-निरासार्थमात्मनि कर्तृत्वाध्यास-प्रपञ्चनान्न पुनर् उक्तिर् इत्याह -  
@@ -142,7 +210,7 @@ On that supposition a meaning belongs to the following passage also, 'For it is 
 तस्माद् इह श्रुतौ तनुत इत्य् आख्यातेन कर्तृ-वाचिना विज्ञान-पदस्य सामानाधिकरण्य-निर्देशात् क्रियायाम् आत्मनः कर्तृत्वं सूच्यत इति सूत्र-भाष्ययोर् अर्थः ॥३६॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तद् गुणेति ।**  
 आत्मा किमकर्ता कर्ता वेति विप्रतिपत्तेः सन्देहे ‘तद् गुण-सारत्वात्’ इत्य् अनेनैव तत्-कर्तृत्वादि-सिद्धेर् न संशीतिर् इत्य् आशङ्क्याह -  
@@ -188,6 +256,20 @@ On that supposition a meaning belongs to the following passage also, 'For it is 
 तथेति ॥ ३३ ॥
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+इति श्रीमद्भगवत्पादीयभाष्यव्याख्यायां ब्रह्मविद्याभरणाख्यायां द्वितीयस्याध्यायस्य तृतीयः पादः ॥ ॐ ॥
+
+पूर्वाधिकरणेन सङ्गतिमाह—तद्गुणसारत्वाधिकारेणैवेति । अत्र ऽयजेत दद्यात् योद्धा कर्ता असङ्गो ह्ययं पुरुषः असङ्गो न हि सज्जते योऽशनायापिपासे शोकं मोहं जरां मृत्युमत्येतीऽत्यादिवाक्यानां कर्तृत्वादिसंसारतदभावप्रतिपादकानां परस्परविरोधादप्रामाण्यमिति पूर्वपक्षे साङ्ख्यः एकदेशी मन्यतेआत्मनः कर्तृत्वं नास्त्येव। शशशृङ्गवत् । कर्तृत्वादिप्रतिपादकवचनानि तु बुद्धिविषयाण्येव सन्त्यात्मनि सिंहो माणवक इतिवदुपचारात् कर्तृताप्रतिपादकानि । अकर्तृत्वाद्विप्रतिपादकवचनानि तु मुख्यया वृत्त्या आत्मपराणीति व्यवस्था आश्रयणीया । अतो न विरोध इति । तत्र सिद्धान्तमाह—कर्ता चायमिति । अहं करोमीति कर्तृत्वं चेतनस्योपलभ्यते । श्रुतावपि आत्मादिपदसमभिव्याहारेणाम्नाते कर्तृत्वं न जघन्यवृत्त्या व्युत्पादयितुं युक्तम् । न च तथासति असङ्गत्वादिवचनविरोधः । साङ्ख्यस्याप्यसङ्गात्मनि कथं बुद्धिसम्बन्धः । यदि तु स काल्पनिकः, तथासति कर्तृत्वादिकमपि काल्पनिकमस्तु । अतो न संसारतद्भावप्रतिपादकानां वचनानां विरोध इति भावः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+तद्गुणसारत्वाधिकारेणैवापरोऽपि जीवधर्मः प्रपञ्च्यते । कर्ता चायं जीवः स्यात् ; कस्मात् ? शास्त्रार्थवत्त्वात्—एवं च “यजेत”, “जुहुयात्”, “दद्यात्” इत्येवंविधं विधिशास्त्रमर्थवद्भवति ; अन्यथा तदनर्थकं स्यात् । तद्धि कर्तुः सतः कर्तव्यविशेषमुपदिशति ; न चासति कर्तृत्वे तदुपपद्येत । तथेदमपि शास्त्रमर्थवद्भवति—“एष हि द्रष्टा श्रोता मन्ता बोद्धा कर्ता विज्ञानात्मा पुरुषः” इति ॥
+
+जीवस्य ब्रह्मैक्यवादिना तावत् अकर्तृत्वमभ्युपगन्तव्यम् ; तदा च कर्तृत्वश्रुतिविरोधः, साधनानुष्ठानाभावान्मोक्षाय शास्त्रारम्भविरोधश्चेत्यस्य दोषस्य परिहाराय कर्तृत्वमस्मिन्नधिकरणे प्रतिपाद्यते । ननु जीवस्य पारमार्थिकं रूपं ब्रह्म; कर्तृता त्वौपाधिकीति प्रागेव सिद्धम्; अतोऽनेनाधिकरणेन कर्तृत्वं प्रसाध्योत्तरेण तस्यौपाधिकत्वसाधनं पुनरुक्तमित्याशङ्कयाह—तद्गुणसारंत्त्वेति ॥ अधिकारेण प्रसङ्गेन । अधिकरणद्वयस्य पूर्वाधिकरणप्रपञ्चरूपत्वान्न पौनरुक्त्यं शङ्कनीयम् । किञ्च नेयं जयपराजयप्रयोजनार्था, किं तु तत्त्वज्ञानार्था; तत्त्वं च परमगम्भीरम् ; ततोऽशेषसंशयशान्तयेऽसकृदुपदिशन्ति शिष्यहितैषिणः सर्वज्ञा इति सन्तोष्व्यम् । जीवो विषयः; स किं कर्ता न वेति श्रुतिविप्रतिपत्तेः संशये साङ्ख्या मन्यन्ते - बुद्धिः कर्त्री, जीवस्तु भोक्तैवेति ; तदपाकरणाय सूत्रं योजयति—कर्ता चायमिति ॥ कर्तुरभिप्रेतसिद्धये हि शास्त्रं साधनमुपदिशति । तत्कर्तृभोक्त्रोर्भेदेन सङ्गसं स्यादित्यर्थः । न केवलमनुपपत्तिलभ्यमेव कर्तृत्वम्, किं तु श्रौतमपीत्याह—तथेदमपीति ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 (जीवऩ् कर्त्तावा अल्लदु अगर्त्तावा ऎऩ्ऱु सन्देहम्। आत्मा कार्यत्तैच् चॆय्युम् कर्त्ता वाऩाल् विगारम् एऱ्पडुम्। आत्मावो असङ्गम्; विगारमिल् लाददु। आगैयाल् विगारमडैगिऱ पुत्तिदाऩ् कर्त्ता। असङ्गमाऩ आत्मा कर्त्तावल्ल ऎऩ्ऱ साङ्ग्य सित्तान्दम् पूर्वबक्षम्।
@@ -226,13 +308,24 @@ On that supposition a meaning belongs to the following passage also, 'For it is 
 विहारोपदेशात् ॥ ३४ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ऽस्वे शरीरे यथाकामं परिवर्ततेऽ (बृ. २-१-१८) इति जीवप्रकरणे स्वभावस्थायां विहारस्य सञ्चरणस्योपदेशादकर्तुः सञ्चरणायोगादात्मनः कर्तृत्वमित्यर्थः ।
+किञ्च—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+स्वप्नं प्रकृत्य ऽ स ईयतेऽमृतो यत्र कामम् ऽ [ बृ० ४ ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 विहारः सञ्चारः क्रिया, तत्र स्वातन्त्र्यं नाकर्तुः सम्भवति ।  
 तस्माद् अपि कर्ता जीवः ॥ ३४ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 विहारो विहरणं सञ्चारस् तद् उपदेशानुपपत्त्यापि जीवस्य कर्तृतेत्याह -  
 विहारेति ।
@@ -261,13 +354,25 @@ The quality of being an agent has to be attributed to the soul for that reason a
 इतश्च जीवस्य कर्तृत्वम् , यज्जीवप्रक्रियायां सन्ध्ये स्थाने विहारमुपदिशति — ‘स ईयतेऽमृतो यत्र कामम्’ (बृ. उ. ४। ३। १२) इति, ‘स्वे शरीरे यथाकामं परिवर्तते’ (बृ. उ. २। १। १८) इति च ॥ ३४ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 सूत्रस्य हेत्वन्तर-परत्वम् आह -  
 इतश् चेति ।  
 जीव-प्रक्रियायाम् इति बुद्धि-प्रस्ताव-व्यासेधार्थम् उक्तम् ।  
 सन्ध्ये स्थाने स्वप्नावस्थायाम् इति यावत् ।  
 ईयते गच्छति ॥ ३४ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+विहारस्सञ्चारः। स जीवः स्वप्नावस्थायाममृत एव सन् यत्र कामं यथाकाममीयते सञ्चरति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+भाष्यम्
+
+इतश्च जीवस्य कर्तृत्वम्, यज्जीवप्रक्रियायां संध्ये स्थाने विहारमुपदिशति—‘‘ स ईयतेऽमृतो यत्र कामम् ’’ इति, ‘‘ स्वे शरीरे यथाकामं परिवर्तते ’’ इति च ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -288,20 +393,43 @@ The quality of being an agent has to be attributed to the soul for that reason a
 35. On account of its taking.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+On account of its taking (the organs).
+
+The text quoted in the last Sutra also shows that the soul in dream state takes the organs with it, thereby declaring that it is an agent.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उपादानात् ॥ ३५ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ऽप्राणानां विज्ञानेन विज्ञानमादायऽ (बृ. २-१-१७) इत्यात्मनो ग्रहणशक्त्युपादानश्रवणादकर्तुरुपादानायोगादात्मनः कर्तृत्वमित्यर्थः ।
+अपि च—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+ऽ प्राणानां विज्ञानेन विज्ञानमादाय ऽ [ बृ० २ ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 तद् एतेषां प्राणानाम् इन्द्रियाणां विज्ञानेन बुद्ध्या विज्ञानं ग्रहण-शक्तिम् आदायोपादायेत्युपादाने स्वातन्त्र्यं नाकर्तुः सम्भवति ॥ ३५ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 अकर्तुर् उपादानानुपपत्त्यापि कर्तृत्वम् इत्याह -  
 उपादानाद् इति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+उपादानं ग्रहणम् ।
 </details>
 </details>
 
@@ -321,12 +449,17 @@ The quality of being an agent has to be attributed to the soul for that reason a
 The quality of being an agent has to be attributed to the soul for that reason also that in the same chapter treating of the soul the text speaks of the soul taking its instruments, 'Having taken, through the intelligence of the senses, intelligence,' and 'having taken the senses' (Br̥. Up. II. 1, 18; 17).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The soul has agentship for the further reason that under the topic of the soul the Upaniṣad speaks of the taking up (or using) of the organs by the soul: "(When this being, full of consciousness, is thus asleep), it absorbs at the time the power of perception of the organs through its own intelligence" (Bṛ. II. i. 17), and also, "taking up the organs" (Bṛ. II. i. 18).
+</details>
+
 <details><summary>मूलम्</summary>
 
 इतश्चास्य कर्तृत्वम् , यज्जीवप्रक्रियायामेव करणानामुपादानं सङ्कीर्तयति — ‘तदेषां प्राणानां विज्ञानेन विज्ञानमादाय’ (बृ. उ. २। १। १७) इति, ‘प्राणान्गृहीत्वा’ (बृ. उ. २। १। १८) इति च ॥ ३५ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **इतश् चेति ।**  
 तद् व्याकरोति -  
@@ -337,6 +470,11 @@ The quality of being an agent has to be attributed to the soul for that reason a
 उपादानान्तरम् आह -  
 प्राणान् इति ।  
 योजना पूर्ववत् ॥ ३५ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+इतश्चास्य कर्तृत्वम्, यज्जीवप्रक्रियायामेव करणानामुपादानं संकीर्तयति—‘‘ तदेषां प्राणानां विज्ञानेन विज्ञानमादाय ’’ इति, ‘‘प्राणान् गृहीत्वा ’’ इति च ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -357,12 +495,42 @@ The quality of being an agent has to be attributed to the soul for that reason a
 36. (The soul is an agent) also because it is designated as such with regard to actions; if it were not such, there would be a change of designation.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+Also on account of the (the scriptures) mentioning (the soul as an agent) with respect to action. If it were not so, the reference (would have been) of a different kind.
+
+व्यपदेशात् On account of mention च also क्रियायाम् in respect of action न चेत् if it were not so निर्देश-विपर्ययः the reference (would have been) of a different kind.
+
+“Intelligence performs sacrifices, and it also performs all acts” (Taitt. 2. 5). Here by ‘intelligence’ the soul is meant and not the Buddhi, thereby showing that the soul is an agent. If the intention of the Sruti were to refer to the Buddhi then it would have used the word not in the nominative case, but in the instrumental case, as ‘by intelligence,’ meaning, through its instrumentality, as it has done elsewhere in similar circumstances. Vide Kau. 3. 6.
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्यपदेशाच्च क्रियायां न चेन्निर्देशविपर्ययः ॥ ३६ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ऽविज्ञानं यज्ञं तनुतेऽ (तै. २-५) इत्यादौ लौकिकवैदिकक्रियायां विज्ञानशब्दवाच्यस्यात्मनः कर्तृत्वव्यपदेशाद् यदि विज्ञानशब्दो बुद्धिपरो जीवपरो न चेत्, तर्हि निर्देशविपर्ययः स्याद् बुद्धेः करणत्वेन विज्ञानमिति कर्तृत्वनिर्देशस्य विज्ञानेनेति करणत्वविपर्ययः स्यादित्यर्थः ।
+ननु स्वतन्त्रस्यात्मनः कर्तृत्वेऽनिष्टं न कुर्याद् इष्टमेव कुर्यादित्यत आह—
+यद्वदुपलब्धौ स्वतन्त्रोऽप्यात्मेष्टमनिष्टं चोपलभते, तद्वदिष्टमनिष्टं च सम्पादयतीत्यनियम इत्यर्थः ।
+इतश्चात्मन एव कर्तृत्वं न बुद्धेरित्याह—
+बुद्धेः कर्तृत्वे करणशक्तिविपर्ययात्, करणशक्तिर्हीयेतेति यावत् ।
+ज्ञानसाधनविध्यन्यथानुपपत्त्याप्यात्मनः कर्तृत्वं स्वीकार्यमित्याह—
+आत्मनोऽकर्तृत्वे ऽआत्मा वा अरे द्रष्टव्यःऽ (बृ. २ ४-५) इत्यादौ विहितस्य ब्रह्मसाक्षात्कारसाधनस्य समाधेरभावप्रसङ्गादात्मनः कर्तृत्वसिद्धिः ।
+इत्थं सर्वगतत्वाद् बहिष्ठं कर्तृत्वं प्रतिष्ठापितम्। अधुना तदध्यस्तमात्मनीति प्रतिपादयतीत्युपजीव्योपजीवकभावसङ्गत्येदमाह—
+अत्र ऽअसङ्गो ह्ययं पुरुषःऽ (बृ. ४-३-१९) इत्यसङ्गत्वश्रुतेः कर्तुरिष्टसाधनबोधकविधिवाक्येन विरोधोऽस्ति न वेति सन्देहे पूर्वोक्तशास्त्रार्थवत्त्वादिहेतुभिः कर्तृत्वस्य स्वाभाविकतया तत्प्रतिपादकविधिशास्त्रेण विरोधोऽस्तीति पूर्वः पक्षः। सिद्धान्तस्तु न स्वाभाविकमात्मनः कर्तृत्वं किन्त्वौपाधिकम्। यथा लोके उभयथा तक्षा वास्यादीनि करणान्यपेक्ष्य कर्ता सन् दुःखी भवति अनपेक्ष्य तु स्वरूपेणाकर्ता सुखी भवति, तथात्मापि बुद्ध्यादिकरणान्यपेक्ष्य कर्ता संसरति अनपेक्ष्य तु
+स्वभावतोऽकर्ता परमानन्दघन एव भवति । विधिशास्त्रं तु कर्तृत्वं विनानुपपन्नं तत् साधयति न तु तस्य स्वाभाविकत्वमपीति न तेनासङ्गत्वश्रुतेर्विरोध इति सिद्धम् ।
+औपाधिकं कर्तृत्वमुपजीव्य तदीश्वरायत्तमिति साधयितुं पूर्वोक्तसङ्गत्येवेदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+विज्ञानं यज्ञं तनुते कर्माणि तनुतेऽपि च [ तै० २ ।
+ननु चेज्जीवस्य स्वातन्त्र्यरूपं कर्तृत्वं तर्हि कदाचिदिष्टं करोति कदाचिन्नेत्यनियमो न स्यात्तत्राऽऽह-
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अभ्युच्चय-मात्रमेतन्न सम्यग्-उपपत्तिः ।  
 विज्ञानं कर्तृ यज्ञं तनुते ।  
@@ -371,10 +539,15 @@ The quality of being an agent has to be attributed to the soul for that reason a
 तेन कर्तेति ॥ ३६ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 कर्तृ-वाचकाख्यात-श्रुत्यापि जीवस्य कर्तृत्वम् इत्याह -  
 व्यपदेशाच् चेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+सौत्रं न चेन्निर्देशविपर्यय इत्यंशं व्याख्यातुं शङ्कते-नन्विति ।
 </details>
 </details>
 
@@ -404,12 +577,21 @@ But, an objection may here be raised, we have seen that the word 'understanding'
 The soul only, we reply, is designated there, not the buddhi. If the soul were not meant to be designated, there would be a change in the designation, i.e. the passage would run, 'through understanding it performs,' &c. For we see that in another passage where the buddhi is meant the word 'understanding' is exhibited in the instrumental form, 'Having through the understanding (intelligence) of these senses taken all understanding' (Br̥. Up. II, 1, 17). In the passage under discussion, on the other hand, the word 'understanding' is given in the case characteristic of the agent (viz. the nominative), and therefore indicates the Self which is distinct from the buddhi. Hence your objection is not valid.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+That the individual soul has agency follows from this additional consideration that the scripture designates it as being the agent in respect of Vedic and ordinary duties, "Vijñāna (or Intelligence, i.e. the individual soul having it) spreads (i.e. performs) the sacrifices as well as works" (Tai. II. v. 1).
+
+Opponent: Is not the word vijñāna known as a synonym for the intellect? So how can it indicate the agency of the soul?
+
+Vedāntin: Not so, for this is in fact a designation of the soul and not of the intellect. Had it not been used for the soul, there would have been a reversal of the designation—the indication would have been made by saying "through the intellect" (by using vijñāna in the instrumental case, and not in the nominative case). Thus it is that at another place, where the intellect is meant, the word vijñāna is seen to be used with the instrumental case-ending: "It absorbs at the time the power of perception of the organs vijñānena—through its own intelligence" (Bṛ. II. i. 17). But here in "Vijñāna spreads the sacrifice", the use is with the nominative case-ending, whereby the soul, different from the intellect, is indicated. Hence it is nothing wrong.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इतश्च जीवस्य कर्तृत्वम् , यदस्य लौकिकीषु वैदिकीषु च क्रियासु कर्तृत्वं व्यपदिशति शास्त्रम् — ‘विज्ञानं यज्ञं तनुते। कर्माणि तनुतेऽपि च’ (तै. उ. २। ५। १) इति। ननु विज्ञानशब्दो बुद्धौ समधिगतः, कथमनेन जीवस्य कर्तृत्वं सूच्यत इति, नेत्युच्यते — जीवस्यैवैष निर्देशः, न बुद्धेः। न चेज्जीवस्य स्यात् , निर्देशविपर्ययः स्यात् — विज्ञानेनेत्येवं निरदेक्ष्यत्। तथा हि अन्यत्र बुद्धिविवक्षायां विज्ञानशब्दस्य करणविभक्तिनिर्देशो दृश्यते — ‘तदेषां प्राणानां विज्ञानेन विज्ञानमादाय’ (बृ. उ. २। १। १७) इति। इह तु ‘विज्ञानं यज्ञं तनुते’ (तै. उ. २। ५। १) इति कर्तृसामानाधिकरण्यनिर्देशाद्बुद्धिव्यतिरिक्तस्यैवात्मनः कर्तृत्वं सूच्यत इत्यदोषः ॥ ३६ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **इतश् चेति ।**  
 विज्ञान-शब्दस्य जीवार्थत्वं गृहीत्वा सूत्रावयवं योजयति -  
@@ -449,6 +631,11 @@ The soul only, we reply, is designated there, not the buddhi. If the soul were n
 इत्य-दोष इति ॥ ३६ ॥
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+इतश्च जीवस्य कर्तृत्वम्, यदस्य लौकिकीषु वैदिकीषु च क्रियासु कर्तृत्वं व्यपदिशति शास्त्रम्—‘‘ विज्ञानं यज्ञं तनुते । कर्माणि तनुतेऽपि च। ’’ इति । ननु विज्ञानशब्दो बुद्धौ समधिगतः; कथमनेन जीवस्य प्रकटार्थविवरणम् विहारोपदेशात् ॥ किञ्च विहरणोपदेशान्यथानुपपत्त्यापि कर्तृत्वमित्याह—विहारोपदेशादिति !। यदिति यस्मात् जीवप्रकरणे स्वप्नस्थान इत्यर्थः ॥ उपादानात् ॥ अकर्तुरुपादानानुपपत्त्यापि कर्तृत्वमित्याह—उपादानादिति ॥ व्यपदेशाच्च क्रियायां न चेन्निर्देशविपर्ययः ॥ कर्तृभिधाय्याख्यातश्रुतिबलादपि कर्तृत्वमित्याह — व्यपदेशाच्चेति ॥ ‘न चेन्निर्देशविपर्ययः” इति सूत्रभागं शङ्कापूर्वकमवतारयति-ननु विज्ञानशब्द
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 इदिऩालुम् जीवऩुक्कु सॆय्युम्दऩ्मै, ऎदिऩाल् सास्तिरम् लौगिगमाऩवैगळ् वैदिगमाऩवैगळ् आगिय कर्माक्कळिल् इवऩुक्कुच् चॆय्युम् तऩ्मैयैक् कुऱिप्पिडुगिऱदो, “विज्ञानम् यक्ञत्तैच् चॆय्गिऱदु, कर्माक्कळैयुम् सॆय्गिऱदु" (तैत्तिरीय। II।५-१) ऎऩ्ऱु।
@@ -476,19 +663,24 @@ Another objection is raised. If the soul in so far as distinct from the buddhi w
 To this objection the following Sūtra replies.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Here somebody (an opponent) says: If the soul, which is quite different from the intellect, be the doer, then, being independent, it would do things that are delightful and beneficial to itself, and not act contrariwise. But as a matter of fact, it is noticed to do the opposite as well. Such irregular activity cannot be possible for the independent soul.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत्राह — यदि बुद्धिव्यतिरिक्तो जीवः कर्ता स्यात् , स स्वतन्त्रः सन् प्रियं हितं चैव आत्मनो नियमेन सम्पादयेत् , न विपरीतम्। विपरीतमपि तु सम्पादयन्नुपलभ्यते। न च स्वतन्त्रस्यात्मनः ईदृशी प्रवृत्तिरनियमेनोपपद्यत इति, अत उत्तरं पठति —
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 सूत्रान्तरम् अवतारयति -  
 अत्राहेति ।  
 जीवः स्वतन्त्रश्चेदिष्टम् एव कुर्याद् अस्वतन्त्रश्चेन्न कर्ता, 'स्वतन्त्रः कर्ता' इति न्यायादित्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अत्रेति ।**  
 सूत्रान्तर-व्यावर्त्यम् आह -  
@@ -526,18 +718,42 @@ To this objection the following Sūtra replies.
 37. The absence of restriction is as in the case of perception.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: Hence the answer is being given:
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+As in the case of perception, (there is) no rule (here also).
+
+उपलब्‍धिवत् As in the case of perception अनियमः (there is) no rule.
+
+An objection is raised that if the soul were a free agent, then it would have performed only what is beneficial to it, and not both good and bad deeds. This objection is being refuted. Just as the soul, although it is free, perceives both agreeable and disagreeable things, so also it does both good and bad deeds. There is no rule that it should do only what is good and avoid what is bad.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उपलब्धिवदनियमः ॥ ३७ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+कारणान्तरसमवधानानियमाद्यथा तैद्विषय उपलब्धावानयमस्तथा प्रकृते । तथा च कारकान्तराणामप्रयोज्यत्वे सति प्रयोजकत्वमेव स्वातन्त्र्यं न तु कारणान्तरानपेक्षत्वमिति भावः ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अस्योत्तरम्  
 उपलब्धि वद् अनियमः ।  
 करणादीनि कारकान्तराणि कर्ता प्रयुङ्क्ते न त्वयं कारकान्तरैः प्रयुज्यत इत्य् एतावन्-मात्रम् अस्य स्वातन्त्र्यं न तु कार्य-क्रियायां न कारकान्तराण्य्-अपेक्षत इति ।  
 ईदृशं हि स्वातन्त्र्यं नेश्वरस्याप्यत्र भवतो ऽस्तीत्य् उत्सन्न-सङ्कथः कर्ता स्यात् ।  
 तथा चायम् अदृष्ट-परिपाकवशाद् इष्टम् अभिप्रेप्सुस्तत्-साधन-विभ्रमेणानिष्टोपायं व्यापारयन्ननिष्टं प्राप्नुयादित्य-नियमः कर्तृत्वं चेति न विरोधः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् इति ॥ विज्ञानशब्देन जीवो नोच्यते चेत्तदा प्रथमान्तनिर्देशस्य विपरीततः तृतीयान्तनिर्देशः स्यादित्युक्तम्; तदेव श्रुत्यन्तरेण द्रढयति-तथा ह्यन्यत्रेति ॥ उत्तरसूत्र[सूत्रनिरस्या]शङ्कामाह-अत्राहैति ॥ अव्यवधानेन सुखकरं प्रियम्। व्यवधानेन हितम् ॥ उपलब्धिवदनियमः ॥ प्रतिबन्दिग्रहेण सांख्यं दूषयति-यथायमात्मेति ॥ साङ्ख्येन हि व्यवहारेऽपि कर्तृत्वं नेष्टम् । सुखाद्युपलब्धृत्वं तु भोक्तृत्वमिष्टम्; तत्रापि स्वस्येष्टमेव कस्मान्नोपलभ्यत इति चोद्यं समानमित्यर्थः । साङ्ख्यस्य परिहारमुद्भावयतिउपलब्धावपीति ॥ चक्षुरादीनां विषयोपस्थापकत्वमेव; उपस्थितविषयोपलम्भे
 </details>
 </details>
 
@@ -560,17 +776,67 @@ The objection that in the act of perception also the soul is not free because it
 [^fn_32]: 51:1 Cakshurādīnāṁ vishayopanāyakatvāt tadupalabdhau cātmanaś cetanatvena svātantryād udāharaṇasiddhir ity āha neti. Ān. Gi.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Just as this soul, independent though it is as regards its own perception, yet perceives both good and bad without any invariable rule, so also it can accomplish both good and bad without any uniform rule.
+
+Opponent: It is not independent even as regards perception, for it is dependent on the acceptance of the means of perception.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथायमात्मोपलब्धिं प्रति स्वतन्त्रोऽपि अनियमेनेष्टमनिष्टं च उपलभते, एवमनियमेनैवेष्टमनिष्टं च सम्पादयिष्यति। उपलब्धावप्यस्वातन्त्र्यम् , उपलब्धिहेतूपादानोपलम्भादिति चेत् , न। विषयप्रकल्पनामात्रप्रयोजनत्वादुपलब्धिहेतूनाम्। उपलब्धौ तु अनन्यापेक्षत्वमात्मनः, चैतन्ययोगात् ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 नित्य-चैतन्य-स्वभावस्य खल्वात्मन इन्द्रियादीनि करणानि स्वविषयमुपनयन्ति, तेन विषयावच्छिन्नम् एव चैतन्यं वृत्तिर् इति विज्ञानम् इति चाख्यायते, तत्र चास्यास्ति स्वातन्त्र्यमित्य् अर्थः ॥ ३७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**ये सांख्याः पश्यन्तीति ।**  
+सिद्धान्तमाह –  
+शास्त्रेति ।  
+अधिकरणं त्वध्यासभाष्येऽनुक्रान्तं कर्तृभोक्त्रोर्भेदे शास्त्रानर्थक्यात् ।  
+भोक्तृरात्मन एव कर्तृत्वमित्यभिधाय क्रियाश्रयस्यानित्यत्वं परिहरति –  
+यथा चेति ।  
+चित्स्वभावत्वं चेद् भोक्तृत्वं , मुक्तावपि स्यात् , क्रियावेशात्मकं चेत् , कर्तृत्वमपि तद्वदविरुद्धमित्यर्थः॥३३॥३४॥३५॥  
+अभ्युच्चयमात्रमिति ।  
+विज्ञानशब्देन कोशरूपबुद्धेरभिधानादात्मकर्तृत्वासाधकत्वादित्यर्थः॥३६॥ भाष्ये स्वरूपभूतोपलब्धावनपेक्षत्वात् स्वातन्त्र्यम् , आत्मनः विषयविकल्पने त्वन्यापेक्षेत्युक्तमिति प्रतिभाति , तथा च प्रकृतासंगतिः ।  
+कर्तृत्वे हि कार्येऽन्यापेक्षायामपि स्यातन्त्र्यमुपपादनीयमतो व्याचष्टे –  
+नित्यचैतन्येति ।  
+उपलब्धौ विषयावच्छिन्नचैतन्येऽन्योपलब्ध्यनपेक्षत्वमात्मनः चैतन्यात्मकत्वादुपलब्धिहेतूनाम् इन्द्रियादीनामपि विषयप्रकल्पनेऽवच्छिन्नोपलब्ध्युत्पत्तावुपकरणमात्रत्वं न स्वातन्त्र्यव्याघात इति भाष्यं योज्यम्॥३७॥  
+ननु कर्त्र्या बुद्धेर्न करणशक्तिः कल्प्यते , सा तु कर्त्र्येव किंत्वन्यदस्ति तस्याः साधारणं कारणमतः कथं शक्तिविपर्ययस्तत्राह –  
+अविपर्ययाय त्विति ।  
+तर्हि सैवास्माकमात्मा स्यादिति नाम्नि विप्रतिपत्तिर्न त्वर्थे इत्यर्थः ॥३८॥ पातञ्जले धारणादीनि लक्षितानि । द्देशबन्धश्चित्तस्य धारणा (पतञ्जलियोग पा.२.सू.१) । नाभिचक्रहृदयपुण्डरीकादिदेशेष्वन्यस्मिन्वा विषये चित्तस्य वृत्तिमात्रेण बन्धो धारणेत्यर्थः । तत्र प्रत्ययैकतानता ध्यानम् । (पातञ्जलयोगसू.पा.२.सू.३) तस्मिन् देशे ध्येयालम्बनस्य प्रत्ययस्य एकरूपस्रोतःकरणं ध्यानमिति। तदेवार्थमात्रनिर्भासं स्वरूपशून्यमिव भवतीति समाधिः(योगसू.पा.२ सू.३) । ध्यानमेव ध्येयाकारनिर्भासं ध्येयस्वभावावेशात् प्रत्ययात्मकेन स्वरूपेण शून्यमिव यदा भवति तदा समाधिरित्युच्यते । त्रयमेकत्र संयमः(पातञ्जलयोगसू.पा.२.सू.४) एकविषयाणि त्रीणि साधनानि संयम उच्यते इति।  
+तत्र कथं भाष्यकारेण श्रवणादीनां समाधित्वमुच्यतेऽत आह –  
+संयममुपलक्षयतीति ।  
+वाक्यमुक्तिभ्यां ब्रह्मणि चित्तनिवेशात्मकत्वाच्छ्रवणमननयोर्धारणात्वं दर्शनस्य साक्षात्कारस्य वृत्तिरूपस्य ब्रह्मण्यावेशात्स्वरूपशून्यमिव भवतीति समाधित्वम्॥३९॥  
+इति चतुर्दशं कर्त्रधिकरणम्॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+**क्रियाश्रयत्व इति ।**  
+क्रियावेशो हि विक्रियमाणस्य भवति विक्रियमाणस्य चानित्यत्वं नियतमिति भावः ।  
+ये इत्यस्य विशेष्यमध्याहरति-  
+सांख्या इति ।  
+अनित्यत्वं परिहरतीति ।  
+कर्तृत्वस्याध्यासिकत्वेन टीकायामनित्यत्वपरिहारः कृतः ।  
+स्वयं सांख्यान् प्रति भोक्तृत्वप्रतिबन्द्या परिहारान्तरमाह-  
+चित्स्वभावत्वं चेदिति॥३३॥३४॥३५॥  
+कोशरूपबुद्धेरभिधानादिति ।  
+बुद्धिरूपविज्ञानमयकोशपर्याये श्रुतस्य विज्ञानं यज्ञं तनुत इत्यस्य नात्मकर्तृत्वसाधकतेत्यर्थः ॥३६॥  
+अन्यापेक्षायामपि स्वातन्त्र्यमुपपादनीयमिति ।  
+न त्वन्याऽनपेक्षोपपादनीयेति भावः ।  
+प्रकृतसङ्गतेऽर्थे भाष्यं योजयति-  
+उपलब्धाविति ।  
+नित्यचैतन्यस्वरूपायां विषयोपलब्धौ तावन्नेन्द्रियाद्यपेक्षा नापि तदपेक्षित-जन्योपलब्ध्यन्तरे उपलब्धेरुपलब्ध्यन्तरानपेक्षत्वात् किंतु नित्योपलब्धावेव विषयोपरक्तरूपायाम् । न च तावता स्वातन्त्र्यव्याघातः सर्वत्र कर्तुरुपकरणा-पेक्षादर्शनादित्यस्मिन्नर्थे भाष्यं योज्यमित्यर्थः ॥३७॥३८॥३९॥  
+इति चतुर्दशं कर्त्रधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **यथेति ।**  
 सत्य् अपि स्वातन्त्र्ये कारक-वैचित्र्याद-नियता प्रवृत्तिर् इति सूत्रेण परिहरति -  
@@ -585,7 +851,7 @@ The objection that in the act of perception also the soul is not free because it
 नेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यथेति ।**  
 सत्य् अपि स्वातन्त्र्ये स्यादनियता प्रवृत्तिर् इति सूत्रं व्याकुर्वन् परिहरति -  
@@ -594,6 +860,11 @@ The objection that in the act of perception also the soul is not free because it
 **उपलब्धाव् इति ।**  
 दृष्टान्ते विवदमानः सन्नाह -  
 उपलब्धाव् इति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+स्वतन्त्रस्यापि इष्टानिष्टकरणं प्रतिबन्ध्या समर्थयते-यथायमात्मेति । साङ्ख्यैनापि ह्युपलब्धृत्वमात्मन एवेति स्वीकृतमिति भावः । स्वीकारं परित्यजति साङ्ग्यः—उपलब्धावपीति । हेतूपादानादिति । बुद्धेरिति शेषः । किमात्मनो नित्यायां स्वरूपभूतायां हेत्वपेक्षोच्यते, जन्यायां वा । नाद्यः । नित्याया हेत्वनपेक्षत्वादित्याह-विषयप्रकल्पनेति । आत्मस्वरूपभूतस्य ज्ञानस्यानावृततया विषयैस्सह यः संसर्गः, तदर्थमपरोक्षस्थले हेतूपादानं, न स्वरूपलाभार्थमित्यर्थः । ननु, तथापि जन्यज्ञाने हेत्वपेक्षास्त्येव । अतो नात्मनः स्वातन्त्र्यमुपलब्धौ । एवं क्रियायामपि भविष्यतीत्याशङ्कयाह-अपि चेति । अत्यन्तं सहायानपेक्षम् । ननु, यदि सहायापेक्षा, तदा कथं स्वातन्त्र्यलक्षणं कर्तृत्वमत आह-न च सहायापेक्षस्येति । कारकान्तराप्रयोज्यत्वे सति इतरकारकप्रयोक्तृत्वेन क्रियाशून्यत्वमेव हि स्वातन्त्र्यापरपर्यायं कर्तृत्वम् । तच्च सहायापेक्षस्य न विरुध्यते । तथा च प्रवृत्ताविष्टसाधनताज्ञानादेः सहकारिणोऽपेक्षिततया यत्रानिष्टसाधनेऽपीष्टसाधनताभ्रान्तिः, तत्रेच्छापूर्वकमेवानिष्टफला प्रवृत्तिरुपपद्यत इति न काचिदनुपपत्तिः । बुद्धिकर्तृत्ववादिनापि ह्यनिष्टफला प्रवृत्तिरेवमेवोपपादनीया ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -623,12 +894,17 @@ The objection that in the act of perception also the soul is not free because it
 Moreover in actions also the soul is not absolutely free, as it depends on differences of place, time, and efficient causes. But an agent does not cease to be so because he requires assistance. A cook remains the agent in the action of cooking although he requires fuel, water, and so on. The presence of a plurality of cooperating factors is therefore not opposed to the activity of the soul unrestrictedly extending to actions productive of pleasant as well as unpleasant results.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: No, for the means of perception serve only the purpose of presenting the objects; but in the actual perception the soul is independent, since it is endowed with consciousness. Moreover, the soul is not wholly independent in the matter of activities yielding results, for it has to depend on particular space, time, and cause. An agent does not cease to have its agentship just because it has to depend on accessories; for a cook can very well be a cook even though he has to depend on fuel, water, etc. And because of a diversity of the accessories, it is nothing contradictory for the soul to engage in an irregular way in activities yielding good, bad, and indifferent results.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च अर्थक्रियायामपि नात्यन्तमात्मनः स्वातन्त्र्यमस्ति, देशकालनिमित्तविशेषापेक्षत्वात्। न च सहायापेक्षस्य कर्तुः कर्तृत्वं निवर्तते। भवति ह्येधोदकाद्यपेक्षस्यापि पक्तुः पक्तृत्वम्। सहकारिवैचित्र्याच्च इष्टानिष्टार्थक्रियायामनियमेन प्रवृत्तिरात्मनो न विरुध्यते ॥ ३७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 नन्व् आत्मा विषय-सम्बन्धाय करणान्यपेक्षते चेत् कथं स्वतन्त्र इत्य् आशङ्क्यम् आह -  
 अपि चेति ।  
@@ -636,7 +912,7 @@ Moreover in actions also the soul is not absolutely free, as it depends on diffe
 किं तु स्वेतर-कारक-प्रयोक्तृत्वे सति कारकाप्रेर्यत्वं स्वातन्त्र्यं तेन स्व-तन्त्रो ऽपि जीव इष्ट-साधनत्व-भ्रान्त्य्-अनिष्ट-साधनम् अप्य् अनुतिष्ठतीत्य-नियता प्रवृत्तिः स्वातन्त्र्यं चेत्यविरुद्धमित्यर्थः ॥३७॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नेत्यादिना ।**  
 चक्षुर्-आदीनां विषयोपनायकत्वात् तद् उपलब्धौ चात्मनश् चेतनत्वेन स्वातन्त्र्याद् उदाहरण-सिद्धिर् इत्याह -  
@@ -663,6 +939,11 @@ Moreover in actions also the soul is not absolutely free, as it depends on diffe
 तथाचायम् अदृष्ट-वशाद् इष्टम् एव प्रेप्सुस् तद् उपाय-भ्रमाद् अनिष्ट-हेतुम् अनुतिष्ठन्न् अनिष्टम् आप्नुयाद् इत्य-नियता प्रवृत्तिः, कर्तृत्व-नियमश् चेत्यर्थः ॥ ३७ ॥
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+तु स्वातन्त्र्यमात्मनोऽस्त्येव ; अतो नायं परिहार इत्याह—न विषयेति ॥ किञ्च यदि तवास्वातन्त्र्यमेव परिहारः सोऽस्माकमपि तुल्य इत्याह— अपि चेति ॥ ननु "स्वतन्त्रः कर्ता" इति लक्षणं पाणिनिः निनाय [प्रणिनाथ]। अतोऽस्वातन्त्र्ये कर्तृत्वमेव हीयेतेत्याशङ्क्याह—न च सहायेति ॥ एधांसि काष्ठानि । कर्ता कारकान्तराणि प्रेरयति, न तु कारकान्तरैः स प्रेर्यत इत्येतावदेव स्वातन्त्र्येण [नन्द्यम्, न] त्वत्यन्तानपेक्षत्वमिति भावः । पूर्वं प्रतिबन्दिग्रहेण परिहारमुक्त्वा इदानीं स्वपक्षे परिहारमाह—सहकारिवैचित्र्याच्चेति ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 मेलुम्, पिरयोजऩत्तैत्तरुम् कारियत्तिलुम् आत्मावुक्कु पूरा स्वादन्दिरियमुम् किडैयादु। कुऱिप्पिट्ट तेसम् कालम् निमित्तम् इवैगळै अबेक्षिप्पदाल्।
@@ -686,26 +967,39 @@ Moreover in actions also the soul is not absolutely free, as it depends on diffe
 38. On account of the reversal of power.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+On account of the reversal of power (of the Buddhi, which is inadmissible).
+
+If the Buddhi, which is an instrument, becomes the agent and ceases to function as an instrument, we shall have to imagine some other thing as the instrument. Hence the dispute is only as regards terms, for in either case an agent different from the instrument has to be admitted.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शक्तिविपर्ययात् ॥ ३८ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+बुद्धेः कर्तृशक्त्यङ्गीकारे करणशक्तिरन्यत्रावश्यं वाच्या कर्तृतायाः करणव्याप्यत्वात् । तत्र चाऽऽत्मनोऽन्यस्य वा करणत्वाङ्गीकारे श्रुतहा-
+न्यश्रुतकल्पनानुभवविरोधश्च स्यात् । आत्मनश्च कर्तृत्वाङ्गीकारे दोषाभावादप्रयोजकं शक्तिविपर्ययमात्रं त्वया क्रियत इति भावः ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 पूर्वं कारणक-विभक्ति-विपर्यय उक्तः ।  
 सम्प्रति कारक-शक्ति-विपर्यय इत्य् अपुनर्-उक्तम् ।  
 अविपर्ययाय तु करणान्तर-कल्पनायां नाम्नि विसंवाद इति ॥ ३८ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 जीवस्य कर्तृत्वे हेत्व्-अन्तरार्थं सूत्रम् -  
 शक्तीति ।  
 बुद्धेः करण-शक्ति-विपरीता कर्तृ-शक्तिः स्याद् इत्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 बुद्धेर् एव कर्तृत्वे कारक-विभक्ति-विपर्ययो ‘न चेत्’ इत्य् अत्रोक्तः ।  
 सम्प्रति तच्छक्तिविपर्ययम् आह -  
@@ -738,12 +1032,17 @@ Hence the whole dispute is about a name only, and there is no real difference, s
 [^fn_33]: 52:1 And that would virtually identify the buddhi with the jīva, the individual soul.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+For this reason also the soul, that is different from the intellect, should be the agent. On the contrary, if the intellect, understood by the word vijñāna, be the agent, then there will be a reversal of power—the instrumental power of the intellect will be negated and the power of the agent will accrue. Again, on the assumption that the power of the agent belongs to the intellect, it will have to be admitted that the intellect itself constitutes the subject of egoity; for all tendency to activity is seen to be preceded by the ego-consciousness, as in "I go", "I come", "I eat", "I drink", and so on. Again, for that intellect that is equipped with the power of the agent and possessed of the ability of doing everything, we have to fancy some other instrument that can be used for accomplishing everything. For despite the ability possessed by an agent, he is seen to engage in works with the help of some instruments. In that case, the fight (between us) will centre round a term, but there will be no difference as regards the thing itself, since (in either case) agentship is conceded for one who is different from the instrument.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इतश्च विज्ञानव्यतिरिक्तो जीवः कर्ता भवितुमर्हति। यदि पुनर्विज्ञानशब्दवाच्या बुद्धिरेव कर्त्री स्यात् , ततः शक्तिविपर्ययः स्यात् — करणशक्तिर्बुद्धेर्हीयेत, कर्तृशक्तिश्चापद्येत। सत्यां च बुद्धेः कर्तृशक्तौ, तस्या एव अहंप्रत्ययविषयत्वमभ्युपगन्तव्यम् , अहंकारपूर्विकाया एव प्रवृत्तेः सर्वत्र दर्शनात् — ‘अहं गच्छामि, अहमागच्छामि, अहं भुञ्जे, अहं पिबामि’ इति च। तस्याश्च कर्तृशक्तियुक्तायाः सर्वार्थकारि करणमन्यत्कल्पयितव्यम्। शक्तोऽपि हि सन् कर्ता करणमुपादाय क्रियासु प्रवर्तमानो ततश्च संज्ञामात्रे विवादः स्यात् , न वस्तुभेदः कश्चित् , करणव्यतिरिक्तस्य कर्तृत्वाभ्युपगमात् ॥ ३८ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ततः किम् , तत्राह -  
 सत्यां च बुद्धेर् इति ।  
@@ -751,7 +1050,7 @@ Hence the whole dispute is about a name only, and there is no real difference, s
 स कर्ता स एव जीवो यत् तद् अपेक्षितं करणं तन्-मन इति जीव-कर्तृत्व-सिद्धिर् इति भावः ॥३८॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **इतश् चेति ।**  
 सूत्रं व्याख्यातुं प्रतिज्ञां व्याकरोति -  
@@ -788,6 +1087,20 @@ Hence the whole dispute is about a name only, and there is no real difference, s
 ततश् चेति ॥ ३८ ॥
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+ततश्च संज्ञामात्रे विवादस्स्यादिति । अन्तःकरणातिरिक्तस्य कर्तुरुक्तगत्या भवतापि स्वीकारात् सिद्धान्तिनापि तस्यैवार्थस्य साधनीयत्वादिति भावः । ननु, सिद्धान्तिनापि कामादिवृत्त्युपादानत्वमन्तःकरणस्यैवोपेयते । तथा च तस्यैव कामादिकं प्रत्याश्रयतया कर्तृत्वं प्राप्नोति । जीवस्यापि हि कामादिवृत्त्याश्रयतामात्रेणैव कर्तृत्वं प्रसाधनीयं, न तु तदनुकूलकृत्याश्रयतया । कृतीच्छाविषयककृत्यन्तरस्य जीवे अभावात् । अतश्च बाह्यव्यापारानुकूलकामकृत्याश्रयतयाभ्युपगतस्य बुद्ध्यादिपदप्रतिपाद्यस्यान्तःकरणस्य कथं कर्तृत्वं निरस्यत इति चेत्, उच्यते-सिद्धान्ते कामादीन् प्रति बुद्धेरेव केवलाया नोपादानत्वम्, अपि तु यथा वियदादिकं प्रति माया परिणामिनी, ब्रह्म विवर्तोपादानम्, एवं कामादीन् प्रति बुद्धिः परिणामिनी, जीवचैतन्यं विवर्तोपादानमिति बुद्धिशबलितस्य जीवस्यैवाश्रयता । अहन्त्वमपि शबलस्यैव धर्म इत्यहं करोमीत्यादयः प्रत्ययाः शबलितविषया एव । मनसः करणत्वं तु जीवचैतन्यस्य कामाधिष्ठानता मनौपाधिनेत्यवगन्तव्यम् । एवंसत्येव ऽह्येष हि द्रष्टा श्रोताऽ इत्यादीनि जीवकर्तृत्वप्रतिपादकानि एतत्सर्वं मन एवेत्यादीनि मनस उपादानत्वप्रतिपादकानि ऽमनसा ह्येव पश्यति मनसा शृणोतीत्यादीनि मनसः करणत्वप्रतिपादकानि ऽयोऽशनायापिपासे शोकं मोहं जरां मृत्युमत्येतीऽत्यादीनि जीवस्य कामाद्यसंसृष्टतावचनानि चोपपन्नानि भवन्ति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+कर्तृत्वसाधकं हेत्वन्तरमाह-शक्तीति !! अस्तु शक्तिवैपरीत्यम्, ततः किमित्यत आह—सत्यां च बुद्धेरिति ॥ योऽहंप्रत्ययालम्बनश्चेतनः स
+
+प्रकटार्थविवरणम्
+
+एवात्मा; यत्तस्य चेतनायामसाधारणं करणं तन्मन इति मतान्तरप्रवेशः सांख्यस्येति भावः ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 इदिऩालुम् पुत्तिक्कु वेऱाग उळ्ळ जीवऩ् कर्त्तावाग इरुप्पदु न्यायम्-विज्ञानम् ऎऩ्ऱ सप्तत्तिऩाल् सॊल्लप्पडुम् पुत्तिये सॆय्वदाग इरुन्दाल्, अप्पॊऴुदु सक्तिक्कु वेऱुबाडु एऱ्पडुम्। पुत्तिक्कु करुवियॆऩ्ऱ सक्ति पोय्विडुम्, सॆय्वदु ऎऩ्ऱ सक्ति एऱ्पडुम्। पुत्तिक्के सॆय्वदु ऎऩ्ऱ सक्तियिरुक्कुमे याऩाल्, अदऱ्के “नाऩ्” ऎऩ्ऱ ऎण्णत्तिऱ्कु विषयमा यिरुक्कुम् तऩ्मैयै ऒप्पुक्कॊळ्ळ वेण्डुम्। “नाऩ्” ऎऩ्ऱ ऎण्णत्तै मुऩ्ऩिट्टे ऎङ्गुम् पिरविरुत्ति काणप्पडुवदाल्, “नाऩ् पोगिऱेऩ्, नाऩ् वरुगिऱेऩ्, नाऩ् साप्पिडुगिऱेऩ्, नाऩ् कुडिक्किऱेऩ्” ऎऩ्ऱु सॆय्युम् सक्तियैयुडैय अदऱ्कु ऎल्ला कार्यत्तैयुम् सॆय्यक् कूडियदाग करुवि वेऱु कल्बिक्कप्पडवेण्डुम्। सक्ति युळ्ळवऩायिरुक्किऱ कर्त्तावुम् करुवियै ऎडुत्तुक् कॊण्डु किरियैगळिल् पिरविरुत्तिक्किऱदाग अल्लवा काणप्पडुगिऱदु ऎऩ्ऱु। अदिऩाल् पॆयर् मात्तिरत्तिल् विवादमिरुक्कलामे तविर, वस्तुविल् पेदम् ऎदुवुमिल्लै, करुविक्कु वेऱायिरुप्पदऱ्कु सॆय्युम् तऩ्मैयै ऒप्पुक्कॊळ्वदाल्।
@@ -806,12 +1119,26 @@ Hence the whole dispute is about a name only, and there is no real difference, s
 39. And on account of the impossibility of meditation (samādhi).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Samādhi (deep meditation), taught in the Upaniṣads as a means for the realization of that Self that is known from the Upaniṣads alone, is spoken of in such texts as, "The Self, my dear, should be realized—should be heard of, reflected on, and profoundly meditated upon" (Bṛ. II. iv. 5), "That is to be searched for, that is to be realized" (Ch. VIII. vii. 1), "Meditate on the Self thus with the help of Om" (Mu. II. ii. 6), and so on. This meditation, too, cannot be reasonably sustained if the soul be not the agent (of meditation). From this fact also the agentship of the soul is proved.
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And on account of the impossibility of Samâdhi.
+
+समाधि-अभावात् On account of the impossibility of Samâdhi च and.
+
+If the soul is not an agent, then the realization prescribed by texts like, "The Âtman is to be realized" (Brih. 2. 4. 5), through Samâdhi would be impossible. It will not be capable of activities like "hearing, reasoning, and meditation" that lead to Samâdhi, in which state perfect Knowledge dawns. Therefore there will be no Liberation for the soul. So it is established that the soul alone is the agent, and not the Buddhi.
+</details>
+
 <details><summary>मूलम्</summary>
 
 समाध्यभावाच्च ॥ ३९ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 समाधिर् इति संयममुपलक्षयति ।  
 धारणा-ध्यान-समाधयो हि संयमपद-वेदनीयाः ।  
@@ -827,10 +1154,17 @@ Hence the whole dispute is about a name only, and there is no real difference, s
 सोऽयमिह कर्तात्मा समाधाव् उपदिश्यमान आत्मनः कर्तृत्वमवैतीति सूत्रार्थः ॥ ३९ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 ज्ञान-साधन-विध्य्-अन्यथानुपपत्त्यापि कर्तृत्वम् आत्मनः स्वीकार्यमित्याह -  
 समाधीति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+समाध्यभावाच्च ॥
+
+किञ्च समाधेश्चित्तसंयमनस्य विधानानुपपत्त्यापि कर्तृत्वं वक्तव्यमित्याहसमाध्यभावाच्चेति ॥
 </details>
 </details>
 
@@ -864,14 +1198,14 @@ Therefrom also it follows that the Self is an agent.
 योऽप्ययमौपनिषदात्मप्रतिपत्तिप्रयोजनः समाधिरुपदिष्टो वेदान्तेषु — ‘आत्मा वा अरे द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यः’ (बृ. उ. २। ४। ५) ‘सोऽन्वेष्टव्यः स विजिज्ञासितव्यः’ ‘ओमित्येवं ध्यायथ आत्मानम्’ (मु. उ. २। २। ६) इत्येवंलक्षणः, सोऽप्यसत्यात्मनः कर्तृत्वे नोपपद्येत। तस्मादप्यस्य कर्तृत्वसिद्धिः ॥ ३९ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ज्ञान-साधन-विध्य्-अन्यथानुपपत्त्याप्य् आत्मनः कर्तृत्वं वाच्यमित्याह -  
 समाधीति ।  
 मुक्ति-फल-भोक्तुर् एव तद् उपाय-समाधिकर्तृत्वं युक्तम् , अन्यथात्मनो ऽकर्तृत्वे बुद्धेर् अपि अभोक्त्र्याः कर्तृत्वायोगात्समाध्य-भाव-प्रसङ्ग इत्य् अर्थः ॥३९॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **योऽपीति ।**  
 सूत्रं विवृणोति -  
@@ -882,6 +1216,12 @@ Therefrom also it follows that the Self is an agent.
 शास्त्रार्थवत्त्वादि-हेतूनां फलमुपसंहरति -  
 तस्माद् इति ।  
 उक्तहेतुषु प्रत्येकं साधकत्वं सम्भावयितुम् अपि शब्दः ॥ ३९ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+नन्वत्र भाष्ये समाधिपदार्थत्वेन श्रवणादीन्युदाहृतानि । नेदमुपपद्यते । पतञ्जलिना हि देशबन्धश्चित्तस्य धारणा नाभिचक्रहृदयपुण्डरीकादिदेशेषु अन्यस्मिन् वा चित्तैकाग्र्योपयुक्ते विषये चित्तस्य स्थापनं धारणा । तत्र प्रत्ययैकतानता ध्यानं धारणाविषये विजातीयप्रत्ययानन्तरितप्रत्ययधारासम्पादनं ध्यानमिति ध्यानं लक्षयित्वा तदेवार्थनिर्भासं स्वरूपशून्यमिव समाधिरिति ध्यानमेव ध्यानध्यात्रादिनिर्भासांशे अस्फुटं ध्येयवस्तुन्येव स्फुटतया निर्भासमानं यदा भवति, तदा समाधिरित्युच्यत इति प्रतिपादितम् । अतः कथं श्रवणादिकं समाधिस्स्यादिति चेत्, उच्यते—पातञ्जलोक्तमर्थं विहायैव चित्तस्यात्मनि सम्यगाधानं समाधिरिति यौगिकमर्थं स्वीकृत्य श्रवणादिकमपि समाधिशब्दार्थतयोदाहृतम् ।
+इति कर्त्रधिकरणम् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

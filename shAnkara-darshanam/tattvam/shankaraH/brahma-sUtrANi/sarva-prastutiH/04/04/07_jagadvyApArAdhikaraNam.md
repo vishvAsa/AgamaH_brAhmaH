@@ -15,12 +15,21 @@ title = "०७ जगद्व्यापाराधिकरणम्"
 17. With the exception of world-business (the released possess all lordly power), (the Lord) being the topic (where world-business is referred to), and (the souls) not being near (to such business).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(The released soul attains all lordly powers) except the power of creation etc., on account of (Iswara being) the subject-matter (of all texts where creation etc. are described), and (the released souls) not being mentioned (in that connection).
+
+जगद्व्यापारवर्जम् Except the power of creation etc. प्रकरणात् on account of (Iswara being) the subject-matter असन्निहितत्वात् on account of (released souls) not being mentioned च and.
+
+The question is raised whether those who by worshipping the qualified Brahman attain Brahmaloka and lordly powers, have limited or unlimited powers. The opponent holds that it should be unlimited, because of the scriptural texts, "They can roam at will in all the worlds" (Chh. 7. 25. 2, 8. 1. 6); "To him all the gods offer worship" (Taitt. 1. 5). This Sutra says that the released souls attain lordly powers without the power of creating, preserving, and destroying the universe. Barring this power they get all other powers. Why? Because Iswara is the subject-matter of all the texts dealing with creation etc., while the liberated souls are not mentioned at all in this connection. Moreover, this would lead to many Iswaras, which may give rise to a conflict of wills with respect to creation etc. Therefore the powers of the liberated souls are not absolute but limited, and are dependent on the will of Iswara.
+</details>
+
 <details><summary>मूलम्</summary>
 
 जगद्व्यापारवर्जं प्रकरणादसन्निहितत्वाच्च ॥ १७ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 जगत्-स्रष्टृत्वम् अस्त्य् एषां योगिनाम् अथ नास्ति वा ॥  
 अस्ति स्वाराज्यम् आप्नोतीत्य् उक्तैश्वर्यानवग्रहात् ॥ १३ ॥  
@@ -29,7 +38,52 @@ title = "०७ जगद्व्यापाराधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(सप्तमे ज्ञानिनो जगत्स्रष्टृत्वनिराकरणाधिकरणे सूत्राणि - )  
+सप्तमाधिकरणमारचयति -  
+जगत्स्रष्टृत्वमस्त्येषां योगिनामथ नास्ति वा ॥  
+अस्ति स्वाराज्यमाप्नोतीत्युक्तैश्वर्यानवग्रहात् ॥ १३ ॥  
+सृष्टावप्रकृतत्वेन स्रष्टृता नास्ति योगिनाम् ॥  
+स्वाराज्यमीशो भोगाय ददौ मुक्तिं च विद्यया ॥ १४ ॥  
+ब्रह्मलोकं प्राप्तानामुपासकानां यथा भोगयोग्यदेहेन्द्रियस्रष्टृत्वमस्ति, तथा वियदादिजगत्स्रष्टृत्वमस्ति "आप्नोति स्वाराज्यम्" इति श्रुत्या निरवग्रहैश्वर्यावगमात् ॥  
+इति प्राप्ते, ब्रूमः - वियदादिजगत्सृष्टिप्रतिपादकेषु प्रकरणेषु सर्वत्र परमात्मैव स्रष्टृत्वेनावगम्यते, न क्वापि योगिनस्तथाऽवगम्यन्ते । अतो न तेषां जगत्स्रष्टृत्वम् । अन्यथाऽनेकेश्वरत्वे सति कश्चित्सिसृक्षति, कश्चित्सञ्जिहीर्षति, इति जगद्व्यवस्था न सिध्येत् । कथं तर्हि - स्वाराज्यश्रुतिः 'ईश्वराधीनस्वाराज्याभिप्रायेण' इति ब्रूमः । ईश्वरो ह्युपासनया तोषितस्तेषां भोगमात्रसिद्धये स्वाराज्यं ददौ, मुक्तिं च तत्त्वविद्योत्पादनेन दत्तवान् । तस्मात् - जगत्सृष्टौ स्वातन्त्र्याभावेऽपि भोगमोक्षयोस्तेषां स्वातन्त्र्यमस्ति ॥  
+इति श्रीमत्परमहंसपरिव्राजकाचार्य श्रीभारतीतीर्थमुनिप्रणीतायां वैयासिकन्यायमालायां चतुर्थाध्यायस्य चतुर्थः पादः ॥ ४ ॥  
+॥ समाप्तश्वायमध्यायो ग्रन्थश्च ॥  
+अत्र पादे आदितः  
+अधिकरणानि ७ १९२  
+सूत्राणि २२ ५५६
+</details>
+
+<details><summary>चित्सुखः - अधिकरणमञ्जरी (यान्त्रिक-पाठः)</summary>
+
+इति ज्ञानोत्तमपूज्यपादशिष्येण चित्सुखमुनिना विरचितायाम्
+अधिकरणमञ्जर्यां
+चतुर्थस्य चतुर्थः पादः ॥ अध्यायश्च समाप्तः
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+मनःशरीरसंसर्गादैश्वर्यं यदुपासितुः । जगत्सर्गे तदुत्सृष्टमिह मानादपोद्यते ॥
+सगुणविद्यया सायुज्यादि प्राप्तानां निरङ्कुशमैश्वर्यम्, जगत्सर्गादिवर्जं वेति संशयः; ऽआप्नोति स्वाराज्यम्ऽ इत्यादिश्रुतेः, ईश्वराधीनसिद्धित्वाच्च ॥
+स्वाराज्यकामचारादिश्रुतिभ्यः स्यान्निरङ्कुशः । स्वकार्यं ईश्वराधीनसिद्धिरप्यत्र साधकः ॥
+यद्यपि विदुषामीश्वराधीना सिद्धयुत्पत्तिः, तथापि सिद्धिकार्यं तेषामीश्वरानपेक्षमिवि निरङ्कुशं भवति । न च यदधीनं यस्यैश्वर्यम्, तत् तदैश्वर्यान्न्यूनमिति व्याप्तिः; दुष्टसामन्तादौ व्यभिचारात् । अतः सिद्धयुत्तरकालं पूर्वसिद्धेश्वरादविशेषात् विदुषां जगत्सर्गादावपि कर्तृत्वमिति ॥ अत्रोच्यते—
+ब्रह्मणो हि नित्यसिद्धं कारणत्वम्, अन्यानपेक्षत्वात् । विदुषां तु मूलकारणापेक्षं साध्यम्; तत्र जगत्सर्गलक्षणं कार्यं मूलकारणस्यैवास्तु, आहो साध्यकारणत्वानामपीति विशये, मूलकारणस्यैवेति युक्तम्; तस्य क्लृप्तशक्तिकत्वात्, इतरेषां कल्प्यशक्तित्वात्, ईश्वरस्यैव ऽआत्मन आकाशःऽ इत्यादौ जगत्स्रष्टृत्वश्रुतेः, ऽतेत्तजोऽसृजतऽ इत्यादौ च जगत्सर्गे ऽसदेव सोम्येद्म्ऽ इत्यादिना तस्यैव प्रक्रमात्, ईश्वराधीनत्वाभ्युपगम एवैकमत्यलाभाच्च । अतो यावन्मात्रं विदुषामैश्वर्यं श्रुतम्, तावदेव तेषाम्, न सर्वेश्वरवन्निरङ्कुशमिति सिद्धम् ॥
+इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमदनुभवानन्दपूज्यपादशिष्यभगवदमलानन्दविरचिते शास्त्रदर्पणे चतुर्थाध्यायस्य चतुर्थः पादः ॥
+-ति । प्रत्यक्षपूर्व्वकत्वात् , प्रत्यक्षस्य भूयोधर्म्म धी नियतत्वेन विजातीयानां बहु ; प्रत्यक्ष भूयोधर्म्मग्रहे च सति , तेषां विचित्रावान्तरजात्यन्तर धीरिति द्रव्यगुणकर्म्मसु पूर्वेषु , द्रव्यकर्मसम्बन्धः प्रथमं ; पश्चात् दीधितिकृन्मतम् इत्येव ऽयत्त्वितिऽ मतेन दूषणम् , वाचस्पतिमतन्तु दूरेण गतास्माभिः । प्रत्यक्षं सामान्यतोदृष्टं , दृष्टसंवादेन प्रवृत्तितत्तन्मतिसम्भवेन , सामान्यतोदृष्टं प्रवृत्तिकं प्रवृत्त्या , यतः पूर्व्वप्रवृत्त्युत्तरं प्रत्यक्षं हि तत् । प्रत्यक्षान्तरस्य ॥ पूर्व्वं दीधितिकृन्मतमवगत्य न कृतं दूषणम्
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे ईश्वरनानात्वं, सिद्धान्ते तदैक्यमिति फलभेदः । किं विदुष ऐश्वर्यमीश्वरस्यैव निरङ्कुशम् उत सातिशयमिति विशये निरङ्कुशमिति पूर्वः पक्षः । सिद्धान्तस्तु जगदुत्पत्त्यादिव्यापारवर्जं सातिशयमेवैश्वर्यम् । जगद्व्यापारस्तु परमेश्वरस्यैव, सृष्टिवाक्येषु सर्वत्र तस्यैव प्रकरणात् प्रकृतत्वात् विदुषश्च तत्रासन्निहितत्वादित्यर्थः ।
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+सगुणविद् ऐश्वर्यं जगत्सृष्ट्यादिव्यापारवर्जं तदन्यविषयकजगत्सृष्ट्यादिबोधकश्रुतिष्वीश्वरस्य नित्यसिद्धस्यैव प्रकृतत्वात्प्रलयान्तरं स्रष्टुरेव स्थित्यादिकर्तृत्वनिर्देशात्सृष्ट्यारम्भकाले चाऽऽधुनिकानामुपासकानामसंनिधानात्कल्पान्तरोपासकानां च प्रलय एव सह ब्रह्मणा मुक्तत्वात् ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 स्वाराज्य-कामचारादि-श्रुतिभ्यः स्यान्निरङ्कुशः ।  
 स्वकार्य ईश्वराधीन-सिद्धिर् अप्य् अत्र साधकः ॥  
@@ -61,7 +115,107 @@ title = "०७ जगद्व्यापाराधिकरणम्"
 तत्रागन्तुकानां कारणाधीन-जन्मैश्वर्याणां गृह्यमाण-विशेषतया समत्वान्नित्यैश्वर्य-शालिनः स एव तेषामधीश इति तत्-तन्त्रा विद्वांस इति परमेश्वर-व्यापारस्य सर्ग-संहारस्य नेशते ॥ १७ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+जगद्व्यापारवर्जं प्रकरणादसन्निहितत्वाच्च॥१७॥  
+मनःशरीरसर्गादावैश्वर्यं यदुपासितुः ।  
+जगत्सर्गे तदुत्सृष्टमिह मानादपोद्यते॥  
+इति संगतिमभिसंदधानः पूर्वपक्षमाह –
+
+**स्वाराज्येति ।**  
+नन्वीश्वरदत्तसिद्धेरुपासकस्य कथं स्वकार्ये निरङ्कुशत्वमाशङ्क्यतेऽत आह –  
+ईश्वराधीनेति ।  
+सिद्ध्युत्पत्तिरस्येश्वराधीना सिद्धिकार्ये त्वनपेक्षेत्यर्थः । अत्र जगज्जन्मादावित्यर्थः । अस्मै उपासकाय । बलिं पूजाम् ।
+
+**स्वभाव इति ।**  
+स्वकार्यजनकत्वं स्वभावः । मृत्पिण्डेत्यादि भाट्टं वार्तिकम् ।  
+ननूदकाहरणादि घटादेः कारणानपेक्षं भवतु , ऐश्वर्यं तूपजीव्यादुपजीवकस्य न्यूनमिति विशेषव्याप्तिमाशङ्क्य व्यभिचारयति –  
+न च विदुषामित्यादिना ।  
+ननु विद्या उपजीव्यसमा उपजीवकस्य भवतु, न तु नियन्तृकर्तृत्वाद्यैश्वर्यमित्याशङ्क्याह –  
+दुष्टसामन्ताश्चेति ।  
+समप्राधान्यं हि विशेषानिर्णये भवति, अस्ति त्वत्रेश्वरस्य साधकेभ्यो विशेषनिर्णयहेतुरित्याह –  
+नित्यत्वादिति ।  
+विदुषां स्वकार्ये परमेश्वराधीनता, कुतः? परमेश्वरस्य जगत्कर्तृत्वाद्यैश्वरस्य नित्यत्वात्, अत एवानपेक्षत्वात्तत्सापेक्षाणा तु जीवानां जगत्स्रष्टृत्वादेरीश्वरप्राप्त्यन्यथानुपपत्त्या कल्प्यत्वात् कल्प्याच्च क्लृप्तस्य बलीयस्त्वादित्यर्थः । ईश्वरस्यैव चा’’त्मन आकाशः सभूत’’ इत्यादौ जगत्स्रष्टृत्वश्रुतेः’’स्तत्तेजोऽसृजते’’त्यादौ च जगत्सर्गे ‘‘सदेव सोम्येदमग्र’’ इत्यादिना तस्यैव प्रक्रमादीश्वराधीनत्वाभ्युपगमे एवैकमत्यलाभाच्चेत्यर्थः ।  
+नित्यत्वादेत्येतद्व्याचष्टे –  
+जगत्सर्गलक्षणं हीति ।  
+अनपेक्षत्वादित्येतद्व्याकरोति –  
+तस्यैवेति ।  
+श्रुतेरित्येतद्विभजते –  
+न च जगत्स्रष्टृत्वमिति ।  
+तत्प्रक्रमादित्यस्य विवरणं –  
+तमेव प्रकृत्येति ।  
+ऐकमत्याच्चेत्यस्य व्याख्या - अपि चेत्यादि । सिसृक्षासंजिहीर्षयोः सत्योरपि यदि सृष्टिसमये सहारो न स्यात्, तर्हि न वा सृष्टिसंहारौ द्वावपि स्याताम् ; उभयोः स्रष्टृसंहर्त्रोरीश्वरत्वाविघातादित्यर्थः ।  
+स्वपक्षे जगत्र्सर्गोपपत्तिमाह –  
+एकस्य त्वित्यादिना ।  
+गृह्यमाणविशेषतयाऽसमत्वादिति ।  
+असमत्वादिति छेदः॥१८॥  
+उक्तान्न्यायादिति ।  
+नित्यत्वादित्यादेरित्यर्थः ॥१८॥ एतावान् सहस्रशीर्षेत्यादिरस्य महिमा विभूतिर्न तु स्वरूपमित्यर्थः॥१९॥  
+विकारावर्तीति दर्शयतश्चेति सूत्रद्वयस्याभिप्रायमाह –  
+एतदुक्तमिति ।  
+सगुणे ब्रह्मणि स्थितानामपि गुणानां सत्यकामत्वादीनां निरवग्रहत्वं सर्वगोचरत्वमुपासकैर्न प्राप्यत इत्यर्थे दृष्टान्त उक्तः ।  
+यथा सगुणे ब्रह्मणि स्थितमपि विकारावर्तित्वाद् न प्राप्यत इति, तत् प्रपञ्चयति –  
+तत्त्वोपासनास्विति ।  
+पुरुषशब्देन पूर्णं निर्गुणं तत्त्वमुच्यते, तत्त्वोपासनासु हि तत्त्वमसीत्यादिषूपासकस्य पुरुषक्रतुत्वं निर्गुणचिन्तकत्वमित्यर्थः ।  
+ननु सगुणोपास्तिषु तर्हि किमित्युपासकस्य गुणगतं निरङ्कुशत्वमुपास्यं न भवति ? तत्राह –  
+उपासकस्य तदक्रतुत्वं चेति ।  
+न हि निरवग्रहसत्यकामत्वादिगुणकमीश्वरमुपासीतेति श्रुतिरस्ति, सा हि सत्यकामत्वादिगुणमुपासीतेत्यवंरूपेत्यर्थः । यदि तु विध्यभिप्रायमुपेक्ष्याप्युपासीत, तत्राह - स्वातन्त्र्येति॥२०॥२१॥ द्विधा कार्यकारणरूपा । तं ब्रह्मलोकगतमुपासकम् हिरण्यगर्भ आह आपो वै खल्वमृतमय्यो मया मीयन्ते दृश्यन्ते मुज्यन्त इत्यर्थः । तवाप्यसौ स्मृतरूपोदकलक्षणो लोको भोग्य इत्यर्थः ॥२२॥  
+इति सप्तमं जगद्व्यापाराधिकरणम्॥  
+श्रोतॄणामुत्साहजननाय परमपुरुषार्थप्राप्त्युपायतां गलितकलङ्कतां च स्वकृतेरादर्शयन् सकलशास्त्रार्थं संकलयति –  
+भङ्क्त्वेति ।  
+येन ग्रन्थसंदर्भेण वाद्यसुरेन्द्रसमूहं युक्तिनिशितखड्गधाराभिर्भङ्क्त्वा नयनथा श्रुतिलिङ्गादिन्यायरूपमन्था तेन, विलोलितादाम्नायदुग्धपयोनिधेरुद्गतमखिलाविद्योपधानातिगं ब्रह्मामृतं श्रोतृभिः प्राप्यते । सोऽयं परिभाव्यतामित्यन्वयः ।  
+अपि च व्याख्यानग्रन्थकर्तुः, व्याख्येयग्रन्थकारस्य च गौरवादपि तात्पर्येण प्रवर्तितव्यमित्याह –  
+सोऽयमिति ।  
+शाङ्करं भाष्यं व्याख्येयं जातो विषयो यस्य सोऽयं वाचस्पतेर्मम ग्रन्थसन्दर्भो हे सुमतयो युष्माभिः श्रवणव्याख्यानादिभिः सादरं परिभाव्यताम् । मा चैवं मन्यध्वं एतावप्यस्मदादितुल्यौ विद्वांसौ किमेतत्कृतिभ्यां करिष्याम इति । यतः स्वार्थेषु को मत्सरः विशुद्धसंप्रदायविमलधियौ न तादृश्यौ युष्माकं यादृश्यावावयोरित्यर्थः । अत्र च भङ्क्त्वेत्यादिरविरोधाध्यायस्य संक्षेपः, आम्नायपयोनिधेर्नयमथेति समन्वयाध्यायस्य, अविद्योपधानातिगमित्यविद्यावृत्तिवर्णनेन तद्धेतुविद्यास्तवनात् तृतीयाध्यायस्य, अविद्यानिवृत्त्या चतुर्थस्य ब्रह्मामृतमिति चतुर्थाध्यायस्यैवार्थसंक्षेप इति॥ ॥१॥  
+न केवलं ग्रन्थव्याख्यामात्रमत्र कृतम्, अपि तु तत्र तत्र बौद्दादिविरुद्धराद्धान्तभङ्गं स्वातन्त्र्येण नयमरीचिभिः कुर्वता जगतामबोधोऽपनिन्ये, ब्रह्मबोधश्च स्थिरीचक्रे इत्याह –  
+अज्ञानेति ।  
+नीतिरेव नौस्तस्याः कर्णधारो नेता । अपूरि पूरितः॥२॥  
+यावन्तस्ते कृता ग्रन्थास्तन्निर्माणजं पुण्यं फलमीश्वरे समर्पयन् स्वस्य साक्षात्कृतब्रह्मतया फलेऽप्यसङ्गं गमयति –  
+यन्न्यायेति ।  
+न्यायकणिका विधिविवेकटीका । तत्त्वसमीक्षा ब्रह्मसिद्धिव्याख्या । तत्त्वबिन्दुर्भाट्टमताश्रयं स्वकृतं प्रकरणम् । न्यायस्य निबन्धो न्यायवार्तिकतात्पर्यटीका । तत्त्वकौमुदी सांख्यनिबन्धः । योगनिबन्धनं पातञ्जलभाष्यटीका तत्त्वशारदी । वेदान्तानां सर्वोपनिषदां निबन्धनमियमेव भामती । एतैर्निबन्धनैः यन्महापुण्यमहं समचैषं संचितवानस्मि तस्य फलं पुष्पकं यत् तत् परमेश्वरे मया समर्पितम् । अथ समर्पणसमनन्तरमनेनोपहारेण परमेश्वरः प्रीयतामित्यर्थः ॥३॥४॥  
+कार्तस्वरं सुवर्णं तस्यासारोऽनवरतवर्षणं तेन सुपूरितोऽर्थः काङ्क्षिता यस्य सार्थस्य जनसमूहस्य स तथेत्येको बहुव्रीहिः । तथाविधः सार्थो यस्य प्रकृतत्वेन वर्तते स नृगस्तथेत्यपरः । नृगः इति राज्ञ आख्या॥५॥६॥ स्वज्योतिःसुखसदभेदमात्मभूतं यन्मायाविरचितविश्वदृश्यनीडम् ।  
+तद् ब्रह्म प्रणतभवान्धकारभानुं वन्देऽहं हरिहरविग्रहं दधानम्॥१॥  
+अमृतममृतैरप्यायासादतीव सुदुर्लभं प्रवरगुणवच्छिष्यिर्यत्र स्थितं सुखमाप्यत ।  
+अजनि कमला यस्माद्विद्यावपुर्निखिलार्तिहा गुरुमनुभवानन्दं तं नौम्यपारकृपाम्बुधिम्॥२॥  
+आकल्पं कल्पवृक्षादमुत उदितसन्न्यायपुष्पैः प्रफुल्लैः  
+सत्पक्षारूढविद्वद्भ्रमरमुखरितैर्बोधसद्भूरिगन्धैः ।  
+श्रोतृश्रेणीविदोषश्रवणपुटगतैर्हृत्सरोजाधिवासः  
+श्रीकान्तोऽभ्यर्च्यतां स प्रकटयतु तनुं सच्चिदानन्दरूपम्॥३॥  
+क्व मामकं क्लेशवशानुगामि चेतः क्व वाचस्पतिसूक्तयोऽमूः ।  
+क्व शङ्कराचार्यवचः क्व चेदं वैयासिकं सूत्रमगाधभावम्॥४॥  
+गुरुक्षमाभर्तृविनिर्गतानां सरस्वतीनां श्रुतिसिन्धुसङ्गे ।  
+विगाह्यसञ्चेतुमनन्तपुण्यं परं मयाऽकारि निबन्ध एषः॥५॥  
+शास्त्राम्बुधेः पारगता द्विजेन्द्रा यद्दत्तचामीकरवारिराशेः ।  
+ज्ञातुं न पारं प्रभवन्ति तस्मिन् कृष्णक्षितीशे भुवनैकवीरे॥६॥  
+भ्रात्रा महादेवनृपेण साकं पाति क्षितिं प्रागिव धर्मसूनौ ।  
+कृतो मयाऽयं प्रवरः प्रबन्धः प्रगल्भवाचस्पतिभावभेदी॥७॥  
+इति श्रीपरमहंसपरिव्राजकाचार्यश्रीमदनुभवानन्दपूज्यपादशिष्य भगवदमलानन्दस्य व्यासाश्रमापरनामधेयस्य कृतौ वेदान्तकल्पतरौ चतुर्थाध्यायस्य चतुर्थः पादः॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+जगद्व्यापारवर्जं प्रकरणादसन्निहितत्वाच्च ॥१७॥  
+टीकायां यथा सविकारे ब्रह्मण्युपास्यमाने वस्तुतः स्थितमपि तस्य निर्विकारं रूपं न प्राप्यते तत्कस्य हेतोः अतत्क्रतुत्वादुपासकस्येति ग्रन्थानन्तरं तत्वोपासनासु हि पुरुषक्रतुत्वमिति वाक्यमाचार्यैर्दृष्टमस्ति तदवतार्य व्याख्यायते-
+
+**यथा सगुणब्रह्मणि स्थितमपि इत्यादिना निर्गुणचिन्तकत्वमित्यन्तेन।**  
+टीकायां पर्यायेण सृष्टिसंहारौ स्यातामित्येतदनन्तरपठितं न चेति वाक्यं तद्धेतुवाक्यं च मानुषङ्गं सोपपत्तिकं व्याचष्टे-  
+यदीति।  
+अत्र न वा सृष्टिसंहारौ द्वावपि स्यातामित्यनेन न चेत्यस्य पूर्ववाक्यान्निषेध्या-नुषङ्गेणार्थ उक्तः। तत्र न चेति वाक्यार्थे द्वावपि न स्यातामित्यस्मिन् टीकोक्तो हेतुरुभयोः स्रष्टृसंहर्त्रोरीश्वरत्वविघातादित्यनेनानूदितः। ईश्वरत्वविघाते उपपत्ति-रिच्छाप्रतिहतिर्यदि सिसृक्षासंजिहीर्षयोः सत्योरपि सृष्टिसमये संहारः स्यादित्यनेन दर्शिता। एतदुपलक्षणम् किंचिदिच्छाधीनसंहारसमयेऽन्येच्छाधीनसृष्टिर्न स्यादित्यस्यापि। एवं हि द्वयोरपीश्वरत्वविघाते हेतुरिच्छाप्रतिघातो दर्शितो भवति ॥१७॥१८॥१९॥  
+ननु सगुणोपास्तिषु तर्हीति ॥१७॥१८॥१९॥  
+यद्यपि सत्यकामत्वादीनां निरङ्कुशत्वांशस्योपासना-विषयत्वेऽपि न तत्क्रतुन्यायविरोधः तस्य न्यायस्योपासकलभ्यगुणमात्रविषयतया संकोचनीयत्वेन नित्यत्वादिति श्लोकोक्तन्यायैस्तदलभ्यस्य निरङ्कुशत्वांशस्य तन्न्यायाविषयत्वात् अन्यथा कारणं ध्येयः सर्वैश्वर्यसंपन्नः सर्वेश्वरश्च शंभुराकाशमध्य इत्यादिश्रुत्युक्तसर्वैश्वर्यादिविशिष्टोपासनायां का गतिः का च गतिः सर्वास्वप्यहंग्रहो-पासनास्वभेदोल्लेखे अहंग्रहोपासकाः खल्वभेदेनोपास्याप्यविद्योपाधिनिवृत्त्यभावाद् भेदेनैवावतिष्ठन्ते तथापि तत्क्रतुन्यायः क्वचित्संकोचनीयो जात इत्येतावता सत्यकामादिष्वश्रुतं निरङ्कुशत्वमुपास्यं परिकल्प्य तत्रापि तस्य संकोचकल्पनमयुक्तम्। क्लृप्तेन हि विशेषशास्त्रेण सामान्यशास्त्रस्य संकोचो न तु कल्प्येनापीति तात्पर्यम्। तदिदमुक्तं-  
+न हि निरवग्रहसत्यकामत्वादिगुणकमीश्वरमुपासीतेति श्रुतिरस्तीति।  
+आपो वै खलु मीयन्ते लोकोऽसावितीति श्रुतिवाक्यस्य टीकायाम् अप्शब्दोपलक्षितानि लोकशब्दोपलक्षितहिरण्यगर्भबुद्ध्योपास्यन्ते इत्यर्थो दर्शितः।  
+अयमर्थो भाष्यकाराणामिमां श्रुतिं भोगसाम्यार्थत्वेनोदाहृतवताम् आशयस्थो न भवतीति स्वयमन्यथा व्याचष्टे-  
+तं ब्रह्मलोकगतमित्यादिना ॥२२॥  
+इति सप्तमं जगद्व्यापाराधिकरणम् ॥  
+इति श्रीमद्भरद्वाजकुलजलधिकौस्तुभश्रीमदद्वैतविद्याचार्यविश्वजिद्याजिश्रीरङ्ग-राजाध्वरिवरसूनोरप्पयदीक्षितस्य कृतौ वेदान्तकल्पतरुपरिमले चतुर्थस्याध्यायस्य चतुर्थः पादः ॥  
+समाप्तश्च फलाख्यश्चतुर्थोऽध्यायः।  
+समाप्तश्चायं ग्रन्थः ॥  
+॥ इति चतुर्थस्याध्यायस्य ब्रह्मप्राप्ति-ब्रह्मलोकस्थितिनिरूपणाख्यश्चतुर्थः पादः ॥  
+॥ इति श्रीब्रह्मसूत्रशांकरभाष्ये फलाख्यश्चतुर्थोऽध्यायः ॥
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **जगद् इति ।**  
 मनो-देह-सर्गादाव् उत्सर्गतो यद् ऐश्वर्यम् उपासितुर् उक्तं तस्य जगत्सर्गे ऽप्रमाणाद् अपवादं दर्शयति  
@@ -99,12 +253,19 @@ The following doubt here presents itself. Do those who through meditations on th
 The pūrvapakshin maintains that their power must be unlimited, because we meet with texts such as 'He obtains Self-lordship' (Taitt. Saṁh. I, 6, 2); 'All the gods bring an offering for him' (Taitt. Saṁh. I, 5, 3); 'For them there is freedom in all worlds' (Cḥ. Up. VIII, 1, 6)
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: Do those people, who attain union with God, while still having minds, acquire unlimited or limited divine powers, as a result of meditation on the qualified Brahman? What should be the conclusion?
+
+Opponent: Their divine power should be without any limitation, as is obvious from the Upaniṣadic texts, "He himself gets independent sovereignty" (Tai. I. vi. 2), "All the gods carry presents to him" (Tai. I. v. 3), "They get freedom of movement in all the worlds" (Ch. VIII. i. 6, VII. xxv. 2). Vedāntin: To this the aphorist replies:
+</details>
+
 <details><summary>मूलम्</summary>
 
 ये सगुणब्रह्मोपासनात् सहैव मनसा ईश्वरसायुज्यं व्रजन्ति, किं तेषां निरवग्रहमैश्वर्यं भवति, आहोस्वित्सावग्रहमिति संशयः। किं तावत्प्राप्तम् ? निरङ्कुशमेव एषामैश्वर्यं भवितुमर्हति, ‘आप्नोति स्वाराज्यम्’ (तै. उ. १। ६। २) ‘सर्वेऽस्मै देवा बलिमावहन्ति’ (तै. उ. १। ५। ३) ‘तेषां सर्वेषु लोकेषु कामचारो भवति’ (छा. उ. ७। २५। २) इत्यादिश्रुतिभ्य इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **ये सगुणेति ।**  
 अपर-ब्रह्मणा सायुज्यं गतानाम् ऐश्वर्यं विषयी-कृत्य तस्योभयथा-दृष्ट्या संशयम् आह -  
@@ -115,6 +276,11 @@ The pūrvapakshin maintains that their power must be unlimited, because we meet 
 **किं तावद् इति ।**  
 सिद्धान्ते तद् भेदाभावात् परमेश्वराधीनतया जगद्-उदयादिव्यवस्थोपपत्तिर् इत्य् अभिप्रेत्य प्रश्न-पूर्वकं पूर्व-पक्षयति -  
 किं तावद् इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+ये सगुणब्रह्मोपासनात् सहैव मनसा ईश्वरसामुज्यं व्रजन्ति, किं
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -162,12 +328,21 @@ Because there (where the origination and so on of the world are referred to) the
 [^fn_236]: 416:1 Kiṁ ca paraisyaiva nityatvena svahetvanapekshaṇasya kliptaśaktitvāj jagatsarjanaṁ prati kalpyasāmarthyāc ca vidushām īśvaravishayaiva jagatsr̥shṭir eshṭavyā, kiṁ ca paurvāparyālocanāyām īśvarasyaiva jagatsargaḥ śabdād gamyate janmādisūtram ārabhya caitad upapāditam. Ān. Gi.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+It is proper that barring the power of creation etc. of the universe, the liberated souls should have all the other divine powers like becoming very minute etc. The power, however, of creation etc. of the universe can reasonably belong to God alone who exists eternally.
+
+Why should it be so?
+
+Since God forms the subject-matter of that topic, the others being far from being considered there. For the supreme Lord alone has competence for activities concerning (the creation etc. of) the universe, inasmuch as the fact of creation etc. is taught in connection with Him alone, and the word "eternal" is attributed to Him. The Upaniṣads mention that others get the divine powers of becoming atomic in size etc. as a result of search and hankering for knowing Him. Thus they are remotely placed from the activities connected with creation etc. of the universe. Moreover, from the very fact that the liberated souls are equipped with minds, they cannot have any unanimity, so that someone may at one time want the continuance of the universe and someone else its destruction; in this way they may at times be opposed to one another. If then one should seek a reconciliation by making all other wills dependent on one will only, then that reconciler will perforce arrive at the conclusion that all other wills are dependent on God's will alone.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं प्राप्ते, पठति — जगद्व्यापारवर्जमिति। जगदुत्पत्त्यादिव्यापारं वर्जयित्वा अन्यत् अणिमाद्यात्मकमैश्वर्यं मुक्तानां भवितुमर्हति, जगद्व्यापारस्तु नित्यसिद्धस्यैव ईश्वरस्य। कुतः ? तस्य तत्र प्रकृतत्वात्; असन्निहितत्वाच्चेतरेषाम्। पर एव हि ईश्वरो जगद्व्यापारेऽधिकृतः, तमेव प्रकृत्य उत्पत्त्याद्युपदेशात् , नित्यशब्दनिबन्धनत्वाच्च। तदन्वेषणविजिज्ञासनपूर्वकं तु इतरेषामणिमाद्यैश्वर्यं श्रूयते। तेनासन्निहितास्ते जगद्व्यापारे ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 जगद्-व्यापार-वर्जम् ।  
 सङ्कल्पाद् एवेत्यादिनोक्तैश्वर्यस्य जगत्-सृष्ट्य्-आदि-व्यतिरिक्त-विषयत्वेनात्रापवादात् सङ्गतिः ।  
@@ -179,7 +354,7 @@ Because there (where the origination and so on of the world are referred to) the
 नित्य-शब्द-निबन्धनत्वाच् चेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **एवम् इति ।**  
 श्रुतीनां श्रुतार्थ-ग्रहेण पूर्व-पक्षयित्वा सिद्धान्तयति -  
@@ -214,6 +389,18 @@ Because there (where the origination and so on of the world are referred to) the
 सृष्ट्य्-उत्तर-भाविनामुपासकानां सृष्टि-काले सत्त्वाभावात् पूर्व-कल्प-सिद्धानां प्रलय-काले मुक्तत्वान्न स्रष्टृत्वादि तेषां श्लिष्टम् इत्य् अर्थः ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+यदि सङ्कल्पानुसारेण समनस्कानकशरीरस्रष्टृत्वं, तर्हि सङ्कल्पादेव निरवग्रहैश्वर्यमप्युपासकस्यास्त्विति प्रत्यवस्थानात्सङ्गतिः । जगदुत्पत्त्यादिव्यापारं वर्जयित्वेति । अयं भावः—उपासकानां सङ्कल्पानुसारेण निरवग्रहैश्वर्ये कल्प्यमाने जगदुत्पत्त्यादिव्यापारोऽपि तेषामङ्गीकर्तव्यः । न चैतदुपपद्यते । अनादिसिद्धं परमात्मानं प्रकृत्य तस्यैकस्यैव यतो वेत्यादिवाक्यैः जगद्व्यापारप्रतिपादनात्, न तत्समश्चाभ्यधिकश्च दृश्यत’इतिवचनैरन्येषां तन्निषेधाच्च । तथा च श्रुतिविरोधे न सत्यसङ्कल्पतामात्रेण तस्य निरवग्रहैश्वर्यकल्पनोचिता, अपि तु स्वभोग्यविषय एव तस्य सत्यसङ्कल्पत्वमुपगन्तव्यमिति । ननु, ‘यतोवे’त्यादिवाक्यमुपासकविषयकमप्यस्त्वित्याशङ्कयाह-तस्य तत्र प्रकृतत्वादित्यादिना। नित्यशब्दनिबन्धनत्वाच्चेति । नित्यसिद्धस्य कारणत्वप्रतिपादकश्रुतिजातस्य नित्यसिद्धं यस्यैश्वर्यं, स एव विषय उचितः , न तु साधनायत्त।नित्यैश्वर्य उपासकः । नित्यानित्यसंयोगविरोधादिति भावः । यद्यपि ‘सर्वकर्मा सर्वकामः सर्वैश्वर्यसम्पन्नः शम्भुराकाशमध्य’ इत्यादिनिरङ्कुशैश्वर्यविषयोपासकानां तत्क्रतुन्यायेन निरङ्कुशैश्वर्यं फलमपेक्षितम् , तथापीश्वरैकत्वप्रमापकश्रुतिस्मृतिन्यायैरतादृशविषये तत्क्रतुन्यायस्संकोचनीयः ।
+पूर्वपक्षोपन्यस्तश्रुतीनां गतिं वक्तुं सूत्रम्—
+‘आप्नोति मनसस्पतिमि’ति प्राक्सिद्धपरमेश्वरप्राप्तिपूर्वकमेव वाक्पतिरित्या दिप्रतिपादनात् तत्तन्त्रमेव वाक्पतित्वादिकमित्याह—एतदुक्तमिति । एवंसति ‘तमीश्वराणां परमं महेश्वरमि’त्यादिनित्यसिद्धेश्वरविषयमुपपद्यत इति भावः।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+स्वाप्ययसंपत्त्योरन्यतरापेक्षमाविष्कृतं हि ॥ विशेषविज्ञानभावाभावाभिधानं मुक्तिसुषुप्त्योरन्यतरावस्थाभिप्रायेण । ऐश्वर्याभिधानं तु सगुणविद्याविषयम् । अतो भिन्नविषयत्वान्न विरोध इत्याह-स्वाप्यय इति ॥ जगद्व्यापारवर्जं प्रकरणादसंनिहितत्वाच्च ॥ यत्पूर्वं सगुणविद्याफलमैश्वर्यमुक्तं तदिदानीं ऐश्वर्यस्योभयथाप्युपपन्नाद्विचार्यत इत्याह-ये सगुणब्रह्मोपासनादिति ॥ श्रुतीनां यथाश्रुतार्थ-
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 सित्तान्दम्: इप्पडि वरुम्बोदु सॊल्गिऱार्। "जगत् वियाबारम् नीङ्गलाग” ऎऩ्ऱु जगत्तिऩ् उत्पत्ति मुदलाऩ वियाबारत्तैत्तविर मऱ्ऱदाऩ अणिमा मुदलाऩ रूबमायुळ्ळ ऐसुवर्यम् मुक्तर्गळुक्कुम् एऱ्पडक्कूडियदु; जगत् वियाबारमो नित्यमायिरुक्कुम् ईसुवरऩुक्कुत्ताऩ्।
@@ -243,13 +430,13 @@ And just because they have minds, they might be of different minds, and one migh
 समनस्कत्वादेव च एतेषामनैकमत्ये, कस्यचित्स्थित्यभिप्रायः कस्यचित्संहाराभिप्राय इत्येवं विरोधोऽपि कदाचित्स्यात्। अथ कस्यचित् सङ्कल्पमनु अन्यस्य सङ्कल्प इत्यविरोधः समर्थ्येत, ततः परमेश्वराकूततन्त्रत्वमेवेतरेषामिति व्यवतिष्ठते ॥ १७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 किञ्च विदुषां सम-प्राधान्ये मिथो विरोधः । एकं प्रत्यन्येषां गुणत्वे त्वेक एवेश्वर इत्याह -  
 समनस्कत्वाद् इति ॥१७॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **समनस्कत्वाद् इति ।**  
 इतश् च विदुषां न निरङ्कुशैश्वर्यम् इत्याह -  
@@ -262,6 +449,11 @@ And just because they have minds, they might be of different minds, and one migh
 द्वितीयम् अनुभाष्य दूषयति -  
 अथेत्यादिना ।  
 एकाभिप्रायानुवर्तितायाम् अन्येषाम् आगन्तुकैश्वर्याणाम् अगृह्यमाण-विशेषतया कस्यचित् प्राधान्यायोगाद् अनागन्तुकैश्वर्य-परमेश्वर-वर्तित्वमितरेषामेषितव्यमित्यर्थः ॥ १७ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् परिग्रहेण पूर्वपक्षयित्वा सिद्धान्तमाह-जगद्व्यापारवर्जमिति ॥ प्रलयादुत्थानसमये भूतभौतिकानां यः स्रष्टा तस्यैव स्थितिनियमनादावपि कर्तृत्वनिर्देशात् सृष्ट्युत्तरकालभाविनामुपासकानां तदानीमभावात् स्वोपभोगसाधनसंपत्तावेव सगुणविदामैश्वर्यमित्यर्थः । इतश्च न निरङ्कुशमैश्वर्यमित्याहसमनस्कत्वादेव चेति ॥ यदि जगद्व्यवस्थामुपलभ्यैकस्येच्छाधुविधायित्वमन्येषाम् कल्प्यते, तदा परमेश्वराभिप्रायतन्त्रत्वमेवेतरोषां भविष्यतीत्याहकस्यचिदित्यादिना ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -282,23 +474,47 @@ And just because they have minds, they might be of different minds, and one migh
 18. (Should it be said that the souls must possess unlimited power) on account of manifest teaching; we reply No, because scripture states him who, entrusted with office, abides in the spheres (of the sun and so on), (to be that one on whom the soul's obtaining lordly power depends).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+If it be said (that the released soul attains absolute powers) on account of direct teaching (of the scriptures), (we say) no, for the scriptures declare (that the released soul attains Him) who entrusts the sun etc. (with their offices) and resides in those spheres.
+
+प्रत्यक्ष-उपदेशात् On account of direct teaching इति चेत् if it be said न not अधिकारिकमण्डलस्थ-उक्तेः because the scripture declares (that the soul attains Him) who entrusts the sun etc. (with their offices) and resides in those spheres.
+
+"He becomes the lord of himself" (Taitt. 1. 6). From the direct teaching of the Sruti the opponent holds that the released soul attains absolute powers. The Sutra says that his powers depend on the Lord, for the text cited further on says, "He attains the Lord of the mind", the Lord who abides in spheres like the sun etc. and entrusts the sun etc. with offices. Therefore from this latter part of the text it is clear that the released soul gets its powers from the Lord and depends on Him. Hence its powers are not unlimited.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रत्यक्षोपदेशादिति चेन्नाधिकारिकमण्डलस्थोक्तेः ॥ १८ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ननु ऽआप्नोति स्वाराज्यम्ऽ (तै. १-६-२) इति प्रत्यक्षश्रुत्या ऐश्वर्योपदेशान्निरङ्कुशं विदुष ऐश्वर्यमिति चेद्, न, आधिकारिकमण्डलस्थोक्तेः अधिकारे तद्व्यापारे नियोजयतीत्याधिकारिकः सूर्यादिमण्डलस्थः परमात्मा, तस्योत्तरवाक्ये ऽआप्नोति मनसस्पतिम्ऽ (तै. १-६-२) इत्यत्र प्राप्यत्वेनोक्तेर्विदुषः सातिशयमैश्वर्यमिति गम्यते । यदि पूर्ववाक्य एव निरतिशयमैश्वर्यमुक्तं स्यात्, तर्हि इदमीश्वरप्राप्तेर्वचनमनर्थकं स्यात् । अतः सातिशयं विदुष ऐश्वर्यमिति सिद्धम् ।
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+ऽ आप्नोति स्वाराज्यम् ऽ [ तै० १ ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 पूर्वपक्षिणो ऽनुशय-बीजम् आशङ्क्य निराकरोति –  
 प्रत्यक्षोपदेशाद् इति चेन्नाधिकारिक-मण्डल-स्थोक्तेः ।  
 यतः परमेश्वराधीनम् ऐश्वर्यं तस्मात्ततो न्यूनमणिम् आदि-मात्रं स्वाराज्यं न तु जगत्-स्रष्टृत्वम् । उक्तान् न्यायात् ॥ १८ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **प्रत्यक्षेति ।**  
 पूर्व-पक्ष-बीजम् अनूद्य दूषयति -  
 प्रत्यक्षेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रत्यक्षोपदेशादिति चेन्नाधिकारिकमण्डलस्थोक्तेः ॥ पूर्वपक्षबीजापाकरणाय सूत्रम्-प्रत्यक्षोपदेशादिति ॥ अधिकारे नियोज्यत इत्यादित्यादीनिति चाधिकारिकः । यत्कारणं यस्मात् कारणात् स्वाराज्यप्राप्त्यनन्तरमाह "आप्नोति मनसस्पतिम्" इति; यदि पूर्वमेव निरङ्कुशं स्वाराज्यमुक्तम्, तर्हि पश्चादीश्वरप्राप्त्यभिधानं न स्यात् । अतो भोगे स्वाराज्यं न तु जगत्स्रष्टृत्वादिकमित्यर्थः । अनन्तरमपि यद्वाक्पतित्वादिकमभिधत्ते, तदपि स्रष्टृत्वाद्यभावानुसारेणैवेश्वरसायुज्यप्राप्त्या सिद्धवत्पतित्वाभिधानादित्याह-तदनुसारेणैव चेति ॥ तेषाम् "सर्वेषु लोकेषु कामचारो भवति" इत्यादिष्वतिदिशति-एवमन्यत्रापीति ॥
 </details>
 </details>
 
@@ -323,7 +539,7 @@ This refutation the above Sūtra undertakes. Scripture declares that the obtainm
 अथ यदुक्तम् —‘आप्नोति स्वाराज्यम्’ (तै. उ. १। ६। २) इत्यादिप्रत्यक्षोपदेशात् निरवग्रहमैश्वर्यं विदुषां न्याय्यमिति, तत्परिहर्तव्यम्। अत्रोच्यते — नायं दोषः, आधिकारिकमण्डलस्थोक्तेः। आधिकारिको यः सवितृमण्डलादिषु विशेषायतनेष्ववस्थितः पर ईश्वरः, तदायत्तैव इयं स्वाराज्यप्राप्तिरुच्यते;
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अथेति ।**  
 अनुवाद-भागं व्याकरोति -  
@@ -367,12 +583,17 @@ This is shown by the text going on to say (after the clause quoted above), 'He o
 Similarly in other passages also the lordly power of the other souls has to be viewed, according to circumstances, as depending on the eternally perfect Lord.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The statement was made earlier that from such direct teaching as "He himself gets independent sovereignty" (Tai. I. vi. 2), it is but reasonable to conclude that the liberated souls get unfettered divine powers. That has to be refuted. As to that, it is said that this is nothing damaging, "since it is God, appointing others to their respective spheres and Himself residing in those spheres that is spoken of" (in the Upaniṣad). It is declared that this bestowing of independent sovereignty is at the disposal of God who ordains others to be the rulers of particular spheres and who resides in such special abodes as the orb of the sun. It is because of this that a little later the Upaniṣad says, "He attains the lord of the mind" (Tai. I. vi. 2), which amounts to saying that he attains God who is the lord of all minds and who is ever present there as a pre-existing reality. It is in line with this that the Upaniṣad says still later, "He becomes the ruler of speech, the ruler of eyes, the ruler of ears, the ruler of knowledge" (ibid). Thus in other places also the texts are to be construed as far as possible to mean that their divine powers are attained at the behest of God alone who exists eternally.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यत्कारणम् अनन्तरम्‘आप्नोति मनसस्पतिम्’ (तै. उ. १। ६। २) इत्याह। यो हि सर्वमनसां पतिः पूर्वसिद्ध ईश्वरः तं प्राप्नोतीत्येतदुक्तं भवति। तदनुसारेणैव च अनन्तरम् ‘वाक्पतिश्चक्षुष्पतिः। श्रोत्रपतिर्विज्ञानपतिः’ च भवति इत्याह। एवमन्यत्रापि यथासम्भवं नित्यसिद्धेश्वरायत्तमेव इतरेषामैश्वर्यं योजयितव्यम् ॥ १८ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 अधिकारे नियोजयत्य् आदित्यादीन् इत्य् आधिकारिकः, स चासौ मण्डल-स्थश् च तस्य प्राप्यत्वोक्तेर् इत्य् अर्थः ।  
 मनसस्पतिः सूर्य-मण्डलान्तःस्थः परमात्मा 'तत् सवितुर् वरेण्यं भर्गो देवस्य धीमहि ।  
@@ -386,7 +607,7 @@ Similarly in other passages also the lordly power of the other souls has to be v
 एवम् इति ॥१८॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यो हीति ।**  
 विवक्षितार्थ-सिद्धये वाक्यार्थं कथयति -  
@@ -418,19 +639,40 @@ Similarly in other passages also the lordly power of the other souls has to be v
 19. And (there is also a form of the highest Lord) not abiding in effected things; for thus scripture declares his abiding.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And (there is a form of the Supreme Lord) which is beyond all created things, because so the scripture declares (His) existence (in a twofold form).
+
+विकार-अवर्ति Which is beyond all effected things च and तथा so हि because स्थितिम् existence आह the scripture declares.
+
+"Such is the greatness of it; greater than it is the Purusha. One foot of His is all beings. His (other) three feet are what is immortal in heaven" (Chh. 3. 12. 6). This text declares that the Supreme Lord abides in two forms, the transcendental and the relative. Now he who worships the Lord in His relative aspect does not attain the transcendental aspect, for the Śruti says, "As one meditates upon That, so one becomes." Similarly, since the worshipper is not able to comprehend the relative aspect of the Lord in full, as possessed of infinite attributes and powers, but is able to comprehend Him only partially, he attains only limited powers, and not unlimited powers like the Lord Himself.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विकारावर्ति च तथा हि स्थितिमाह ॥ १९ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+सगुणे ब्रह्मणि विकारावर्ति निर्गुणं स्वरूपमस्ति । तथा हि ब्रह्मणि सगुणत्वनिर्गुणत्वयोः स्थितिमाह श्रुतिः ऽतावानस्य महिमा अतो ज्यायांश्च पूरुषःऽ (छा. ३-१२-६) इत्यादिका । अयं भावः—यथा सगुणस्थितं निर्गुणस्वरूपमुपासको न प्राप्नोति तज्ज्ञानाभावात्, तथा तद्गतं जगदुत्पत्त्यादिकमैश्वर्यं न प्राप्नोति तदुपास्त्यभावाद्, उपास्त्यभावश्च श्रुत्यभावादिति ।
+अत्र दृष्टान्तत्वेन निर्गुणस्वरूपमुक्तम् । तत्र प्रमाणान्तरमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+विकारावर्ति निर्गुणं ब्रह्म सगुणोपासकेनाप्राप्यं सत्तथा तादृशीमेव स्थितिं मर्यादामाह द्योतयति । यथा सगुणस्यैव वस्तुतो निर्गुणस्योपा-
+सनाविध्यगोचरत्वेनोपास्यत्वेऽपि सगुणविदो न नैर्गुण्यातिरिक्तक्रतुत्वात्तथा सगुणे जगत्कर्तृत्त्वादिगुणस्य सत्त्वेऽपि नोपासकस्य तदाप्तिस्तत्कशगुणस्योपासनाविध्यगोचरत्वेनोपासकक्रतुविषयत्वात् ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 एतावानस्य महिमेति विकार-वर्ति रूपम् उक्तम् ।  
 ततो ज्यायांश् चेति निर्विकारं रूपम् ।  
 तथा पादो ऽस्य विश्वा भूतानीति विकार-वर्ति रूपम्, त्रिपाद्-अस्यामृतं दिवीति निर्विकारम् आह रूपम् ॥ १९ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **विकारावर्तीति ।**  
 निरतिशयैश्वर्य-वदीश्वरोपासकास् तद् आत्मतां प्राप्ताः सातिशयैश्वर्यवन्तो भवन्तीत्य-युक्तं तद् आत्मत्व-विरोधाद् इत्याशङ्क्य ब्रह्मैक्ये ऽपि सगुण-प्राप्तानां निर्गुण-प्राप्त्य्-अभाववद् एतद् युक्तम् इति वक्तुं ब्रह्मणो द्वैरूप्यम् आह -  
@@ -456,12 +698,17 @@ Similarly in other passages also the lordly power of the other souls has to be v
 Moreover, according to scripture, there is also an eternal form of the highest Lord which does not abide in effects; he is not only the ruling soul of the spheres of the sun and so on which lie within the sphere of what is effected. For the text declares his abiding in a twofold form, as follows: 'Such is the greatness of it; greater than it is the Person. One foot of him are all beings; three feet of him is what is immortal in heaven' (Cḥ. Up. III, 12, 6).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+And it is not a fact that the supreme Lord resides merely in the solar orb etc., within the range of effects (i.e. changeable things); He has also another aspect which is eternally free and transcendental to all changes. Thus it is that the scripture speaks of His existence in two forms in, "His divine majesty spreads that far; the whole universe of all these beings is but a quadrant of His. But Puruṣa (the infinite Being) is greater even than that, His three immortal quadrants being established in His own effulgence" (Ch. III. xii. 6), and other passages. It cannot be asserted that this changeless aspect is attained by those who stick to the other (qualified) aspect, for they have no desire for that. Hence it is to be understood that just as with regard to the supreme Lord, possessed of two aspects, one may continue in His qualified aspect possessing limited powers without attaining His unqualified aspect, so also one can exist in His qualified aspect with limited divine powers without acquiring unfettered powers.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विकारावर्त्यपि च नित्यमुक्तं पारमेश्वरं रूपम् , न केवलं विकारमात्रगोचरं सवितृमण्डलाद्यधिष्ठानम्। तथा हि अस्य द्विरूपां स्थितिमाह आम्नायः — ‘तावानस्य महिमा ततो ज्यायाँश्च पूरुषः। पादोऽस्य सर्वा भूतानि त्रिपादस्यामृतं दिवि’ (छा. उ. ३। १२। ६) इत्येवमादिः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **विकारेति ।**  
 तत्र प्रतिज्ञाविभागं व्याचष्टे -  
@@ -475,6 +722,11 @@ Moreover, according to scripture, there is also an eternal form of the highest L
 हेतु-भागं व्याचष्टे -  
 तथाहीति ।  
 तत्र प्रथमतृतीय-पादाभ्यां विकार-वर्ति रूपमुच्यते द्वितीय-चतुर्थ-पादाभ्यां विकारावर्ति ब्रह्मणो रूपम् उक्तम् इति भेदः ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+‘पादोऽस्य सर्वा भूतानी’ति विकारजातं परमात्मन्यध्यस्ततया तदेकदेश (एव) इव, त्रिपादस्यामृतं दिवीति अधिष्ठानं तु परमात्मा विकारातीतः तदधिकस्स्वप्रकाशः स्वमहिमप्रतिष्ठितः । न च तन्निर्विकारं रूपमिति । निर्विशेषसाक्षात्काराभावेनाविद्यायाः अनुवृत्तेरुपासकानामिति भावः ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -501,14 +753,14 @@ And it cannot be maintained that that form of him which is divorced from all eff
 न च तत् निर्विकारं रूपम् इतरालम्बनाः प्राप्नुवन्तीति शक्यं वक्तुम् अतत्क्रतुत्वात्तेषाम्। अतश्च यथैव द्विरूपे परमेश्वरे निर्गुणं रूपमनवाप्य सगुण एवावतिष्ठन्ते, एवं सगुणेऽपि निरवग्रहमैश्वर्यमनवाप्य सावग्रह एवावतिष्ठन्त इति द्रष्टव्यम् ॥ १९ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **विकारावर्ति चेति ॥१९॥**  
 जगद्-व्यापार उपासक-प्राप्यः तद् उपास्य-निष्ठत्वात् सङ्कल्पसिद्ध्यादिवदित्याशङ्क्योपास्य-स्थ-निर्गुण-स्वरूपे व्यभिचारम् आह -  
 विकारावर्ति चेति ॥१९॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नचेति ।**  
 अस्तु ब्रह्मणो विकारावर्ति रूपं तथापि किं स्यात्, तत्राह -  
@@ -517,6 +769,16 @@ And it cannot be maintained that that form of him which is divorced from all eff
 **अतश् चेति ॥ १९ ॥**  
 वस्तुतस् तथात्वे ऽपि यथोपासनम् एव तत्-प्राप्तिर् उपासनं च विध्य्-अधीनं निरवग्रहमहत्त्वादि-धर्मस्य चोपास्त्य-गोचरत्वाद् अनुपासितस्याप्राप्तिर् इति फलितम् आह -  
 अतश् चेति । ॥ १९ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+स्पष्टम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+विकारावर्त्यपि च नित्यमुक्तं पारमेश्वरं रूपम्, न केवलं विकारमात्रगोचरं सवितृमण्डलाद्यधिष्ठानम्; तथा हि अस्य द्विरूपां स्थितिमाह आम्नायः"तावानस्य महिमा ततो ज्यायांश्च पूरुषः। पादोऽस्य सर्वा भूतानि त्रिपादस्यामृतं दिवि ॥" इत्येवमादिः । न च तत् निर्विकाररूपम् इतरालम्बनाः प्राप्नुवन्तीति शक्यं वक्तुम् अतत्क्रतुत्वात्तेषाम् । अतश्च यथैव द्विरूपे परमेश्वरे निर्गुणं रूपमनवाप्य सगुण एवावतिष्ठन्ते, एवं सगुणेऽपि निरवग्रहमैश्वर्यमनवाप्य सावग्रहा एवावतिष्ठन्त इति द्रष्टव्यम् ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -537,12 +799,32 @@ And it cannot be maintained that that form of him which is divorced from all eff
 20. And thus perception and inference show.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And thus perception and inference show.
+
+दर्शयतः (The two) show च and एवम् thus प्रत्यक्ष-अनुमाने perception and inference.
+
+This Sutra says that the transcendental aspect of the Lord is established by both the Sruti and Smriti. That form which the previous Sutra cited merely as an example, this Sutra establishes on the authority of the Sruti and Smriti. "There the sun shines not, nor the moon, nor stars" etc. (Mu. 2. 2. 10); "That the sun illumines not, nor the moon, nor the fire" etc. (Gîtâ 15. 6).
+</details>
+
 <details><summary>मूलम्</summary>
 
 दर्शयतश्चैवं प्रत्यक्षानुमाने ॥ २० ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+एवं ब्रह्मणो निर्गुणत्वं श्रुतिस्मृती दर्शयतः । ऽन तत्र सूर्यो भातिऽ (क. २५-१५) इत्याद्या श्रुतिः, ऽन तद् भासयते सूर्यःऽ (गी. १५-६) इत्याद्या स्मृतिरिति ।
+इतश्चोपासकस्यानिरङ्कुशमैश्वर्यमित्याह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+प्रत्यक्षं ‘तं यथायथोपासते तदेव भवन्ति’ इतिश्रुतिः । अनुमानं । यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेवरम् । तं तमेवैति कौन्तेय सदा तद्भावभावितः [ भ० गी० ८ । ६ ] इति स्मृतिश्चैवमुपासनाविषयगुणस्यैवाऽऽप्तिं दर्शयतः ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 दर्शयतश् चापरे श्रुतिस्मृती निर्विकारम् एव रूपं भगवतस् ते च पठिते ।  
 एतद् उक्तं भवति यदि ब्रूषे सगुणे ब्रह्मण्य् उपास्यमाने यथा तद् गुणस्य निरवग्रहत्वम् अपि वस्तुतो ऽस्तीति निरवग्रहत्वे विदुषा प्राप्तव्यम् इति तद् अनेन व्यभिचारयते ।  
@@ -552,7 +834,7 @@ And it cannot be maintained that that form of him which is divorced from all eff
 उपासकस्य तद् अक्रतुत्वं च निरवग्रहत्वस्योपासन-विध्य-गोचरत्वाद् विध्य्-अधीनत्वाच्चोपासनासु पुरुष-स्वातन्त्र्याभावात् स्वातन्त्र्ये वा प्रातिभत्व-प्रसङ्गाद् इति ॥ २० ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **दर्शयतश् चेति ।**  
 विकारावर्ति रूपम् अस्तीत्य्-अत्रैव श्रुतिस्मृती प्रमाणयति -  
@@ -583,12 +865,17 @@ Scripture and Smr̥ti both declare that the highest light does not abide within 
 The Sūtra is meant to show that the non-abiding of the highest light within effected things is a well-known circumstance.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The Upaniṣadic and Smṛti texts also show that the supreme Light is transcendental to all changes, in such passages as, "There the sun does not shine, neither do the moon and the stars, nor do these flashes of lightning shine. How can this fire? He shining, all these shine; through His lustre are all these variously illumined" (Ka. II. ii. 15, Śv. VI. 14, Mu. II. ii. 10)? "The sun does not illuminate that, nor the moon, nor fire" (Gītā, XV. 6). Thus it is a well-known fact that the supreme Light is beyond all changing things. This is the idea.
+</details>
+
 <details><summary>मूलम्</summary>
 
 दर्शयतश्च विकारावर्तित्वं परस्य ज्योतिषः श्रुतिस्मृती — ‘न तत्र सूर्यो भाति न चन्द्रतारकं नेमा विद्युतो भान्ति कुतोऽयमग्निः’ (मु. उ. २। २। ११) (क. उ. २। २। १५) इति, ‘न तद्भासयते सूर्यो न शशाङ्को न पावकः’ (भ. गी. १५। ६) इति च। तदेवं विकारावर्तित्वं परस्य ज्योतिषः प्रसिद्धमित्यभिप्रायः ॥ २० ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **दर्शयतश् चेति ।**  
 निर्गुण-स्वरूपे प्रमाणम् आह -  
@@ -597,7 +884,7 @@ The Sūtra is meant to show that the non-abiding of the highest light within eff
 ध्यानाभावश् च विध्य्-अभावाद् इति भावः ॥२०॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **दर्शयतश् चेत्यादिना ।**  
 प्रसिद्धे प्रत्यक्षानुमाने प्रत्याचक्षाणः सूत्राक्षराणि योजयति -  
@@ -606,6 +893,15 @@ The Sūtra is meant to show that the non-abiding of the highest light within eff
 **तद् एवम् इति ॥ २० ॥**  
 उक्ते ऽर्थे सुलभानि श्रुति-स्मृति-वचनानीति मन्वानो वाक्यार्थम् आह -  
 तद् एवम् इति ॥ २० ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+दर्शयतश्च विकारावर्तित्वं परस्य ज्योतिषः श्रुतिस्मृती- "न तत्र सूर्यो भाति न चन्द्रतारकं नेमा विद्युतो भान्ति कुतोऽयमग्निः" इति ; "न तद्भासयते सूर्यो न शशाङ्को न पावकः" इति च ; तदेवं विकारावर्तित्वं परस्य ज्योतिषः प्रसिद्धमित्यभिप्रायः ॥
+
+विकारावर्ति च तथा हि स्थितिमाह ॥ ननूपास्यस्य ब्रह्मणो निरङ्कुशमैश्वर्यमस्ति; तत्किमिति तदुपासनान्न प्राप्यत इत्याशङ्क्य व्यभिचारमाह - विकारावर्ति चेति ॥ यद्यद्ब्रह्मणो रूपं तत्सर्वमुपासकेन प्राप्तव्यमिति न नियम इत्यर्थः ॥ दर्शयतश्चैवं प्रत्यक्षानुमाने ॥ विकारासंसृष्टं रूपमस्तीत्यत्रैव श्रुतिस्मृती प्रमाणमाह - दर्शयतश्चेति ॥
+
+प्रकटार्थविवरणम्
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -626,18 +922,33 @@ The Sūtra is meant to show that the non-abiding of the highest light within eff
 21. And on account of the indications of equality of enjoyment only.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And because of the indications (in the scriptures) of equality (of the released soul with the Lord) only with respect to enjoyment.
+
+भोगमात्र-साम्य-लिङ्गात् Because of indications of equality with respect to enjoyment only च and.
+
+That the powers of the released soul are not unlimited is also known from the indications in the Sruti that the equality of these souls with the Lord is only with respect to enjoyment, and not with respect to creation etc. "As all beings take care of this Deity, so do they take care of him" (Brih. 1. 5. 20); "Through it he attains identity with this Deity, or lives in the same world with it" (Brih. 1. 5. 23). All these texts describe equality only with respect to enjoyment, and mention nothing as regards creation etc.
+</details>
+
 <details><summary>मूलम्</summary>
 
 भोगमात्रसाम्यलिङ्गाच्च ॥ २१ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+उपासकस्योपास्यदेवतया सम्भोगमात्रेण साम्यं श्रुतं, न जगद्व्यापारेण ऽआपो वै खलु मीयन्ते लोकोऽसौऽ इत्यादौ । तस्मात् साम्यलिङ्गाद्विदुषः सातिशयमैश्वर्यं गम्यत इत्यर्थः ।
+नन्वैश्वर्यं सातिशयं स्यात्, तर्हि लौकिकैश्वर्यवदनित्यं स्यात् । एवञ्च विदुषामावृत्तिः प्रसज्येतेत्याशङ्कच परमकृपालुर्भगवान् बादरायणः समादधाति—
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 न केवलं स्वाराज्यस्येश्वराधीनतया जगत्-सर्जनम्, साक्षाद्-भोग-मात्रेण तेन परमेश्वरेण साम्याभिधानाद् अपि व्यपदेश-लिङ्गाद् इति ।  
 भूतान्य् अवन्ति प्रीणयन्तीति भोजयन्तीति यावत् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 तम् उपासकं ब्रह्म-लोक-गतम् आह हिरण्य-गर्भः मया खल्व् इमा आपो अमृत-रूपा मीयन्ते भुज्यन्ते तवाप्य् असौ लोको ऽमृतोदक-लक्षण इत्य् अर्थः ।  
 श्रुत्य्-अन्तरम् आह -  
@@ -648,12 +959,17 @@ The Sūtra is meant to show that the non-abiding of the highest light within eff
 सायुज्यं समान-देहत्वं क्रमेण मुक्तिर् वा ॥२१॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **भोग-मात्रेति ।**  
 अपर-ब्रह्म-विदां विश्व-स्रष्टृत्वाद्य्-अभावे हेत्वन्तरम् आह -  
 भोग-मात्रेति ।  
 न केवलं स्वाराज्यस्य परमेश्वरायत्ततया विदुषां जगद्-व्यापार-राहित्यं किन्तु तेन भोग-मात्रेण साम्योक्ति-लिङ्गाद् अपीत्य्-अर्थः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+भोगमात्रसाम्यलिङ्गाच्च ॥
 </details>
 </details>
 
@@ -681,12 +997,17 @@ The lordly power of those who take their stand on the effected Brahman is not ab
 [^fn_237]: 418:1 All the commentators explain the reading 'mīyante.'--Ān. Gi. says--taṁ brahmalokagatam upāsakaṁ hiraṇyagarbhaḥ svasamīpam upāgataṁ sānunayam āha mayā khalv āpa evāmr̥tamayyo mīyante dr̥śyante bhujyante tavāpy asāv amr̥arūpodakalakshaṇo loko bhogyo yathāsukhaṁ bhujyatām.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Here is an additional reason to show that those who hold on to the effect (i.e. the conditioned Brahman) do not get unfettered powers; for from the indicatory marks declaring their difference as contained in the following Upaniṣadic passages, it is clear that all that they have in common with the eternally existing God is an equality of experience only: e.g. "He (i.e. Hiraṇyagarbha) said to him (when he had reached His world), 'The liquid nectar alone is enjoyed by Me, for you also it is the thing to be enjoyed' " (Kau. I. 7), "As all beings adore this Deity, so do they adore him (who knows Him)" (Bṛ. I. v. 20), "Through it he attains (gradual) identity (or equality of body) with the Deity, or lives in the same world with Him" (Bṛ. I. v. 23).
+</details>
+
 <details><summary>मूलम्</summary>
 
 इतश्च न निरङ्कुशं विकारालम्बनानामैश्वर्यम् , यस्मात् भोगमात्रमेव एषाम् अनादिसिद्धेनेश्वरेण समानमिति श्रूयते — ‘तमाहापो वै खलु मीयन्ते लोकोऽसौ’ इति ‘स यथैतां देवताँ सर्वाणि भूतान्यवन्त्येवँ हैवंविदँ सर्वाणि भूतान्यवन्ति’ ‘तेनो एतस्यै देवतायै सायुज्यँ सलोकतां जयति’ (बृ. उ. १। ५। २३) इत्यादिभेदव्यपदेशलिङ्गेभ्यः ॥ २१ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **इतश् चेति ।**  
 चकारार्थम् आह -  
@@ -734,12 +1055,17 @@ But from the circumstance of the lordly power of the released souls not being ab
 To this objection the reverend Bādarāyaṇa replies in the following Sūtra.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: From such a point of view the powers will have degrees and so they will be subject to termination. Hence these liberated souls will be liable to returning to this world.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु एवं सति सातिशयत्वादन्तवत्त्वम् ऐश्वर्यस्य स्यात्। ततश्च एषामावृत्तिः प्रसज्येत — इत्यतः उत्तरं भगवान्बादरायण आचार्यः पठति —
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 सूत्रान्तरावतारणाय शङ्कते –  
 नन्व् एवं सति सातिशयत्वाद् इति ।  
@@ -749,7 +1075,7 @@ To this objection the reverend Bādarāyaṇa replies in the following Sūtra.
 तथाच कार्यत्वाद् अन्तवत् प्राप्तम् इति तच् च न युक्तम् आनन्त्येन तद् विदुषां तत्र प्रवृत्तेर् इति ॥ २१ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 विदुषां निरङ्कुशैश्वर्याभावे दोषम् आशङ्कते -  
@@ -785,12 +1111,43 @@ To this objection the reverend Bādarāyaṇa replies in the following Sūtra.
 22. (Of them) there is non-return, according to scripture; non-return, according to scripture.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: Hence follows the reply of the venerable teacher Bādarāyaṇa:
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(There is) no return (for these released souls); on account of scriptural declaration (to that effect).
+
+अनावृत्तिः Non-return शब्दात् on account of scriptural declaration.
+
+If the powers of the released souls are limited, then like all limited things they too will come to an end, and consequently the released souls will have to come back from Brahmaloka to this mortal world—says the opponent. The Sutra refutes such a contingency on scriptural authority. Those who go to Brahmaloka by the path of the gods do not return from there. "Going up by that way, one reaches immortality" (Chh. 8. 6. 6.); "They no more return to this world" (Brih. 6. 2. 15).
+
+The repetition of the words "No return" etc. is to show that the book is finished.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अनावृत्तिः शब्दादनावृत्तिः शब्दात् ॥ २२ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+येऽर्चिरादिमार्गेण ब्रह्मलोकं प्राप्ताः, तेषामनावृत्तिरेव ऽन च पुनरावर्ततेऽ (छा. ८-१५-१) इत्यादिकममुक्त्यभिधायकशब्दादित्यर्थः । निर्गुणब्रह्मविदां त्वावृत्तिशङ्केव नास्ति, यतः सगुणविदामप्यनावृत्तिः । सूत्रावृत्तिः शास्त्रसमाप्तिद्योतनार्था ।
+यस्यापाङ्गनिरीक्षणाद् भवरतिं भीतिप्रदामुज्जहत् त्र्यन्तार्थविमर्शनाद् गतमहामायोऽभवं सन्ततम् । तं शुद्धाद्वयबुद्धमुक्तमनघं कारुण्यपूर्णं शिवं पूर्णानन्दमहाप्रभावमतुलं वन्दे गुरुं शाश्वतम् ॥ जडः काहं बालः क च गहनवेदान्तसरणिः स्तथाप्यान्नायार्थे परमशिवयोगीन्द्रकृपया । विजानन् व्याख्यानं व्यरचयमहं वेदशिरसः स्तदेतत् क्षन्तव्यं मयि सदयद्दृष्ट्या बुधजनैः ॥
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+‘यथैतां देवतां सर्वाणि भूतान्यवन्त्येवं हैवंविदं सर्वाणि भूतान्यवन्ति’ ‘तेनो एतस्यै देवतायै सायुज्यं सलोकतां जयति’ [ बृ० १ ।
+ननु ब्रह्मलोकादावेवोपासनाफलस्य भुक्तत्वादन्यकर्ममात्रस्य च विद्ययैव पूर्वं दग्धत्वाद्द्विदुषः पुनरस्मिल्लोके परावृत्त्यनुपपत्तिः । न च श्रुत्यैवाऽऽवृत्तिं निषिध्यामृतत्वमुक्तमतोऽनावृत्तिरेव तस्येति वाच्यम् । ‘इमं मानवमावर्तं नाऽऽवर्तन्ते’ ‘तेषामिह न पुनरावृत्तिः’ इत्यादिश्रुतिष्विममितीहेतिशब्दाभ्यां कल्पान्तर आवृत्तिलाभात् । अत एवामृतत्वमपि श्रौतं गौणमेवेत्यत आह-
+
+विदुषः कल्पान्तरेऽप्यनावृत्तिरेव ‘न स पुनरावर्तते’ [ छा० ८ ।
+( ७ ) इति चतुर्थाध्यायस्य चतुर्थः पादः ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अत उत्तरं पठति –  
 अनावृत्तिः शब्दाद् अनावृत्तिः शब्दात् ।  
@@ -801,14 +1158,14 @@ To this objection the reverend Bādarāyaṇa replies in the following Sūtra.
 तद् विधानां च क्रम-मुक्ति-प्रतिपादनाद् इति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 सगुण-विद्यायाः सातिशय-फलत्वे ऽपि ततो निर्गुण-विद्ययाना-वृत्तिर् इत्याह -  
 अनावृत्तिः शब्दाद् अनावृत्तिः शब्दात् ।  
 ये ब्रह्म-लोकं गच्छन्ति ते तं प्राप्य नावर्तन्ते इति सम्बन्धः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अनावृत्तिर् इति ।**  
 यत् तु सातिशयत्वेन कार्यत्वं ततश् चान्त-वत्त्वम् इत्य् अनुमानं तत्र किम् ऐश्वर्यस्यान्तवत्त्व-मात्रं साध्यं किंवा मुक्त्य्-अभावो विदुषाम् इति विकल्प्याद्ये सिद्ध-साध्यत्वं मत्वा द्वितीये क्रम-मुक्ति-वादि-श्रुति-विरोधम् आह -  
@@ -828,12 +1185,17 @@ To this objection the reverend Bādarāyaṇa replies in the following Sūtra.
 Those who, in following the road of the gods, to which the vein and the ray are leading, and on which light is the first stage, reach the world of Brahman as described by scripture--where 'there are the two lakes Ara and Ṇya in the world of Brahman, in the third heaven from hence,' and where 'there is the lake Airammadīya and the Aśvattha tree showering down Soma. and the city of Brahman Aparājitā and the golden hall built by Prabhu' (Cḥ. Up. VIII, 5, 3)--and set forth at length in mantras, arthavādas, and so on; those, we say, who reach that world do not return from there after having finished the enjoyment of their deeds; as those do who have gone to the world of the moon and other places.-
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Those who proceed along the path of the gods, associated with the nerves and the rays of the sun and divided into the stages of light etc., reach the world of Brahman as described in the scripture thus: In the world of Brahman, existing in the third order of heaven (i.e. Brahma-loka) counted from this earth, there exist two seas called Ara and Nya, where is to be found a lake full of delightful food, where exists a banian tree exuding ambrosia, where is to be seen a city of Brahman called Aparājitā (the unconquered), and where stands a golden palace made by the Lord Himself (Ch. VIII. v. 3). That world is also spoken of variously in the mantra and eulogistic (arthavāda) portions. After reaching there, they do not return as others do from the world of Moon when deprived of their enjoyment (i.e. having run through their quota of experience).
+</details>
+
 <details><summary>मूलम्</summary>
 
 नाडीरश्मिसमन्वितेन अर्चिरादिपर्वणा देवयानेन पथा ये ब्रह्मलोकं शास्त्रोक्तविशेषणं गच्छन्ति — यस्मिन्नरश्च ह वै ण्यश्चार्णवौ ब्रह्मलोके तृतीयस्यामितो दिवि, यस्मिन्नैरं मदीयं सरः, यस्मिन्नश्वत्थः सोमसवनः, यस्मिन्नपराजिता पूर्ब्रह्मणः, यस्मिंश्च प्रभुविमितं हिरण्मयं वेश्म, यश्चानेकधा मन्त्रार्थवादादिप्रदेशेषु प्रपञ्च्यते — ते तं प्राप्य न चन्द्रलोकादिव भुक्तभोगा आवर्तन्ते ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 लोकं विशिनष्टि -  
 यस्मिन्निति ।  
@@ -841,7 +1203,7 @@ Those who, in following the road of the gods, to which the vein and the ray are 
 ऐरमन्नमयम्, मदीयं मद-करं सरः, सोम-सवनः अमृतवर्षी ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नाडीति ।**  
 सूत्रस्थं प्रतिज्ञापदं व्याचष्टे -  
@@ -866,6 +1228,22 @@ Those who, in following the road of the gods, to which the vein and the ray are 
 उक्त-विशेषणवति ब्रह्म-लोके मानम् आह -  
 यश् चेति ।  
 चन्द्र-लोकादिवेति वैधर्म्योदाहरणम् ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+तमुपासकं स्वसमीपमागतं ब्रह्मा आह, आपोऽमृतरूपाः, मीयन्ते भुज्यन्ते, असौ लोको भोग्यः पदार्थस्तवापि साधारण इत्यर्थः ।
+न चेष्टापत्तिः । ‘ब्रह्मलोकमभिसम्पद्यते न च पुनरावर्त्तत’ इति श्रुतिविरोधात् ॥
+
+शास्त्रोक्तविशेषणमिति । ‘अरश्चहवैण्यश्चार्णवौ ब्रह्मलोके तृतीयस्यामितो दिवि तदैरंमदीयं सरः तदश्वत्थस्सोमसवनः तदपराजिता पूर्ब्रह्मणः प्रभुविमितं हिरण्मयमि’त्यादिशास्त्रम् । अर इति ण्य इति चार्णवसदृशयोजलाशययोस्संज्ञा । ऐरम् इरा मद्यं तत्सम्बन्धि मदीयं मदकरम् । सोमः अमृतं तद्यस्मात् स सोमसवनः । विमितं निर्मितं मन्त्रार्थवादादिषु प्रदेशेषु कौषीतक्यादिगतेषु । ‘एतेन सर्वेव्याख्याताव्याख्याता’इत्यादौ अध्यायपरिसमाप्तिद्योतनाय पदमेवाभ्यस्यते । कृत्स्नसूत्राभ्यासस्तु शास्त्रसमाप्तिं द्योतयतीत्याह—सूत्राभ्यास इति ।
+इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमद्धनुमानन्दसरस्वतीश्रीचरणानुग्रहलब्धसारस्वतपदस्य निरतिशयौदासीन्यादिगुणरत्नखचितयतिकुलोत्तंसश्रीमद्रामानन्दतीर्थमुखारविन्दनिर्गतशारीरकसूत्रभाष्यार्थस्वर्धुनीप्रवाहनिमज्जनसुहितस्य श्रीमदद्वैतानन्दस्य कृतौ शारीरकभाष्यव्याख्यायां ब्रह्मविद्याभरणाख्यायां चतुर्थस्याध्यायस्य चतुर्थः पादः ॥ ॥ अध्यायश्च समाप्तः ॥ ॐ ❖॥ ब्रह्मविद्याभरणग्रन्थस्समाप्तः ॥❖
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+जगत्स्रष्टृत्वाद्यभावे हेत्वन्तरमाह-भोगमात्रेति ॥ तं प्राप्तमुपासकम् आह उक्तवत् पर्यङ्कस्थं ब्रह्म किमसो लोकः प्राप्तव्य इति बुध्या आपः प्राप्तोऽसि वै खलु मे ममायं लोकस्तवापि। अवन्ति भुञ्जते। तेने उ एतस्याः सायुज्यं समानदेहतामित्यर्थः। असौ लोक इति बुध्या अप एव खलु मीयन्ते खलोकस्य भूतान्तरसहकृताकार्यत्वाद्यथेश्वरस्य लोकस्य दर्शनं तथा मुक्तस्यापीत्यर्थः। निरङ्कुशैश्वर्याभावे दोषमाशङ्क्य परिहरति-नन्वेवमित्यादिना ॥ शास्त्रसमाप्तौ सूत्रकारं पूजयति भगवानिति ॥ "उत्पत्तिं प्रलयं चैव भूतानामागतिं गतिम् । वेत्ति विद्यामविद्यां च स वाच्यो भगवानिति ॥ ऐश्वर्यस्य समग्रस्य धर्मस्य यशसः श्रियः। ज्ञानवैराग्ययोः षण्णां स्मृता भग इतीरणा ॥"
+
+नाडीरश्मिसमन्वितेन अचिरादिपर्वणा देवयानेन पथा ये ब्रह्मलोकं शास्त्रोक्तविशेषणं गच्छन्ति- यस्मिन् अरश्च ह वै ण्यश्चार्णवौ ब्रह्मलोके तृतीयस्यामितो दिवि, यस्मिन्नैरंमदीयं सरः, यस्मिन्नश्वत्थः सोमंसवनः, यस्मिन्नपराजिता पूर्ब्रह्मणः, यस्मिंश्च प्रभुविमितं हिरण्मयं वेश्म, यश्चानेकधा मन्त्रार्थवादादिप्रदेशेषु प्रपञ्च्यते-ते तं प्राप्य न चन्द्रलोकादिव भुक्तभोगा आवर्तन्ते ; कुतः ? " तयोर्ध्वमायन्नमृतत्वमेति" "तेषां न पुनरावृत्तिः" "एतेन प्रतिपद्यमाना इमं मानवमावर्तं नावर्तन्ते" "ब्रह्मलोकमभिसंपद्यते" "न च पुनरावर्तते " इत्यादिशब्देभ्यः । अन्तवत्त्वेऽपि तु ऐश्वर्यस्य यथा अनावृत्तिः तथा वर्णितम्-"कार्यात्यये तदध्यक्षेण सहातःपरम्" इत्यत्र ; सम्यग्दर्शनविध्वस्ततमसां तु नित्यसिद्धनिर्वाणपरायणानां सिद्धैव अना-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -898,7 +1276,7 @@ Because scriptural passages teach that they do not so return. Compare 'Moving up
 कुतः ?‘तयोर्ध्वमायन्नमृतत्वमेति’ (छा. उ. ८। ६। ६) (क. उ. २। ३। १६) ‘तेषां न पुनरावृत्तिः’ (बृ. उ. ६। २। १५) ‘एतेन प्रतिपद्यमाना इमं मानवमावर्तं नावर्तन्ते’ (छा. उ. ४। १५। ५) ‘ब्रह्मलोकमभिसम्पद्यते’ (छा. उ. ८। १५। १) ‘न च पुनरावर्तते’ इत्यादिशब्देभ्यः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **कुत इत्य् आदिना ।**  
 प्रतिज्ञाम् एवं व्याख्याय मोक्ष-हेतुम् आकाङ्क्षा-पूर्वकं व्याख्याति -  
@@ -932,12 +1310,19 @@ That the finality of their lordly power does not imply their return to the life 
 The repetition of the words, 'Non-return, according to scripture,' indicates the conclusion of this body of doctrine.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+How is this known?
+
+From such Upaniṣadic passages as, “Going up through that nerve one gets immortality” (Ka. II. iii. 16; Ch. VIII. vi. 6), “They no more return to this world” (Bṛ. VI. ii. 15), “Those who proceed along this path of the gods do not return to this human cycle of birth and death (in Manu’s creation)” (Ch. IV. xv. 5), “He reaches the world of Brahman and does not return here” (Ch. VIII. xv. 1). And even though their powers come to an end in time, it was shown how one has no return under the aphorism, “On the final dissolution of the world of the conditioned Brahman, they attain along with the Lord of that world what is higher than that conditioned Brahman” (IV. iii. 10). But non-return stands as an accomplished fact for those from whom the darkness (of ignorance) has been completely removed as a result of their full illumination and who therefore cling to that liberation as their highest goal which exists ever as an already established fact. The non-return of those who take refuge in the qualified Brahman becomes a fact only because they too have that unconditioned Brahman as their ultimate resort. The repetition of the portion, “There is no return on the strength of the Upaniṣadic declaration”, shows that the scripture ends here.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्तवत्त्वेऽपि तु ऐश्वर्यस्य यथा अनावृत्तिः तथा वर्णितम् — ‘कार्यात्यये तदध्यक्षेण सहातः परम्’ (ब्र. सू. ४। ३। १०) इत्यत्र। सम्यग्दर्शनविध्वस्ततमसां तु नित्यसिद्धनिर्वाणपरायणानां सिद्धैव अनावृत्तिः। तदाश्रयणेनैव हि सगुणशरणानामप्यनावृत्तिसिद्धिरिति। अनावृत्तिः शब्दादनावृत्तिः शब्दात् — इति सूत्राभ्यासः शास्त्रपरिसमाप्तिं द्योतयति ॥ २२ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **सम्यग्-दर्शन-विध्वस्ततमसामिति ।**  
 तत्त्वम् असि-वाक्यार्थैकोपासना-परान् प्रत्याह –  
@@ -962,7 +1347,7 @@ The repetition of the words, 'Non-return, according to scripture,' indicates the
 इति श्री-वाचस्पति-मिश्र-विरचिते शङ्कर-भगवत्-पाद-भाष्य-विभागे भामत्यां चतुर्थस्याध्यायस्य चतुर्थः पादः समाप्तः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अन्तवत्त्वेऽपि त्विति ।**  
 यद्यपि तेषामिह न पुनर्-आवृत्तिर् इमं मानवम् इति च श्रुतिष्विहेमम् इति विशेषणाद् अस्मिन् कल्पे ब्रह्म-लोकं गतानां कल्पान्तरे आवृत्तिर् भाति, तथापीश्वरोपास्तिं विना पञ्चाग्नि-विद्याश्वमेध-दृढ-ब्रह्म-चर्यादि-साधनैर्ये गतास् तेषां तत्त्व-ज्ञान-नियमाभावाद् आवृत्तिः स्यात्, ये तु दहराद् ईश्वरोपास्त्या गतास्तेषां सगुण-विद्या-फल-क्षये ऽपि निरवग्रहेश्वरानुग्रह-लब्धात्म-ज्ञानान् मुक्तिर् इति नियम इत्य् अभिप्रेत्याह -  
@@ -991,7 +1376,7 @@ The repetition of the words, 'Non-return, according to scripture,' indicates the
 ॥ ओं तत्-सत् ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अन्तवत्त्वेऽपीति ।**  
 ननु दर्शितानामनावृत्ति-श्रुतीनाम् अर्थ-वादत्वाद् अविरोधे प्रामाण्यम् इति नानुमानापबाधने सामर्थ्यम् इमम् इहेति च विशेषणात् कल्पान्तरे भवत्य् आवृत्तिर् इति, तत्राह -  
@@ -1011,6 +1396,13 @@ The repetition of the words, 'Non-return, according to scripture,' indicates the
 उपासकानाम् ईश्वरायत्तम् ऐश्वर्यं न निरतिशयमित्य् अधिकरणार्थम् उपसंहर्तुम् इतीत्य् उक्तम् । सूत्राभ्यासस्य प्रयोजनम् आह -  
 अनावृत्तिः शब्दाद् इति ।  
 यत्राध्याय-परिसमाप्तिर् एव तत्र पदस्यैवाभ्यासो दृष्टः प्रकृते सूत्रस्यैवाभ्यासाच् चतुर्-लक्षणस्य वेदान्त-मीमांसा-शास्त्रस्य समन्वयाविरोध-साधन-फलानां साकल्येनोक्तत्वाद् वक्तव्यानवशेषात् परिसमापनम् उचितम् इति भावः ॥ २२ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+श्रुतिविरोधान्तवत्त्वानुमानमप्रमाणमित्याह - अनावृत्तिरिति ॥ नन्वासां श्रुतीनामर्थवादत्वादविरोधे प्रामाण्यमिति नानुमानावबाधने सामर्थ्यम् । किं चेममिहेति विशेषणार्थवत्त्वाद्यास्मिन् कल्पे प्राप्तानामर्थात्कल्पान्तरेऽस्त्यावृत्तिरिति गम्यते । सत्यमेवम्, ये ब्रह्मचर्येण ब्रह्मलोकं प्राप्ता आश्रमधर्ममात्रनिष्ठा ऊर्ध्वरेतसः, तेषामस्त्येवावृत्तिः, विद्यामन्तरेण सर्वकर्मक्षयाद्यनुपपत्तेः । ये तु सगुणोपासकाः तेषामैश्वर्यस्य कल्पान्तेऽन्तवत्त्वेऽप्यकमुक्तिफलाभिप्रायेणानावृत्तिरित्याह - अन्तवत्त्वेऽपि त्विति ॥ यन्न तु निर्गुणविद्याप्रकरणेऽनावृत्तिः श्रूयते, तत्र मूलाविद्यानिवृत्तौ स्वतःसिद्धानावृत्तिः स्तुत्यर्थत्वेनानूद्यते परमित्याह-सम्यग्दर्शनेति ॥ किंच निर्गुणविद्यायामात्यन्तिकानावृत्तिर्भवतीत्यत्र न कस्यापि विवादः, यतः सगुणशरणानामपि निर्विशेषब्रह्मात्मैक्यसाक्षात्कारप्रसूताविद्यानिवृत्त्या विद्याश्रयेणैवाना वृत्तिरित्यर्थः ।
+
+प्रकटार्थविवरणम् भास्करमतेऽस्तु शुद्धरुपाधेः सत्त्वादन्यन्तोच्छेदायोगात् शक्तिमत्कारणावस्थाने पुनरावृत्तिः दुर्बारा; शक्तिनाशे च तदात्म्यात् ब्रह्मणो नाशप्रसङ्गात् पुनरावृत्तिरेव ॥ वाचस्पतेस्तु स्वाविद्यानाशेन ब्रह्मभूतस्यापि द्वैतदर्शित्वं न व्यावर्तते, जीवाविद्याभिरेव ब्रह्मणः सर्वाशि [वंदार्श] त्वाभ्युपगमात्। तदा च "यत्र नान्यत्पश्यति" "यत्र त्वस्य" इत्यादिश्रुतिविरोधः । जीवाश्च पुनर्जह्मणा जगदाद्युत्पत्तीः कल्पयन्तीति तद्भावापन्नस्य पुनर्देहाद्यात्मतापत्तावपुनरावृत्तिश्रुतिबाधः । न ह्यविद्यावतामपि तात्त्विकी पुनरावृत्तिः जीवाविद्यानां च ब्रह्मसंस्पर्शित्वाभ्युपगमादविद्याया [द्या] अपि पुनरावृत्तिप्रसङ्गः तस्मादविद्यानास्पदब्रह्मप्राप्त्येवाना वृत्तिः सिद्धा । सूत्राभ्यासस्यार्थमाह- अनावृत्तिरिति ॥ शुद्धं ब्रह्मास्म्यहं नित्यमक्षरं परमं पदम् । तिष्ठामि क्व क्व गच्छामि जगदापूरितं मया ॥ इति श्रीमच्छारीरकमीमांसाभाष्यविवरणे प्रकटार्थे चतुर्थस्याध्यायस्य चतुर्थः पादः समाप्तः ॥ अध्यायश्च समाप्तः ॥ सर्वेषु भूतेषु चतुर्विधेषु स्थितो हरिस्तत्र हरौ च तानि । सोऽहं हरिः सर्वमिदं स एवेत्युत्पद्यते यस्य मतिः स मुक्तः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

@@ -15,12 +15,21 @@ title = "०६ सर्वापेक्षाधिकरणम्"
 26. And there is need of all (works), on account of the scriptural statement of sacrifices and the like; as in the case of the horse.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And there is the necessity of all works, for the scriptures prescribe sacrifices etc. (as means to the attainment of Knowledge, though they are unnecessary for the attainment of its results, viz. Liberation), even as the horse (is used to draw a chariot and not for ploughing).
+
+सर्वापेक्षा There is the necessity of all works च and यज्ञादिश्रुतेः for the scriptures prescribe sacrifices etc. (as means to Knowledge) अश्ववत् even as the horse.
+
+From the previous Sutra we may conclude that works are altogether useless. This Sutra says that all these works are useful, and that even the scriptures prescribe them, since they serve as a means to Knowledge. But they have no part in producing the result of this Knowledge, viz. Liberation. It comes only from Knowledge and not from work. Work purifies the mind, and the knowledge of the Self is manifested in such a pure mind. So works have a place as a means to Knowledge, though an indirect one.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वापेक्षा च यज्ञादिश्रुतेरश्ववत् ॥ २६ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 उत्पत्तावनपेक्षेयमुत कर्माण्यपेक्षते ॥  
 फले यथाऽनपेक्षैवमुत्पत्तावनपेक्षता ॥ १३ ॥  
@@ -29,21 +38,110 @@ title = "०६ सर्वापेक्षाधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(षष्ठे ज्ञानोत्पत्तौ यज्ञशमदमाद्यपेक्षाधिकरणे सूत्रे - )  
+षष्ठाधिकरणमारचयति -  
+उत्पत्तावनपेक्षेयमुत कर्माण्यपेक्षते ॥  
+फले यथाऽनपेक्षैवमुत्पत्तावनपेक्षता ॥ १३ ॥  
+यज्ञशान्त्यादिसापेक्षं विद्याजन्म श्रुतिद्वयात् ॥  
+हलेऽनपेक्षितोऽप्यश्वो रथे यद्वदपेक्ष्यते ॥ १४ ॥  
+ब्रह्मविद्या स्वफले यथा कर्माणि नापेक्षते, तथा स्वोत्पत्तावपि । अन्यथा - क्वचिदपेक्षते, क्वचिन्नापेक्षते - इत्यर्धजरतीयन्यायः प्रसज्येत ॥  
+इति प्राप्ते, ब्रूमः - नार्धजरतीयत्वदोषोऽत्रास्ति, योग्यतावशेनैकस्यैव कार्यविशेषेष्वपेक्षानपेक्षयोरुपपत्तेः । यथा लाङ्गलवहनेऽनपेक्षितोऽप्यश्वो रथवहनेऽपेक्ष्यते, तद्वत् । न च विद्यायाः स्वोत्पत्तौ कर्मापेक्षायां प्रमाणाभावः, "तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेन" इति प्रवृत्तिरूपाणां वेदानुवचनादीनां विविदिषोत्पादनद्वारा बहिरङ्गसाधनत्वावगमात् । "शान्तो दान्त उपरतस्तितिक्षुः समाहितो भूत्वाऽऽत्मन्येवाऽऽत्मानं पश्यति" इति निवृत्तिरूपाणां शमदमादीनां विद्योत्पत्तिकालेऽप्यनुवर्तमानतयाऽन्तरङ्गसाधनत्वावगमात् । तस्मात् - यज्ञादीनि शमादीनि च विद्या स्वोत्पत्तावपेक्षते ॥
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+ब्रह्मविद्या मोक्षे कर्मकृतोपकारमपेक्षते न वेति संशयः ; तदर्थं च यज्ञादीनां किं विद्याफले मोक्षे अन्वयः, उत विविदिषायामेवेति ; इच्छाया यज्ञादिफलत्वासंभवसंभवाभ्याम् । पूर्वत्राख्यानानां विद्यासंनिधेर्विद्याशेषत्वमुक्तम्, तर्हि विद्याप्रकरणे ऽयज्ञेनऽ इत्यादिवाक्येन यज्ञादीनां विद्यायां विनियोगात्तेषां ब्रह्मविद्याशेषत्वमिति प्राप्तम् ॥ न वेदनेच्छा विहितप्रवृत्तेः फलं भवेत्किं तु विमुक्तिरेव । ज्ञानेन तस्या उदयेऽद्य शान्तिं यज्ञादि कुर्वीत फलोपकारम् ॥ इह हि यज्ञादीनां साधनभावस्यापूर्वत्वाद्विधिपरमिदं वाक्यम्; सविधिके च वाक्ये विध्यवच्छिन्नभावनारूपवाक्यार्थानुप्रवेशपूर्वक एव पदानां परस्परसंबन्धः ; अन्यथा दध्ना होम इतिवद्वैयर्थ्यात् । सा च भावना मोक्षेणैव भाव्येनावच्छेद्या, न तु विविदिषया, तस्या अपुमर्थत्वात् । न च विविदिषा भावनायां करणम् ; अविहितत्वात् । तस्मान्न तस्या यज्ञादि द्रव्यदेवतावत्संनिपत्य, नापि प्रयाजादिवदारात्, उपकरोति । तेन विविदिषया वेदनद्वारेण यत्कुर्यादित्यर्थप्राप्तमेवानूद्य यज्ञादिभिरुपकृत्येति विधीयते ; ततश्च ज्ञानस्य फलोपकार्यङ्गं यज्ञादिः, उपकारश्च कर्मक्षयः । ब्रह्मभावाभिव्यक्तिर्हि ज्ञानेन क्रियते कर्मभिश्च कर्मक्षयः ; स च ध्वंसत्वान्नित्यः ; न चेच्छाकामस्य यज्ञादावधिकारः संभवति ; अपुमर्थत्वात्, तस्यां कामानुपपत्तेः । न च ज्ञानसाधनत्वेन पुमर्थता, साध्येच्छापूर्वकत्वात्साधनेच्छायाः साध्यज्ञानेच्छायाः प्रागेव जातत्वेन पुनस्तस्याः कामनानुपपत्तेः । न च तत्त्वसाक्षात्कारपर्यन्तामिच्छानुवृत्तेरिष्टत्वाच्छाब्दज्ञानेच्छायां जातायामपि साक्षात्कारादाविच्छाकाम्यत इति वाच्यम् ; तत्रापि साक्षात्कारादिकामनानुपपत्तेः ; तदिच्छायां च जातायां पुनः कामानुपपत्तिरिति पूर्वोक्तादनिस्तारात् । किं चेच्छा विषयसौन्दर्यजन्या, न यज्ञादिसाध्या । न च बुभुक्षादावस्ति साधनापेक्षेति वाच्यम् ; तत्रापि जाठरानलपाटवस्य भेषज्यैः साध्यत्वात् । एवं प्राप्ते, अभिधीयते—
+
+ब्रह्मात्मैकत्वविद्या स्वोत्पत्तौ यज्ञादि नापेक्षते, उतापेक्षते इति संशयः ; ज्ञानस्य प्रमाणप्रवृत्तौ सत्यामन्यापेक्षाया अदर्शनात् , ‘यज्ञेन’ इत्यादिश्रुतेश्च । पूर्वत्र विद्याफले कर्मानपेक्षोक्ता, तर्ह्युत्पत्तावपि अनपेक्षा । ननु विविदिषा यज्ञादिना साध्या न मोक्षः, तत्र कर्मसाध्यांशाभावादिति स्थिते, किमत्राशङ्क्यते ? उच्यते—
+ब्रह्माप्तौ कर्मविध्वंसे माभूद्यज्ञाद्यपेक्षणम् । अविद्यापनये विद्या यज्ञादिकमपेक्षते ॥
+फलोपकारत्वसंभवे यज्ञादीनां न फल्गुनीच्छामात्रे विनियोगः कल्प्यते, संभवति च मोक्षे उपकारः कर्मणाम् ॥
+ब्रह्मोपासनयाविद्याप्रतिबन्धनिरासतः । स्वरूपानुभवव्यक्तौ कर्मणामुपकारिता ॥
+न तावच्छाब्दज्ञानोत्पत्तौ कर्मणामुपयोगः, तस्य विदितपदपदार्थसंगतेः समधिगतशाब्दन्यायतत्त्वस्य पुंसः स्वरसत उत्पत्तेः । नापि तदभ्यासे यथापूर्वानुभवमुत्पत्तेः । साक्षात्कारोऽपि यथाभ्यासमुदेतीति न तत्राप्यस्ति कर्मापेक्षा । तस्मात्साक्षात्कारद्वारिकायां विपर्यासानिवृत्तिपूर्वकवस्तुतत्त्वाभिव्यक्तौ कर्मणामुपयोगः । औपाधिकभ्रमे हि विपर्यासानिवृत्तिः यत्नान्तरसाध्यादुपाधिध्वंसात्, न ज्ञानादेव; द्विचन्द्रादिषु तथा दृष्टत्वात्। न च तत्रापरोक्षज्ञानमेव विपर्यासनिर्वर्तकम्, विपर्यासप्रिवृत्तिमन्तरेण साक्षात्कारस्यैवानुदयात् । न खलु तिमिरनिवृत्तिव्यतिरेकेण चन्द्रकत्वभावना जनयति चन्द्रतत्त्वसाक्षात्कारम् । एवं प्राप्ते, अभिधीयते—
+यो हि साक्षात्कारो यद्विषयः स तद्विद्यां निवर्तयंस्तदुद्भवं भ्रममपि निवर्तयतीति ब्रह्मसाक्षात्कारादविद्यानिवृत्तिद्वारा संसारभ्रमप्रदाह उपपद्यते । सत्यप्यविद्योपाधौ तज्जे च भ्रमे ब्रह्माहमस्मीति शाब्दबोधभावनापरिपकं चेतस्तत्साक्षात्कारं जनयेत्, सत्येव भेदभ्रमे चक्षुरिव भेदभ्रान्तिनिवर्तिकां प्रत्यभिज्ञाम् । अन्तःकरणादेरपि अविद्योपादानत्वात्तन्निवृत्तौ निवृत्तिः; तिमिरादि तु न चन्द्राद्यज्ञानजम् । अतो न चन्द्रादिज्ञाननिरस्यमिति न दृष्टान्तः । किं च,
+न च परोक्षनिर्णयेन बाधितस्यापि ब्रह्मण्यनाद्यभिमानस्य
+तिक्तगुडादिप्रत्ययवदाभासरूपेणानुवर्तमानस्य कर्माधिकारहेतुत्वम्, बाधितेऽस्मिन्श्रद्धाविरहादश्रद्दधानस्य च पुंसः कर्मण्यनधिकारात् । यदुक्तं भगवता—ऽअश्रद्धया हुतम्ऽ इत्यादि । यत्त्वत्र केशव उवाच— भेदाभेदाभ्यां ब्रह्मास्मीति च कर्मण्यधिकृतोऽस्मीति चाभिमानावविरुद्धौ । ऽअधिकारानिमित्तेऽपि न श्रद्धत्ते यदा नरः । अविद्वानिव पापोपहतचित्तो व्रजत्यधःऽ इति, तदसाधु; मुक्तानामपि भेदाभेदाभ्यामधिकारप्रसङ्गात्, शास्त्रकृते श्रद्धाविरहेऽधःपातानापत्तेः । भास्करेण तु अत एवोर्ध्वरेतःसु च विद्यादर्शनादग्नीन्धनादि गृहस्थकर्ममात्रं नापेक्षते ब्रह्मविद्या, किं तु यत्यादिकर्माण्यपेक्षत इति पूर्वसूत्रं व्याख्याय सर्वाश्रमकर्मापेक्षेत्येतत्सूत्रं व्याख्यातम् । तत्र पूर्वसूत्रे मात्रपदाध्याहारप्रसङ्गः । ऽसर्वापेक्षाऽ इत्यनेनैव सर्वाश्रमकर्मोपयोगसिद्धेः पूर्वसूत्रवैय्यर्थ्यं चेति । तस्मात् अनागसि प्रयुक्तत्वात्प्रह्लाद इव शंकरे । कृत्या याति प्रयोक्तारं सूत्राभिप्रायसंवृतिः ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे ज्ञानार्थं यज्ञाद्यनुष्ठानाभावः, सिद्धान्ते तदनुष्ठानावश्यम्भाव
+इति फलभेदः । अत्र किं विद्यायाः स्वोत्पत्तौ कर्मापेक्षास्ति न वेति सन्देहे नास्तीति पूर्वः पक्षः । सिद्धान्तस्तु विद्यायाः स्वोत्पत्तौ सर्वेषामाश्रमकर्मणामपेक्षास्ति । कुतः, यज्ञादिश्रुतेः । ऽविविदिषन्ति यज्ञेनऽ (बृ. ४-४-२२) इत्यादिना यज्ञादिकर्मणां विविदिषाद्वारा ज्ञानसाधनत्वश्रवणात् । ननु परम्परया ज्ञानोत्पत्तौ कर्मापेक्षावन्मोक्षेऽप्यस्त्वपेक्षा । तत्राह — अश्ववद्, यथाश्वो योग्यतावलाद्रथचर्यायां विनियुज्यते न लाङ्गलाकर्षणे तद्वत् कर्मणां मोक्षे योग्यत्वाभावान्नापेक्षेत्यर्थः ।
+ज्ञानोत्पत्तौ बहिरङ्गमभिधायान्तरङ्गमभिधातुमाह—
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अधिक-विवक्ष्येति यद् उक्तं तद् अधिकम् आह –  
 सर्वापेक्षा च यज्ञादि-श्रुतेर् अश्ववत् ।  
 यथा स्वार्थ-सिद्धौ नापेक्ष्यन्ते आश्रम् अकर्माणि एवम् उत्पत्तावपि नापेक्ष्येरन्निति शङ्का स्यात् । न च विविदिषन्ति यज्ञेनेत्यादि-विरोधः । नह्य् एष विधिर् अपि तु वर्तमानापदेशः । स च स्तुत्याप्युपपद्यते । अपि च चतस्रः प्रतिपत्तयो ब्रह्मणि । प्रथमा तावद् उपनिषद्-वाक्य-श्रवण-मात्राद् भवति यां किलाचक्षते श्रवणम् इति । द्वितीया मीमांसासहिता तस्माद् एवोपनिषद्-वाक्याद् यामाचक्षते । मननम् इति । तृतीया चिन्ता । सन्ततिमयी यामाचक्षते निदिध्यासनम् इति । चतुर्थी साक्षात्-कारवती वृत्ति-रूपा नान्तरीयकं हि तस्याः कैवल्यम् इति । तत्राद्ये तावत् प्रतिपत्ति विदित-पद तद् अर्थस्य विदित-वाक्य–गति-गोचर-न्यायस्य च पुंस उपपद्येते एवेति न तत्र कर्मापेक्षा । ते एव च चिन्तामयीं तृतीयां प्रतिपत्तिं प्रसुवाते इति न तत्रापि कर्मापेक्षा । सा चादरनैर् अन्तर्य-दीर्घ-काल-सेविता साक्षात्-कारवतीम् आधत्त एव प्रतिपत्तिं चतुर्थीम् इति न तत्राप्यस्ति कर्मापेक्षा । तन् नान्तरीयकं च कैवल्यम् इति न तस्यापि कर्मापेक्षा । तद् एवं प्रमाणतश् च प्रमेयत उत्पत्तौ च कार्ये च न ज्ञानस्य कर्मापेक्षेति बीजं शङ्कायाम् । एवं प्राप्त उच्यते - उत्पत्तौ ज्ञानस्य कर्मापेक्षा विद्यते विविदिषोत्पाद-द्वारा “विविदिषन्ति यज्ञेन”(बृ. उ. ४ । ४ । २२) इति श्रुतेः । न चेदं वर्तमानापदेशत्वात् स्तुति-मात्रम् अपूर्वत्वाद् अर्थस्य । यथा यस्य पर्णमयी जुहूर्भवतीति पर्णमयता-विधिर् अपूर्वत्वान्न त्वयं वर्तमानापदेशः, अनुवादानुपपत्तेः । तस्माद् उत्पत्तौ विद्यया शमादिवत्कर्माण्य्-अपेक्ष्यन्ते । तत्राप्येवंविदिति विद्या-स्वरूप-संयोगाद् अन्तरङ्गाणि विद्योत्पादे शमादीनि, बहिर्-अङ्गाणि कर्माणि विविदिषासंयोगात् । तथाहि - आश्रम-विहित-नित्य-कर्मानुष्ठानाद् धर्म-समुत्पादस् ततः पाप्मा विलीयते । स हि तत्त्वतोऽनित्याशुचिदुःखानात्मनि संसारे सति नित्य-शुचि-सुखात्म-लक्षणेन विभ्रमेण मलिनयति चित्त-सत्त्वम् अधर्म-निबन्धनत्वाद् विभ्रमाणाम् । अतः पाप्मनः प्रक्षये प्रत्यक्षोपपत्तिद्वारापावरणे सति प्रत्यक्षोपपत्तिभ्यां संसारस्य तात्त्विकीमनित्याशुचिदुःख-रूपताम-प्रत्यूहं विनिश्चिनेति । ततोऽस्मिन्ननभिर् अतिसंज्ञं वैराग्यम् उपजायते । ततस्तज्-जिहासास्योपावर्तते । ततो हानोपायं पर्येषते पर्येषमाणश् चात्मतत्त्व-ज्ञानम् अस्योपाय इति शास्त्राद् आचार्य-वचनाच्चोपश्रुत्य तज्-जिज्ञासत इति विविदिषोपहारमुखेनात्म-ज्ञानोत्पत्तावस्ति कर्माणाम् उपयोगः । विविदिषुः खलु युक्त एकाग्रतया श्रवणमनने कर्तुम् उत्सहते । ततोऽस्यऽतत्त्वम् असि ऽइतिवाक्यन्निर्विचिकित्सं ज्ञानम् उत्पद्यते । न च निर्विचिकित्सं तत्त्वम् असीति वाक्यार्थमवधारयतः कर्मण्य् अधिकारो ऽस्ति । येन भावनायां वा भावनाकार्ये वा साक्षात्कारे कर्मणाम् उपयोगः । एतेन वृत्ति-रूप–साक्षात्-कार–कार्ये ऽपवर्गे कर्मणामुपयोगो दूर-निरस्तो वेदितव्यः । तस्माद् यथैव शम-दमादयो यावज्-जीवम् अनुवर्तन्ते एवम् आश्रम् अकर्मापीत्य-समीक्षिताभिधानम् । विदुषस्तत्रानधिकाराद् इत्य् उक्तम् । दृष्टार्थेषु तु कर्मसु प्रतिषिद्ध-वर्जनम् अनधिकारेऽप्य-सक्तस्य स्वारसिकी प्रवृत्तिर् उपपद्यत एव । नहि तत्रान्वय-व्यतिरेक-समधिगमनीय-फले ऽस्ति विध्य्-अपेक्षा । अतश् च “भ्रान्त्या चेल्लौकिकं कर्म वैदिकं च तथास् तु ते” इति प्रलापः । शम-दमादीनां तु विद्योत्पादायोपात्तानाम् उपरिष्टाद् अवस्था-स्वाभाव्याद् अनपेक्षितानाम् अप्य् अनुवृत्तिः । उपपादितं चैतदस्माभिः प्रथम-सूत्र इति नेह पुनः प्रत्याप्यते । तस्माद् विविदिषोत्पाद-द्वाराश्रमकर्मणां विद्योत्पत्तावुपयोगो न विद्याकार्य इति सिद्धम् । शेषम् अतिरोहितार्थम् ॥ २६ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+सर्वापेक्षा च यज्ञादिश्रुतेरश्ववत् ॥२६॥  
+पूर्वत्र ब्रह्मविद्या, न स्वफले कर्मापेक्षा, प्रमात्वात् संमतवदित्युक्तम्, तर्हि सा स्वोत्पत्तावपि न तदपेक्षा, अत एव तद्वदेवेति पूर्वपक्षमाह –
+
+**यथेति ।**  
+अत्रागमविरोधमाशङ्क्याह –  
+न चेति ।  
+अपि चानेन वाक्येनेच्छा विधीयते, इष्यमाणज्ञानं वा । नाद्यः, विषयसौन्दर्यलभ्यायां तस्यां विध्ययोगात् ।  
+न द्वितीय इत्याह –  
+अपि चेत्यादिना ।  
+अत एव न तत्साधनत्वेन यज्ञादिविधानम् ।  
+ननु पञ्चम्यपि प्रतिपत्तिरपेक्ष्यतामित्याशङ्क्य फलपर्यवसानान्नेत्याह –  
+नान्तरीयकं हीति ।  
+यथाऽतिसुन्दरेऽपि गुडादौ धातुदोषादरुचिः, एवं ब्रह्मज्ञानेऽपि पापादरुचिर्भवेत्तत्र धातुसाम्यार्थमौषधिविधिवत् ब्रह्मज्ञानरोचकयज्ञादिविधिरर्थवानिति सिद्धान्तयति –  
+उत्पत्तौ ज्ञानस्येति ।  
+ननु कर्माणां ज्ञानोत्पत्त्यर्थत्वे यावज्ज्ञानोत्पत्ति कर्मानुष्ठातव्यं, न ज्ञानार्थः संन्यास इति, अत आह –  
+तत्रापीत्यादिना ।  
+चित्तस्य प्रत्यक् प्रावण्यं कर्मफलं दृष्ट्वा कर्मत्याग उपपन्न इत्यर्थः । ग्रन्थास्त्वेते प्रथमसूत्रे व्याख्याताः ।  
+ननु ब्रह्मैवोपदिश्यतां, तत्र ज्ञानं स्वत एव जायेत , किं विविदिषया, नेत्याह –  
+विविदिषुः खल्विति ।  
+अतिसूक्ष्मत्वाद् ब्रह्मात्मत्वस्य मनःसमाधानाद्यनुष्ठेयं , तद् रुचौ सत्यामनुष्ठीयते नेतरथेत्यर्थः ।  
+एवं ज्ञानोत्पत्त्युपयोगं कर्मणां प्रदर्श्यफलेऽनुपयोगमाह –  
+न च निर्विचिकित्समिति ।  
+फलं हि शब्दज्ञानस्य भावना, तस्याश्च साक्षात्कारस्तस्य चापवर्गः त्रिष्वपि कर्मानपेक्षा, शब्दज्ञानेन च कर्माधिकारहेतोर्ब्राह्मणत्वादेर्बाधितत्वात्तदुत्तरकालं कर्मण एवाभावादित्यर्थः ।  
+भास्करोक्तमपवदति –  
+तस्मादिति ।  
+यच्च तेनैवोक्तं ज्ञानात्कर्मणो बाधे भिक्षाटनाद्यपि बाध्येतेति, तत्राह –  
+दृष्टार्थेष्विति ।  
+असक्तस्य अनासक्तस्य । एते च ग्रन्थाः प्रथमसूत्रे एवोपपादितार्था इति । अधिकारे निवृत्तेऽप्यश्रद्धायामधःपातः स्यादिति केशवोक्तमसाधु; शास्त्रकृतत्वादश्रद्धाया इति ।  
+अपरमपि भास्करोक्तं निरस्यति –  
+अतश्चेति ।  
+ननु शमादेरपि ज्ञानोत्पत्तिहेतुत्वात्कर्मवन्न ज्ञानानन्तरमनुवृत्तिरिति ब्रह्मविदः कोपाद्यापत्तिरत आह –  
+शमादीनां त्विति ।  
+अवस्थास्वाभाव्यादिति ।  
+परमशान्तं ब्रह्मास्मीति पश्यतः स्वभावादेव शमादि स्यान्न यत्नसाध्यमित्यर्थः ॥२६॥२७॥  
+इति षष्ठं सर्वापेक्षाधिकरणम् ॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+सर्वापेक्षा च यज्ञादिश्रुतेरश्ववत् ॥२६॥  
+**तर्हि सा स्वोत्पत्तावपीति ।**  
+पूर्वाधिकरणे यज्ञादीनां यद्विविदिषासाधनत्वमुक्तं , तद्विद्यासाधनत्वपर्यवसायि ; विविदिषायाः स्वतः पुरुषार्थत्वाभावेनानन्दसाक्षात्काररूपब्रह्मविद्योपयोगेनैव पुरुषार्थता वक्तव्येति तदभावात्पूर्वाधिकरणेनाक्षेपिकी संगतिरुक्ता ।  
+अपि चानेन वाक्येनेति ।  
+ननु – विविदिषोद्देशेन यज्ञादिविधानं प्रागुक्तम् , अतो विविदिषाविधानादिविकल्पोऽस्थानविजृम्भित इति – चेत् , उच्यते ; विविदिषोद्देशेन विधानमेव न संभवति , तस्याः फलत्वायोगात् । फलत्वं हि विद्यारूपफलजनकत्वोपाधिकं वाच्यम् ; तस्याः स्वतः फलत्वाभावात् । तथा च विविदिषाफले विद्यायां प्रागेवेच्छासत्त्वे सैव विविदिषेति तस्याः सिद्धत्वात् तदसत्त्वे तस्यां फलजनकत्वोपाधिकपुरुषार्थत्वाप्रतीतेः । एवं विविदिषायाः फलत्वेनान्वयासंभवपूर्वपक्षो यथा सुन्दरेऽपि गुडादावित्यादितत्परिहारसिद्धान्तग्रन्थेन सूचितः । एवमुक्ते यदीच्छादिविधानं यज्ञादिवाक्यार्थं केचन मन्दमतयः शङ्केरन् , तन्निराकरणार्था इमे विकल्पा इति न दोषः । एवं च केनापि प्रकारेण यज्ञादिवाक्यस्य विधायकत्वायोगाद् विद्यास्तुत्यर्थमेव तद्वाक्यमिति पूर्वपक्षः स्थितः । यथा सुन्दरेऽपि गुडादावित्यादिसिद्धान्तग्रन्थस्यार्थः प्रथमसूत्रेऽस्माभिः स्फुटीकृतः तत्रैव द्रष्टव्यः ।  
+प्रत्यक्प्रावण्यं कर्मफलं दृष्ट्वेति ।  
+तदुक्तं सुरेश्वराचार्यैः – प्रत्यक्प्रवणतां बुद्धेः कर्माण्यापाद्य शुद्धितः । कृतार्थान्यस्तमायान्ति प्रावृडन्ते घना इव॥ इति ।  
+भास्करोक्तमिति ।  
+विद्याविविदिषयोरिव मोक्षस्यापि प्रतिबन्धकानि कर्माणि सन्ति , तन्निरासार्थं शमादिवत्कर्मणामनुवृत्तिरिति शङ्का । "भिद्यते हृदयग्रन्थि”रित्यादिशास्त्राद् विद्ययैवावशिष्टसकलकर्मनिवृत्तिर्भवतीति परिहाराभिप्रायः ।
+
+**शास्त्रकृतत्वादश्रद्धाया इति ।**  
+लौकिकप्रमाणमूलमिथ्यात्वबुद्धिप्रभवश्रद्धया स्वप्रारब्धसोमयागादिकस्य मध्ये प्रबुद्धस्य पुरुषस्य कर्मशेषत्यागेऽपि किल न प्रत्यवायः , शास्त्रमूलमिथ्यात्वबुद्धिप्रभवश्रद्धया स्वत एव कर्मणामस्तमये नास्ति प्रत्यवाय इति किमु वक्तव्यमिति भावः ॥२६॥२७॥  
+इति षष्ठं सर्वापेक्षाधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 अधिकम् आह -  
 सर्वापेक्षा ।  
 यथा प्रमा-फलत्वाद् अविद्या-निवृत्तौ कर्मानपेक्षा तथा प्रमात्वाद् विद्यायाम् अपि प्रमा-करण-मात्र-साध्यायां नास्ति कर्मापेक्षेति पूर्व-पक्षः । तत्र विद्यार्थं कर्मानुष्ठानासिद्धिः । फलं सिद्धान्ते तत्-सिद्धिर् इति भेदः । अत्र विविदिषायामिष्यमाण-ज्ञाने वा यज्ञादीनां कर्मणां हेतुत्वमपूर्वत्वाद् विधीयते । प्रमाया अप्य् उत्पत्ति-प्रतिबन्धक-दुरित–क्षयाख्य-शुद्धि-द्वारा कर्म-साध्यत्व-संभवात् । न च पारं-पर्ये तृतीया श्रुति-विरोधः । ज्वालाद् वारा पारं-पर्ये ऽपि काष्ठैः पचतीति प्रयोगात्, द्वारस्याव्यवधायकत्वात् । न च शुद्धेर् द्वारत्वे मानाभावः । 'ज्ञानम् उत्पद्यते पुंसां क्षयात् पापस्य कर्मणः । कषाये कर्मभिः पक्वे ततो ज्ञानं प्रवर्तते' इति स्मृतेः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **सर्वेति ।**  
 तर्हि न स्वोत्पत्तावपि तद् अपेक्षा प्रमात्वात्तद्वदेवेत्याशङ्क्याह -  
@@ -118,9 +216,23 @@ title = "०६ सर्वापेक्षाधिकरणम्"
 We now consider whether knowledge has absolutely no need of the works enjoined on the different āśramas, or whether it has some need of them.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The question to be considered now is whether knowledge derives absolutely no benefit from the duties enjoined for the different orders of life, or it does derive some benefit. As to that, since it was concluded under the previous aphorism, "For that very reason the Sannyāsin has no need of lighting fire etc.", that knowledge does not at all depend on the performance of the duties of the different stages of life for producing its own result (viz liberation), therefore the answer is being given, "All religious activities are also necessary" etc. As a matter of fact knowledge needs the help of all the duties of the various stages of life, and it is not a fact that there is absolutely no dependence on them (for purification of heart).
+</details>
+
 <details><summary>मूलम्</summary>
 
 इदमिदानीं चिन्त्यते — किं विद्याया अत्यन्तमेवानपेक्षा आश्रमकर्मणाम् , उत अस्ति काचिदपेक्षेति।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+इदमिदानीं चिन्त्यते—किं विद्याया अत्यन्तमेवानपेक्षा आश्रमकर्मणाम्, उतास्ति काचिदपेक्षेति । तत्र अत एवाग्नीन्धनादीन्याश्रमप्रकटार्थविवरणम् न च "विद्यां चाविद्यां च" इत्येकफलोपाधौ साहित्यम् "अविद्यया मृत्युं तीर्त्वा विद्ययामृतमश्नुते" इति फलभेदावगमात् । किं तु उपायोपेयभावात् साहित्यवाचोयुक्तिः । तेनैति ब्रह्मवित्पुण्यकृदिति च ज्ञानपुण्यकर्मणोः क्रमसमुच्चयोऽभिप्रेतः “न तत्र दक्षिणा यन्ति" इति कर्मिणां प्रतिषेधात्, समुच्चये प्रमाणाभावाच्च न केवलकर्मविषयत्वं प्रतिषेधस्य ॥
+
+"तत्प्राप्तिहेतुर्ज्ञानं च कर्म चोक्तं महामुने । यथात्रं मधुसंयुक्तम्” इत्यादिस्मृतीनामपरिपक्वात्मज्ञानस्याश्रमकर्मणां च तत्त्वसाक्षात्कारे साहित्यविषयात्[यत्वात्] अन्यथा "तमेव विदित्वा” “प्लवा ह्येते” इत्यादिविरोधः । किंच ब्रह्मात्मताविद्यानिवृत्ती न कर्मसाध्ये, ब्रह्मात्मताया नित्यत्वात्, अविद्यानिवृत्तेश्च ज्ञानैकानिर्वर्त्यत्वात्, कर्मवासना च ज्ञानेनैव निवर्तते “भिद्यते हृदयग्रन्थिः” इत्यादिश्रवणात्, शरीरद्वयस्य कर्माभावेनैवाभावसिद्धिः। तस्मात् प्राणाभावात्प्रयोजनाभावाच्च न ज्ञानस्याग्निकार्याश्रमकर्मापेक्षेति ॥
+
+सर्वापेक्षा च यज्ञादिश्रुतेरश्ववत् ॥ अधिकविवक्षयेत्युक्तं दर्शयति-इदमिदानीमिति ॥ यथा पूर्वत्र विद्यायाः फलसिद्धौ नास्ति कर्मापेक्षेत्युक्तम्. एवं विद्यायाः स्वोत्पत्तावपि नास्त्येव
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -148,13 +260,13 @@ Under the preceding Sutra we have arrived at the conclusion that as knowledge ef
 तत्र अत एवाग्नीन्धनादीन्याश्रमकर्माणि विद्यया स्वार्थसिद्धौ नापेक्ष्यन्ते, इत्येवमत्यन्तमेवानपेक्षायां प्राप्तायाम् ,
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 'अविद्यया मृत्युं तीर्त्वा विद्ययामृतम् अश्नुते' इत्यादि-श्रुत्या कर्मणा पाप-निवृत्तौ ज्ञानेन मुक्त्य्-अभिधानाच् चेति सिद्धान्तयति -  
 इदम् इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 तत्रैव लिङ्गान्तरम् आह -  
 सर्व इति ।
@@ -205,9 +317,19 @@ With reference to this point the present Sutra now remarks that knowledge has re
 But do not the two Sūtras thus contradict each other?
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Is it not contradictory to say that knowledge depends and yet does not depend on other duties?
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु विरुद्धमिदं वचनम् — अपेक्षते च आश्रमकर्माणि विद्या, नापेक्षते चेति।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् कर्मापेक्षा, प्रमाणत्वात् स्वकारणमात्रायत्तत्वात्, केवलव्यतिरेकाभावादित्येवं प्राप्ते सिद्धान्तमाह — सर्वापेक्षा चेति ॥ चोद्यमिव कृत्वा सिद्धान्तं स्फुटीकरोति — ननु विरुद्धमित्यादिना ॥ यद्यपि प्रथमं शाब्दं प्रमाणज्ञानं प्रमाणादेव भविष्यतीत्यपरोक्षज्ञानस्यापि प्रमाणादेवोत्पत्तिः केवलव्यतिरेकाभावात् प्राप्ता, तथाप्यागमस्य केवलव्यतिरेकानपेक्षत्वात् यज्ञादीनां तत्त्वदर्शनस्य च साध्यसाधनभावस्यापूर्वंत्वात्, पञ्चमलकारपरिग्रहेण ब्रह्मानुभवकामो यज्ञादीन्यनुतिष्ठेदिति विधानाददृष्टसहकृताद्वाक्यादनुभव उत्पत्स्यते धर्मसहकृतादिव विषयेन्द्रियसंपर्कात् सुखम्; परोक्षज्ञानहेतुरपि शब्दः कर्मादिपरिमार्जितप्रत्यक्प्रवणेन शमादिनिरुद्धविपरीतवृत्तिप्रतिबन्धकेन प्रत्यगाभ्यासजनितसंस्कारप्रचयनिर्मिततीव्रैकाग्रवृत्तिचित्तदर्पणेन सहकारिणानुगृहीतोऽपरोक्षज्ञानमुत्पादयति शास्त्रीयसंस्कारसंस्कृताग्न्यधिकरण इव होमोऽपूर्वम्, पूर्वानुभवसंस्कारसहित इवाक्षसंयोगोऽभिज्ञातिरिक्तां प्रत्यभिज्ञाम् । तस्माददृष्टसहकृतशब्दसाध्यत्वादपरोक्षज्ञानस्य यज्ञादिसाध्यत्वं न विरुध्यते । तदेतदाह— यज्ञादीनामिति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -251,6 +373,11 @@ By no means, we reply.
 Knowledge having once sprung up requires no help towards the accomplishment of its fruit, but it does stand in need of something else with a view to its own origination.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+We (Vedāntins) answer that there is no contradiction. For once knowledge has emerged, it does not depend on any other factor for producing its (own) result (viz liberation); but it does depend on others for its own emergence.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उत्पन्ना हि विद्या फलसिद्धिं प्रति न किञ्चिदन्यदपेक्षते, उत्पत्तिं प्रति तु अपेक्षते।
@@ -274,6 +401,11 @@ Knowledge having once sprung up requires no help towards the accomplishment of i
 <details><summary>Thibaut</summary>
 
 Why so? On account of the scriptural statements of sacrifices and so on.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Why so?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -331,7 +463,7 @@ and as the text connects them with the 'seeking to know,' we conclude that they 
 विविदिषासंयोगाच्चैषामुत्पत्तिसाधनभावोऽवसीयते ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 नन्व् अत्र विविदिषन्तीति पञ्च-मल-कारेण विविदिषां भावयेयुर् इति सनर्थेच्छैव भाव्यतया भाति । तां विषय-सौन्दर्य-लभ्यतयोल्लङ्घ्य वेदनं चेद् भाव्यमुच्यते तर्हि वेदनम् अप्य् उल्लङ्घ्य तत्फलं मोक्ष एव कर्मभिर् भाव्यः किं न स्यादित्यत आह -  
 विविदिषासंयोगाच् चेति ।  
@@ -358,6 +490,11 @@ and as the text connects them with the 'seeking to know,' we conclude that they 
 <details><summary>Thibaut</summary>
 
 Similarly the passage, 'What people call sacrifice that is really brahmacarya' (Cḥ. Up. VIII, 5, i). by connecting sacrifices and so on with brahmacarya which is a means of knowledge, intimates that sacrifices &c. also are means of knowledge.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+"On the strength of the Upaniṣadic texts prescribing sacrifice etc." Thus there occurs the text, "The Brāhmaṇas seek to know it through the study of the Vedas, sacrifices, charity, austerity consisting in a dispassionate perception of sense-objects" (Bṛ. IV. iv. 22), which shows the helpfulness of sacrifices etc. to the attainment of knowledge. Moreover, it is understood from their association with "seeking to know" (Bṛ. IV. iv. 22), that they act as a means for the emergence of knowledge. Furthermore, from the text, "Now, again, what is called a sacrifice is really Brahmacarya" (Ch. VIII. v. 1), where bachelor-studentship, a means to the acquisition of knowledge, is praised by comparing it with sacrifices etc., it appears that the sacrifices etc. are also a means to it. Again, such Upaniṣadic texts as, "I tell you briefly of that goal which all the Vedas with one voice propound, which all the austerities speak of, and wishing for which people practice Brahmacarya; it is this, viz Om" (Ka. I. ii. 15), indicate that the duties of the different stages of life are helpful to the acquisition of knowledge. Smṛti texts also support this, for instance, "The duties result in scorching away sins; the supreme goal being knowledge, when sins are scorched by duties, knowledge begins to emerge", and so on. "As in the case of a horse" is meant for illustrating the adequacy (of sacrifices etc.). As from the standpoint of propriety, a horse is not employed for drawing a plough, but a chariot, similarly the duties of the different stages of life are needed not for the fruition of the result of knowledge, but for the emergence of knowledge itself.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -391,11 +528,16 @@ Again the passage, 'That word which all the Vedas record, which all penances pro
 ‘सर्वे वेदा यत्पदमामनन्ति तपांसि सर्वाणि च यद्वदन्ति। यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं सङ्ग्रहेण ब्रवीमि’ (क. उ. १। २। १५) इत्येवमाद्या च श्रुतिः आश्रमकर्मणां विद्यासाधनभावं सूचयति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 कर्मणां ज्ञानार्थत्वे लिङ्ग-वाक्यान्याह -  
 अथेत्यादिना ।  
 कश्चिद् वेद-भागः साक्षाद् ब्रह्माख्यं पदं ब्रूते । कश्चित् तु ज्ञानार्थ-कर्मद्वारेति मत्वा सर्वे वेदान्ता इत्य् उक्तम् । स्पष्टम् अन्यत् ॥२६॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् इतोऽपि यज्ञादीनां साधनत्वमित्याह - विविदिषेति ॥ यज्ञादिभिरात्मानं विविदिषन्ति वेदितुमिच्छन्तीति यज्ञादीनां वैभक्तिकविविदिषासंयोगात् । अर्थस्तु "प्रकृतिप्रत्ययौ प्रत्ययार्थं सह ब्रूतः सनोऽन्यत्र" इति स्वरणादिष्यमाणतया प्राधान्याच्च ज्ञानेनैव संबन्धः, काष्ठेन पिपक्षति दात्रेण लुलूषति इतिवदित्यर्थः । अश्वेन जिगमिषतीत्यत्राप्यश्वस्य गमनसाधनतैव गमनक्रियाया एव च प्राप्तौ संयोगेऽनपेक्षकारणत्वमिति । यज्ञादीनां साधनत्वे लिङ्गमाह — अथ यद्यज्ञ इति ॥ वेदान्तानां सम्यग्ज्ञानसाधनत्वे वाक्यमाह—सर्वे वेदा यत्पदमामनन्तीति ॥ तपांसि आश्रमकर्माणि सर्वाणि यत्प्रतिपत्त्यर्थानि वदन्तीति कर्मणां विद्यासाधनत्वे लिङ्गमित्यर्थः । स्मृत्यनुसारेणापि कर्मणां ज्ञानोत्पत्तिसाधनतैवेत्याह - स्मृतिरपीति ॥ कषायस्यं च पाचकत्वात् कर्माणि पक्तिरित्युच्यते । परमगतेः कैवल्यस्य साधनत्वात् ज्ञानं परमगतिरित्यर्थः । दृष्टान्तस्यार्थमाह - अश्ववदिति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -428,7 +570,7 @@ Similarly Smr̥ti says, 'Works are the washing away of uncleanliness, but knowle
 स्मृतिरपि — ‘कषायपक्तिः कर्माणि ज्ञानं तु परमा गतिः। कषाये कर्मभिः पक्वे ततो ज्ञानं प्रवर्तते’ इत्येवमाद्या।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 परम्परया कर्मणां धीहेतुत्वे स्मृतिम् अपि दर्शयति -  
 स्मृतिर् इति ।
@@ -459,7 +601,7 @@ The phrase, 'as in the case of the horse,' supplies an illustration on the groun
 अश्ववदिति योग्यतानिदर्शनम् — यथा च योग्यतावशेन अश्वो न लाङ्गलाकर्षणे युज्यते, रथचर्यायां तु युज्यते, एवमाश्रमकर्माणि विद्यया फलसिद्धौ नापेक्ष्यन्ते, उत्पत्तौ च अपेक्ष्यन्त इति ॥ २६ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 उत्पत्ताविव फले ऽपि ज्ञानस्य कर्मापेक्षा किं न स्याद् इत्याशङ्क्य दृष्टान्तम् आदाय व्याकरोति -  
 अश्ववद् इत्य्-आदिना ॥ २६ ॥
@@ -495,18 +637,38 @@ The phrase, 'as in the case of the horse,' supplies an illustration on the groun
 27. But all the same he (who is desirous of knowledge) must be possessed of calmness, subjection of the senses, &c., since those (states) are enjoined as auxiliaries to that (viz. knowledge), and must (on that account) necessarily be accomplished.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+But even if it be so (i.e. even though there is no injunction to do work to attain Knowledge in the text [Brih. 4. 4. 22]) one must possess calmness, self-control, and the like, since these are enjoined as helps to Knowledge, and therefore have necessarily to be observed.
+
+शम-दमादि-उपेतः स्यात् One must possess calmness, self-control, and the like तथा अपि even if it be so तु but तद्विधेः since they are enjoined तदङ्गतया as helps to Knowledge तेषाम्-अवश्य-अनुष्ठेयत्वात् and therefore they have necessarily to be observed.
+
+"The Brâhmanas seek to know It through the study of the Vedas, sacrifices, charity" etc. (Brih. 4. 4. 22). In this text there is no word to show that sacrifice is enjoined on one who wants to know Brahman. So the opponent says that there is no need at all of work for an aspirant of Knowledge. This Sutra says that even if it be so, yet control of the senses etc. are enjoined by the Sruti: "Therefore he who knows it as such becomes self-controlled, calm . . . sees the Self in his self" etc. (Brih. 4. 4. 23). This passage is injunctive in character, for ‘therefore’ expresses praise of the subject-matter and hence is connected with an injunction, because in the absence of an injunction the praise would be purposeless. Since these qualities are enjoined, they have necessarily to be practised. Self-control etc. directly help the attainment of Knowledge, while work helps it indirectly.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शमदमाद्युपेतः स्यात्तथापि तु तद्विधेस्तदङ्गतया तेषामवश्यानुष्ठेयत्वात् ॥ २७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+यद्यप्यत्र विविदिषन्तीति वर्तमानापदेशान्न विधिः, तथापि शमदमाद्युपेतस्तु ब्रह्मज्ञानार्थी स्यात् । कुतः, तदङ्गतया विद्याङ्गतया तद्विधेः । ऽतस्मादेवंविच्छान्तो दान्त उपरतऽ (बृ. ४-४-२३) इत्यादिना तेषां शमदमादीनां विधानात्, तेषां विहितानां चावश्यानुष्ठेयत्वादित्यर्थः ।
+७ सर्वान्नानुमत्यधिकरणम् पूर्वं यथा विद्यासन्निधानाच्छमादिकं विद्याङ्गं विधीयत इत्यभिहितं, तथा सर्वान्नानुमतिर्विद्याङ्गमेव विधीयत इति दृष्टान्तसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+यथाऽश्वस्य लाङ्गलादावयोग्यत्वेऽपि रथादौ विनियोगो योग्यत्वात्तथा ब्रह्मविद्याऽप्ययोग्यत्वात्स्वजन्यफले कर्मानपेक्षाऽपि स्वोत्पत्तौ तदपेक्षैव पापक्षयादिद्वारा तदपेक्षाया योग्यत्वात् । ऽ तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेन ऽ [ बृ० ४।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 एवं विद्योत्पत्तौ बहिर्-अङ्गानि कर्माण्य् उक्त्वान्तरङ्गाण्याह -  
 शमेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **शमदमादीति ।**  
 ज्ञानोत्पत्तौ बहिर्-अङ्गम् उक्त्वा तत्रैवान्तरङ्गम् उपदिशति -  
@@ -539,6 +701,11 @@ The phrase, 'as in the case of the horse,' supplies an illustration on the groun
 तस्माद् इति ।  
 यज्ञादीनामसाधनत्वशङ्कामापाततो ऽभ्युपेत्य साधनान्तरापेक्षोक्ता ।
 </details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् शमदमाद्युपेतः स्यात्तथापि तु तद्विधेस्तदङ्गतया तेषामवश्यानुष्ठेयत्वात् ॥ सूत्रस्य शङ्कामाह — यदि कश्चिदित्यादिना ॥ विद्यास्तावकत्वेनाप्यर्थवत्त्वे संभवति न वर्तमानताभङ्गेन विधिकल्पनं न्याय्यम्, वाक्यभेदप्रसङ्गात्; अतः शब्दमात्रलभ्या विद्येति शङ्काशयः । यद्यप्येवं तवाभिप्रायः, तथाप्यवश्यं साधनान्तरमनुष्ठेयम्; न शब्दमात्रलभ्या विद्येत्याह—तथापि त्विति ॥ यस्मादेवमात्मानं विदित्वा “न लिप्यते कर्मणा पापकेन” तस्मादेवं विदित्वा ऽर्थी शमाद्युपेतो भूत्वा विचारयेदित्यवगम्यते इत्याह—नेति ब्रूम इति ॥ काण्वपाठे विधिमुक्त्वा माध्यन्दिनपाठे तु न संशय इत्याह — पश्येदि ति चेति ॥ यज्ञादीनामसाधनत्वाशङ्कामापाततोऽभ्युपगम्य साधनान्तरापे क्षोक्ता ; साप्ययुक्तैवेत्याह—यज्ञादीन्यपीति ॥ सत्यपि महावाक्यस्यैक्ये
+</details>
 </details>
 
 ### विध्य्-अभाव-शङ्का
@@ -560,14 +727,14 @@ Perhaps somebody might think that we have no right to look upon sacrifices and t
 यदि कश्चिन्मन्येत — यज्ञादीनां विद्यासाधनभावो न न्याय्यः, विध्यभावात्।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 विद्या-स्तुत्य्-अर्थत्वेनैक-वाक्यत्व-संभवे वर्तमानोक्ति-भङ्गेन विधि-कल्पनम् अयुक्तं विद्या-वाक्याद् भेद-प्रसङ्गात् । अतस्तत्त्वमसीति शब्द-मात्र-लभ्या विद्येति पराभिप्राय-मनूद्याङ्गीकरोति -  
 तथापि त्विति ।  
 शमादेर् आवश्यकत्वान्न शब्द-मात्र-लभ्या विद्येत्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यज्ञादीनीति ।**  
 इदानीं तदसाधनत्वशङ्कापि न युक्तेत्याह -  
@@ -611,6 +778,11 @@ Perhaps somebody might think that we have no right to look upon sacrifices and t
 For a passage like 'By sacrifice they seek to know' is of the nature of an anuvāda, and therefore does not aim at enjoining sacrifices but rather at glorifying knowledge,' so glorious is knowledge that they seek to obtain it through sacrifices and the like.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Someone may argue that sacrifices etc. cannot properly be the means to knowledge, because no injunction (to that effect) exists, and because the text starting with, "They seek to know through sacrifice", is a mere restatement (of a fact known otherwise), meant for glorifying knowledge, and not as an injunction for sacrifices etc., the meaning implied being this: "So fortunate is knowledge that they seek to attain it through those very sacrifices etc."
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘यज्ञेन विविदिषन्ति’ इत्येवंजातीयका हि श्रुतिः अनुवादस्वरूपा विद्याभिष्टवपरा, न यज्ञादिविधिपरा — इत्थं महाभागा विद्या, यत् यज्ञादिभिरेतामवाप्तुमिच्छन्तीति —
@@ -638,6 +810,11 @@ For a passage like 'By sacrifice they seek to know' is of the nature of an anuv�
 <details><summary>Thibaut</summary>
 
 But even should this be so the seeker for knowledge must possess calmness of mind, must subdue his senses and so on; for all this is enjoined as a means of knowledge in the following scriptural passage, 'Therefore he who knows this, having become calm, subdued, satisfied, patient, and collected, sees self in Self (Br̥. Up. IV, 4, 23). And what is enjoined must necessarily be carried out.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+We (Vedāntins) say: Even if this be so, still a seeker after knowledge must be endowed with control of body and mind and such other virtues; because control of body and mind, etc. are enjoined as means to the acquisition of knowledge in the text, "Therefore he who knows it as such becomes self-controlled, calm, withdrawn into himself, enduring and concentrated, and sees the Self in his own self (body)" (Bṛ. IV. iv. 23), and because it is compulsory to undertake what is prescribed (by the scriptures).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -699,7 +876,7 @@ Not so, we reply. The introductory word 'therefore' which expresses praise of th
 नेति ब्रूमः, ‘तस्मात्’ इति प्रकृतप्रशंसापरिग्रहाद्विधित्वप्रतीतेः।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 यस्माद् एवं-विन्न लिप्यते कर्मणा पापकेन तस्माद् एव विद्यार्थी शमाद्य्-उपेतो भूत्वा विचारयेद् इति विधिर्गम्यत इत्याह -  
 नेति ब्रूम इति ।  
@@ -724,6 +901,11 @@ Not so, we reply. The introductory word 'therefore' which expresses praise of th
 <details><summary>Thibaut</summary>
 
 Moreover the text of the Mādhyandinas directly reads 'let him see' (not 'he sees').
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Even here there is no injunction but a statement in the present tense implying that one sees by being endowed with self-control etc. We (Vedāntins) answer that it is not so, since the idea of injunction becomes clear from the use of the term "therefore" which alludes to the praise of the subject-matter under discussion, and since the Mādhyandinas use a clear injunction in their reading "should see" (in place of "see"). Hence even though there be no need of sacrifices etc., self-control etc. are needed. As a matter of fact, however, sacrifices etc. are also needed on the strength of the Upaniṣadic text itself that mentions them.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -779,7 +961,7 @@ Sacrifices and so on, however, are required likewise, because (as said in Sūtra
 यज्ञादीन्यपि तु अपेक्षितव्यानि, यज्ञादिश्रुतेरेव ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 यः पूर्वं यज्ञादि-श्रुतेः स्तुत्य्-अर्थत्वाङ्गीकारः आपाततो गुड-जिह्विका-न्यायेन शमादि-स्वीकारार्थं कृतस् तम् इदानीं त्यजति -  
 यज्ञादीन्यपीति ।  
@@ -804,6 +986,11 @@ Sacrifices and so on, however, are required likewise, because (as said in Sūtra
 <details><summary>Thibaut</summary>
 
 But it has been said that in the passage,' Him they seek to know by sacrifices,' no injunction is observed!
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Did we not point out that in the text "(they) seek to know through sacrifice" etc. (Bṛ. IV. iv. 22), no injunction is discernible?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -887,16 +1074,26 @@ The case is analogous to that of passages such as 'therefore Pūshan [sbe38237.h
 [fn_197]: 309:1 The passage quoted occurs in the Veda under the heading of the darśapūrṇamāsa. But as Pūshan has no share in the fundamental form of that sacrifice, we conclude that the injunction implied in the passage is valid for those vikr̥tis of the darśapūrṇamāsa in which offerings are made to Pūshan.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: You did say so; still from the uniqueness of the connection, an injunction has to be inferred. For this connection of "seeking to know" with "sacrifices" etc. is not known from any other source, in which case alone it could have occurred here by way of a restatement. And it is by inferring an injunction on the strength of the revelation of an extraordinary fact in such texts as, "Since the sun is toothless, therefore he has a claim to a share of offering that is well crushed", where no injunction is met with, that a discussion about an (implied) injunction is introduced in the Pūrva-Mīmāṁsā by saying, "Crushing for the sun in all cases of 'derivative sacrifices' (based on the Darśa-Pūrṇamāsa) should become obvious" (Jai. Sū. III. iii. 34). Similarly also it has been said herein, "Or rather there is an injunction (in the text) just as it is in the case of holding sacrificial fuel" (B. S. III. iv. 20). And in the Gītā and other Smṛtis it has been stated elaborately that sacrifices etc., when performed without any motive for fruits, become the means for the attainment of knowledge by an aspirant who desires liberation. Hence sacrifices etc. and self-control etc., which are the duties of the respective stages of life, are all but means for the emergence of knowledge. And yet among these, such means as self-control etc., which are connected with knowledge by the clause, "He who knows it as such" (Bṛ. IV. iv. 23), are proximate to knowledge, while the other means, viz sacrifices etc., are external (i.e. remote), they being connected with the "seeking to know" (Bṛ. IV. iv. 22). This is how these are to be distinguished.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘तस्मात्पूषा प्रपिष्टभागोऽदन्तको हि’ इत्येवमादिषु च अश्रुतविधिकेष्वपि वाक्येषु अपूर्वत्वाद्विधिं परिकल्प्य, ‘पौष्णं पेषणं विकृतौ प्रतीयेत’ (शाब. भा. ३। ३। ३४) — इत्यादिविचारः प्रथमे तन्त्रे प्रवर्तितः।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 परम-प्रकरणेऽप्यवान्तरविधिरित्यत्र पूर्व-तन्त्र-संमतिम् आह -  
 तस्मात् पूषेति ।  
 दर्श-पूर्णमास-प्रकरणे श्रुतं पूषा प्रपिष्ट-भाग इति । तत्र पूषा देवता पिष्ट-भागो वा दर्शपूर्ममासयोर् नास्ति । अतः समासात् प्रतीतस्य कालत्रयानवमृष्टस्य द्रव्य-देवता-संबन्धस्याविनाभावेन याग-विध्य्-उपस्थापकत्वात् प्रयोग-ज्ञानाय विधि-पदम् अध्याहृत्य प्रकरणाद् उत्कर्षेण पूषोद्देशेन पिष्टभागः कर्तव्य इति विकृतौ संबन्धः । पौष्णं पेषणम् इति सूत्रे विचारितमित्यर्थः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् अनुष्ठानयोग्यापूर्वार्थविधानमवान्तरवाक्येन क्रियते ; न तत्र वाक्यभेद इत्यत्र पूर्वतन्त्रसंमतिमाह — तस्मात्पूषेति ॥ दर्शपूर्णमासप्रकरणे श्रूयते "तस्मात्पूषा प्रपिष्टभागः" इत्यादि । तत्र पूष्णः प्रपिष्टद्रव्यसंबन्धः समासात्प्रतीतः; पूषा देवता पिष्टभागो वा द्रव्यं न दर्शपूर्णमासयोरस्तीति तदेकवाक्यतायोगात् कालत्रयानवमृष्टद्रव्यदेवतासंबन्धस्य चाविनाभावेन यागविध्युपस्थापकत्वाद्व्यवहारसिद्धये विधिपदमध्याहृत्य प्रकरणादुत्कर्षेण पूषोद्देशेन पिष्टभागः कर्तव्य इति विकृतौ संबन्धाभ्युपगमः "पौष्णं पेषणं विकृतौ प्रतीयेताचोदना प्रकृतौ" इत्यस्मिन्नधिकरण इत्यर्थः । स्मृत्यनुसारेणापि अवान्तरवाक्यस्य विधायकत्वं वक्तव्यमित्याह — स्मृतिष्वपीति ॥ यस्माच्छ्रुतिसिद्धं कर्मणां ज्ञानोत्पत्तिसाधनत्वं तस्मादित्युपसंहारः । ननु यज्ञादीनां विद्यासाधनत्वमङ्गीकृतं चेत् तर्हि यावद्विद्योदयं यज्ञानुष्ठानं प्रसज्येत शमाद्यनुष्ठानवदित्याशङ्कयाह— तत्राप्येवंविविदिति ॥ यद्यपि शमादीनां यज्ञादीनां च निरूप्यमाणे विद्यासाधनत्वमविशिष्टं प्रत्येकं यज्ञादिषु करणविभक्तिश्रवणात्, तथाप्यापाततः शमादी-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -951,7 +1148,7 @@ Smr̥tis also such as the Bhagavadgītā explain that sacrifices and the like if
 स्मृतिष्वपि भगवद्गीताद्यासु अनभिसन्धाय फलम् अनुष्ठितानि यज्ञादीनि मुमुक्षोर्ज्ञानसाधनानि भवन्तीति प्रपञ्चितम्।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 स्मृत्य्-अनुसारेणाप्यवान्तर-वाक्यस्य विधायकत्वं वाच्यमित्याह -  
 स्मृतिष्विति ।
@@ -1009,14 +1206,14 @@ Calmness of mind, &c., are, on account of the expression 'he who knows this' con
 तत्रापि ‘एवंवित्’ इति विद्यासंयोगात् प्रत्यासन्नानि विद्यासाधनानि शमादीनि, विविदिषासंयोगात्तु बाह्यतराणि यज्ञादीनीति विवेक्तव्यम् ॥ २७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 'स्व-कर्मणा तम् अभ्यर्च्य सिद्धिं विन्दति मानवः' इत्य्-आद्याः स्मृत्यः । कर्मणां ज्ञान-हेतुत्वे शमादिवद्यावज्-ज्ञानोदयम् अनुवृत्तिः स्यात् तथा च संन्यासाभाव इत्य् अत आह -  
 तत्रापीति ।  
 दृष्ट-विक्षेप-निवृत्ति-द्वारा शमादीनां शानार्थत्वाद् अनुवृत्तिर् न कर्मणाम् अदृष्ट-द्वारा ज्ञानार्थत्वाद् इति भावः ॥२७॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तस्माद् इति ।**  
 कर्मणां ज्ञानोत्पत्ति-हेतुत्वे श्रुति-स्मृति-न्याय-सिद्धे फलितम् आह -  
@@ -1025,6 +1222,15 @@ Calmness of mind, &c., are, on account of the expression 'he who knows this' con
 **तत्रापीति ॥ २७ ॥**  
 यज्ञादीनाम् अपि श्रुति-स्मृति-न्यायेभ्यो ऽनुष्ठेयत्वे शमादीनां तेभ्यो विशेषाभावाद्यावद्-विद्योदयमविशेषेणानुष्ठानं स्याद् इत्य् आशङ्क्याह -  
 तत्रापीति ॥ २७ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्राणसंवादे श्रूयते छन्दोगानाम् — "न ह वा एवंविदि किंचनानन्नं भवति" इति; तथा वाजसनेयिनाम् — "न ह वा अस्यानन्नं जग्धं भवति नानन्नं प्रतिगृहीतम्" इति; सर्वमेवास्यादनीयमेव भवतीत्यर्थः । किमिदं सर्वान्नानुज्ञानं शमादिवत् विद्याङ्गं विधीयते, उत स्तुत्यर्थं संकीर्त्यत इति संशये — विधिरिति तावत्प्राप्तम् ; तथा हि प्रवृत्तिविशेषकर उपदेशो भवति, अतः प्राणविद्यासंनिधानात् तदङ्गत्वेन इयं नियमनिवृत्ति-
+
+प्रकटार्थविवरणम्
+
+नामेवंवित्संबन्धप्रतीतेः दृष्टेनैव च चित्तस्यान्यथाप्रवृत्तिनिरोधेनोपकारकत्वादन्तरङ्गत्वम्; यज्ञादीनां च आपाततो विविदिषासंबन्धप्रतीतेरदृष्टेन चात्मना चित्तशुद्धिं प्रत्यक्प्रवणतां चोत्पाद्य ज्ञानसाधनत्वात् प्रत्यक्प्रवणताद्वारकोर्थमुपलभ्योपरमसंभवात् बहिरङ्गत्वम् । अतः क्रमेणे कर्मतत्त्यागयोर्ज्ञानसाधनत्वमित्यर्थः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

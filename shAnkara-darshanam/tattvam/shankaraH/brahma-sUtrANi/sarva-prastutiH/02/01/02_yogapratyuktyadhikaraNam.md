@@ -15,24 +15,94 @@ title = "०२ योगप्रत्युक्त्यधिकरणम�
 3. Thereby the Yoga (Smr̥ti) is refuted.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The arguments under the last topic are being extended here to another topic by saying that "hereby", by the repudiation of the Sāṅkhya Smṛti, it is to be understood that the Yoga Smṛti is also repudiated. For there also, in contradiction to the Vedas, occurs the assumption of Pradhāna as an independent cause, as also of its derivatives, mahat and the rest, though these have no place in common experience or the Vedas.
+
+Opponent: If that be so, all this is already implied in the earlier aphorism. So why is this fresh extension?
+
+Vedāntin: Because an additional doubt does crop up, Yoga having been enjoined in the Vedas as a means to the realization of full illumination, as in, "The Self is to be realized—to be heard of, reflected on, and profoundly meditated upon" (Bṛ. II. iv. 5). Moreover in the Śvetāśvatara Upaniṣad we come across an elaborate injunction about Yoga, comprising the arrangement of seat and the rest, which commences with the verse, "Holding the body in balance, with the three limbs (chest, neck, and head) erect" (II. 8). And thousands of Vedic signs indicative of Yoga are met with, as in, "The holding of the senses and organs unperturbed and under control is called Yoga by the adepts" (Ka. II. iii. 11), "Getting fully this knowledge (of Brahman) and the process of Yoga" (Ka. II. iii. 18), and so on. In the philosophy of Yoga also, it is said, "Now then, starts Yoga which is a means to the realization of Reality", where it is admitted as a means to complete illumination. So a portion of the Yoga Smṛti being acceptable to either side, it cannot be discarded just as much as the Smṛti about the Aṣṭakā ceremony cannot be.footnote{Aṣṭakā, a kind of obsequial ceremony, is neither mentioned in the Vedas nor prohibited there. So it is inferred that since the Smṛtis are meant for the followers of the Vedas, the Smṛti enjoining the ceremony had its source in some lost Vedic text. Hence it is undertaken accordingly.} This additional doubt is also disposed of by extending the application of the previous aphorism. Though there is an agreement in respect of a portion of the subject-matter, still since disagreement is in evidence in respect of others, as shown above, an effort is being made against the Sāṅkhya and Yoga Smṛtis alone, though many Smṛtis dealing with spiritual matters are extant. For the Sāṅkhya and Yoga are well recognized in the world as means for the achievement of the highest human goal (liberation), and they are accepted by the good people and are supported by Vedic indicatory marks, as in, “One becomes freed from all the bondages after realizing the Deity that is the source of these desires and is attained through Sāṅkhya and Yoga”. Their refutation centres round only this false claim that liberation can be attained through Sāṅkhya knowledge or the path of Yoga independently of the Vedas. For the Upaniṣads reject the claim that there can be anything apart from the Vedic knowledge of the unity of the Self that can bring about liberation, as is denied in, “By knowing Him alone, one goes beyond death. There is no other path to proceed by” (Śv. III. 8). But the followers of Sāṅkhya and Yoga are dualists, and they do not perceive the unity of the Self.
+
+As for the reference to realization in the quotation, “One becomes freed after realizing the Deity that is the source of all desires and is attained through Sāṅkhya and Yoga” (Śv. VI. 13), the Vedic knowledge and meditation are there referred to by the words Sāṅkhya and Yogafootnote{Derivatively Sāṅkhya means full knowledge, and Yoga means constant meditation of “I am Brahman”, and not mere “Stoppage of mental transformations”, as Patañjali says.}, for these latter have an affinity of meaning to the former. This is how it is to be understood. But it is admitted that Sāṅkhya and Yoga have their application so far as those features are concerned which are not antagonistic to the Vedas; for instance, the absolute (qualityless) Puruṣa (infinite conscious Entity) that is well known in such Upaniṣadic texts as, "For this infinite Being is unattached" (Bṛ. IV. iii. 15), is accepted by the Sāṁkhyas when they affirm that their puruṣa (individual soul) is without any quality. Similarly the followers of Yoga, when instructing about the qualifications of monks etc., subscribe to the path of detachment as it is well known from the Upaniṣadic text, "Then there is the monk with his discoloured (ochre) cloth, shaven head, and non-acceptance of all gifts" (Jābāla, 5).
+
+Thus also are to be refuted all the Smṛtis of the Nyāya-Vaiśeṣika schools.
+
+Opponent: Through inference and supporting reason, they too are conducive to the knowledge of Reality.
+
+Vedāntin: Let them be so conducive. But the knowledge of Reality springs from the Upaniṣadic texts alone, as is stated in such passages as, "One who is not versed in the Vedas cannot reflect on the great Entity" (Tai. Br. III. xii. 9.7). "I ask you of that infinite Being known only from the Upaniṣads" (Bṛ. III. ix. 26).
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+By this the Yoga philosophy is (also) refuted.
+
+एतेन By this योगः the Yoga philosophy प्रत्युक्तः is (also) refuted.
+
+After the refutation of the Sânkhyas, who recognize an independent entity called the Pradhâna as the cause of the world, this Sutra refutes the Yoga Smriti, which also recognizes a separate entity called the Pradhâna as the First Cause, though unlike the Sânkhyas they recognize an Iswara who directs this inert Pradhâna in its creative evolution. The Yoga system is spoken of in Upanishads like the Svetâsvatara. It helps concentration of the mind, which is necessary for the full comprehension of Brahman, and as such it is a means to Knowledge. So this Smriti, being based on the Srutis is authoritative. But it also recognizes the Pradhâna, which therefore is the First Cause—so says the opponent. This Sutra says that the arguments given in the last Sutra refute also the Yoga Smriti, for it also speaks of a Pradhâna and its products which are not to be found in the Srutis. Though the Smriti is partly authoritative, yet it cannot be so with respect to that part which contradicts the Srutis. There is room only for those portions of the Smriti as do not contradict the Srutis.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतेन योगः प्रत्युक्तः ॥ ३ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
+
+(द्वितीये योगस्मृतेर्बाध्यत्वाधिकरणे सूत्रम् - )  
+द्वितीयाधिकरणमारचयति -  
+योगस्मृत्याऽस्ति सङ्कोचो न वा योगो हि वैदिकः ॥  
+तत्त्वज्ञानोपयुक्तश्च ततः सङ्कुच्यते तया ॥ ३ ॥  
+प्रमाऽपि योगे तात्पर्यादतात्पर्यान्न सा प्रमा ॥  
+अवैदिके प्रधानादावसङ्कोचस्तयाऽप्यतः ॥ ४ ॥  
+योगस्मृतिः पातञ्जलं शास्त्रम् । तत्रोक्तोऽष्टाङ्गयोगः प्रत्यक्षवेदेऽप्युपलभ्यते । श्वेताश्वतरादिशाखासु योगस्य प्रपञ्चितत्वात् । किञ्चायं योगस्तत्त्वज्ञानोपयोगी "दृश्यते त्वग्र्यया बुद्ध्या" इति योगसाध्यस्य चित्तैकाग्र्यस्य ब्रह्मसाक्षात्कारहेतुत्वश्रवणात् । ततः प्रमाणभूतं योगशास्त्रम् । तच्च प्रधानस्य जगत्कारणतां वक्ति तस्मात् - योगस्मृत्या वेदस्य सङ्कोचः ॥  
+इति प्राप्ते, ब्रूमः - अष्टाङ्गयोगे तात्पर्यवत्त्वात्प्रमाणभूताऽपि सती योगस्मृतिरवैदिके प्रधानादौ न प्रमाणम् , तत्र तात्पर्याभावात् । तथा हि - "अथ योगानुशासनम्" इति प्रतिज्ञाय "योगश्चित्तवृत्तिनिरोधः" इति योगस्यैव लक्षणमुक्त्वा तमेव कृत्स्नशास्त्रे प्रपञ्चयामासेति तत्र योगे तात्पर्यम् । न प्रधानादीनि प्रतिपाद्यतया प्रतिजज्ञे । किन्तर्हि द्वितीयपादे यमादिसाधनप्रतिपादके हेयं हेयहेतुं हानं हानहेतुं विवेचयन्प्रसङ्गात्साङ्ख्यस्मृतिप्रसिद्धानि प्रधानादीनि व्याजहार । ततो न तत्र तात्पर्यम् । तस्मात् - न योगस्मृत्या वेदस्य सङ्कोचः ॥
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 नानेन योग-शास्त्रस्य हैरण्य-गर्भ-पातञ्जलादेः सर्वथा प्रामाण्यं निराक्रियते, किन्तु जगद्-उपादानस्व-तन्त्र-प्रधान तद् विकार-महद्-अहङ्कार-पञ्च-तन्-मात्र-गोचरं प्रामाण्यं नास्तीत्युच्यते । न चैतावतैषामप्रामाण्यं भवितुम् अर्हति । यत् पराणि हि तानि तत्राप्रामाण्ये ऽप्रामाण्यमश्रुवीरन् । न चैतानि प्रधानादि-सद्-भाव-पराणि । किन्तु योग-स्वरूप तत्-साधन तद् अवान्तर-फल-विभूति तत्-परम-फल-कैवल्य-व्युत्पादन-पराणि । तच् च किञ्चिन्निमित्ती-कृत्य व्युत्पाद्यम् इति प्रधानं सविकारं निमित्तीकृतं, पुराणेष्व् इव सर्ग-प्रतिसर्गवंशमन्वन्तर् अवंशानुचरितं तत् प्रतिपादन-परेषु, न तु तद् विवक्षितम् । अन्य-पराद् अपि चान्यनिमित्तं तत् प्रतीयमानमभ्युपेयेत, यदि न मानान्तरेण विरुध्येत । अस्ति तु वेदान्त-श्रुतिभिर् अस्य विरोध इत्य् उक्तम् । तस्मात् प्रमाण-भूताद् अपि योग-शास्त्रान्न प्रधानादि-सिद्धिः । अत एव योग-शास्त्रं व्युत्पादयिताह स्म भगवान् वार्ष-गण्यः “गुणानां परमं रूपं न दृष्टिपथम् ऋच्छति । यत् तु दृष्टिपथ-प्राप्तं तन्मायैव सुतुच्छकम् ॥' इति । योगं व्युत्पिपादयिषता निमित्तमात्रेणेह गुणा उक्ताः, न तु भावतः, तेषामतात्त्विकत्वादित्यर्थः । अलोक-सिद्धानाम् अपि प्रधानादीनाम् अनादि-पूर्व-पक्षन्यायाभासोत्प्रेक्षितानामनुवाद्यत्वमुपपन्नम् । तदनेनाभिसन्धिनाह
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+एतेन योगः प्रत्युक्तः॥३॥ एषां हिरण्यगर्भादिशास्त्राणाम् । योगस्वरूपं चित्तवृत्तिनिरोधस्तत्साधनं यमादि तदवान्तरफलं विभूतिरणिमादिः ।  
+**किंचिन्निमित्तीकृत्येति ।**  
+चित्तनिरोधो हि क्वचिदालम्बने निवेशाद्भवति । पुरुषे च सूक्ष्मे द्राड्निवेशासम्भवात्प्रधानादि चित्तालम्बनत्वेन व्युत्पाद्यत इत्यर्थः । प्रतिसर्गः प्रलयः । वंशानुचरितं तत्कर्म ।  
+तत्प्रतिपादनेति ।  
+तच्छब्देन कैवल्यादिपरामर्शः ।  
+देवताधिकरणन्यायेन (ब्र.अ.१.पा.२.सू.२४ –३३) प्रधानादौ प्रामाण्यमाशङ्क्याह –  
+अन्यपरादपीति ।  
+यत एव प्रधानादेरविवक्षाऽत एव गुणानां सत्त्वादीनां परमं रूपमधिष्ठानमात्मा , दृष्टिपथप्राप्तं दृश्यं प्रधानादि , मायैव मिथ्या । तत्सुतुच्छकं सुष्ठु तुच्छकमिति।  
+प्रधानादावतात्पर्ये योगशास्त्रस्यानुवादकत्वं वक्तव्यम् , तत्कथम् ? प्राप्त्यभावादित्यत आह –  
+अलोकसिद्धानामिति ।  
+वैदिकलिङ्गानां न्यायाभाससिद्धानाम् अनुवाद्यत्वमित्यर्थः ।  
+अष्टकादिस्मृतिवदिति ।  
+अष्टकाः कर्तव्याः , तटाकं खनितव्यमित्यादिस्मृतयो न प्रमाणम् ; धर्मस्य वेदैकप्रमाणत्वादष्टकादिश्रेयःसाधनत्वे वेदानुपलम्भात् स्मृतेश्च भ्रान्त्यापि सम्भवादिति प्राप्ते राद्धान्तितम् । वेदार्थानुष्ठातॄणामेव स्मृतिषु सनिबन्धनासु कर्तृत्वाद् मूलभूतवेदमनुमापयन्त्यः स्मृतयः प्रमाणमिति।  
+‘’तत्कारणं सांख्ययोगाभिपन्नम्’’ इति श्रुतौ सांख्ययोगशब्दाभ्यां ज्ञानध्याने निर्दिष्टे इत्युक्तं भाष्ये , तदुपपादयति –  
+संख्येति ।  
+कथं चित्तवृत्तिनिरोधवाचियोगशब्देन चिन्तारूपं ध्यानमुच्यते ? तत्राह –  
+उपायेति ।  
+शरीरग्रीवाशिरांसि त्रीण्युन्नतानि यस्मिंस्तत्तथा एतां ब्रह्मविषयां विद्यां योगप्रकारं च मृत्योर्लब्ध्वा नचिकेता ब्रह्म प्राप्तोऽभूत् । ‘एको बहूनां यो विदधाति कामानि’त्युपक्रम्य श्रुतं तत्कारणम् इति तेषां कामानां कारणं ज्ञानिभिर्ध्यानिभिश्च प्राप्तं देवं ज्ञात्वा मुच्यते ॥३॥  
+इति द्वितीयं योगप्रत्युक्त्यधिकरणम्॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+एतेन योगः प्रत्युक्तः ॥ ३ ॥ योगस्वरूपतत्साधनेत्यादिटीकाग्रन्थं व्याचष्टे-  
+**एषामिति ।**  
+श्रुतौ सांख्ययोगशब्दाभ्यामिति ।  
+नन्विदं श्रौतलिङ्गमालम्ब्याधिकशङ्कापरिहारौ सांख्ययोगसाधारणौ कथं योगमात्रविषयत्वं तयोरुक्तम् । उच्यते । कपिलमितिवदिदं श्रुतिसामान्यमात्रमिति पूर्वाधिकरण एवोक्तप्रायम् अतो नेदं लिङ्गमधिकशङ्काबीजं किं तु योगशास्त्रे योगनिरूपणं श्वेताश्वतरोपनिषदाद्युपदिष्टयोगप्रपञ्चनरूपमिति प्रत्यक्षश्रुतिमूलत्वमधिकशङ्काबीजं तस्मिन्नंशे तस्य प्रामाण्येऽपि न तात्पर्याविषये स्वतन्त्रप्रधानादौ प्रामाण्यम् अतो न तेन स्वतन्त्रप्रधानादिसिद्धिरिति तत्परिहारः ॥३॥  
+इति द्वितीयं योगप्रत्युक्त्यधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ब्रह्मण्य् उक्त-समन्वयः प्रधान-वादि-योग-स्मृत्या विरुध्यते न वेति सन्देहे पूर्व-न्याय-मतिदिशति -  
 एतेन योगः प्रत्युक्तः ।  
 अतिदेशत्वात् पूर्ववत् सङ्गत्य्-आदिकं द्रष्टव्यम् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 साङ्ख्य-स्मृतेर्मन्वादि-स्मृति-विरोधे ऽपि योग-स्मृतेर् न सो ऽस्तीति मन्व्-आदिस्मृतिष्वपि योगस्यानुमोदितत्वात् तथा च प्रधानादि-विषये ऽपि योग-स्मृतेर् मानत्वात् तद् विरुद्ध-समन्वयो न सिद्ध्य्-अतीत्याशङ्क्याह -  
 एतेनेति ।
@@ -66,6 +136,26 @@ title = "०२ योगप्रत्युक्त्यधिकरणम�
 तत्त्वज्ञानोपयुक्तश्च ततः सङ्कुच्यते तया ॥ ३ ॥  
 प्रमाऽपि योगे तात्पर्यादतात्पर्यान्न सा प्रमा ॥  
 अवैदिके प्रधानादावसङ्कोचस्तयाऽप्यतः ॥ ४ ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+साङ्ख्यस्मृतिप्रसिद्धानामितरेषां महदादितत्त्वानां लोके वेदे चानुपलब्धेश्च साङ्ख्यस्मृतेरप्रामाण्यं न दोषः । तथा च तदेकदेशप्रधानस्मृतेरप्यप्रामाण्यमिति भावः ।
+उक्तन्यायमन्यत्राप्यतिदिशति—
+
+अस्यातिदेशत्वाच्च पृथक्सङ्ग्त्यपेक्षा । फलन्तु पूर्ववत् । उक्तसमन्वयः किं योगस्मृत्या विरुध्यते न वेति सन्देहे श्रुतिसिद्धयोगप्रतिपादकत्वेन प्रामाण्यात् तथा प्रधानकारणवादिन्या समन्वयो विरुध्यत इति पूर्वः पक्षः । सिद्धान्तस्तु एतेन साङ्ख्यस्मृतिप्रत्याख्यानेन योगस्मृतिरपि प्रत्युक्ता प्रत्याख्याता द्रष्टव्या । श्रुत्यविरुद्धाष्टाङ्गयोगे तात्पर्यवत्त्वेन प्रामाण्येऽपि तद्विरुद्धप्रधाने तात्पर्याभावात्प्रामाण्यमिति भावः ।
+पूर्वं वेदविरुद्धस्मृतेर्मूलाभावात्प्रामाण्यमुक्तम् । तर्हि तर्कस्य व्याप्तिपक्षधर्मयोर्मूलत्वे लोकसिद्धत्वात् तेन विरोध इति प्रत्युदाहरणसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+महदादीनां लोकवेदयोरनुपलब्धेस्तत्कारणत्वेन कल्प्यस्य प्रधानस्याप्रामाणिकत्वात् ।
+(१)
+४ ] इत्यादिना भूतेन्द्रियेष्वभिमानिदेवतानामनुगतिश्रवणाच्च । अत एव ऽ एता ह वै देवता अहंश्रेयसे विवदमानाः ( कौ० २ । ९ ) इति कौषीतकिश्रुतिरह्ं श्रेष्ठ इति निश्चयाय ।
+१ ] ऽसर्वं तं परादाद्योऽन्यत्राऽऽत्मनः सर्वं वेद ऽ ( बृ० २ ।
+
+तथा च प्रयोजनवदद्वैतसाक्षात्कारोपयोगिप्रतिपादनार्थमनादिपूर्वपक्षन्यायाभाससिद्धप्रधानादिप्रक्रियोदिता न तु तत्र तत्स्मृतेस्तात्पर्यम् । अत एवार्थवादानां विध्यपेक्षितार्थ एव तात्पर्यम् । अष्टकादिस्मृतेस्तु श्रुत्या न विरोध इति नाप्रामाण्यम् । अत एव ऽगुणानां परमं रूपं न दृष्टिपथमृच्छति । यत्त दृष्टिपथं प्राप्तं तन्मायैव सुतुच्छकम्ऽ इति योगस्मृतावेवाद्वैतवादः स्फुटः । अत एव ऽसांख्ययोगाभिपन्नं ज्ञात्वा देवं मुच्यतेऽ ( श्वे० ६ । १३) इति श्रुतौ सांख्ययोगौ वैदिकेज्ञानध्याने सांख्ययोगाभ्यामादौ ज्ञात्वा श्रौतरीत्या पश्चाज्ज्ञात्वा मुच्यत इति वाऽर्थः ।
+वेदविरुद्धस्मृतेर्मूलत्वादमानत्वमतो न तया वेदः संकोच्यते लोकमूलेन त्वनुमानेन संकोच्यतामित्युत्तराधिकरणेषु संगतिः । तत्र विरुद्धार्थतया विलक्षणाय योगबोधकश्रुतेः प्रधानावंशस्मृत्यमूलत्वमिव चेतनत्वादिना विलक्षणस्य ब्रह्मणो जगन्मूलत्वं स्यात् । प्रधानमेव सुखदुःखमोहात्मकत्वात्तादृशजगदुपादानम् । न तु ब्रह्मातादृशत्वाज्जीववत् । मोहादयो जगदुपादानस्था जगद्वृत्तित्वात्सत्तावदिति शङ्कते-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -125,7 +215,7 @@ Further, we find very many passages in the Veda which (without expressly enjoini
 एतेन साङ्ख्यस्मृतिप्रत्याख्यानेन, योगस्मृतिरपि प्रत्याख्याता द्रष्टव्येत्यतिदिशति। तत्रापि श्रुतिविरोधेन प्रधानं स्वतन्त्रमेव कारणम् , महदादीनि च कार्याण्यलोकवेदप्रसिद्धानि कल्प्यन्ते। नन्वेवं सति समानन्यायत्वात्पूर्वेणैवैतद्गतम्; किमर्थं पुनरतिदिश्यते। अस्ति ह्यत्राभ्यधिकाशङ्का — सम्यग्दर्शनाभ्युपायो हि योगो वेदे विहितः — ‘श्रोतव्यो मन्तव्यो निदिध्यासितव्यः’ (बृ. उ. २। ४। ५) इति; ‘त्रिरुन्नतं स्थाप्य समं शरीरम्’ (श्वे. उ. २। ८) इत्यादिना चासनादिकल्पनापुरःसरं बहुप्रपञ्चं योगविधानं श्वेताश्वतरोपनिषदि दृश्यते। लिङ्गानि च वैदिकानि योगविषयाणि सहस्रश उपलभ्यन्ते — ‘तां योगमिति मन्यन्ते स्थिरामिन्द्रियधारणाम्’ (क. उ. २। ३। ११) इति, ‘विद्यामेतां योगविधिं च कृत्स्नम्’ (क. उ. २। ३। १८) इति चैवमादीनि ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **नन्व् एवं सति समान-न्यायत्वाद् इति ।**  
 अधिकरणान्तरारम्भमाक्षिपति  
@@ -137,7 +227,7 @@ Further, we find very many passages in the Veda which (without expressly enjoini
 मा नाम साङ्ख्य-शास्त्रात् प्रधान-सत्ता विज्ञायि । योग-शास्त्रात् तु प्रधानादि-सत्ता विज्ञापयिष्यते बहुलं हि योग-शास्त्राणां वेदेन सह संवादो दृश्यते । उपनिषद्-उपायस्य च तत्त्व-ज्ञानस्य योगापेक्षास्ति । न जातु योग-शास्त्र-विहितं यम-नियमादि-बहिर्-अङ्गम् उपायमपहायान्तरङ्गं च धारणादिकमन्तरेणौपनिषद्-आत्म-तत्त्व-साक्षात्कार उदेतुम् अर्हति । तस्माद् औपनिषदेन तत्त्व-ज्ञानेनापक्षणात् संवाद-बाहुल्याच् च वेदेनाष्टकादि-स्मृतिवद्योग-स्मृतिः प्रमाणम् । ततश् च प्रमाणात् प्रधानादि-प्रतीतेर् नाशब्दत्वम् । न च तद् अप्रमाणं प्रधानादौ, प्रमाणं च यमादाविति युक्तम् । तत्राप्रामाण्ये ऽन्यत्राप्यनाश्वासात् । यथाहुः “प्रसरं न लभन्ते हि यावत्-क्वचन मर्कटाः । नाभि-द्रवन्ति ते तावत् पिशाचा वा स्व-गोचरे ॥' इति । सेयं लब्ध-प्रसरा प्रधानादौ योगाप्रमाणतापिशाची सर्वत्रैव दुर्वारा भवेदित्यस्याः प्रसरं निषेधता प्रधानाद्य्-अभ्युपेयम् इति नाशब्दं प्रधानम् इति शङ्कार्थः । सा इयम् अप्य् अधिकाशङ्कातिर् देशेन निवर्त्यते । निवृत्ति-हेतुम् आह
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अस्तिह्यत्रेति ।**  
 पूर्वत्रानुक्त-निरासं पूर्व-पक्षम् आह -  
@@ -154,7 +244,7 @@ Further, we find very many passages in the Veda which (without expressly enjoini
 इयम् इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **एतेनेत्यादिना ।**  
 चेतनं जगद्-उपादानं वदतः समन्वयस्य प्रधानं वास्तवम् ईश्वराधिष्ठितं जगद्-उपादानम् इति वदन्त्या योग-स्मृत्या विरोधो ऽस्ति न वेति प्रधानादि-विषये तत्-प्रामाण्याप्रामाण्याभ्यां सन्देहे पूर्व-पक्षम् अग्रे दर्शयिष्यन्नतिदेश-सूत्रं व्याकरोति -  
@@ -253,12 +343,12 @@ To this we reply that the formal extension (to the Yoga, of the arguments primar
 योगशास्त्रेऽपि — ‘अथ तत्त्वदर्शनोपायो योगः’ इति सम्यग्दर्शनाभ्युपायत्वेनैव योगोऽङ्गीक्रियते। अतः सम्प्रतिपन्नार्थैकदेशत्वादष्टकादिस्मृतिवद्योगस्मृतिरप्यनपवदनीया भविष्यतीति — इयमभ्यधिका शङ्कातिदेशेन निवर्त्यते, अर्थैकदेशसम्प्रतिपत्तावप्यर्थैकदेशविप्रतिपत्तेः पूर्वोक्ताया दर्शनात् ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यदि प्रधानादि-सत्तापरं योग-शास्त्रं भवेत् , भवेत् प्रत्यक्ष-वेदान्त-श्रुतिविरोधेनाप्रमाणम् । तथा च तद् विहितेषु यमादिष्वप्य् अनाश्वासः स्यात् । तस्मान्न प्रधानादि-परं तत् , किन्तु तन्-निमित्तीकृत्य योग-व्युत्पादन-परम् इत्युक्तम् । न चाविषये ऽप्रामाण्यं विषये ऽपि प्रामाण्यम् उपहन्ति । नहि चक्षू रसादावप्रमाणं रूपेऽप्यप्रमाणं भवितुम् अर्हति । तस्माद् वेदान्त-श्रुति-विरोधात् प्राधानादिरस्याविषयो न त्वप्रामाण्यमिति परमार्थः । स्याद् एतत् । अध्यात्म-विषयाः सन्ति सहस्रं स्मृतयो बौद्धार्हत-कापालिकादीनां, ता अपि कस्मान्न निराक्रियन्त इत्यत आह
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **योग-शास्त्रे ऽपीति ।**  
 श्रुति-वल्लिङ्गानुगृहीत-योगस्य सम्यग्-ज्ञानोपायत्वे ऽपि किमायातं योग-स्मृतेर् इत्य् आशङ्क्याह -  
@@ -345,7 +435,7 @@ Although [^fn_266] there are many Smr̥tis treating of the soul, we have singled
 सतीष्वप्यध्यात्मविषयासु बह्वीषु स्मृतिषु साङ्ख्ययोगस्मृत्योरेव निराकरणे यत्नः कृतः। साङ्ख्ययोगौ हि परमपुरुषार्थसाधनत्वेन लोके प्रख्यातौ, शिष्टैश्च परिगृहीतौ, लिङ्गेन च श्रौतेनोपबृंहितौ — ‘तत्कारणं साङ्ख्ययोगाभिपन्नं ज्ञात्वा देवं मुच्यते सर्वपाशैः’ (श्वे. उ. ६। १३) इति। निराकरणं तु — न साङ्ख्यज्ञानेन वेदनिरपेक्षेण योगमार्गेण वा निःश्रेयसमधिगम्यत इति। श्रुतिर्हि वैदिकादात्मैकत्वविज्ञानादन्यन्निःश्रेयससाधनं वारयति — ‘तमेव विदित्वाति मृत्युमेति नान्यः पन्था विद्यतेऽयनाय’ (श्वे. उ. ३। ८) इति। द्वैतिनो हि ते साङ्ख्या योगाश्च नात्मैकत्वदर्शिनः ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **सतीष्वपीति ।**  
 तासु खलु बहुलं वेदार्थ-विसंवादिनीषु शिष्टानाद् ऋतासु कैश्चिदेव तु पुरुषापसदैः पशु-प्रायैर् म्लेच्छादिभिः परिगृहीतासु वेद-मूलत्वाशङ्कैव नास्तीति न निराकृताः, तद् विपरीतास् तु साङ्ख्य-योगस्मृतय इति ताः प्रधानादि-परतया व्युदस्यन्त इत्य्-अर्थः ।
@@ -357,7 +447,7 @@ Although [^fn_266] there are many Smr̥tis treating of the soul, we have singled
 ये प्रधानादि-परतया तच्-छास्त्रं व्याचक्षत इत्य् अर्थः । सङ्ख्या सम्यग्-बुद्धिर्वैदिकी तया वर्तन्त इति साङ्ख्याः । एवं योगो ध्यानम् उपायोपेययोर् अभेद-विवक्षया । चित्त-वृत्ति-निरोधो हि योगस् तस्योपायो ध्यानं प्रत्ययैकतानता । एतच्चोपलक्षणम् । अन्ये ऽपि यम-नियमादयो बाह्या आन्तराश् च धारणादयो योगोपाया द्रष्टव्याः । एतेनाभ्युपगत-वेद-प्रामाण्यानां कण-भक्षाक्ष-चरणादीनां सर्वाणि तर्क-स्मरणानीति योजना । सुगमम् अन्यत् ॥ ३ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **सतीष्वपीति ।**  
 ननु बौद्धादि-स्मृतयो ऽत्र किम् इति न निराकृता इत्य् अत आह -  
@@ -373,7 +463,7 @@ Although [^fn_266] there are many Smr̥tis treating of the soul, we have singled
 इति हेतोः । कृतम् इति शेषः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **सतीष्वपीति ।**  
 नन्व् अध्यात्म-विषयाः सन्ति सहस्रं बौद्धार्हतादि-स्मृतयस्ताः किमित्य् उपदेशातिदेशाभ्यां न निराक्रियन्ते, तत्राह -  
@@ -450,7 +540,7 @@ In the passage quoted ('That cause which is to be apprehended by Sānkhya and Yo
 यत्तु दर्शनमुक्तम् ‘तत्कारणं साङ्ख्ययोगाभिपन्नम्’ इति, वैदिकमेव तत्र ज्ञानं ध्यानं च साङ्ख्ययोगशब्दाभ्यामभिलप्येते प्रत्यासत्तेरित्यवगन्तव्यम्। येन त्वंशेन न विरुध्येते, तेनेष्टमेव साङ्ख्ययोगस्मृत्योः सावकाशत्वम्; तद्यथा — ‘असङ्गो ह्ययं पुरुषः’ (बृ. उ. ४। ३। १६) इत्येवमादिश्रुतिप्रसिद्धमेव पुरुषस्य विशुद्धत्वं निर्गुणपुरुषनिरूपणेन साङ्ख्यैरभ्युपगम्यते। तथा यौगैरपि ‘अथ परिव्राड्विवर्णवासा मुण्डोऽपरिग्रहः’ (जा. उ. ५) इत्येवमादि श्रुतिप्रसिद्धमेव निवृत्तिनिष्ठत्वं प्रव्रज्याद्युपदेशेनानुगम्यते ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **प्रत्यासत्तेर् इति ।**  
 श्रुति-स्थ-साङ्ख्य-योग-शब्दयोः सजातीय-श्रुत्य्-अर्थ-ग्राहित्वाद् इति यावत् ।
@@ -465,7 +555,7 @@ In the passage quoted ('That cause which is to be apprehended by Sānkhya and Yo
 श्रुतिविरोधेनेत्य् अर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यत्त्विति ।**  
 तर्हि श्रौतस्य लिङ्गस्य का गतिरित्यत आह -  
@@ -517,14 +607,14 @@ The above remarks will serve as a reply to the claims of all argumentative Smr̥
 एतेन सर्वाणि तर्कस्मरणानि प्रतिवक्तव्यानि। तान्यपि तर्कोपपत्तिभ्यां तत्त्वज्ञानायोपकुर्वन्तीति चेत् , उपकुर्वन्तु नाम। तत्त्वज्ञानं तु वेदान्तवाक्येभ्य एव भवति — ‘नावेदविन्मनुते तं बृहन्तम्’ (तै. ब्रा. ३। १२। ९। ७) ‘तं त्वौपनिषदं पुरुषं पृच्छामि’ (बृ. उ. ३। ९। २६) इत्येवमादिश्रुतिभ्यः ॥ ३ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 उपकारक-बाधो न युक्त इत्य् आशङ्क्य योंऽश उपकारकः स न बाध्यः किन्तु तत्त्वांश इत्याह -  
 तान्यपीति ।  
 तर्को ऽनुमानम् ,तद् अनुग्राहिको युक्तिर् उपपत्तिः ॥३॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तान्यपीति ।**  
 तेषां निराकर्तव्यताममृष्यन्नाशङ्कते -  

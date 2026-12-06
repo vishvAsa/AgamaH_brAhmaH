@@ -15,12 +15,21 @@ title = "१२ अग्निहोत्राद्यधिकरणम्"
 16. But the Agnihotra and the like (tend) towards the same effect; scripture showing this.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+But (the results of daily) Agnihotra etc. (are not destroyed by Knowledge; these) contribute to the very same result as Knowledge (i.e. Liberation), because that is seen from the scriptures.
+
+अग्निहोत्रादि (Daily) Agnihotra etc. तु but तत्-कार्याय contribute to the same result as that (Knowledge) एव only तत्-दर्शनात् that being seen (from the scriptures).
+
+Among works some are enjoined for attaining certain results such as heaven, and there are others like the daily Agnihotra which yield no such results and yet are enjoined as a sort of discipline. The opponent holds that even these regular works (Nitya Karma) performed before the dawning of Knowledge are destroyed, even as works done with desires (Kâmya Karma), for from the standpoint of the knower of Brahman his non-agency with respect to both is the same. This Sutra refutes that view and says that the regular works performed in the past are not destroyed. Works are of two kinds : those which yield specific results, and those which help to produce Knowledge. Obligatory regular works performed before Knowledge are of this latter kind. And since Knowledge leads to Liberation, the regular works also may be said to contribute indirectly to that. Hence their results persist till death.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अग्निहोत्रादि तु तत्कार्यायैव तद्दर्शनात् ॥ १६ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 नश्येन्नो वाऽग्निहोत्रादि नित्यं कर्म, विनश्यति ॥  
 यतो ऽयं वस्तुमहिमा न क्वचित् प्रतिहन्यते ॥ २३ ॥  
@@ -29,15 +38,89 @@ title = "१२ अग्निहोत्राद्यधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(द्वादशे, अग्निहोत्रादिनित्यकर्मणो नाशनिराकरणाधिकरणे सूत्रे - )  
+द्वादशाधिकरणमारचयति -  
+नश्येन्नो वाऽग्निहोत्रादि नित्यं कर्म, विनश्यति ॥  
+यतोऽयं वस्तुमहिमा न क्वचित्प्रतिहन्यते ॥ २३ ॥  
+अनुषक्तफलांशस्य नाशेऽप्यन्यो न नश्यति ॥  
+विद्यायामुपयुक्तत्वाद्भाव्यश्लेषस्तु काम्यवत् ॥ २४ ॥  
+ज्ञानात्पूर्वमिह जन्मनि जन्मान्तरे वाऽनुष्ठितं यदग्निहोत्रादि नित्यं कर्म, तस्यापि काम्यकर्मवदकर्त्रात्मवस्तुबोधमहिम्ना नाशोऽभ्युपेयः ॥  
+इति प्राप्ते, ब्रूमः - द्वावंशौ नित्यकर्मणः - एकोंऽशः प्राधान्येन चित्तशुद्धिप्रदः, अपरोऽशोऽनुषङ्गेण स्वर्गादिफलप्रदः । तस्य नाशोऽस्तु नाम । चित्तशुद्धिप्रदस्य तु विद्यायामुपयुक्तत्वान्न नाशो वर्णयितुं शक्यः । न हि लोके भोगेनोपक्षीणं व्रीह्यादिकं नष्टं मन्यन्ते । यत्तु ज्ञानादूर्ध्वं नित्यं कर्म तस्य काम्यवदश्लेषः ॥
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+एवं तावत्सगुणनिर्गुणविद्याभ्यामनारब्धकार्यकर्मणामश्लेषविनाशाविति स्थापितम् । इह त्वाद्यवर्णके अनारब्धकार्येष्वपि नित्यकर्मसु निर्गुणविद्याप्रयुक्ताश्लेषविनाशयोरपवाद आशङ्क्य निरस्यते । द्वितीये तु सगुणविद्याप्रयुक्ताश्लेषविनाशौ तेष्वपोद्यत इति संगतिः ॥
+यज्जातीयविरुद्धं यन्न तत्तज्जातिहेतुजम् । ज्ञानं च नित्यकर्मोत्थं नातस्तज्जातिबाधकम् ॥
+यज्जात्युपाधौ यस्य विरोधोऽवगतः न ततस्तस्योत्पत्तिः— दीपस्येव तमंसः; नित्यकर्मोत्पन्नं च ज्ञानम्; अतो न सर्वात्मना तानि निरुणद्धीति । नित्यकर्मजानुषङ्गिकफलस्याप्यवश्यभोक्तव्यत्वात् न ज्ञानान्मोक्षः; निरोधे वा ‘यज्ञेन विविदिषन्ति’ इति स्तुतिमात्रं स्यादिति, अत्रोच्यते— काष्ठजातिविरुद्धाग्नेः काष्ठादुत्पत्तिदर्शनात् । ज्ञानं च नित्यकर्मोत्थं स्याच्च तज्जातिनाशकम् ॥ ततो नोक्तदोषद्वयमिति ॥
+अथवा सगुणज्ञानान्नित्यानामपि कर्मणाम् । अश्लेषनाशावाशङ्क्यावविशेषश्रुतेरिह ॥
+ऽतत्सुकृतदुष्कृते विधूनुतेऽ इत्यविशेषश्रवणात्सगुणविद्यातो नित्यानामप्यश्लेषविनाशाविति ॥
+विद्याफलस्य साध्यत्वात्तद्विदां कर्मदर्शनात् । सुकृतस्य च काम्यत्वान्नित्यानां सगुणेऽन्वयः ॥
+सगुणविद्याफलस्य साध्यत्वात् ऽयक्ष्यमाणो ह वै भगवन्तोऽहमस्मिऽ इति सगुणविदः कर्मसंबन्धलिङ्गात् नित्यानां सत्त्वशुद्धयतिशयाधानद्वारेण विद्याफलोपकारकत्वसंभवात् ऽतत्सुकृतदुष्कृतेऽ इति सुकृतशब्दस्य काम्येऽप्युपपत्तेः, नित्यकर्मणां विद्यया सह तत्फले समुच्चयः न निवृत्तिरिति ॥
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+तु शब्दान्नैवं यतोऽग्निहोत्रादि नित्यकर्म तस्मै विद्यारूपाय कार्यायोपयुज्यते । एवकारोऽप्यर्थः । तेन च व्यधिकरणानुषङ्गिकफलजनकत्वसमुच्चयः । तद्दर्शनात् ऽ विविदिषन्ति यज्ञेन ऽ [ बृ० ४।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यदि पुण्यस्याप्यश्लेष-विनाशौ हन्त नित्यम् अप्य् अग्निहोत्रादि न कर्तव्यं योगम् आरूरुक्षुणा । तस्यापीतर-पुण्यवद् विद्यया विनाशात् । “प्रक्षालनाद् धि पङ्कस्य दूराद् अस्पर्शनं वरमि” ति न्यायात् । न च विविदिषन्ति यज्ञेन दानेनेति मोक्ष-लक्षणैक-कार्यतया विद्या-कर्मणोर् अविरोधः । सहासम्भवेनैककार्यत्वासम्भवात् । नह्य् एतम् आत्मानं विदुषो विगलिताखिल-कर्तृ-भोक्तृत्वादि-प्रपञ्च-विभ्रमस्य पूर्वोत्तरे नित्ये क्रियाजन्ये पुण्ये सम्भवतः । तस्माद्विविदिषन्ति यज्ञेनेति वर्तमानापदेशो ब्रह्म-ज्ञानस्य यज्ञादीनां वा स्तुति-मात्रं न तु मोक्षमाणस्य मुक्ति-साधनं यज्ञादि-विधिर् इति प्राप्त उच्यते - सत्यं न विद्ययैक-कार्यत्वं कर्मणां परस्पर-विरोधेन सहासम्भवात् । विद्योत्पादकतया तु कर्मणामाराद् उपकारकाणाम् अस्तु मोक्षोपयोगः । न च कर्मणां विद्यया विरुध्यमानानां न विद्याकारणत्वं, स्व-कारण-विरोधिनां कार्याणां बहुलम् उपलब्धेः । तथाच विद्या-लक्षणकार्योपायतया कार्य-विनाश्यानाम् अपि कर्मणाम् उपादानम् अर्थवत् । तद् अभावे तत् कार्यस्यानुत्पादेन मोक्षस्यासम्भवात् । एवं च विविदिषन्ति यज्ञेनेति यज्ञ-साधनत्वं विद्याया अपूर्वम् अर्थं प्रापयतः पञ्च-मल-कारस्य नात्यन्त-परोक्ष-वृत्तितया ज्ञान-स्तुत्य्-अर्थतया कथञ्चिद् व्याख्यानं भविष्यति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+अग्निहोत्रादि तु तत्कार्यायैव तद्दर्शनात्॥१६॥ उत्पन्नविद्याजन्यकर्मक्षयस्य प्रारब्धफलकर्मस्वपवाद उक्तः ,इदानीमप्रारब्धफलेष्वपि केषुचित्तस्यापवादोऽभिधीयत इति संगतिमभिप्रेत्य पूर्वपक्षमाह –
+
+**यदेत्यादिना ।**  
+ननु विद्यार्थमेवाग्निहोत्रादि योगमारुरुक्षुणाऽनुष्ठीयताम्, विद्योदयाच्च तन्निवर्तताम्, फलविनाश्यत्वात्कर्मणः; तत्र कथमनुष्ठेयत्वमिति - तदुच्यते; यदि विद्या पुण्यस्य कस्यचिन्निवर्तिका, तर्हि पुण्यान्तरादपि नोदेतुमर्हति, न हि तमोनिवर्तकः प्रदीपस्तमोन्तरादुदेति ; विरोधस्य जात्युपाधिकत्वादिति तस्यापीतरपुण्यवद्विद्यया नाशादिति विनंष्टुं योग्यत्वादित्यर्थः ।  
+ननु विरुध्यन्तामन्यानि कर्माणि विद्यया, यज्ञादीनि तु न विरुद्धानि; यज्ञेनेत्यादिशास्त्रप्रामाण्यात्तेषां विद्यया सह मोक्षलक्षणैककार्यकरत्वावगमादिति, तत्राह –  
+न च विविदिषन्तीति ।
+
+**पूर्वोत्तरे इति ।**  
+विद्याजन्मन इति शेषः । पूर्वस्य क्षयादुत्तरस्याश्लेषादित्यर्थः ।  
+प्रमाणस्यान्यथासिद्धिमाह –  
+तस्मादिति ।  
+यज्ञादिति ।  
+यज्ञादेर्मोक्षसाधनत्वगन्धोऽपि वाक्ये न श्रूयते, किं तु ब्रह्मज्ञानस्य यज्ञादिविशिष्टसाधनसाध्यत्वात्स्तुतिः, यज्ञादीनां च ज्ञानलक्षणविशिष्टसाध्यं प्रति साधनत्वनिर्देशमात्राच्च स्तुतिः, न तु साध्यसाधनत्वमस्ति; विरोधस्योक्तत्वादित्यर्थः । अर्थवादत्वस्फुटीकरणाय योग्यानुपलब्धिसूचनार्थं वर्तमानापदेशग्रहणम् ।  
+न मुक्तिसाधनयज्ञादिविधिरिति ।  
+न विज्ञानसाधनविधिरिति हृदयम् ।  
+पूर्वपक्षनिदानमुच्छिनत्ति –  
+न च कर्मणामिति ।  
+स्वकरणविरोधिनां वेणुज्वलनादीनां बहुलमुपलम्भादित्यर्थः । अनेन तद्दर्शनादिति सूत्रावयवो भाष्यनैरपेक्ष्येण व्याख्यातः ।  
+अत्र च विरोधिनोऽग्निहोत्रादेर्ज्ञानोपयोगे प्रकृते कार्यस्य कारणनिवर्तकत्वमर्थात्प्रकृते तच्छब्देन परामृष्टम्, इदानीं तत्कार्यायेत्यपरमवयवं व्याचष्टे –  
+विद्यालक्षणेति ।  
+तदेव ज्ञानं कार्यमिति कर्मधारय इत्यर्थः । तस्या इत्येतावति वक्तव्ये कार्यग्रहणं विरुद्धमपि विरुद्धेन कर्तुं योग्यमिति न्यायसूचनार्थम् ।  
+प्रमाणदूषणमुद्धरति –  
+एवं चेति ।  
+अनेनाभिसन्धिनेति ।  
+तस्य कार्यमित्यपि भाष्यीयव्याख्यायां पारम्पर्याश्रयणाच्चार्थभेद इत्यर्थः ।  
+एवं निर्गुणविद्यापरत्वेनाधिकरणं व्यावर्ण्य सगुणपरत्वेनापि वर्णयति –  
+यत एवेति ।  
+अत्र च वर्णके तत्सुकृतदुष्कृते विधूनुत इत्यविशेषश्रवणादग्निहोत्रादिलय इति पूर्वः पक्षः । सगुणविद्याफलस्य कर्मसाध्यत्वयोग्यत्वात् ‘यक्ष्यमाणो ह वै भगवन्तोऽहमस्मी’त्यादिसमुच्चयलिङ्गात् सुकृतशब्दस्य च काम्यविषयत्वात् नित्यकर्मसगुणविद्यासमुच्चयः इति सिद्धान्तः । तस्य कर्मसाध्यत्वयोग्यफलस्य दर्शनादिति च सौत्रहेत्वर्थः॥१६॥१७॥  
+इति द्वादशमग्निहोत्राद्यधिकरणम्॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+अग्निहोत्रादि तु तत्कार्यायैव तद्दर्शनात् ॥१६॥  
+**सुकृतशब्दस्य च काम्यकर्म विषयत्वादिति।**  
+ननु सुहृदः साधुकृत्यामित्यत्र सुकृतशब्दस्योपास्य साक्षात्कारात् प्राचीनं काम्यकर्म न विषयः तस्य तत एव विनाशात् ततः पाश्चात्यस्य क्रममुक्तिफलानपेक्षितस्य तद्विरोधिनश्च तस्य विदुषि बुद्धिपूर्वमनुष्ठानाप्रसक्तेः वासनावशात्प्रवृत्तस्याबुद्धिपूर्वस्यासङ्कल्पितफलतया क्वचिदपि फलसाधनत्वाभावात् कथंचित्फलसाधनकाम्यकर्मानुष्ठानसंभवेऽपि तस्याश्लेषवचनविषयताया अवक्तव्यत्वात् । न च अश्लेषवचनं सुहृद्गामित्वाभिप्रायं स्यादिति वाच्यम्। साक्षात्कारोदया-नन्तरमनुष्ठितस्य काम्यकर्मणो देहवियोगकाले सुहृदि संक्रमिष्यतस्तावत्पर्यन्तं निराधारस्थित्ययोगात्। एतेन द्विषन्तः पापकृत्यामित्यस्यापि विषयो निरस्तः साक्षात्कारनिवर्त्यादश्लेषवचनविषयाच्चान्यस्य द्विषद्गामिनः पापस्य वर्णयितुमशक्य-त्वात्। ननु ययोः पुण्यपापयोः साक्षात्कारोदये सत्यश्लेषविनाशाविष्येते तयोरेव देहवियोगकाले द्विषद्गामित्वमुच्यत इत्यस्तु पुण्यपापयोरश्लेषविनाशौ विद्वांसं प्रति फलजननार्हतानुत्पत्तिनिवृत्तिरूपौ देहवियोगकाले सुहृद्द्विषद्गामित्वं तयोः फलजननार्हतोत्पत्तिरूपमिति वक्तुं शक्यत्वादिति चेन्न। तस्य पुत्रा दायमुपयन्तीति दृष्टान्तानुसारेण यावद्देहधारणमुपासकं प्रति फलजननयोग्यतयाऽवस्थितयोः देहवियोगकाले सुहृद्द्विषतः प्रति योग्यताविर्भावप्रतीतेरिति चेत् । उच्यते। उपासकस्याभ्युदयफलानिच्छायामपि तामजानद्भिः पुत्रादिभिस्तदभ्युदयेच्छया-नुष्ठितानि तडागप्रतिष्ठादीनि संभवन्ति। द्वादशवार्षिकसत्रवाक्यानामयनादिषु तत्तत्फलेच्छया प्रवृत्तस्य मध्ये वीतफलेच्छस्य क्रममुक्तिफलेच्छया ब्रह्मोपासनायं प्रवृत्तस्य तन्मध्य एव लब्धोपास्यसाक्षात्कारस्य प्रक्रमात्तु नियम्येतेति (जै. अ. ६ पा. २ सू. १३) न्यायेनावश्यसमापनीयत्वेन प्राप्तानि द्वादशवार्षिकसत्रादीनि काम्यकर्माणि जन्मान्तरेष्वन्येषामवश्यभोक्तव्यफलानि संभवन्ति। किं बहुना। उपासनासहकारित्वेन नित्यत्वेन चोपासनाकालेऽप्यनुष्ठेयानां दर्शपूर्णमासादीनाम-ङ्गान्यग्न्यन्वाधानप्रस्तरयागादीनि ममाग्ने वर्चो विहवेष्वस्तु आयुराशास्ते सुप्रजास्त्वमाशास्ते इत्यादिकरणमन्त्रप्राकाश्यवर्चः प्रभृतिफलवन्ति भवन्ति। तानि फलानि सङ्कल्पाभावेऽपि तद्यथाऽऽम्रे फलार्थे निमित्ते छाया गन्ध इत्यनूत्पद्येते एवं धर्मं चर्यमाणमर्था अनुत्पद्यन्त इत्यापस्तम्बवचनादवश्यं भवन्त्येव। अवश्यानुष्ठेयकर्मविध्यन्यथानुपपत्त्याक्षेप्यप्रार्थनानि वा भवन्ति। अन्यथा विहवेष्वस्तु आयुराशास्त इत्यादिमन्त्रप्रकाश्ययजमानगामिफलतत्प्रार्थनानामनुष्ठेयार्थसंबन्धित्वा-भावेन तद्वारा एतेषां मन्त्रभागानामनुष्ठेयार्थप्रकाशकत्वाभावप्रसङ्गात्। तथाऽस्य पापकर्माण्यपि परैराचरितान्युपासकसंक्रमणायोग्यानि संभवन्ति यदन्यकृतमारि-मेत्यादिश्रोतलिङ्गाद् उपासकस्यैवाबुद्धिपूर्वाण्यपितानि संभवन्ति एवं भूतपुण्यपापकर्मविषया तदश्लेषोक्तिः। यान्युपासनाकाले तदर्थदेहधारणापेक्षित-वृष्ट्यारोग्यादिफलतयाऽवश्यकर्तव्यानि काम्यकर्माणि तेषु दत्तफलेभ्योऽवशिष्टान्यपि देहपातकालेऽनुवर्तमानानि संभवन्ति। पापकर्माण्यपि प्रारब्धकर्मफलतया-वश्यप्राप्याण्युपासकेन देहपातासन्नसमये कृतत्वेनाकृतप्रायश्चित्तानि संभवन्ति। तद्विषयं सुहृद्विषद्गामित्ववचनं भविष्यतीति न काचिदनुपपत्तिः। यद्वा तस्य पुत्रा दायमुपयन्तीत्येतत्सुहृद्द्विषत्संक्रमणकालोपलक्षणमात्रम् न तु दृष्टान्तपरम् तत्परत्वेऽपि वा सर्वात्मना साम्यं न विवक्षितं किं त्वन्यसंक्रमणमात्रेणेतीष्यते। यद्वा ययोः पुण्यपापयोः साक्षात्कारे सत्यश्लेषविनाशौ तयोरेव देहवियोगकाले सुहृद्द्विषत्संक्रमणमित्यभ्युपगमेऽपि न दोषः॥१६॥१७॥  
+इति द्वादशमग्निहोत्राधिकरणम् ॥
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 विद्या-जन्य–कर्म-क्षयस्यारब्ध-कर्म-स्वपवादमुक्त्वाऽनारब्धकर्मस्वपि केषुचित्तद्-अपवादं दर्शयति -  
 अग्निहोत्रादीति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् विद्वदनुभवसिद्धत्वाच्च अस्यार्थस्य नात्र धार्ष्ट्यमात्रेण विवदितव्यमित्याह—अपि चेत्यादिना ॥ अग्निहोत्रादि तु तत्कार्यायैव तद्दर्शनात् ॥ व्यवहिताधिकरणसंबन्धमाह —पुण्यस्यापीति ॥ निर्गुणब्रह्मज्ञानविषयत्वं सूत्रस्याङ्गीकृत्य लाङ्गलभोजनयोर्जीवनहेतुत्ववत् ज्ञानकर्मणोः साक्षात्पारं-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -75,12 +158,21 @@ The reasoning as to evil deeds has been extended to the non-clinging and destruc
 The word 'but' is meant to set that notion aside. Works of permanent obligation enjoined by the Veda, such as the Agnihotra, tend 'towards the same effect,' i e. have the same effect as knowledge. For this is declared by texts such as the following one, 'Brāhmaṇas seek to know him by the study of the Veda, by sacrifices, by gifts' (Br̥. Up. IV, 4, 22).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The conclusion arrived at about the non-attachment and destruction of sin in the case of the man of knowledge was extended to the non-attachment and destruction of virtue as well. Lest it be inferred that this extension covers all kinds of virtue, it is being refuted by the aphorism, "But (daily) Agnihotra etc". The word "but" refutes the misconception. The obligatory daily duties like Agnihotra, enjoined in the Vedas, are meant for that very result. The idea is that their result is the same as that of knowledge.
+
+How can this be so?
+
+From such Upaniṣadic texts as, "The Brāhmaṇas seek to know It through the study of the Vedas, sacrifices, charity, and austerity" (Bṛ. IV. iv. 22).
+</details>
+
 <details><summary>मूलम्</summary>
 
 पुण्यस्याप्यश्लेषविनाशयोरघन्यायोऽतिदिष्टः। सोऽतिदेशः सर्वपुण्यविषय इत्याशङ्क्य प्रतिवक्ति — अग्निहोत्रादि त्विति। तुशब्द आशङ्कामपनुदति। यन्नित्यं कर्म वैदिकमग्निहोत्रादि, तत् तत्कार्यायैव भवति; ज्ञानस्य यत्कार्यं तदेव अस्यापि कार्यमित्यर्थः। कुतः ? ‘तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन’ (बृ. उ. ४। ४। २२) इत्यादिदर्शनात् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **पुण्यस्येत्यादिना ।**  
 नित्यं नैमित्तिकं कर्म ज्ञानान् नश्यति न वेति सन्देहे उभे पुण्य-पापे तरतीत्यविशेष–श्रुतेर् नश्यतीत्याशङ्क्योत्तरस्यापीत्य् उक्तातिदेशस्य नित्याद्य्-अतिरिक्त-काम्य–पुण्य-विषयत्वेनात्रापवादं सिद्धान्तयति -  
@@ -92,7 +184,7 @@ The word 'but' is meant to set that notion aside. Works of permanent obligation 
 सगुणास्व् इति ॥१६॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **पुण्यस्येति ।**  
 वृत्तसङ्कीर्तन-पूर्वकम् अधिकरणस्य तात्पर्यम् आह -  
@@ -140,6 +232,11 @@ The word 'but' is meant to set that notion aside. Works of permanent obligation 
 ज्ञानस्येति ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+विद्यया प्रारब्धव्यतिरिक्तपुण्यपापयोर्नाशः प्रतिपादितः । तत्र पुण्यस्य प्रारब्धव्यतिरिक्तस्यापि विद्योपयोगिनो विद्यया नाशो नास्तीति प्रतिपादनार्थमेतदधिकरणम् । अयमत्र पूर्वपक्षाभिप्रायः । निर्विशेषविद्यायां कर्मणामुपयोगो वक्तुं न शक्यते । कर्मविरोधिन्त्या विद्यायाः कर्मजन्यत्वात् । तथा च ऽतमेतं वेदानु-
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 (अक्ऩिहोत्रम् मुदलाऩ नित्यगर्मा ञाऩत्ताल् अऴियुमा, अऴियादा ऎऩ्ऱु सन्देहम्। अगर्त्तावाऩ आत्म स्वरूब ञाऩत्तिऩ् सक्तिक्कुम् ऎङ्गुम् तडैयिल्लाददाल् अदऩ् पलत्ताल् ञाऩत्तिऱ्कु मुऩ् इप्पिऱवियिलुम्, मुऱ्पिऱविगळिलुम् सॆय्यप्पट्ट नित्यगर्मावुम् अऴिन्दु पोगुमॆऩ्ऱु पूर्वबक्षम्।
@@ -179,19 +276,28 @@ But final release is something not to be effected at all; how then can you decla
 Works, we reply, may subserve final release mediately. For in so far as furthering knowledge, work may be spoken of as an indirect cause of final release.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Since knowledge and works produce divergent results, they cannot reasonably have the same result.
+
+Vedāntin: That creates no difficulty; for just as curds and poison, known to produce fever and death respectively, become tasteful and nourishing when mixed with sugar and mantra, similarly (religious) work also, when associated with knowledge, may lead to liberation.
+
+Opponent: Since liberation has no beginning, how can it be said to be an effect of work?
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु ज्ञानकर्मणोर्विलक्षणकार्यत्वात्कार्यैकत्वानुपपत्तिः — नैष दोषः, ज्वरमरणकार्ययोरपि दधिविषयोः गुडमन्त्रसंयुक्तयोस्तृप्तिपुष्टिकार्यदर्शनात् , तद्वत् कर्मणोऽपि ज्ञानसंयुक्तस्य मोक्षकार्योपपत्तेः। ननु अनारभ्यो मोक्षः, कथमस्य कर्मकार्यत्वमुच्यते ? नैष दोषः, आरादुपकारकत्वात्कर्मणः। ज्ञानस्यैव हि प्रापकं सत् कर्म प्रणाड्या मोक्षकारणमित्युपचर्यते ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 तदनेनाभिसंधिनोक्तम् –  
 ज्ञानस्यैव हि प्रापकं सत्-कर्म प्रणाड्या मोक्ष-कारणम् इत्य् उपचर्यते ।  
 यत एव न विद्योदय-समये कर्मास्ति नापि परस्ताद् अपि तु प्राग् एव विद्यायाः, अत एव चातिक्रान्त-विषयमेतत्कार्यैकत्वाभिधानम् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 किं-विषयम् इदं कार्यैकत्व-वचनं तद् आह -  
 अत इति ।  
@@ -225,18 +331,23 @@ Works, we reply, may subserve final release mediately. For in so far as furtheri
 For the same reason the equality of effect spoken of above extends only to works past (at the time when knowledge springs up). Because for him who knows Brahman no future Agnihotras and the like are possible, since the attainment of the Self of Brahman--which Brahman is not subject to injunction--lies outside the sphere of sacred precept. In those meditations, on the other hand, which refer to the qualified Brahman, the Self does not cease to be an agent, and consequently future Agnihotras and the like are not excluded. Such works also--because they have no other effect if undertaken without a view to reward--may be brought into connexion with knowledge.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: That objection is hollow, since work helps from a distance (i.e. indirectly) in producing the result. As work leads gradually to knowledge, it is said by courtesy to lead to liberation itself. Accordingly, the statement that knowledge and work produce the same result refers to the work that had preceded knowledge, for the knower of Brahman can have no such rite as Agnihotra etc. after enlightenment, because as a result of the realization of the unity of the Self with Brahman that cannot be the object of any injunction, the man of enlightenment has walked out of the pale of scriptures. But so far as meditation on the qualified Brahman is concerned, a subsequent performance of Agnihotra etc. is possible, since the agentship for such a meditator remains intact. Even so, when these are performed without any motive and hence have no separate result, they can well be associated with meditation.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत एव च अतिक्रान्तविषयमेतत्कार्यैकत्वाभिधानम्। न हि ब्रह्मविद आगाम्यग्निहोत्रादि सम्भवति, अनियोज्यब्रह्मात्मत्वप्रतिपत्तेः शास्त्रस्याविषयत्वात्। सगुणासु तु विद्यासु कर्तृत्वानतिवृत्तेः सम्भवति आगाम्यपि अग्निहोत्रादि। तस्यापि निरभिसन्धिनः कार्यान्तराभावाद्विद्यासङ्गत्युपपत्तिः ॥ १६ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 एतद् एव स्फोरयति –  
 नहि ब्रह्म-विद इति ॥ १६ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नहीति ।**  
 धीकाले परस्ताद् वा कर्मासत्त्वं स्फुट-यति -  
@@ -245,6 +356,11 @@ For the same reason the equality of effect spoken of above extends only to works
 **सगुणास्व् इति ।**  
 निर्गुण-विद्या-विषयत्वं सूत्रस्योपेत्य लाङ्गल-भोजनयोर् जीवन-हेतुतावद्धी-कर्मणोः साक्षात्-पारम्पर्याभ्यां मोक्ष-हेतुत्वम् उक्तम् । सम्प्रति सगुण-विद्या-विषयत्वे सूत्रस्य सामञ्जस्यम् अभिप्रेत्याह -  
 सगुणास्व् इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+भाष्यम् त्कर्मणोऽपि ज्ञानसंयुक्तस्य मोक्षकार्योपपत्तेः । नन्वनारभ्यो मोक्षः, कथमस्य कर्मकार्यत्वमुच्यते ? नैष दोषः, आरादुपकारकत्वात्कर्मणः; ज्ञानस्यैव हि प्रापकं सत्कर्म प्रणाड्या मोक्षकारणमित्युपचर्यते ; अत एव चातिक्रान्तविषयमेतत्तार्यकत्वाभिधानम् । न हि ब्रह्मविद आगा- ५ म्यग्निहोत्रादि संभवति, अनियोज्यब्रह्मात्मत्वप्रतिपत्तेः शास्त्रस्याविषयत्वात् । सगुणासु तु विद्यासु कर्तृत्वानिवृत्तेः संभवत्यागाम्यप्यग्निहोत्रादि । तस्यापि निरभिसंधिनः कार्यान्तराभावाविद्यासंगत्युपपत्तिः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -283,7 +399,7 @@ To this question the next Sūtra replies.
 किंविषयं पुनरिदम् अश्लेषविनाशवचनम् , किंविषयं वा अदो विनियोगवचनम् एकेषां शाखिनाम् — ‘तस्य पुत्रा दायमुपयन्ति सुहृदः साधुकृत्यां द्विषन्तः पापकृत्याम्’ इति ? अत उत्तरं पठति —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तस्यापीति ।**  
 तथापि तस्य कुतो विद्यासङ्गतिः, तत्राह -  
@@ -297,6 +413,11 @@ To this question the next Sūtra replies.
 **अत इति ।**  
 काम्य-कर्म-विषयं वचन-द्वयम् इति सूत्रम् अवतारयति -  
 अत इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+किंविषयं पुनरिदमश्लेषविनाशवचनम्, किंविषयं वादो विनियोग- १० वचनमेकेषां शाखिनाम् “तस्य पुत्रा दायमुपयन्ति सुहृदः साधुकृत्यां द्विषन्तः पापकृत्याम्” इति—अत उत्तरं पठति—
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -317,19 +438,44 @@ To this question the next Sūtra replies.
 17. For (there is) also (a class of good works) other than this, according to some. (There is agreement) of both (teachers) (as to the fate of those works.)
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(There are) indeed (good works) also different from this (daily Agnihotra and the like), (with reference to which is the statement) of some (Sâkhâs); (this is the view) of both (Jaimini and Bâdarâyana).
+
+अतः From this अन्या different अपि also हि indeed एकेषाम् of some (Sâkhâs) उभयोः of both.
+
+Besides the Nitya Karma or regular works like the daily Agnihotra and the like there are other good works which are performed with a view to certain results. It is with reference to these that the following statement of some Sâkhâs is made: "His sons get his inheritance—friends his good works and enemies his evil actions." Both Jaimini and Bâdarâyana are of opinion that works done with a desire do not help the origination of Knowledge.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अतोऽन्यापि ह्येकेषामुभयोः ॥ १७ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे ज्ञानार्थं नित्याचनुष्ठानासिद्धिः, सिद्धान्ते तदर्थं तत्सिद्धिरिति फलभेदः । अत्र किं नित्यनैमित्तिककर्मजातं ज्ञानात् क्षीयते न वेति सन्देहे अनारब्धकर्मत्वाविशेषात् क्षीयत इति पूर्वः पक्षः । सिद्धान्तस्तु नित्यनैमित्तकमग्निहोत्रादिकर्मजातं तत्कार्यायैव चित्तशुद्ध्यादिपरम्परया तस्य ज्ञानस्य यत् कार्यं मुक्तिरूपं तस्मा एव । कस्मात्, तद्दर्शनाद् यज्ञादि(बृ. ४-४-२२)श्रुतौ ज्ञानहेतुत्वदर्शनादित्यर्थः । एवञ्च ज्ञानरूपफलैकनाश्यत्वं नित्यनैमित्तिककर्मजातस्य न काम्यवन्नाश इति भावः ।
+ननु नित्यादेर्ज्ञानार्थत्वे ऽतस्य पुत्रा दायमुपयन्ति सुहृदः साधुकृत्यां द्विषन्तः पापकृत्याम्ऽ इति विनियोगवचनं किंविषयमित्यपेक्षायामाह—
+
+अतोऽग्निहोत्रादेः कर्मणोऽन्याप्यस्ति काम्यलक्षणा साधुकृत्या पापकृत्या
+चैकेषां शाखिनाम् । तयोर्विनियोग एष उक्तः । काम्यनिषिद्धकर्मणोर्विद्यां प्रत्यनज्ञत्वे सम्प्रतिपत्तिरुभयोर्जैमिनिबादरायणयोरिति ।
+१३ यदेवाधिकरणम् पूर्वोक्तनित्यादिकं विषयमुपजीव्य किञ्चिद्विचार्यत इत्येकविषयत्वसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+अपिरवधारणे । एवं चातोऽग्निहोत्रादेरन्या या साधुकृत्या काम्यकर्मरूपा सैवैकेषां शाखिनां ऽ तस्य पुत्राः ऽ इत्यादिवाक्य उक्तेत्युभयोर्बादरायणजैमिन्योः संमतम् ।
+( १२ ) ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अस्योत्तरं सूत्रम् –  
 अतो ऽन्यापि ह्येकेषामुभयोः ।  
 काम्य-कर्म-विषयमश्लेष-विनाश-वचनं शाखान्तरीय-वचनं च तस्य पुत्रा दायम् उपयन्तीति ॥ १७ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अत इत्य्-आदिना ।**  
 तद् अक्षरणि व्याकरोति -  
@@ -358,9 +504,21 @@ To this question the next Sūtra replies.
 'For also one other than this,' i.e. there is also a class of good works different from works of permanent obligation, viz. those good works which are performed with a view to a fruit. Of those latter works the passage quoted above from some Śākhā ('His friends enter on his good works') teaches the application. And first of those works Sūtra 14 teaches that, in the same way as evil deeds, they do not cling to the doer or else are destroyed. Both teachers, Jaimini as well as Bādarāyaṇa, are agreed that such works, undertaken for the fulfilment of some special wish, do not contribute towards the origination of true knowledge.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Well then, to what action does this statement about the non-attachment and destruction of the results of works refer to? And to what action does this Vedic assignment (of results to friends, foes, and others) refer to as stated in the following sentence found in a certain branch of the Vedas: "His sons inherit his wealth; the friends acquire the merits; and the foes get the demerits" (Kau. I. 4)? Hence the aphorist replies:
+
+Apart from these obligatory rites like Agnihotra etc. other good works surely exist that are performed with a motive for results. Of these, the appropriation has been indicated by people of a certain (branch of the Vedas) in, "The friends acquire the merits" etc. And by saying, "In the very same way, there are non-attachment and destruction of the others (i.e. virtues) as well" (B. S. IV. i. 14), the non-attachment and destruction of these very works have been ascertained. Thus both the teachers Jaimini and Bādarāyaṇa agree in accepting the view that this kind of works, done with a desire, do not help in the generation of knowledge.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अतोऽग्निहोत्रादेर्नित्यात्कर्मणः अन्यापि ह्यस्ति साधुकृत्या, या फलमभिसन्धाय क्रियते, तस्या एष विनियोग उक्तः एकेषां शाखिनाम् — ‘सुहृदः साधुकृत्यामुपयन्ति’ इति। तस्या एव च इदम् अघवदश्लेषविनाशनिरूपणम् — इतरस्याप्येवमसंश्लेष इति। एवंजातीयकस्य काम्यस्य कर्मणो विद्यां प्रत्यनुपकारकत्वे सम्प्रतिपत्तिः उभयोरपि जैमिनिबादरायणयोराचार्ययोः ॥ १७ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+अतोऽग्निहोत्रादेर्नित्यात्कर्मणोऽन्यापि ह्यस्ति साधुकृत्या, या फलमभिसंधाय क्रियते, तस्या एष विनियोग उक्त एकेषां शाखिनाम् १५ “सुहृदः साधुकृत्यामुपयन्ति” इति। तस्या एव चेदमघवदश्लेषविनाशनिरूपणम्—इतरस्याप्येवमसंश्लेष इति । तथाजातीयकस्य काम्यस्य कर्मणो विद्यां प्रत्यनुपकारकत्वे संप्रतिपत्तिरुभयोरपि जैमिनिबादरायणयोराचार्ययोः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

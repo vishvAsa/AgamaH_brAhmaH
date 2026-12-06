@@ -19,12 +19,23 @@ REVERENCE TO THE HIGHEST SELF!
 1. On the road beginning with light (the departed soul proceeds), on account of that being widely known.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(On the path connected with deities) beginning with that of the flame (the soul of the knower of the Saguna Brahman travels to Brahmaloka after death), that being well known (from the Sruti).
+
+In the last section the departure of the soul of a knower of the Saguna Brahman by the path of the gods has been described. This section deals with the path itself.
+
+अर्चिः-आदिना (On the path connected with deities) beginning with that of the flame तत्-प्रथितेः that being well known (from the Sruti).
+
+In the last section it was stated that the knower of the Saguna Brahman travels by Devayâna or the path of the gods to Brahmaloka. About this path itself different texts make different declarations. The Chhândogya and the Brihadâranyaka say that the departed soul of such a person reaches first the deity identified with the flame. Vide Chh. 5. 10. 1 and Brih. 6. 2. 15. The Brihadâranyaka in connection with another Vidyâ says that it reaches the air. Vide Brih. 5. 10. 1. The Kaushitaki Upanishad says that it reaches the world of fire. Vide Kau. 1. 3. The Mundaka says that it travels by the path of the sun. Vide Mu. 1. 2. 11. The question is whether these texts refer to different paths or are different descriptions of the same path, the path of the gods. The opponent holds that these texts refer to different paths to Brahmaloka. The Sutra refutes this view and says that all the texts refer to and give only different particulars of the same path, the path connected with deities beginning with that identified with the flame. Why? On account of its being well known from the Sruti texts that this is the path for all knowers of Brahman. "Those who know this (Panchâgni Vidyâ) and those who in the forest meditate with faith and penance, reach the deity identified with flame" etc. (Chh. 5. 10. 1) shows that this path connected with deities beginning with that of the flame belongs to all knowers of Brahman whatever be the Vidyâ through which they have attained that knowledge. Moreover, the goal attained, viz. Brahmaloka, being the same in all cases, and there being no justification for regarding the path as different on account of their being treated in different chapters, since some part of the path is recognized in all texts, we have to conclude that all the texts refer to the same path, but give different particulars, which have all to be combined for a full description of the path.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अर्चिरादिना तत्प्रथितेः ॥ १ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 नाना-विधो ब्रह्म-लोक-मार्गो यद् वा ऽर्चिरादिकः ॥  
 नानाविधः स्याद् विद्यासु वर्णनाद् अन्यथाऽन्यथा ॥ १ ॥  
@@ -33,7 +44,44 @@ REVERENCE TO THE HIGHEST SELF!
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(प्रथमे, अर्चिरादिकस्यैव ब्रह्मलोकमार्गताधिकरणे सूत्रम् - )  
+तृतीयपादे प्रथमाधिकरणमारचयति -  
+नानाविधो ब्रह्मलोकमार्गो यद्वाऽर्चिरादिकः ॥  
+नानाविधः स्याद्विद्यासु वर्णनादन्यथाऽन्यथा ॥ १ ॥  
+एक एवार्चिरादिः स्यान्नानाश्रुत्युक्तपर्वकः ॥  
+यतः पञ्चाग्निविद्यायां विद्यान्तरवतां श्रुतः ॥ २ ॥  
+ब्रह्मलोकमार्गश्छान्दोग्यबृहदारण्यकयोः पञ्चाग्निविद्यायामर्चिरादिकः पठितः - "तेऽर्चिषमभिसम्भवन्ति", "अर्चिषोऽहः" - इति । विद्यान्तरे तु वाय्वादिकः - "स वायुमागच्छति" इति । कौषीतकिनः पर्यङ्कविद्यायामग्निलोकादिकमामनन्ति - "स एतं देवयानं पन्थानमापद्याग्निलोकमागच्छति" इति । एवमन्यत्रापि द्रष्टव्यम् । तस्मात् - बहुविधो मार्गः ॥  
+इति प्राप्ते, ब्रूमः - अर्चिरादिक एक एव मार्गः । कुतः - पञ्चाग्निविद्यावाक्यशेषे पञ्चाग्निविद्याविदो विद्यान्तरोपासकांश्चोद्दिश्यार्चिरादिमार्गस्यैव पठितत्वात् । "य इत्थं विदुः, ये चेमेऽरण्ये श्रद्धां तप इत्युपासते, तेऽर्चिषमभिसम्भवन्ति" इति श्रुत्यन्तरोक्तानां वाय्वादीनां गुणोपसंहारन्यायेनार्चिरादिमार्गप्रवेशे सति तत्पूर्वत्वसम्भवात् । तस्मात् - अर्चिरादिमार्ग एक एव ॥
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+इहोत्क्रान्तस्य विदुषो देवयानः पन्था निरूप्यते । स च श्रुत्यन्तरेष्वनेकधा श्रूयते— ऽअथैतैरेव रश्मिभिरूर्ध्व आक्रमतेऽ इति क्वचित्, ऽतेऽर्चिषमभिसंभवन्ति अर्चिषोऽहःऽ इति क्वचित्, क्वचिच्च ऽस एतं देवयानं पन्थानमापद्याग्निलोकमागच्छतिऽ इत्यादि; तत्र किं परस्परभिन्ना एते पन्थानः, किं वा एक एवानेकविशेषण इति, भिन्नप्रकरणस्थत्वात्, एकदेशप्रत्यभिज्ञानाच्च संशयः ॥
+भिन्नप्रकरणस्थत्वाद्विन्नोपासनयोगतः । अनपेक्षा मिथो मार्गास्त्वरातोऽवधृतेरपि ॥
+गतीनामासां भिन्नोपासनशेषत्वात्, एकोपासनशेषत्वेऽपि पञ्चाग्निविद्यादौ भिन्नप्रकरणस्थत्वात्, ऽस यावत्क्षिप्येन्मनस्तावदादित्यं गच्छतिऽ इत्येकत्र क्षेप्यनिर्देशस्य विलम्बितमार्गान्तराभावसूचकत्वात्, ऽ एतैरेव रश्मिभिःऽ इत्यवधारणस्य पथ्यन्तरव्यवच्छेदकत्वात् परस्परानपेक्षा एवैते पन्थानः ब्रह्मलोकप्राप्त्युपायाः विकल्पेनेति प्राप्ते, उच्यते— एकत्वेऽपि पथोऽनेक पर्वसंगमसंभवात् । गौरवान्नैव नानात्वं प्रत्यभिज्ञानलिङ्गतः ॥
+किमेते रश्म्यहर्वायुसूर्यादयोऽध्वनः पर्वाणि सन्तोऽध्वना एकेन युज्यन्ते, आहो यथायथमध्वानमपि भिन्दन्तीति संदेहे अभेदोऽप्यध्वनो भागभेदोपपत्तौ गुणानुरोधेन प्रधानभेदकल्पनायोगात् कल्पनालाघवात् एकदेशप्रत्यभिज्ञानाच्च बह्वल्पपर्वमार्गाणां च विकल्पानुपपत्तेः आहवनीयादिवदभिन्नत्वेऽप्यध्वनो भिन्नशेषत्वोपपत्तेः पितृयाणेन चन्द्रगमनमपेक्ष्यापि देवयानेनादित्यगमनस्य त्वरावचनोपपत्तेः, एकस्य च वाक्यस्य रश्मिप्रापकत्वमार्गान्तरव्यवच्छेदकत्वायोगेनावधारणस्य रश्मिशब्दप्राप्तायोगव्यवच्छेदानुवादकत्वादेकस्यैवाध्वनो विशेषणान्येतानीति । अथैतद्विचारस्य प्रयोजनम्— गतिविशेषणानामर्चिराद्यध्वनि संनिवेशविशेषोऽधिकरणद्वयेन चिन्त्यते परस्परं च तयोर्विषयपाठक्रमात् क्रमः ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे मार्गविकल्पः, सिद्धान्ते मार्गैक्यमिति फलभेदः । अस्ति ब्रह्मलोकप्राप्तिहेतौ मार्गे श्रुतीनां विप्रतिपत्तिः । तत्र कचिद् ऽअथैतैरेव रश्मिभिरूर्ध्वमाक्रमतेऽ (छा. ८-६-५) इति रश्मिरूपो मार्गः श्रूयते । कचित् ऽतेऽर्चिषमभिसम्भवन्तिऽ (बृ. ६-२-१५) इत्यर्चिरादिरूपः । तत्र किं परस्परविभिन्ना एवैते मार्गा
+उर्तं नैकविशेषणयुक्त एक एवेति विशये प्रकरणभेदात् परस्परभिन्ना एवेति पूर्वः पक्षः । सिद्धान्तस्तु सर्वो हि ब्रह्मलोकप्रेप्सुरर्चिरादिनैकेन मार्गेण गन्तुमर्हति । कुतः, तत्प्रथितेः । तस्यार्चिरादिमार्गस्य पञ्चाग्निविद्याप्रकरणे ऽये चेमेऽरण्ये श्रद्धा तप इत्युपासते तेऽर्चिषमभिसम्भवन्तिऽ (छा. ५-१०-१) इति पञ्चाग्न्युपासकस्येवेतरस्यापि सगुणब्रह्मोपासकस्य प्रथितेः श्रुतत्वादित्यर्थः । न च प्रकरणभेदान्मार्गभेदः सर्वत्रार्चिराद्येकदेशप्रत्यभिज्ञानाद् गन्तव्यब्रह्मलोकाभेदाच्च । सर्वत्र सर्वविशेषणोपसंहारेणानेकविशेषणे एक एव मार्गे इत्यनवद्यम् ।
+पूर्वं सर्वत्रार्चिराद्येकदेशप्रत्यभिज्ञानाद् मार्गैक्यमुक्तम् । तद्वद् अग्रचनन्तरं वायुपाठप्रत्यभिज्ञानात् तत्रैव वायुर्निवेशायितव्य इति दृष्टान्तसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+सर्वोऽपि विद्वानर्चिरादिघटितेनैकेनैव मार्गेण गच्छति। पञ्चाग्निविद्याप्रकरणे ‘ये चेमेऽरण्ये श्रद्धा सत्यमित्युपासते तेऽर्चिषमेवाभिसंभवन्त्यर्चिषोऽहःऽ [छा०५।
+१०।१] इत्यादिश्रुत्या विद्यान्तरवतामपि तस्य मार्गस्य प्रथितेरुक्तत्वात् । तथा च रश्म्यहर्वायुसूर्यादयो यद्यपि सर्वे तत्तद्विद्याप्रकरणेषु नोक्तास्तथाऽपि घटकत्वेन गुणीभूतस्य रश्म्यादेर्भेदेन प्रधानस्य मार्गस्य भेदायोगात्कल्पनालाघवाद्वह्वल्पघटितमार्गाणामसमानबलत्वेन विकल्पासंभवात् ऽ एतैरेव ऽ [ छा० ८ ।
+६ । ५ ] इत्यादे रश्मिप्रापकत्वबोधकस्याप्यव्यवच्छेदकत्वे वाक्यभेदापत्या रश्मिशब्दप्राप्तस्य रश्म्ययोगव्यवच्छेदस्यानुवादकत्वात्क्षिपतोक्तेश्च पितृयाणावच्छिन्नचन्द्रगमनापेक्षिकत्वाद्विग्नोपासनाशेषत्वेऽपि भिन्नकर्मशेषाहवनीयादिवद्भूमेदे बाधकाभावाद्घटकैकदेशप्रत्यभिज्ञानाच्चैक एव देवयानमार्ग इति भावः ।
+( १ )
+५ ] ऽ यावद्वाचो गतं तत्रास्य यथाकामचारः ऽ [ छा० ।
+४ ] इत्यादिना च नामादीनामेवोपास्यत्वोक्त्या तदुपासनस्य ब्रह्मोपासनाद्विशेषं दर्शयति । ततश्च न तेषां ब्रह्मलोकाप्तिः फलं न वा ब्रह्मोपासकत्वमिति भावः ।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **सर्व इति ।**  
 तत्र प्रतिज्ञां विभजते -  
@@ -104,6 +152,11 @@ REVERENCE TO THE HIGHEST SELF!
 It has been explained that up to the beginning of the way, the departure is the same. About the way itself, however, different texts make different declarations. One passage describes it as constituted by the junction of the veins and rays, 'Then he mounts upwards by just those rays' (Cḥ. Up. VIII, 6, 5), Another passage describes it as beginning with light, 'They go to the light, from light to day' (Cḥ. Up. V, 10, 1). Another way is described, Kau. Up. I, 3, 'Having reached the path of the gods, he comes to the world of Agni.' Another, Br̥. Up. V, 10, 1, 'When the person goes away from this world, he comes to the wind.' Another again. Mu. Up. I, 2, 11, 'Free from passions they depart through the gate of the sun.' A doubt here arises whether these ways are different from each other, or whether there is only one road of which the different texts mention different particulars.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: It was stated that up to the point where the path (of the gods) starts, the order of departure from the body is similar. But the path itself is variously described in the various Upaniṣads. One course starts from the association of the nerves and rays: "Then he rises up along these very rays" (Ch. VIII. vi. 5). Another starts with the flame: "They reach (the deity identified with) the flame, from the flame (to the deity of) the day" (Bṛ. VI. ii. 15). There is another course stated in: "Reaching the path of the gods, he comes to the world of Fire" (Kau. I. 3). Yet another is: "When a man departs from this world, he reaches the air" (Bṛ. V. x. 1). Still another is: "Free from all contaminations they go by the path of the sun to where lives that Puruṣa, immortal and undecaying" (Mu. I. ii. 11). Now the doubt arises: Are these paths different from one another, or are they the same one with many features?
+</details>
+
 <details><summary>मूलम्</summary>
 
 आसृत्युपक्रमात् समानोत्क्रान्तिरित्युक्तम्। सृतिस्तु श्रुत्यन्तरेष्वनेकधा श्रूयते — नाडीरश्मिसम्बन्धेनैका ‘अथैतैरेव रश्मिभिरूर्ध्वमाक्रमते’ (छा. उ. ८। ६। ५) इति। अर्चिरादिकैका ‘तेऽर्चिषमभिसम्भवन्त्यर्चिषोऽहः’ (बृ. उ. ६। २। १५) इति। ‘स एतं देवयानं पन्थानमापद्याग्निलोकमागच्छति’ (कौ. उ. १। ३) इत्यन्या। ‘यदा वै पुरुषोऽस्माल्लोकात्प्रैति स वायुमागच्छति’ (बृ. उ. ५। १०। १) इत्यपरा। ‘सूर्यद्वारेण ते विरजाः प्रयान्ति’ (मु. उ. १। २। ११) इति च अपरा। तत्र संशयः — किं परस्परं भिन्ना एताः सृतयः, किं वा एकैव अनेकविशेषणेति ।
@@ -151,15 +204,27 @@ The pūrvapakshin embraces the former alternative, for the reason that those roa
 [^fn_223]: 382:1 The emphasis lies in the word 'eva,' i.e. 'just' or 'only,' which seems to exclude any stages of the way but those rays.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: When in such a predicament, the conclusion to be drawn is that these paths are certainly different on account of their occurring in different contexts and forming the appendages of diverse meditations. Moreover, the categorical assertion in, "Then along these very rays" (Ch. VIII. vi. 5), will be nullified if the flame etc. (of Bṛ. VI. ii. 15) are taken into consideration. Also the text about quickness, contained in, "He reaches the sun as quickly as it takes the mind to move from one object to another" (Ch. VIII. vi. 5), will be compromised. Therefore these paths must be different from one another.
+
+Vedāntin: To this we say,
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्र प्राप्तं तावत् — भिन्ना एताः सृतय इति, भिन्नप्रकरणत्वात् , भिन्नोपासनाशेषत्वाच्च। अपि च ‘अथैतैरेव रश्मिभिः’ (छा. उ. ८। ६। ५) इत्यवधारणम् अर्चिराद्यपेक्षायाम् उपरुध्येत, त्वरावचनं च पीड्येत — ‘स यावत्क्षिप्येन्मनस्तावदादित्यं गच्छति’ (छा. उ. ८। ६। ५) इति। तस्मादन्योन्यभिन्ना एवैते पन्थान इति। एवं प्राप्ते, अभिदध्महे —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 यत् तु भिन्न-प्रकरणत्वाद् भिन्ना गतय इति तत्र प्रकरण-भेद-मात्राद् एव गति-भेदो विद्या-भेदाद् वा, नाद्य इत्याह -  
 प्रकरणेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् अपरविद्यायाः फलावाप्तये देवयानं पन्थानमवतारयितुमुत्क्रान्तिः पूर्वपादे प्रत्यपादि; स इदानीं देवयानः पन्थाः प्रतिपाद्यत इत्याह-आसृत्युपक्रमादिति ॥ अनेकश्रुतिदर्शनात्संशयमुक्त्वा पूर्वपक्षमाह-तत्र प्राप्तं तावदिति ॥ प्रतिप्रकरणं विद्याभेदाद्गतीनामपि विद्यागुणत्वेन चिन्तयितव्ये सति गुणिभेदात् गुणभूतगतिभेद इत्यर्थः । गतिभेदे हेत्वन्तरमाह-अपि चेति ॥ २० उपासनाभेदेषूपास्यब्रह्मैक्यवत् गुणभूतगत्यैक्योपपत्तेः अर्चिरादिकैकैव गतिरित्याह-एवं प्राप्ते अभिदध्मह इति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -190,12 +255,21 @@ The pūrvapakshin embraces the former alternative, for the reason that those roa
 Why so?--'On account of its being widely known.' That road is known to all who possess knowledge. Thus the chapter of the vidyā of the five fires ('And those also who in the forest meditate on the True as faith,' &c., Br̥. Up. VI, 2, 15) expressly states that the road beginning with the light belongs to those also who practise other meditations.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+We assert that all who would reach Brahman have to proceed along the path starting from flame.
+
+Why so?
+
+"That being well known," that path being well known to all men of realization. Thus it is that in the text, "And those others as well who meditate with faith upon the Satya Brahman in the forest (reach the deity identified with flame)" (Bṛ. VI. ii. 15), occurring in a context dealing with the meditation on the five fires, we hear of the progress along the path starting from flame even in the case of those who practise other kinds of meditation.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अर्चिरादिनेति। सर्वो ब्रह्म प्रेप्सुः अर्चिरादिनैवाध्वना रंहतीति प्रतिजानीमहे। कुतः ? तत्प्रथितेः। प्रथितो ह्येष मार्गः सर्वेषां विदुषाम्। तथा हि पञ्चाग्निविद्याप्रकरणे — ‘ये चामी अरण्ये श्रद्धाँ सत्यमुपासते’ (बृ. उ. ६। २। १५) इति विद्यान्तरशीलिनामपि अर्चिरादिका सृतिः श्राव्यते ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **विद्येति ।**  
 नहि द्वितीय इत्याह -  
@@ -245,6 +319,11 @@ Why so?--'On account of its being widely known.' That road is known to all who p
 मार्ग-भेदे स्थानान्तरस्यापि योगात् तृतीय-स्थानोक्तिर्न स्याद् इत्यर्थः ।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+अर्चिरादिनेति; सर्वो ब्रह्म प्रेप्सुः अर्चिरादिनैवाध्वना रंहतीति प्रतिजानीमहे; कुतः ? तत्प्रथितेः; प्रथितो ह्येष मार्गः सर्वेषां विदुषाम्; तथा हि पञ्चाग्निविद्याप्रकरणे—"येऽचामी अरण्ये श्रद्धां सत्यमुपासते" इति विद्यान्तरशीलिनामपि अर्चिरादिका सृतिः श्राव्यते। स्यादेतत्—यासु विद्यासु न काचिद्गतिरुच्यते, तासु इयमर्चिरादिका उपतिष्ठताम्, यासु तु अन्या श्राव्यते, तासु किमित्यर्चिराद्याश्रयणमिति, अत्रोच्यते—भवेदेतदेवम्, यद्यत्यन्तभिन्ना एव एताः सृतयः स्युः; एकैव त्वेषा सृतिः अनेकविशेषणा ब्रह्मलोकप्रपदनी क्वचित् केनचिद्विशेषणेनोपलक्षितेति वदामः, सर्वत्रैकदेशप्रत्यभिज्ञानात् इतरेतरविशेषणविशेष्यभावोपपत्तेः; प्रकरणभेदेऽपि हि विद्यैकत्वे भवतीतरेतरविशेषणोपसंहारवत् गतिविशेषणानामप्युपसंहारः; विद्याभेदेऽपि तु गत्येकदेशप्रत्यभिज्ञानात् गन्तव्याभेदाच्च गत्यभेद एव; तथा हि—"ते तेषु ब्रह्मलोकेषु पराः परावतो वसन्ति" "तस्मिन्व-
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 सित्तान्दम्: इव्विदम् एऱ्पडुम्बोदु सॊल्गि ऱोम्; "अर्च्चिस् मुदलाऩदिऩाल्" ऎऩ्ऱु। पिरह्मत्तै यडैयविरुक्कुम् ऎवरुम् अर्च्चिस् मुदलाऩ मार्क्कमागत् ताऩ् पोगिऱार्गळ् ऎऩ्ऱु तीर्माऩिक्किऱोम्। एऩ्? “अदु पिरसित्तमाऩदिऩाल्" ऎल्ला उबासगर्गळुक्कुम् इन्द मार्क्कमल्लवा पिरसित्तम्? अप्पडिये, पञ्जाक्ऩि वित्यैयैच् चॊल्लुम् पिरगरणत्तिल् ‘ऎन्द इवर्गळुम् अरण्यत्तिल् सिरत्तैयैयुम् सत्यत्तैयुम् उबासिक्कि ऱार्गळो' (पिरुहत्।VI-२-१५) ऎऩ्ऱु वेऱु उबासऩै कळै सॆय्बवर्गळुक्कुम्गूड अर्च्चिस् मुदलाऩदाऩ मार्क्कमे सॊल्लप्पट्टिरुक्किऱदु।
@@ -268,12 +347,17 @@ That road, an objection is raised, may present itself to the mind in the case of
 This objection would be valid, we reply, if the various roads mentioned were entirely different; but as a matter of fact there is only one road leading to the world of Brahman and possessing different attributes; and this road is designated in one place by one attribute and in another place by another attribute. For this relation of attributes and what possesses attributes is established by the circumstance that we recognise, in all the passages quoted, some part of the road [^fn_224].
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: It may well be that in the case of those meditations where no course is mentioned, this course starting from flame will find its scope. But in the cases where other courses are mentioned, why should one resort to this course starting from flame?
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्यादेतत् — यासु विद्यासु न काचिद्गतिरुच्यते, तासु इयमर्चिरादिका उपतिष्ठताम्। यासु तु अन्या श्राव्यते, तासु किमित्यर्चिराद्याश्रयणमिति, अत्रोच्यते — भवेदेतदेवम् , यद्यत्यन्तभिन्ना एव एताः सृतयः स्युः। एकैव त्वेषा सृतिः अनेकविशेषणा ब्रह्मलोकप्रपदनी क्वचित् केनचित् विशेषणेनोपलक्षितेति वदामः, सर्वत्रैकदेशप्रत्यभिज्ञानात् इतरेतरविशेषणविशेष्यभावोपपत्तेः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ये चेत्यविशेष-श्रुतिर् अश्रुत-गति-विद्या-विषयेति मार्ग-भेदं शङ्कते -  
 स्याद् एतद् इति ।  
@@ -311,12 +395,17 @@ And if the chapters which mention the roads are different, we, as long as the me
 [^fn_224]: 383:1 Each passage mentions at least one of the stages of the road leading to the world of Brahman, and we thus conclude that the same road--of which the stations are the attributes--is meant everywhere.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: To this the reply is that this might have been so if these courses were totally disparate. As a matter of fact, however, this course leading to the world of Brahman is the same though possessed of diverse features and indicated in certain places through a few of these characteristics only. This is what we maintain. Since in all the descriptions, the particulars can be recognized as so many aspects of the same path, therefore these can be comprised in a single conception by considering them as inter-related in a successive series of attributes and substantives. Just as in the case of a meditation occurring in different contexts, the different aspects have to be collected into a single whole, similarly the characteristics of the path also have to be integrated. Although the meditations may differ, the path must be the same, since it is recognized that it is an aspect of the same path that is present in a particular case and since the goal to be reached is the same for all. Thus it is that in the different contexts the very same result, viz the attainment of the world of Brahman, is shown in the texts, "They attain perfection and live in those worlds of Brahman for a great many superfine years" (Bṛ. VI. ii. 15), "He lives there (in the world that is free from grief and cold) for eternal years" (Bṛ. V. x. 1), "He attains the same victory (everywhere) and the same pervasiveness that Brahman (Hiraṇyagarbha) has" (Kau. I. 4), "Those who attain this world of Brahman through Brahmacharya” (Ch. VIII. iv. 3). As for the contention that the categorical assertion in, “along these very rays”, (Ch. VIII. vi. 5), will be stultified if the path starting from flame be accepted, that creates little difficulty, since that text is meant merely to imply the attainment of the rays.footnote{To imply that a man dying even at night proceeds along the rays. Thus it denies only the possible non-attainment of the rays. It cannot also deny the progress through flame etc.} For a single word “very” cannot posit the attainment of the rays and also the rejection of the flame. Hence it is to be understood that this text merely emphasizes the connection with the rays. And the text about quickness (Ch. VIII. vi. 5) is not compromised even if the path starts from flame, for what is meant to imply is that in comparison with other goals, Brahman is reached more quickly; and this is just as one might say, “I shall reach here in a trice.” Moreover, the text, “They (i.e. the creatures averse to scriptural duties) do not proceed along either of these two paths” (Ch. V. x. 8), which enumerates a third state, shows that apart from the path of the manes there is only another path, viz that of the gods, which is divided into the stages of flame etc. Besides, in the Upaniṣadic texts that speak of the path as starting from flame, the stages in the path are quite a number, whereas they are few in other texts; and it is proper that the fewer should be made to fit in with the greater. It is from such considerations that it has been said, “The soul travels along the path starting from flame, for this is well known.”
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रकरणभेदेऽपि हि विद्यैकत्वे भवति इतरेतरविशेषणोपसंहारवत् गतिविशेषणानामप्युपसंहारः। विद्याभेदेऽपि तु गत्येकदेशप्रत्यभिज्ञानात् गन्तव्याभेदाच्च गत्यभेद एव। तथा हि — ‘ते तेषु ब्रह्मलोकेषु पराः परावतो वसन्ति’ (बृ. उ. ६। २। १५) ‘तस्मिन्वसन्ति शाश्वतीः समाः’ (बृ. उ. ५। १०। १) ‘सा या ब्रह्मणो जितिर्या व्युष्टिस्तां जितिं जयति तां व्युष्टिं व्यश्नुते’ (कौ. उ. १। ७) ‘तद्य एवैतं ब्रह्मलोकं ब्रह्मचर्येणानुविन्दति’ (छा. उ. ८। ४। ३) इति च तत्र तत्र तदेव एकं फलं ब्रह्मलोकप्राप्तिलक्षणं प्रदर्श्यते ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तथा हीति ।**  
 गन्तव्यैक्यं विवृणोति -  
@@ -328,6 +417,19 @@ And if the chapters which mention the roads are different, we, as long as the me
 यत्त्वित्यादिना ।  
 रात्रौ स्पष्ट-रश्म्य्-अभावाद् विदुषो रश्म्ययोग-प्राप्तौ तन्-निरासार्थम् एव कारो नान्य-व्यावृत्त्य्-अर्थः ।  
 यथा लौकिक-मार्गे विलम्बस् तथा अर्चिरादौ नेति त्वरा-वचनोपपत्तिर् इत्य् अर्थः ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वस्मिन्पादे उत्क्रान्तिर्निरूपिता । अस्मिन् पादे उत्क्रान्त्यनन्तरभाविनी अर्चिरादिमार्गप्राप्तिरिति अर्चिरादिमार्गविषयको विचारः क्रियत इति पादयोः पौर्वापर्यम् । अत्र भिन्नप्रकरणगतत्वे हेतुरुपासनैक्येऽपि मार्गवैलक्षण्याम्नानं यत्र वर्तते शाखाभेदेन तदभिप्रायः । ननूपासनैक्येऽपि मार्गवैलक्षण्येनाम्नानं न मार्गभेदसाधकम् । उपास्यगुणानामिव मार्गपर्वणामपि उपसंहार सम्भवादित्याशङ्क्य यत्रोपासनाभेदेन मार्गभेदान्नानं, तत्रोपसंहारस्य वक्तुमशक्यतया मार्गभेदो भवत्येवेत्यभिप्रायेणाह- भिन्नोपासनाशेषत्वाच्चेति । ननु, मार्गपर्वणामर्चिरादीनां सर्वत्र किञ्चित् किञ्चित् प्रत्यभिज्ञानात् ऐक्ये सति मार्गस्य उपसंहारो भविष्यतीति चेत्, न। उपासनाभेदे यस्यामुपासनायां यावन्ति मार्गपर्वाण्याम्नातानि, तावतामेव तत्राङ्गतया प्रत्यभिज्ञामात्रेण उपसंहारासम्भवात् । अन्यथा ब्रह्मण उपास्यगुणानामपि सर्वेषां सर्वत्र उपसंहारस्स्यात् । अवधारणमर्चिराद्यपेक्षायामुपरुध्येतेति । ऽअथैतैरेव रश्मिभिऽरित्यत्र केवलानां रश्मीनामूर्ध्वक्रमणहेतुत्वावगमात् पर्वान्तरोपसंहार एवकारो बाधितो भवेदिति भावः । अपि चायैतैरेव रश्मिभिरित्यत्र पर्वान्तरोपसंहारे विलम्बस्य तत्तत्पर्वप्राप्तिव्यवधानकृतस्यावश्यंभावात् ऽस यावत्क्षिप्येन्मनस्तावदादित्यं गच्छेऽदिति रश्मिप्राप्त्यनन्तरं झटित्यादित्यप्राप्तिवचनमप्यसङ्गतं भवेदित्याह- त्वरावचनं चेति । एवं सति यथैक एव ग्रामो मार्गभेदैर्यथायथं लोकै प्राप्यते, एवमेकोऽपि ब्रह्मलोको मार्गभेदेन प्राप्यो भविष्यतीति पूर्वपक्षाभिप्रायः । अयमत्र सिद्धान्ताभिप्रायः- ऽये चेमेऽरण्ये श्रद्धां सत्यमित्युपासते तेऽर्चिषमेवाभिसम्भवन्तीऽति सामान्यवचनेन सर्वासूपासनास्वर्चिरादिमार्गः प्रतिपाद्यते । तत्र यद्युपासनाविशेषेषु मार्गान्तरमङ्गीक्रियेत, तथासति एतस्य वचनस्य सङ्कोचः कल्पनीयस्स्यात् । अथवा तत्तन्मार्गेण सहास्य विकल्पोऽभ्युपगम्येत । न हि मार्गद्वयसमुच्चयो वक्तुं शक्यते । एकेनैव मार्गेण ब्रह्मलोकप्राप्तेस्सिद्धतया मार्गान्तरानपेक्षणात् । न च मार्गैक्यमुपगम्य सङ्कोचविकल्पयोः परिहारसम्भवे तयोरङ्गीकारो युक्तः । अपि च मार्गैक्यकल्पनायां लाघवानुसारिण्यां सत्यां गौरवग्रस्तं मार्गबहुत्वकल्पनमुचितम् । एवं च तत्राम्नानविशेषस्थले अर्चिरादिमार्गपर्वप्रत्यभिज्ञानम् ऐक्यावगमकमबाधितं भवति । न चात्र सर्वत्राम्नातानां ब्रह्मगुणानामुपसंहारे उपास्यगुणानन्त्यप्रसक्त्यानुष्ठानाशक्तिरिव तत्रतत्राम्नातानां क्वचिन्मार्गपर्वणामुपसंहारे अशक्तिरापद्यते । अपि च देवयानपितृयाणावध्वानावनुक्रम्य अथैतयोः पथोर्न कतरेण च न तानीमानि क्षुद्राण्यसकृदावर्तीनि भूतानि भवन्तीति मार्गद्वयभ्रष्ठानामधोगतिराम्नायते । तत्र यद्यर्चिरादिमार्गापेक्षया ब्रह्मलोकप्रापकं मार्गान्तरं उपगम्येत, तदा इदमपि वचनं पीडितं भवेत् । अतो विद्याविशेषेषु आम्नातानां पर्वविशेषाणामर्चिरादावन्तर्भावमुपगम्यैव समीचीनलोकप्रापकमार्गद्वित्वमाश्रयणीयम्। ते उपासकाः । तेषु ब्रह्मलोकेषु । ब्रह्मलोकान्तर्गतानां ब्रह्मविष्णुरुद्रादिभोगभूमीनां बहुत्वात्तदभिप्रायं बहुवचनम् । परास्संवत्सराः । प्रशंसायां मतुप् । प्रशस्तसंवत्सरशालि नः दीर्घजीविन इति यावत् । तस्य ब्रह्मणः परास्संवत्सराः जितिः जयः । व्युष्टिर्व्याप्तिः । अपि च यदि ब्रह्मलोकप्रापकं मार्गबहुत्वमुपगम्य विकल्पस्स्वीक्रियेत , तदा विकल्पस्वीकार एव न दोषावहः , अपि तु अथैतैरेव रश्मिभिरित्याद्यल्पपर्वमार्गेण सहानेकपर्यङ्कार्चिरादिमार्गस्य विकल्प उपगन्तव्य इति विकल्पे विषमशिष्टतापि प्रसक्ता भवतीत्याह-भूयांसि चेति ।
+इति अर्चिराधिकरणम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+साधारणवचनमश्रुतगतिकविद्याविषयं भविष्यतीत्याह- स्यादेतदिति ॥ अर्चिरादिमार्गविशेषणानामर्चिर्वाय्वादीनां गतिभेदेऽपि प्रत्यभिज्ञानादन्यान्या गतिरेव . न भूयत इत्याह—अत्रोच्यत इति ॥ यदुक्तं प्रकरणभेदादिति, तत्राह- प्रकरणभेदेऽपीति ॥ गन्तव्याभेदं विवृणोति - तथा हीति ॥ परावतो ब्रह्मणः पराः संवत्सरान् वसन्ति यावदायुर्ब्रह्मणस्तिष्ठन्तीत्यर्थः ।
+
+प्रकटार्थविवरणम् शाश्वतीः नित्याः; समाः संवत्सरान्; ब्रह्मणो हिरण्यगर्भस्य या जितिः सकललोकजयः; व्युष्टिः व्याप्तिः; तां लभते समानदेहतां प्राप्त इत्यर्थः । परोक्तमनूद्य दूषयति—यच्चैतैरेवेति ॥ रात्रौ स्पष्टरश्म्यनुपलम्भाद्रश्म्यनुसारित्वे प्राप्ते रात्रावपि मृत एतै रश्मिभिरेवोर्ध्वमाक्रमत इत्ययोगव्यवच्छेदार्थ एवकारः, नान्ययोगव्यवच्छेदार्थः । त्वरावचनस्य गतिमाह — त्वरावचनं त्विति ॥ अर्चिराद्यनेकविशेषणविशिष्टस्य मार्गस्यैकत्वे लिङ्गमाह—अपि चेति ॥ मार्गभेदे सति स्थानान्तरस्यापि संभवात्तृतीयस्थानोपदेशो न स्यादित्यर्थः । ननु पितृयाणातिरिक्त एक एव पन्थाः भवतु, तथापि अर्चिरादिनेति विशेषणं ^१किंकृतमित्याशङ्कयाह—भूयांसीति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -365,7 +467,7 @@ Nor does the regard paid by us to the statements about light and so on being sta
 यत्तु ‘एतैरेव’ इत्यवधारणम् अर्चिराद्याश्रयणे न स्यादिति, नैष दोषः, रश्मिप्राप्तिपरत्वादस्य। न हि एक एव शब्दो रश्मींश्च प्रापयितुमर्हति, अर्चिरादींश्च व्यावर्तयितुम्। तस्मात् रश्मिसम्बन्ध एवायमवधार्यत इति द्रष्टव्यम्। त्वरावचनं तु अर्चिराद्यपेक्षायामपि गन्तव्यान्तरापेक्षया शैघ्र्यार्थत्वात् नोपरुध्यते — यथा निमेषमात्रेणात्रागम्यत इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 पितृयाणातिरिक्त-मार्गैक्ये ऽपि किम् इत्य् अर्चिरादिनेति विशेषणम् इत्याशङ्क्याह -  
 भूयांसीति ।  
@@ -411,14 +513,67 @@ Moreover the passage, 'On neither of these two ways' (Kh. Up. V, 10, 8)--in teac
 अपि च ‘अथैतयोः पथोर्न कतरेणचन’ (छा. उ. ५। १०। ८) इति मार्गद्वयभ्रष्टानां कष्टं तृतीयं स्थानमाचक्षाणा पितृयाणव्यतिरिक्तमेकमेव देवयानमर्चिरादिपर्वाणं पन्थानं प्रथयति। भूयांस्यर्चिरादिसृतौ मार्गपर्वाणि, अल्पीयांसि त्वन्यत्र। भूयसां च आनुगुण्येन अल्पीयसां नयनं न्याय्यमित्यतोऽपि अर्चिरादिना तत्प्रथितेरित्युक्तम् ॥ १ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अयम् अर्थः एकत्वात् प्राप्तव्यस्य ब्रह्म-लोकस्याल्प-पर्वणा मार्गेण तत्-प्राप्तौ सम्भवन्त्यां बहु-मार्गोपदेशो व्यर्थः प्रसज्यते ।  
 तत्र चेतनस्या प्रवृत्तेः ।  
 तस्माद् भूयसां पर्वणाम् अविरोधेनाल्पानां तद् अनुप्रवेश एव युक्त इति ॥ १ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+अर्चिरादिना तत्प्रथितेः॥१॥  
+**भिन्नेति ।**  
+मार्गा अर्चिरादयो मिथः परस्परमनपेक्षा न त्वनेकविशेषणविशिष्ट एको मार्गः । कुतः? भिन्नप्रकरणत्वादिभिर्यत्र विद्यैक्येऽपि गतिविशेषेणाभेदो यथा पञ्चाग्निविद्यायां देवलोकादेस्तत्र भिन्नप्रकरणस्थत्वाद्विद्याभेदे तु भिन्नोपासनशेषत्वादिभिः ।
+
+**त्वरात इति ।**  
+स यावत्क्षिप्येन्मन इति वेगावगतेरित्यर्थः ।  
+एतद्व्याचष्टे –  
+गन्तव्यमिति ।  
+अवधृतेरित्येतद्विवृणोति –  
+अथैतैरिति ।  
+एकस्मिन् गन्तव्येऽनेकमार्गवैयर्थ्यमाशङ्क्याह –  
+विकल्पेरन्निति ।  
+एकत्वेऽपीति ।  
+पथो मार्गस्य नैव नानात्वम् ; कुतः? तस्यैकत्वेऽप्यनेकैर्गुणभूतैः पर्वभिरवच्छेदैर्वाय्वादिभिः संगमसंभवेन गुणानां प्रधानेन समुच्चयोपपत्तेः, मार्गभेदकल्पनायां च गौरवाद्, आदित्यादिबहुविशेषणानां च सर्वत्र प्रत्यभिज्ञानलिङ्गेन मार्गैक्यावगमादित्यर्थः ।  
+भिन्नप्रकरणस्थत्वं ब्रह्मवदेकत्वेऽप्यविरुद्धम्; भिन्नोपासनशेषत्वं च भिन्नोपासनकर्तृचैत्रवदविरुद्धम् ;एकमार्गस्यानेकस्यानेकपर्वसंभवं लोके दर्शयति –  
+सपर्वा हीति ।  
+भागिभेदकल्पना अवयविभेदकल्पना ।  
+यदुक्तमवधृतेरिति, तत्राह –  
+न चैकं वाक्यमिति ।  
+अनपेक्षतामिति ।  
+अर्चिराद्यनपेक्षतामित्यर्थः ।  
+विधिसामर्थ्येति ।  
+न खल्विति रश्मिभिरिति रश्मिसत्ताबोधसामर्थ्यसिद्धं रश्मीनामसंबन्धव्यवच्छेदं मार्गोऽनुवदति; निशायां रश्म्यभावशङ्कामपनेतुमित्यर्थः । यच्चोक्तम् त्वरात इति, तत्परिहारार्थं भाष्यं –  
+त्वरावचनं त्वर्चिराद्यपेक्षायामपि शैर्घ्यार्थत्वाद् नोपरुध्यत इति, तदनुपपन्नम्; पूर्वपक्षे शैर्घ्यस्यैवानपेक्षत्वसाधकत्वेनोपपादितत्वादतो व्याचष्टे –  
+न खल्विति ।  
+पथि भेदं पथो मार्गस्य भेदम् ।  
+अन्यतः कुतश्चिद्गन्तव्यादिति ।  
+स्वर्गादेरित्यर्थः । तत्र हि धूमादिमार्गेण गमनं, कदाचित्प्रबलकर्मभिः प्रतिबन्धाद्विलम्बेतापि न त्वत्र; आ प्रायणादुपासीनस्यान्त्यप्रत्ययावश्यम्भावात्, ततश्च गन्तव्यान्तरापेक्षया शैर्घ्यार्थत्वादिति भाष्यं व्याख्याताम् ।  
+भूयांसीति भाष्ये मार्गैक्यं किमित्यर्चिरादिनेत्युक्तं, न पुना रश्म्यादिनेति शङ्कोत्तरमिव भाति; तथा सति चातोऽपीत्युपरितनोऽपिशब्दो न सङ्गच्छेतेति मत्वा व्याचष्टे –
+
+**अयमर्थ इति ।**  
+त उपासकाः परा दीर्घाः समा यस्य स परावान् ब्रह्मा, तस्य पराः समावसन्ति तस्मिन्वसन्तीत्यन्या श्रुतिः, ‘‘सा ये’’ त्यन्या श्रुतिः । जितिर्जयः व्यष्टिर्व्याप्तिः । तद्य इति चापरा ब्रह्मचर्येणानुविन्दन्त्युपासते तेषामेव ब्रह्मलोकः प्राप्यत इति शेषः॥१॥  
+इति प्रथममर्चिराद्यधिकरणम्॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+चतुर्थाऽध्याये तृतीयः पादः ॥ अर्चिरादिना तत्प्रथितेः ॥१॥ भिन्नप्रकरणस्थत्वादिति श्लोकप्रतीकमुपादाय व्याचष्टे-  
+**मार्गा अर्चिरादय इति।**  
+आद्यहेतुमेकविद्याविषयत्वेन योजयति-  
+कुतः यत्र विद्यैक्येऽपीति।  
+द्वितीयादिहेतून्विद्याभेदविषयत्वेन योजयति-  
+विद्याहेतुभेदे त्विति।  
+त्वरां विवृणोति-  
+स यावत् क्षिप्येदिति।  
+गुणानां प्रधानेन समुच्चयोपपत्तेरिति। गुणानुरोधेन प्रधानभेदकल्पना न युक्तेति भावः।  
+अपिशब्दो न सङ्गच्छेतेति।  
+अपिशब्दस्य युक्त्यन्तरत्वद्योतकत्वादिति भावः ॥१॥  
+इति प्रथममर्चिराद्यधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अपि चेति ।**  
 मार्गैक्ये लिङ्गम् आह -  

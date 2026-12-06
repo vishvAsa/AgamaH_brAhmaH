@@ -15,12 +15,21 @@ title = "१० समानाधिकरणम्"
 19. In the same (Śākhā also) it is thus (i.e. there is unity of vidyā), on account of the non-difference (of the object of meditation).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+In the same Sâkhâ also (it is) like this (i.e. there is unity of Vidyâ), on account of the non-difference (of the object of meditation).
+
+समाने In the same Sâkhâ एवम् (it is) like this च also अभेदात् on account of non-difference.
+
+In the Agnirahasya in the Vâjasaneyi Sâkhâ there is a Vidyâ called Sândilya Vidyâ, in which occurs the passage, “Let him meditate on the Self which consists of mind” etc. (Sat. Br. Madhy. 10. 6. 3. 2). Again in the Brihadâranyaka, which belongs to the same Sâkhâ we have, “This Being identified with the mind” etc. (Brih. 5. 6. 1). Do these two passages form one Vidyâ, in which the particulars mentioned in either text are to be combined, or are they different Vidyâs? The Sutra says that they are one Vidyâ, since the object of meditation in both cases is the Self consisting of mind. The rule as regards the combining of particulars of a similar Vidyâ in the same Sâkhâ is the same as in the case of such Vidyâs occurring in different Sâkhâs. Therefore the Sândilya Vidyâ is one.
+</details>
+
 <details><summary>मूलम्</summary>
 
 समान एवं चाभेदात् ॥ १९ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 शाण्डिल्य-विद्या काण्वानां द्वि-विधैक-विधाऽथवा ॥  
 द्विरुक्तेर् एकशाखायां द्वे विद्ये इति गम्यते ॥ २१ ॥  
@@ -29,20 +38,125 @@ title = "१० समानाधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(दशमे शाण्डिल्यविद्यायाः समानताधिकरणे सूत्रम् - )  
+दशमाधिकरणमारचयति -  
+शाण्डिल्यविद्या काण्वानां द्विविधैकविधाऽथवा ॥  
+द्विरुक्तेरेकशाखायां द्वे विद्ये इति गम्यते ॥ २१ ॥  
+एका मनोमयत्वादिप्रत्यभिज्ञानतो भवेत् ॥  
+विद्याया विधिरेकत्र स्यादन्यत्र गुणे विधिः ॥ २२ ॥  
+काण्वानामग्निरहस्यब्राह्मणे शाण्डिल्यविद्या पठ्यते - "स आत्मानमुपासीत मनोमयं प्राणशरीरम्" इति । तथा - तेषामेव बृहदारण्यके सैव विद्या पठिता - "मनोमयोऽयम्पुरुषो भाःसत्यः" इति । तत्र पौनरुक्त्यभयाद्विद्याभेदः ॥  
+इति प्राप्ते, ब्रूमः - मनोमयत्वादिकस्य वेद्यस्वरूपस्य प्रत्यभिज्ञानादेकैव विद्या । न च – पुनरुक्तिः, एकत्र विद्यां विधायापरत्र तदनुवादेन सत्यत्वसर्वेशानत्वादिगुणानां विधातुं शक्यत्वात् । "अग्निहोत्रं जुहोति, दध्ना जुहोति" इत्यादिवत् । तस्मात् - एकविधैव शाण्डिल्यविद्या ॥
+</details>
+
+<details><summary>चित्सुखः - अधिकरणमञ्जरी (यान्त्रिक-पाठः)</summary>
+
+प्राणस्य वासोऽभिध्याने विधिराचमने न सः
+या विद्याग्निरहस्योक्ता बृहदारण्यकेऽपि सा
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+वाजसनेयिशाखायामग्निरहस्ये शाण्डिल्यविद्या पठ्यते । तत्र गुणा बहुतराः श्रूयन्ते— ऽस आत्मानमुपासीत मनोमयं प्राणशरीरं भारूपमाकाशात्मानं कामरूपिणं मनोजवं सत्यसंकल्पं सत्यधृतिं सर्वगन्धं सर्वरसं सर्वा दिशोऽनुप्रयान्तं सर्वमिदमभ्यात्तम् अवाक्यनादरम् ऽ ऽ यथा व्रीहिर्वा यवो वा ऽ इत्यादयः; बृहदारण्यके तु स्तोकाः— ऽमनोमयोऽयं पुरुषो भाः सत्यस्तस्मिन्नन्तर्हृदये यथा व्रीहिर्वा यवो वा स एष सर्वस्येशानः ऽ इत्यादयः । तत्र संशयः— किं भिन्ने विद्ये, उतैकेति ; एकस्यां शाखायामभ्यासात्समानगुणप्रत्यभिज्ञानाच्च । पूर्वत्र प्राप्ताचमनानुवादेनानग्नताचिन्तनं विधेयमित्युक्तम्, इह तु वाक्ययोः कस्य विधित्वम्, कस्य चानुवादत्वमित्यनिश्चयात् द्वयोरपि विद्याविधित्वम् ॥
+अधिकोक्तेः समोक्तेश्च गुणार्थत्वे निवारिते । विद्यानानात्वमभ्यासात्समिधो यजतीतिवत् ॥
+द्वयोर्विद्याविध्योरेकशाखागतयोरानर्थक्यं मा भूदिति समिदादिकर्मभेदवद्विद्याभेदः । न चैकमाम्नानं गुणविधानार्थम्, अपरं विद्याविधानार्थम् ; विशेषानवधारणात् । ऽअग्निहोत्रं जुहोतिऽ इत्यत्र हि निर्गुणविधिः कर्मोत्पत्त्यर्थः, ऽदध्ना जुहोतिऽ इत्यत्र सगुणो गुणविधानार्थ इत्यवधार्यते । नात्र ; उभयोरपि सगुणत्वात् । न च यत्रानुक्ता गुणा उच्यन्ते, तत्र गुणविधिः ; कामरूपत्वादेः सर्वेश्वरत्वादेश्चापुनरुक्तगुणस्योभयत्रापि पाठात् । एकस्य गुणविधानार्थत्वे चोभयत्र मनोमयत्वाद्याम्नानमनर्थकम् । न च विद्याप्रत्यभिज्ञानार्थम्, प्रधानाभिधानादपि तदुपपत्तेः । एवं प्राप्ते, अभिधीयते-
+भूयस्त्वं यत्र धर्माणां तत्र विद्या विधीयते । प्रत्यभिज्ञानदार्थ्यार्थं समानगुणकीर्तनम् ॥
+उभयत्रापि मनोमयत्वादिगुणविशिष्टशाण्डिल्यनामाङ्किता तावद्विद्या प्रत्यभिज्ञायते । तत्र विद्यानानात्वकल्पनायां गौरवम् । न चाभ्यासवैयर्थ्यम् ; एकत्रोत्पत्तेरन्यत्र गुणविधिष्टगुण्यनुवादेन गुणविधानात् । न च गुणिमात्राभिधानादेव प्रत्यभिज्ञासिद्धौ गुणानां पृथगुक्तिवैयर्थ्यम्; तस्याः प्रत्यभिज्ञादाढ्र्यार्थत्वात् । न चाविनिगमः; यत्र गुणा भूयांसो विधीयन्ते तत्र प्रधानविधिकल्पनात् । यथा— यत्र करितुरगपदातिप्रचयस्तत्र राजेति ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे विद्ययोर्भेदाद् गुणानुपसंहारः, सिद्धान्ते गुणोपसंहार इति फलभेदः । वाजसनेयशाखायामग्निरहस्ये शाण्डिल्यविद्या श्रूयते-ऽस आत्मानमुपासीत मनोमयं प्राणशरीरं भारूपम्ऽ इत्यादिना । तत्रैव बृहदारण्यके (५-६-१) पुनः सैव श्रूयते-ऽमनोमयोऽयं पुरुषो भास्सत्यऽ इति । तत्र किमग्निरहस्यबृहदारण्यकस्थयोर्विद्ययोर्भेद उतैक्यमिति विशये अनयोर्विद्ययोर्भेद इति पूर्वः पक्षः । सिद्धान्तस्तु यथा भिन्नासु शाखासु विद्यैक्यं गुणोपसंहारश्च भवति, एवं समाने च समानायामपि शाखायां भवितुं युक्तम् । कुतः, अभेदाद् उपास्यस्य मनोमयत्वादिगुणकस्योभयत्राप्यभेदेन प्रत्यभिज्ञानात् । एवं चाग्निरहस्ये विद्यां विधाय बृहदा-
+रण्यके तदनुवादेन सर्वेशानत्वादयो गुणा विधीयन्त इत्युभयत्र शाण्डल्यविद्यैक्यमिति सिद्धम् ।
+पूर्वेण दृष्टान्तसङ्गत्येदमाह -
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+आचमनस्य कर्ममात्राङ्गत्वेन कार्यतयाऽभिधानात्प्राणविद्यायामपि तत एव प्राप्तत्वादपूर्वमप्राप्तं प्राणस्यै पूर्वोत्तराचमनीयापोभि रनग्नताचिन्तनमेव विधीयते । अनृतोक्तिप्रतिषेधस्तु क्रत्वर्थतया न प्राप्तः किंतु पुरुषार्थतयेति क्रत्वर्थतया तद्विधानं युक्तम् । एवं चान्यत्रापि प्राणविद्यायां तदुपसंहर्तव्यमिति भावः ।
+[९]
+एकस्यामेव वाजसनेयिशाखायां शाण्डिल्यविद्यामधिकृत्याग्निरहस्यभाग ऽ आत्मानमुपासीत मनोमयं प्राणशरीरं भारूपमाकाशात्मानं कामरूपिणं मनोजवं सत्यसंकल्पं सत्यधृतिं सर्वगन्धं सर्वरसं सर्वा दिशोऽनुभूतं सर्वमिदमभ्यात्तमवाक्यनादरं यथा व्रीहिर्वा यवो वा ऽ इति । बृहदारण्यकभागे तु ऽ मनोमयोऽयं पुरुषो भाः सत्यस्तस्मिन्नन्तर्हृदये यथा व्रीहिर्वा यवो वा स एष सर्वस्येशानः सर्वस्याधिपतिः सर्वमिदं प्रशास्ति यदिदं किंच ऽ [ बृ० ५ ।
+न्तन्तरविधिस्तथाऽत्र विद्यानुवादेन गुणविधिर्न संभवतीति संगतं प्रत्याह-
+२ ] इत्यादिसंदर्भेण च्छान्दोग्ये द्युलोकादिप्रत्येकरूपव्यस्तस्य द्युलोकसूर्यादिसमुदायस्य समस्तस्य चोपास्यत्वं श्रुतिबलादिति प्रत्याह-
+१] इत्याद्यभ्युदयार्थाः प्रतीकोपासनाः समुच्चीयेरन्न वेति यथाकाममेव न तु नियमेन विकल्पेरंस्तासु साक्षात्काररूपैकफलवत्त्वाभावेन पूर्वोक्तहेतोर्युक्तरेभावात् ।
+
+समाने समसंख्याकगुणबोधकवाक्यद्वय एवैवं पूर्वपक्षः संभवति । प्रकृते तु यत्र भूयांसो गुणा उक्तास्तत्रैव तावद्गुणविशिष्टविद्याविधिरन्यत्र गुणमात्रविधिः । अन्यथा स्वल्पगुणवाक्ये विशिष्टविद्याविधेर्भूयोगुणवाक्ये गुणमात्रविध्यङ्गीकारे भूयोगुणानां प्रत्येकं विध्यावृत्तौ गौरवात् । स्वल्पगुणवाक्ये प्राप्तगुणान्तरविशिष्टगुणाभिधानं तु प्रत्यभिज्ञादार्ढ्याय । चो हेतौ । अतो विद्याभेदाभावादगुणोपसंहारोऽवश्यमिति भावः ।
+( १० )
+ऽआप एवेदमग्र आसुस्ता आपः सत्यमसृजन्त सत्यं ब्रह्म ब्रह्म प्रजापतिं प्रजापतिर्देवाꣳस्ते देवाः सत्यमेवोपासतेऽ [ बृ० ५।
+तस्येत्यनेन सत्यस्य ब्रह्मण एव प्राधान्येन परामर्शादादित्याक्षिरूपोभयायतनावच्छेदेनैव नामद्वयं चिन्त्यमिति शङ्कते-
+१ ] इत्यादि ‘एवं विद्वानग्निहोत्रं जुहोति’ [ छा० ५ ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 इहाभ्यासाधिकरण-न्यायेन पूर्वः पक्षः । द्वयोर् विद्या-विध्योर् एक-शाखा-गतयोरगृह्ममाण-विशेषतया कस्य को ऽनुवाद इति विनिश्चयाभावाद् अज्ञात-ज्ञापना-प्रवृत्त-प्रवर्तना-रूपस्य च विधित्वस्य स्व-रस-सिद्धेर् उभयत्रोपासनाभेदः । न च गुणान्तर-विधानायैकत्रानुवाद उभयत्रापि गुणान्तर-विधानोपलब्धेर् विनिगमनाहेत्व्-अभावात् समान-गुणानभिधान-प्रसङ्गाच् च । तस्मात् समिधो यजतीत्यादिवदभ्यासाद् उपासनाभेद इति प्राप्त उच्यते - ऐककर्म्यम् एकत्वेन प्रत्यभिज्ञानात् । न चागृह्यमाण-विशेषता । यत्र भूयांसो गुणा यस्य कर्मणो विधीयन्ते तत्र तस्य प्रधानस्य विधिर् इतरत्र तु तद् अनुवादेन कतिपय-गुण-विधिः । यथा यत्र छत्र-चामर-पताकाहास्तिकाश्वीय-शक्ती-कयाष्टीक-धानुष्ककार्पाणिक-प्रासिक-पदाति-प्रचयस्तत्रास्ति राजेति गम्यते न तु कतिपय-गज-वाजि-पदातिभाजि तद् अमात्ये, तथेहापि । न चैकत्र विहितानां गुणानाम् इतरत्रोक्तिरनर्थिका प्रत्यभिज्ञान-दार्ढ्यार्थत्वात् । अस्तु वास्मिन्नित्यानुवादो नह्य् अनुवादानाम् अवश्यं सर्वत्र प्रयोजनवत्त्वम् । अनुवाद-मात्रस्यापि तत्र तत्रोपलब्धेः । तस्मात् तद् एव बृहद्-आरण्यकेऽप्युपासनं तद् गुणेनोपसंहाराद् इति सिद्धम् ॥ १९ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+समान एवं चोभेदात् ॥१९॥  
+पूर्वत्र प्राप्ताचमनानुवादेनानग्नताचिन्तनं विधेयमित्युक्तम् , इह तु वाक्ययोः कस्य विधित्वं कस्य वानुवादत्वमित्यनिश्चयाद् द्वयोरपि विद्याविधित्वमिति पूर्वपक्षमाह –
+
+**इहेति ।**  
+अभ्यासाधिकरणन्यायमेव प्रकृते योजयति –  
+द्वयोरिति ।  
+निर्गुणे हि कर्मणि विहिते तदनु गुणो विधीयते , यथाऽग्निहोत्रं जुहोतीति विहितनिर्गुणकर्मानुवादेन दध्ना जुहोतीति दधिगुणः ।  
+शाण्डिल्यविद्याविध्योस्तूभयोरपि सगुणत्वान्नान्यतरस्यानुवादतेत्याह –  
+न च गुणान्तरेति ।  
+सगुणत्वेऽपि द्वयोर्वाक्ययोरन्यतरस्यानुवादत्वं भवति , यथा’’ऽऽग्नेयोऽष्टाकपालोऽमावास्यायां पौर्णमास्यां चाच्युतो भवती’’ति कालद्वयान्विताग्नेयविध्यन्तर्भावात् ‘‘यदाग्नेयोष्टाकपालोऽमावास्यायां भवति’’ इत्येककालाग्नेयवाक्यस्यानुवादता , न तथेह वाक्यद्वयार्थयोरितरेतरत्रान्तर्भाव इति गमयितुं गुणान्तरेत्यन्तरशब्दः । अग्निरहस्ये हि ‘‘स आत्मानमुपासीत मनोमयं प्राणशरीरं भारूपमाकाशात्मानम् कामरूपिणं मनोजवसं सत्यसकल्पं सत्यधृतिं सर्वगन्धं सर्वरसं सर्वा दिशोऽनुसंभूतं सर्वमिदमभ्यात्तमवाक्यनादरं” “यथा व्रीहिर्वा यवो वा’’ इत्यादयो बहुतरा गुणा आम्नाताः , आरण्यके तु ‘मनोमयोऽयं पुरुषो भाः सत्यस्तस्मिन्नन्तर्हृदये यथा व्रीहिर्वा यवो वा स एष सर्वस्य वशी’ इत्यादयः स्तोकाः । तत्र विशित्वादयो नाग्निरहस्ये , कामरूपित्वादयश्च नारण्यकेऽत इतरेतरानन्तर्भावान्नानुवादतेत्यर्थः ।  
+अपि चैकमार्गेण विधित्वेऽधिका एव गुणाः श्रूयेरन् , न तु समाना मनोमयत्वादयः , अतोऽप्युभयत्र विद्याविधिरित्याह –  
+समानगुणानभिधानेति ।  
+पूर्वपक्षं निरस्यति –  
+नेति ।  
+सिद्धान्तं प्रतिजानीते –  
+ऎककर्म्यमिति ।  
+ऎकविद्यमित्यर्थः ।  
+एकविद्यात्वे हेतुमाह –  
+एकत्वेनेति ।  
+उभयत्र मनोमयत्वादिगुणविशिष्टपुरुषप्रत्यभिज्ञानादित्यर्थः ।  
+ननु समानासमानगुणवत्तयोभयोरपि वाक्ययोरतुल्यत्वात् क्व विद्याविधिः ? क्व वा गुणविधिरिति ? न ज्ञायते , अत आह –  
+न चागृह्यमाणेति ।  
+हस्तिनां समूहो हास्तिकम् । अश्वानां समूहोऽश्वीयम् । शक्तियष्टिधनुःकृपाणप्रासाः प्रहरणानि येषां ते तथोक्ताः । ऋग्वेदे यजुर्वेदे च श्रूयमाणज्योतिष्टॊमस्य तावदेकत्र विधिरन्यत्र गुणविध्यर्थमनुवाद इति स्थिते क्व विधानमित्यनिर्णयप्राप्तौ यजुर्वेदे दीक्षणीयाद्यङ्गभूयस्त्वेन तत्रैव विधीयत इति सिद्धान्तितं भेदलक्षणे । एवमत्रापि धर्मभूयस्त्वादग्निरहस्ये विद्याविधिनिर्णय इत्यर्थः । यत्तु केशवेनोक्तं - सिद्धे कर्मण उत्पत्त्यैक्ये प्रयोगविधिः क्वेति वीक्षायामङ्गभूयस्त्वेन प्रयोगविधिस्तत्र निर्णीतः , अत्र पुनर्विद्योत्पत्त्यैक्यमेव न सिद्धमिति मुधा भूयस्त्वन्यायोपन्यासः - इति । तन्न ; यतोऽत्रापि प्रत्यभिज्ञया विद्यैक्ये सिद्धे क्वोत्पत्तिरिति निर्णीयते । न च - अङ्गभूयस्त्वं प्रयोगविधिनिर्णायकं नोत्पत्तिविधिनिर्णायकमिति – वाच्यम् ; उत्पत्तेः प्रयोगाऽविनाभूतत्वेन प्रयोगगमकादङ्गभूयस्त्वादुत्पत्तेरप्यनुमातुं युक्तत्वादिति ।  
+अनुवादमात्रस्यापीति ।  
+आग्नेयैककालत्वादिविषयस्येत्यर्थः । भाः प्रकाशात्मकाः सत्यः परमार्थः तस्मिन्मनोमयपदप्रकृतिभूतमनःशब्देन प्रस्तुते हृदयेऽन्तर्यथा व्रीह्यादिस्तथा तावत्प्रमाणः पुरुष आस्ते । स एव सर्वस्य वशीत्यादिलक्षणः ॥१९॥  
+इति दशमं समानाधिकरणम् ॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+समान एवं चाभेदात्॥१९॥  
+**ऋग्वेदे यजुर्वेदे चेति ।**  
+सामवेदे यजुर्वेदे च ज्योतिष्टोमः श्रूयत इति पूर्वमीमांसकैर्लिखितम् , इह तूदाहरणानास्थया ऋग्वेदे इत्युक्तम् । अथवा – सामवेद एव योनिग्रन्थोत्तराग्रन्थरूपसामाधारऋक्संहितावत्त्वादृग्वेदशब्देनोक्तः ।
+
+**सिद्धान्तितं भेदलक्षण इति ।**  
+शेषलक्षणे इति लेखनीये प्रमादाल्लेखकैर्भेदलक्षणे इति लिखितम् । तृतीयाध्याये हि वाक्यपादे भूयस्त्वेनोभयश्रुती (जै. सू. अ. ३ पा. ३ सू. १०) त्यधिकरणम् ।  
+प्रयोगविधिस्तत्र निर्णीत इति ।  
+उच्चैरृचा क्रियते उपांशु यजुषा उच्चैः साम्नेति वाक्यैः ऋग्वेदयजुर्वेदसामवेदैरनुष्ठाप्यानां कर्मणां क्रमादुच्चैष्ट्वोपांशुत्वोच्चैष्ट्वरूपाः स्वरा विहिताः । यस्मिन्वेदे यस्य कर्मणः प्रयोगविधिस्तत्कर्म तेन वेदेनानुष्ठाप्यते प्रयोगविधिमूलत्वादनुष्ठानस्य । अतो ज्योतिष्टोमस्य सामवेदे यजुर्वेदे च साधिकारविधिश्रवणे सति तस्मिन् कतरस्य वेदस्य स्वरो भवतीत्याकाङ्क्षायां यजुर्वेदस्य स्वर इति निर्णेतुमङ्गभूयस्त्वेन यजुर्वेदे प्रयोगविधिस्तस्मिन्नधिकरणे निर्णीत इत्यर्थः ।  
+प्रकृते विद्यैक्याऽसिद्धिदूषणं प्रत्याचष्टे –  
+यतोऽपीति ।  
+अङ्गभूयस्त्वं प्रयोगविधेरेव निर्णायकमुत्पत्तिविधिनिर्णयानुपयोगीति दूषणमनूद्य निराकरोति –  
+न चाङ्गभूयस्त्वमिति ।  
+अङ्गसाकल्यधीसापेक्षं प्रयोगविधिकल्पनं यत्राङ्गाबाहुल्यं तत्राङ्गसाकल्यधीर्भवति , न तु यत्राज्ञानामल्पीयस्त्वं तत्रापि । न हि महति तरुषण्डे कतिपयतरुहानेपि वनबुद्धिवत् पञ्चषट्तरुवृन्दे वनबुद्धिर्भवति। अतोऽङ्गभूयस्त्वं प्रयोगविधेरेव नियामकं नोत्पत्तिविधेरिति प्रकृतानुपयोगवाद्यभिप्रायः ।  
+प्रयोगाऽविनाभूतत्वेनेति ।  
+प्रयोगविधिव्याप्यस्य प्रयोगविधिसमव्याप्तमुत्पत्तिविधिं प्रत्यपि व्याप्यत्वमस्तीति भावः ॥१९॥  
+इति दशमं समानाधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 शाण्डिल्येन दृष्टा तन्नाऽम्नाङ्किता, अन्तर्-हृदये व्रीह्यादि-वत् सूक्ष्मस् तिष्ठतीत्य् अर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 इह तु वाक्ययोः कस्य विधित्वं कस्य वानुवादत्वम् इत्य् अनिश्चयाद् द्वयोर् अपि विद्या-विधित्वमाशङ्क्याह -  
 समान इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् समान एवं चाभेदात् ॥ विषयं दर्शयितुमुपक्रमते-वाजसनेयीति ॥ शाण्डिल्येन दृष्टा विद्येति तन्नाम्नांकिता चिह्निता। एकशाखाभ्यासात् प्रत्यभिज्ञानाच्च संशयमाह-तत्रेति ॥ पूर्वेत्र यथान्यतः प्राप्तस्याचमनस्याविधेयत्वादनग्नताचिन्तनं विधीयत इत्युक्तम्, तथान्यत्र [तथात्र] प्रकरणान्तरप्राप्तगुणवद्विज्ञानस्य अविधेयत्वादन्यद्विज्ञानं विधीयतामित्याह-किं तावत्प्राप्तमिति ॥ ननु प्रथमाधिकरणे पौनरुक्त्याभेदमाशङ्क्य विद्यैक्यमुक्तम्; तथात्राप्यस्त्वित्याशङ्कयाह-भिन्नासु हीति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -83,19 +197,24 @@ In the Br̥had-āraṇyaka again, which belongs to the same Śākhā, we read (V
 A doubt here presents itself whether these two passages are to be taken as one vidyā in which the particulars mentioned in either text are to be combined or not.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: In the Vājasaneyi branch, under the topic of the "secret knowledge of fire", there occurs a meditation stamped with the name of Śāṇḍilya (to whom it was revealed). In the course of this, we hear of such traits as, "He should meditate on the Self as identified with the mind, having the vital force as the body, and effulgence for appearance". In the same branch, the Bṛhadāraṇyaka, again, has this text, "This being, identified with the mind and resplendent (is realized by the Yogins) within the heart like a grain of rice or barley. He is the lord of all, the ruler of all, and He governs whatever there is" (Bṛ. V. vi. 1). The doubt arises here: Is it the same meditation and are all the traits found in the "secret knowledge of fire" and the Bṛhadāraṇyaka to be combined? Or are the meditations different and are the traits to be kept apart? What should be the conclusion?
+</details>
+
 <details><summary>मूलम्</summary>
 
 वाजसनेयिशाखायाम् अग्निरहस्ये शाण्डिल्यनामाङ्किता विद्या विज्ञाता। तत्र च गुणाः श्रूयन्ते — ‘स आत्मानमुपासीत मनोमयं प्राणशरीरं भारूपम्’ इत्येवमादयः। तस्यामेव शाखायां बृहदारण्यके पुनः पठ्यते — ‘मनोमयोऽयं पुरुषो भाःसत्यस्तस्मिन्नन्तर्हृदये यथा व्रीहिर्वा यवो वा स एष सर्वस्येशानः सर्वस्याधिपतिः सर्वमिदं प्रशास्ति यदिदं किञ्च’ (बृ. उ. ५। ६। १) इति। तत्र संशयः — किमियम् एका विद्या अग्निरहस्यबृहदारण्यकयोः गुणोपसंहारश्च, उत द्वे इमे विद्ये गुणानुपसंहारश्चेति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 अभ्यास-प्रत्यभिज्ञाभ्यां संशयम् आह -  
 तत्रेति ।  
 गुणान् उपसंहारोपसंहारौ पूर्वोत्तर-पक्षयोः फलम् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **वाजसनेयीति ।**  
 शाण्डिल्य-विद्यामुदाहरति -  
@@ -139,18 +258,25 @@ A doubt here presents itself whether these two passages are to be taken as one v
 The pūrvapakshin maintains that we have to do with two separate vidyās whose particulars cannot be combined. For otherwise, he argues, the text could not be cleared from the reproach of useless repetition. As long as we have to do with texts belonging to different Śākhās we can rebut the charge of useless repetition by pointing to the fact that the texts are read and known by separate classes of men; we can then ascertain the unity of the vidyās and combine the particulars mentioned in one text only with those mentioned in the others; so e.g. in the colloquy of the prāṇas. On the other hand, texts belonging to one and the same Śākhā cannot be freed from the reproach of tautology as the same persons study and know them, and passages occurring in different places cannot therefore be combined into one vidyā.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: The conclusion is that the meditations are different and the traits are not to be combined.
+
+Why?
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं तावत्प्राप्तम् ? विद्याभेदः गुणव्यवस्था चेति। कुतः ? पौनरुक्त्यप्रसङ्गात् — भिन्नासु हि शाखासु अध्येतृवेदितृभेदात् पौनरुक्त्यपरिहारमालोच्य विद्यैकत्वमध्यवसाय एकत्रातिरिक्ता गुणा इतरत्रोपसंह्रियन्ते प्राणसंवादादिषु — इत्युक्तम्। एकस्यां पुनः शाखायाम् अध्येतृवेदितृभेदाभावात् अशक्यपरिहारे पौनरुक्त्ये न विप्रकृष्टदेशस्था एका विद्या भवितुमर्हति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 पूर्वत्र प्राप्ताचमनानुवादेनानग्नताध्यान-विधिर् उक्तः । इह त्वेकशाखायां विप्रकृष्ट-देश-स्थ-वाक्ययोर् एकस्य विधित्वम् अन्यस्यानुवादत्वम् इत्य् अनिश्चयाद् द्वयोर् अपि विद्या-विधित्वम् इति प्रत्युदाहरणेन पूर्व-पक्षयति -  
 किं तावद् इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **किं तावद् इति ।**  
 सिद्धान्ते विद्यैक्ये ऽप्य् अपौनरुक्त्याद् गुणोपसंहार इति मत्वा विमृश्य पूर्व-पक्षयति -  
@@ -200,7 +326,7 @@ Nor can we make out a separate position for each of the texts of the latter kind
 न च अत्र एकमाम्नानं विद्याविधानार्थम् , अपरं गुणविधानार्थम् — इति विभागः सम्भवति। तदा हि अतिरिक्ता एव गुणा इतरत्रेतरत्र च आम्नायेरन् , न समानाः। समाना अपि तु उभयत्राम्नायन्ते मनोमयत्वादयः। तस्मात् नान्योन्यगुणोपसंहार इत्येवं प्राप्ते ब्रूमहे —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नचेति ।**  
 अग्निहोत्रं जुहोतीत्यत्र सिद्धं जुहोत्य्-अर्थम् अनूद्य दध्ना जुहोतीतिगुण-विधिवद् इहापि स्याद् इत्य् अपौनरुक्त्यम् आशङ्क्याह -  
@@ -243,12 +369,21 @@ But has it not been demonstrated above that the vidyās have to be held apart, a
 Tautology does not result, we reply, because the two passages may be understood to have each its particular meaning, one of them enjoining the vidyā, and the other the particulars of the vidyā.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+So that the contingency of repetition may not arise. Having considered the fact that the charge of repetition can be avoided by taking shelter under the plea that this repetition occurs owing to a difference among the students and the meditators in the different branches of the Vedas, it was determined that (despite this fact) the meditation is the same, and it was stated that the traits found in excess in one place are to be combined with the other traits (stated elsewhere) in connection with the anecdote of Prāṇa etc. But in the case of the same branch, this (kind of) avoidance of the charge of repetition becomes impossible owing to the absence of any difference among the students or meditators (of the very same branch), so that the meditations, occurring in remote contexts, cannot be the same. And it is not possible to make a division to the effect that one portion of the scripture is meant for prescribing meditation and the other for prescribing attributes; for in that case dissimilar new traits alone would have been mentioned in different places, whereas both similar and dissimilar traits, as for instance "identified with the mind", are prescribed at both the places. Hence the attributes are not to be combined reciprocally.
+
+Vedāntin: This being the position, we say: Just as it is proper that the meditation should be the same and the traits also should be combined in the different branches, so also it should be the case in the same branch, for the entity meditated on is nondifferent. We recognize that the very same Brahman is to be meditated on in both the places as possessed of the attributes of being "identified with the mind" etc. The entity to be meditated on determines the nature of the meditation; and when there is no difference in nature, we cannot assert that the meditations are different or that the attributes differ (and remain restricted) in consonance with the difference of the meditations.
+
+Opponent: Have we not to assert a difference of meditation in order to avoid the charge of repetition?
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा भिन्नासु शाखासु विद्यैकत्वं गुणोपसंहारश्च भवति एवमेकस्यामपि शाखायां भवितुमर्हति, उपास्याभेदात्। तदेव हि ब्रह्म मनोमयत्वादिगुणकम् उभयत्रापि उपास्यम् अभिन्नं प्रत्यभिजानीमहे। उपास्यं च रूपं विद्यायाः। न च विद्यमाने रूपाभेदे विद्याभेदमध्यवसातुं शक्नुमः। नापि विद्याऽभेदे गुणव्यवस्थानम्। ननु पौनरुक्त्यप्रसङ्गात् विद्याभेदोऽध्यवसितः; नेत्युच्यते, अर्थविभागोपपत्तेः — एकं हि आम्नानं विद्याविधानार्थम् , अपरं गुणविधानार्थम् — इति न किञ्चिन्नोपपद्यते ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **भिन्नास्व् इति ।**  
 यत् पुनरुक्तं, तद् विद्यान्तरम् इति न व्याप्तिः प्राण-पञ्चाग्न्यादि-विद्यासु व्यभिचारादित्याशङ्क्य शाखाभेदे पुनर्-उक्तिर् असिद्धेत्य्-उक्तमित्याह -  
@@ -265,7 +400,7 @@ Tautology does not result, we reply, because the two passages may be understood 
 सौत्रश्चकारोऽप्यर्थो व्याख्यातः । यत्र बहवो गुणाः श्रुतास् तत्र प्रधान-विधिर् अन्यत्र तद् अनुवादेन गुण-विधिर् इति निश्चयाद् अग्निरहस्ये प्रधान-विधिवद् उत्तरत्र गुण-विधिर् इति भावः ॥१९॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **एवम् इति ।**  
 उक्तम् अनूद्य सिद्धान्तयति -  
@@ -303,6 +438,15 @@ Tautology does not result, we reply, because the two passages may be understood 
 एकं हीति ।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् नन्वेकत्र विद्याविधानं एकत्र गुणविधानमिति अपौनरुक्त्यं भविष्यति । अतो न पौनरुक्त्यपरिहाराय विद्याभेदो वक्तव्य इत्याशङ्क्याह—न चात्रैकमिति ॥
+
+सिद्धान्तसूत्रं योजयति—यथा भिन्नास्विति ॥ पूर्वपक्षबीजमुत्थाप्य दूषयति—नन्वित्यादिना ॥ गुणान्तरविधानायाग्निहोत्राभ्यासवत् गुणान्तरविधानार्थे गुणविशिष्टगुणस्यानुवादस्य स्पष्टप्रत्यभिज्ञार्थत्वान्न विद्याभेद इति भावः ॥
+
+भाष्यम्
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 सित्तान्दम्: इव्विदम् एऱ्पडुम्बोदु सॊल्गि ऱोम्। वॆव्वेऱायुळ्ळ सागैगळिल् वित्यैक्कु ऒऩ्ऱायिरुक्कुम् तऩ्मैयुम्, कुणङ्गळुक्कु उबसम् हारमुम् ऎप्पडि इरुक्किऱदो, अप्पडिये ऒरे सागैयिलुम्गूड उण्डॆऩ्बदु न्यायम्, उबासिक्कप् पडुवदु वेऱुबडाददिऩाल्, मऩोमयत्वम् मुदलाऩ कुणङ्गळैयुडैय अदे पिरह्ममल्लवा इरण्डु इडङ्गळिलुम् वेऱुबडामल् उबास्यमाग अऱिगिऱोम्? वित्यैक्के स्वरूबम् उबासिक्कप्पडुवदु ताऩ्। स्वरूबत्तिल् वेऱ्ऱुमैयिल्लामैयिरुक्कुम् - पोदु वित्यैयिल् वेऱ्ऱुमैयॆऩ्ऱु तीर्माऩिक्क नम्माल् मुडियविल्लै। वित्यै वेऱुबडाद पोदु कुणङ् गळुक्कु वियवस्ताऩम् (तऩित्तऩियॆऩ्ऱु) ऎऩ्बदुम् इल्लै।
@@ -333,12 +477,19 @@ But in that case the Br̥had-āraṇyaka ought to mention only those points whic
 Not so, we reply. Only the repetition, in one passage, of what is already mentioned in the other passage enables us to recognise the vidyā. The Br̥had-āraṇyaka-passage, by mentioning some common qualities, first enables us to recognise the Sāṇḍilya-vidyā, and then teaches certain particulars with reference to the latter; how otherwise should we know that the Br̥.--passage is meant to enjoin particulars for the Sāṇḍilya-vidyā?
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: The answer is in the negative, for a division of purport is reasonable, inasmuch as it involves no illogicality to maintain that one of the texts is meant for prescribing meditation and the other for attributes.
+
+Opponent: If such be the case (i.e. if the Bṛhadāraṇyaka prescribes the attributes while the "secret teaching about fire" presents the entity to be meditated on), then what is not stated in the "secret teaching about fire" should alone have been stated in the Bṛhadāraṇyaka, as for instance, "He is the lord of all" etc. (Bṛ. V. vi. 1), and what is stated there, for instance, "identified with the mind" etc. should not have been stated here.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु एवं सति यदपठितमग्निरहस्ये, तदेव बृहदारण्यके पठितव्यम् — ‘स एष सर्वस्येशानः’ इत्यादि। यत्तु पठितमेव ‘मनोमयः’ इत्यादि, तन्न पठितव्यम् — नैष दोषः, तद्बलेनैव प्रदेशान्तरपठितविद्याप्रत्यभिज्ञानात्। समानगुणाम्नानेन हि विप्रकृष्टदेशां शाण्डिल्यविद्यां प्रत्यभिज्ञाप्य तस्याम् ईशानत्वादि उपदिश्यते। अन्यथा हि कथं तस्याम् अयं गुणविधिरभिधीयते ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 तुल्य-गुणोक्तिवैयर्थ्यमुक्तं स्मारयति -  
@@ -357,6 +508,11 @@ Not so, we reply. Only the repetition, in one passage, of what is already mentio
 प्रत्यभिज्ञानस्याकिञ्चित्करत्वम् आशङ्क्याह -  
 अन्यथेति ।  
 तस्यां बृहद्-आरण्यके गुण-विधानार्थम् अग्नि-रहस्योक्तायाम् इति यावत् । अयं गुण-विधिर् ईशानत्वादि-गुण-कथनम् इत्यर्थः ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वत्राचमनानुवादेन वासस्सङ्कल्पो विधेय इत्युक्तम् । इह तु कोपासनाविधिः, क्व गुणविधिरिति निर्धारणाभावादग्निरहस्यबृहदारण्यकयोरुभयत्रापि विद्याविधिरस्वीकर्तव्य इति भवेदेव तस्या भेद इति पूर्वपक्षोत्थानात् सङ्गतिः । इत्येवमादय इति । आदिपदेनाकाशात्मानं कामरूपिणं मनोजवं सत्यसङ्कल्पं सत्यधृतिं सर्वगन्धं सर्वरसं सर्वा दिशोऽनुप्रभूतं सर्वमिदमभ्यात्तमवाक्यनादरं यथा व्रीहिर्वा यवो वेत्यादि गृह्यते । अत्र बृहदारण्यकाग्निरहस्ययोर्मनोमयत्वादयः केचिद्गुणास्समाना एव । सत्यसङ्कल्पत्वादयोऽग्निरहस्ये, सर्वेशानत्वादयः बृहदारण्यके च विलक्षणाः आंम्नायन्त इति । ननु, समानगुणाम्नानं विद्याप्रत्यभिज्ञाद्वारैक्यसम्पादनार्थं भवेत् , तथा चाग्निरहस्यविहितोपासनानुवादेन बृहदारण्यके गुणविधिरिति चेन्न । विनिगमनाविरहेणोभयत्रापि विद्याविधेरावश्यकत्वात् । अपि चैकत्र विद्यानुवादेन गुणविध्युपगमे गुणानामनेकत्वेन वाक्यं भिद्येत । अतो न विद्यैक्यमिति भावः । अयमत्र सिद्धान्ताभिप्रायः - विनिगमनाविरहे हि उभयत्रापि विद्याविधिरिति स्यात् । न च सोऽस्ति । यत्र गुणभूयस्त्वं, तत्र प्रधानं, यत्र गुणानामल्पत्वं, तत्र न प्रधानमिति न्यायो हि लोकसिद्धः । तथा हि यत्र रथगजतुरगपदातिच्छत्रचामरादीनि बहून्यङ्गानि, तत्र राजेत्यध्यवस्यन्ति । यत्र तु तु-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -378,12 +534,17 @@ Not so, we reply. Only the repetition, in one passage, of what is already mentio
 Moreover, as in a passage which has a purpose of its own in so far as it teaches something not yet established, a reference to something already established is justified on the ground of its being a (so-called) nityānuvāda, we cannot overlook the recognition (of the identity of the passage with another one) which is rendered possible through that anuvāda. Hence, although the two passages belong to one and the same Śākhā, they yet constitute one vidyā only, and their particulars have to be combined into one whole.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: That is no defect, since it is with the help of that (similarity) alone that we recognize the identity of the meditation occurring elsewhere. For it is precisely through the presentation of similar traits that "the meditation of Śāṇḍilya" occurring remotely (in the "secret teaching about fire") is shown to be the same as the meditation here (in the Bṛhadāraṇyaka); and after establishing this fact, the Upaniṣad adds to that (earlier) meditation this injunction about attributes (in the Bṛhadāraṇyaka). Otherwise, how can it be said that this (text in the Bṛhadāraṇyaka) is by way of prescribing the attributes with regard to that (in the other place)? Moreover, when a sentence can be held to have served a purpose by presenting something that was not known earlier, the portion therein that presents something already known can be logically held to be merely a restatement of a known fact; thus the recognition of identity cannot be refuted on that score (of repetition). Hence the logical position here is that even though the two texts occur in the same branch of the Vedas, the meditation is the same, and the attributes are to be combined.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च अप्राप्तांशोपदेशेन अर्थवति वाक्ये सञ्जाते, प्राप्तांशपरामर्शस्य नित्यानुवादतयापि उपपद्यमानत्वात् न तद्बलेन प्रत्यभिज्ञा उपेक्षितुं शक्यते। तस्मादत्र समानायामपि शाखायां विद्यैकत्वं गुणोपसंहारश्चेत्युपपन्नम् ॥ १९ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अपि चेति ।**  
 अग्नि-रहस्योत्पन्नां विद्याम् अनूद्य विशिष्ट-गुणत्वेन बृहद्-आरण्यके तस्यां गुण-विधानमित्य् उक्तम् । इतश् च तुल्य-गुणोक्ति-प्राप्ता प्रत्यभिज्ञा नोपेक्षितव्येत्याह -  

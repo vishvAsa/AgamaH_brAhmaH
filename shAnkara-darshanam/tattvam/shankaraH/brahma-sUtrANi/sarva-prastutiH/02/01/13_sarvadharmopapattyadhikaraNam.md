@@ -15,19 +15,66 @@ title = "१३ सर्वधर्मोपपत्त्यधिकरण�
 37. And because all the qualities (required in the cause of the world) are present (in Brahman).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+After it has been ascertained that the Vedas have for their purport the conscious Brahman as the efficient and material cause of the universe, the teacher (Vyāsa) refuted the objections raised by others on such grounds as the difference between Brahman and the world. Now he concludes the subject mainly concerned with the establishment of his own point of view, before he commences the subject mainly concerned with demolishing the opposing points of view (B. S. II. ii). This philosophy based on the Upaniṣads is not to be cavilled at; for when this Brahman is accepted as the cause, all the characteristics of a cause, namely that Brahman is omniscient, omnipotent, and a great conjurer, fit in with It in the way already indicated.
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And because all attributes (required for the creation of the world) are possible (only in Brahman, It is the cause of the world).
+
+सर्व-धर्म-उपपत्ते : From the possibility of all attributes च and.
+
+This Sutra answers the objection that because Brahman is attributeless It cannot be the material cause of the world.
+
+Objection: Material cause is that which undergoes modification as the effect. Such a cause is generally seen to possess attributes in the world. Therefore an attributeless Brahman cannot be the material cause of the world, as it goes counter to our everyday experience.
+
+Answer: Though the material cause undergoes change to produce the effect, yet this can take place in two ways. An actual modification, as when milk turns into curds, or an apparent modification due to ignorance, as when a rope is taken for a snake. Therefore though in the attributeless Brahman an actual change is impossible, yet an apparent modification is possible owing to Its power of Mâyâ. Because of this power all the attributes required in the cause for such a creation are possible only in Brahman. Therefore Brahman is the material cause of this world, not through actual modification, but through apparent modification, and It is also the efficient cause of the world. Therefore the fact that Brahman is the cause of the world is established.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वधर्मोपपत्तेश्च ॥ ३७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
+
+(त्रयोदशे निर्गुणस्यापि ब्रह्मणः प्रकृतित्वाधिकरणे सूत्रम् - )  
+त्रयोदशाधिकरणमारचयति -  
+नास्ति प्रकृतिता यद्वा निर्गुणस्यास्ति, नास्ति सा ॥  
+मृदादेः सगुणस्यैव प्रकृतित्वोपलम्भनात् ॥ २५ ॥  
+श्रमाधिष्ठानताऽस्माभिः प्रकृतित्वमुपेयते ॥  
+निर्गुणेऽप्यस्ति जात्यादौ सा ब्रह्म प्रकृतिस्ततः ॥ २६ ॥  
+प्रकृतित्वं नाम कार्याकारेण विक्रियमाणत्वम् । तच्च लोके सगुण एव मृदादावुपलब्धम् । ततो न निर्गुणस्य ब्रह्मणः प्रकृतिता ॥  
+इति प्राप्ते, ब्रूमः - यद्यपि "प्रक्रियते विक्रियतेऽनया - इति प्रकृतिः" इति व्युत्पत्त्या विक्रियमाणत्वं प्रतियते । तथाऽपि तद्विक्रियमाणत्वं द्वेधा सम्भवति - क्षीरादिवत्परिणामित्वेन वा, रज्ज्वाादिवद्भ्रमाधिष्टानत्वेन वा । तत्र निर्गुणस्य परिणामित्वासंभवेऽपि भ्रमाधिष्ठानत्वमस्तु । दृश्यते तु निर्गुणे जात्यादौ भ्रमाधिष्ठानता । मलिनब्राह्मणं दृष्ट्वा 'शूद्रोऽयम्' इति भ्रान्तव्यवहारदर्शनात् । तस्मात् - निर्गुणमपि ब्रह्म प्रकृतिः - इति सिद्धम् ॥  
+इति श्रीमत्परमहंसपरिव्राजकाचार्य श्रीभारतीतीर्थमुनिप्रणीतायां वैयासिकन्यायमालायां द्वितीयाध्यायस्य प्रथमः पादः ॥ १ ॥  
+अत्र पादे आदितः  
+अधिकरणानि १३ ५३  
+सूत्राणि ३७ १७२
+</details>
+
+<details><summary>चित्सुखः - अधिकरणमञ्जरी (यान्त्रिक-पाठः)</summary>
+
+स्फुर्मायिनः परे सर्वे कारणानुगुणा गुणाः
+स्मृतिपादगता न्यायाः क्रमादेते त्रयोदश
+
+इति द्वितीयस्य प्रथमः पादः
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+निर्गुणस्य ब्रह्मणो जगदुपादानत्ववादिसमन्वयस्य, यन्निर्गुणं न तदुपादानम्, गन्धवत्- इति न्यायेन विरोधसंदेहे, भवतु विषमस्स्रष्टृत्वं पक्षपातेऽनेकान्तम्; न त्वनुपादानत्वे अगुणत्वम् ; मृदादेः सगुणस्यैव उपादानत्वोपलम्भात् । अगुणं ब्रह्म जगदुपादानं न युज्यते । ब्रह्म नोपादानम्, निर्गुणत्वात् गन्धवत्- इति प्राप्ते, अभिधीयते-भ्रमाधिष्ठानतोऽस्माभिः प्रकृतित्वमुपेयते । निर्गुणेऽप्यस्ति जात्यादौ सेति सव्यभिचारिता ॥ न हि मृदादेरपि तत्त्वतः परिणामोऽस्ति; तत्परिणामस्य घटादेः सत्त्वासत्त्वयोः स्वरूपधर्मत्वविकल्पाभ्यां तदनिर्वाच्यत्वस्य आरम्भणाधिकरणे निवेदितत्वात् । तस्मात् घटादिकल्पनाधिष्ठानत्वमेव मृदादेरप्युपादानत्वम् । तथा च जात्यादावपि अनित्यत्वापोहत्वाद्यध्यारोपात् अस्त्यधिष्ठानत्वमिति अनैकान्तिकं निर्गुणत्वमनुपादानत्वे ॥ इति श्रीमत्परमहंसपरिव्राजकाचार्य श्रीमदनुभवानन्दपूज्यपादशिष्यभगवदमलानन्दविरचिते शास्त्रदर्पणे द्वितीयाध्यायस्य प्रथमः पादः ॥ पूर्वास्मिन्पादे सांख्यादिभिः प्रधानपरत्वेन वेदान्तव्याख्यायामनुग्राहकत्वेन ये न्यायाः विलक्षणत्वादयः उपन्यस्यन्ते, ते परिहृताः । इदानीं वेदनिरपेक्ष्येण प्रधानादिसिद्धौ यान्यनुमानानि अभिधीयन्ते, तान्यस्मिन्पादे निरस्यन्ते ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 निर्गुणस्य ब्रह्मणो जगद्-उपादनत्व-वादि-वेदान्त-समन्वयो विषयः स किं यन् निर्गुणं तन्नोपादानं यथा रूपम् इति न्यायेन विरुध्यते न वेति सन्देहे, भवत्वीश्वरस्य विषम-सृष्टि-निमित्तत्वं तत्-प्रयोजकस्य कर्मणः सत्त्वात् , न तूपादानत्वं तद् व्यापकस्य सगुणत्वस्याभावाद् इति प्रत्युदाहरणेन प्राप्ते सिद्धान्त-सूत्र-तात्पर्यम् आह -  
 चेतनम् इति ।  
 विवर्तोपादानत्वं निर्गुणस्याप्यविरुद्धम् , अज्ञातत्वस्य भ्रमाधिष्ठानत्व-प्रयोजकस्य सत्त्वात् , सगुणत्वं त्वव्यापकं शब्दादि-गुणेषु नित्यत्वादि-भ्रम-दर्शनाद् इति भावः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 पूर्वाधिकरणे कर्म-वशाद् ईश्वरस्य विषम-सृष्टि-हेतुत्वमुक्तं तथापि तस्य सगुणत्वमुपादानत्वान्मृद्-आदिवदित्याशङ्क्याह -  
 सर्व-धर्मेति ।
@@ -59,12 +106,27 @@ title = "१३ सर्वधर्मोपपत्त्यधिकरण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(Brahman's being the cause of the world involves) either the possibility of the entire (Brahman being modified) or the violation of the scriptural statement that Brahman is without parts.
+
+कृत्स्न-प्रसक्तिः Possibility of the entire (Brahman being modified) निरवयवत्वशब्द-कोपः violation of the scriptural statement that Brahman is without parts वा or.
+
+If Brahman is without parts and yet the material cause of the world, then we have to admit that the entire Brahman becomes changed into this multiform world. So there will be no Brahman left, but only the effect, the world. Moreover, it would contradict the scriptural text that Brahman is immutable. If on the other hand it is said that the whole of It does not undergo modification, but only a part, then we shall have to accept that Brahman is made up of parts, which is denied by scriptural texts. In either case it leads to a dilemma, and so Brahman cannot be the cause of the world.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नास्ति प्रकृतिता यद्वा निर्गुणस्यास्ति, नास्ति सा ॥  
 मृदादेः सगुणस्यैव प्रकृतित्वोपलम्भनात् ॥ २५ ॥  
 श्रमाधिष्ठानताऽस्माभिः प्रकृतित्वमुपेयते ॥  
 निर्गुणेऽप्यस्ति जात्यादौ सा ब्रह्म प्रकृतिस्ततः ॥ २६ ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+फलं पूर्ववत् । यन्निर्गुणं तन्नोपादानं यथा गन्ध इति न्यायेन निर्गुणब्रह्मणो जगत्सर्गं ब्रुवन् समन्वयो विरुध्यते न वेति सन्देहे विरुध्यत इति पूर्वः पक्षः । सिद्धान्तस्तु जगत्कारणत्वसर्वज्ञत्वादयः कारणधर्मा ये विद्यन्ते, तेषां सर्वेषां पूर्वोक्तप्रकारेण ब्रह्मण्येवोपपत्तेर्ब्रह्मैव जगत्कारणमित्यर्थः । अयं भावः—यन्निर्गुणं तन्नोपादानमिति व्याप्तौ किं परिणामित्वाभावो व्यापक उत विवर्तोपादानत्वाभावः । नाद्यः, इष्टत्वात् । न द्वितीयः, आरोपितानित्यत्वोपादाने जात्यादौ व्यभिचारात् । अतो निर्गुणत्वेऽपि ब्रह्मणो न विवर्तजगदुपादानत्वं विरुद्धमिति । तस्मान्न कथमपि समन्वयविरोध इति सिद्धम् ।
+इत्थं मुमुक्षोः सम्यग्ज्ञानोत्पादके त्र्यन्तसमन्वये परपरिकल्पितमतनिरासन स्वपक्षः स्थापितः । अधुना मुमुक्षोर्निर्देषेऽद्वैतदर्शने निर्विचिकित्सप्रवृत्तिसिद्ध्ये परमतदूषणप्रधानः पादोऽयमारभ्यते । एवञ्च समन्वयविरोधनिरासेन स्वपक्षस्थापनपरप्रथमपादेनास्य परमतनिरासनपरस्य परपादस्योपजीव्योपजीवकभावः सङ्गतिः । ऽसर्वधर्मोपपत्तेश्चऽ (२.१.३७) इत्यनेन ब्रह्माणि कारणधर्माणामुपपत्तिरुक्ता । तेषां प्रधान एवोपपत्तिः किं न स्यादित्याक्षिप्य समाधीयत इत्याक्षेपलक्षणावान्तरसङ्गत्येदमधिकरणमारभते—
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -102,12 +164,19 @@ Now, before entering on a new chapter, whose chief aim it will be to refute the 
 Because, if that Brahman is acknowledged as the cause of the world, all attributes required in the cause (of the world) are seen to be present Brahman being all-knowing, all-powerful, and possessing the great power of Māyā,--on that account this our system, founded on the Upanishads, is not open to any objections.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+It is established that Brahman—conscious, one, and without a second—becomes the cause of the universe through a transformation that needs no extraneous help as in the case of milk etc., or of gods and others, without any external help. But an objection is being raised again with a view to placing the purport of the scriptures beyond cavil:
+
+Opponent: There arises the contingency of the whole of Brahman becoming transformed into creation, since It has no parts. Had Brahman been composite like the earth etc., one of Its parts could change while the other would remain intact. But Brahman is partless as is known from such Upaniṣadic texts as, “Partless, actionless, peaceful, faultless, taintless” (Śv. VI. 19), “Puruṣa is transcendental; He is coextensive with all that is external and internal and He is birthless” (Mu. II. i. 2), “This great, endless, infinite Reality is but pure Intelligence” (Bṛ. II. IV. 12), “This is that Self that is known as ‘Not this, not this’ ” (Bṛ. III. ix. 26), “Not gross, not minute” (Bṛ. III. viii. 8), and others which deny all distinctions. Accordingly, it being impossible to change partially, there arises the question of changing wholly, in which case you cut at the very root. And the instruction about seeing (i.e. the realization) of Brahman becomes useless since the created things can be seen without any special effort, and there remains no other Brahman outside these products. Besides, the texts about the birthlessness of Brahman will be violated. If, however, Brahman be accepted to be composite just for the sake of avoiding this difficulty, then this will militate against the texts cited above about the partlessness of Brahman. Furthermore, Brahman will become non-eternal if It has parts. Thus this theory cannot be substantiated from any point of view. This is the objection.
+</details>
+
 <details><summary>मूलम्</summary>
 
 चेतनं ब्रह्म जगतः कारणं प्रकृतिश्चेत्यस्मिन्नवधारिते वेदार्थे परैरुपक्षिप्तान्विलक्षणत्वादीन्दोषान्पर्यहार्षीदाचार्यः। इदानीं परपक्षप्रतिषेधप्रधानं प्रकरणं प्रारिप्समाणः स्वपक्षपरिग्रहप्रधानं प्रकरणमुपसंहरति। यस्मादस्मिन्ब्रह्मणि कारणे परिगृह्यमाणे प्रदर्शितेन प्रकारेण सर्वे कारणधर्मा उपपद्यन्ते ‘सर्वज्ञं सर्वशक्ति महामायं च ब्रह्म’ इति, तस्मादनतिशङ्कनीयमिदमौपनिषदं दर्शनमिति ॥ ३७ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **सर्वज्ञम् इति ।**  
 अत्र  
@@ -122,7 +191,27 @@ Because, if that Brahman is acknowledged as the cause of the world, all attribut
 इति श्री-वाचस्पति-मिश्र-विरचिते भगवत्-पाद-शारीरिक-भाष्य-विभागे भामत्यां द्वितीयस्याध्यायस्य प्रथमः पादः ॥ १ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+सर्वधर्मोपपत्तेश्च॥३७॥ निर्गुणब्रह्मणो जगदुपादानत्ववादिसमन्वयस्य यन्निर्गुणं न तदुपादानं गन्ध इवेति न्यायविरोधसंदेहे भवतु विषमस्रष्टृत्वं पक्षपातेनाव्याप्तमनेकान्तम् । साध्येन तु सगुणत्वे उपादानत्वमिति प्राप्ते विवर्ताधिष्ठानत्वमिहोपादानत्वम् । तच्च निर्गुणेऽप्यविरुद्धम् ; जात्यादावनित्यत्वाद्यारोपोपलब्धेरिति सिद्धान्तः । भाष्यकारेण सौत्रीं सर्वधर्मोपपत्तिं व्याकुर्वता सर्वज्ञत्वादयः कारणधर्मा ब्रह्मण्युपपद्यन्त इत्युक्तम् , तदयुक्तमिव ; न ह्येते लोके कस्यचित्कारणस्य धर्मा दृश्यन्ते , अत आह –
+
+**अत्रेति ।**  
+जडप्रेरकत्वं कुलालादौ दृष्ठं , ब्रह्मण्यपि नियन्तरि तेन भाव्यम् । तस्य सर्वप्रेरकत्वस्य श्रुतिसिद्धत्वादर्थात्सर्वज्ञत्वसिद्धिः । एवं सर्वशक्तित्वादौ योज्यम् । सर्वशक्तित्वेनोपादानकारणत्वमुपपादितम् । सर्वज्ञत्वेन निमित्तकारणं चेत्युपपादितमित्यर्थः । महामायाविषयीकृतत्वेन निर्गुणत्वादिप्रयुक्तसर्वानुपपत्तिशङ्काऽपास्तेत्यर्थः॥३७॥  
+इति त्रयोदशं सर्वधर्मोपपत्त्यधिकरणम्॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+सर्वधर्मेोपपत्तेश्च ॥ ३७ ॥  
+**निर्गुणेऽप्यविरुद्धमिति ।**  
+इदमत्र वक्तुं शक्यम्- ब्रह्मणो निर्गुणत्वमसिद्धम् सर्वज्ञत्वादिगुणकत्वात् तस्य निमित्तोपादानभावोपपादनार्थं सर्वज्ञत्वसर्वशक्तिकत्वयोः सर्वधर्मोपपत्तेश्चेत्यनेनैव सूत्रेण प्रतिपादनात् अन्योन्यधर्मांश्चाध्यस्येत्यादिभाष्यवाक्यैरपि तदनुमोदनाद् वस्तुतो धर्मिभिन्नं ज्ञानादिकं ब्रह्मणि नास्तीति चेत् न घटाद्युपादानेष्वपि वास्तवतद्भिन्नरूपादिगुणाऽसंप्रतिपत्तेः । तत्त्वतो ब्रह्मणि व्यावहारिकगुणत्वमपि नास्ति किं तु स्वरूपप्रकाश एव तत्तद्विषयोपरागेण तत्तज्ज्ञानत्वव्यपदेशमात्रमिति चेत्, न श्रुतिस्मृतिसिद्धसर्वज्ञत्वादिव्यवहारालम्बनया व्यावहारिकधर्मधर्मिभेद-कल्पनोपपत्तौ व्यपदेशमात्रत्वाभ्युपगमाऽयोगाज्जीवब्रह्मणोरिव ब्रह्मतज्ज्ञानयोरप्य-नादिविभागाङ्गीकारेण धर्मज्ञानएवागमापायिविषयोपरागप्रयुक्तावान्तरभेदकल्पनो-पपत्तेश्च । तथापि ब्रह्मणि प्रपञ्चगतरूपादिगुणो नास्तीति चेत् किं ततः । सगुणमेवेापादानमिति नियममातिष्ठमानस्य कुतार्किकस्य परितोषाय गुणवत्त्वमुपपादितमेव । न च तन्मतेऽप्यस्ति नियम: कार्यगतगुणतोपादानेन भाव्यमिति। द्व्यणुकेषु महत्त्वाभावात् । न च विशेषगुणविषयोऽयं नियमः । परिमाणादिव्यावृत्तविशेषगुणत्वाऽनिर्वचनात् । किं च निर्गुणस्य नोपादानत्वमिति परमतेऽपि नास्ति नियमः । प्रथमक्षणेऽस्यैव घटस्य रूपादिसमवायिकारण-त्वाभ्युपगमात् । उपादानशब्देन द्रव्यसमवायिकारणविवक्षायामप्रयोजकत्वादिति। तदेतत्सर्वमाचार्याणामपि हृदयस्थमेव पूर्वाधिकरणेषु विवर्तवादमनपेक्ष्यापि परिहारान्तरप्रतिपादनात् । किं तु सूत्रभाष्याद्यालोचनया स्फुटमिति कण्ठतो न प्रतिपादितम् ।  
+नित्यत्वाद्यारोपोपलब्धेरिति ।  
+ननु जातिर्नित्येति न प्रत्यक्षारोपोऽस्ति शब्दानुमानजारोपेषु न प्रातिभासिकविषयोत्पत्तिरस्ति अनित्यत्वारोपोपलब्धेरिति पाठेऽप्ययमेव दोषः । न हि घटे दृश्यमाने घटत्वं नष्टमिति प्रत्यक्षारोपः संभवति। नष्टे घटे तत्संभवेऽपि तत्र घटत्वस्य धर्मिणोऽनभिव्यक्त्या न तद्धर्मिको नष्टत्वारोपः प्रत्यक्ष इत्युपपद्यते । सत्यम् दशमस्त्वमसीति बोध्यस्येव यस्य सन्निहिते विषये नष्टत्वभ्रमः स व्यवस्थितविषयश्चेत्तस्य तद्गतजातिनष्टत्वभ्रमः सन्निहितजाति-धर्मिकः प्रत्यक्ष उपपद्यत इति तदभिप्रायमनित्यत्वारोपोपलब्धेरिति वचनम् । नित्यत्वेति पाठस्तु मिथ्यात्वेन ज्ञाननिवर्त्यायां जातौ शब्दानुमानजे नित्यत्वारोपेऽपि प्रातिभासिकविषयोत्पत्तिरस्तीति पक्षमाश्रित्य नेतव्यः । इदमुपलक्षणम् - रात्रौ दीपप्रभायां नीलोत्पलवर्णे रक्तवर्णत्वारोपः विभागे संयोगाभावत्वारोप इत्यादिकमप्युदाहरणं द्रष्टव्यम् ॥३७॥  
+इति त्रयोदशं सर्वधर्मोपपत्यधिकरणम् ॥  
+इति श्रीमद्भरद्वाजकुलजलधिकौस्तुभश्रीमदद्वैतविद्याचार्यश्रीविश्वजिद्याजि श्रीरङ्गराजाध्वरिवरसूनोरप्पयदीक्षितस्य कृतौ श्रीवेदान्तकल्पतरुपरिमले द्वितीयाध्यायस्य प्रथमः पादः॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **सर्वज्ञं सर्व-शक्तीति ।**  
 यद्यपि सर्वज्ञत्वं सर्व-शक्तित्वं च लोके कारण-धर्मत्वेनाप्रसिद्धं तथापि यो यस्य कर्ता स तस्य सर्वस्य ज्ञाता शक्तश् चेति प्रसिद्धम् , ईश्वरस्यपि सर्व-कर्तृत्व-श्रवणात् प्रसिद्ध्य्-अनुसारेणार्थान् निरतिशय-सर्वज्ञत्वं सर्व-शक्तित्वं च सिध्य्-अतीत्यभिसन्धायाह -  
@@ -133,7 +222,7 @@ Because, if that Brahman is acknowledged as the cause of the world, all attribut
 इति श्रीमत्परमहंस-परिव्राजकाचार्य-श्री-गोविन्दानन्द-भगवत्-पाद-कृतौ शारीरक-मीमांसाव्याख्यायां भाष्य-रत्न-प्रभायां द्वितीयस्याध्यायस्य प्रथम-पादः समाप्तः ॥१॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **चेतनमित्यादिना ।**  
 निर्गुणस्य ब्रह्मणो जगद्-उपादानत्व-वादि-समन्वयो विषयः । स किं यन् निर्गुणं न तद् उपादानं यथा गन्ध इति न्यायेन विरुध्यते न वेति पूर्ववद् एव सन्देहे वृत्तम् अनूद्य सङ्गतिमाह -  
@@ -162,6 +251,12 @@ Because, if that Brahman is acknowledged as the cause of the world, all attribut
 यस्मादित्यस्यापेक्षितं पूरयन्पादार्थमुपसंहरति -  
 तस्माद् इति ।  
 स्मृति-न्याय-विरोधः समन्वयस्य नास्तीति सिद्धम् इति वक्तुम् इति-शब्दः ॥ ३७ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+स्वपक्षव्यवस्थापनोपसंहाररूपत्वात् पादान्ते सङ्गतिः । निर्गुणं ब्रह्म जगत उपादानमिति वद्वेदान्तवाक्यं यन्निर्गुणं, तन्नोपादानं, यथा रूपादीति तर्कबाध्यं न वेति सन्देहे अस्य तर्कस्याभासत्वाभावात् बाध्यमेवेति शङ्कोपसंहारव्याजेन निराक्रियते-परमात्मनो निर्गुणत्वमसिद्धम् । कर्तृत्वोपयोगिसर्वज्ञत्त्वादिधर्मवत्त्वादुपादानत्वोपयोगिशक्तिरूपप्रपञ्चसूक्ष्मावस्थाश्रयत्वात् । परमार्थतो निर्गुणस्यापि मायोपाधिक़ास्सर्वेऽपि गुणास्सम्भाविता एव । तदिदमाह-सर्वज्ञं सर्वशक्ति महामायं चेति । अपि च यन्निर्गुणं, तन्नोपादानमिति तर्कोऽप्रयोजकः । प्रथमक्षणे निर्गुणस्यापि द्रव्यस्य स्वगुणान् प्रति उपादानत्वोपगमात् । न च द्रव्योपादानस्यैव सगुणत्वमिति नियमः । तार्किकद्रव्यपरिभाषाया एव निर्मूलत्वात् । निर्गुणे ऽपि शब्दे ह्रस्वत्वाद्यारोपदर्शनेन विवर्तोपादानत्वे सगुणत्वस्य सर्वथा अनपेक्षत्वाच्च ।
+॥ इति सर्वधर्मोपपत्त्यधिकरणम् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

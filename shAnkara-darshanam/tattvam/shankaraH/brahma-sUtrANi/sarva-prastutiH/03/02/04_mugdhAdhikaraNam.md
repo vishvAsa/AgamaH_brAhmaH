@@ -15,12 +15,21 @@ title = "०४ मुग्धाधिकरणम्"
 10. In him who is senseless (in a swoon, &c.) there is half-union; on account of this remaining (as the only possible hypothesis).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+In a swoon (there is the) partial attainment of the state of deep sleep, as that is the only alternative left.
+
+मुग्धे In a swoon अर्धसंपत्तिः partial attainment of the state of deep sleep परिशेषात् as the only alternative left.
+
+The question of swoon is taken up for discussion. There are only three states of a soul while living in the body—waking, dream, and deep sleep. Its fourth state is death. The condition of swoon cannot come in as a fifth state, as no such state is known. So what is it? Is it a separate state of the soul, or is it but one of these states? It cannot be waking or dream, for there is no consciousness or experience of anything. It is not deep sleep, for that gives happiness, which swoon does not. Nor is it death, for the soul returns to life. So the only alterative left is that in a swoon the soul partially attains the state of deep sleep, inasmuch as there is no consciousness in that state and it returns to life, and partially that of death, as is seen from the soul's experience of misery and pain in that state resulting in distorted face and limbs. It is a separate state, though it happens occasionally, and the reason why it is not considered a fifth state is because it is a mixture of the other two states.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मुग्धेऽर्धसम्पत्तिः परिशेषात् ॥ १० ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 किं मूर्छैका जाग्रद्-आदौ किंवाऽवस्थान्तरं भवेत् ॥  
 अन्याऽवस्था न प्रसिद्धा तेनैका जाग्रदादिषु ॥ ७ ॥  
@@ -29,15 +38,84 @@ title = "०४ मुग्धाधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(चतुर्थे मूर्छाया अवस्थान्तरताधिकरणे सूत्रम् - )  
+चतुर्थाधिकरणमारचयति -  
+किं मूर्छैका जाग्रदादौ किंवाऽवस्थान्तरं भवेत् ॥  
+अन्याऽवस्था न प्रसिद्धा तेनैका जाग्रदादिषु ॥ ७ ॥  
+न जाग्रत्स्वप्नयोरेका द्वैताभानान्न सुप्तता ॥  
+मुखादिविकृतेस्तेनावस्थाऽन्या लोकसंमता ॥ ८ ॥  
+जाग्रत्स्वप्नसुषुप्तिभ्योऽन्यस्या अवस्थाया अप्रसिद्धत्वान्मूर्छाया जाग्रदादावन्तर्भावः ॥  
+इति प्राप्ते, ब्रूमः - परिशेषादवस्थान्तरमभ्युपेयम् । न तावज्जाग्रत्स्वप्नयोरन्तर्भावः द्वैतप्रतीत्यभावात् । नापि सुषुप्तौ, विलक्षणत्वात् । सुप्तः पुमान्प्रसन्नवदनः समश्वासो निष्कम्पशरीरो भवति, मूर्छितस्तु विकृतमुखो विषमश्वासः शरीरकम्पादियुक्तः । यद्यपि जाग्रदादिवद्दैनन्दिनत्वाभावान्न मूर्छाया बालकादिषु प्रसिद्धिरस्ति, तथाऽपि कादाचित्कीं मूर्छावस्थां विज्ञाय वृद्धाश्चिकित्सन्ते । तस्मात् - अन्येयमवस्था ॥  
+तदेवमधिकरणचतुष्टयेन त्वम्पदार्थः शोधितः । तत्र स्वप्नसृष्टेर्मिथ्यात्वेन सुखदुःखकर्तृत्वाद्यवभासेऽपि जीवोऽसङ्ग एवेति शोधितम् । सुषुप्तौ ब्रह्मैक्येन तदेवासङ्गत्वमनुभावितम् । तस्यैव पुनः प्रतिबोधेनानित्यत्वाशङ्का निराकृता । मूर्छाविचारेण श्वासादिसर्वव्यवहारलोपेऽपि मरणे जीवनाशो नाऽऽशङ्कनीयः इति दर्शितम् ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे मूर्च्छातिरेकार्थं न पृथक् प्रयतितव्यं, सिद्धान्ते तु प्रयतितव्यमिति फलभेदः । अत्र मूर्च्छावस्था सुषुप्त्यन्तर्गता, उतातिरिक्तेति सन्देहे सुषुप्त्यन्तर्गतेति पूर्वः पक्षः । सिद्धान्तस्तु न तावत् स्वप्नजागरिते मूर्छावस्था, तत्र ज्ञानाभावात् । नापि मरणावस्था, प्राणोष्मणोः सत्त्वात् । नापि सुषुप्तिः, भयानकं-वदनवत्त्वादिलक्षणभेदात् । किन्तु परिशेषात् प्रसक्तस्य प्रतिषेधेऽन्यत्राप्रसङ्गाच्छिष्यमाणे वस्तुनि यः संप्रत्ययः स परिशेषः, तस्माद् । मुग्धे मुग्धिर्मूर्च्छावस्था तदवस्थापन्ने विशेषविज्ञानराहित्यादिनार्धेन (सुषुप्ति)धर्मजातेन मूर्च्छावस्थायाः सम्पन्नत्वादर्धेन कम्पनादिना मरणावस्थाधर्मजातेन च युक्तत्वादर्धसम्पत्तिर्मूर्च्छावस्था सुषुप्तिव्यतिरिक्तैवेत्यनवद्यम् ।
+५ उभयलिङ्गाधिकरणम्
+इत्थं चतुर्भिरधिकरणैरुद्देश्यत्वेन प्रथमजिज्ञास्यं त्वंपदार्थं स्वप्रकाशचिदेकरसं सर्वावस्थाविनिर्मुक्तं निर्विशेषं संशोध्य तज्जिज्ञासोपरमानन्तरमवसरसङ्गत्या विधेयत्वेन जिज्ञास्यं तत्पदार्थं शोधयितुं पादशेषमारभमाणो मूर्च्छावस्थाया विरुद्धसुषुप्तिमरणावस्थोभयधर्मवत्त्ववेद् ब्रह्मणोऽप्युभयरूपत्वं भवतीति दृष्टान्तावान्तरसङ्गत्येदमाह——
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+मूर्च्छिते विशेषविज्ञानात्करालवदनत्वगात्रकम्पादिकर्मेन्द्रियव्यापारसत्त्वाच्च ज्ञानकर्मेन्द्रियव्यापारोपरमावच्छिन्नायाः प्रागुक्तब्रह्मावस्थानरूपायाः संपत्तेरर्धावस्था मूर्च्छा न सुषुप्तिः । अत एव न स्वप्नजागराविति परिशेषादवस्थान्तरमित्यर्थः । सति चावस्थान्तरत्वे सुषुप्तेरिव तस्यापि प्रविलयार्थं पृथक्प्रयतनीयं समाधाविति प्रयोजनम् ।
+(४)
+निर्विशेषब्रह्मण्यर्धसंपत्तिरुक्ता तत्र निर्विशेषत्वस्य सविशेषत्वेन विरुद्धत्वान्न च सविशेषत्वं मिथ्याश्रुतिप्रमितत्वादिति प्रत्याह-
+१० ] इति छन्दोगाः ऽ तस्याग्निरेवाग्निः समित्समिद् ऽ [ बृ० ६।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 विशेष-विज्ञानाभावान् मूर्च्छा जागर-स्वप्नावस्थाभ्यां भिद्यते पुनरुत्थानाच् च मरणावस्थायाः । अतः सुषुप्तिर् एव मूर्च्छा विशेष-ज्ञानाभावाविशेषात् । चिरानुच्छ्वासवेपथुप्रभृतयस्तु सुप्तेर् अवान्तर-प्रभेदाः । तद् यथा कश्चित् सुप्तोत्थितः प्राह सुखम् अहम् अस्वाप्सं लघूनि मे गात्राणि प्रसन्नं मे मन इति, कश्चित् पुनर् दुःखम् अस्वाप्सं गुरूणि मे गात्राणि भ्रमत्य्-अनवस्थितं मे मन इति । न चैतावता सुषुप्तिर्भिद्यते । तथा विकारान्तरे ऽपि मूर्च्छा न सुषुप्तेर्भिद्यते । तस्माल् लोक-प्रसिद्ध्य्-अभावान् नेयं पञ्चम्यवस्थेति प्राप्तम् । एवं प्राप्त उच्यते यद्यपि विशेष-विज्ञानोपशमेन मोह-सुषुप्तयोः साम्यं तथापि नैक्यम् । नहि विशेष-विज्ञान-सद्-भाव-साम्य-मात्रेण स्वप्न-जागरयोरभेदः । बाह्येन्द्रिय-व्यापार-भावाभावाभ्यां तु भेदे तयोः सुषुप्त-मोहयोर् अपि प्रयोजन-भेदात् कारण-भेदाल् लक्षण-भेदाच् च भेदः । श्रमापनुत्त्यर्था हि ब्रह्मणा सम्पत्तिः सुषप्तम् । शरीरत्यागार्था तु ब्रह्मणा सम्पत्तिर् मोहः । यद्यपि सत्य् अपि मोहे न मरणं तथाप्य् असति मोहे न मरणम् इति मरणार्थो मोहः । मुसल-सम्पातादि-निमित्तत्वान् मोहस्य श्रमादि-निमित्तत्वाच् च सुषुप्तस्य मुख-नेत्रादि-विकार-लक्षणत्वान् मोहस्य प्रसन्नवदनत्वादि-लक्षण-भेदाच् च सुषुप्तस्यासुषुप्तस्य त्ववान्तर-भेदे ऽपि निमित्त-प्रयोजन-लक्षणा-भेदाद् एकत्वम् । तस्मात् सुषुप्त-मोहावस्थयोर् ब्रह्मणा सम्पत्तावपि सुषुप्ते यादृशी सम्पत्तिर् न तादृशी मोह इत्य् अर्ध-सम्पत्तिर् उक्ता । साम्यवैषम्याभ्यामर्धत्वम् । यदा नैतद्-अवस्थान्तरं तदा भेदात् तत्-प्रविलयाय यत्नान्तरमास्थेयम् । अभेदे तु न यत्नान्तरम् इति चिन्ताप्रयोजनम् ॥ १० ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+मुग्धेऽर्धसंपत्तिः परिशेषात् ॥१०॥  
+पूर्वत्र प्रत्यभिज्ञानात् स एवोतिष्ठतीत्युक्तम् , तर्हि विशेषविज्ञानाभावविशेषेणैक्यप्रत्यभिज्ञानात् सुषुप्तिरेव मुग्धिरिति पूर्वपक्षमाह –
+
+**विशेषविज्ञानाभावादित्यादिना ।**  
+विकारान्तरे करालवदनत्वादौ सत्यपीत्यर्थः ।  
+यदि ज्ञानाभावसाम्येन सुप्तिमुग्ध्योरभेदः , तर्हि स्वप्नजागरितयोरपि विशेषविज्ञानसाम्यादभेदः स्यादिति प्रतिबन्दीमाह –  
+न हीति ।  
+अथ सत्यप्यप्रयोजकसाम्ये प्रयोजकभेदात् स्वप्नजागरितयोर्भेदः , तर्हि सुषुप्तिमोहयोरप्यविशिष्ट इत्याह –  
+बाह्येन्द्रियेत्यादिना ।  
+प्रयोजनभेदमाह –  
+श्रमापनुत्त्यर्था हीति ।  
+ननु शरीरपरित्यागार्थश्चेन्मोहस्तर्हि मुग्धः सर्व शरीरं त्यजेदत आह –  
+यद्यपीति ।  
+सत्येव मोहे मृतिरित्यस्ति व्याप्तिः , सैव कारणत्वोपयोगिनी , न तु सति भवत्येवेति स्थिरकारणस्वीकारादित्यर्थः ।  
+यदुक्तं सुखमहमस्वाप्सं दुःखमहमस्वाप्समित्यादिवैलक्षण्यात् सुषुप्तस्यापि भेदप्रसङ्ग इति , तत्राह –  
+सुषुप्तस्य त्विति ।  
+निमित्तादीनि श्रमादीन्युक्तान्येव ।  
+तत्प्रविलयावेति ।  
+अद्वयब्रह्मात्मत्वप्रतीतिसमये विचारेण तत्प्रविलयायेत्यर्थः ॥१०॥  
+इति चतुर्थं मुग्धाधिकरणम् ॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+मुग्धेऽर्धसंपत्तिः परिशेषात् ॥१०॥  
+**ऐक्यप्रत्यभिज्ञानादिति ।**  
+यद्यप्यत्र व्यक्त्यैक्यप्रत्यभिज्ञानं न संभवति ; सुखमहमस्वाप्समिति परामर्शोन्नीतसौषुप्तिकानुभवयोग्याविद्यापरिणामविशेषः सुषुप्तिरित्यभ्युपगमे व्यक्तिभेदस्य स्फुटत्वात् , विशेषविज्ञानसंसर्गाभावकूटः सेत्यभ्युपगमेऽपि तत्तत्कालं मिलितकूटानुप्रविष्टविज्ञानप्रागभावप्रध्वंसव्यक्तीनां विपर्यासेन कूटभेदस्यावर्जनीयत्वात् ; तथापि क्वचिन्निमीलितनयनत्वनिश्चेष्टत्वादिविशिष्टे पुरुषे सुषुप्तिमेव गतवतो मूर्च्छितमपि तथाभूतं पश्यतो भवति जात्यैक्यविषया प्रत्यभिज्ञा सैवेयमस्य सुषुप्तिरिति स एवायं शङ्खध्वनिरितिवत्सैवात्र पूर्वपक्षसाधनसमर्था पूर्वपक्षिणा विवक्षिता । एवं च पूर्वाधिकरणे व्यक्त्यैक्यविषया प्रत्यभिज्ञा इह जात्यैक्यविषयेति भेदसद्भावेऽपि प्रत्यभिज्ञासामान्यं संगत्यर्थं विवक्षितमिति नासंगतिः ।  
+स्थिरकारणस्वीकारादिति ।  
+क्षणिकवाद एव समर्थस्य क्षेपायोगात्समर्थे बीजक्षणे सत्यङ्कुरजननमवश्यंभावीति नियमः । स्थिरवादिभिस्तु समर्थस्यापि सहकारिविरहसमये कार्याजनकत्वमभ्युपगतमिति भावः ।  
+अद्वयेति ।  
+तत्पदार्थाभेदसिद्ध्यर्थं त्वंपदार्थशोधनाय पूर्वपक्षे जागराद्यवस्थाचतुष्टयेनासबन्धो जीवस्य परिभावनीयः , सिद्धान्ते तु मूर्च्छयापीत्येवं फलभेद इत्यर्थः ॥१०॥  
+इति चतुर्थं मुग्धाधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 अवस्था-त्रयाद् आत्मानं विविच्य मूर्च्छातो विवेचयति -  
 मुग्धे ऽर्धसंपत्तिः परिशेषात् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+मुग्धेऽर्धसंपत्तिः परिशेषात् ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -67,19 +145,24 @@ title = "०४ मुग्धाधिकरणम्"
 There now arises the question of what kind that state is which ordinarily is called a swoon or being stunned. Here the pūrvapakshin maintains that we know only of three states of the soul as long as it abides in a body, viz. the waking state, dreaming, and deep dreamless sleep; to which may be added, as a fourth state, the soul's passing out of the body. A fifth state is known neither from Śruti nor Smr̥ti; hence what is called fainting must be one of the four states mentioned.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: There is such a phenomenon as a man in a swoon whom people call unconscious. When the condition of such a man is under scrutiny, it is said: The soul inhabiting a body is known to have three states—wakefulness, dream, and sleep. The fourth is the departure from the body. But no fifth state is known to exist for the soul either in the Vedas or the Smṛtis. Therefore unconsciousness must be classed under one of the four conditions.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अस्ति मुग्धो नाम, यं मूर्छित इति लौकिकाः कथयन्ति। स तु किमवस्थ इति परीक्षायाम् , उच्यते — तिस्रस्तावदवस्थाः शरीरस्थस्य जीवस्य प्रसिद्धाः — जागरितं स्वप्नः सुषुप्तमिति। चतुर्थी शरीरादपसृप्तिः। न तु पञ्चमी काचिदवस्था जीवस्य श्रुतौ स्मृतौ वा प्रसिद्धा अस्ति। तस्माच्चतसृणामेवावस्थानामन्यतमावस्था मूर्छा — इति ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 मूर्च्छा प्रसिद्धावस्थान्तर्गता वा पञ्चमावस्था वेति । अवस्था-चतुष्टय-सिद्धेर् मुग्धस्य तद् वैलक्षण्याच् च संशये सोऽहमिति प्रत्यभिज्ञयोत्थितस्य सुप्ताभेदवद् विशेष-ज्ञानाभावाविशेषेण लिङ्गेन सुषुप्तिर् एव मूर्च्छेति प्रत्यभिज्ञानात् सुषुप्त्य्-अन्तर्गता मूर्च्छेति दृष्टान्त-संगत्या पूर्व-पक्षम् आह -  
 तिस्रस्तावदिति ।  
 पूर्वपक्षे प्रसिद्धावस्थातः पृथग् आत्मनो मूर्च्छातो विवेकार्थं यत्नासिद्धिः फलं, सिद्धान्ते पृथग्-यत्न-ध्रौव्यम् इति भेदः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **मुग्ध इति ।**  
 अवस्था-त्रयम् उक्त्वा मूर्च्छाख्यमवस्थान्तरं दर्शयति -  
@@ -104,6 +187,11 @@ There now arises the question of what kind that state is which ordinarily is cal
 **चतुर्थीति ।**  
 शरीर-स्थस्येतिविशेषण-सिद्धम् अवस्थान्तरम् आह -  
 चतुर्थीति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वं स्वप्नसुषुप्तिव्यतिरेको दर्शितः; इदानीं मूर्च्छावस्थाव्यतिरेकं दर्शयितुमुपक्रमते — अस्ति मुग्धो नामेति ॥ मुग्धावस्था किं जाग्रदादिव्यतिरिक्ता, उतान्यतिरिक्तेत्यवस्थाचतुष्टयप्रसिद्धिनियमवैलक्षण्याभ्यां संशये पूर्ववादीह—तिस्रस्तावदिति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -155,12 +243,19 @@ A waking man, moreover, however much his mind may be concentrated on one object,
 Nor, in the second place, is he dreaming; because he is altogether unconscious.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: This being the position, we say: Of these states, a man in a swoon cannot be in the waking state; for he does not perceive objects through his senses.
+
+Opponent: Well, this can be so on the analogy of an arrow-maker. As an arrow-maker, being occupied with the arrow, does not perceive anything but the arrow, though he is wide awake, similarly a man in a swoon, though still awake, does not perceive anything else because his mind is fully overwhelmed by the pain arising from a blow dealt with a club etc.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं प्राप्ते, ब्रूमः — न तावन्मुग्धो जागरितावस्थो भवितुमर्हति। न ह्ययमिन्द्रियैर्विषयानीक्षते। स्यादेतत् — इषुकारन्यायेन मुग्धो भविष्यति — यथा इषुकारो जाग्रदपि इष्वासक्तमनस्तया नान्यान्विषयानीक्षते, एवं मुग्धो मुसलसम्पातादिजनितदुःखानुभवव्यग्रमनस्तया जाग्रदपि नान्यान्विषयानीक्षत इति; न, अचेतयमानत्वात्। इषुकारो हि व्यापृतमना ब्रवीति — इषुमेवाहमेतावन्तं कालमुपलभमानोऽभूवमिति, मुग्धस्तु लब्धसंज्ञो ब्रवीति — अन्धे तमस्यहमेतावन्तं कालं प्रक्षिप्तोऽभूवम् , न किञ्चिन्मया चेतितमिति। जाग्रतश्चैकविषयविषक्तचेतसोऽपि देहो विध्रियते। मुग्धस्य तु देहो धरण्यां पतति। तस्मात् न जागर्ति। नापि स्वप्नान्पश्यति, निःसंज्ञत्वात् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **न तावद् इत्य्-आदिना ।**  
 परिशेषं दर्शयन् सिद्धान्त-यति -  
@@ -177,7 +272,7 @@ Nor, in the second place, is he dreaming; because he is altogether unconscious.
 आलभन्ते स्पृशन्ति । दिष्टं मरणम् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **न त्विति ।**  
 मूर्च्छापि चिरोच्छ्वासवेपथुप्रभृति-धर्म-भेदाद् अवस्थान्तरमित्याशङ्क्य सुप्तेर् एवावान्तर-भेदाद् एवं-विधत्व-सिद्धेर् न धर्मिभेद-कल्पनेत्याह -  
@@ -221,6 +316,11 @@ Nor, in the second place, is he dreaming; because he is altogether unconscious.
 तस्माद् इति ।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+२५ प्रकटार्थविवरणम् परिशेषादवस्थाचतुष्टयातिरिक्तां मुग्धावस्थां दर्शयितुं प्रसक्तप्रतिषेधमारभते—न तावन्मुग्ध इत्यादिना ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 सित्तान्दम्: इव्विदम् वरुम् पोदु सॊल्गिऱोम्; मूर्च्चैयडैन्दवऩ् जागिरत् अवस्तैयुळ्ळवऩाग इरुक्क मुडियादु, एऩॆऩ्ऱाल् इवऩ् इन्दिरियङ्गळि ऩाल् विषयङ्गळै अऱिवदिल्लै। इप्पडियिरुक्कलामे: अम्बुगुऱि पार्क्किऱवऩुडैय नियायप्पडि मूर्च्चिदऩ् इरुक्कलाम्; ऎप्पडि अम्बुगुऱि वैप्पवऩ्, विऴित्तुक् कॊण्डिरुन्दबोदिलुम् अम्बिलेये मऩदैच् चॆलुत्तियबडियाल् वेऱु विषयङ्गळै पार्प्पदिल् लैयो। अव्विदमे मूर्च्चैयडैन्दवऩ् उलक्कै विऴुदल् मुदलियदाल् एऱ्पट्ट तुक्कत्तै अऩुबविप् पदिलेये मुऩैन्दुळ्ळ मऩस् उडैय तऩ्मैयिऩाल्, विऴिप्पुडऩ् इरुन्दुम्गूड, वेऱु विषयङ्गळै अऱिवदिल्लै, ऎऩ्ऱु। अप्पडियल्ल, अऱियामलिरुप् पदाल्, अम्बु ऎय्बवऩ् वॆळियिल् मऩदै सॆलुत्ति यवऩाय् "नाऩ् इव्वळवु कालमुम् अम्बैये कवऩित्तुक् कॊण्डिरुन्देऩ्” ऎऩ्ऱु सॊल्गिऱाऩ्। आऩाल् मूर्च्चैयडैन्दवऩ् पिरक्ञैयडैन्दु “इव्वळवु कालमुम् नाऩ् ऒरे कुरुट्टिरुट्टिल् तळ्ळबट् टिरुन्देऩ्, ऎदुवुम् ऎऩ्ऩाल् अऱियप्पडविल्लै” ऎऩ्ऱु सॊल्गिऱाऩ्। मेलुम्, ऒरे विषयत्तिल् ईडुबड मऩसुळ्ळवऩायिरुन्दालुम्, विऴित्तुक्कॊण्डु इरुप्प वऩुडैय सरीरम् तरिक्कप्पडुगिऱदु; मूर्च्चिदऩुक्को सरीरम् तरैयिल् विऴुन्दुविडुगिऱदु। आगैयाल् विऴित्तुक् कॊण्डिरुक्कविल्लै।
@@ -251,12 +351,17 @@ Nor, in the third place, is he dead; for he continues to breathe and to be warm.
 That a man who has swooned away is not dead follows, moreover, from the fact of his rising again (to conscious life); for from Yama's realm none ever return.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: No, since he behaves as one having no consciousness (at the time). For the arrow-maker, whose attention had been fully engaged, says afterwards, "I was perceiving simply the arrow so long". But the unconscious man says on regaining his consciousness, "For so long I was immersed in blinding darkness, and nothing was perceived by me." Besides, a waking man, who has his mind concentrated on one object, holds his body erect, whereas the body of an unconscious man drops down to the ground. Therefore neither does he keep awake nor does he see dreams, for he has no consciousness (i.e. capacity of perception). Nor is he dead, for he has life and warmth. For when a man faints, people having doubts as to whether he is dead or alive feel his heart to ascertain if he has warmth; and to ascertain if he breathes, they examine his nostrils. Should they fail to perceive the existence of both breath and warmth, they conclude that the man is dead and so carry him to the forest for cremation. On the contrary if they feel the existence of either breath or warmth, they conclude that the man is not dead, and so they resort to treatment for bringing back his consciousness. Also from the fact that the unconscious man rises up again, it follows that he was not dead; for one who goes to the king of death, never comes back from that domain.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नापि मृतः, प्राणोष्मणोर्भावात् — मुग्धे हि जन्तौ मृतोऽयं स्यान्न वा मृत इति संशयानाः, ऊष्मास्ति नास्तीति हृदयदेशमालभन्ते निश्चयार्थम् , प्राणोऽस्ति नास्तीति च नासिकादेशम्। यदि प्राणोष्मणोरस्तित्वं नावगच्छन्ति, ततो मृतोऽयमित्यध्यवसाय दहनायारण्यं नयन्ति। अथ तु प्राणमूष्माणं वा प्रतिपद्यन्ते, ततो नायं मृत इत्यध्यवसाय संज्ञालाभाय भिषज्यन्ति। पुनरुत्थानाच्च न दिष्टं गतः। न हि यमराष्ट्रात्प्रत्यागच्छति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नापीति ।**  
 अस्तु तर्हि तस्य स्वप्नावस्थत्वं, नेत्याह -  
@@ -327,12 +432,19 @@ It thus remains for us to assume that the state of senselessness (in swooning, &
 [^fn_111]: 151:1 Viz. with deep sleep, as will be explained below.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Let it be then that he is in deep sleep, since he has no consciousness at the same time that he is not dead.
+
+Vedāntin: Not so, for there is a difference. A man in a swoon may not breathe for a long time, but his body may be in tremors and his face may be distorted (with a look of terror), and the eyes may remain wide open. But a man in deep sleep has a calm face, he breathes rhythmically again and again, his eyes remain closed, and his body has no contortion. A sleeping man is awakened simply by pushing him with the hand, whereas an unconscious man cannot be brought back to consciousness even by beating with a club. Furthermore, the causes of swoon and sleep differ, for fainting results from blows from a club etc., while sleep comes as a result of fatigue. And people never acknowledge that a man under a swoon sleeps. By a process of elimination we realize that swooning away is a state of half sleep; for he is partially asleep owing to absence of consciousness, and still he is not fully asleep as his state is different from sleep.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अस्तु तर्हि सुषुप्तः, निःसंज्ञत्वात् , अमृतत्वाच्च; न, वैलक्षण्यात् — मुग्धः कदाचिच्चिरमपि नोच्छ्वसिति, सवेपथुरस्य देहो भवति, भयानकं च वदनम् , विस्फारिते नेत्रे। सुषुप्तस्तु प्रसन्नवदनस्तुल्यकालं पुनः पुनरुच्छ्वसिति, निमीलिते अस्य नेत्रे भवतः, न चास्य देहो वेपते। पाणिपेषणमात्रेण च सुषुप्तमुत्थापयन्ति, न तु मुग्धं मुद्गरघातेनापि। निमित्तभेदश्च भवति मोहस्वापयोः — मुसलसम्पातादिनिमित्तत्वान्मोहस्य, श्रमादिनिमित्तत्वाच्च स्वापस्य। न च लोकेऽस्ति प्रसिद्धिः — मुग्धः सुप्तः इति। परिशेषादर्धसम्पत्तिर्मुग्धतेत्यवगच्छामः — निःसंज्ञत्वात् सम्पन्नः, इतरस्माच्च वैलक्षण्यादसम्पन्नः इति ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **नेति ।**  
 सुषुप्ति-मूर्च्छयोः किञ्चित्सारूप्ये ऽपि बहु-वैलक्षण्याद् भेद इत्याह -  
@@ -343,7 +455,7 @@ It thus remains for us to assume that the state of senselessness (in swooning, &
 निमित्तेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अस्त्व् इति ।**  
 परिशेष-सिद्धं मुग्धस्य स्वापावस्थत्वमित्याह -  
@@ -376,6 +488,17 @@ It thus remains for us to assume that the state of senselessness (in swooning, &
 **निःसंज्ञत्वाद् इति ।**  
 साम्य-वैलक्षण्याभ्यामर्धसम्पत्तिं साधयति -  
 निःसंज्ञत्वाद् इति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वोक्तायां सुप्तौ मूर्च्छाया अन्तर्भावानन्तर्भावविचारात् सङ्गतिः । अस्तु तर्हि सुप्त इति । अयमेवात्र मुख्यः पूर्वपक्षः । अन्यच्छङ्कामात्रम् । ननु, ऽमुग्धेऽर्धसम्पत्तिऽ रित्यत्र सुप्तौ यावती ब्रह्मसम्पत्तिः, ततोऽर्धं मूर्च्छायां ब्रह्मसम्पत्तिरिति प्रतीयते । नेदमुपपन्नम् । अन्तःकरणाद्युपाधेः सुप्ताविव मूर्च्छायामपि लीनत्वेन सुप्तिमूर्च्छयोर्ब्रह्मसम्पत्तेस्तुल्याया एवोपगन्तुं न्याय्यत्वादित्यभिप्रेत्य शङ्कते-कथं पुनरर्धसम्पत्तिरिति । ऽमुग्धेऽर्धसम्पत्तिरिऽत्यत्र ब्रह्मणार्र्धसम्पत्तिः सुप्तिमपेक्ष्येत्यर्थो न विवक्षितः, अपि तु सुप्तेनार्थसम्पत्तिरित्यर्थो विवक्षितः । तथा च मुग्धस्य सुप्तेन सह निस्संज्ञत्वादिकं किञ्चित्साहृश्यं भवतीत्यर्थः पर्यवसितः । ब्रह्मसम्पत्तिस्तु सुप्तिमूर्च्छयोस्तुल्यैवेति परिहरति-अत्रोच्यत इति । प्रयोजनं पूर्वपक्षे अवस्थात्रयस्त्वंपदार्थस्य विवेकेऽनुसन्धीयमाने सुप्तिमपेक्ष्य मूर्च्छातः पृथग्विवेकः नानुसन्धेयः । सुप्तान्तर्गतत्वेन सुप्तिविवेकेनैव सिद्धत्वात् । सिद्धान्ते तु सुप्तेस्सकाशान्मूर्च्छाया भिन्नत्वात् पार्थक्येन विवेकोऽनुसन्धेयः ।
+इति मुग्धाधिकरणम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+परिशेषादधंसंपत्तिर्मुग्धतेत्यवगच्छामः- निःसंज्ञत्वात्संपन्नः, इतरखाद्वैलक्षण्यादसम्पन्न इति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -413,12 +536,19 @@ It thus remains for us to assume that the state of senselessness (in swooning, &
 But how can absence of consciousness in a swoon, &c., be called half-coincidence (with deep sleep)? With regard to deep sleep scripture says, 'He becomes united with the True' (Cḥ. Up. VI, 8, 1); 'Then a thief is not a thief (Br̥. Up. IV, 3, 22); 'Day and night do not pass that bank, nor old age, death, and grief, neither good nor evil deeds' (Cḥ. Up. VIII, 4, 1). For the good and evil deeds reach the soul in that way that there arise in it the ideas of being affected by pleasure or pain. Those ideas are absent in deep sleep, but they are likewise absent in the case of a person lying in a swoon; hence we must maintain that, on account of the cessation of the limiting adjuncts, in the case of a senseless person as well as of one asleep, complete union takes place, not only half-union.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: How again can a swoon be described as a partial sleep, since with regard to the sleeping man the Upaniṣads say, "O amiable one, he then becomes unified with Existence" (Ch. VI. viii. 1), "In this state a thief is no thief" (Bṛ. IV. iii. 22), "Night and day do not overflow this embankment (i.e. Brahman), nor old age, nor death, nor sorrow, nor merit, nor demerit" (Ch. VIII. iv. 1)? For an individual being gets the results of merit and demerit through the generation of the ideas of his being happy or sorry; but neither the idea of happiness nor of misery exists in sleep; so also they are absent in a swoon. Hence it follows that in a swoon, as in sleep, there is a complete merger in Existence owing to the cessation of the limiting adjuncts; but it is not partial merger.
+
+Vedāntin: With regard to this the answer is, that it is not our view that in a swoon a man becomes half merged in Brahman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कथं पुनरर्धसम्पत्तिर्मुग्धतेति शक्यते वक्तुम् ? यावता सुषुप्तं प्रति तावदुक्तं श्रुत्या — ‘सता सोम्य तदा सम्पन्नो भवति’ (छा. उ. ६। ८। १) इति, ‘अत्र स्तेनोऽस्तेनो भवति’ (बृ. उ. ४। ३। २२) ‘नैतं सेतुमहोरात्रे तरतो न जरा न मृत्युर्न शोको न सुकृतं न दुष्कृतम्’ (छा. उ. ८। ४। १) इत्यादि। जीवे हि सुकृतदुष्कृतयोः प्राप्तिः सुखित्वदुःखित्वप्रत्ययोत्पादनेन भवति। न च सुखित्वप्रत्ययो दुःखित्वप्रत्ययो वा सुषुप्ते विद्यते। मुग्धेऽपि तौ प्रत्ययौ नैव विद्येते। तस्मात् उपाध्युपशमात् सुषुप्तवन्मुग्धेऽपि कृत्स्नसम्पत्तिरेव भवितुमर्हति, नार्धसम्पत्तिरिति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **न चेति ।**  
 प्रत्यभिज्ञाप्यसिद्धेत्याह -  
@@ -435,7 +565,7 @@ But how can absence of consciousness in a swoon, &c., be called half-coincidence
 जीवे हीति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **कथम् इति ।**  
 अर्ध-सम्पत्तिमाक्षिपति -  
@@ -457,6 +587,13 @@ But how can absence of consciousness in a swoon, &c., be called half-coincidence
 **मुग्धे ऽपीति ।**  
 सुप्तस्य कर्म-फल-वैकल्ये ऽपि मुग्धस्य किं सिद्धं, तत्राह -  
 मुग्धे ऽपीति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+कथं पुनरर्धसंपत्तिर्मुग्धतेति शक्यते वक्तुम् ? - यावता सुप्तं प्रति तावदुक्तं श्रुत्या - "सता सोम्य तदा संपन्नो भवति" इति, "अत्र स्तेनोऽस्तेनो भवति" "नैतं सेतुमहोरात्रे तरतो न जरा न मृत्युर्न शोको न सुकृतं न दुष्कृतम्" इत्यादि । जीवे हि सुकृतदुष्कृतयोः प्राप्तिः सुखित्वदुःखित्वप्रत्ययोत्पादनेन भवति; न च सुखित्वप्रत्ययो दुःखित्वप्रत्ययो वा सुषुप्ते विद्येते ; मुग्धेऽपि तौ प्रत्ययौ नैव विद्येते; तस्मात् उपाध्युपशमात् सुषुप्तवन्मुग्धेऽपि कृत्स्नसंपत्तिरेव भवितुमर्हति, नार्धसंपत्तिरिति । अत्रोच्यते- न ब्रूमः - मुग्धेऽर्धसंपत्तिर्जीवस्य ब्रह्मणा भवतीति; किं तर्हि ? अर्धेन सुषुप्तपक्षस्य भवति मुग्धत्वम्, अर्धेनावस्थान्तरपक्षस्य इति ब्रूमः। दर्शिते च मोहस्य स्वापेन साम्यवैषम्ये । द्वारं चैतन्मरणस्य ; यदास्य सावशेषं कर्म भवति, तदा वाङ्मनसे प्रत्यागच्छतः; यदा तु निरवशेषं कर्म भवति, तदाऽ प्राणो-
+
+आक्षिपति - कथं पुनरर्धसंपत्तिरिति ॥ कानुपपत्तिरित्यत आहयावतेति ॥ यत्सुप्तं प्रति संत्संपन्नत्वं श्रुत्योक्तं तदुपाध्युपरमाभिप्रावेणैव; स चोपाध्युपरमो मुग्धस्यापि समान इति कृत्स्नसंपत्तिरेव वक्तव्येति भावः । ननु सुकृतदुष्कृतसंबन्धस्य यावत्संसारभावित्वात् सुकृतदुष्कृते न तरतो न संस्पृशत इत्यसङ्गतमित्याशङ्क्याह - जीवे हीति ॥ सुकृतदुष्कृतकार्याभावादभावोपचार इति भावः । अर्धशब्दो नार्धब्रह्मसंपत्त्यभिप्रायेण, किं तु सुषुप्तिवैलक्षण्याभिप्रायेणेत्याह - न ब्रूम इत्यादिना ॥ इतोऽपि सुषुप्तिवैलक्षण्यमित्याह - द्वारं चैतदिति ॥ यथाप्रसिद्ध-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -490,12 +627,19 @@ We do not mean to say that in the case of a man who lies in a swoon the soul bec
 The objection that no fifth state is commonly acknowledged, is without much weight; for as that state occurs occasionally only it may not be generally known. All the same it is known from ordinary experience as well as from the āyurveda (medicine). That it is not considered a separate fifth state is due to its being avowedly compounded of other states.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+What do you say then?
+
+A swoon is partially a form of sleep, and partially of some other state. We have already shown its similarity and dissimilarity with sleep. And it is a door to death. So long as the individual's karma lasts, his speech and mind return from a swoon; but when the karma has no residue, his breathing and warmth depart. Hence the knowers of Brahman call swoon a partial sleep. As for the objection raised that no fifth state is known to exist, that is nothing damaging. On account of being a casual state, it is not so widely noted; and yet it is well recognized in this world and in the books of medicine. By admitting it to be a partial sleep, we do not reckon it to be a fifth state. In this way it is all beyond criticism.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत्रोच्यते — न ब्रूमः — मुग्धेऽर्धसम्पत्तिर्जीवस्य ब्रह्मणा भवतीति। किं तर्हि ? अर्धेन सुषुप्तपक्षस्य भवति मुग्धत्वम् , अर्धेनावस्थान्तरपक्षस्य — इति ब्रूमः। दर्शिते च मोहस्य स्वापेन साम्यवैषम्ये। द्वारं चैतत् मरणस्य। यदास्य सावशेषं कर्म भवति, तदा वाङ्मनसे प्रत्यागच्छतः। यदा तु निरवशेषं कर्म भवति, तदा प्राणोष्माणावपगच्छतः। तस्मादर्धसम्पत्तिं ब्रह्मविद इच्छन्ति। यत्तूक्तम् — न पञ्चमी काचिदवस्था प्रसिद्धास्तीति, नैष दोषः; कादाचित्कीयमवस्थेति न प्रसिद्धा स्यात्। प्रसिद्धा चैषा लोकायुर्वेदयोः। अर्धसम्पत्त्यभ्युपगमाच्च न पञ्चमी गण्यत इत्यनवद्यम् ॥ १० ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **न ब्रूम इति ।**  
 ब्रह्मणा कृत्स्न-संपत्तिमङ्गीकृत्य परिहरति -  
@@ -517,7 +661,7 @@ The objection that no fifth state is commonly acknowledged, is without much weig
 सुषुप्ति-मृति-धर्मार्ध-संपत्त्या तद् अन्तर्भाव-बुद्धिर् लोकानाम् इत्यर्थः ॥१०॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तस्माद् इति ।**  
 सुखादि-धीराहित्य-कल्पित-कर्म-राहित्येन सम्पूर्णा सत्-सम्पत्तिर् मुग्धे ऽपीति निगमयति -  
@@ -585,6 +729,17 @@ The objection that no fifth state is commonly acknowledged, is without much weig
 **इत्य् अनवद्यम् इति ॥ १० ॥**  
 उक्त-वैषम्याद् अनन्तर्भाव-धिया पृथगुक्तिर् अपि स्याद् इत्याशङ्क्यानन्तर्भावे ऽपि सर्व-साधारणत्वाभावान्मैवमिति मत्वा त्वम् अर्थ-शोधनमुपसंहरति -  
 इत्य् अनवद्यम् इति ॥ १० ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+ष्माणावपगच्छतः । तस्मादर्धसंपत्तिं ब्रह्मविद इच्छन्ति । यत्तूक्तम्— न पञ्चमी काचिदवस्था प्रसिद्धास्तीति, नैष दोषः; कादाचित्कीयमवस्थेति न प्रसिद्धा स्यात् । प्रसिद्धा चैषा लोकायुर्वेदयोः । अर्धसंपत्त्यभ्युपगमाच्च न पञ्चमी गण्यत इत्यनवद्यम् ॥
+
+येन ब्रह्मणा सुषुप्त्यादिषु जीव उपाध्युपशमात्संपद्यते, तस्येदानीं स्वरूपं श्रुतिवशेन निर्धार्यते । सन्त्युभयलिङ्गाः श्रुतयो ब्रह्मविषयाः— "सर्वकर्मा सर्वकामः सर्वगन्धः सर्वरसः" इत्येवमाद्याः सविशेषलिङ्गाः;
+
+प्रकटार्थविवरणम्
+
+त्वम्, तन्न, भेदाभावात्, किं तु सदातनत्वाभावादित्याह—यत्तूक्तमित्यादिना ॥ इदानीमप्रसिद्धिरपि नास्तीत्याह — प्रसिद्धा चैषेति ॥ आयुर्वेदः वैद्यशास्त्रम् । ननु तत्रापि चतस्रोऽवस्था मर्त्यानां गणिता इत्याशङ्कयाह— अर्धेति ॥ अर्धसुषुप्तिसालक्षण्याभ्युपगमात् तत्रान्तर्भावाभिप्रायेण पृथक् [न पृथक्] गणनमित्यर्थः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

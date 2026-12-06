@@ -15,12 +15,21 @@ title = "१० तद्भूताधिकरणम्"
 40. But of him who has become that (i.e. entered on a higher āśrama) there is no becoming not that (i.e. descending to a lower one), according to Jaimini also, on account of restrictive rule, absence of such like (i.e. statements of descent), and non-existence (of good custom).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+But for one who has risen to the highest Âsrama (i.e. Sannyâsa) there is no reverting (to the preceding ones), on account of restrictions prohibiting such reversion. Jaimini also (is of this opinion).
+
+तद्भूतस्य For one who has attained that (the highest Âsrama) तु but न no अतद्भावः ceasing from that जैमिनेः of Jaimini (is this opinion) अपि also नियम-अतद् रूप-अभावेभ्य: on account of restrictions prohibiting such reversion.
+
+The question whether one who has embraced Sannyâsa can go back to the previous Âsrama is taken up for discussion. This Sutra says that he cannot, because the Sruti expressly forbids it. "He is to go to the forest, he is not to return from there." But there are no rules allowing a reversion, like those which sanction the ascent to higher Âsramas. It is also against approved custom. So one cannot revert from Sannyâsa.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तद्भूतस्य तु नातद्भावो जैमिनेरपि नियमातद्रूपाभावेभ्यः ॥ ४० ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 अवरोहोऽस्त्याश्रमाणां न वा, रागात्स विद्यते ॥  
 पूर्वधर्मश्रद्धया वा यथाऽऽरोहस्तथैच्छिकः ॥ २१ ॥  
@@ -29,17 +38,62 @@ title = "१० तद्भूताधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(दशमे, आश्रमाणामवरोहनिराकरणाधिकरणे सूत्रम् - )  
+दशमाधिकरणमारचयति -  
+अवरोहोऽस्त्याश्रमाणां न वा, रागात्स विद्यते ॥  
+पूर्वधर्मश्रद्धया वा यथाऽऽरोहस्तथैच्छिकः ॥ २१ ॥  
+रागस्यातिनिषिद्धत्वाद्विहितस्यैव धर्मतः ॥  
+आरोहनियमोक्त्यादेर्नावरोहोऽस्त्यशास्त्रतः ॥ २२ ॥  
+"ब्रह्मचर्यं समाप्य गृही भवेत् , गृहाद्वनी भूत्वा प्रव्रजेत्" इत्याश्रमाणामारोहो यथेच्छाधीनो भवति, तथा 'पारिव्राज्याद्वनस्थः' इत्याद्यवरोहोऽपि क्वचिद्रागवशात् , क्वचित्पूर्वाश्रमधर्मश्रद्धावशाच्च युक्तः ॥  
+इति प्राप्ते, ब्रूमः - रागस्तावन्मिथ्याज्ञानमूलत्वादतिनिषिद्धः । न च पूर्वाश्रमधर्मे श्रद्धा युज्यते, उत्तराश्रमिणं प्रत्यविहितत्वेन धर्मत्वाभावात् । न हि - यो येनानुष्ठातुं शक्यते श्रद्धीयते च, स तस्य धर्मो भवति । किं तर्हि - यो यं प्रति विहितः, स तस्य धर्मः । किञ्च "ततो न पुनरेयात्" इत्यवरोहनिषेधेनाऽऽरोहो नियम्यते । न चाऽऽरोहवदवरोहेऽपि शिष्टाचारो विद्यते । तस्मात् - नास्त्यवरोहः ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे आश्रमज्यायस्त्वासिद्धिः, सिद्धान्ते तत्सिद्धिरिति फलभेदः । उत्तमाश्रमात् पूर्वाश्रमं प्राप्तस्य कर्म विद्याहेतुर्न वेति सन्देहे विद्याहेतुरिति पूर्वः पक्षः । सिद्धान्तस्तु तद्भूतस्य प्राप्तोत्तमाश्रमस्यातद्भाव उत्तमाश्रमात् प्रच्युतिः कथमपि न सम्भवतीति जैमिनेरप्याचार्यस्य सम्मतम् । अपिशब्देन भगवतो बादरायणस्य सम्मतमेवेति दर्शितम् । कुतः, नियमातद्रूपाभावेभ्यः ऽअरण्यमियादिति पदं ततो न पुनरेयादिऽति नियमः, प्रत्यवरोहबोधकश्रुत्यभावोऽतद्रूपम्, शिष्टाचाराभावोऽभावः, तेभ्यः । तस्मात् प्रच्युतेरप्रामाणिकत्वान्न प्रच्युतस्य कर्म विद्याहेतुरिति सिद्धम् ।
+यथा पूर्वं प्रच्युतस्य कर्म न विद्याहेतुरित्युक्तं, तथा प्रच्युतस्यापि कृतप्रायश्चित्तस्य कर्म न विद्याहेतुरिति दृष्टान्तसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+तुशब्दान्नैवम् । आश्रमभ्रष्टत्वं हि स्वेच्छयाऽऽश्रममात्रत्यागादुत्तराश्रमगतस्य पूर्वाश्रमग्रहणाद्वा । तन्न नाऽऽद्यम् ।
+‘आचार्येणाभ्यनुज्ञातश्चतुर्णामेकमाश्रमम् । आविमोक्षाच्छरीरस्य सोऽनुतिष्ठेद्यथाविधि ॥’ इत्यादिनियमात् । नाप्यन्त्यम् ‘अरण्यमियादिति पदं ततो न पुनरेयात्’ इत्यादिनियमात् । अतद्रूपाणामुत्तराश्रमस्थस्य पूर्वाश्रमग्रहणनिरूपकशास्त्राणामभावाच्च । ‘ब्रह्मचर्यं समाप्य गृही भवेद्गृहाद्वनी भूत्वा प्रव्रजेत्’ [ जा० ४] इत्यस्यैव शास्त्रस्य सत्त्वात् । ये प्रत्यवसिता इत्यादिप्रायश्चित्तं तु पूर्वाश्रमधर्मसम्यक्चिकीर्षया भ्रष्टस्योत्तराश्रम एव स्थापनार्थं राज्ञा कारणीयं गृहस्थत्वं चिकीर्षव इति विशेषणाच्चारयित्वेति णिच्श्रुतेः। अत एव ‘प्रव्रज्यावासितो राज्ञो दास आमरणांतिकम्’ इति रागप्रच्युतविषयम् । अत एव च। ‘चाण्डालाः प्रत्यवसिताः परिव्राजकतापसाः । तेषां जातान्यपत्यानि चण्डालैः सह वासयेत् । इति पाहित्यपरम् । वेदव्यासादेस्त्वाधिकारिकस्य साक्षात्कृततत्त्वतादृशायां नैष्ठिकत्वादिच्युतिर्न क्षतिकरी । तस्मादाश्रमभ्रष्टानां कर्मावैधत्वान्न विद्यार्थमिति भावः । इदं च जैमिनेरपि मतमिति दृढयति ।
+( १० ॥ ) आक्षिपति—
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 आरोहवत् प्रत्यवरोहो ऽपि कदाचिद् ऊर्ध्वरेतसां स्याद् इति मन्दाशङ्कानिवारणार्थम् इदम् अधिकरणम् । पूर्व-धर्मेषु यागहोमादिषु । रागतो वा गृहस्थो ऽहं पत्न्यादि-परिवृतः स्याम् इति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+तद्भूतस्य तु नातद्भावो जैमिनेरपि नियमात्तद्रूपाभावेभ्यः ॥४०॥ यदा नाश्रमकर्मापि विद्यासाधनं, तदा आरूढपतितस्य पूर्वाश्रमप्रस्थितस्य कर्म किमु वक्तव्यमिति सङ्गतिः ।  
+पूर्वकर्मस्वनुष्ठानचिकीर्षयेत्यादिभाष्यं व्याचष्टे –
+
+**पूर्वधर्मेष्वित्यादिना ।**  
+अरण्यमिति ।यत्पदमाश्रमस्ततो नैनमियात्पुनस्ततो नेयान्नवर्तेतेत्यर्थः ॥४०॥  
+इति दशमं तद्भूताधिकरणम् ॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+तद्भूतस्य तु नातद्भावो जैमिनेरपि नियमात्तद्रूपाभावेभ्यः ॥४०॥  
+**किमु वक्तव्यमिति ।**  
+अनाश्रमवर्तित्वादाश्रमवर्तित्वं ज्याय इति पूर्वसूत्रेण कथितत्वादिति भावः ।  
+अरण्यमियादिति पदमिति श्रुतिं व्यवहितान्वयेन पदशब्दार्थकथनेन व्याचष्टे –  
+अरण्यमिति यत्पदमिति ॥४०॥  
+इति दशमं तद्भूताधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 उत्तमाश्रमात् पूर्वाश्रमं प्राप्तस्य प्रच्युतस्य कर्मापि विद्या-हेतुर् अनाश्रमिकर्मवदिति संगतिः, पूर्व-पक्ष-फलं चैतत् । सिद्धान्ते तु भ्रष्टस्य कर्म न हेतुर् इति फलम् । रागादि-प्राबल्यात् प्रच्युति-निषेधाच् च प्रच्युतिः प्रामाणिकी न वेति संशयः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तद् भूतस्येति ।**  
 अनाश्रमिणां कर्मापि विद्या-हेतुश्चेदारूढपतितस्य पूर्वाश्रमं प्राप्तस्य धीपूर्वकं प्रच्युतस्य कर्म किमु वाच्यमित्याशङ्क्याह -  
@@ -89,6 +143,11 @@ title = "१० तद्भूताधिकरणम्"
 नचेति ।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+तद्भूतस्य तु नातद्भावो जैमिनेरपि नियमात्तद्रूपाभावेभ्यः ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 आसिरमङ्गळुक्कुळ् इऱङ्गुवदु उण्डा? अल्लदु किडैयादा? रागत्तिऩालो अल्लदु मुऩ्ऩुळ्ळ तर्मत्तिल् सिरत्तैयावो इऱङ्गुदल् उण्डु। ऎप्पडि एऱुदल् इष्टप्पडियो, अप्पडिये इऱङ्गुदलुम्।
@@ -112,6 +171,13 @@ title = "१० तद्भूताधिकरणम्"
 <details><summary>Thibaut</summary>
 
 It has been established that there are stages of life for which chastity is obligatory. A doubt here arises whether one who has entered them may for some reason or other fall from them or not.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: It has been established that there are orders of life for the continent as well. Now the doubt arises as to whether a man belonging to those orders can have any reversion from there or not. Opponent: One may even fall back out of a desire to perform the earlier virtuous deeds well or owing to passion etc., since no special reason exists for not doing so. Vedāntin: This being the position, the answer is given:
+
+“But for one who has become so”, one who has embraced the life of the continent (Brahmacārin or Sannyāsin), "there can be no reversion from it," no falling back from it, under any circumstances.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -144,10 +210,15 @@ The pūrvapakshin maintains that as there is no difference a person may descend 
 पूर्वकर्मस्वनुष्ठानचिकीर्षया वा रागादिवशेन वा प्रच्युतोऽपि स्यात् विशेषाभावादित्येवं प्राप्ते,
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 परोक्तम् अनुमानम् अनूद्य स्मृति-विरोधेन दूषयति -  
 यत्त्विति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रत्यवरूढानां कर्म विद्यासाधनं न भवतीति वक्तुं विचारमारभते - सन्त्यूर्ध्वरेतस इति ॥ रागादिप्राबल्यात् प्रत्यवरोहस्य प्रतिषेधाच्च संशयः । पूर्वपक्षमाह - पूर्वधर्मेति ॥ पूर्वाश्रमविहितो यागादिधर्मः सुखेनानुष्ठातुं शक्यत इति तदनुष्ठानचिकीर्षया रागद्वेषवशेन वा प्रत्यवरोहोऽपि स्यात् । पूर्वत्र
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -178,6 +249,11 @@ The pūrvapakshin maintains that as there is no difference a person may descend 
 <details><summary>Thibaut</summary>
 
 To this we reply as follows, 'Of him who has become that,' i.e. of him who has reached the stages for which chastity is obligatory, there is no 'becoming not. that,' i.e. descending thence. Why?--'On account of restrictive rule, absence of such like, and non-existence.'
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Why?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -218,18 +294,23 @@ To this we reply as follows, 'Of him who has become that,' i.e. of him who has r
 That means: there are, in the first place, restrictive rules declaring that a descent may not take place. Compare 'for life mortifying the body in the house of a tutor' (Cḥ. Up. II, 23. 2); 'He is to go into the forest, that is he is not to return thence, that is the Upanishad;' 'Having been dismissed by the teacher he is to follow one of the four āśramas, according to rule, up to release from the body.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+"On account of restriction, absence of texts about reversion from such a life, and absence of good precedence." Thus the restrictive rule occurring in the following texts shows the absence of reversion: "One who spends his whole life in the teacher's house" (Ch. II. xxiii. 1), "The path indicated by the scripture is that one shall retire to the forest; and the esoteric (purport of the scripture) about it is that one shall not return from there", "Being permitted by the teacher, he shall duly follow one of the four stages of life till the body falls off", and others. And though we meet with sentences speaking of ascension to a higher order, such as, "After finishing the Brahmacārin's life, one shall become a householder" (Jā. 4), "One shall embrace monasticism from the Brahmacārin's life itself" (ibid.), yet we do not come across sentences sanctioning reversion. Nor do good precedents exist.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा हि — ‘अत्यन्तमात्मानमाचार्यकुलेऽवसादयन्’ (छा. उ. २। २३। १) इति, ‘अरण्यमियादिति पदं ततो न पुनरेयादित्युपनिषत्’ इति, ‘आचार्येणाभ्यनुज्ञातश्चतुर्णामेकमाश्रमम्। आ विमोक्षाच्छरीरस्य सोऽनुतिष्ठेद्यथाविधि’(म॰भा॰ १२-२३४-४) इति च एवंजातीयको नियमः प्रच्युत्यभावं दर्शयति ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 नियमं व्याचष्टे –  
 तथाहि अत्यन्तमात्मानम् इति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तथा हीति ।**  
 सिद्धान्त-सूत्रे नियमं व्याचष्टे -  
@@ -239,6 +320,17 @@ That means: there are, in the first place, restrictive rules declaring that a de
 **यथा चेति ।**  
 अतद्-रूपं प्रच्युतौ प्रमाणाभावं व्याचष्टे -  
 यथा चेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वस्मिन्नधिकरणे विधुरादिकर्मणामपि विद्योपयोग उक्तः । तर्हि ऊर्ध्वरेतस्त्वं प्राप्य पुनार्गार्हस्थ्यश्रामं प्राप्तेन सम्यक् कृतानामाश्रमकर्मणां विद्योपयोगः कैमुतिकन्यायात् सिध्यतीति प्रत्यवस्थानात् सङ्गतिः । स्वनुष्ठानाचिकीर्षया सुष्ठु अनुष्ठानेच्छया । अत्यन्तमात्मानमिति। ऽअत्यन्तमात्मानमितिऽवाक्ये अत्यन्तपदेन नैष्ठिकब्रह्मचारिणः पुनरावृत्त्यभावो द्योत्यते । अरण्यमियादिति । अरण्यमिति यत् पदं वानप्रस्थाश्रमरूपं, तदियात्, ततःपदाच्च पुनरावर्तेत इति योजना। ऽआविमोक्षात् अनुतिष्ठेदिऽति पूर्वाश्रमप्रच्युत्यभावे तात्पर्यम् । उत्तराश्रमप्राप्तौ तु न निषेधः, ऽगृही भूत्वा वनी भवेद्वनी भूत्वा प्रव्रजेदिऽत्यादिशास्त्रात् । सौत्रं नियमपदं व्याख्याय अतद्रूपपदं व्याचष्टे-यथा चेति । अभावपदं व्याचष्टे-नचैवमिति ।
+इति तद्भूताधिकरणम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् यथा निन्दितमपि अनाश्रमिधर्मांनुष्ठेयमुक्तम्, तथा प्रत्यवरोहस्यापि निन्दितत्वे विशेषाभावात् कर्मणि च तदीये कर्मत्वप्रसिद्धेः तदपि विद्यासाधनमिति भावः । सिद्धान्तसूत्रं योजयति-तद्भूतस्य त्विति ॥ नियममाह—अत्यन्तमिति॥ अरण्यमित्येकान्तवासोपलक्षितं परिव्राज्यम्;इयाद्गच्छेदिति;पदम् शास्त्रमार्गः; ततोऽरण्यान्न पुनरागच्छेदितिः उपनिषत् रहस्यमित्यर्थः । अतद्रूपं व्याचष्टे — यथा ब्रह्मचर्यमिति ॥ अभावमाह—न चैवमिति ॥ पूर्वपक्षमनूद्य दूषयति— यदुक्तमित्यादिना ॥ "चण्डालाः प्रत्यवसिताः" इत्यादिसमृतेः पतितत्वाद्धानधिकारिणा कृतमंकृतमिति न्यायेन तदनुष्ठितानां गृहस्थधर्माणां न धर्मत्वम्, नापि विद्याङ्गत्व भाव इति फलितार्थः । शास्त्रार्थानुसन्धानवतः श्रद्दधानस्य रागादिनाप्यभिभवो न संभाव्यत इत्याह— न च रागादिवशादिति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -271,7 +363,7 @@ In the second place there are texts teaching the ascent to higher āśramas ('Ha
 यथा च ‘ब्रह्मचर्यं समाप्य गृही भवेत्’ (जा. उ. ४) ‘ब्रह्मचर्यादेव प्रव्रजेत्’ (जा. उ. ४) इति च एवमादीनि आरोहरूपाणि वचांस्युपलभ्यन्ते, नैवं प्रत्यवरोहरूपाणि।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अतद्-रूपतामारोहतुल्यताभावं व्याचष्टे –  
 यथाच ब्रह्मचर्यं समाप्येति ।
@@ -302,14 +394,14 @@ And in the third place there exists no good custom of that kind.
 न चैवमाचाराः शिष्टा विद्यन्ते ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अभावं शिष्टाचाराभावं विभजते –  
 न चैवमाचाराः शिष्टा इति ।  
 अतिरोहितार्थम् अन्यत् ॥ ४० ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 शिष्टाचाराभावम् आह -  
 न चैवमिति ।  
@@ -340,12 +432,17 @@ And in the third place there exists no good custom of that kind.
 The descent to a lower āśrama can in no way be based on the wish of well performing the duties of that āśrama; for Smr̥ti says, 'One's own duty, however badly performed, is better than another duty well carried out' (Bha. Gītā III, 35).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+As for the argument that there can be a falling back from a desire to perform well the (wonted) earlier duties, that is invalid, since the Smṛti declares, "Better is one's own duty though imperfect, than the duty of another well performed" (Gītā, III. 35). Logic also supports this; for one's own duty is that which has been prescribed (by the scriptures) for one, and not what one can perform well, since duty is determined by scriptural injunction. And there can be no such thing as (exoneration of) defection owing to passion etc., for the scriptural restriction is more authoritative. By saying "(This is the view) of Jaimini as well", the aphorist points out the concurrence of Jaimini and Bādarāyaṇa in this matter, so that our conviction may become all the more strong.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यत्तु पूर्वकर्मस्वनुष्ठानचिकीर्षया प्रत्यवरोहणमिति, तदसत् — ‘श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्’ (भ. गी. ३। ३५) इति स्मरणात् , न्यायाच्च —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **न्यायाच् चेति ।**  
 इतश्चानुमानमयुक्तमित्याह -  
@@ -431,7 +528,7 @@ By the word 'also' the Sūtrakāra indicates the consensus of Jaimini and Bādar
 जैमिनेरपीति अपिशब्देन जैमिनिबादरायणयोरत्र सम्प्रतिपत्तिं शास्ति प्रतिपत्तिदार्ढ्याय ॥ ४० ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **जैमिनेर् इति ।**  
 ततो न पुनर् इत्यादि नियम-शास्त्रम् । अवशिष्टं सूत्रावयवं व्याचष्टे -  
@@ -441,6 +538,13 @@ By the word 'also' the Sūtrakāra indicates the consensus of Jaimini and Bādar
 अत्रेति प्रामाणिक-प्रच्युत्य्-अभावोक्तिः । उभय-सम्प्रतिपत्ति-फलम् आह -  
 प्रतिपत्तीति ॥ ४० ॥  
 प्रत्यवरोहणमशास्त्रीयमित्युक्तम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+भाष्यम्
+
+त्मच्युतिः, नियमशास्त्रस्य बलीयस्त्वात् । जैमिनेरपीति अपिशब्देन जैमिनिबादरायणयोस्त संप्रतिपत्तिं शास्ति प्रतिपत्तिदार्ढ्याय ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

@@ -15,12 +15,23 @@ title = "१७ मुक्तिफलाधिकरणम्"
 52. No such definite rule (exists) as to the fruit which is release, on account of the assertions as to that condition, on account of the assertions as to that condition.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+With respect to Liberation, the fruit (of Knowledge) there is no rule like this, because the Sruti asserts that state (to be immutable).
+
+एवम् Like this मुक्तिफल-अनियमः there is no rule with respect to Liberation, the fruit (of Knowledge) तदवस्था-अवधृते because the Sruti asserts that state (to be immutable).
+
+In the last Sutra it was seen that Knowledge may result in this life or the next according to the absence or presence of obstructions and the intensity of the means adopted. Similarly a doubt may arise that there may be some such rule with respect to Liberation also, which is the fruit of Knowledge. In other words, the question is whether Liberation can be delayed after Knowledge, and whether there are degrees of Knowledge according to the qualifications of the aspirant. This Sutra says that no such rule exists with respect to Liberation. Because the Sruti texts assert that the nature of final release is uniform, without any variations of degree in it. The state of final release is nothing but Brahman. "The knower of Brahman becomes Brahman," and there can be no variety in it, as Brahman is without qualities. Difference is possible only where there are qualities, as in the case of the Saguna Brahman, about which according to difference in Vidyâs there may be difference in the cognitions. But with respect to the cognition of Brahman, it can be only one and not many. Neither can there be any delay in the attainment of Liberation after Knowledge has dawned for knowledge of Brahman itself is Liberation.
+
+The repetition of the clause 'Because the Sruti asserts that state' is to show that the chapter ends here.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं मुक्तिफलानियमस्तदवस्थावधृतेस्तदवस्थावधृतेः ॥ ५२ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 मुक्तिः सातिशया नो वा फलत्वाद्ब्रह्मलोकवत् ॥  
 स्वर्गवच्च नृभेदेन मुक्तिः सातिशयैव हि ॥ ३५ ॥  
@@ -29,12 +40,108 @@ title = "१७ मुक्तिफलाधिकरणम्"
 --वैयासिक-न्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(सप्तदशे मुक्तेरेकविधत्वाधिकरणे सूत्रम् - )  
+सप्तदशाधिकरणमारचयति -  
+मुक्तिः सातिशया नो वा फलत्वाद्ब्रह्मलोकवत् ॥  
+स्वर्गवच्च नृभेदेन मुक्तिः सातिशयैव हि ॥ ३५ ॥  
+ब्रह्मैव मुक्तिर्न ब्रह्म क्वचित्सातिशयं श्रुतम् ॥  
+अत एकविधा मुक्तिर्वेधसो मनुजस्य च ॥ ३६ ॥  
+यथा ब्रह्मलोकाख्यं फलं सालोक्यसारूप्यसामीप्यसार्ष्टिभेदेन चतुर्विधम् । तत्र सार्ष्टिर्नाम चतुर्मुखेन समानैश्वर्यत्वम् । यथा वा - "कर्मभूयस्त्वात्फलभूयस्त्वम्" इति न्यायेन स्वर्गो बहुविधः । तथा मुक्तिरपि फलत्वाविशेषात्सातिशया ॥  
+इति प्राप्ते, ब्रूमः - मुक्तिर्नाम निजसिद्धब्रह्मस्वरूपमेव, न तु स्वर्गवदागन्तुकं किञ्चिद्रूपम् - इति वक्ष्यते । ब्रह्म चैकविधत्वेन श्रुतं निर्णीतं च । तस्मात् - चतुर्मुखस्य मनुजस्य वा मुक्तिरेकविधैव । सालोक्यादिविशेषस्तु जन्यरूपत्वादुपासनातारतम्येन सातिशयो भविष्यति । मुक्तिस्तु न तादृशी, इति सिद्धम् ॥  
+इति श्रीमत्परमहंसपरिव्राजकाचार्य श्रीभारतीतीर्थमुनिप्रणीतायां वैयासिकन्यायमालायां तृतीयाध्यायस्य चतुर्थः पादः ॥ ४ ॥  
+॥ तृतीयोऽध्यायश्च समाप्तः ॥ ३ ॥  
+अत्र पादे आदितः  
+अधिकरणानि १७ १५४  
+सूत्राणि ५२ ४७८
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+मुक्तिः सातिशया न वेति संशयः; तत्साधनस्य सातिशयत्वात्, ब्रह्मण एकरूपत्वाच्च । पूर्वत्र श्रवणादिसाध्यविद्यायाः प्रमाणजन्यत्वेनैकरूपत्वेऽपि यज्ञाद्युपकृतश्रवणादिवीर्यविशेषात्तत्फलविद्यायामैहिकामुष्मिकत्वरूपविशेष उक्तः, तर्हि सातिशयोपायसाध्यत्वान्मोक्षोऽपि सातिशयः; कर्मफलवत् । न च ब्रह्मोपासनापरिपाकजन्यसाक्षात्कारनान्तरीयकायां मुक्तौ ऐहिकामुष्मिकत्वविशेषसंभवः इति स्वरूपत एव मुक्तेरुत्कर्षनिकर्षौ स्याताम्; तथा च कर्मसाध्यत्वस्यापि संभवात् ‘पुरुषार्थोऽतः’ इत्यास्याक्षेपः ॥
+उत्तरम्—
+ऐहिकामुष्मिकत्वरूपातिशयवत्त्वाद्द्वियाया मोक्षेऽतिशयसाधनम्, एतज्जन्मजन्मान्तरानुष्ठितयागसाध्यस्वर्गैरनैकान्तिकम्; विद्यास्वरूपगतातिशयस्य हेतुत्वे त्वसिद्धिः; वेद्यब्रह्मैक्यरूपेण तस्या अप्येकरूपत्वात् । विद्याफलत्वं तु सगुणत्वेन सोपाधिकम् । न च साधनव्याप्तिः, भाष्योदाहृतश्रुतिभिर्मुक्तेर्निर्गुणत्वावगमात्; अत एव कालात्ययापदेशश्च । न चाविद्यानिवृत्तावपि रूपतोऽतिशयः; अभावत्वात्; प्रतियोगिकृतस्तु स्यात्; स च न मुक्तेः; निःशेषाविद्योच्छेदेन विना मुक्तेरेवाभावादिति ॥
+इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमदनुभवानन्दपूज्यपादशिष्यभगवदमलानन्दविरचिते शास्त्रदर्पणे तृतीयाध्यायस्य चतुर्थः पादः ॥ इति तृतीयोऽध्यायः ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे कर्मसाध्या मुक्तिः, सिद्धान्ते ज्ञानैकाभिव्यक्ता मुक्तिरिति फलभेदः । मुक्तिरत्र विषयः । तस्यां किं विद्यावद् विशेषनियमोऽस्ति न वेति सन्देहे अस्तीति पूर्वः पक्षः । सिद्धान्तस्तु एवं विद्यावन्मुक्तिरूपफलस्यानियमः निर्विशेषत्वमेव । कुतः, तदवस्थावधृतेः मुक्त्यवस्थाया निर्विशेषब्रह्मस्वरूपत्वेन ऽब्रह्म वेद ब्रह्मैव भवतिऽ इत्यादिष्ववधारणात् । तस्माद्विद्यासमकालैव मुक्तिः । सा च निरतिशयानन्दब्रह्मस्वरूपैवेति सिद्धम् । पदाभ्यासोऽध्यायपरिसमाप्तिद्योतनार्थः ।
+अस्मिन् पादे सप्तदशाधिकरणानि, सूत्राणि द्विपञ्चाशत् । अस्मिन्नध्याये सप्तषष्ट्यधिकरणानि, सूत्राणि षडशीत्युत्तरशतम् । यदैकयमत्यै वैराग्यतत्त्वमर्थोपसंहृतिः । शान्त्यादि साधनं सर्वं प्रत्यपादि तदस्म्यहम् ॥
+१ आवृत्त्यधिकरणम्
+पूर्वत्र साधनं निरूपितम्, इह तत्फलं निरूप्यत इति हेतुहेतुमद्भावस-
+ज्त्यायमध्याय आरभ्यते । तत्र पूर्वं मोक्षे विशेषाभाव उक्तः । तथा श्रवणादावावृत्तिविशेषो नास्तीति दृष्टान्तोंवान्तरसङ्गत्येदमधिकरणमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+यथा विद्यायां नियम उक्तस्तथा मुक्तौ तत्फले न नियमः । विद्योदये सत्यविद्यानिवृत्तिपरमानन्दरूपमुक्तेरवस्थाया अवस्थानस्यावधृतेर्विदुषामानुभविकत्वात् । तथा च प्रारब्धकर्मभुज्ञानेनैव मुक्तेरनुभूयमानत्वान्न तत्र तस्य प्रतिबन्धकत्वं कल्प्यते, अपि त्वनुभूयमानभोगसाधनस्याविद्याकार्यस्य निवृत्तिं प्रति तादृशप्रारब्धकर्मणः प्रतिबन्धकत्वमिति वक्ष्यते ।
+( १७ ) इति तृतीयाध्यायस्य चतुर्थः पादः ।
+मनननिदिध्यासनयोर्निदिध्यासनस्याप्येकाग्रश्रवणमननरूपत्वात् । यदि तु तादृशतात्पर्य निश्चयः श्रवणं तर्कसहितप्रमाणजन्यं मिथ्यात्वानुमित्यादिकं मननं ब्रह्माहमिति धीप्रवाहो निदिध्यासनमित्युपेयते तथाऽपि तदनुकूलव्यापारस्य पुरुषयत्नसाध्यतया ज्यावेक्षणादेरिव विधेयत्वसंभवः परं तु साधनत्वं तेषामदृष्टद्वारैव वाच्यम् । अन्यथा तत्सहकृतवाक्यादितो ब्रह्मात्मसक्षात्कारस्यानुपपत्तेर्वाक्यस्य तत्रासामर्थ्यात्सुखदुःखादेः साक्षिभास्यत्वेन मनःसामर्थ्यस्याप्यक्लृप्तत्वात् । न चात्रैव शब्दस्य मनसो वा तत्कल्प्यतेऽन्यथानुपपत्त्येति वाच्यम् । वाङ्मनसातीतत्वश्रुतिविरोधेनादृष्टार्थत्वस्यैवोचितत्वात् । तथा च सकृदेव श्रवणाद्यनुष्ठेयमिति प्रत्याह-
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 एवं मुक्ति-फलानियमस् तद् अवस्थावधरतेस् तद् अवस्थावधृतेः ॥ ५२ ॥ यज्ञाद्युपकृत-विद्यासाधनश्रवणादिवीर्यविशेषात् किल तत्-फले विद्यायाम् ऐहिकामुष्मिकत्व-लक्षण उत्कर्षो दर्शितः। तथा च - यथा साधनोत्कर्ष-निकर्षाभ्यां तत्-फलस्य विद्यायाः उत्कर्ष-निकर्षौ, एवं विद्या-फलस्यापि मुक्तेः उत्कर्ष-निकर्षौ संभाव्येते। न च मुक्तौ ऐहिकामुष्मिकत्व-लक्षणो विशेषः उपपद्यते; ब्रह्मोपासना-परिपाक-लब्ध-जन्मनि विद्यायां जीवतो मुक्तेः अवश्यं-भाव-नियमात् सत्य् अपि आरब्ध-विपाक-कर्मा प्रक्षये। तस्मात् मुक्ताव् एव रूपतो उत्कर्ष-निकर्षौ स्याताम्‌।। अपि च सगुणानां विद्यानाम् उत्कर्ष-निकर्षाभ्यां तत्-फलानाम् उत्कर्ष-निकर्षौ दृष्टाव् इति मुक्तेर् अपि विद्याफलत्वात् रूपतो उत्कर्ष-निकर्षौ स्याताम् इति प्राप्ते उच्यते – न मुक्तेः, तत्र तत्र ऐकरूप्यश्रुतेः, उपपत्तेश् च। साध्यं हि साधन-विशेषात् विशेषवद् भवति। न च मुक्तिः ब्रह्मणो नित्य-स्वरूपावस्थान-लक्षणा नित्या सती साध्या भवितुम् अर्हति । न च सवासन-निःशेष-क्लेश-कर्माशय-प्रक्षयो विद्या-जन्म-विशेषवान्, येन तद् विशेषान् मोक्षो विशेषवान् भवेत् । न च सावशेषः क्लेशादि-प्रक्षयो मोक्षाय कल्पते। न च चिराचिरोत्पादानुत्पादावन्तरेण विद्यायाम् अपि रूपतो भेदः कश्चिद् उपलक्ष्यते, तस्या अपि एक-रूपत्वेन श्रुतेः। सगुणायास् तु विद्यायाः तत् तद् गुणावापोद्वापाभ्यां तत्-कार्यस्य फलस्य उत्कर्ष-निकर्षो युज्येते। न चात्र विद्यात्वं सामान्यतो दृष्टं भवति। आगम तत्-प्रभव-युक्ति-बाधितत्वेन कालात्ययापदिष्टत्वात्। तस्मात् तस्याः मुक्त्य्-अवस्थायाः ऐकरूप्यावधृतेः मुक्ति-लक्षणस्य फलस्य अविशेषो युक्त इति॥ ५२॥ इति श्री-वाचस्पति-मिश्र-विरचिते शारीरक-भगवत्-पाद-भाष्य-विभागे भामत्यां तृतीयाध्यायस्य चतुर्थः पादः॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+एवं मुक्तिफलानियमस्तदवस्थावधृतेस्तदवस्थावधृतेः ॥४२॥  
+**ब्रह्मोपासनापरिपाकलब्धजन्मनीति ।**  
+परिपाकेन लब्धं जन्म यस्याः सा विद्या ब्रह्मोपासनापरिपाकलब्धजन्मा तस्यामित्यर्थः ।  
+ननु विद्यावतोऽपि शरीरस्य धारणात्कथं मुक्तिः? तत्राह –  
+सत्यप्यारब्धेति ।  
+रूपतः स्वरूपतो निकर्षोत्कर्षौ स्यातामिति । तथा च सातिशयत्वात्कर्मसाध्यत्वमिति पुरुषार्थोऽत इत्यस्याक्षेप इत्यर्थः । मोक्षः, सातिशयः, विलम्बिताऽविलम्बित साधनसाध्यत्वात्, कर्मफलवदित्यनुमानम् ।  
+अनुमानान्तरमाह –  
+अपि चेति ।  
+तत्र तत्र साधकेष्वैकरूप्यं स्यान्न कर्मणा वर्धते नो कनीयानित्यादिश्रुतेरित्यर्थः ।  
+उपपत्तेश्चेत्युक्तं, तामेवाह –  
+साध्यं हीति ।  
+मा भूत्स्वरूपावस्थानलक्षणायां मुक्तौ सातिशयत्वमनर्थनिवृत्तिलक्षणायां तु स्याद्, नेत्याह –  
+न च सवासनेति ।  
+विरोधिकार्योदय एव पूर्वप्रध्वंस इति मतमाश्रित्य । क्लेशादिक्षयो विद्याजन्मेति सामानाधिकरण्यम् । विद्याजन्मरूपोऽविद्याध्वंस एकरूपः । निवर्त्यविशेषोपाधिकस्तु तस्यापि विशेष इत्यर्थः ।  
+तर्हि स एवास्तु, तत्राह –
+
+**न च सावशेष इति ।**  
+यदुक्तं साधनविशेषान्मोक्षे विशेष इति, तत्राह –  
+न च चिराचिरोत्पादेति ।  
+साधनविद्याचिराचिरत्वाभ्यां मोक्षे न विशेषानुमानम्; एतज्जन्मजन्मान्तरानुष्ठितयागसाध्यस्वर्गवदविशेषसंभवात्, स्वाभाविकस्तु विद्यायामपि नास्ति विशेषः । अतोऽस्मिन्पक्षे हेतोरसिद्धिः, वेद्यब्रह्मण एकरूपत्वश्रुत्या विद्याया अप्येकरूपत्वेन श्रुतेरित्यर्थः ।  
+द्वितीयेऽनुमाने सगुणविषयत्वमुपाधिमाह –  
+सगुणविद्यायास्त्विति ।  
+तत्कार्यस्येति ।  
+विद्याकार्यस्येत्यर्थः ।  
+कालातीतत्वं चाह –  
+न चात्रेति ।  
+मोक्षेऽप्युपेयविशेषणं भेदाभेदविकल्पासहत्वं युक्तिः ॥५२॥  
+इति सप्तदशं मुक्तिफलानियमाधिकरणम् ॥  
+इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमदनुभवानन्दपूज्यपादशिष्यभगवदमलानन्दविरचिते वेदान्तकल्पतरौ तृतीयाध्यायस्य चतुर्थः पादः ॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+एवं मुक्तिफलानियमस्तदवस्थावधृतेस्तदवस्थावधृतेः ॥५२॥  
+**तथा च सातिशयत्वादिति ।**  
+निकृष्टापकृष्टसाधनसाध्यत्वेन सातिशयत्वसिद्धौ ततः कर्मसाध्यत्वमपि विद्याया अनुमीयत इत्यर्थः ।  
+तत्र तत्र साधकेष्विति ।  
+श्रुत्युपपत्तिरूपेषु बहुषु साधकेषु सत्स्वित्यर्थः ।  
+तर्हि स एवास्त्विति ।  
+निवर्त्यविशेषोपाधिक एव विशेषोऽस्त्वित्यर्थः । यद्द्वारेत्यादिपाठे निवर्त्यविशेषद्वारेत्यर्थः । तर्हि सावशेष एवास्त्वित्यपि पाठान्तरम् । पाठत्रयेऽपि फलत एकोऽर्थः । अविद्याकामकर्मादिक्षये सावशेषे अवशिष्टावरणतारतम्येन सूक्ष्मसूक्ष्मतरसूक्ष्मतमवस्त्रावृतरविमण्डलप्रकाशवद् ब्रह्मानन्दप्रकाशो मोक्षे तारतम्येन भवेदिति सातिशयो मोक्ष इति पाठत्रयेऽपि तात्पर्यम् । टीकायामप्ययमर्थो येन तद्विशेषान्मोक्षो विशेषवान् भवतीति वाक्येन स्फुटीकृतः ।  
+अविशेषसंभवादिति ।  
+तथा चाप्रयोजकमनुमानमित्यर्थः ।  
+ननु स्नेहवर्त्युत्कर्षापकर्षाभ्यां दीपज्वालाया इव श्रवणाद्युत्कर्षापकर्षाभ्यां विद्यायाः स्वरूपतोऽपि विशेषः स्यात् सोऽत्र हेतुरित्याशङ्क्याह –  
+स्वाभाविकस्त्विति ।  
+भेदाभेदविकल्पासहत्वमिति ।  
+अद्वैतश्रुतिविरोधाद् न भिन्ना विशेषाः । अभेदे च ते न परस्परविलक्षणाः । भेदाभेदपक्षश्च दूषित इति भावः ॥५२॥  
+इति सप्तदशं मुक्तिफलानियमाधिकरणम् ॥  
+इति श्रीमद्भरद्वाजकुलजलधिकौस्तुभश्रीमदद्वैतविद्याचार्यश्रीविश्वजिद्याजिश्रीरङ्गराजाध्वरिवरसूनोरप्पय्यदीक्षितस्य कृतौ श्रीवेदान्तकल्पतरुपरिमले तृतीयस्याध्यायस्य चतुर्थः पादः॥  
+॥समाप्तश्चायं साधनाख्यस्तृतीयोऽध्यायः॥  
+॥इति तृतीयाध्यायस्य निर्गुणविद्यायां अन्तरङ्गबहिरङ्गसाधनविचाराख्यश्चतुर्थः पादः॥  
+॥इति श्रीमद्ब्रह्मसूत्रशांकरभाष्ये साधनाख्यस्तृतीयोऽध्यायः ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **एवं मुक्ति-फलानियमस् तद् अवस्थावधृतेस् तद् अवस्थावधृतेः ।**  
 असति प्रारब्ध-कर्म-प्रतिबन्धे श्रवणादिनेहैव विद्योदयः यज्ञादिभिः संचित-पाप-प्रतिबन्धस्य निरस्तत्वात् । सति तु भोगेन तन्-निरासादमुत्रेति विद्याया ऐहिकामुष्मिकत्व-विशेष-नियम उक्तस् तद्वत् फले ऽपि मोक्षे कश्चिद् उत्कर्षादि-विशेषः स्यादित्यत आह -  
@@ -46,7 +153,7 @@ title = "१७ मुक्तिफलाधिकरणम्"
 मुक्तिः सविशेषा, फलत्वाद् विद्या-वदतः कर्म-साध्या मुक्तिर् इति फलम् । सिद्धान्ते तु निर्विशेषत्वावधारण–श्रुति-बाधितमनुमानमतो ज्ञानैक-व्यङ्ग्या मुक्तिर् इति फलम् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **एवम् इति ।**  
 सम्प्रति विद्याफले मोक्षे कस्यचिद् अपि विशेष-नियमस्याभावं दर्शयति -  
@@ -149,6 +256,11 @@ title = "१७ मुक्तिफलाधिकरणम्"
 तद् एवं मुक्तेर् निरतिशयत्वान्न कर्म-साध्यतेति युक्तं पुरुषार्थाधिकरणम् इति भावः ॥ ५२ ॥
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् विधिसामर्थ्यमाश्रित्य ब्रुवन्नामुष्मिकं फलम् । श्रवणादेः कथंकारं वाक्पतिर्न च तन्नपे ॥ एवं मुक्तिफलानियमस्तदवस्थावधृतेस्तदवस्थावधृतेः ॥ विद्याफलं मुक्तिर्विषयः । तस्याः किं विद्यावदुत्कर्षापकर्षकृतो विशेषोऽस्ति, उत नेति फलस्योभयथाभावदर्शनात् संशयः। पूर्वपक्षमाह—यथेति ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 मुक्ति तारदम्यमुळ्ळदा? अल्लदु तारदम्यमऱ्ऱदा? पलऩाग इरुप्पदिऩाल् पिरह्मलोगत्तैप्पोलवुम्, स्वर्क् कत्तैप् पोलवुम् मऩिदर्गळिल् उळ्ळ वेऱ्ऱुमैक्कुत् तक्क पडि मुक्ति तारदम्यमुडैयदु ताऩ्।
@@ -181,7 +293,7 @@ We have seen that in the case of persons desirous of release who rely upon the m
 यथा मुमुक्षोर्विद्यासाधनावलम्बिनः साधनवीर्यविशेषाद्विद्यालक्षणे फले ऐहिकामुष्मिकफलत्वकृतो विशेषप्रतिनियमो दृष्टः, एवं मुक्तिलक्षणेऽपि उत्कर्षापकर्षकृतः कश्चिद्विशेषप्रतिनियमः स्यात् —
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अपि च विद्या-साधनम् इति ।**  
 किञ्च श्रवणादि-तारतम्याद् विद्यायां कञ्चिदतिशयमङ्गीकृत्य विद्या-लभ्यमुक्तौ नातिशय इत्याह -  
@@ -208,6 +320,12 @@ We have seen that in the case of persons desirous of release who rely upon the m
 वाय्व्-आदि-प्रतिबन्धाद्दिपोत्पत्ति-विलम्बेऽप्युत्पन्ने तमो-निवृत्ति-विलम्बादर्शनात् सति ज्ञाने नाज्ञान-निवृत्तौ विलम्ब इति भावः ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+सङ्गतिगर्भं पूर्वपक्षमाह— यथा मुमुक्षोरिति । उत्कर्षनिकर्षकृत इति । साधनीभूता हि विद्या ऐहिकत्वामुष्मिकत्वविशेषवती । विशेषवत्साधनसाध्यानि च फलानि विशेषवन्ति दृष्टानि लोके । मुक्तौ चोत्पन्ने ज्ञाने आमुष्मिकत्वासम्भवात् विशेषान्तरापेक्षायां सगुणोपासनासाध्यायाम् अवान्तरमुक्तावुत्कर्षापकर्षरूपविशेषस्य दृष्टत्वादिहापि उत्कर्षापकर्षरूपो विशेषो भवेत् । न च निर्विशेषमुक्तेर्ब्रह्मरूपाया उत्कर्षनिकर्षावसम्भावितौ । ब्रह्मण एकरूपत्वादिति वाच्यम् । ब्रह्म रूपाया अपि तस्या आवरणनिवृत्त्यपेक्षतया यस्य किञ्चिदावरणं निवृत्तं, तस्य ईषद्ब्रह्मानन्दस्फुरति, यस्य तु कृत्स्नमावरणं निवृत्तं, तस्य सम्यग्ब्रह्मानन्दस्फुरतीत्यावरणावशेषनिरवशेषाभ्यां निर्विशेषमुक्तेरपि तारतम्यसम्भवादिति पूर्वपक्षी मन्यते । अत्रमन्त्र सिद्धान्ताभिप्रायः—ध्यानपरिपाकान्तसाधनानुष्ठानेन लब्धा या विद्या, सा मोक्षसाधनम् । सा च सर्वेषां न तारतम्ययुक्ता । सगुणविद्यायामिवेह गुणविशेषासम्भवात् । निर्विशेषविद्यागतमैहिकत्वादिकं तु न फले विशेषप्रयोजकम् । सम्पन्नायां विद्यायां फलावश्यम्भावात् निरवशेषाविद्यानिवृत्तिरेव मुक्तिफलाभिव्यञ्जिका । अतो नाविद्यानिवृत्तितारतम्यानुसारेणापि मुक्तौ तारतम्यं वक्तुं शक्यम् । न चोत्पन्नायामपि विद्यायां प्रारब्धप्रतिबन्धकानि सन्तीति नैहिकत्वं मुक्तेस्सम्भवतीति वाच्यम् । प्रारब्धांशेन विक्षेपशक्त्यनुवृत्तावप्यावरणशक्तिनाशेन ब्रह्मस्वरूपानन्दस्य स्फुरणेन जीवन्मुक्तेस्तदानीमेव सम्भवात् । न हि गतिरधिकास्तीति । गतिः प्राप्यं फलं निर्विशेषे कस्यचिदधिकं , कस्यचित् न्यूनमिति नास्ति । सति हि गुणे उपास्ये तत्तारातभ्यात् फले अतुल्यतां प्रवदन्तीत्यर्थः ।
+इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमद्भूमानन्दसरस्वतीश्रीचरणानुग्रहलब्धसारस्वतपदस्य निरतिशयौदसीन्यादिगुणरत्नखचितयतिकुलोत्तंसश्रीमद्रामानन्दतीर्थमुखारविन्दनिर्गतशारीरकसूत्रभाष्यार्थस्वर्धुनीप्रवाहनिमज्जनसुहितस्य श्रीमदद्वैतानन्दस्य कृतौ शारीरकभाष्यव्याख्यायां ब्रह्मविद्याभरणाख्यायां तृतीयस्य अध्यायस्य चतुर्थः पादः ॥ ॥ समाप्तश्चाध्यायः ॥ ॐ
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 पूर्वबक्षम्: मोक्षत्तै विरुम्बि वित्या सादऩत्तैक् कैक्कॊण्डवऩुक्कु सादऩत्तिऩ् वीर्यत्तिलुळ्ळ वित्तियासत्तिऩाल् वित्यारूबमाऩ पलऩिल् इङ्गेये पलऩ्, पिऱ्पाडु पलऩ् ऎऩ्ऱु विसे ष नियमम् ऎप्पडि काणप्पडुगिऱदो, अप्पडिये मुक्तिरू पमाऩ पलऩिलुम्गूड मेल्, कीऴ् ऎऩ्ऱु एदेऩुम् विसे षनियमम् इरुक्कलाम्।
@@ -231,6 +349,15 @@ We have seen that in the case of persons desirous of release who rely upon the m
 <details><summary>Thibaut</summary>
 
 With reference to this possible doubt the Sūtra now says, 'No such definite rule as to that fruit which is release.' That means: We must not suppose that in the case of that fruit which is release there exists an analogous definite rule a difference.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: In the case of an aspirant for liberation, who adopts the means of knowledge, a rule, applicable to each individually, has been discovered to the effect that a distinction, as to whether the resulting enlightenment will occur in this life or a subsequent one, is created by the relative assiduousness in the pursuit of the practices. Now the doubt arises as to whether there is any such rule applicable to the aspirants individually that a distinction will be created in the resulting liberation as well in conformity with the superiority or the inferiority of the knowledge itself.
+
+Vedāntin: Having that doubt in view the aphorist answers:
+
+With regard to liberation, the result of knowledge, there is no such rule. One must not entertain any misconception of any such rule being applicable with individual variation in the matter of the resulting liberation.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -267,6 +394,13 @@ With reference to this possible doubt the Sūtra now says, 'No such definite rul
 <details><summary>Thibaut</summary>
 
 Why?--'On account of the assertions (by scripture about that condition.' For all Vedānta-texts assert the state of final release to be of one kind only. The state of final release is nothing but Brahman, and Brahman cannot be connected with different forms since many scriptural passages assert it to have one nature only. Compare e.g. 'It is neither coarse nor fine' (Br̥. Up. III, 8, 8); 'That Self is to be described by No, no' (Br̥. Up. III, 9, 26); 'Where one sees nothing else' (Cḥ. Up. VII, 24, 1); 'That immortal Brahman is before' (Mu. Up. II, 2, 11); 'This everything is that Self (Br̥. Up. II, 4, 6); 'This great unborn Self, undecaying, undying, immortal, fearless, is indeed Brahman' (Br̥. Up. IV, 4. 2, 5); 'When the Self only is all this how should he see another?' (Br̥. Up. IV, 5, 15).
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Why?
+
+"Because the Upaniṣads have definitely ascertained that state (to be the same)". For in all the Upaniṣads, the state of liberation is determined to be uniform in nature, the state of liberation being nothing but Brahman Itself. And Brahman cannot be of many sorts, since Its characteristic indication is declared to be uniform by such texts as, "neither gross nor minute" (Bṛ. III. viii. 8), "This Self is that which has been described as 'Not so, not so'" (Bṛ. III. ix. 26), "Where one does not see anything else" (Ch. VII. xxiv. 1), "All that is in front is but Brahman, the immortal" (Mu. II. ii. 11), "and all this are the Self" (Bṛ II. iv. 6), "That great birthless Self is undecaying, immortal, undying, fearless, and Brahman (infinite)" (Bṛ. IV. iv. 25), "But when to the knower of Brahman everything has become the Self, then what should one see and through what?" (Bṛ. IV. v. 15). Moreover, in accordance with some peculiar efficacy belonging to the means of knowledge, they may (possibly) impart some excellence to knowledge itself, which is their result; but they cannot do so to liberation which is the result of knowledge. For we said it more than once that liberation cannot be a product of anything, it being realized through knowledge as a fact eternally present in its own right. For the matter of that, there can be no such thing as superiority, constituted by perfection, even in the case of knowledge, since an inferior knowledge is no knowledge, the superior one alone being so. Hence knowledge can possibly have only such a distinction as having arisen late or promptly. But in liberation there can be no superiority. Again, unlike the differences in the results of karma, the result of knowledge can have no difference owing to the absence of any difference in the knowledge itself. For unlike karma, knowledge as the means to liberation has no difference. But so far as the meditations on the qualified Brahman are concerned, as for instance in, “He who is identified with the mind and has the subtle body as His body” (Ch. III. xiv. 2), they can be different, owing to addition or elimination of attributes; and hence there can be a difference among their respective results, even as in the case of the results of karma. In support of this is noticeable an indicatory mark in the text, “The aspirant becomes just as he meditates on Him.” Similar also is the Smṛti text, “There is no such thing as a higher goal for one realizing the absolute Brahman, for they speak of difference only in cases where qualities obtain”.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -328,6 +462,13 @@ Nor does, in reality, knowledge admit of lower or higher degree; for it is, in i
 न च तस्यामप्युत्कर्षनिकर्षात्मकोऽतिशय उपपद्यते, निकृष्टाया विद्यात्वाभावात्। उत्कृष्टैव हि विद्या भवति।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+मुक्तिः उपचयापचयरूपिणी, फलत्वात्, विद्यावत् ; ततः कर्मसाध्यत्वमित्यर्थः । मुक्तिस्वरूपब्रह्मैकरूप्यावधारणाशास्त्रविरोधादनुमानमप्रमाणमित्याह - न खलु मुक्ताविति ॥ ननु काष्ठोपचयापचयाभ्यां ज्वालोपचयापचयवत् श्रवणाद्यन्तरङ्गबहिरङ्गसाधनोपचयापचयाभ्यां विद्यायाः उपचयापचयभावान्मुक्तावपि तत्प्रसङ्ग इत्याशङ्क्याह-अपि च विद्यासाधनमिति ॥ विद्यायामतिशयमङ्गी - कृत्य मुक्तौ नातिशायाधायकत्वमित्युक्तम् । इदानीं विद्यापि निरतिशयेत्याह— न च तस्यामपीति ॥ निकृष्टविषयत्वेन हि विद्याया निकृष्टत्वम् ; ब्रह्म च सर्वदोषरहितम्; कथं तद्विद्या निकृष्टा स्यादित्यर्थः । सर्वेषामुत्कृष्टब्रह्मविषयत्वेनोत्कृष्टैव चेद्विद्या, तर्हि साधनाधिक्यं व्यर्थमित्याशङ्कयाह - तस्मादिति ॥
+
+प्रकटार्थविवरणम्
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 अदिलुम् (वित्यैयिलुम्) कूड मेल्, कीऴ् ऎऩ्ऱिरुक्कक्कूडिय विसेषम् पॊरुन्दादु। कीऴ्प्पट्टदाय् उळ्ळदऱ्कु वित्यैयॆऩ्ऱ तऩ्मैये किडैयाददिऩाल् मेलायुळ् ळदुदाऩ् अल्लवा वित्यैयागुम्।
@@ -352,6 +493,11 @@ Although therefore knowledge may differ in so far as it originates after a long 
 <details><summary>मूलम्</summary>
 
 तस्मात् तस्यां चिराचिरोत्पत्तिरूपोऽतिशयो भवन् भवेत्। न तु मुक्तौ कश्चित् अतिशयसम्भवोऽस्ति।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+यस्मात्स्वतो᳙ नास्ति विद्यायाः सातिशयत्वम्, किं तु निवर्तनीयकर्मचित्तविक्षेपादेः सातिशयत्वेन तत्रैव साधनोपचयादेरुपक्षयः, तस्माद्विद्यायाः प्रतिबन्धकनिवृत्तिचिराचिरत्वद्वारेण चिराचिरोत्पत्तिरूपोऽतिशयः भवेदित्यर्थः। मुक्तावपि कालाल्पत्वबहुत्वलक्षण एव विशेषोऽस्त्विति न वाच्यमित्याह—न तु मुक्ताविति॥ विद्योदयमात्रेणैवाविद्याध्वंसादित्यर्थः। ननु दहरवैश्वानर[नरादि]विद्यानां प्रतिपुरुषं भिन्नत्वदर्शनात् मुक्तिफलापि विद्या ब्रह्मविद्यत्वाविशेषात् प्रतिपुरुषं भिन्ना; ततो मुक्तेरपि सातिशयत्वमित्याशङ्क्याह — विद्याभेदाभावादिति॥ एकरूपवस्तुविषयत्वेन पुरुषभेदेऽपि विद्यायाः अन्यथात्वाभावान्नास्ति तत्फले कश्चिदतिशयनियमः कर्मफलवदिति वैधर्म्यदृष्टान्तः। परोक्तं दृष्टान्तं विघटयति — सगुणासु त्विति॥ तस्मान्मुक्तेर्निरतिशयत्वान्न कर्मसाध्यत्वमिति भावः॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -380,7 +526,7 @@ And from the absence of difference of knowledge also there follows absence of de
 विद्याभेदाभावादपि तत्फलभेदनियमाभावः, कर्मफलवत्। न हि मुक्तिसाधनभूताया विद्यायाः कर्मणामिव भेदोऽस्ति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 किञ्च कर्मणामुपासनानां च गुण-भेदेन तारतम्यात् फल-तारतम्यं युक्तम् । निर्गुण-विद्यायास्त्वेकरूपत्वात् तत्-फलैक-रूप्यमित्याह -  
 विद्या-भेदेत्यादिना ।  
@@ -474,6 +620,11 @@ But in meditations on Brahman devoid of qualities it is otherwise. Thus Smr̥ti 
 The repetition of the clause on account of the assertions as to that condition' indicates the termination of the adhyāya.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The repetition of “Because that state has been definitely determined (to be the same)” indicates the end of this Part.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तदवस्थावधृतेस्तदवस्थावधृतेरिति पदाभ्यासः अध्यायपरिसमाप्तिं द्योतयति ॥ ५२ ॥
@@ -499,6 +650,15 @@ The repetition of the clause on account of the assertions as to that condition' 
 इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य  
 श्रीमच्छङ्करभगवतः कृतौ शारीरकमीमांसासूत्रभाष्ये  
 तृतीयोऽध्यायः ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम्
+
+वैराग्यं तत्त्वमर्थौ द्वौ ततः शब्दोपसङ्ग्रहम् । पुरुषार्थं स्वतन्त्राञ्च प्रोचुर्नीचोच्चसाधनम् ॥
+
+इति श्रीमच्छारीरकमीमांसाभाष्यविवरणे प्रकटार्थे तृतीयस्याध्यायस्य चतुर्थः पादः समाप्तः ॥ समाप्तश्चाध्यायः ॥
 </details>
 </details>
 

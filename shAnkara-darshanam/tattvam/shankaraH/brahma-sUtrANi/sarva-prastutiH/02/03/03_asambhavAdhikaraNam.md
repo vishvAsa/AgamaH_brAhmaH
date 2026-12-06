@@ -15,22 +15,61 @@ title = "०३ असम्भवाधिकरणम्"
 9. But there is no origin of that which is (i.e. of Brahman), on account of the impossibility (of such an origin).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Hearing that even space and air, whose birth seems to be impossible, have still an origin, somebody might be led to think that Brahman too must have some source of origin. Again, hearing that all subsequent products come out of space etc., which are themselves products, somebody might think that space also, in its turn, sprang from Brahman which is Itself a product. This aphorism, “But origin is impossible”, stands for removing that misconception. It should never be conceived that Brahman which is Existence by nature can come out of, i.e. originate from, anything else.
+
+Why?
+
+“On account of illogicality”. Brahman, being mere Existence, cannot certainly originate from that pure Existence Itself. For in the absence of some distinguishing feature a causal relationship cannot be reasonably maintained. Nor can Brahman be derived from a particular form of Existence, as that goes against common experience; for particulars are seen to emerge from the general, as pot etc. from clay, but not the general from the particulars. Nor can Brahman come out of non-existence, for non-existence is without any substance. Besides, an objection (to this) is contained in the text, "How can existence come out of non-existence?" (Ch. VI. ii. 2). And a creator of Brahman is denied in the text, "He is the cause, the ordainer of those who stand as causes,footnote{Or "the ordainer of the ordainers of the sense-organs" according to a different reading.} He has no begetter, nor any ordainer" (Śv. VI. 9). Again, we pointed to (texts telling of) the origin of space and air; but Brahman has no (such text about Its) origin. This is the difference.
+
+Opponent: Since it is seen that products come out from other things that are themselves products, Brahman also should be a product.
+
+Vedāntin: No, for unless a primary material cause is admitted, it will all end in an infinite regress. And whatever is understood to be the primary cause will itself be our Brahman. Hence there is no possibility of conflict.footnote{Unless some cause is admitted, chance will have full sway. Unless a beginningless cause is accepted the door will be opened for infinite regress. To accept a cause without a beginning will lead to our belief in Brahman, for all such causes as primordial Nature were negated earlier.}
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+But there can be no origin of the Sat (That which is i.e. Brahman), as it does not stand to reason.
+
+असम्भवः There can be no origin तु but सतः of the Sat (That which is) अनुपपत्तेः as it does not stand to reason.
+
+The question arises whether Brahman also is an effect like Âkâsa etc. In the Svetâsvatara Upanishad there occurs the text: "Thou art born with Thy face turned to all directions" (Svet. 4. 3), which clearly states that Brahman is born. This view is refuted by the Sutra, which says that Brahman, which is existence itself, cannot be an effect, as It can have no cause. "And He has neither parent nor Lord" (Svet. 6. 9). Neither can non-existence be such a cause, for the Sruti says, "How can existence come out of non-existence ?" (Chh. 6. 2. 2). Nor is it proper to say that existence is its own cause, for the effect must have some speciality not possessed by the cause. Brahman is mere existence without any distinction. We observe that only particulars are produced from the general, as different pots are from clay, and not vice versa. Therefore Brahman, which is existence in general, cannot be the effect of any particular thing. The fact that every cause is itself an effect of some antecedent thing is repudiated by the Sruti: "That great, birthless Self is undecaying" (Brih. 4. 4. 25), for it leads to a regressus in infinitum. So Brahman is not an effect, but is eternal.
+</details>
+
 <details><summary>मूलम्</summary>
 
 असम्भवस्तु सतोऽनुपपत्तेः ॥ ९ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
+
+(तृतीये सद्ब्रह्मणोऽजन्यत्वाधिकरणे सूत्रम् - )  
+तृतीयाधिकरणमारचयति -  
+सद्ब्रह्म जायते नो वा कारणत्वेन जायते ॥  
+यत्कारणं जायते तद्वियद्वाय्वादयो यथा ॥ ५ ॥  
+असतोऽकारणत्वेन स्वादीनां सत उद्भवात् ॥  
+व्याप्तेरजादिवाक्येन बाधात्सन्नैव जायते ॥ ६ ॥  
+छान्दोग्ये - "सदेव सौम्येदमग्र आसीत्" इति श्रूयते । तत्सद्रूपं ब्रह्म जन्मवद्भवितुमर्हति, कारणत्वात् , वियद्वत् ॥  
+इति प्राप्ते, ब्रूमः - सद्रूपं ब्रह्म न जायते । कुतः - तज्जनकस्य कारणस्य दुर्निरूपत्वात् । तथा हि - न तावदसत्कारणम् "कथमसतः सज्जायेत" इति निषेधात् । नापि - सदेव सतः कारणम् , आत्माश्रयापत्तेः । नापि - वियदादिकं सतः कारणम् , वियदादीनां ततः सतो जायमानत्वात् । या तु व्याप्तिः - 'यद्यत्कारणं, तत्तज्जायेत' – इति । सा "स वा एष महानज आत्मा" इति श्रुतिबाध्या । तस्मात् - सद्ब्रह्म नैव जायते ॥
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 ननु “न चास्य कश्चिज् जनिता”(श्वे. उ. ६ । ९) इत्य् आत्मनः सतो ऽकारणत्व-श्रुतेः कथम् उत्पत्त्य्-आशङ्का ।  
 न च वचनम् अदृष्ट्वा पूर्वः पक्षः इति युक्तम् , अधीत-वेदस्य ब्रह्म-जिज्ञा-साधिकाराद् अदर्शनानुपपत्तेर् अत आह
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 ब्रह्मणो वियत् पवन-कारणत्वं पूर्वाधिकरणयोर् उक्तम् ।  
 इदानीम् अग्निर् एव विस्फुलिङ्गो ऽग्नेर् यथोत्पद्यते तथा ब्रह्मान्तराद् ब्रह्मोत्पद्यताम् इत्याशङ्क्याह -  
 असम्भवस्त्व् इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् असंभवस्तु सतोऽनुपपत्तेः ॥
 </details>
 </details>
 
@@ -44,12 +83,27 @@ title = "०३ असम्भवाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+The non-abandonment of the proposition (viz. by the knowledge of one everything else becomes known, can result only) from the non-distinction (of the entire world from Brahman). From the Sruti texts (which declare the non-difference of the cause and its effects, this proposition is established).
+
+प्रतिज्ञा-अहानिः Non-abandonment of proposition अव्यतिरेकात् from non-distinction शब्देभ्यः from the Srutis.
+
+This Sutra refutes the opponent's view set forth so far, and gives the conclusion. The proposition that from the knowledge of one (Brahman) everything else is known, can be true only if everything in the world is an effect of Brahman. For the Sruti says that the effects are not different from their cause, and consequently the cause being known, the effects will also be known. If Âkâsa is not created from Brahman, then the proposition in question falls through; for after knowing Brahman Âkâsa still remains to be known, on account of its not being an effect of Brahman. But if it is created, then no such difficulty arises. Hence Âkâsa is created; otherwise the authoritativeness of the Vedas would be gone. The Chhândogya text in which Âkâsa is not mentioned is accordingly to be interpreted in the light of the Taittiriya text; that is, Âkâsa and Vâyu have to be inserted, and the text would mean that after creating Âkâsa and Vâyu, “It created fire.”
+</details>
+
 <details><summary>मूलम्</summary>
 
 सद्ब्रह्म जायते नो वा कारणत्वेन जायते ॥  
 यत्कारणं जायते तद्वियद्वाय्वादयो यथा ॥ ५ ॥  
 असतोऽकारणत्वेन स्वादीनां सत उद्भवात् ॥  
 व्याप्तेरजादिवाक्येन बाधात्सन्नैव जायते ॥ ६ ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र ऽन चास्य कश्चिज्जनिताऽ (श्वे. ६. ९) इत्यादिकानां ब्रह्मणो नित्यत्वप्रतिपादिकानां श्रुतीनां ऽत्वं जातो भवसि विश्वतोमुखऽ (श्वे. ४. ३.) इति श्रुत्या विरोधोऽस्ति न वेति सन्देहे विरोध इति पूर्वः पक्षः । सिद्धान्तस्तु सतः सदात्मकस्य ब्रह्मण उत्पत्त्यसम्भवः, कुतः, अनुपपत्तेः सत्सामान्यात् सत्सामान्यस्योत्पत्त्यनुपपत्तेः । विशेषस्यैव हि घटादेर्मृत्सामान्यजन्यत्वदर्शनात् । जन्मश्रुतिश्चौपाधिकविषया । अतो नित्यं ब्रह्मेत्यविरोधः ।
+पूर्वत्र सामान्यात् सामान्यस्योत्पत्तिर्मा भूत्। इह सामान्याद् ब्रह्मणो विशेषस्य तेजस उत्पत्तिरस्तीति प्रत्युदाहरणसङ्गत्येदमाह—
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -89,7 +143,7 @@ Somebody, who has learned from scripture that ether and air, although not in the
 वियत्पवनयोरसम्भाव्यमानजन्मनोरप्युत्पत्तिमुपश्रुत्य, ब्रह्मणोऽपि भवेत्कुतश्चिदुत्पत्तिरिति स्यात्कस्यचिन्मतिः। तथा विकारेभ्य एवाकाशादिभ्य उत्तरेषां विकाराणामुत्पत्तिमुपश्रुत्य, आकाशस्यापि विकारादेव ब्रह्मण उत्पत्तिरिति कश्चिन्मन्येत। तामाशङ्कामपनेतुमिदं सूत्रम् —
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **वियत्पवनयोर् इति ।**  
 यथाहि वियत्पवनयोर् अमृतत्वानस्तमयत्व-श्रुती श्रुत्य्-अन्तर-विरोधाद् आपेक्षिकत्वेन नीते ।  
@@ -105,7 +159,38 @@ Somebody, who has learned from scripture that ether and air, although not in the
 न चात्मा तादृशस् तस्य श्रुतेर् अनुभवाद् वा वर्तमानैक-स्वभावत्वेन प्रसिद्धेस् तद् इदम् आह
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+असंभवस्तु सतोऽनुपपत्तेः॥९॥ भास्करोक्तं दूषणं शङ्कित्वा भाष्यमवतारयति –  
+**नन्वित्यादिना ।**  
+अग्निविस्फुलिङ्गदृष्टान्तश्रुतिविरोधादिति। ननु नात्माश्रुतेरित्यधिकरणेऽप्येतच्छ्रुतिबलेन पूर्वपक्षः , सत्यम् ; तत्र हि ब्रह्म नित्यमुपेत्यैव जीवस्य तस्मादुत्पत्तिरेतद्वाक्यबलेन शङ्किष्यतेऽत्र तु यथाग्नेरग्निरेव विस्फुलिङ्ग उत्पद्यते , एवं ब्रह्मान्तराद् ब्रह्मेति शङ्क्यते ।  
+ननु यद्यात्मा आत्मान्तरं प्रति कारणं , तर्हि तस्याप्यन्य इत्यनवस्थेत्याशङ्क्याऽग्निविस्फुलिङ्गवदनादित्वाददोष इत्याह –  
+न चेति ।  
+अपि च विवर्तता हि कार्यता , तत्र ब्रह्म कार्यमिति वदन् प्रष्टव्यः किं ब्रह्म स्वयं सत्यमसत्ये कुत्रचिदध्यस्तम् , उत सत्यान्तरे , किं वा विनैवाधिष्ठानेन स्वयमेवारोपितम् ।  
+नाद्य इत्याह –  
+यत्स्वभावाद्विचलतीति ।  
+न द्वितीय इत्याह –  
+ययोस्त्विति ।  
+न तृतीय इत्याह –
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+असंभवस्तु सतोऽनुपपत्तेः ॥ ९ ॥ यथाऽग्नेः क्षुद्रा विस्फुलिङ्गा व्युच्चरन्ति न चास्य कश्चिद् जनिता न चाधिपः इति श्रुत्योर्विरोधादप्रामाण्यमिति पूर्वपक्षे प्राप्ते सिद्धान्त्येकदेशिमत-रूपतद्व्यावर्तकपूर्वपक्षान्तरप्रदर्शकं भाष्यं शङ्कोत्तरत्वेनावतारयतीत्याह-
+
+**भास्करोक्तेति ।**  
+सन्मात्रं हि ब्रह्मेत्यादिभाष्यस्य सत्सामान्यं ब्रह्मोत्पद्यते चेत्स सामान्यान्तरादुत्पद्यते सद्विशेषादसतो वेति विकल्पत्रयनिरासार्थत्वं प्रतीयते टीकायां त्वेतदुक्तं भवतीति तत्तात्पर्यवर्णनमुपक्रम्यान्यदेवोच्यते कथमनयोर्व्याख्यानव्याख्येयभाव इत्याशङ्क्य यथाश्रुतभाष्यव्याख्यानार्थो न भवति टीकाग्रन्थः किंतु भाष्याशयस्थयुक्त्यन्तरविवरणपर इति द्योतयन्नवतारयति-  
+अपि च विवर्त्तता हीति ।
+
+**ब्रह्म कार्यमिति हि वदन् प्रष्टव्य इति ।**  
+यद्यपि कार्यत्वं विवर्तत्वं चेत्सद्रूपस्य ब्रह्मणः कार्यत्वमेव न संभवतीत्यैकध्येन दूषणं वक्तुं शक्यम् तथापि प्रपञ्चार्थो विकल्पः ।  
+न द्वितीय इत्याहेति ।  
+आरम्भपरिणामयोः परं समानसत्ताकयोरुपादानोपादेयभावः न तु विवर्त इत्याशयः ।  
+न तृतीय इत्याहेति ।  
+यथाश्रुतभाष्यप्रतीततृतीयविकल्पनिराकरणार्थ एव नाप्यसत इति भाष्यग्रन्थः स्वविकल्पिततृतीयपक्षनिराकरणार्थत्वेनाप्यावृत्त्या टीकाकारैर्योजित इति भाव: ।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **वियद् इति ।**  
 'अनाद्यनन्तं महतः परं ध्रुवम् ', 'न चास्य कश्चिज् जनिता' इत्यादि ब्रह्मानादित्व-श्रुतीनां 'त्वं जातो भवसि विश्वतो-मुखः' इत्य् उत्पत्ति-श्रुत्या विरोधो ऽस्ति न वेत्येकवाक्यत्व-भावाभावाभ्यां सन्देहे ऽस्ति विरोध इति पूर्व-पक्षे यथा वाय्व्-आदेर् अमृतत्वादिकम् उत्पत्ति-श्रुति-बलाद् आपेक्षिकं तथा ब्रह्मानादित्वम् आपेक्षिकम् इति दृष्टान्त-सङ्गत्या एकदेशिपक्षं प्रापयति -  
@@ -121,7 +206,7 @@ Somebody, who has learned from scripture that ether and air, although not in the
 तामिति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **वियद् इति ।**  
 ‘न चास्य कश्चिज् जनिता’ इत्य् आदेर् ब्रह्मणो ऽजत्वं प्रतिपादयतः समन्वयस्य ‘त्वं जातो भवसि’ इत्यादि-श्रुत्या विरोधोऽस्त्युत नेत्येकवाक्यत्वासम्भव-सम्भवाभ्यां सन्देहे पूर्वपक्षम् आह -  
@@ -182,7 +267,7 @@ In order to remove this doubt the Sutra declares that Brahman, whose Self is Bei
 असम्भवस्त्विति। न खलु ब्रह्मणः सदात्मकस्य कुतश्चिदन्यतः सम्भव उत्पत्तिराशङ्कितव्या। कस्मात् ? अनुपपत्तेः। सन्मात्रं हि ब्रह्म। न तस्य सन्मात्रादेवोत्पत्तिः सम्भवति, असत्यतिशये प्रकृतिविकारभावानुपपत्तेः। नापि सद्विशेषात् , दृष्टविपर्ययात् — सामान्याद्धि विशेषा उत्पद्यमाना दृश्यन्ते; मृदादेर्घटादयः। न तु विशेषेभ्यः सामान्यम् ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 एतद् उक्तं भवति यत्-स्वभावाद् विचलति तद् अनिर्वचनीयं निर्वचनीयोपादानं युक्तं, न तु विपर्ययः ।  
 यथा रज्जूपादानः सर्पो न तु सर्पोपादाना रज्जुर् इति ।  
@@ -190,7 +275,7 @@ In order to remove this doubt the Sutra declares that Brahman, whose Self is Bei
 न च निरधिष्ठानो विभ्रम इत्य् आह
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ब्रह्म न च जायते, कारण-शून्यत्वात् , नर-विषाणवत् , व्यतिरेकेण घटवच्चेत्य् अनुमानानुग्रहाद् विपक्षे चाकारणक-कार्य-वाद-प्रसङ्गाद् ब्रह्मानादित्व-श्रुतयो बलीयस्य इति कारणत्व-लिङ्ग-बाधाज्जन्मश्रुतिः कार्याभेदेन व्याख्येयेत्यनाद्य्-अनन्त-ब्रह्म-समन्वय-सिद्धिर् इति सिद्धान्त-फलम् ।  
 न हेत्व्-असिद्धिः, कारणस्यानिरूपणात् ।  
@@ -202,7 +287,7 @@ In order to remove this doubt the Sutra declares that Brahman, whose Self is Bei
 कारणत्व-लिङ्गस्याप्रामाणिकानवस्था ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **न खल्व् इति ।**  
 तत्र प्रतिज्ञाभागं विभजते -  
@@ -224,6 +309,11 @@ In order to remove this doubt the Sutra declares that Brahman, whose Self is Bei
 **सामान्याद् इति ।**  
 दृष्ट-विपर्ययम् एव साधयति -  
 सामान्याद् इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+ब्रह्मणोऽजत्वं प्रतिपादयतः समन्वयस्य किम् "त्वं जातो भवसि विश्वतोमुखः" इत्यादिश्रुतिविरोधोऽस्ति उत नास्तीति सन्देहे पूर्ववाद्याह—वियत्पवनयोरिति ॥ ब्रह्म जायते कारणत्वात्, आकाशवत्; आकाशो विकाराज्जायते कार्यत्वात्, वायुवत् इत्यनुमानानुगृहीतजन्मश्रुतेः प्रामाण्यादस्ति विरोध इति बौद्धगन्धिनः पूर्वः पक्षः। ब्रह्माजम्, सदादिकारणशून्यत्वात्, नरविषाणवदित्यनुमानविरोधादतत्परश्रुतेः अनुमानस्य वा विपक्षबाधक शून्यस्याप्रामाण्यान्नास्ति विरोध इति सिद्धान्तमाह—न खलु ब्रह्मण इत्यादिना ॥ इतश्च "त्वं जातो भवसि " इति श्वेताश्वतराणां श्रुतिः सर्वात्मभावप्रतिपादनपरा न
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -259,12 +349,33 @@ Thus there is not any contradiction.
 [^fn_17]: 20:1 And cannot therefore constitute a cause; for a cause is the Self of its effects.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: Such being the position, the aphorist says:
+
+In all the Upaniṣads, individually, we come across a declaration on the following line, "That by knowing which all that is not heard becomes heard, all that is not thought becomes thought, all that is not known becomes known" (Ch. VI. i. 3), "All this becomes known, my dear, when the Self is seen through hearing, thinking, and meditation" (Bṛ. IV. v. 6), "What is that, sir, by knowing which all this becomes known?" (Mu. I. i. 3), "There is no knowledge of all outside Myself". "That declaration can remain unaffected", unhampered, "only if all things (without exception) are non-different from the Brahman" that is to be known. For if anything be different from Brahman, the declaration that "all becomes known when one is known" will be stultified. And that non-difference can be upheld justifiably only if all things without exception originate from Brahman alone. And it is in accordance with the logic of the identity of the material cause and its effects, that the justifiability of the declaration is revealed in the Vedic texts themselves. It is precisely for this reason that the declaration is first made in, "That by which the things unheard become heard", and then this declaration is confirmed with the illustrations of clay etc. which are calculated to establish the non-difference of cause and effect. It is in affirmation of this very fact that the subsequent texts, “O amiable one, all this was Existence alone in the beginning, one without a second” (Ch. VI. ii. 2), “It saw (or thought), It created fire” (Ch. VI. ii. 3) show that the effects arise from Brahman; and then non-difference is shown in the texts starting with, “All this has that alone as its Self” (Ch. VI. viii. 7), till the end of the sixth Prapāṭhaka. Now if space be not a product of Brahman, it will remain unknown even when Brahman is known. But that will undo the declaration. It is not proper, however, to invalidate the Vedas by hurting this declaration. So also in every Upaniṣad, the appropriate texts establish that very declaration with the help of suitable illustrations, for instance, “… and this all are the Self” (Bṛ. II. iv. 6), “All that is in front is but the immortal Brahman” (Mu. II. ii. 11), and so on. Accordingly, space also originates just like fire and the rest. The assertion is unjustifiable that space has no origin because of the absence of any such Vedic statement; for another Vedic text, speaking of the origin of space, was quoted earlier, viz “From this Self that is such, originated space” (Tai II. i. 2).
+
+Opponent: True it was quoted, but this conflicts with this other text, “That created fire” (Ch. VI. ii. 3).
+
+Vedāntin: No, for all the Vedic texts have a unity of purport, (that is to say, they can be reconciled).
+
+Opponent: Let the non-contradictory texts have a unity of purport (and be reconcilable). But contradictions have been pointed out here to the effect that the creator who is heard of only once cannot be connected with two things to be created, that the two things cannot both be born first, and that there can be no possibility of alternativeness (in either of the two being the first).
+
+Vedāntin: That is no defect, for the creation of fire is heard of third in the Taittirīya Upaniṣad in, “From that Self which is such, was born space, from space air, and from air fire” (II. i. 2). And this text cannot be construed in any other way, whereas the Chāndogya text can be interpreted thus, “Having created space and air, That (Brahman) created fire” (Ch. VI. ii. 3). This (latter) text, which has for its main purport the presentation of the birth of fire, cannot rule out the birth of space well known in other Upaniṣads, for the same single sentence cannot operate in two ways.footnote{If it means the creation of fire, it cannot also mean the non-creation of space.} The creator, though one, can create many products in succession. And since there is a possibility of maintaining a unity of purport (among the texts by reconciling them), a Vedic text should not be abandoned by imagining some contradictory meaning. Again, it is not a fact that we want to connect the same creator, heard of only once, with the two things (space and fire) that are to be created; rather a second thing to be created is drawn upon on the authority of another (i.e. Taittirīya) Upaniṣad.footnote{We are not open to the charge of making one sentence of Chāndogya serve two purposes; we rather rely on two sentences.} Besides, just as the direct mention of the creation of everything from Brahman in the text, "All this is certainly Brahman, for everything is born from, rests in, and merges in Brahman" (Ch. III. xiv. 1), does not overrule the order of creation stated elsewhere with fire as the first (Ch. VI. ii. 3), similarly the Vedic mention of creation of fire from Brahman cannot rule out the order of creation with space in the forefront as mentioned in another (i.e. Taittirīya) Upaniṣad.
+
+Opponent: Is not the sentence, "Everything is born from, rests in, and merges in Brahman; worship with calmness" (Ch. III. xiv. 1), meant for enjoining (meditation with) tranquillity? This is not a passage about creation, so that it cannot overrule the order of creation established elsewhere (in the Chāndogya Upaniṣad). The text, "That created fire", however, speaks of creation itself, so that the order as stated there in the (Chāndogya Upaniṣad, VI. ii. 3) has to be accepted.
+
+Vedāntin: To this the answer is, no; for the entity space, as established in another Upaniṣad, cannot be rejected just because fire has got the first place (somewhere); for an order follows the nature of things. Moreover, in the text, "That created fire", no (explicit) word indicating order is in evidence, the order being posited (merely) from the implication of the sentence. That, however, is ruled out by the order known from another Upaniṣad, viz "from air comes fire" (Tai. II. 1). As for assigning the first place to space and fire, either alternatively or jointly, that is ruled out because of impossibility and non-acceptance (by the Upaniṣads). Hence there is no contradiction between the two texts. Moreover, the assertion, "That by knowing which things unheard become heard", is found at the commencement. For confirming this statement, one has to include space among the things created, though it is not mentioned (there in the Chāndogya). That being so, it is all the more unreasonable not to take space into account, though it is mentioned in the Taittirīya Upaniṣad:
+
+And the statement was made that space being non-different from everything so far as the time-space relation is concerned, it becomes known, as a matter of course, along with Brahman and Its products, and that hence the declaration ("everything becomes known when one is known") is not compromised, nor is the Vedic text "one without a second" contradicted, for like milk and water (mixed together), Brahman and space can reasonably be non-different. As to this, our answer is that this fact of everything becoming known through the knowledge of one is not to be understood on the analogy of milk and water. From the presentation of the illustrations of clay etc. (in the Upaniṣad) it is to be understood that this all-knowingness is to be explained rather in conformity with the logic of the (nondifference of the) material and its products. If omniscience is understood in conformity with the illustration of milk and water, it will not be perfect knowledge, for the knowledge of water acquired through the knowledge of milk is not a complete knowledge at all. And it cannot be argued that like men, the Vedas also ascertain a thing through delusive, equivocal, or deceptive statements etc. Moreover, if the emphatic statement, "One without a second" (Ch. VI. ii. 2), be interpreted on the analogy of milk and water, it will be adversely affected. It is not also proper to assert that this all-knowingness (i.e. the knowledge of everything arising from the knowledge of one), as also the state of being one without a second, relates only to one particular feature of a substance, viz the modifications of itself; for in that case these statements will be equally valid even in the cases of clay etc.,footnote{All modifications of clay are known by knowing clay. So this should} so that they have no need to be presented (in the Upaniṣad) as unique truths (not known except through the Upaniṣads), as it is actually done in the text, “O Śvetaketu, now that you appear to be so conceited, proud of your knowledge, and irreverent, did you inquire about that subject of instruction after knowing which all that is unheard becomes heard?” etc. (Ch. VI. i. 2-3). Hence it is to be understood that the all-knowingness is concerned with the knowledge of everything without exception, and that this statement is made from the point of view that everything is an effect of Brahman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नाप्यसतः, निरात्मकत्वात् । ‘कथमसतः सज्जायेत’ (छा. उ. ६। २। २) इति च आक्षेपश्रवणात् । ‘स कारणं करणाधिपाधिपो न चास्य कश्चिज्जनिता न चाधिपः’ (श्वे. उ. ६। ९) इति च ब्रह्मणो जनयितारं वारयति। वियत्पवनयोः पुनरुत्पत्तिः प्रदर्शिता, न तु ब्रह्मणः सा अस्तीति वैषम्यम्। न च विकारेभ्यो विकारान्तरोत्पत्तिदर्शनाद्ब्रह्मणोऽपि विकारत्वं भवितुमर्हति, मूलप्रकृत्यनभ्युपगमेऽनवस्थाप्रसङ्गात्। या मूलप्रकृतिरभ्युपगम्यते, तदेव च नो ब्रह्मेत्यविरोधः ॥ ९ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 न च निरधिष्ठान-भ्रम् अपरम्परानादितेत्याह  
 मूल-प्रकृत्य्-अनभ्युपगमे ऽनवस्था-प्रसङ्गाद् इति ।  
@@ -279,14 +390,49 @@ Thus there is not any contradiction.
 तद् आस्तां तावत् ॥ ९ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**न च निरधिष्ठान इति ।**  
+अनादित्वान्नानवस्थादोषमावहतीत्युक्तत्वाद् भाष्यायोगमाशङ्क्याह –  
+पारमार्थिको हीति ।  
+भाष्येऽनवस्थाशब्देन प्रमाणाभाव उच्यते । अग्निविस्फुलिङ्गादेर्हिक्वचित्कार्यकारणभावस्य प्रमितत्वात् प्रागप्येविमिति परम्परा स्यादत्र तु विकारस्य सतो ब्रह्मणः समारोपिते क्वचित्समारोपः स्यात्स च न प्रमित इत्यपरिनिष्ठेत्यर्थः । माध्यमिकमतनिषेधप्रस्तावे हि अन्यत्तत्त्वमनधिगम्य प्रत्यक्षादिप्रमितनिषेधो न युज्यते , तैरेव विरोधादतः प्रमितः परमार्थ एवाधिष्ठानमिति ह्युपपादितम् ।  
+असदधिष्ठानेति ।  
+असच्छब्दोऽपरमार्थवचनः । भास्करस्य भाष्यकारीयमते यदरुचिनिदानं तत्प्रागेव विचिकित्सितम् ।  
+इदानीं तदुदीरितामधिकरणभङ्गीं भञ्जयति –  
+ये त्विति ।  
+क्लेशेनेति ।  
+सतो विद्यमानस्य गुणादेर्नित्यत्वासंभवः , कुतः ? अद्वितीयश्रुत्यनुपपत्तेरित्यध्याहारः क्लेशः । किंच तैरश्रुतोत्पत्तिकानामनुत्पत्तिशङ्कानिरासोऽधिकरणार्थ इत्युच्यते ।  
+ततश्च श्रुतिविरोधापरिहारात् पादासंगतिरित्याह –  
+अविरोधेति ।  
+यत्तु - केशवेन समादधे पूर्वाधिकरणार्थ एवात्राक्षिप्यते ; श्रुताकाशादिभिरश्रुतदिगादीनां परिसंख्यायां प्रतिज्ञाव्यतिरेकयोर्बाधाद् , अपरिसंख्यायां त्वेकदेशोपादानवैयर्थ्यम् - इति। तन्न ; अनादिपूर्वपक्षा भासोत्प्रेक्षितानुत्पत्तीनामाकाशादीनामुत्पत्त्यभिधानस्य सर्वकार्योपलक्षणार्थत्वादिति॥९॥  
+इति तृतीयमसंभवाधिकरणम्॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+**अत्र तु विकारस्य सतो ब्रह्मण इति ।**  
+यत्कारणं तत्कार्यमिति नियमेन ब्रह्मणः कारणाभ्युपगमे तदपि कारणं तेनैव नियमेन कार्यं स्यात् कार्यं च विवर्तरूपमित्युक्तम् । ततश्च ब्रह्मणः कारणसद्भावोक्तिः समारोपिते क्वचित्तस्य समारोप इत्यर्थपर्यवसिता भवेत् समारोपिते समारोपश्च क्वचिदपि न प्रमित इत्यप्रामाणिकमित्यर्थः ।  
+नन्वसति समारोपो न संभवतीति माध्यमिकमतनिषेधे समर्थितं न तु समारोपिते समारोपो न संभवतीत्यत आह-  
+माध्यमिकेति ।  
+तत्र हि यथा शुक्तिकेयमित्यन्यत्तत्त्वमनधिगम्य प्रत्यक्षावगतं रजतं न निषिध्यते एवं प्रत्यक्षादिप्रमितः प्रपञ्चोऽन्यदधिष्ठानतत्त्वमनधिगम्य निषेद्धुं न शक्यते अधिष्ठानत्वावगमकबाधकप्रमाणानुदये प्रत्यक्षादीनां प्रामाण्याविघातेन तैरेव स्वविषयनिषेधमसहमानैर्विरोधात् । अतो बाधकप्रमाणावगम्येन तात्त्विकाधिष्ठानेन भाव्यमित्युपपादितम् । इदमुपपादनमसति समारोपस्येव समारोपिते समारोपस्यापि निषेधकं भवतीति भावः ।
+
+**अपरमार्थवचन इति ।**  
+समारोपितवचन इत्यर्थः । अनेन च निरधिष्ठानभ्रमपरम्परानादितेत्याहेति प्राचीनटीकाग्रन्थेऽपि निरधिष्ठानशब्दः समारोपिताधिष्ठानपर इत्यर्थाद्व्याख्यातम् ।  
+अध्याहारः क्लेश इति ।  
+स्वमते सतो ब्रह्मणः असंभवः उत्पत्त्यभाव उत्पत्त्यनुपपत्तेरिति सूत्रयोजना । अत्राबुद्धिस्थस्य कस्यापि नाध्याहारः प्रतिज्ञाहानिरव्यतिरेका (ब्र. अ. २ पा. ३ सू. ६) दित्यत्र यदव्यतिरेकः कृत्स्नस्य जगतोऽनूदितः तत्सद्रूपं ब्रह्म बुद्धिस्थम् । वियन्मातरिश्वनोः समर्थितोत्पत्तिरपि इह निषेध्यबुद्धिस्था सैवाऽनुपपत्तेरित्यत्राऽनुपपद्यमाना प्रतियोगिनी बुद्धिस्थेति। परमते तु गुणादिकं नित्यत्वं चाबुद्धिस्थम् अद्वितीयश्रुतिरप्युत्पत्तिवद् नाव्यवहितबुद्धिस्थेति तदध्याहारक्लेशः । पूर्वाधिकरणार्थ एवात्राक्षिप्यत इति। पूर्वाधिकरणाक्षेपसमाधानार्थत्वासङ्गतिरेव संगतिरिति भावः ।  
+पूर्वपक्षाभासेति ।  
+आकाशस्य तावदनुत्पत्तिर्न्यायशास्त्रादिसिद्धा भूगोलकादीनामपि न कदाचिदनीदृशं जगदिति सर्गप्रलयानभ्युपगन्तृमते प्रसिद्धा । एवमुत्पत्तिरहितत्वेन प्रसिद्धानामाकाशादीनामुत्पत्त्यभिधानं सर्वकार्योपलक्षणार्थमिति नैकदेशोपादान-वैयर्थ्यं न चेतरपरिसंख्यानमिति स्पष्टमेव । अतो न पूर्वाधिकरणाक्षेपावकाश इति भावः ॥९॥  
+इति तृतीयमसंभवाधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 तर्केणापि बाधम् आह -  
 न च विकारेभ्य इत्य् आदिना ।  
 कारणस्यानभ्युपगमे यद् ऋच्छावादप्रसङ्गः, अनादि-कारणानभ्युपगमे ऽनवस्था-प्रसङ्गः, तद् अभ्युपगमे ब्रह्म-वाद-प्रसङ्गः, कारणान्तरस्य प्रधानादेर् निरासाद् इति भावः ॥९॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नापीति ।**  
 न तृतीय इत्याह -  
@@ -325,6 +471,19 @@ Thus there is not any contradiction.
 **इत्य् अविरोध इति ॥ ९ ॥**  
 एवं कार्यत्वानुमानस्याभासत्वाज् जन्म-श्रुतेश् चौपाधिक-विषयत्वाद् अकार्यत्वानुमानानुगृहीताजत्व-श्रुतेर् बलीयस्त्वादितरस्यास् तद् अनुरोधित्वादितरेतराविरोधान् नित्याद् ब्रह्मणो जगत्सर्गं ब्रुवन् समन्वयः सम्भवतीत्युपसंहरति -  
 इत्य् अविरोध इति ॥ ९ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+सङ्गतिं दर्शयति-वियत्पवनयोरिति । ऽसर्व आत्मानो व्युच्चरन्तीऽति श्रूयते आत्मन उत्पत्तिः, ऽन चास्य कश्चिज्जनिता न चाधिपऽ इति उत्पत्तिप्रतिषेधश्च । अतः श्रुत्योर्विरोधः । न च ऽनात्मा श्रुतेर्नित्यत्वाच्च ताभ्यऽ इत्यत्रात्मोत्पत्तिः परिहरिष्यते । ततस्तेन पौनरुक्त्यमस्येति वाच्यम् । ऽसर्व एत आत्मानो व्युच्चरन्तीऽति श्रुतेजीवपरत्वं स्वीकृत्य तत्र विरोधः परिहरिष्यते । इह तु परमात्मपरत्वमुपेत्य विरोधपरिहारः क्रियते । तत्र परमात्मा जन्यो भवति । कारणत्वात् । आकाशादिवदिति उपपत्तिसहकृता ‘सर्व एत आत्मान’ इति श्रुतिः प्रबला, तदनुसारेण ‘न चास्य कश्चिदित्याद्युत्पत्तिप्रतिषेधाः ‘वायुश्चान्तरिक्षं चैतदमृत’मितिवत् गौणा व्याख्येयाः । न च ब्रह्मणः कारणासम्भवः । ब्रह्मान्तरस्य कारणत्वसम्भवात् । तस्याप्यन्यत्, तस्याप्यन्यदिति पूर्वपूर्वकल्पानवस्था तु प्रमाणसिद्धत्वात् न दोषः । ब्रह्मण एकत्वादियातिपादनं तु जात्याद्यभिप्रायं यथाकथञ्चिन्नेयमित्येकदेशिमतम् । परमसिद्धान्तमाह—न खलु ब्रह्मण इति । ब्रह्मणो ह्युत्पत्त्यादिसर्वविकारप्रतिषेधपरा बह्व्यः श्रुतयोऽनेकतातत्पर्यलिङ्गोपेताः नैकया श्रुत्या अन्यथांयितुं शक्याः । अतः काचित्कोत्पत्तिप्रतिपादनमेवौपाधिकोत्पत्त्यभिप्रायं व्याख्येयम् । या च तदुपबृंहणायोपपत्तिरुक्ता-कारणत्वात् ब्रह्मापि जन्यमिति, तस्या उपपत्त्यन्तरेण प्रतिघातमाह—सन्मात्रं हि ब्रह्मेत्यादिना । असत्यतिशय इति । मृद्धटयोरुपादानोपादेययोर्वैलक्षण्यं दृष्टम् । अतोऽत्यन्तसालक्षण्ये कार्यकारणभावो नोपपद्यत इति भावः । मूलप्रकृत्यनभ्युपगमे अनवस्थाप्रसङ्गादिति । प्रमाणसिद्धे हि कार्यकारणभावे अनवस्था न दोषाय । इह तु नास्ति प्रमाणम् । उक्तानुमानस्याप्रयोजकत्वात् श्रुतिबाधितत्वात् ‘सन्मात्रं ही’त्यादिभाष्योक्तविकल्पासहत्वाच्च । एकदेशिमते ब्रह्मावाप्तिर्मोक्षोऽपि न निरतिशयपुरुषार्थः । जन्यस्य ब्रह्मणो नाशसम्भवात् । सिद्धान्ते तु तत्सिद्धिः ।
+इति असम्भवाधिकरणम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम्
+
+जन्मपरा तत्रैवाजत्वश्रवणादित्याह - स कारणमिति ॥ यच्चोक्तं वियत्पवनयोरसंभाव्यमानजन्मत्वमिति, तत्राह-वियत्पवनयोरिति ॥ न केवलं विपक्षबाधकानुकूलतर्काभावस्त्वदीयानुमानस्य, प्रतिकूलतर्कसद्भावश्चेत्याह - न च विकारेभ्य इति ॥ अनवस्थितकारणाभ्युपगमे क्वचिदपि निराकाङ्क्षकार्यप्रत्ययो न स्यादिति मूलक्षतिः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

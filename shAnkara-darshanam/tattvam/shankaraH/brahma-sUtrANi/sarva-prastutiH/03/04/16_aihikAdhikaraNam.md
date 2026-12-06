@@ -15,12 +15,21 @@ title = "१६ ऐहिकाधिकरणम्"
 51. In this life also (the origination of knowledge takes place) if there is no obstruction of what is ready at hand; on account of this being seen (in scripture).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(The fruition of Knowledge may take place) even in this life if there be no obstruction to it (the means adopted), because it is so seen from the scriptures.
+
+ऐहिकम् In this life अपि even अप्रस्तुत-प्रतिबन्धे if there is no obstruction to it (the means adopted) तत्-दर्शनात् because it is so seen from the scriptures.
+
+From Sutra 26 the various means to Knowledge have been discussed. The question now is whether Knowledge resulting from these means comes in this life or in the life to come. This Sutra says that it may come in this life only if there is no obstruction to its manifestation from extraneous causes. For it often happens that when the fruition of Knowledge is about to take place it is retarded by the fruit of some other stronger work, which is also about to fructify. In such cases Knowledge comes in the next life. That is why the scriptures declare that it is difficult to realize the Self. “Even to hear of It is not available to many; many even having heard of It cannot comprehend” etc. (Kath. 1. 2. 7). The Gītā also says: "There he is united with the intelligence acquired in his former body" etc. (Gītā 6. 43); "The Yogi, striving assiduously, purified of taint, gradually gaining perfection through many births, then reaches the highest goal" (Ibid 6. 45). Moreover, that Knowledge sometimes fructifies in the next life is known from the life of Vâmadeva who possessed Knowledge even while he was in the womb. This shows that it must have been the result of his past actions, for he could not have practised any Vidyâs in the womb. Knowledge did not manifest in his previous life owing to obstruction, and this being removed when he was in the womb, Knowledge fructified as a result of his past Sâdhanâ.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ऐहिकमप्यप्रस्तुतप्रतिबन्धे तद्दर्शनात् ॥ ५१ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 इहैव नियतं ज्ञानं पाक्षिकं वा, नियम्यते ॥  
 तथाऽभिसन्धेर्यज्ञादिः क्षीणां विविदिषाजनौ ॥ ३३ ॥  
@@ -29,13 +38,43 @@ title = "१६ ऐहिकाधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(षोडशे, आत्मज्ञानस्यैहिकामुष्मिकात्वव्यवस्थाधिकरणे सूत्रम् - )  
+षोडशाधिकरणमारचयति -  
+इहैव नियतं ज्ञानं पाक्षिकं वा, नियम्यते ॥  
+तथाऽभिसन्धेर्यज्ञादिः क्षीणां विविदिषाजनौ ॥ ३३ ॥  
+असति प्रतिबन्धेऽत्र ज्ञानं जन्मान्तरेऽन्यथा ॥  
+श्रवणायेत्यादिशास्त्राद्वामदेवोद्भवादपि ॥ ३४ ॥  
+श्रवणमनननिदिध्यासनेष्वनुष्ठीयमानेषु - अस्मिन्नेव जन्मनि ज्ञानं जायते - इति नियम्यते । न तु - इह वा, जन्मान्तरे वा इति कालविकल्पः । कुतः - श्रवणादिषु प्रवर्तमानस्य पुरुषस्य ज्ञानेच्छाया ऐहिकज्ञानोत्पत्तिविषयत्वात् । 'इहैव मे विद्या जायताम्' इत्यभिसन्धाय पुरुषः प्रवर्तते । न च – अदृष्टफलानां यज्ञादीनां तत्साधकत्वेन स्वर्गवज्जन्मान्तरे ज्ञानोत्पत्तिः शङ्कनीया, श्रवणादिप्रवृत्तेः प्रागेव विविदिषामुत्पाद्य यज्ञादीनां चरितार्थत्वात् । तस्मात् - ऐहिकत्वेन ज्ञानोत्पत्तिर्नियम्यते ।  
+इति प्राप्ते, ब्रूमः - असति प्रतिबन्धे ज्ञानमिहैव सम्भवति, सति तु प्रतिबन्धेऽत्रानुष्ठितैः श्रवणादिभिर्जन्मान्तरे ज्ञानमुत्पद्यते । प्रतिबन्धश्च बहुविधः श्रूयते -  
+"श्रवणायापि बहुभिर्यो न लभ्यः शृण्वन्तोऽपि बहवो यं न विद्युः ।  
+आश्चर्यो वक्ता कुशलोऽस्य लब्धा आश्चर्यो ज्ञाता कुशलानुशिष्टः"  
+इति । न च – पूर्वजन्मानुष्ठितैः श्रवणादिभिर्जन्मान्तरे ज्ञानोत्पत्तिर्न दृष्टचरी, वामदेवस्य गर्भ एवावस्थितस्य ज्ञानोत्पत्तिश्रवणात् । "गर्भ एवैतच्छयानो वामदेव एवमुवाच" इति श्रुतेः । तस्मात् - इह वा, जन्मान्तरे वा ज्ञानोत्पत्तिः ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे श्रवणादेर्विद्यासाधनत्वासिद्धिः, सिद्धान्ते प्रतिबन्धकवशाद् विलम्बेऽपि तत्सिद्धिरिति फलभेदः । श्रवणादिभिः किमिहैव विद्योत्पत्तिरुत कदाचिदमुत्रापीति संशये, इहैव विद्याजन्मास्विति कामनया श्रवणादिषु प्रवृत्तेरैहिकमेव विद्याजन्मेति पूर्वः पक्षः । सिद्धान्तस्तु फलोन्मुखं विद्याविरुद्धफलैकं कर्म
+प्रस्तुतम् । तेन प्रतिबन्धाभावे सत्यैहिकं विद्याजन्म श्रवणादिभिर्भवत्येव । सति तु प्रतिबन्धे अमुत्रापीत्यनियम एव, न त्विहैवेति नियमः । कुतः, तद्दर्शनात् ऽगर्भ एवैतच्छयानो वामदेव एवमुवाचऽ (ऐ. ४-५.) इति ऽश्रवणायापि बहुभिर्यो न लभ्यःऽ (क. २-७.) इत्यादिषु श्रुतिषु प्रतिबन्धाप्रतिबन्धाभ्यां तस्यानियमस्य दर्शनादित्यर्थः ।
+१७ मुक्तिफलानियमाधिकरणम्
+पूर्वं यथा विद्याया ऐहिकामुष्मिकत्वविशेषनियम उक्तः, तथा तत्फलेऽपि मोक्षे कश्चिदुत्कर्षादिविशेषनियमः स्यादिति दृष्टान्तसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+यज्ञादौ श्रवणादौ चानुष्ठितेऽपि यदि चित्तशुद्ध्यादिविरोधिविषयप्रावण्येन भोगजनकप्रारब्धकर्मविशेषेण प्रतिबन्धस्तदा भोगेन तस्य
+कर्मणः क्षये सति तत्त्वज्ञानमुत्पद्यते । तादृशप्रतिबन्धस्याप्रस्तुतत्वेऽविद्यमानत्वे त्वैहिकं यज्ञाद्यनुष्ठानाव्यवहितोत्तरपत्तिकं तद्दर्शनाप्रारब्धफलकस्य कर्मणस्तथाबलवत्त्वस्य दर्शनात् । गर्भस्थवामदेवविद्योत्पत्तिबोधके ‘ श्रुत्वाऽप्येनं वेद न चैव कश्चित्’ इत्यादौ च वेदे । ‘तत्र तं बुद्धिसंयोगं लभते पौर्वदेहिकम्’ [ भ० गी० ६ । ४५ ] इत्यादि अनेकजन्मसंसिद्धस्ततो याति परां गतिम् ’ [ भ० गी० ६ । ४५ ] इति स्मृतौ च तथा दर्शनात् ।
+(१६)
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ऐहिकम् अपि संन्यासादि-बाल्यान्तं साधन-जातम् उक्त्वा तत्-साध्य-विद्या-जन्म विचार्यत इति संगतिं वदन् साधनस्य द्विधा फल-संभवात् संशयम् आह -  
 सर्वेत्यादिना ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **ऐहिकम् इति ।**  
 बाल्यान्तमुच्चावचं विद्या-हेतुम् उक्त्वा तत्-फलं विद्या-जन्म-कालं निरूपयति  
@@ -109,11 +148,43 @@ Beginning from Sūtra 26 of the present pāda we have discussed the various mean
 ‘सर्वापेक्षा च यज्ञादिश्रुतेरश्ववत्’ (ब्र. सू. ३। ४। २६) इत्यत आरभ्य उच्चावचं विद्यासाधनमवधारितम्;
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 सङ्गति-माह –  
 सर्वापेक्षा चेति ।  
 किं श्रवणादिभिर् इहैव वा जन्मनि विद्या साध्यते उतानियम इह वामुत्र वेति । यद्यपि कर्माणि यज्ञादीन्य-नियत-फलानि तेषां च विद्योत्पाद-साधनत्वेन विद्योत्पादस्यानियमः प्रतिभाति । तथाच गर्भस्थस्य वामदेवस्यात्म-प्रतिबोध-श्रवणात् “अनेक-जन्म-संसिद्धस् ततो याति परां गतिम्”(भ. गी. ६ । ४५) इति च स्मरणादामुष्मिकत्वमप्यवगम्यते । तथापि यज्ञादीनां प्रमेयाणाम् अप्रमाणत्वाच् छ्रवणादेश् च प्रमाणत्वात्तेषामेव साक्षाद्-विद्या-साधनत्वम् । यज्ञादीनां सत्त्वशुद्ध्याधानेन वा विद्योत्पादक-श्रवणादि-लक्षण–प्रमाण-प्रवृत्ति-विघ्नोपशमेन वा विद्यासाधनत्वम् । श्रवणादीनां त्वन्-अपेक्षाणाम् एव विद्योत्पादकत्वम् । न च प्रमाणेषु प्रवर्तमानाः प्रमातार ऐहिकम् अपि चिर-भाविनं प्रमोत्पादं कामयन्ते किन्तु तादात्विकम् एव प्राग् एव तु पार-लौकिकम् । नहि कुम्भलादिदृक्षुश्चक्षुषी समुन्मीलयति कालान्तरीयाय कुम्भ-दर्शनाय किन्तु तादात्विकाय । तस्माद् ऐहिक एव विद्योत्पादो नानियत-कालः । श्रुतिस्मृती च पार-लौकिकं विद्योत्पादं स्तुत्या ब्रूतः । इत्थम्-भूतानि नाम श्रवणादीन्यावश्यक-फलानि यत्-कालान्तरे ऽपि विद्याम् उत्पादयन्तीति । एवं प्राप्त उच्यते - यत एवात्र विद्योत्पादे श्रवणादिभिः कर्तव्ये यज्ञादीनां सत्त्व-शुद्धि-द्वारेण वा विघ्नोपशमद्वारा वोपयोगो ऽत एव तेषां यज्ञादीनां कर्मान्तर-प्रतिबन्धाप्रतिबन्धाभ्यामनियत-फलत्वेन तद् अपेक्षाणां श्रवणादीनामप्यनियत-फलत्वं न्याय्यम् अनपहत-विघ्नानां श्रवणादीनामनुत्पादकत्वाद् अविशुद्ध-सत्त्वाद् वा पुंसः प्रत्यनुत्पादकत्वात् । तथाच तेषां यज्ञाद्य्-अपेक्षाणां तेषां चानियत-फलत्वेन श्रवणादीनामप्यनियत-फलत्वं युक्तम् एवं श्रुति-स्मृति-प्रतिबन्धो न स्तुति-मात्रत्वेन व्याख्येयो भविष्यति ।
+</details>
+
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+ऐहिकमप्यप्रस्तुतप्रतिबन्धे तद्दर्शनात् ॥५१॥  
+संशयं प्रदर्श्य पूर्वपक्षाभावमाशङ्कते –  
+**यद्यपीति ।**  
+विघ्नोपशमेनेति ।  
+श्रवणादौ पुरुषप्रवृत्तौ पापरूपो यो विघ्नस्तदुपशमेनेत्यर्थः । यज्ञादीनां श्रवणादिघटकत्वाद् घटितेषु श्रवणादिषु विद्ययाऽवश्यं भवितव्यमित्यैहिकत्वनियम इति भावः । तदात्वे तत्काले साधनानुष्ठानानन्तरक्षणे भवं तादात्विकम् । श्रवणादिस्वरूपनिष्पत्तये यथा सत्त्वशुद्धिविघ्ननिरासौ कर्तव्यौ, एवं श्रवणादिभिर्विद्योत्पत्तये च तैस्तौ कर्तव्यौ, तत्र यज्ञादिभिः सत्त्वशुध्द्याद्युत्पत्तावपि विरोधिकर्मान्तरैः प्रारब्धफलैः प्रतिबन्धाप्रतिबन्धौ संभाव्येते; ‘‘श्रवणायापि बहुभिर्यो न लभ्यः शृण्वन्तोऽपि बहवो यं न विद्यु’’रिति श्रुतेः । न चैवं प्रतिबन्धकनिवर्तकस्यापि प्रतिबन्धकान्तराभ्युपगमे तन्निवृत्त्यर्थमपि कर्मान्तरमनुष्ठेयमित्यनवस्था; यज्ञादिप्रतिबन्धकस्य पाप्मनो भोगद्वारेण प्रतिबन्धकत्वाद्भोगनिवृत्तौ तत्क्षये यज्ञादिभिः सत्त्वशुध्द्याद्यारम्भसंभवात् ।  
+अतश्चानियतफलयज्ञादिसापेक्षत्वाच्छ्रवणादेरविधेयस्याप्यनियतफलत्वमिति सिद्धान्तयति –  
+यत एवेति ।  
+एवं - विधिसामर्थ्यमाश्रित्य ब्रुवन्नामुत्रिकं फलम् । श्रवणादेः कथंकारं वाचस्पतिर्न त्रेपे इति कैश्चित्कृत उपालम्भ एतद्ग्रन्थार्थालोचनेऽनवकाशः परावृत्त्य तत्रैव धावति ।  
+न च - दृष्टफलस्यामुष्मिकफलत्वमदृष्टापेक्षत्वं चानुपपन्नमिति – सांप्रतम्; प्राग्भवीयगान्धर्वादिशास्त्राभ्यासस्येह षड्जादिवैशद्यहेतुभावस्य देवताप्रणिधानाद्यपेक्षितायाश्चोपलम्भादिति ।  
+‘‘शृण्वन्तोऽपि बहवो यं न विद्युरि’’त्यत्र हेतुरित्युच्यते –
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+ऐहिकमप्यप्रस्तुतप्रतिबन्धे तद्दर्शनात् ॥५१॥  
+**श्रवणादिघटकत्वादिति ।**  
+विविदिषोत्पादनद्वारेति शेषः ।  
+विद्ययाऽवश्यं भाव्यमिति ।  
+यदि विद्या यज्ञादिफलं स्यात् , तदा चित्रादिफलवत्कदाचिदामुष्मिक्यपि भवेद् , न त्वेतदस्ति ; यज्ञादीनां विविदिषामात्रेण चारितार्थ्यात् । अतः श्रवणादिषु सत्सु विद्ययाऽवश्यं भाव्यं चक्षुरादिव्यापारेषु सत्सु घटादिप्रमित्येवेति भावः ।  
+न चैवमिति ।  
+प्रतिबन्धकनिरासार्थं खलु यज्ञादिकमनुष्ठीयते । यदि तस्यापि प्रतिबन्धकनिवृत्तिरूपस्वफलजनने प्रतिबन्धकान्तरं स्यात् , तदा तन्निवृत्त्यर्थमपि कर्मान्तरमनुष्ठेयं भवेत् । एवं तत्तत्प्रतिबन्धकनिवृत्त्यर्थमपीत्यनवस्थेत्यर्थः । इदमुपलक्षणं – सत्यामपि विविदिषायां विद्याद्युत्पत्तिप्रतिबन्धककर्मनिरासार्थं कर्मानुष्ठेयं स्यादिति ब्रह्मसंस्थायाः कदापि नावकाशः स्यादित्यपि दोषो द्रष्टव्यः ।  
+यज्ञादिप्रतिबन्धकस्येति ।  
+यज्ञादीनां विविदिषाश्रवणमनननिदिध्यासनसाक्षात्काराणां च प्रतिबन्धकानि दुरितानि संभाव्यन्ते , तत्र यज्ञादिप्रतिबन्धकानि भोगैकनाश्यानीति भोगेन तत्क्षये सत्येव यज्ञाद्यनुष्ठानम् , विविदिषादिप्रतिबन्धकानि तु प्रारब्धान्यप्रारब्धानि च द्विविधानि । यस्य सर्वाण्यपि प्रारब्धानि तस्य सत्यपि यज्ञाद्यनुष्ठाने भोगेन प्रारब्धक्षये सति जन्मान्तर एव विविदिषादिप्रवृत्तिः । यस्य सर्वाण्यप्यप्रारब्धानि , तस्य तेषां यज्ञादिभिः क्षयाद् यज्ञाद्यनुष्ठानजन्मन्येव । यस्य तु श्रवणादिषु पूर्वस्याप्रारब्धानि प्रतिबन्धकान्युत्तरस्य प्रारब्धानि तस्य प्रतिबन्धकरहितं पूर्वपूर्वविविदिषाजन्यमुत्पद्यते प्रारब्धप्रतिबन्धमुत्तरोत्तरं जन्मान्तर इति विवेकः । एवंच विविदिषन्तिवाक्यानुसारेण कर्मणां विविदिषासाधनत्वव"त्कषाये कर्मभिः पक्वे ततो ज्ञानं प्रवर्तते" इत्यादिवचनानुसारेणाविद्यादिप्रतिबन्धककर्मक्षयसाधनत्वमप्याचार्याणामभिमतमिति द्रष्टव्यम् ।  
+प्राग्भवीयेति ।  
+अत एव हि केषांचिदेवेह जन्मनि गान्धर्वशास्त्रविचारे पूर्वजन्मवासनावशात् झटिति षड्जादिसाक्षात्कारो जायते नान्येषामिति भावः ।  
+देवताप्रणिधानाद्यपेक्षितायाश्चेति ।  
+वीणावादनतत्त्वज्ञः श्रुतिजातिविशारदः । तालज्ञश्चाप्रयासेन मोक्षमार्गं निगच्छति॥ गीतिज्ञो यदि योगेन नाप्नोति परमां गतिम् । रुद्रस्यानुचरो भूत्वा तेनैव सह मोदते ॥२॥ इति याज्ञवल्क्यस्मृतौ संगीतज्ञानस्य महाफलत्वस्मरणाद् देवताप्रसादापेक्षितेति भावः ॥५१॥  
+इति षोडशमैहिकाधिकरणम् ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -134,9 +205,19 @@ Beginning from Sūtra 26 of the present pāda we have discussed the various mean
 We are now to consider whether knowledge--the fruit of those means--when accomplishing itself accomplishes itself only here in this life, or sometimes in the next life only,
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: The means of knowledge, both higher and lower, have been ascertained under the aphorisms starting with, "And all religious duties are necessary on the strength of the Upaniṣadic sanction of sacrifice etc." (III. iv. 26). Now the question to be considered is whether the knowledge, resulting from them, emerges in this very life or sometimes even in a later life. What should be the conclusion then?
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्फलं विद्या सिध्यन्ती किमिहैव जन्मनि सिध्यति, उत कदाचित् अमुत्रापीति चिन्त्यते।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+“सर्वापेक्षा च यज्ञादिश्रुतेरश्ववत्” इत्यत आरभ्य उच्चावचं विद्यासाधनमवधारितम्; तत्फलं विद्या सिद्ध्यन्ती किमिहैव जन्मनि सिद्ध्यति, उत कदाचित् अमुत्रापीति चिन्त्यते । किं तावत्प्राप्तम् ? प्रकटार्थविवरणम् प्रधानोपकाराय चेत्युक्तेऽर्थे सूत्रं योजयति—तदाहेति ॥ ऐहिकमप्रस्तुतप्रतिबन्धे तद्दर्शनात् ॥ साधनस्योभयथाभावदर्शनात् पूर्वोक्ते साधनजाते संशयमाह — सर्वापेक्षेति ॥ ऐहिकत्वनियमं पूर्वपक्षमाह— किं तावदिति ॥ ननु विद्याया
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -159,18 +240,23 @@ We are now to consider whether knowledge--the fruit of those means--when accompl
 The pūrvapakshin maintains that it accomplishes itself here in this life only.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: It fructifies here itself.
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं तावत्प्राप्तम् ? इहैवेति।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 कारीरीष्टिवदैहिक-फलत्व-नियमः श्रवणादीनाम् इति पूर्व-पक्षमाह -  
 किन्तावदिति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 श्रवणादिषु कृतेष्व् अपि न चेद् अत्र धीः स्यात्तेषामतद्-उपायतैवेति प्राप्तम् अनूद्य चित्रावद-नियत-फलधीसाधनम् इति सिद्धान्तम् आह -  
 एवम् इति ।
@@ -198,6 +284,11 @@ For, he argues, knowledge has for its antecedent the learning of scripture and s
 <details><summary>मूलम्</summary>
 
 किं कारणम् ? श्रवणादिपूर्विका हि विद्या। न च कश्चित् अमुत्र मे विद्या जायतामित्यभिसन्धाय श्रवणादिषु प्रवर्तते।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम्
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -248,7 +339,7 @@ And also sacrifices and the like produce knowledge only mediately through learni
 यज्ञादीन्यपि श्रवणादिद्वारेणैव विद्यां जनयन्ति, प्रमाणजन्यत्वाद्विद्यायाः।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 नन्वामुष्मिक-फलक-यज्ञादि–साध्य-विद्यायाः कथ-मैहिकत्व-नियम इत्य् अत आह -  
 यज्ञादीन्यपीति ।  
@@ -276,6 +367,11 @@ Hence the origination of knowledge takes place in this life only.
 <details><summary>मूलम्</summary>
 
 तस्मादैहिकमेव विद्याजन्मेत्येवं प्राप्ते वदामः —
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+यज्ञादिसाध्यत्वात् कथमैहिकत्वनियम इत्याशङ्कयाह — यज्ञादीन्यपीति ॥ चित्रायागवदनियतफलं विद्यासाधनमिति सिद्धान्तमाह — एवं प्राप्ते ब्रूम इत्यादिना ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -318,13 +414,13 @@ To this we reply, 'The origination of knowledge takes place in this life if ther
 ऐहिकं विद्याजन्म भवति, असति प्रस्तुतप्रतिबन्ध इति।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 प्रतिबन्धक-वशाद् विलम्बे ऽपि हेतुत्व-सिद्धिर् इति सिद्धान्ते फलं मत्वा चित्रादि वद-नियत-फलं श्रवणादिकम् इति सिद्धान्तयति -  
 एवम् इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 कृतेष्व् अपि श्रवणादिषु कदाचिद्विद्या नोत्पद्यते चेत् तर्हि तेषां तदुपायत्वमनियतं स्याद् इत्याशङ्क्याह -  
 एतद् इति ।  
@@ -355,7 +451,7 @@ That means: When the means of knowledge which is operative is not obstructed by 
 एतदुक्तं भवति — यदा प्रक्रान्तस्य विद्यासाधनस्य कश्चित्प्रतिबन्धो न क्रियते उपस्थितविपाकेन कर्मान्तरेण, तदा इहैव विद्या उत्पद्यते।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **उपस्थितेति ।**  
 उपस्थित-विपाक-श्रवणादिविरोधात्कर्मण एव प्रतिबन्धमाशङ्क्याह -  
@@ -376,6 +472,19 @@ That means: When the means of knowledge which is operative is not obstructed by 
 **साधनेति ।**  
 तथापि कर्मण एव प्रतिबन्धकत्वं न श्रवणादीनाम् इति कुतो नियमः, तत्राह -  
 साधनेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+विद्यासाधननिरूपणानन्तरं विद्यागत ऐहिकत्वादिविशेषश्चिन्त्यत इति सङ्गतिः । समान एव तु जन्मनीति । तथा च कामानुसारेणास्मिन्नेव जन्मनि श्रवणादिभ्यो विद्या जायत इति कल्प्यते । ननु, ऽचित्रया यजेत पशुकामऽ इत्यादौ पश्वादीनां फलानामिहैव कामनायां प्रसिद्धायामपि कर्मान्तरप्रतिबन्धसम्भवेआजयनाद्वाक्ये च विशिष्ट्येहैव फलं भवतीति प्रतिपादनाभावात् ऽपशवो मे स्युरिऽति सामान्येन कामनया यागे प्रवर्तितव्यम् । असति प्रतिबन्धे इहैव फलम्, अन्यथा जन्मान्तर इति स्वीक्रियते, एवमिहापि किं न स्यात्। न स्यात्। चक्षुरादिव्यापारेषु दृष्टफलेष्वैहिकमेव घटादिदर्शनं फलं दृष्टम्, एवं श्रवणादीनामपि दृष्टार्थतयैहिकफलत्वमेव वक्तव्यम् । अतश्चश्रवणाद्यनुष्ठानवत मिहैव विद्या भविष्यति । ननु, विद्यायां यज्ञादयोऽपि साधनं भवन्ति । तेषामदृष्टद्वारा फलजनकत्वात् । चित्रादिफलतुल्यता विद्यायाः किं न स्यादित्यत आह— यज्ञादीन्यपीति । तथा च कर्मणां विविदिषाद्वारा विद्योपयोगित्वात् विविदिषया श्रवणादौ प्रवृत्तिरिहैव फलं साधयिष्यतीति भावः । सूत्रे ऐहिकमपीत्यपिशब्देनामुष्मिकमपि विद्याजन्म भवतीति समुच्चीयते । ऐहिकत्वोपपादनम् ऽअप्रस्तुतप्रतिबन्धेऽ इति । प्रस्तुतप्रतिबन्धे त्वामुष्मिकत्वमित्यर्थादुक्तं भवति । तदाह—एतदुक्तं भवतीत्यादिना । उपस्थितविपाकेन प्रारब्धफलेन । ननु, प्रतिबन्धकत्वं पापकर्मणां वक्तव्यम् । तानि च चित्तशुद्ध्यर्थमनुष्ठितैः कर्मभिरेव निरस्तानि ; अतश्चश्रवणादिकं कुर्वतः प्रतिबन्धकानां कर्मणामभावात् कथमामुष्मिकत्वं विद्याया इत्याशङ्कानिराकरणाय ऽतद्दर्शनादिऽति सूत्रावयवं व्याचष्टे— तथा च श्रुतिरित्यादिना । अयमर्थः--प्रतिबन्धकीभूतानि पापानि द्विविधानि— प्रारब्धफलानि, अप्रारब्धफलानि च । तत्र विविदिषाप्रतिबन्धकीभूतानि पापानि यानि, तान्यप्रारब्धफलानि । विविदिषोद्देशेन कृतैः कर्मभिर्नष्टानि प्रारब्धफलानि तु भोगैकनाश्यानीति यावत् । भोगक्षयं विना विविदिषैव नोदेति । तदिदमाह— श्रवणायापि बहुभिर्यो न लभ्य इति । सत्सु प्रतिबन्धकेषु श्रवणसामग्र्या अनिष्पत्तेः। एवं विविदिषोत्पत्त्यनन्तरमपि यदि प्रारब्धफलानि प्रतिबन्धकानि सम्भावितानि, तदापि श्रवणादि दुर्घटमेव यावद्भोगक्षयम् । विविदिषोत्पत्त्यनन्तरं विद्यमानानां श्रवणप्रतिबन्धकीभूतानां तु पाषानामप्रारब्धफलानां ज्ञानोद्देशेन कृतैः कर्मभिर्नाशः । ऽज्ञानमुत्पद्यते पुंसां क्षयात् पापस्य कर्मणः । कषायपक्तिः कर्माणीऽत्यादिवचनपर्यालोचनया ज्ञानार्थतापि यथासम्भवं कर्मणामवगम्यते । श्रवणादिषु प्रवृत्तस्यापि प्रारब्धफलानि अप्रारब्धफलानि च निदिध्यासनपरिपाकपर्यन्तं प्रतिबन्धकानि सम्भावितान्येव । तत्रापि प्रारब्धानां भोगादेव नाशः । अप्रारब्धानां श्रवणादिनियमानुष्ठानेन । तदिदमाह—ऽश‍ऋण्वन्तोऽपि बहवो यन्न विदुः।ऽ ऽश्रव णायापि बहुभिर्यो न लभ्यःऽ इत्यत्र हेतुमाह-आश्चर्यो वक्ता दुर्लभ आचार्यः जातायामपि विविदिषायाम् । वक्तृपदं श्रवणसामग्र्या उपलक्षणम् । ऽश‍ऋण्वन्तोऽपि बहवो यन्न विदुरिऽत्यत्र हेतुमाह—ऽकुशलोऽस्य लब्धाऽ अस्य आत्मनः लब्धा साक्षात्कारवान् कुशल एव, योऽपि ध्यानं सम्यगनुतिष्ठति । कृतश्रवणस्यापि यदि ध्यानप्रतिबन्धकपापं प्रस्तुतं भवति, तदा यावद्भोगक्षयं ध्याना सम्पत्तेर्दुर्लभं एवात्मेति भावः । किं बहुना । क्रियमाणे श्रवणे मतिमान्द्यादिना शाब्दज्ञानमपि नोत्पद्यते । तदाह—ऽआश्चर्यो ज्ञाता कुशलानुशिष्टः।ऽ कुशलेन आचार्येण बोधितोऽपि ज्ञाता आश्चर्यः दुर्लभः । तथा च यस्य ध्यानपरिपाकान्तं प्रतिबन्धकानि प्रारब्धानि न भवन्ति, तस्यैहैव विद्या सिध्यति, अन्येषां तु श्रवणादिसाधनानुष्ठाने प्रवृत्तानामपि यथायथं जन्मान्तर इति ।
+इति ऐहिकाधिकरणम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+नन्वस्मिन् जन्मनि पुष्कले विद्यासाधनेऽनुष्ठितेऽपि प्रवृत्तफलेन कर्मणा प्रतिबन्धाच्चेत् विद्या नोदपादि, तर्हि जन्मान्तरेऽपि प्रवृत्तफलेन कर्मान्तरेण प्रतिबन्धसंभवाच्च कदाचिदुत्पत्स्यत इत्याशङ्कयाह — उपस्थितविपाकत्वं चेति ॥ कस्मिंश्चिद्देशे काले निमित्ते वा कस्यचित्प्रतिबन्धाय किंचित्कर्मोपस्थितफलं भवति, न सदा प्रतिबन्धसद्भावे प्रमाणमस्तीति भावः । नन्वस्मिन् देशे काले प्रवृत्तफलं कर्म विद्योदयप्रतिबन्धकं चेदिष्यते, तर्हि विद्यासाधनोदयस्यापि प्रतिबन्धकं तदेवास्तु; ततो विद्यातत् साधनयोरेकदेहभावित्वमित्याशङ्कयाह — यानि चैकस्येति ॥ विद्योदयप्रतिबन्धकात् तत् साधनोदयप्रतिबन्धकं कर्मान्यत्; अन्यान्येव तद्व्यञ्जकादिदेशकालनिमित्ता-
+
+प्रकटार्थविवरणम्
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -428,7 +537,7 @@ And a work's reaching maturity depends on place, time, and operative cause prese
 उपस्थितविपाकत्वं च कर्मणो देशकालनिमित्तोपनिपाताद्भवति।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **उपस्थित-विपाकत्वं चेति ।**  
 ननु प्रारब्ध-कर्म-विशेषेण श्रवणादि-फल–प्रतिबन्धः किम् इति क्रियते श्रवणादिनैव कर्म-विपाक-प्रतिबन्धः किं न स्यादित्यत आह -  
@@ -441,7 +550,7 @@ And a work's reaching maturity depends on place, time, and operative cause prese
 विपाचकत्वं पलौन्मुख्य-हेतुत्वम् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 यत्त्विह विद्याभावे कारीर्यादिवत्प्रतिबन्धादि-सत्त्व–कल्पनेन धिय आमुष्मिकत्व–कल्पनम् अयुक्तम् इहैव मे विद्या स्याद् इत्य् अभिसन्धि-दृष्टेर् इति, तत्राह -  
 नचेति ।
@@ -493,11 +602,16 @@ And scripture also goes only so far as to teach what the fruit of each work is,,
 शास्त्रमपि अस्य कर्मण इदं पर्यवसितं न देशकालनिमित्तविशेषमपि सङ्कीर्तयति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ननु तर्हि श्रवणादि-विपाचक-देशादिकं कीदृशमित्यत आह -  
 शास्त्रमपीति ।  
 फल-बलाद्देशादि-ज्ञानम् इति भावः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+नीति भावः । ननु कृते कर्मणि, यदि देशकालनिमित्तवैगुण्यात् फलं नोत्पद्यते, तदा शास्त्रस्य साधनबोधकस्याप्रामाण्यप्रसङ्ग इत्याशङ्कयाह—शास्त्रमपीति ॥ साध्यसाधनसंबन्धबोधकं शास्त्रं न प्रतिबन्धभावाभावयोः व्यापियते ; न चाप्रामाण्यम्, करतलानलसंयोगस्य दाहहेतुत्वग्राहकप्रत्यक्षस्य प्रामाण्यदर्शनादिति भावः । ननु सर्वेषां कर्मणां शास्त्रसमधिगम्यत्वात् अविशेषे कथं कस्यचित् प्रतिबन्धकत्वमित्याशङ्कयाह —साधनवीर्येति ॥ यथा प्रत्यक्षत्वाविशेषेऽपि अग्निमण्यादीनां स्वकारणेभ्यः शक्तिविशेषवतां प्रादुर्भावात् प्रतिबन्ध्यप्रतिबन्धकभावः, तत्कारणानामपि स्वकारणेभ्यो विचित्रशक्तिमतामेव प्रादुर्भाव इत्यनादिरयं प्रवाहः, तथा कर्मणोऽपि स्यादित्यर्थः । यच्चोक्तमामुष्मिकाभिसन्धिर्नोत्पद्यत इति, तत्राह—न चाविशेषेणेति ॥ परिदृश्यमानसंंसारनिमित्तशेषस्यानेकजन्मानुयायित्वमवगच्छतो यदाकदाचिदनर्थनिवृत्तिः स्यादिति अभिसन्धानं भविष्यतीत्यर्थः । यच्चोक्तं श्रवणादीनामिहैव पुष्कलत्वात् इहैव विद्या जायत इति, तत्राह—श्रवणादीति ॥ प्रतिबन्धक्षयापेक्षया कदाचि - द्विद्योदय इत्यत्र श्रुतिस्मृतिसंमतिमाह—तथा चेत्यादिना ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -547,18 +661,30 @@ Nor is there any reason why a man should not form, with regard to knowledge, an 
 [fn_206]: 328:1 I.e. there is no reason for the assertion made by the pūrvapakshin that men form a specified intention only, viz. that knowledge should spring up in this life only.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: What is the reason?
+</details>
+
 <details><summary>मूलम्</summary>
 
 न च अविशेषेण विद्यायाम् अभिसन्धिर्नोत्पद्यते — इह अमुत्र वा मे विद्या जायतामिति, अभिसन्धेर्निरङ्कुशत्वात्।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 पुरुषाश् च विद्यार्थिनः साधन-सामर्थ्यानुसारेण तद् अनुरूपम् एव कामयिष्यन्ते तद् इदम् उक्तम् –  
 अभिसन्धेर् निरङ्कुशत्वाद् इति ॥ ५१ ॥ इति षोडशमैहिकाधिकरणम्‌ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**आश्चर्य इति ।**  
+यथावदस्मात्मनो वक्ताऽऽश्चर्यः अद्भुतवत्कश्चिदेव भवति, सम्यगाचार्यस्य सम्पत्तावपि तस्माच्छ्रुत्वा लब्धा साक्षात्कर्ताऽऽश्चर्यः । आस्तां साक्षात्कारः कुशलेनाचार्येणानुशिष्टोऽपि शास्त्रतः परोक्षवृत्त्या ज्ञाताऽप्याश्चर्य एवेत्यर्थः ॥४१॥  
+इति षोडशमैहिकाधिकरणम् ॥
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 दृश्यमान-संसार-दुःखस्यानेक-जन्म-गामित्वं जानतो यदा कदाचिद्–अनर्थ-निवृत्तिः स्याद् इत्यभिसन्धेः साधन-सामर्थ्यानुसारेण सम्भावितत्वाद् इत्याह -  
 अभिसन्धेर् इति ।
@@ -589,14 +715,14 @@ And knowledge although springing up through the mediation of learning and so on,
 श्रवणादिद्वारेणापि विद्या उत्पद्यमाना प्रतिबन्धक्षयापेक्षयैव उत्पद्यते।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 तथापि कर्मणैव श्रवणादि-प्रतिबन्धो न वैपरीत्यमित्य्-अत्र को हेतुस्तम् आह -  
 साधनेति ।  
 प्रतिबन्धकत्व-शक्तिर् अपि फल-बलाज्ज्ञातव्येति भावः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **श्रवणादीति ।**  
 यत् तु श्रवणादीनां चक्षुर्-आदिवद्दृष्ट-फलत्वम् इति, तत्राह -  
@@ -636,7 +762,7 @@ Thus scripture also declares the difficulty of knowing the Sell, 'He of whom man
 तथा च श्रुतिः दुर्बोधत्वमात्मनो दर्शयति — ‘श्रवणायापि बहुभिर्यो न लभ्यः शृण्वन्तोऽपि बहवो यं न विद्युः। आश्चर्यो वक्ता कुशलोऽस्य लब्धाऽऽश्चर्यो ज्ञाता कुशलानुशिष्टः’ (क. उ. १। २। ७) इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **श्रवणायेति ।**  
 आत्मनः श्रवणम् अपि दुष्करं बहूनाम् इत्याह -  
@@ -672,12 +798,17 @@ Thus scripture also declares the difficulty of knowing the Sell, 'He of whom man
 Moreover scripture relates that Vāmadeva already became Brahman in his mother's womb, and thus shows that knowledge may spring up in a later form of existence through means procured in a former one;
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Because enlightenment is preceded by "hearing" etc., and nobody engages in "hearing" etc. with the motive, "May enlightenment come to me in the next world". As a fact, however, a man is seen to engage in them with the purpose of having enlightenment emerge in the very same life. Sacrifices etc. also are helpful to the generation of knowledge through the medium of hearing etc., since knowledge is generated by its valid means. Hence the birth of enlightenment must occur in this very life.
+</details>
+
 <details><summary>मूलम्</summary>
 
 गर्भस्थ एव च वामदेवः प्रतिपेदे ब्रह्मभावमिति वदन्ती जन्मान्तरसञ्चितात् साधनात् जन्मान्तरे विद्योत्पत्तिं दर्शयति।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **गर्भस्य इति ।**  
 संप्रत्यामुष्मिकत्वे धियो लिङ्गम् आह -  
@@ -747,19 +878,24 @@ for a child in the womb cannot possibly procure such means in its present state.
 The same is shown by Smr̥ti. Vāsudeva being asked by Arjuna, 'What will be the fate of him, O Krishna, who has not reached perfection?' replies, 'None who performs good works undergoes an evil fate;' declares thereupon that such a man reaches the world of the blessed and is, later on, born again in a good family; and finally states just what we at present maintain in the passage beginning, 'There he obtains that knowledge which corresponds to his former bodily existence,' and closing, 'Perfected by many states of existence he then goes the highest way.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: This being the position, our answer is: "The generation of knowledge takes place even in this life if there is no obstruction to the means adopted". The idea implied is this: Knowledge is possible even in this life, provided the means adopted for enlightenment are not obstructed in any way by some other result of past work that fructifies just then. Should it, however, be obstructed, the fruition comes in a subsequent birth. The fructification of a past act occurs from a (suitable) concurrence of space, time, and causation. And there can be no such rule that the very same space, time, and causation that lead to the fruition of one act, also lead to the fruition of some other act, since acts can have opposite results. Moreover, the scriptures stop by stating merely that a particular act has a particular result; they do not enunciate also the peculiar space, time, and causation. As a matter of fact, some supersensuous power manifests itself with regard to some acts owing to the assiduous application of its means, while the power of some other act remains arrested under its influence. It is not a fact that a motive for rise of knowledge either here or hereafter cannot be entertained equally, since the motive, "May I get knowledge either in this life or the next", can be held freely. Even when knowledge emerges from "hearing" etc., it arises only after the impediments wear away. This is why the Upaniṣad shows the inscrutability of the Self in the text, "Of that (Self) which is not available for the mere hearing to many and which many do not understand, the expounder is wonderful and the receiver is wonderful, and wonderful is he who knows under the instruction of an adept" (Ka. I. ii. 7). And when the Upaniṣad says that Vāmadeva realized the state of Brahman even when in his mother's womb (Ai. II. i. 5), it only shows that knowledge may emerge in a succeeding birth as a result of practices gone through in an earlier life; for a child, in the womb itself, cannot possibly undertake any practice that is usually gone through in this world. In the Smṛti also it is seen that, being questioned by Arjuna, "What end does one, failing to gain perfection in Yoga, meet, O Kṛṣṇa?" (Gītā, VI. 37), the Lord Kṛṣṇa says, "For the doer of good, O my son, never comes to grief" (Gītā, VI. 40); then again he speaks of his (i.e. of the fallen Yogin's) attainment of virtuous worlds and birth in virtuous families; and then in the passage beginning with, "There he is equipped with the intelligence acquired in his former body", etc. and ending with, "gaining perfection through many births he reaches the highest goal" (Gītā, VI. 43-45), Śrī Kṛṣṇa reveals the very same fact. Hence the conclusion is confirmed that knowledge arises either in this life or a subsequent one depending on the removal of impediment.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्मृतावपि — ‘अप्राप्य योगसंसिद्धिं कां गतिं कृष्ण गच्छति’ (भ. गी. ६। ३७) इत्यर्जुनेन पृष्टो भगवान्वासुदेवः ‘न हि कल्याणकृत्कश्चिद्दुर्गतिं तात गच्छति’ (भ. गी. ६। ४०) इत्युक्त्वा, पुनस्तस्य पुण्यलोकप्राप्तिं साधुकुले सम्भूतिं च अभिधाय, अनन्तरम् ‘तत्र तं बुद्धिसंयोगं लभते पौर्वदेहिकम्’ (भ. गी. ६। ४३) इत्यादिना ‘अनेकजन्मसंसिद्धस्ततो याति परां गतिम्’ (भ. गी. ६। ४५) इत्यन्तेन एतदेव दर्शयति।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 प्रतिबन्धक-सद्-भावे श्रौतं स्मार्तं च लिङ्गम् आह -  
 तथा चेत्यादिना ।  
 शृण्व्-अन्तो ऽपि न विद्युर् इत्युक्तेः प्रतिबन्ध-सिद्धिः । आत्मनो यथावद् वक्ताप्य् आश्चर्यः अद्भुतवत् कश्चिद् एव भवति । तिष्ठतु लब्धा साक्षात्कारवान्, परोक्षतो ज्ञाताप्य् आश्चर्यः । कुशलेनाचार्येणानुशिष्टो ऽपीत्यर्थः ॥५१॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 जन्मान्तर-सञ्चितं साधनं जन्मान्तरे ऽपि धियं साधयतीत्यत्र स्मृतिम् आह -  
 स्मृताव् इति ।
@@ -790,7 +926,7 @@ It therefore is an established conclusion that knowledge originates, either in t
 तस्मात् ऐहिकम् आमुष्मिकं वा विद्याजन्म प्रतिबन्धक्षयापेक्षयेति स्थितम् ॥ ५१ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 श्रवणादीनां पौष्कल्ये ऽपि श्रुति-स्मृति-लिङ्गात्पश्वादि-फल-चित्रादिवद-नियत-कालत्व-सिद्धेर् नानैकान्तिक-फलत्वं तेषमित्युपसंहरति -  
 तस्माद् इति ॥ ५१ ॥  

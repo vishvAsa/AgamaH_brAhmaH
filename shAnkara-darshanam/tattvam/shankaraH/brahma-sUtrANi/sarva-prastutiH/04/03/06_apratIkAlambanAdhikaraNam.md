@@ -15,12 +15,21 @@ title = "०६ अप्रतीकालम्बनाधिकरणम्"
 15. Those who do not take their stand on symbols he leads, thus Bādarāyaṇa (opines); there being no fault in the twofold relation (resulting from this opinion); and the meditation on that (i.e. Brahman) (is the reason of this twofold relation).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+Bâdarâyana says that (the superhuman being) leads (to Brahmaloka only) those who do not use a symbol (of Brahman) in their meditations, there being no contradiction if this distinction is made, and (it being construed by the principle) as is the meditation on that (so does one become).
+
+अप्रतीक-आलम्बनान् Those who do not use a symbol (of Brahman) in their meditations नयति (the superhuman being) leads इति बादरायणः so says Bâdarâyana उभयथा if this distinction is made प्रदोषात् there being no contradiction तत्-क्रतुः as is the meditation on that (so does one become) च and.
+
+The question is raised whether all worshippers of the Saguna Brahman go to Brahmaloka, being led by the superhuman being mentioned in Chh. 4. 15. 5. The opponent holds that they do, according to 3. 3. 31 ante, where it is expressly stated that all, whatever be their Vidyâ, go to Brahmaloka. This Sutra says that only those worshippers of the Saguna Brahman who do not use any symbol of Brahman in their meditation go there. This, however, does not contradict what is said in 3. 3. 31 if we understand that by ‘all’ are meant all those worshippers who do not take the help of any symbol. Moreover, this view is justified by the Sruti and Smriti declarations which say, “In whatever form they meditate on Him, that they become.” In the worship of the symbols the meditations are not fixed on Brahman, the symbols being the chief thing in them, and so the worshipper does not attain Brahmaloka. But the case of one who worships the five fires is different, as there is a direct scriptural statement saying that he goes to Brahmaloka. Where there is no such direct scriptural statement, we have to hold that only those whose object of meditation is Brahman, go to Brahmaloka, not others.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अप्रतीकालम्बनान्नयतीति बादरायण उभयथाऽदोषात्तत्क्रतुश्च ॥ १५ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 प्रतीकोपासकान् ब्रह्म-लोकं नयति वा नवा ॥  
 अविशेष-श्रुतेर् एतान् ब्रह्मोपासकवन् नयेत् ॥ ११ ॥  
@@ -29,7 +38,41 @@ title = "०६ अप्रतीकालम्बनाधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(षष्ठे प्रतीकोपासकानां ब्रह्मलोकगतिनिराकरणाधिकरणे सूत्रे - )  
+षष्ठाधिकरणमारचयति -  
+प्रतीकोपासकान्ब्रह्मलोकं नयति वा नवा ॥  
+अविशेषश्रुतेरेतान्ब्रह्मोपासकवन्नयेत् ॥ ११ ॥  
+ब्रह्मक्रतोरभावेन प्रतीकार्हफलश्रवात् ॥  
+न तान्नयति पञ्चग्निविदो नयति तच्छ्रुतेः ॥ १२ ॥  
+"स एतान् ब्रह्म गमयति" इति श्रूयमाणोऽमानवः षुरुषो ब्रह्मोपासकवत्प्रतीकोपासकानपि सत्यलोकं प्रापयति, अविशेषश्रवणात् ॥  
+इति प्राप्ते, ब्रूमः - "तं यथा यथोपासते तदेव भवति" इति श्रुतौ ब्रह्मभावनारूपः ऋतुर्ब्रह्मप्राप्तिहेतुरित्यवगम्यते । न हि प्रतीकोपासकानां ब्रह्मक्रतुरस्ति, येन ते सत्यलोकं गच्छेयुः । किञ्च यथाप्रतीकमर्वाचीनानि फलानि तेषु श्रूयन्ते - "यावन्नाम्नो गतं तत्रास्य यथाकामचारो भवति" इति । 'नामब्रह्मोपासितुः शब्दशास्त्रादिलक्षणे नामविशेषे स्वातन्त्र्यं भवति' इत्यर्थः । कथं तर्हि पञ्चाग्निविदां प्रतीकोपासकानां सत्यलोकप्राप्तिः - 'वचनबलात्' इति ब्रूमः । तस्मात् - प्रायतो न प्रतीकोपासकान्सत्यलोकं प्रापयति ॥  
+इति श्रीमत्परमहंसपरिव्राजकाचार्य श्रीभारतीतीर्थमुनिप्रणीतायां वैयासिकन्यायमालायां चतुर्थाध्यायस्य तृतीयः पादः ॥ ३ ॥  
+अत्र पादे आदितः  
+अधिकरणानि ६ १८५  
+सूत्राणि १६ ५३४
+</details>
+
+<details><summary>चित्सुखः - अधिकरणमञ्जरी (यान्त्रिक-पाठः)</summary>
+
+इति चतुर्थस्य तृतीयः पादः
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+‘स एनान् ब्रह्म गमयति’ इति ब्रह्मशब्दार्थनिरूपणानन्तरं गन्तारं निरूपयति, एकवाक्योपादानसंबन्धात् । गन्तव्यप्राथम्यम् ईप्सिततया प्राधान्यात् । प्रतीकोपासका ब्रह्मलोकं गच्छन्ति न वेति, तेषामब्रह्मक्रतुत्वात् तादृशामपि पञ्चाग्निविदां ब्रह्मलोकगमनदर्शनाच्च संशयः ॥
+अब्रह्मक्रतवो यान्ति यथा पञ्चाग्निविद्यया । ब्रह्मलोकं प्रयास्यन्ति प्रतीकोपासकास्तथा ॥
+‘ये चामी अरण्ये श्रद्धां सत्यमित्युपासते तेऽर्चिरभिसंभवन्ति’ इति विद्यान्तरशीलिनामपि पञ्चाग्निविद्भिः समानमार्गश्रवणात् तत्क्रतुन्यायस्य च तेष्वेव व्यभिचारात् तत्तत्फलविशेषस्य च ब्रह्मलोकेऽप्युपपत्तेः प्रतीकोपासका अपि ब्रह्मलोकं गच्छन्तीति प्राप्ते, उच्यते—
+भवतु पञ्चाग्निविदामब्रह्मक्रतूनामपि ब्रह्मलोकगमनम्, ऽतं यथा यथोपासतेऽ इति सामान्यवचनस्य ऽस एनान् ब्रह्म गमयतिऽ इति विशेषवचनेन बाधात् । प्रतीकभाजां तु ऽये चामी अरण्येऽ इत्यनेन पञ्चाग्निविद्भिः समानमार्गे समुच्चयेऽप्यप्राधान्यात् ऽस एनान्ऽ इत्येतच्छब्देनापरामर्शान्न ब्रह्मप्राप्तिः । एतच्छब्दस्य प्राधान्येन प्रकृतपरामर्शकत्वात्पञ्चाग्निविदामेव प्रकरणवत्त्वेन तथाभावात् । एवं च फलोत्कर्षोऽप्यञ्जसः स्यादिति ॥
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+ऽ ये चामी अरण्ये श्रद्धां सत्यमुपासतेऽ [ बृ० ६ ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अब्रह्म-क्रतवो यान्ति यथा पञ्चाग्नि-विद्यया ।  
 ब्रह्म-लोकं प्रयास्यन्ति प्रतीकोपासकास् तथा ॥ सन्ति हि मनो ब्रह्मेत्य् उपासीतेत्याद्याः प्रतीक-विषया विद्याः ।  
@@ -54,7 +97,54 @@ title = "०६ अप्रतीकालम्बनाधिकरणम्"
 न ह्येवमुभयथाभाव उभयथार्थत्वे कांश्चित् प्रतीकालम्बनान् न नयति विकारालम्बनान् विदुषस् तु नयतीत्यभ्युपगमे कश्चिद्दोषो ऽस्ति “अनियमः सर्वासाम्” इत्य् अस्य न्यायस्येति सर्वम् अवदातम् ॥ १५ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+अप्रतीकालम्बनान्नयतीति बादरायण उभयथाऽदोषात्तत्क्रतुश्च ॥१५॥ गन्तव्यविशेषनिरूपणानन्तरं गन्तृविशेषनिरूपणात्सङ्गतिः । ननु ब्रह्मक्रतूनां ब्रह्मोपासकानामेव ब्रह्मलोकगमनमुचितं, ‘‘तं यथा यथोपासत ‘‘ इति न्यायात्, तत्र कथं प्रतीकोपासकानां ब्रह्मलोकगमनमाशङ्क्येतेत्यत आह –
+
+**ब्रह्मक्रतव इति ।**  
+‘‘स एनान्ब्रह्म गमयती’’ति प्रकृतपञ्चाग्निविदां परामर्शाद**ब्रह्मक्रतवो**ऽपि यथा पञ्चाग्निविद्यया ब्रह्मलोकं यान्ति, तथा प्रतीकोपासका अपि, ‘‘ये चामी अरण्ये श्रद्धा तप इत्युपासते’’ इति सामान्यवचनाद् ब्रह्मलोकं प्रयास्यन्तीत्यर्थः ।  
+अब्रह्मोपासकत्वं चासिद्धमित्याह –
+
+**न चैते इति ।**  
+ननु ‘‘यावन्नाम्नो गतं व्याप्तिस्तत्रास्य यथाकामचारो भवति वाग्वाव नाम्नो भूयसी यावद्वाचो गत ‘‘मित्यादिप्रतीकोपास्तीनामुत्तरोत्तरमुत्कर्षवत्फलं श्रूयते, तद् ब्रह्मलोके कथमत आह –  
+फलविशेषस्येति ।  
+प्रतीकोपासकानामानवो ब्रह्मलोकं न नयेत्कुतः? तत्राह –  
+उत्तरोत्तरभूयस्त्वादिति ।  
+प्रतीकोपास्तिफलस्येति शेषः ।  
+किमिवहीति ।  
+विशेषवचनं सामान्यवचनबाधनं किमिव हि न कुर्यात् किंतु सर्वत्र कुर्यादेवेत्यर्थः ।  
+इह तदभावादिति ।  
+विशेषवचनाभावात्, ये चामी इत्यस्य सामान्यविषयत्वादित्यर्थः ।  
+तदिदमुक्तम् –
+
+**असति विशेषवचन इति ।**  
+किंतु नामादिविशेषणं ब्रह्मरूपतयेति ।  
+ब्रह्मशब्दस्येतिशब्दशिरस्कत्वेन ब्रह्मणोऽप्रधानत्वावगमादित्यर्थः ।  
+ननु भवत्वर्थान्तरविषयस्य विषयान्तरे प्रक्षेपः प्रतीकः, कथमेतावता नामादिषु ब्रह्मधीप्रक्षेपसिद्धिः? अत आह –  
+ब्रह्माश्रयश्चेति ।  
+अत्राप्युक्त एव हेतुः –  
+यस्मादिति ।  
+यदुक्तं ब्रह्मलोकस्य सावयवत्वात् फलविशेषोपपत्तिरिति, तत्राह –  
+न च ब्रह्मक्रतुरिति ।  
+ब्रह्मलोकावयविनस्तत्तद्द्ब्रह्मणश्च सर्वैरूपस्यात्वाद् न फलविशेषोपपत्तिरित्यर्थः ।  
+उभयथाऽदोषादिति सूत्रावयवं योजयति –  
+न ह्येवमिति ।  
+कांश्चित्प्रतीकालम्बनान्नयति, कांश्चित्तु विकारब्रह्मालम्बनान्नयतीति योऽयमुभयथाभाव उभयथात्वं तस्याभ्युपगमे सत्यनियमः सर्वासामित्यस्य न्यायस्य सामान्यवचनाश्रयस्य न हि कश्चिद्दोषः ; तस्य ब्रह्मक्रतुष्वप्युपपत्तेरिति योजना॥१५॥१६॥  
+इति षष्ठं अप्रतीकालम्बनाधिकरणम्॥  
+इति श्रीमदनुभवानन्दपूज्यपादशिष्यपरमहंसपरिव्राजकभगवदमलानन्दविरचिते वेदान्तकल्पतरौ चतुर्थाध्यायस्य तृतीयः पादः॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+अप्रतीकालम्बनान्नयतीति बादरायण उभयथाऽदोषात्तत्क्रतुश्च ॥१५॥  
+**ये चामी इत्यस्य सामान्यविषयत्वादिति।**  
+यद्यप्यस्य सामान्यविषयत्वेऽपि ये चामी तेऽर्चिषमिति यत्तच्छन्दयोः प्रतीकोपासकविषयत्वं वक्तुं शक्यं पितृयाणतृतीयस्थानरहितानां तेषामर्चिरादि-गत्यवश्यंभावात् तेषामपि ब्रह्मस्पृगुपासनाकर्तृत्वेन सत्यमुपासत इति शब्दविषयत्वोपपत्तेश्च। अङ्गावबद्धोपासनानां कासांचिद्ब्रह्मस्पृक्त्वेऽप्युद्गातृकर्तृकासु सुत्यासु फलभाजो यजमानस्य स्वतन्त्रकर्तृत्वाभावेन सत्यमुपासत इत्येतत्तेषामपि परामर्शकं स्यादित्यतिप्रसङ्गाभावात्तस्यौत्सर्गिकस्वतन्त्रकर्तृमात्रविषयत्वे संभवति स्वतन्त्रप्रयोजकसाधारण्यकल्पनायोगात्। तथापि स एनानित्यत्र तच्छब्दस्य प्रतीकोपासकाविषयत्वं वक्तुं शक्यं तदभिप्राया सामान्यवचनस्य प्रतिकोपासकातिरिक्तविषयत्वोक्तिर्भविष्यति। ये चामी इत्यस्य सामान्यविषयत्वा-दिति ग्रन्थे येचामीग्रहणं प्रदेशोपलक्षकं सत् स एनानित्येतत्परं भविष्यति। एवं च प्रतीकोपासकानामर्चिरादिमार्गेण विद्युल्लोकपर्यन्ता गतिः समाना। अमानवपुरुषस्तु न तान्नयतीति शेषः। अत एवाप्रतीकालम्बनान्नयतीति सूत्रे नयनविशेष उक्तो नार्चिरादिगतौ। भाष्ये यद् अनियमन्यायस्य प्रतीकोपासनातिरिक्तविषयत्वमुक्तं तदपि ब्रह्मप्राप्त्यंशविषयमात्रविषयं नार्चिरादिगतिविषयमपि अनियमाधिकरण एव भाष्यकारैरर्चिरादिगतेः सर्वविद्यासाधारण्यसमर्थनार्थम्। अथ य एतौ पन्थानौ न विदुस्ते कीटाः पतङ्गा यदिदं दन्दशूकमिति च मार्गद्वयभ्रष्टानां कष्टामधोगतिं गमयन्ति देवयानपितृयानयोरेव एतानुद्भावयन्ति तत्रापि विद्याविशेषादेषां देवयानप्रतिपत्तिरिति प्रदर्शितस्य प्रतीकोपासनासाधारण्याद्। देवयानपितृयाणयोर्मध्ये विद्यारूपाद्विशेषाद्देवयानप्राप्तिरिति। प्रदर्शितो हि न्यायस्तास्वपि तुल्य एव। शास्त्रदर्पणे त्वाचार्य्यैः स एनानित्यस्य प्रतीकोपासकाविषयत्वे न्यायान्तरमुक्तम्। प्रतीकभाजां तु ये चामी अरण्ये इत्यनेन पञ्चाग्निविद्भिः सम्मार्गे समुच्चयेऽप्यप्राधान्यात् स एनानित्येतच्छब्देन परामर्शाद् न ब्रह्मप्राप्तिः एतच्छब्दस्य प्राधान्येन प्रकृतपरामर्शित्वात् पञ्चाग्निविदामेव प्रकरणवत्त्वेन तथाभावादिति। इदमपि युक्तमेव। तद्य इत्थं विदुः ये चामी इति यच्छन्दद्वयनिर्दिष्टानां पञ्चाग्निविदां ब्रह्मोपासकानां च तत्प्रतिनिर्देशकेन तच्छब्देन परामर्शेऽपि स एनानित्येतच्छब्देन प्रकरणानुरोधात् पञ्चाग्निविदामेव परामर्श इत्युपपत्तेः। न हि प्रकरणाम्नातस्य क्वचित्केनचिद्धेतुना प्रकृताप्रकृतसाधारण्यं जातमित्येतावताऽन्यस्यापि प्रकरणाम्नातस्य तदुभयसाधारण्यनियमोऽस्ति ज्योतिष्टोमप्रकरणाम्नातस्य उपांशु यजुषेति यजुर्वेद-विहितकर्माङ्गस्वरविशेषविधानस्य याजुर्वेदिकसकलकर्मसाधारण्येऽपि दीक्षणीया-प्रभृत्यङ्गविधानस्य ज्योतिष्टोममात्रसाधारण्यवदुपपत्तेः। अहंग्रहोपासकानां ब्रह्मप्राप्ते-स्तत्क्रतुन्यायत एव सिद्ध्या स एनानिति वचनानपेक्षणात्। तदपेक्षणेऽप्येष देवपथो ब्रह्मपथ इत्युपकोसलविद्यागतवाक्येन तत्सिद्धेश्च सर्वथाऽपि न प्रतीकोपासकानाम-र्चिरादिमार्गात् पर्युदासः किन्तु ब्रह्मप्राप्तेरेवेति सिद्धम् ॥१५॥१६॥  
+इति षष्ठमप्रतीकालम्बनाधिकरणम् ॥  
+इति श्रीमद्भरद्वाजकुलजलधिकौस्तुभश्रीमदद्वैतविद्याचार्यविश्वजिद्याजिश्रीरङ्ग-राजाध्वरिवरसूनोरप्पयदीक्षितस्य कृतौ श्रीवेदान्तकल्पतरुपरिमले चतुर्थस्याध्यायस्य तृतीयः पादः ॥  
+॥इति चतुर्थस्याध्यायस्य सगुणविद्यावतो मृतस्योत्तरमार्गाभिधानाख्यस्तृतीयः पादः ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अप्रतीकेति ।**  
 एवं गन्तव्यं निरूप्य गन्तॄन् निर्धारयति -  
@@ -72,7 +162,7 @@ title = "०६ अप्रतीकालम्बनाधिकरणम्"
 अस्य च न्यायस्य पञ्चाग्नि-विद्यायाम् आहत्य-वादात् प्रत्यक्ष-वचनाद् बाध इष्ट इति सूत्र-भाष्यार्थः ॥१५॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अप्रतीकालम्बनान् इति ।**  
 गन्तव्य-विशेषोक्त्य्-अनन्तरं गन्तृ-विशेषोक्त्य्-अर्थम् आह -  
@@ -135,6 +225,11 @@ title = "०६ अप्रतीकालम्बनाधिकरणम्"
 आहत्य-वादः साक्षाद् अपवादकः ॥ १५ ॥
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् अप्रतीकालम्बनान्नयतीति बादरायण उभयथादोषात्तत्क्रतुश्च ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 पिरदीगत्तै उबासिक्किऱवर्गळै पिरह्मलोगम् कॊण्डु पोगिऱाऩा? अल्लदु किडैयादा? वित्यासप् पडुत्ति सुरुदियिल्लादबडियाल्, पिरह्मत्तै उबासिक् किऱवर्गळैप् पोलवे, इवर्गळैयुम् कॊण्डु पोवाऩ्।
@@ -164,9 +259,19 @@ It is a settled conclusion that all going has reference to the effected Brahman,
 The pūrvapakshin maintains that all those who possess knowledge--provided that knowledge be not of the highest Brahman--go to the world of Brahman. For in Sūtra III, 3, 31 that going was put in connexion with all the different vidyās (of the qualified Brahmans), without any distinction.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: This is well established that any travelling is concerned with the conditioned Brahman and not with the supreme Brahman. Now the doubt is this: "Does the superhuman being (Ch. IV. xv. 6) lead to the world of Brahman all aspirants without exception who meditate on the conditioned Brahman, or does he lead only some of them?" What should be the conclusion here?
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्थितमेतत् — कार्यविषया गतिः, न परविषयेति। इदमिदानीं सन्दिह्यते — किं सर्वान्विकारालम्बनान् अविशेषेणैव अमानवः पुरुषः प्रापयति ब्रह्मलोकम् , उत कांश्चिदेवेति। किं तावत्प्राप्तम् ? सर्वेषामेव एषां विदुषाम् अन्यत्र परस्माद्ब्रह्मणः गतिः स्यात्। तथा हि ‘अनियमः सर्वासाम्’ (ब्र. सू. ३। ३। ३१) इत्यत्र अविशेषेणैव एषा विद्यान्तरेष्ववतारितेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+गतिमन्तव्यनिरूपणानन्तरं गन्तृस्वरूपं निरूप्यत इति सङ्गतिः । ऽमनो ब्र ह्मेऽ त्यादिप्रतीकोपासकानहङ्ग्रहोपासकांश्चाविशेषेणैवामानवः पुरुषो ब्रह्मलोकं प्रा पयति, उताप्रतीकानेवेति संशयः। अयमत्र पूर्वपक्षाशयः ऽस एनान् ब्रह्म गमयतीऽत्यत्र एतत्पदपरामृष्टानामानवः पुरुषो नेतेति तावत् अविवादम् । तेन चऽ तद्य इत्थंविदुर्येचामी अरण्ये श्रद्धां सत्यमित्युपासते तेऽर्चिषमेवाभिसंविशन्तीऽति पूर्ववाक्ये ये प्रस्तुताः, तेषां परामर्शः । ऽतद्य इत्थंविदुरिऽति पञ्चाग्निविदः ये चामी अरण्ये श्रद्धां सत्यमितीतरब्रह्मविदश्च प्रस्तुताः । न च येचामी अरण्य इति वाक्ये अहङ्ग्रहोपा सकानामेव ग्रहणं, तेषामेव प्राधान्येन ब्रह्मोपासकत्वात्प्राधान्येन ब्रह्मोपासकेष्वेव श्रद्धां सत्यमित्युपासत इति निर्देशस्वारस्यात् ऽमनो ब्रह्मेऽ त्यादौ तु न प्राधान्येन ब्रह्मोपास्यते, अपि तु मनस उपसर्जनतया। अतः ऽस एनान् ब्रह्म गमयतीऽत्यत्र न प्रतीकालम्बनानां ग्रहणं भवेदिति वाच्यम्। यदि हि ऽये चामी अरण्यऽ इति वाक्ये प्रतीकोपासकानां ग्रहणं न स्यात्, तदा तेषां कर्मप्राप्यपितृयाणस्याभावात् देवयानाभावाच्च मार्गद्वयभ्रष्टानां तृतीयमार्गप्राप्तिस्स्यात्, सा मा भूदिति देवयानसम्बन्ध सिद्ध्यर्थं ये चामी अरण्य इति वाक्ये प्रतीकोपासका अपि ग्राह्या एवेति तेषामप्यमानवपुरुषो नेता भवेदेवेति । अत्रमत्र सिद्धान्ताभिप्रायः-यद्यपि पूर्ववाक्ये प्रतीकोपासकाः प्राप्ताः , तथापि ‘स एनानि’ त्यत्र न तेषां ग्रहणम् । तत्क्रतुन्यायेन ब्रह्मक्रतूनामेव ब्रह्मप्राप्तौ योग्यतया प्राधान्येन ब्रह्मोपासनारहितानां ब्रह्मक्रतुत्वाभावात् न तेषां प्राप्तियोग्यता । सर्वनामानि च न केवलं प्रस्तुतपरामर्शकानि, अपि तु यत्प्रस्तुतं योग्यं च, तत्परामर्शकानि । न चैवं पञ्चाग्निविदामपि ‘स एनानि’ त्यत्र ग्रहणं न स्यादिति वाच्यम् । पञ्चाग्निविद्याप्रकरणपठिते ‘स एनानि’ति वाक्ये तद्ब्रर्जनानुपपत्तेः । अतः पञ्चाग्निविद्याविषये तत्क्रतुन्यायबाध एवाश्रीयते । एवं ‘चानियमस्सर्वेषामि’ति न्यायः प्रतीकोपासकेषु अमानवपुरुषनयने सङ्कोच्यते । केचित्तु ‘ये चामी अरण्य’ इति वाक्यगतयत्पदप्रतिनिर्देशाय ‘तेऽर्चिषमेवाभिसम्भवन्ती’त्यत्र तत्पदेन प्रकरणाइनां पञ्चाग्निविदां प्रासङ्गिकानां श्रद्धात्तपोभ्यां ब्रह्मोपासकानां च ग्रहणे सति ‘स एनानि’त्यत्र पञ्चाग्निविदामेव ग्रहणम् । न ह्यत्र प्रासङ्गिकानामग्रहणे यत्पदप्रसक्तिरस्ति । ‘तेऽर्चिषमेवाभिसम्भवन्ती’त्यत्र परामर्शमात्रेणैव तस्य निराकाङ्क्षत्वोपपत्तेः । तथा च पञ्चाग्निविद्यागतवाक्यानुसारेणाहङ्ग्रहोपासकानामपि ब्रह्मप्राप्तिर्न सिध्यति , किमु प्रतीकोपासकानाम् । अहङ्ग्रहोपासकानां ब्रह्मप्राप्तिस्तु तत्क्रतुन्यायात्, उपकोसलविद्यायामर्चिरादिमार्गं प्रस्तुत्य ‘एष देवपथो ब्रह्मपथ’ इति तस्य सामान्येन ब्रह्मप्रापकत्वकीर्तनाच्च सिध्यतीत्याहुः ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -211,6 +316,15 @@ The pūrvapakshin maintains that all those who possess knowledge--provided that 
 To this the Sūtrakāra replies, 'Those who do not take their stand on symbols.' That means: Excepting those who take their stand on symbols (i.e. who meditate on certain things as symbolically representing Brahman), that person who is not a man leads all others who take their stand (i.e. who meditate) on the effected Brahman, to the world of Brahman; this is the opinion of the teacher Bādarāyaṇa. For in acknowledging in this way a twofold relation there is no fault; since the argumentation as to the non-restriction of going (Sūtra III, 3, 31) may be understood as referring to all meditations with the exception of those on symbols. The words, 'and the meditation on that,' state the reason for this twofold relation. For he whose meditation is fixed on Brahman reaches lordship like that of Brahman, according to the scriptural relation, 'In whatever form they meditate on him, that they become themselves.' In the case of symbols, on the other hand, the meditation is not fixed on Brahman, the symbol being the chief element in the meditation.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: All these knowers of Brahman must reach a goal other than the supreme Brahman; for in the aphorism, "The passage of the soul by the path of the gods is not restricted to certain meditations only; it applies to all" (III. iii. 31), this path is promised equally for all the other meditations.
+
+Vedāntin: To this comes the aphorist's rejoinder:
+
+- The teacher Bādarāyaṇa thinks that leaving out those who meditate with the help of symbols, the superhuman being leads all others, who meditate on the conditioned Brahman, to the world of Brahman Itself. For it involves no contradiction to admit this twofold division, since the reasoning about non-restriction (cited above-B. S. III. iii. 31) is applicable to all meditations that are not based on symbols. A confirming reason for this twofold division is found in "the resolution for that"; for it is but reasonable that one who resolves to be Brahman should get the divine glories of Brahman as it is stated in the text, "one becomes just as one meditates on Him". But one cannot have the belief of being one with Brahman when meditating with the help of symbols, since in such a meditation the symbol predominates.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं प्राप्ते, प्रत्याह — अप्रतीकालम्बनानिति। प्रतीकालम्बनान्वर्जयित्वा सर्वानन्यान्विकारालम्बनान् नयति ब्रह्मलोकम् — इति बादरायण आचार्यो मन्यते। न हि एवम् उभयथाभावाभ्युपगमे कश्चिद्दोषोऽस्ति, अनियमन्यायस्य प्रतीकव्यतिरिक्तेष्वप्युपासनेषूपपत्तेः। तत्क्रतुश्च अस्य उभयथाभावस्य समर्थको हेतुर्द्रष्टव्यः। यो हि ब्रह्मक्रतुः, स ब्राह्ममैश्वर्यमासीदेत् — इति श्लिष्यते, ‘तं यथा यथोपासते तदेव भवति’ इति श्रुतेः, न तु प्रतीकेषु ब्रह्मक्रतुत्वमस्ति, प्रतीकप्रधानत्वादुपासनस्य ।
@@ -239,9 +353,21 @@ But scripture says also that persons whose mind is not fixed on Brahman go to it
 This may be so where we observe a direct scriptural declaration. We only mean to say that where there is no such declaration the general rule is that those only whose purpose is Brahman go to it, not any others.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: The Upaniṣad mentions that even without any resolve about Brahman one can reach Brahman, as it is stated in the text, "He leads them to Brahman" (Ch. IV. xv. 5), heard of in connection with the meditation on the five fires (and not on Brahman). Vedāntin: Let this be so where a direct (specific) declaration to the contrary is met with. But the aphorist thinks that in accordance with the logic of becoming what one wills to be, the general rule is that in the absence of any specific declaration, those meditators who entertain a resolution about Brahman, alone reach Brahman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु, अब्रह्मक्रतुरपि ब्रह्म गच्छतीति श्रूयते; यथा पञ्चाग्निविद्यायाम् — ‘स एनान्ब्रह्म गमयति’ (छा. उ. ४। १५। ५) इति ; भवतु यत्र एवम् आहत्यवाद उपलभ्यते। तदभावे तु औत्सर्गिकेण तत्क्रतुन्यायेन ब्रह्मक्रतूनामेव तत्प्राप्तिः, न इतरेषाम् — इति गम्यते ॥ १५ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+अधिकरणसंबन्धमाह — स्थितमेतदिति ॥ "स एनान् ब्रह्म गमयति" इत्यविशेषश्रवणात् अतत्क्रतुत्वादाममनप्रतिभासाच्च संशयमुक्त्वा पूर्वपक्षमाह—किं तावदिति ॥ पितृयाणतृतीयस्थानसंबन्धहीनत्वात्परिकिच्छन्नफलत्वात् गत्युपपत्तेश्च सर्वानैव नयतीत्यर्थः । तथा च पूर्वापरविरोधोऽपि न भविष्यतीत्याह—तथा हीति ॥ "स एनान् ब्रह्म गमयति" इति प्रकृतपरामर्शकेनैव एतच्छब्देन प्रतीकोपासकानामपरामर्शात् विद्युत्पर्यन्तमेव तेषां गमनमिति सिद्धान्तमाह — अप्रतीकालम्बनानिति ॥ पूर्वापरविरोधोऽपि नास्तीत्याह—न ह्येवमिति ॥ हेत्वन्तरमाह—तत्क्रतुश्चेति ॥ तत्क्रतुन्यायमा-
+
+भाष्यम् श्रुतेः । न तु प्रतीकेषु ब्रह्मक्रतुत्वमस्ति, प्रतीकप्रधानत्वादुपासनस्य । ननु अब्रह्मक्रतुरपि ब्रह्म गच्छतीति श्रूयते; यथा पञ्चाग्निविद्यायाम्"स एनान्ब्रह्म गमयति" इति-भवतु, यत्रैवम् आहत्यवाद उपलभ्यते; तदभावे तु औत्सर्गिकेन तत्क्रतुन्यायेन ब्रह्मक्रतूनामेव तत्प्राप्तिः, न इतरेषाम्-इति गम्यते ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -262,12 +388,35 @@ This may be so where we observe a direct scriptural declaration. We only mean to
 16. And scripture declares a difference (in the case of meditations on symbols).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And the scripture declares a difference (with respect to meditations on symbols).
+
+विशेषं Difference च and दर्शयति the scripture declares.
+
+“One who meditates upon name as Brahman becomes independent so far as name reaches” (Chh. 7. 1. 5); “One who meditates upon speech as Brahman becomes independent so far as speech reaches” (Chh. 7. 2. 2). In these texts the Sruti tells of different results according to the difference in the symbols. This is possible because the meditations depend on symbols, while there could be no such difference in results if they depended on the one non-different Brahman. Hence it is clear that those who use symbols for their meditations cannot go to Brahmaloka like those who meditate on the Saguna Brahman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विशेषं च दर्शयति ॥ १६ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ऽयावन्नाम्नो गतं तत्रास्य यथाकामचारो भवतिऽ (छा. ७-१-५) इति नाम-प्रतीकोपासनफलादुत्तरोत्तरवागाद्युपासनानामुत्कृष्टफलविशेषं दर्शयति ऽवाग् वाव नाम्नो भूयसीऽ (छा. ७-२-१) इत्याद्या श्रुतिः । अयं च फलविशेषः प्रतीकानामुत्कर्षापकर्षवतामुपास्यत्वे युज्यते, नतु सर्वत्रैकरूपस्य ब्रह्मण उपास्यत्वे । तस्माद् ब्रह्मोपासकानामेव ब्रह्मप्राप्तिर्न प्रतीकोपासकानामिति सिद्धम् ।
+अस्मिन् पादे षडधिकरणानि । सूत्राणि षोडश ।
+चतुर्थाध्यायस्य तृतीयः पादः ।
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+प्रतीकोपासनेषु ऽ यावन्नाम्नो गतं तत्रास्य यथाकामचारो भवति ऽ [ छा० ७ ।
+( ६ ) इति चतुर्थाध्यायस्य तृतीयः पादः ।
+निर्गुणज्ञस्य प्राप्यं विवेचयति-
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 किञ्च प्रतीक-तारतम्येन फल-तारतम्य-श्रुतेर् न प्रतीक-ध्यायिनां ब्रह्म-प्राप्तिर् इत्याह -  
 विशेषं चेति ।  
@@ -276,7 +425,7 @@ This may be so where we observe a direct scriptural declaration. We only mean to
 ॥ इति चतुर्थस्याध्यायस्य सगुण-विद्यावतो मृतस्योत्तर-मार्गामिधानाख्य-स्तृतीयः पादः ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 इतो ऽपि प्रतीकोपासनानां न ब्रह्म-गतिर् इत्य् आह -  
 विशेषं चेति ।
@@ -310,12 +459,17 @@ Now this distinction of rewards is possible because the meditations depend on sy
 Hence those who take their stand on symbols cannot have the same reward as others.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Besides, the Upaniṣad shows with regard to the meditations based on such symbols as name etc., that the succeeding ones have better results than the preceding ones, in such passages as, "(One who meditates upon name as Brahman) gets freedom of movement as far as name extends" (Ch. VII. i. 5), "The organ of speech is surely greater than name" (Ch. VII. ii. 1), "He gets freedom as far as speech extends" (Ch. VII. ii. 2), "Mind is surely greater than speech" (Ch. VII. iii. 1), and so on. This distinction about results is possible for these meditations as they are dependent on symbols. But if they be based on Brahman, how can there be any gradation in the results, since Brahman is without such differences? Accordingly, the meditations based on the symbols cannot have the same result as the others based on Brahman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नामादिषु प्रतीकोपासनेषु पूर्वस्मात्पूर्वस्मात् फलविशेषम् उत्तरस्मिन्नुत्तरस्मिन् उपासने दर्शयति — ‘यावन्नाम्नो गतं तत्रास्य यथाकामचारो भवति’ (छा. उ. ७। १। ५) ‘वाग्वाव नाम्नो भूयसी’ (छा. उ. ७। २। १) ‘यावद्वाचो गतं तत्रास्य यथाकामचारो भवति’ (छा. उ. ७। २। २) ‘मनो वाव वाचो भूयः’ (छा. उ. ७। ३। १) इत्यादिना। स च अयं फलविशेषः प्रतीकतन्त्रत्वादुपासनानाम् उपपद्यते। ब्रह्मतन्त्रत्वे तु ब्रह्मणोऽविशिष्टत्वात् कथं फलविशेषः स्यात्। तस्मात् न प्रतीकालम्बनानाम् इतरैस्तुल्यफलत्वमिति ॥ १६ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नामादिष्विति ।**  
 उत्कर्षापकर्षवत्त्वात् फलस्य प्रतीकोपासनानां नैक-रूप–ब्रह्म-क्रतुत्वं तत्-प्राप्तिर् वा हेतूपचयापचयातिरेकेण फले तद् अयोगाद् इति व्याचष्टे -  
@@ -333,6 +487,17 @@ Hence those who take their stand on symbols cannot have the same reward as other
 **तस्माद् इति ॥ १६ ॥**  
 प्रतीकालम्बनातिरिक्तानां विकारालम्बनानां ब्रह्म-लोक-गतिर् इति स्थिते फलितमुपसंहरति -  
 तस्माद् इति ॥ १६ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रतीकोपासकानां ब्रह्मक्रतुत्वाभावे लिङ्गदर्शनमेतत् । यदि ‘नाम ब्रह्मे’त्यादौ प्राधान्येन ब्रह्मैवोपास्यं भवेत्, तदोपास्यतारतम्येन फलतारतम्यं न स्यात् । ब्रह्मण उपास्यस्य सर्वत्राविशिष्टत्वात् । नामादीनां प्राधान्ये तु तेषामुत्तरोत्कर्षात् फलोत्कर्षप्रतिपादनमुपपद्यते । ननु, ‘यो नाम ब्रह्मेत्युपास्त’ इति नामोपासनायां नाम्नो यो विषयः, तत्र कामचारः,तस्य प्राप्तिः फलत्वेनाम्नाता । नामपेक्ष्य वाचमधिक्रां प्रतिपाद्य ‘यावद्वाचो गतं तत्रास्य यथाकामचारो भवती’ति । एवमुत्तरत्रापि तत्तदुपास्यव स्तुविषयभूतं तत्तदुपासकेन प्राप्यमिति प्रतिपादितम् । न चैतावता पूर्वपूर्वमपेक्ष्य उत्तरोत्तरं फलोत्कर्षस्सिद्ध्यति । सर्वं हि वस्तुजातं नाम्नो विषयः । वाचोऽपि सर्वं विषयभूतम्, एवं मनसोऽपि, एवमुत्तरत्रापीति चेत्, उच्यते-अत्र यावन्नाम्नो गतम’त्यादिना लोकसिद्धो यो नामविषयस्स न गृह्यते, अपि तु नाम वा ऋग्वेद इत्यादि ना नामादीनां तत्तत्प्रकरणे यत्र व्याप्तिराम्नाता, तत्रोपासकस्य कामचारो विवक्षितः । स चास्मिन्प्रकरणे पूर्वपूर्वमपेक्ष्योत्तरोत्तरमधिकैव दर्शितेति न काचिदनुप पत्तिः ।
+इति अप्रतीकालम्बनाधिकरणम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+नामादिषु प्रतीकोपासनेषु पूर्वस्मात्पूर्वस्मात् फलविशेषम् उत्तरस्मिन्नुत्तरस्मिन् उपासने दर्शयति-"यावन्नाम्नो गतं तत्रास्य यथाकामचारो भवति" "वाग्वाव नाम्नो भूयसी" "यावद्वाचो गतं तत्रास्य यथाकामचारो भवति" "मनो वाव वाचो भूयः" इत्यादिना । स च अयं फलविशेषः प्रतीकन्तन्त्रत्वादुपासनानामुपपद्यते । ब्रह्मतन्त्रत्वे तु ब्रह्मणोऽविशिष्टत्वात् कथं फलविशेषः स्यात् । तस्मात् न प्रतीकालम्बनानाम् इतरैस्तुल्यफलत्वमिति ॥ इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य श्रीमच्छंकरभगवतः कृतौ शारीरकमीमांसासूत्रभाष्ये चतुर्थाध्यायस्य तृतीयः पादः ॥ प्रकटार्थविवरणम् क्षिपति-नन्विति ॥ सिद्धान्तमाह-भवतीति [त्विति] ॥ तत्राब्रह्मक्रतूनामपि ब्रह्मगमनं यत्रैतादृशाहत्यवादः साक्षादपवादक उपलभ्यते । तदुक्तम्"उत्सर्गस्यापवादेन बाधः कस्य न संमतः" इति । पञ्चाग्निविद्यायामिवापवादाभावे तूत्सर्गसिद्धिरिवेत्याह-तदभावे त्विति ॥ विशेषं च दर्शयति ॥ किं च फलविशेषनिर्देशादपि न प्रतीकोपासकानां ब्रह्मगमनमित्याहविशेषं चेति ॥ इति श्रीमच्छारीरकमीमांसाभाष्यविवरणे प्रकटार्थे चतुर्थस्याध्यायस्य तृतीयः पादः समाप्तः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -357,9 +522,14 @@ Hence those who take their stand on symbols cannot have the same reward as other
 चतुर्थाध्यायस्य तृतीयः पादः ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 इति श्री-वाचस्पति-मिश्र-विरचिते भगवत्-पाद-भाष्य-विभागे भामत्यां चतुर्थस्याध्यायस्य तृतीयः पादः ॥ ३ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम्
 </details>
 </details>
 

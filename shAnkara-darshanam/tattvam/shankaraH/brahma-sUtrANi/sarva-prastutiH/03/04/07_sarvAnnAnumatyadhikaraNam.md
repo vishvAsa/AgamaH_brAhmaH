@@ -15,12 +15,21 @@ title = "०७ सर्वान्नानुमत्यधिकरणम�
 28. And there is permission of all food, (only) in the case of danger of life; on account of this being shown (by scripture).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(Only) when life is jeopardized (there is) permission to take food indiscriminately, because the Sruti declares that.
+
+सर्व-अन्न-अनुमतिः Permission to take all sorts of food प्राणात्यये when life is jeopardized तत्-दर्शनात् because the Sruti declares that.
+
+“For one who knows this, there is nothing that is not food” (Chh. 5. 2. 1). The opponent holds that on account of the newness of the statement it is enjoined on one who meditates on Prâna. Such a statement being found nowhere else, it has an injunctive value. This Sutra refutes it and says that it is not an injunction, but only a statement of fact, and where the idea of an injunction does not arise, we are not justified in assuming one. Prohibited food may be eaten only when life is in danger, as was done by the sage Châkrâyana when he was dying for want of food. This fact we get from the Sruti.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वान्नानुमतिश्च प्राणात्यये तद्दर्शनात् ॥ २८ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 सर्वाशनविधिः प्राणविदोऽनुज्ञाऽथवाऽऽपदि ॥  
 अपूर्वत्वेन सर्वान्नभुक्तिर्ध्यातुर्विधीयते ॥ १५ ॥  
@@ -29,17 +38,148 @@ title = "०७ सर्वान्नानुमत्यधिकरणम�
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(सप्तमे, आपदि सर्वान्नभोजनानुज्ञाधिकरणे सूत्राणि - )  
+सप्तमाधिकरणमारचयति -  
+सर्वाशनविधिः प्राणविदोऽनुज्ञाऽथवाऽऽपदि ॥  
+अपूर्वत्वेन सर्वान्नभुक्तिर्ध्यातुर्विधीयते ॥ १५ ॥  
+श्वाद्यन्नभोजनाशक्तेः शास्त्राच्चाभोज्यवारणात् ॥  
+आपदि प्राणरक्षार्थमेवानुज्ञायतेऽखिलम् ॥ १६ ॥  
+प्राणविद्यायां श्रूयते - "न ह वा एवंविदि किञ्चनानन्नं भवति" इति । 'प्राणोपासकेन भोक्तुमयोग्यं न किञ्चिदस्ति' इत्यर्थः । तत्र सर्वान्नभोजनस्य मानान्तरेणाप्राप्तत्वात्प्राणोपासकस्य तद्विधीयते ॥  
+इति प्राप्ते, ब्रूमः - "यदिदं किञ्चाऽऽश्वभ्य आकृमिभ्य आकीटपतङ्गेभ्यः, तत्तेऽन्नम्" इति श्वादि भोज्यमन्नमुपासकस्य भोज्यतया विधेयम् , न च तद्विधातुं शक्यम् , यतो भक्ष्याभक्ष्यविभागशास्त्रं सर्वान्नाशनविधौ बाध्येत । तस्मात् - आपदि यावता प्राणरक्षा भवति तावन्मात्रं निषिद्धान्नमप्यनुज्ञायते । अत एव चाक्रायणो मुनिः प्राणात्यये प्राप्ते पर्युषितान्गजतत्पालकोच्छिष्टान्कुल्माषान्भक्षयित्वा शूद्रभाण्डस्थमुदकं न पपौ, तत्रोभयत्र कारणं चावोचत् - "न वा अजीविष्यमिमानखादन्" इति, "कामो म उदपानम्" इति च । तस्मात् - आपदि सर्वान्नभक्षणमभ्यनुज्ञातम् ॥
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+प्राणविद्यायाम्— यदिदं किं चाश्वभ्यः आकृमिभ्यो भक्ष्यत्वेन स्थितम्, तद्धै प्राण तेऽन्नम्-इति प्राणेन जितैरिन्द्रियैः सर्वमन्नं प्राणाय दत्तमित्युपदिश्याम्नायते; च्छान्दोग्ये ऽन ह वा एवंविदि किंचनानन्नं भवतिऽ इति ; तथा वाजसनेयकेऽपि— ‘न ह वा अस्यानन्नं जग्धं भवति’ इति । तत्र संशयः— किमिह सर्वमन्नमद्यादिति प्राणविद्याङ्गत्वेन विधिः, उत प्राणस्य सर्वमन्नमिति चिन्तनस्य स्तुतिरिति ; सर्वान्नभक्षणस्यापूर्वत्वसंभवासंभवाभ्याम् । पूर्वत्र ‘विविदिषन्ति इति’ वर्तमानापदेशेऽप्यपूर्वत्वात्पञ्चम लकारस्वीकारेण विधिः कल्पितः, एवमत्रापि ‘भवति’ इति वर्तमानापदेशेऽप्यपूर्वत्वात्पञ्चमलकारापत्त्या विधिः ॥
+स्तुत्यर्थत्वाद्विध्यर्थत्वं न्याय्यम्, प्रवृत्तिविशेषकरत्वलाभात् । भवत्यर्थेन च भावना लक्ष्यते । न च तन्निरूपकधात्वर्थाभावः, ‘अनन्नं भवति’ इत्यत्रान्नशब्दस्य ‘अद् भक्षणे’ इत्यस्माद्धातोर्निष्ठायां निष्पन्नतत्वेन भक्षणस्य भावनानवच्छेदकस्य भावात् । ‘अस्यानन्नं जग्धं भवति’ इत्यत्र तु भक्षणमुक्तमेव । भक्ष्याभक्ष्यविभागशास्त्रेण च पुरुषार्थविषयेण न सर्वान्नभक्षणशास्त्रं विद्याङ्गविषयं बाध्यते, गम्यागम्याविधायकशास्त्रेणेव वामदेवविद्याङ्गभूतसर्वस्त्रीपरिहारवचनम् । न च करिकरभभक्ष्यस्य वटकाष्ठशमीकरीरादेरशक्यत्वादत्तुं सर्वान्नभक्षणविध्यसंभवः; पुरुषशक्त्यपेक्षस्य शास्त्रस्य योग्यविषयत्वात् । एवं प्राप्ते, अभिधीयते—
+अशक्तिरुक्ता । शक्यमात्रे संकोचे तु सकृत्प्रवृत्तस्यावकुण्ठनाभावाच्छास्त्राविरुद्धमात्रे स स्यात् । न च पुरुषार्थविषयो भक्षणनिषेधः, विध्रिस्तु प्राणविद्यार्थ इति वाच्यम्; विधेरेवाश्रवणात् । न चापूर्वत्वात्तत्कल्पना, अदनीयेऽनुवादत्वात् अनदनीये त्वशक्ये विध्ययोगात्, शक्ये कलञ्जादौ निषेधशास्त्रेण वैपरीत्यपरिच्छेदादपूर्वार्थत्वाभावात् । विषयव्यवस्थापि क्लृप्तस्य शास्त्रस्य । इह तु न क्लृप्तिः स्तुत्याप्युपपत्तेः ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे प्राणविदो भक्ष्याभक्ष्यविभागासिद्धिः, सिद्धान्ते तत्सिद्धिरिति फलभेदः । बृहदारण्यके (६-१-१४) प्राणविद्यायां श्रूयते ऽन ह वा अस्यानन्नं जग्धं भवतिऽ इति । तत्र प्राणोपासकस्य किमिदं सर्वान्नानुज्ञानं विद्याङ्गं विधीयते उत स्तुत्यर्थ सङ्कीर्त्यत इति संशये विद्याङ्गं विधीयत इति पूर्वः पक्षः । सिद्धान्तस्तु प्राणात्यये सर्वमन्नं सुरावर्जं यत् तस्य विद्वांसमविद्वांसं वा प्रत्यदनीयत्वेनानुमतिरनुज्ञानं, न स्वस्थं प्रति । कुतः, तदर्शनात् । चाक्रायणोपाख्याने उषस्तेश्चाक्रायणस्यापत्काल एव हि तस्य हस्तिपकोच्छिष्टकुल्माषभक्षणस्य दर्शनादित्यर्थः । एवञ्च विध्यभावाच्छ्रौदिपर्यन्तस्यान्नस्यैकेनातुमशक्यत्वाच्च न सर्वान्नानुज्ञानं विद्याङ्गं
+विधीयते, अपि तु प्राणमात्रस्याच्चेदं सर्वमिति यच्चिन्तनं विहितं तत्स्तुत्यर्थं सङ्कीर्त्यत इति ।
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+ब्रह्मविद्यार्थी यथा यज्ञादिभिस्तथा शमादिभिरप्युपेतः स्यात् तुशब्दोऽप्यर्थः । तेषामप्यवश्यानुष्ठेयत्वात् । ऽ शान्तो दान्त उपरतस्तितिक्षुः समाहितो भूत्वाऽऽत्मन्येवाऽऽत्मानं पश्येत् ऽ [ बृ० ४ ।
+( ६ )
+प्राणसंवादे ऽ न ह वा एवंविदि किंचनानन्नं भवति ऽ [ छा० ५ । २ १ ] इत्यादौ पूर्ववल्लेडत्त्वसंभवात्पश्चाद्यन्नत्तृणादे रागप्राप्त्यभावाच्च संनिहितप्राणविद्याङ्गतया सर्वान्नभक्षणं विधीयते न च निषेधशास्त्र-
+बाध्यमिदम् । अगम्यागमननिषेधेन वामदेवविद्याङ्गस्य ‘न कांचन स्त्रियं परिहरेत्’ [ छा० २ । १३ २ ] इति स्त्रीमात्रापरिहारस्येव पुरुषार्थेन भक्षणनिषेधेन विद्याङ्गस्य सर्वभक्षणस्याबाध्यत्वादिति प्रत्याह-
+
+चोऽवधारणे । प्राणात्यय एव सर्वस्यान्नस्याभ्यनुज्ञा । छान्दोग्ये उषस्त्युपाख्याने प्राणधारणार्थमिभ्योच्छिष्टं खादताऽप्युषस्तिना ‘न वा अजीविष्यमिमानखादन् [ छा० १ ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 प्राण-संवादे सर्वेन्द्रियाणां श्रूयते । एष किल विचार-विषयः सर्वाणि खलु वागादीन्यवजित्य प्राणो मुख्य उवाचैतानि किं मे ऽन्नं भविष्यतीति, तानि होचुः । यद् इदं लोके ऽन्नमा च श्वभ्य आ च शकुनिभ्यः सर्व-प्राणिनां यद् अन्नं तत् तवान् नम् इति । तद् अनेन सन्दर्भेण प्राणस्य सर्वमन्नमित्य् अनुचिन्तनं विधायाह श्रुतिः “न ह वा एवं-विदि किञ्चनानन्नं भवति”(छा. उ. ५ । २ । १) इति । सर्वं प्राणस्यान्नमित्य्-एवं-विदि न किञ्चिनानन्नं भवतीति । तत्र संशयः - किम् एतत् सर्वान्नाभ्यनुज्ञानं शमादिवदेतद्विद्याङ्गतया विधीयत उत स्तुत्य्-अर्थं सङ्कीर्त्यत इति । तत्र यद्यपि भवतीति वर्तमानापदेशान्न विधिः प्रतीयते । तथापि यथा यस्य पर्णमयी जुहूर्भवतीति वर्तमानापदेशाद् अपि पलाशमयीत्व-विधि-प्रतिपत्तिः पञ्च-मल-कारापत्त्या तथेहापि प्रवृत्ति-विशेषकर-तालाभे विधि-प्रतिपत्तिः । स्तुतौ हि अर्थ-वाद-मात्रं न तथार्थवद्यथा विधौ । भक्ष्याभक्ष्य-शास्त्रं च सामान्यतः प्रवृत्तम् अनेन विशेष-शास्त्रेण बाध्यते । गम्यागम्य-विवेक-शास्त्रम् इव सामान्यतः प्रवृत्तं वामदेव-विद्याङ्ग-भूत-समस्तस् त्र्यपरिहार-शास्त्रेण विशेष-विषयेणेति प्राप्त उच्यते अशक्तेः कल्पनीयत्वाच् छास्त्रान्तर-विरोधतः । प्राणस्यान्नम् इदं सर्वम् इति चिन्तन-संस्तवः ॥ न तावत् कौलेयक-मर्यादम् अन्नं मनुष्य-जातिना युगपत् पर्यायेण वा शक्यमत्तुम् । इभकरभकादीनामन्नस्य शमीकरीर-कण्टक-वटकाष्ठादेरेकस्यापि अशक्यादनत्वात् । न चात्र लिङ्ग इव स्फुटतरा विधि-प्रतिपत्तिर् अस्ति । न च कल्पनीयो विधिर् अपूर्वत्वाभावात् । स्तुत्यापि च तद् उपपत्तेः । न च सत्यां गतौ सामान्यतः प्रवृत्तस्य शास्त्रस्य विषय-सङ्कोचो युक्तः । तस्मात् सर्वं प्राणस्यान्नमित्य् अनुचिन्तन-विधान-स्तुतिर् इति साम्प्रतम् । शक्यत्वे च प्रवृत्ति-विशेषकरतोपयुज्यते नाशक्य-विधानत्वे । प्राणात्यय इति चावधारण-परं प्राणात्यय एव सर्वान्नत्वम् । तत्रोपाख्यानाच् च स्फुटतर-विधि-स्मृतेश् च सुरा-वर्जं विद्वांसम् अविद्वांसं प्रति विधानात् । न त्वन्यत्रेति । इभ्येन हस्तिपकेन सामिस्वादितान् अर्ध-भक्षितान् । स हि चाक्रायणो हस्तिपकोच्छिष्टान् कुल्माषान् भुञ्जानो हस्तिपकेनोक्तः । कुल्माषानिव मद्-उच्छिष्टम् उदकं कस्मान्नानुपिबसीति । एवम् उक्तस् तद् उदकम् उच्छिष्ट-दोषात् प्रत्याच-चक्षे । कारणं चात्रोवाच । न वाजीविष्यं न जीविष्यामीतीमान् कुल्माषा-नखादम् । कामो म उदक-पानम् इति स्वातन्त्र्यं मे उदक-पाने नदी-कूप-तडाग-प्रापादिषु यथाकामं प्राप्नोमीति नोच्छिष्टोदकाभावे प्राणात्यय इति तत्रोच्छिष्ट-भक्षण-दोष इति मटचीहतेषु कुरुषु ग्लायन्-नशनायया मुनिर् निरपत्रप इभ्येन सामिजग्धान्खादयाम् आस ॥ २८ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+सर्वान्नानुमतिश्च प्राणात्यये तद्दर्शनात् ॥२८॥ यथा पूर्वत्र विविदिषन्तीति वर्तमानापदेशेऽप्यपूर्वत्वात्पञ्चमलकारेण विधिः कल्पितः, एवमत्रापि ‘‘न ह वा अस्यानन्नं जग्धं भवती’’ति वर्तमानापदेशेऽप्यपूर्वत्वाद्विधिरिति प्रत्यवस्थानात् संगतिः ।  
+सर्वेन्द्रियाणां प्राणेन सह संवादे यच्छ्रूयते तद्दर्शयति –
+
+**एष किलेति ।**  
+इन्द्रियाणि किल वयमेव श्रेष्ठानि इत्यभ्यमन्यन्त । विवादशमनाय च प्रजापतिनोक्तानि युष्माकं मध्ये यस्मिन्नुत्क्रान्ते शरीरं पतेत् स श्रेष्ठ इति । तत इन्द्रियेष्वेकैकश उत्क्रान्तेषु शरीरं नापतत् । प्राणोत्क्रान्तौ त्वपतत् । ततः प्राणः श्रेष्ठ इत्यवधृते सतीन्द्रियाणि तेनावजितानि । तानि प्राण उवाचेत्यर्थः ।  
+यदाह तद्दर्शयति –  
+किं मेऽन्नमिति ।  
+पराजितैर्हि विजयिने करो दीयते, एवमिहापि सर्वप्राणिभिरद्यमानमन्नमिन्द्रियाणि प्राणाय प्रददुः । अतः सर्वत्रान्नादः प्राण इत्यर्थः ।  
+आख्यायिकया विवक्षितमर्थमाह –  
+तदनेनेति ।  
+प्राणस्य सर्वन्नमिति निर्देशात्तथैवोपासनाविधिः कल्पनीय इत्यर्थः ।  
+एतद्विद्याङ्गतयेति ।  
+एतस्याः प्राणविद्याया अङ्गतयेत्यर्थः ।  
+तत्र यद्यपीति ।  
+यदवादिष्म पञ्चमलकारकल्पनात्सङ्गतिरिति । तदित उत्थितम् । प्रवृत्तिविशेषकरणतालाभे प्रयोजने विधिप्रतिपत्तिरित्यर्थः । उपमन्त्रयते स हिङ्कार इत्यादिना ग्राम्यव्यापारगतचेष्टासु हिङ्कारादिदृष्टिर्विहिता । सा वामदेव्यविद्या । उपमन्त्रणं सङ्केतकरणम् ।  
+अशक्तेरिति ।  
+सर्वान्नस्य पुंसाऽत्तुमसामर्थ्यादित्यर्थः । अपि च ‘‘नानन्नं भवति’’ इत्यत्र भवतिमात्रं श्रूयते ।  
+तत्र भावयतिः कल्पनीयः, कल्पयित्वा च तं विधिरपि कल्प्य इत्याह –  
+कल्पनीयत्वादिति ।  
+कल्पना न नोपपद्यते; क्लृप्तसामान्यविषयनिषेधशास्त्रेण बाधात् ।  
+क्लृप्तो हि विशेषविधिः सामान्यनिषेधं बाधेत, न कल्प्य इत्यभिप्रेत्याह –  
+शास्त्रान्तरेति ।  
+कस्तर्हि शास्त्रार्थस्तमाह –  
+प्राणस्येति ।  
+अशक्तिरित्येतद्विवृणोति –  
+न तावदिति ।  
+कौलेयकः श्वा । इभो हस्ती । तद्भक्ष्यं वटकाष्ठम् । करभ उष्ट्रः । तद्भक्ष्यौ शमीकरीरौ । कण्टकी वृक्षविशेषः यस्य वल्लीप्रायाः शाखा भवन्ति ।  
+कल्पनीयत्वादित्येतद्व्याचष्ते –  
+न चात्र लिङ् इवेति ।  
+लिङः सकाशाद्यथा विधिप्रतीतिरेवमत्र स्फुटतरा नास्ति; पञ्चमलकारद्योतकस्याडादेरश्रवणादित्यर्थः ।  
+ननु पर्णमयीत्वादाविव विधिः कल्प्यातामत आह –
+
+**न च कल्पनीय इति ।**  
+सर्वमन्नं भवतीत्यस्मादनीयेऽनुवादत्वादनदनीये त्वशक्ये विध्ययोगात् शक्ये कलञ्जादौ निषेधशास्त्रेण वैपरीत्यपरिच्छेदादपूर्वार्थत्वाभावादित्यर्थः ।  
+शास्त्रान्तरविरोधत इत्येतद् व्याचष्टे –  
+न च सत्यां गताविति ।  
+प्रवृत्तस्येति ।  
+क्लृप्तत्वात्परिच्छेत्तुमप्रवृत्तस्येत्यर्थः ।  
+यदुक्तं प्रवृत्तिविशेषकरत्वाद्विधिरिति, तत्राह –  
+शक्यत्वे चेति ।  
+ननु सूत्रं प्राणविदः सर्वान्नभक्षणं न वारयति, न हि प्राणात्यये सर्वान्नानुमतिमात्रेण अन्यत्र तद्वारणं कर्तुं शक्यमत आह –  
+प्राणात्यय इति चेति ।  
+तद्दर्शनादिति सूत्रभागं व्याचष्टे –  
+तत्रोपाख्यानाच्चेति ।  
+ननूपाख्याने सामान्यशास्त्रबाधको विधिर्न श्रूयतेऽत आह –  
+स्फुटतरेति ।  
+जीवितात्ययमापन्नो मद्यं नित्यं ब्राह्मणो वर्जयेदित्याद्या स्फुटतरविधिस्मृतिः ।  
+ननु तर्हि स्मृत्या जीवितात्यये किं सुराऽपि भक्षणीया, नेत्याह –  
+सुरावर्जमिति ।  
+‘‘सुरापस्य ब्राह्मणस्योष्णामासिञ्चेयुः सुरामि’’ति मरणान्तिकप्रायश्चित्तदर्शनाद् मरणप्रसङ्गेऽपि सा न भक्ष्येत्यर्थः । उष्णामित्यग्निवत्तप्तामित्यर्थः ।  
+प्राणात्ययोऽपि किञ्चिद्विषय एव, नेत्याह –  
+विद्वांसमिति ।  
+चाक्रायणोपाख्यानाद्विद्वांसं प्रति विधानाद् विधिस्मृतेश्च साधारण्याद् अविद्वांसं प्रत्यपि विधानात् प्राणत्यय एव विद्वदविदुषोः सर्वान्नत्वमिति योजना । हस्तिपको हस्तिपालः ।  
+छान्दोग्यश्रुतिगतमुपाख्यानमर्थतो दर्शयति –  
+स हीति ।  
+एवमाख्यानमनुवर्ण्य भाष्यस्थां श्रुतिं व्याचष्टे –  
+मटचीति ।  
+मटच्यो नाम रक्तवर्णाः क्षुद्रपक्षिविशेषाः । तैर्हतेषु कुरुदेशसस्येषु अशनायया बुभुक्षया ग्लायन् ग्लानि प्राप्त इत्यर्थः ।
+
+**मद्यं नित्यं ब्राह्मण इति ।**  
+वर्जयेदिति शेषः ॥२८॥२९॥३०॥३१॥  
+इति सप्तमं सर्वान्नानुमत्यधिकरणम् ॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+सर्वान्नानुमतिश्च प्राणात्यये तद्दर्शनात् ॥२८॥ यस्मिन्नुत्क्रान्ते इदं शरीरं पतेत् तच्च श्रेष्ठमिति यस्मिन्नुत्क्रान्ते शरीरं पापिष्ठतरमिव दृश्यते स च श्रेष्ठ इति श्रुतौ प्रजापतिवाक्यम् । तदर्थोऽत्र भङ्ग्यन्तरेण दर्शितः ।
+
+**प्राणोत्क्रान्तौ त्वपतदिति ।**  
+प्राण उच्चिक्रमिष्यन् स यथा सुहय: षड्विशशङ्कून् समखिददेवमितरान् प्राणान् समखिदत् तं हाभिसमेत्योचुः भगवन्नेधि त्वं नः श्रेष्ठोऽसि मोत्क्रमीरिति श्रुतिवाक्यम् , तदर्थं इहापि भङ्ग्यन्तरेण दर्शितः ।
+
+**प्रवृत्तिविशेषकरणतालाभे प्रयोजन इति ।**  
+अनेन लाभ इति निमित्तसप्तमी "चर्मणि द्वीपिनं हन्तीति"वत्प्रयोजनस्य निमित्तत्वपक्षे विवक्षितेति व्याख्यातं भवति। ग्राम्यव्यापारगतचेष्टादिषु हिङ्कारादिदृष्टिर्विहितेति हिङ्कारादिषु ग्राम्यव्यापारगतचेष्टादृष्टिर्विहितेत्येवं सप्तम्यर्थस्य हिङ्कारादिषु योजनेन व्यवधारणकल्पना कार्या । एवमेव हि "लोकेषु पञ्चविधं सामोपासीते"त्यादिश्रुतिवाक्येषु सप्तमीद्वितीययोर्व्यत्यस्य योजनया व्यवधारणकल्पना स्थास्यति। तां श्रुतिशैलीमनुसृत्याचार्यैरुक्तम् ।  
+अशक्तेरिति श्लोकप्रतीकमादाय श्लोकं व्याचष्टे –  
+सर्वान्नस्येति ।
+
+**करभ उष्ट्र इति ।**  
+उष्ट्रशिशुरित्यर्थः ।  
+अडादेरश्रवणादिति ।  
+लेटोऽडाटाविति अडागम आडागमश्च लेटो विहितः , तदश्रवणादित्यर्थः ।  
+अपूर्वत्वाभावादित्येतद् विधियोग्यार्थरहितत्वादित्येतदर्थकम् अभिप्रेत्य तदर्थस्य विधियोग्यतां त्रेधा विभज्य दर्शयति –  
+सर्वमन्नं भवतीत्यस्येति ।  
+नन्वनुवादत्वमसिद्धम् ; स्वरूपतो भक्षणस्य प्राप्तत्वेऽपि प्राणविद्याङ्गत्वेन तत्प्राप्त्यभावात् , अनदनीयत्वं न दोषः ; कृष्णलवदनदनीयस्यापि किंचिद्भक्षणोपपत्तेः , कलञ्जादौ निषिद्धत्वमपि न दोषः ; विधिनिषेधयोः क्रत्वर्थपुरुषार्थतया व्यवस्थोपपत्तेरित्याशङ्कानिराकरणार्थं न च सत्यां गतावित्यादिग्रन्थमवतार्य व्याचष्टे –  
+शास्त्रान्तरेति ।  
+क्लृप्तत्वादिति ।  
+अनेन क्लृप्तशास्त्रविरोधिशास्त्रान्तरकल्पनैव न प्रवर्तते , येनाप्राप्त्याद्युपपादनेनानुवादत्वासिद्ध्यादिकमुच्येतेति भावः ।  
+सुरावर्जमिति ।  
+पैष्टीवर्जमित्यर्थः । गौडीमाध्व्योर्मरणान्तप्रायश्चित्ताभावात् । "सुरापस्य ब्राह्मणस्योष्णामासिञ्चेयुः सुरामास्ये मृतः शुद्ध्येदि"ति गौतमस्मृतेर्मरणप्रसङ्गेऽपि सा न पेयेति। केचित्तु – अनन्यसाध्यव्याध्युपशमार्थं पेयैव ; तत्र मरणान्तिकप्रायश्चित्ताभावाद् , "एतान्येवातुरस्य भिषक्क्रियायां प्रतिषिद्धानि भवन्ति यानि चान्यान्येवंप्रकाराणि तेष्वप्यदोष इति सुमन्तोस्त्वदोषत्वस्मरणस्य प्रायश्चित्तलाघवसूचनार्थत्वात् , "गौडीं माध्वीं सुरां पैष्टीं पीत्वा विप्रः समाचरेत् । तप्तकृच्छ्रं पराकं च चान्द्रायणमनुक्रमात् ॥“ इति बार्हस्पत्यलघुप्रायश्चित्तविधानस्य तादृग्विषयताया वक्तव्यत्वाच्चेति – आहुः ।
+
+**वर्जयेदिति शेष इति ।**  
+मद्यं नित्यं ब्राह्मण इति भाष्योदाहृता गौतमस्मृतिः । तत्र वर्जयेद् मधुमांसगन्धमाल्येत्यादिपूर्ववाक्याद् वर्जयेदित्यनुवर्तते स शेष इत्युक्तः ॥२८॥२९॥३०॥३१॥  
+इति सर्वान्नानुमत्यधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 एवं-विदि प्राणस्यान्नं सर्वम् इति ध्यानवतीत्यर्थः । जग्धं भक्षितम् । अपूर्वत्वाद् विध्य-श्रुतेश् च संशयः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **सर्वान्नेति ।**  
 यज्ञादीनां शमादीनां च विद्या-संनिहितानां तच्छेषतोक्ता तत्-प्रसङ्गाद् विद्यासंनिध्युक्त-सर्वान्नाभ्यनुज्ञानस्यापि विद्याशेषताम् आशङ्क्य प्रत्याह -  
@@ -48,6 +188,11 @@ title = "०७ सर्वान्नानुमत्यधिकरणम�
 **प्राणेति ।**  
 प्राण-विदः सर्वान्नानुज्ञानं विषयं वक्तुं शाखाद्वायस्थां श्रुतिम् आह -  
 प्राणेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+सर्वान्नानुमतिश्च प्राणात्यये तद्दर्शनात् ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -83,19 +228,24 @@ title = "०७ सर्वान्नानुमत्यधिकरणम�
 In the colloquy of the prāṇas the Cḥandogas record, 'To him who knows this there is nothing which is not food' (Cḥ. Up. V, 1, 2); and the Vājasaneyins,' By him nothing is eaten that is not food, nothing is received that is not food' (Br̥. Up. VI, 1, 14). The sense of the two passages is that anything may be eaten by him.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: In the anecdote of Prāṇa, as contained in the recension of the Chandogas, the text occurs, "For a man who knows Prāṇa thus, nothing becomes uneatable" (Ch. V. ii. 1). The Vājasaneyins also have the text, "He who knows the food of (Prāṇa) the vital force to be such, never happens to eat anything that is not food or to accept anything that is not food" (Bṛ. VI. i. 14), the meaning implied being that everything becomes eatable to him. Now, is this permission of everything as food meant as an injunction to be followed as a means to the acquisition of knowledge like self-control etc., or is this a mere declaration by way of eulogy?
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्राणसंवादे श्रूयते छन्दोगानाम् — ‘न ह वा एवंविदि किञ्चनानन्नं भवति’ (छा. उ. ५। २। १) इति। तथा वाजसनेयिनाम् — ‘न ह वा अस्यानन्नं जग्धं भवति नानन्नं प्रतिगृहीतम्’ (बृ. उ. ६। १। १४) इति। सर्वमस्यादनीयमेव भवतीत्यर्थः।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 अपूर्वत्वाद्यज्ञादिवद्विधिः कल्प्य इति इति पूर्वपक्षयति -  
 विधिर् इति ।  
 अत्र भक्ष्याभक्ष्य-नियम-त्यागस्य विद्याङ्गत्व-सिद्धिः फलं सिद्धान्ते तु विद्या-स्तुतिर् इति विवेकः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **सर्वम् इति ।**  
 जग्धं भक्षितम् । विषय-वाक्यार्थं सङ्गृह्णाति -  
@@ -197,6 +347,11 @@ A doubt here arises whether the texts enjoin the permission of eating anything a
 The pūrvapakshin maintains that the passages are injunctions because thus we gain an instruction which causes a special kind of activity. What, therefore, the text teaches is the non-operation of a definite rule, in so far as auxiliary to the knowledge of the prāṇas in proximity to which it is taught.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: When under such a doubt, the conclusion to be arrived at is that it is an injunction, for thus alone can this instruction generate a special tendency (to act), (so that it is an extraordinary instruction implying injunction). Thus it becomes a subordinate part of the meditation on Prāṇa owing to its proximity to that meditation; and by being such a subordinate part, it indicates the abrogation of the general rule (about food).
+</details>
+
 <details><summary>मूलम्</summary>
 
 विधिरिति तावत्प्राप्तम्। तथा हि प्रवृत्तिविशेषकर उपदेशो भवति। अतः प्राणविद्यासन्निधानात् तदङ्गत्वेन इयं नियमनिवृत्तिरुपदिश्यते।
@@ -222,6 +377,11 @@ The pūrvapakshin maintains that the passages are injunctions because thus we ga
 But this interpretation implies the sublation of the scriptural rules as to the distinction of lawful and unlawful food!
 
 Such sublation, we reply, is possible, because the present case is one of general rule and special exception.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: If that be the case, it will set at naught the scriptures making a division between things that can be eaten and not eaten.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -255,9 +415,26 @@ The prohibition of doing harm to any living creature is sublated by the injuncti
 To this we reply as follows.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: That is nothing damaging, since this contradiction can be logically reconciled from the standpoints of a general rule and its exception. For instance, the prohibition of animal slaughter is modified by the injunction to kill animals in sacrifices, or the general division of women into those with whom one can have intercourse and those with whom one cannot is modified by the text about not rejecting any woman as contained in, "His vow is that he shall not reject any woman" (Ch. II. xiii. 2), occurring in connection with the Vāmadevya meditation. So also the scriptural division between the eatable and non-eatable can be modified by this text about eating all kinds of food occurring in connection with the meditation on Prāṇa.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा प्राणिहिंसाप्रतिषेधस्य पशुसंज्ञपनविधिना बाधः, यथा च ‘न काञ्चन परिहरेत्तद्व्रतम्’ (छा. उ. २। १३। २) इत्यनेन वामदेव्यविद्याविषयेण सर्वस्त्र्यपरिहारवचनेन सामान्यविषयं गम्यागम्यविभागशास्त्रं बाध्यते — एवमनेनापि प्राणविद्याविषयेण सर्वान्नभक्षणवचनेन भक्ष्याभक्ष्यविभागशास्त्रं बाध्येतेत्येवं प्राप्ते ब्रूमः —
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+यथा व्यवस्थावचनविरोधात् सर्वान्नानुमतिवाक्यमर्थवादः, एवं नित्यत्वप्रतिपादकवचनविरोधात् कर्मणां न विविदिषार्थत्वं सम्भवतीति प्रत्यवस्थानात् सङ्गतिः। नित्यानित्यसंयोगविरोधादिति । ननु, यद्येकस्यैव वचनस्य नित्यताबोधकत्वं विविदिषार्थत्वबोधकत्वञ्चोच्येत, तथासत्येकेन वचनेनार्थद्वयस्य बोधयितुमशक्यतया विरोधस्स्यात्, तन्तु नास्ति । यावज्जीवादित्वाक्येन यज्ञादीनां नित्यता बोध्यते । विविदिषन्तीतिवाक्येन विविदिषार्थता बोध्यते । अतो न विरोधः । दृष्टञ्च वचनद्वये सति एकस्योभयार्थत्वम् । यथा ‘खादिरे पशुं बध्नाति खादिरं वीर्यकामस्येऽति वचनद्वयानुसारेण खादिरतायाः क्रतौ नित्यत्वं, कामार्थत्वञ्चेति चेत्, एवं मन्यते-एतावता हि प्रमाणस्य विरोधः परिहृतो भवति । एकस्य वचनस्यार्थद्वयपरतानुपगमात् । प्रमेयविरोधस्तु न परिहृतः । न ह्येकस्यैवार्थस्यावश्यकत्वमनावश्यकत्वञ्च सम्भवतीति । एवञ्च खादिरताया अप्युभयार्थत्वमसिद्धमेव भवति । तथा चार्थविरोधेन वचनद्वयप्रामाण्यासम्भवात् वर्तमानापदेशयुक्तं विविदिषावाक्यमेवार्थवाद इति पूर्वः पक्षः । अयमत्र सिद्धान्ताभिप्रायः-एकस्यैव पदार्थस्योपाधिभेदेनावश्यकत्वानावश्यकत्वे न विरुध्येते । तथा चाग्निहोत्रादीनां जीवनादिनिमित्तकत्वेनावश्यकत्वं, विविदिषासाधनत्वाकारेणानावश्यकत्वं, तथैव खादिरत्वादीनामपि क्रतूपकारार्थत्वेन क्रतावावश्यकत्वं, कामार्थत्वेनावश्यकत्वमिति । अत्र कर्मणां विविदिषार्थत्वे उक्ते गूढाभिसन्धेः पूर्वपक्षिणश्चोद्यं ‘तर्हि न नित्यतेऽति । तन्निवृत्त्यर्थश्चकारो ऽविहितत्वाऽच्चेति । अपिशब्दात् विविदिषाकर्मत्वसमुच्चयः । तर्हि नित्यानित्यसंयोगविरोधात् विविदिषार्थत्वं न सम्भवतीति शङ्कापरिहारार्थं सूत्रम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्राणविदः सर्वान्नत्त्वं विषय इति दर्शयति — प्राणसंवाद इति ॥ जग्धं भक्षितम् । अपूर्वत्वाद्दिध्यश्रवणाच्च संशये सति पूर्वपक्षमाह — विधिरिति ॥ पूर्वाधिकरणोक्तशमादिवत् "एवंवित्" इति विद्वत्संबन्धित्वेन सर्वान्नभक्षणस्य
+
+प्रकटार्थविवरणम् १५ समाम्नानादङ्गविधिरित्यर्थः । सर्वान्नात्तृत्वं प्राणविद्याङ्गं चेत्तर्हि “कलञ्जं न भक्षयेत्” इत्यादिशास्त्रं विरुध्येतेत्याह-नन्वेवं सतीति ॥ प्राणविद्यव्यति - रिक्तविषयं तच्छास्त्रमिति न विरोध इत्याह-नैष दोष इति ॥ उत्सूत्रमेव सिद्धान्तमाह- नेदमिति ॥ यदुक्तं विशेषविधिकल्पनम्, तन्नाह - न चासत्यामपीति ॥ श्रूयमाणस्य विशेषविधेः सामान्य - २० विधिबाधकत्वं युक्तम् । विशेषविधिकल्पना तु सामान्यविधिनापि बाध्यते, अविरोधापेक्षत्वात् कल्पनाया इत्यर्थः । अशक्यविधानत्वाच्च सर्वान्नभक्षणं स्तुतिरित्याह - अपि चेति ॥ उक्तेऽर्थे सूत्रसंमतिमाह -
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -289,14 +466,14 @@ The permission to eat any food whatever is not enjoined, since the passages do n
 नेदं सर्वान्नानुज्ञानं विधीयत इति। न हि अत्र विधायकः शब्द उपलभ्यते, ‘न ह वा एवंविदि किञ्चनानन्नं भवति’ (छा. उ. ५। २। १) इति वर्तमानापदेशात्। न च असत्यामपि विधिप्रतीतौ प्रवृत्तिविशेषकरत्वलोभेनैव विधिरभ्युपगन्तुं शक्यते।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 न कलञ्जं भक्ष्येद् इति शास्त्रं प्राण-विद्-व्यतिरिक्त-विषयम् । यथा ग्राम्य-कर्मणि वामदेव्य-सामोपासक-व्यतिरिक्त-विषयं परस्त्री-निषेध-शास्त्रं तद्वद् इति प्राप्ते सिद्धान्तं सूत्राद् बहिरेव दर्शयति -  
 नेदम् इति ।  
 प्राण-विद्या-विधि-संनिधेरशक्यत्वाच् च स्तुतिर् एव न विधिः कल्प्यः निषेध-शास्त्र-विरोधात् कॢप्तो हि विधिः सामान्य-शास्त्र-बाधको न तु कल्प्य इति भावः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नहीति ।**  
 तत्र हेतुम् आह -  
@@ -426,7 +603,7 @@ This the Sūtra indicates in the words, 'and there is permission of all food in 
 तस्मात् प्राणान्नविज्ञानप्रशंसार्थोऽयमर्थवादः, न सर्वान्नानुज्ञानविधिः। तद्दर्शयति — ‘सर्वान्नानुमतिश्च प्राणात्यये’ इति। एतदुक्तं भवति — प्राणात्यय एव हि परस्यामापदि सर्वमन्नमदनीयत्वेनाभ्यनुज्ञायते, तद्दर्शनात्।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 स्वस्थस्य प्राण-विदो न सर्वान्नानुमतिर् इत्य् अत्र लिङ्गं वदन् सूत्रं योजयति -  
 तद् दर्शयतीति ।  
@@ -460,6 +637,11 @@ For scripture shows that the r̥shi Cākrāyaṇa when in evil plight proceeded 
 <details><summary>मूलम्</summary>
 
 तथा हि श्रुतिः चाक्रायणस्य ऋषेः कष्टायामवस्थायाम् अभक्ष्यभक्षणे प्रवृत्तिं दर्शयति ‘मटचीहतेषु कुरुषु’ (छा. उ. १। १०। १) इत्यस्मिन् ब्राह्मणे — चाक्रायणः किल ऋषिः आपद्गतः इभ्येन सामिखादितान्कुल्माषांश्चखाद।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् तद्दर्शयतीति ॥ मटच्यः शनयः; ताभिर्हतेषु कुरुसस्येषु दुर्भिक्षे संजाते सह जाययादित्वा अनुपजातपयोधरादिस्त्रीव्यञ्जनया देशान्तरं प्रतिचक्रमे चाक्रायणः । स च कदाचित् इभ्यग्रामे वासं चक्रे; स तत्रेभ्येन हस्त्यारोहेण सामिखादितानर्धभक्षितान् कुत्सितान् माषान् भक्षितवानित्यर्थः । अनुपानं गृहाणेतीभ्येनोक्ते ऽउच्छिष्टं वै मे पीतं स्यादिति होवाचऽ किमेतेऽप्युच्छिष्टा न भवन्तीत्युक्ते कारणं चात्रोक्तवानित्यर्थः । कामं स्वेच्छात्तः मे मम तटाकादिषूदकपानं भविष्यतीत्यर्थः । स्वयं खादित्वा परिशिष्टान्नं जायार्थमाजहार । तथा च निहितानुत्तरदिने भक्षितवानित्याह—पुनश्चेति ॥ अस्याः श्रुतेरभिप्रायमाह—तदेतदिति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -509,6 +691,11 @@ but refused to drink what had been offered on the ground of its being a mere lea
 <details><summary>Thibaut</summary>
 
 and explained his proceeding as follows: 'I should not have lived if I had not eaten them; but water I can drink wherever I like.' And again on the following day he ate the stale beans left by himself and another person.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: To this we say that this is not an injunction permitting the eating of all kinds of food, for no word of injunction is met with here, inasmuch as the present tense is used in the expression, "For him who knows Prāṇa thus, nothing becomes uneatable" (Ch. V. ii. 1). And even when no injunction is discernible, one cannot read into it an injunction just out of the temptation of making it a generator of a distinct kind of activity. Besides, it is only after declaring that the range of food for Prāṇa extends right down to that of dogs etc., that the declaration is made, "For him who knows Prāṇa thus nothing becomes uneatable". It is not possible for anyone with a human body to eat all that is food to dogs etc., though it is possible for one to think that all these are food to the vital force. Hence this is only a eulogy meant to glorify the knowledge of Prāṇa's food, and it is not an injunction permitting everything as food. And the fact, that all kinds of food can be permitted when life is in danger is pointed out by the aphorist. The idea expressed is this: It is only when in a great calamity one's life itself is in danger, that all kinds of food are permitted, for such is the declaration of the Upaniṣad. Thus it is that the Upaniṣad shows in the brāhmaṇa portion starting with, "When the crops in the country of the Kurus had been destroyed by hail" etc. (Ch. I. x. 1), that the sage Cākrāyaṇa was impelled to eat forbidden food when in straitened circumstances. A sage named Cākrāyaṇa under calamitous conditions, ate some bad black pulses, a portion of which had already been eaten by an elephant driver; but after the food, he rejected the offered drinking water on the plea that the man had already drunk from it. And the sage gave the reason for this, "I would not have survived if I had not eaten these grains; but drinking water I can have at will" (Ch. I. x. 4). Again, the next day, he eats the same stale pulses left over after being eaten by himself and another. By recounting thus the eating of the remnant of somebody else's food, and the remnant as well as insipid food, the Upaniṣad only reveals an eagerness to express the idea that when a question of life and death arises, one can eat even a forbidden thing for preserving life. But from the rejection of the drinking water, it is understood that this must not be done in a normal state even by a man of knowledge. Hence the text, "For him who knows Prāṇa thus" etc. (Ch. V. ii. 1), is a eulogy.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -566,10 +753,15 @@ That, on the other hand, in normal circumstances not even a man possessing knowl
 स्वस्थावस्थायां तु तन्न कर्तव्यं विद्यावतापि — इत्यनुपानप्रत्याख्यानाद्गम्यते।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 अनुपान-निषेध-श्रुतेस् तात्पर्यम् आह -  
 स्वस्थेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+भाष्यम् स्थायां तु तन्न कर्तव्यं विद्यावतापि-इत्यनुपानप्रत्याख्यानाद्गम्यते । तस्मादर्थवादः "न ह वा एवंविदि" इत्येवमादिः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -599,7 +791,7 @@ From this it follows that the passage, 'For to him who knows this,' &c., is an a
 तस्मात् अर्थवादः ‘न ह वा एवंविदि’ (छा. उ. ५। २। १) इत्येवमादिः ॥ २८ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 सर्वान्न-भक्षणस्य निरङ्कुशत्वाभावे फलितम् आह -  
 तस्माद् इति ॥ २८ ॥
@@ -625,12 +817,31 @@ From this it follows that the passage, 'For to him who knows this,' &c., is an a
 29. And on account of the non-sublation.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And because (thus) (the scriptural statements with respect to food) are not contradicted.
+
+अबाधात् Because of a non-contradiction (thus) च and.
+
+"When the food is pure the mind becomes pure" (Chh. 7. 26. 2). This statement will not be contradicted only if the explanation given is taken, and not otherwise.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अबाधाच्च ॥ २९ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+भक्ष्याभक्ष्यविवेकशास्त्रस्याबाधाच्चार्थवादमात्रमित्यर्थः । अन्यथा सामान्यशास्त्रं विशेषपरतया नीयमानं बाधितं स्यादिति भावः ।
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+एवंरीत्यैवाऽऽहारशुद्धौ सत्त्वशुद्धिरित्यादिशास्त्रस्याबाधसंभवात्।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अबाधाच् चेति ।**  
 तस्यार्थवादत्वे हेत्वन्तरम् आह -  
@@ -660,9 +871,19 @@ From this it follows that the passage, 'For to him who knows this,' &c., is an a
 And thus those scriptural passages which distinguish lawful and unlawful food, such as Cḥ. Up. VII, 26, 2, 'When the food is pure the whole nature becomes pure,'--are non-sublated.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+And the texts, "when the food is pure, the mind becomes pure" etc. (Ch. VII. xxvi. 2) and others, which make a division between what can be eaten and what not, will remain uncontradicted if such an interpretation is accepted.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं च सति ‘आहारशुद्धौ सत्त्वशुद्धिः’ इत्येवमादि भक्ष्याभक्ष्यविभागशास्त्रम् अबाधितं भविष्यति ॥ २९ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+एवं च सति "आहारशुद्धौ सत्त्वशुद्धिः" इत्येवमादि भक्ष्याभक्ष्यविभागशास्त्रम् अबाधितं भविष्यति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -685,12 +906,32 @@ And thus those scriptural passages which distinguish lawful and unlawful food, s
 30. And this is said in Smr̥ti also.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+Moreover the Smritis (also) say so.
+
+अपि च Moreover स्मर्यते the Smritis say so.
+
+The Smritis also say that both those who have Knowledge and those who have not can take any food when life is in danger; then it is not sinful. But they prohibit various kinds of food as objectionable.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च स्मर्यते ॥ ३० ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अपि चापत्काले विदुषोऽविदुषश्च सर्वान्नभक्षणं स्मर्यते – ऽजीवितात्ययमापन्नो योऽन्नमत्ति यतस्ततः । लिप्यते न स पापेन पद्मपत्रमिवाम्भसाऽ ॥ इति, ऽमद्यं नित्यं ब्राह्मणो वर्जयेदिऽति च ।
+स्मृतिमूलभूतां श्रुतिमप्याह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+जीवितात्ययमापन्नो योऽन्नमत्ति यतस्ततः । लिप्यते न स पापेन पद्मपत्रमिवाम्भसा ॥ इत्यादिना प्राणात्यय एव ।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अपीति ।**  
 आपदवस्थायाम् अभक्ष्य-भक्षणानुज्ञाने स्मृति संवादयति -  
@@ -732,12 +973,17 @@ That in cases of need both he who knows and he who does not know may eat any foo
 On the other hand, many passages teach that unlawful food is to be avoided. 'Intoxicating liquor the Brāhmaṇa must permanently forego;' 'Let them pour boiling spirits down the throat of the Brāhmaṇa who drinks spirits;' 'Spirit-drinking worms grow in the mouth of the spirit-drinking man, because he enjoys what is unlawful.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Moreover, the Smṛtis mention that when a calamity befalls, all kinds of food can be eaten indiscriminately by the enlightened and unenlightened alike: "Just as a lotus leaf is not drenched by water, so also a man, who eats food from wherever he gets it when life is in jeopardy, is not affected by sin." So also the Smṛti speaks of the avoidance of prohibited food, as in, "A Brāhmaṇa shall for ever avoid wine. They should pour hot wine into the mouth of a Brāhmaṇa who drinks liquor. The drunkards become worms on account of taking prohibited things".
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च आपदि सर्वान्नभक्षणमपि स्मर्यते विदुषोऽविदुषश्च अविशेषेण — ‘जीवितात्ययमापन्नो योऽन्नमत्ति यतस्ततः। लिप्यते न स पापेन पद्मपत्रमिवाम्भसा’ (म.स्मृ. १०। १०४) इति। तथा ‘मद्यं नित्यं ब्राह्मणः’ (गौ॰ध॰सू॰ १-२-२५) , ‘सुरापस्य ब्राह्मणस्योष्णामासिञ्चेयुः’ (गौ. ध. सू. ३। ५। १) , ‘सुरापाः कृमयो भवन्त्यभक्ष्यभक्षणात्’ इति च स्मर्यते वर्जनमनन्नस्य ॥ ३० ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तथा मद्यं नित्यं ब्रह्मण इति ।**  
 सुरापानेनापि जीवनम् आशङ्क्य कदापि तन् न कार्यमित्याह -  
@@ -754,7 +1000,7 @@ On the other hand, many passages teach that unlawful food is to be avoided. 'Int
 सुरापा इति ॥३०॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **सुरापस्येति ।**  
 जीवितात्यय-स्मृत्या सुरापि तद् अत्यये पातव्येत्याशङ्क्याह -  
@@ -772,6 +1018,11 @@ On the other hand, many passages teach that unlawful food is to be avoided. 'Int
 **वर्जनम् इति ॥ ३० ॥**  
 मद्यम् इत्यादि स्मृतेस् तात्पर्यम् आह -  
 वर्जनम् इति ॥ ३० ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+अपि च आपदि सर्वान्नभक्षणमपि स्मर्यते विदुषोऽविदुषश्च अविशेषेण"जीवितात्ययमापन्नो योऽन्नमत्ति यतस्ततः । लिप्यते न स पापेन पद्मपत्रमिवाम्भसा ॥" इति । तथा "मद्यं नित्यं ब्राह्मणः" "सुरापस्य ब्राह्मणस्योष्णामासिञ्चेयुः" "सुरापाः कृमयो भवन्त्यभक्ष्यभक्षणात्" इति च-स्मर्यते वर्जनमन्नस्य ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -794,12 +1045,36 @@ On the other hand, many passages teach that unlawful food is to be avoided. 'Int
 31. And hence also a scriptural passage as to non-proceeding according to liking.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And hence the scriptural text prohibiting license.
+
+शब्दः The scriptural text च and अतः hence अकामकारे prohibiting license.
+
+There are scriptural passages prohibiting one from doing everything just as one pleases. License, freedom from all discipline, cannot help us to attain Knowledge. "Therefore a Brāhmaṇa must not drink liquor" (Kâthaka Sam.). Such Sruti texts are meant for this discipline.
+
+Therefore it is established that the Sruti does not enjoin on one who meditates on Prâṇa to take all kinds of food indiscriminately.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शब्दश्चातोऽकामकारे ॥ ३१ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अस्याभक्ष्यभक्षणस्य प्रतिषेधकः ऽतस्माद् ब्राह्मणः सुरां न पिबेद्ऽ इत्येवंरूपशब्दश्चाकामकारे स्वेच्छाकृतप्रवृत्तिनिरासे श्रूयते । अतः प्राणविदः सर्वान्नानुज्ञानमर्थवादमात्रमिति सिद्धम् ।
+पूर्वं यथा सर्वान्नानुमतेः शास्त्रान्तरविरोधात् स्तुतित्वमुक्तं, तथा ऽयावज्जीवमिऽत्यादिकर्मनित्यत्वशास्त्रविरोधाद्यज्ञादीनां ज्ञानसाधनत्वश्रुतेः स्तुतित्वमस्तिति दृष्टान्तसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+अत एवान्नमात्रस्य कामकारनिवृत्तये ‘तस्माद्ब्राह्मणः सुरां न पिबेत्’ इत्यादिशब्दः । उष्ट्राद्यन्नभक्षणस्याशक्यतया संकोचावश्यकत्वे शक्यस्य च रागप्राप्तत्वाच्छ्वादिपर्यन्तस्यान्नं प्राणस्येत्यनन्तरपूर्वोक्तत्वेन प्रकृतवाक्यस्य सर्वं प्राणान्नमितिचिन्तनस्तुत्यर्थस्यैव संभवान्न विधायकत्वमिति भावः ।
+( ७ )
+ननु यज्ञादेर्विविदिषार्थत्वे तत्कामनारहितकर्तव्यता न स्यात्तत्राऽऽह-
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **शब्दश् चेति ।**  
 स्मृति-प्रामाण्यार्थं तन्-मूल-श्रुतिम् आह -  
@@ -833,11 +1108,16 @@ There is also a scriptural passage prohibiting unlawful food, the purpose of whi
 शब्दश्च अनन्नस्य प्रतिषेधकः कामकारनिवृत्तिप्रयोजनः कठानां संहितायां श्रूयते — ‘तस्माद्ब्राह्मणः सुरां न पिबेत्’ इति।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 उदाहृत-स्मृतीनां मूल-श्रुतिम् आह -  
 शब्दश् चेति ।  
 कामकारो यथेष्ट-प्रवृत्तिः सो ऽपि निषेधो ऽपि उपपन्नतरो भवति । न ह वा एवं-विदीत्य् अस्यार्थ-वादत्वात् । यद्य् अयम् अपि विधिः स्यात् तर्हि विहित-प्रतिषिद्धत्वात्षोडशिग्रहणाग्रहणवत् सुरापाने विकल्पः स्यात् स च सर्व-स्मृतिभिः शिष्टाचारेण च विरुद्ध इति तात्पर्यार्थः ॥३१॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+शब्दश्च अनन्नस्य प्रतिषेधकः कामकारनिवृत्तिप्रयोजनः काठकानां संहितायां श्रूयते-"तस्माद्ब्राह्मणः सुरां न पिबेत्" इति । सोऽपि "न ह वा एवंविदि" इत्यस्यार्थवादत्वात् उपपन्नतरो भवति । तस्मादेवंजातीयका अर्थवादा न विधय इति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -862,9 +1142,19 @@ There is also a scriptural passage prohibiting unlawful food, the purpose of whi
 This text also is more appropriate if we take the passage, 'To him who knows this,' as an arthavāda.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+In the saṁhitā of the Kaṭhas is found a text which forbids the eating of uneatable food and purports to check activities dependent on licence: "Therefore a Brāhmaṇa should not drink spirituous liquors". And that text becomes all the more logical if the text, "For a man who knows Prāṇa thus" etc. (Ch. V. ii. 1), be a eulogy. Hence texts of this kind are eulogies and not injunctions.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सोऽपि ‘न ह वा एवंविदि’ (छा. उ. ५। २। १) इत्यस्यार्थवादत्वात् उपपन्नतरो भवति।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+अबाधाच्च ॥ अपि च स्मर्यते ॥ शब्दश्चातोऽकामकारे ॥ सर्वान्नभक्षणस्यार्थवादत्वे हेत्वन्तरमाह - अबाधाच्चेत्यादिना ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -890,7 +1180,7 @@ Hence passages of that kind are arthavādas, not injunctions.
 तस्मादेवंजातीयका अर्थवादा न विधय इति ॥ ३१ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 श्रुति-स्मृति-सिद्धमर्थमुपसंहरन्नतः-शब्दं व्याचष्टे -  
 तस्माद् इति ॥ ३१ ॥  

@@ -15,12 +15,23 @@ title = "०३ कर्मानुस्मृतिशब्दविध्�
 9. But the same (soul returns from Brahman); on account of work, remembrance, text, and precept.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+But the selfsame soul (returns from Brahman after Sushupti) on account of work, memory, scriptural authority, and precept.
+
+स एव The selfsame soul तु but कर्म-अनुस्मृति-शब्द-विधिभ्यः on account of Karma, memory, scriptural authority, and precept.
+
+A qestion is raised here that just as when a drop of water has merged in the ocean it is difficult to pick it out again, so also when the Jiva has merged in Brahman it is difficult to say that the selfsame Jiva arises from It after Sushupti. So we have to take that some soul arises after Sushupti from Brahman. There can be no rule that the same soul arises from It. The Sutra refutes this and says that the selfsame soul comes back after Sushupti for the following reasons : (1) What has been partly done by a person before going to sleep, we find him finishing after he wakes up. If it were not the same soul, then the latter would have no interest in finishing what has been partly done by another. (2) From our experience of identity of personality before and after sleep. (3) From our memory of past events. (4) From scriptural authority as in texts like, "Whatever these creatures are here, whether a tiger, or a lion, or a wolf, or a boar . . . that they become again (Chh. 6. 9. 3), we find that the selfsame soul returns from Brahman after Sushupti. (5) If the person who goes to sleep and he who rises after it be different, then scriptural precepts either as regards work or knowledge would be meaningless. For if a person can attain identity for ever with Brahman by merely going to sleep, then scriptural instruction would be useless to attain Liberation.
+
+Therefore it is the selfsame soul that rises from Brahman after Sushupti. The case of the drop of water is not quite analogous, for a drop of water merges in the ocean without any adjuncts and so is lost for ever; but the Jīva merges in Brahman with its adjuncts. So the identical Jīva rises again from Brahman owing to its Karma and ignorance, which do not allow it to be lost in Brahman irrevocably.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स एव तु कर्मानुस्मृतिशब्दविधिभ्यः ॥ ९ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 यः कोऽप्यनियमेनात्र बुध्यते सुप्त एव वा ॥  
 उदबिन्दुरिवाशक्तेर्नियन्तुं को ऽपि बुध्यते ॥ ५ ॥  
@@ -29,12 +40,92 @@ title = "०३ कर्मानुस्मृतिशब्दविध्�
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(तृतीये सुप्तस्यैव जागरणाधिकरणे सूत्रम् - )  
+तृतीयाधिकरणमारचयति -  
+यः कोऽप्यनियमेनात्र बुध्यते सुप्त एव वा ॥  
+उदबिन्दुरिवाशक्तेर्नियन्तुं कोऽपि बुध्यते ॥ ५ ॥  
+कर्माविद्यापरिच्छेदादुदबिन्दुविलक्षणः ॥  
+स एव बुध्यते शास्त्रात्तदुपाधेः पुनर्भवात् ॥ ६ ॥  
+यथा समुद्रे प्रक्षिप्तो (यो) जलबिन्दुः, स एव नियमेन पुनरुद्धर्तुमशक्यः । तथा सुषुप्तौ ब्रह्म प्राप्तो (यो) जीवः, स एव बुध्यत इति नियन्तुमशक्यत्वात् - यः कोऽपि बुध्यते ।  
+इति प्राप्ते, ब्रूमः - विषम उपन्यासः । 'चिद्रूपो जीवः कर्माविद्यावेष्टितो ब्रह्मणि निमज्जति । उदबिन्दुस्त्ववेष्टितः' इति वैषम्यम् । यथा गङ्गोदकपरिपूर्णः पिहितद्वारः काञ्चनकुम्भः समुद्रे निक्षिप्तः पुनरुद्धियते, तत्रत्यं गङ्गाजलं तदेव पुनर्विवेक्तुं शक्यते, तथा स एव जीवः प्रतिबुध्यताम् । अत एव श्रुतिराह – "त इह व्याघ्रो वा सिंहो वा वृको वा वराहो वा कीटो वा पतङ्गो वा दंशो वा मशको वा यद्यद्भवन्ति तत्तदा भवन्ति" इति । 'व्याघ्रादयो ये जीवाः सषुप्तेः पूर्वं यच्छरीरं प्राप्य वर्तन्ते, त एव जीवाः सुषुप्तेरुपरि प्रबुध्यमानास्तदेव शरीरं प्राप्नुवन्ति' इत्यर्थः न च – सुषुप्तौ ब्रह्म प्राप्तस्य जीवस्य मुक्तवत्पुनरुद्भवानुपपत्तिः, अवच्छेदकस्योपाधेः सत्त्वेन तदुद्भवे जीवोद्भवसम्भवात् । तस्मात् - यः सुप्तः स एव प्रतिबुध्यते ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे सुप्तस्यैवापुनरावृत्तिरूपमुक्तिसिद्धौ ज्ञानवैयर्थ्यं, सिद्धान्ते त्वज्ञातब्रह्मात्मना स्थितस्याज्ञानवशेन तस्यैवोत्थानावश्यम्भावादज्ञाननाशाय ज्ञानसार्थक्यमिति फलभेदः । तत्र यः सुप्तो जीवः स एव प्रतिबुध्यते उत स एवान्यो वेत्यनियम इति संशये अनियम इति पूर्वः पक्षः । सिद्धान्तस्तु यः सुप्तो जीवः स एव प्रतिबुध्यते नान्यः, कुतः, कर्मानुस्मृतिशब्दविधिभ्यः पञ्चभ्यो हेतुभ्यः । दि-
+नद्वयसाध्यस्य कर्मणोऽर्धं कृत्वा सुप्तः पुनरुत्थायावशिष्टमर्धं करोति । अनुसन्धेन प्रत्यभिज्ञा सूच्यते ऽयोऽहमतीतेऽप्यहनि घटमद्राक्षं, स एवैतर्हि स्पृशामीऽत्यादाकारा । पश्चात् स घट इत्यादिस्मरणं स्मृतिशब्देनोच्यते । ऽपुनः प्रतिन्यायं प्रतियोन्याद्रवति बुद्धान्तायैवऽ (बृ. ४-३-१६) इत्यादिश्रुतिसमूहः शब्दशब्देनोच्यते । कर्मविद्याविधयो विधिशब्देनोच्यन्ते । यदि सुप्तस्य पुनर्नोत्थानं तर्ह्युक्तहेतवो बाध्येरन् । अतः सुप्त एवोत्तिष्ठतीति सिद्धम् ।
+४ मुग्धाधिकरणम्
+पूर्वे सोऽहमिति प्रत्यभिज्ञानाज्जीवस्य सुषुप्तप्रतिबुद्धैक्यमुक्तम् । तद्द्विशेषाभावप्रत्यभिज्ञानात् सुषुप्तिरेव मूर्छेति दृष्टान्तसङ्गत्येदमाह——
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+सुषुप्त एव प्रबुध्यते पूर्वमारब्धात्प्रबोधे सति मस्कर्तव्यमिदमिति स्मृत्या क्रियमाणात्कर्मणः । योऽस्वाप्सं सोऽहं जागर्मीत्यनुस्मृतेः ।
+प्रत्यभिज्ञानात् ऽयद्यद्वद्भवन्ति तदाभवन्तिऽ [ छा० ६।
+२ ] इति सुषुप्तजाग्रतोरैक्यबोधैकात् ऽसति संपद्य न विदुः [छा० ६।
+२] इति सुषुप्तावज्ञानबोधकाच्च शब्दात् । सुषुप्तिमात्रेण मुक्तावनुपपन्नेभ्यः कर्मोपासनाविधिभ्यश्च ।
+(३)
+प्रत्यभिज्ञानात्सुषुप्तबुद्धयोरैक्यं चेत्तर्हि विशेषविज्ञानामाववत्त्वेन प्रत्यभिज्ञानात्सुषुप्तिमूर्च्छयोरप्यैक्यं स्यात् । वेपथुप्रभृतयः सुषुप्तेरवान्तरधर्मा इति न भेदका इति प्रत्याह-
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यद्य्-अपीश्वराद् अभिन्नो जीवस्तथाप्य् उपाध्य्-अवच्छेदेन भेदं विवक्षित्वाधिकरणान्तरारम्भः । स एवेति दुः-सम्पादम् इति । स वान्यो वेति ईश्वरो वेति सम्भवमात्रेणोपन्यासः । नहि तस्य शुद्ध-मुक्त-स्वभावस्याविद्या-कृतव्युत्थान-सम्भवः । अत एव विमर्शावसरे ऽस्यानुपन्यासः । यद् धि द्व्यहादि-निर्वर्तनीयम् एकस्य पुंसश् चोदितं कर्म तस्य पूर्वे द्युरनुष्ठितस्यास्ति स्मृतिर् इति वक्तव्ये ऽनुः प्रत्यभिज्ञान-सूचनार्थः । अत एव सो ऽहमस्मीत्युक्तम् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+स एव तु कर्मानुस्मृतिशब्दविधिभ्यः ॥९॥ आत्यन्तिकत्वेनोत्सृष्टा संत्संपत्तिः पुरोदिता । तस्या अविद्याशेषत्वमपवाद इहोच्यते ॥ अथवाऽतः प्रबोधोऽस्मादिति सुषुप्त्यनन्तरं ब्रह्मणः प्रबोधश्रवणात् तदात्मनैव सुषुप्तस्तिष्ठतीत्युक्तं , ततः प्रबोधः तत्संपत्तिं न गमयति सुषुप्तादन्यस्य प्रबोधसंभवेन सुषुप्तस्य नाडीपुरीततोरवस्थानसंभवादित्याक्षिप्यते । अत्र भास्करेण भाष्यकारमतेऽधिकरणानारम्भ उक्तः - येषामीश्वर एव साक्षात्संसारीति दर्शनं न तेषां पूर्वपक्षोऽवकल्पते । नापि सिद्धान्तः ; ईश्वरस्य सुषुप्त्युत्थानादेरदर्शनात् ।  
+कल्पितस्य च जीवस्य स्वाप्नजीववदुत्थानाद्यसंभवात् - इति , तत्सिद्धान्तानबोधजृम्भितमित्याह –
+
+**यद्यपीश्वरादिति ।**  
+अवस्थात्रयानुगामि व्यावहारिकसत्त्वोपेताविद्योपहितजीवस्य स्वप्नकल्पितजीववैलक्षण्यात्स एवोतिष्ठत्त्वन्यो वेति चिन्ता संभवतीत्यर्थः । अत्र पूर्वपक्षोपसंहारभाष्यं - तस्मात्स एवेश्वरोऽन्यो वा जीवः प्रतिबुध्यत इति । तत्र स एवेत्ययुक्तम् ; अनियमेनात्र पूर्वपक्षणात् , स एवोत्तिष्ठतीत्यस्य सिद्धान्तत्वात् ।  
+अतीतानन्तरभाष्ये च न स एव पुनरुत्थातुमर्हतीत्यभिहितत्वादत आह –  
+स एवेतीति ।  
+स एवेत्येतत् पूर्वपक्षत्वेन दुःसंपादमिति यतस्तस्माद्वाशब्दसमनार्थ एवकारः । तथा च स वाऽन्यो वेति व्याख्येयो ग्रन्थ इत्यर्थः ।  
+ईश्वरो वेति पक्षोपि न स्थिरपूर्वपक्ष इत्याह –  
+ईश्वरो वेतीति ।  
+जीववच्चेतनत्वादीश्वरोत्थानसंभावना ।
+
+**विमर्शावसर इति ।**  
+किं य एव सत्संपन्नः स एव प्रतिबुध्यते उत स एवाऽन्यो वेति संदेहभाष्ये इत्यर्थः ।  
+ननु स्मृतिमात्रस्यापि सुप्तोत्थितजीवैक्यगमकत्वमस्ति , न ह्यन्यदृष्टमन्य स्मरति , स्मरति चात्र सुषुप्तो जाग्रद्दृष्टमतः सूत्रे अनुस्मृतीत्यनुशब्दो व्यर्थ इत्याशङ्क्याह –  
+यद्धि द्व्यहादीति ।  
+द्वे अहनी द्व्यहः । यत एव सूत्रेऽनुस्मृतिः प्रत्यभिज्ञा , अत एव सोऽहमस्मीति प्रत्यभिज्ञोदाहृता भाष्ये इत्यर्थः ।  
+भाष्यगतश्रुतिमुदाहृत्य व्याचष्टे –  
+अयनमिति ।  
+इणो धातोर्घञि कृते आय इति रूपम् । बुद्धान्ताय बुद्धमध्याय जाग्रदवस्थायै ।  
+प्रतियोनीति ।  
+योनिशब्दः स्थानवचनः सन् शरीरमाह –  
+अनाद्यनिर्वाच्येति ।  
+अनाद्यनिर्वाच्याया अविद्याया य उपधाने भेदः संबन्धविशेषः स एवोपाधिः , तेन कल्पितो जीव इत्यर्थः ।  
+यद्यौपाधिको जीवस्तर्हि सुषुप्तावुपाधिनाशान्न पश्यतीत्यत आह –  
+उपाध्युद्भवेति ।  
+सुषुप्तादावन्तःकरणाद्युपाधिरभिभूतो भवति , संस्कारात्मनाऽवतिष्ठते , न तु सर्वात्मना न पश्यतीत्यर्थः ।  
+ननु जाग्रदादावन्तःकरणादि सुषुप्तौ तद्वासनेत्युपाधिभेदाज्जीवभेदः स्याद् , अतः कथं तस्यैव जीवस्योत्थानमत आह –  
+तस्य चेति ।  
+अविद्या भ्रान्तिज्ञानं तद्वासना चोपाधी अवच्छेदकौ मृद इव घटशरावादि यस्य सोऽविद्यातद्वासनोपाधिदण्डायमानोऽविद्यालक्षणः , तस्यानादितया कार्यकारणात्मकभ्रमतत्संस्कारभावेन प्रवहतः प्रकृतिविकारयोरभेदान् परिणममानस्य सुविवेकतया तदुपहितो जीवोनादिकालेऽपि सुविवेको ब्रह्मासंकीर्णः सन् सुषुप्त्याद्यवस्था अनुभवतीत्यर्थः । अत एव यथाश्रुतग्रन्थार्थग्राहिभिः कैश्चिद्वाचस्पतिमते सुषुप्तौ भ्रमसंस्कार उपाधिर्जाग्रत्यन्तःकरणादीत्युपाधिभेदादुपहितजीवभेदप्रसङ्गः , संस्कारस्य च सुषुप्तौ न सांकर्यवारकत्वम् । न हि घटसंस्कारो घटाकाशं व्यवस्थापयतीत्याक्षेपौ कृतावनकाशौ ॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+स एव तु कर्मानुस्मृतिशब्दविधिभ्यः ॥९॥  
+**आत्यन्तिकत्वेनेति ।**  
+ब्रह्मप्राप्तिरौत्पत्तिकीति तावदुत्सृष्टा मुक्ता वौत्सर्गिकत्वेनावधारितेति सुषुप्तावपि सत्संपत्तिः पूर्वाधिकरणे वर्णिता । तस्या अप्यात्यन्तिकत्वप्राप्तावविद्याशेषत्वसमर्थनेनापवादोऽस्मिन्नधिकरणे वर्ण्यत इत्यर्थः । एतेन मिथ्याज्ञानातिरिक्तामविद्यामपहत्य मिथ्याज्ञानवदविद्याया अपि निवृत्तिं चापाद्य पूर्वपक्षः प्रवर्तत इति दर्शितम् ; अन्यथा पूर्वपक्षानुत्थानात् ।
+
+**सुषुप्तस्य नाडीपुरीततोरवस्थानसंभवादित्याक्षिप्यत इति ।**  
+ननु – यदि नाडीपुरीततोरवस्थानं संभाव्य सत्संपत्तिराक्षिप्यते, कथं तर्हि तेनान्योत्थानं समर्थ्यते ? संपन्नस्योत्थानं न संभवतीति युक्त्या खलु तत्समर्थनीयम् , उच्यते – यदि सिद्धान्तिना सुषुप्तस्य सत्संपत्तिरिष्यते , तदा तेनान्यस्यैवोत्थानमभ्युपेतव्यम् । यदि कर्मानुस्मृत्याद्यनुरोधात्तस्यैवोत्थानं वाच्यम् , तदा तस्य सत्संपत्तिर्हातव्येति नाडीपुरीततोरवस्थानमुपपद्यते । अतो न पूर्वाधिकरणसिद्धान्तसिद्धिरित्याक्षेपे तात्पर्यम् । एवं च स एवोतिष्ठत्यन्यो वेत्यनियमपूर्वपक्षोपि सत्संपत्त्यभ्युपगमतत्परित्यागपक्षद्वयानुसारेण व्यवस्थितः पर्यवस्यति। तथासत्येव चात्यन्तिकीं सत्संपत्तिं प्राप्तस्य कथं पाक्षिकतयाऽपि पुनरुत्थानं पूर्वपक्षीक्रियत इति शङ्काप्यनवकाशा भवति।  
+येषामीश्वर एवेति ।  
+ईश्वरादन्यः संसारी नास्तीति वादिनामीश्वर एव वा संसारी स्यात् , स्वप्नदृष्टमनुष्यादिवत्कल्पितो वा । आद्ये तस्य न सुषुप्तिर्न प्रबोधः । द्वितीये प्रातिभासिकस्य नोत्थानादिव्यवहार इति दूषणार्थः ।
+
+**द्वे अहनी द्व्यह इति ।**  
+द्वे अहनी समाहृते इत्यर्थे तद्धितार्थोत्तरपदसमाहारे चेति समासः । राजाहःसखिभ्यष्टजिति समासान्तप्रत्ययः । रात्राह्नाहाः पुंसीति पुंलिङ्गता ॥९॥  
+इति तृतीयं कर्मानुस्मृतिशब्दविध्यधिकरणम् ॥
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 अतः प्रबोधो ऽस्मादिति स्वापानन्तरं ब्रह्मणः सकाशात् प्रबोधोक्तेस्तद्-आत्मनैव सुप्तस् तिष्ठतीत्युक्तम् । इदानीं तस्मात् प्रबोधस् तदापत्तिं गमयति सुप्ताद् अन्यस्य प्रबोध-सम्भवेन तस्य नाड्यादि-स्थानत्व-सम्भवादित्याशङ्क्याह -  
 स एवेति ।
@@ -72,19 +163,32 @@ Here we have to enquire whether the soul when awaking from the union with Brahma
 The pūrvapakshin maintains that there is no fixed rule on that point. For just as a drop of water, when poured into a large quantity of water, becomes one with the latter, so that when we again take out a drop it would be hard to manage that it should be the very same drop: thus the sleeping soul, when it has become united with Brahman, is merged in bliss and not able again to rise from it the same. Hence what actually awakes is either the Lord or some other soul.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: It is being considered whether the one who awakes from that merger in Existence is the same at the time of awakening as one was at the time of merger, or whether it may either be the same entity or some one else.
+
+Opponent: When under this doubt, the conclusion arrived at is that there is no hard and fast rule.
+
+Why?
+
+When a drop of water is thrown into a mass of water, it becomes one with that mass. And when an attempt is made to take it up again from there, it is impossible to have that very same drop. Similarly when the sleeping soul has become one with the supreme Self and has attained quiescence (i.e. freedom from everything), that very soul cannot wake up again. Hence the conclusion is that the waking being may be either the original soul, or he may be God, or some other individual soul.
+
+Vedāntin: To this the aphorist says, "But (it is) the very same soul", which had gone to sleep and attained its own Self, that rises up again; and it is none else.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्याः पुनः सत्सम्पत्तेः प्रतिबुध्यमानः किं य एव सत्सम्पन्नः स एव प्रतिबुध्यते, उत स वा अन्यो वा इति चिन्त्यते। तत्र प्राप्तं तावत् — अनियम इति। कुतः ? यदा हि जलराशौ कश्चिज्जलबिन्दुः प्रक्षिप्यते, जलराशिरेव स तदा भवति, पुनरुद्धरणे च स एव जलबिन्दुर्भवति इति दुःसम्पादम् — तद्वत् सुप्तः परेणैकत्वमापन्नः सम्प्रसीदतीति न स एव पुनरुत्थातुमर्हति; तस्मात् स एव ईश्वरो वा अन्यो वा जीवः प्रतिबुध्यते इति ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 सुषुप्तौ उपाधिनाशात् कर्मानुस्मृत्यादेर्दर्शनाच् च संशये सत्य् अस्माद् ब्रह्मणो जीवस्योत्थानश्रुतेर् ब्रह्मैव सुषुप्ति-स्थानमित्युक्तम् अयुक्तम् । सुप्ताद् अन्यस्याप्युत्थान-संभवेन सुषुप्तस्य नाड्यादि-स्थानत्व-संभवाद् इत्याक्षेप-संगत्या नियामकाभावाद् अनियम इति पूर्व-पक्षम् आह -  
 तस्याः पुनर् इत्यादिना ।  
 पूर्व-पक्षे ज्ञान-वैयर्थ्यं सुषुप्त्यैवापुनर्-आवृत्ति-रूपम् उक्ति-सिद्धेः, सिद्धान्ते तु अज्ञात-ब्रह्मात्मना स्थितस्याज्ञान-बलेन पुनस्तस्यैवोत्थानावश्यं-भावाद् अज्ञान-नाशाय ज्ञानापेक्षेति फलम् । ईश्वरो वेत्यनियमदार्ढ्यायोक्तम् । स वान्यो वेत्य् एव पूर्व-पक्षः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तस्या इति ।**  
 स्वापस्थानाद् ब्रह्मणः प्रतिबुध्यमानं जीवम् अधिकृत्योपाधिनाशात् कर्मानुस्मृत्यादि-दर्शनाच् च संशयम् आह -  
@@ -106,6 +210,17 @@ The pūrvapakshin maintains that there is no fixed rule on that point. For just 
 **तद्वद् इति ।**  
 जल-बिन्दोः सावयवत्वाद् अवयव-प्रसर्पण-प्रणाडिकयैकत्वमापन्नस्य तस्यैव नोद्धरणम् । जीवस्य तु सोपाधित्वाद् उपाधेर् यावद्-बन्ध-भावित्वाद् उद्धार-सिद्धिर् इत्य् आशङ्क्योपाधिलयाभावे सत्-सम्पत्त्यसिद्धेर्मैवमिति मत्वा दार्ष्टान्तिकम् आह -  
 तद्वद् इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+तस्याः पुनः सम्पत्तेः प्रतिबुध्यमानः किं य एव तत्संपन्नः स एव प्रतिबुध्यते, उत स वान्येति चिन्त्यते । तत्र प्राप्तं तावत्— प्रकटार्थविवरणम्
+
+किंच सर्वत्र परमात्मन एव प्रबोधश्रवणादपि परमात्मैव सुषुप्तिस्थान - मित्याह—अतः प्रबोध इति ॥
+
+पूर्वाधिकरणान्ते सतः प्रबोधो दर्शितः । तत्रैव विचारमारभते— तस्याः पुनरिति ॥ उपाधिविनाशात् कर्मानुस्मृत्यादिदर्शनाच्च संशय इत्यर्थः । नियामकानुपलम्भादनियम इति पूर्वः पक्षः ॥
+
+प्रकटार्थविवरणम्
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -156,19 +271,24 @@ Hence we conclude that it is one and the same man who finishes on the latter day
 [^fn_110]: 147:1 There would follow from it, e.g. that in the case of sacrifices occupying more than one day, there would be several sacrificers, and that consequently it would be doubtful to whom the fruit of the sacrifice, as promised by the Veda, belongs. And this would imply a stultification of the sacred text.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+What are the reasons for that?
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं प्राप्ते, इदमाह — स एव तु जीवः सुप्तः स्वास्थ्यं गतः पुनरुत्तिष्ठति, नान्यः। कस्मात् ? कर्मानुस्मृतिशब्दविधिभ्यः। विभज्य हेतुं दर्शयिष्यामि। कर्मशेषानुष्ठानदर्शनात्तावत्स एवोत्थातुमर्हति नान्यः। तथा हि — पूर्वेद्युरनुष्ठितस्य कर्मणः अपरेद्युः शेषमनुतिष्ठन्दृश्यते। न चान्येन सामिकृतस्य कर्मणः अन्यः शेषक्रियायां प्रवर्तितुमुत्सहते, अतिप्रसङ्गात्। तस्मादेक एव पूर्वेद्युरपरेद्युश्च एकस्य कर्मणः कर्तेति गम्यते ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ज्ञानं विना बुद्ध्याद्य्-उपाधेर् अत्यन्तनाशाभावाद्यया बुद्ध्योपहितो जीवः सुषुप्तौ कारणात्मना स्थितस् तस्यैव नाना-कर्मानुभव-संस्कारवत्योपहित उत्तिष्ठतीति सिद्धान्तयति -  
 स एव त्वित्यादिना ।  
 सामिकृतस्यार्धकृतस्य एकस्यैव ज्योतिष्टोमादेर् अनेकयजमानकत्वापातो ऽतिप्रसङ्गः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तस्माद् इति ।**  
 नियामकायोगे फलितम् आह -  
@@ -214,6 +334,11 @@ Hence we conclude that it is one and the same man who finishes on the latter day
 अतः स एवोत्तिष्ठतीति शेषः ।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+सिद्धान्तसूत्रं योजयति-स एव तु जीव इति ॥ सामिकृतस्य अर्धकृतस्य; कर्मपदं व्याख्यायानुस्मृतिपदं व्याचष्टे-इतश्चेति ॥ शब्दशब्दार्थमाह-शब्देभ्यश्चेति ॥ अयमाशयः-प्रनियतं गमनं प्रतिन्यायः; स यथा भवति तथा योनिं प्रति प्रत्यागच्छति जागरणायेत्यर्थः । विधिपदं व्याचष्टे - २५
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 सित्तान्दम्: इव्विदम् वरुम्बोदु इदैच् चॊल्गिऱार्। “अवऩेदाऩ्” तूङ्गि तऩ् स्ताऩत्तिलि रुक्कुम् तऩ्मैयै अडैन्द जीवऩ्दाऩ्, मऱुबडियुम् ऎऴुन्दिरुक्किऱाऩ्, वेऱु यारुमिल्लै एऩ्? "कर्मा, अऩुस्मिरुदि, सप्तम्, विदि, इवैगळिलिरुन्दु” इन्दक् कारणत्तैप् पिरित्तुक् काट्टुगिऱेऩ्।
@@ -250,12 +375,17 @@ In the second place the person rising from sleep is the same who went to sleep, 
 In the third place we understand from Vedic texts that the same person rises again, 'He hastens back again as he came, to the place from which he started, to be awake' (Br̥. Up. IV, 3, 16); 'All these creatures go day after day into the Brahma-world and yet do not discover it' (Cḥ. Up. VIII, 3, 2); 'Whatever these creatures are here, whether a lion, or a wolf, or a boar, or a worm, or a midge, or a gnat, or a musquito, that they become again and again' (Cḥ. Up. VI, 10, 2). These and similar passages met with in the chapters treating of sleeping and waking have a proper sense only if the same soul rises again.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+"Because of the reasons of action, remembrance, scriptural authority, and injunction." We shall elaborate the reasons separately. To begin, the selfsame soul alone can awake, and none else, because an unfinished action is seen to be resumed. Thus one is seen to take up and finish a piece of work left incomplete on the previous day. One cannot reasonably engage oneself in some work left incomplete by another, since a contrary view will lead to unwarranted conclusions. Hence it is understood that the same person is the doer of the same work on the previous and next days. For this further reason also the selfsame person wakes up: If the person waking up be different, then there should be no memory of what was perceived earlier, which proposition is contrary to what is evident in the recollection, "I saw this on the previous day". For something seen by one cannot be remembered by another. And a recognition like, "I am that very person", in which one's own identity is recognized cannot be imagined to occur if some other soul should wake up. Again, from scriptural texts it is known that the selfsame person wakes up, as for instance, "He comes back again in the inverse order to his former condition, the waking state" (Bṛ. IV. iii. 16), "All these creatures who repair to this world of Brahman every day, do not know It" (Ch. VIII. iii. 2), and "Whatever they might have been here (in the previous waking state)—be it a tiger, a lion, a wolf, a boar, a worm, an insect, a gnat, or a mosquito, they become those very creatures then (after waking from sleep)" (Ch. VI. ix. 3). These and other texts occurring in the context of sleep and waking up cannot be reconciled if the waking soul be different. This also is the conclusion that follows from the injunctions about rites and meditations; for else the injunctions about rites and meditations become useless, since on the supposition of some other soul waking up, the conclusion will be that any one becomes free as soon as one goes to sleep. And if this be the case, then would you tell me what is the need of undertaking a rite or a meditation that will yield its fruit in future? Again, on the hypothesis that some other (bound) soul wakes up, it will either mean that some soul that had been working through a second body wakes up (in the sleeping body under consideration), in which case there will be the predicament of that (active) soul's activity ceasing in that second body. Or if it be held that the soul sleeping in the second body wakes up in the first, then that supposition is useless; for when one sleeping in any body can wake up in that very body, what do you gain by supposing that some one sleeping in one body wakes up in another? Again, if it be held that a free soul wakes up in the body (in which another had slept), then liberation will become terminable. Moreover, it is illogical that one for whom ignorance has ceased should become embodied again. Hereby is also refuted the view that God wakes up in the body, since in Him ignorance is eternally absent. Besides, the defects of deriving some unearned result and losing something earned will be inevitable on the supposition that some other soul wakes up in the body after sleep. Hence that very (sleeping) soul wakes up and none else.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इतश्च स एवोत्तिष्ठति, यत्कारणम् अतीतेऽहनि अहमदोऽद्राक्षमिति पूर्वानुभूतस्य पश्चात्स्मरणम् अन्यस्योत्थाने नोपपद्यते। न ह्यन्यदृष्टम् अन्योऽनुस्मर्तुमर्हति। सोऽहमस्मीति च आत्मानुस्मरणमात्मान्तरोत्थाने नावकल्पते। शब्देभ्यश्च तस्यैवोत्थानमवगम्यते। तथा हि — ‘पुनः प्रतिन्यायं प्रतियोन्याद्रवति बुद्धान्तायैव’ (बृ. उ. ४। ३। १६) ‘इमाः सर्वाः प्रजा अहरहर्गच्छन्त्य एतं ब्रह्मलोकं न विन्दन्ति’ (छा. उ. ८। ३। २) ‘त इह व्याघ्रो वा सिँहो वा वृको वा वराहो वा कीटो वा पतङ्गो वा दँशो वा मशको वा यद्यद्भवन्ति तदाभवन्ति’ (छा. उ. ६। ९। ३) इत्येवमादयः शब्दाः स्वापप्रबोधाधिकारपठिता न आत्मान्तरोत्थाने सामञ्जस्यम् ईयुः ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **पुनः प्रतिन्यायं प्रतियोन्याद् रवतीति ।**  
 अयनम् आयः नियमेन गमनं न्यायः । जीवः प्रतिन्यायं सम्प्रसादे सुषुप्तावस्थायां वृद्धान्तायाद्रवति आगच्छति प्रतियोनि ।
@@ -265,14 +395,21 @@ In the third place we understand from Vedic texts that the same person rises aga
 त इह व्याघ्रो वा सिंहो वेति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**अहरहर्गच्छन्त्य इति ।**  
+अहरहरिति वीप्सा एकस्यैव गत्यागती दर्शयति । ये प्राणिनः सुषुप्ते सत्संपन्नास्त इह जागरिते व्याघ्रो वेत्यादि यद्यद् भवन्ति – उभवन् , त एव सुषुप्तादागत्य भवन्ति ॥९॥  
+इति तृतीयं कर्मानुस्मृतिशब्दविध्यधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 स्मृति-मुक्त्वानु-शब्द-सूचितां प्रत्यभिज्ञाम् आह -  
 सोऽहमिति ।  
 अयनं गमनम् आयः । योनिः तत् तद् इन्द्रिय-स्थानम् । प्रतिनियतं गमनं यथा भवति तथा प्रतियोन्यागच्छति जागरणायेति श्रुत्य्-अर्थः । न विन्दतीत्यज्ञान-सत्त्वात् सुप्तस्योत्थान-नियम उक्तः । इह पूर्व-प्रबोधे ये भवन्ति त एव तदोत्तर-प्रबोधे भवन्तीत्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **इतश् चेति ।**  
 अनुस्मृतिं व्याकरोति -  
@@ -328,12 +465,12 @@ Moreover on the hypothesis of another person rising from sleep, that other perso
 कर्मविद्याविधिभ्यश्चैवमेवावगम्यते। अन्यथा हि कर्मविद्याविधयोऽनर्थकाः स्युः। अन्योत्थानपक्षे हि सुप्तमात्रो मुच्यत इत्यापद्येत। एवं चेत्स्यात् , वद किं कालान्तरफलेन कर्मणा विद्यया वा कृतं स्यात् ? अपि च अन्योत्थानपक्षे यदि तावच्छरीरान्तरे व्यवहरमाणो जीव उत्तिष्ठेत् , तत्रत्यव्यवहारलोपप्रसङ्गः स्यात्। अथ तत्र सुप्त उत्तिष्ठेत् , कल्पनानर्थक्यं स्यात्। यो हि यस्मिन् शरीरे सुप्तः सः तस्मिन् नोत्तिष्ठति, अन्यस्मिन् शरीरे सुप्तः अन्यस्मिन्नुत्तिष्ठतीति कोऽस्याम् कल्पनायां लाभः स्यात् ?
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यो हि जीवः सुप्तः स शरीरान्तर उत्तिष्ठति शरीरान्तर-गतस् तु सुप्त-जीवसम्बन्धिनि शरीर उत्तिष्ठति, ततश् च न शरीरान्तरे व्यवहारलोप इत्यर्थः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **कर्मेति ।**  
 विधिं व्याचष्टे -  
@@ -346,7 +483,7 @@ Moreover on the hypothesis of another person rising from sleep, that other perso
 अन्योत्थाने सुखादेर् न पूर्व-कर्म-कार्यतेत्य-कृत-सुखाद्यागमः पूर्व-सुप्त-जीव-कृत-कर्म-नाशश् चेत्य् अर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **कर्मेति ।**  
 विधि-पदं व्याचष्टे -  
@@ -418,7 +555,7 @@ From all this it follows that the person rising from sleep is the same that went
 अथ मुक्त उत्तिष्ठेत् , अन्तवान्मोक्ष आपद्येत। निवृत्ताविद्यस्य च पुनरुत्थानमनुपपन्नम्। एतेन ईश्वरस्योत्थानं प्रत्युक्तम् , नित्यनिवृत्ताविद्यत्वात्। अकृताभ्यागमकृतविप्रणाशौ च दुर्निवारावन्योत्थानपक्षे स्याताम्। तस्मात्स एवोत्तिष्ठति, नान्य इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अथेति ।**  
 कल्पान्तरम् अनूद्य निरस्यति -  
@@ -494,7 +631,7 @@ Further, we point out that the flamingo, e.g. is able to distinguish and separat
 यत्पुनरुक्तम् — यथा जलराशौ प्रक्षिप्तो जलबिन्दुर्नोद्धर्तुं शक्यते, एवं सति सम्पन्नो जीवो नोत्पतितुमर्हतीति, तत्परिह्रियते — युक्तं तत्र विवेककारणाभावात् जलबिन्दोरनुद्धरणम् , इह तु विद्यते विवेककारणम् — कर्म च अविद्या च, इति वैषम्यम्। दृश्यते च दुर्विवेचनयोरप्यस्मज्जातीयैः क्षीरोदकयोः संसृष्टयोः हंसेन विवेचनम् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **यत् पुनर् इत्य्-आदिना ।**  
 पूर्वपक्ष्य्-उक्तं दृष्टान्तं वैषम्येण दूषयति -  
@@ -505,7 +642,7 @@ Further, we point out that the flamingo, e.g. is able to distinguish and separat
 दृश्यते चेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तदित्यादिना ।**  
 दृष्टान्त-वैषम्योक्त्या प्रत्याह -  
@@ -514,6 +651,13 @@ Further, we point out that the flamingo, e.g. is able to distinguish and separat
 **दृश्यते चेति ।**  
 नास्माभिरेवान्यैर् अपि दुर्विवेचनत्वं तुल्यमित्याशङ्क्याह -  
 दृश्यते चेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+कर्मविद्येति ॥ उत्सूत्रमुपपत्त्यन्तरमाह — अपि चान्येत्यादिना ॥ पूर्ववाद्युक्तं दृष्टान्तं वैषम्येण परिहरति — यत्पुनरुक्तमित्यादिना ॥ नन्वस्मदादिभिः यदुर्विंवेचनं तदविद्यादिना वा कथं विविच्यत इत्याशङ्क्याह — दृश्यते चेति ॥ प्रकारान्तरेण दृष्टान्तवैषम्यमाह — अपि चेति ॥ ननु सद-
+
+प्रकटार्थविवरणम्
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -540,17 +684,22 @@ Further, we point out that the flamingo, e.g. is able to distinguish and separat
 Moreover, what is called individual soul is not really different from the highest Self, so that it might be distinguished from the latter in the same way as a drop of water from the mass of water; but as we have explained repeatedly, Brahman itself is on account of its connexion with limiting adjuncts metaphorically called individual soul. Hence the phenomenal existence of one soul lasts as long as it continues to be bound by one set of adjuncts, and the phenomenal existence of another soul again lasts as long as it continues to be bound by another set of adjuncts. Each set of adjuncts continues through the states of sleep as well as of waking; in the former it is like a seed, in the latter like the fully developed plant. Hence the proper inference is that the same soul awakes from sleep.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+And it was argued that just as a drop of water thrown into a mass of water cannot be singled out, so also a soul merging in Existence cannot spring up again. That is being refuted. In the analogy it is quite in order to say that the (selfsame) drop of water cannot be singled out, since there is nothing to mark out its individuality. But here we have karma and ignorance as the factors making the (individual) distinction. The two cases are thus different. Moreover, it is a matter of experience that though milk and water, when mixed together, cannot be separated by any one of the human race, still they can be separated by ducks. Besides, there is no such entity, different from the supreme Self, which has to be distinguished from Existence like a drop of water from a mass of water. It has been shown more than once that Existence Itself comes to be called indirectly a soul, because of the intervention of limiting adjuncts. This being the case, as long as a soul continues to be bound up with a particular set of adjuncts, so long do we deal with it as the very same one; and when it comes to be bound up with another set of adjuncts, we deal with it as though it is different. That very same set of adjuncts persists in sleep and wakefulness on the maxim of the seed and seedling, so that the reasonable position is that the selfsame soul wakes up from sleep.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च न जीवो नाम कश्चित्परस्मादन्यो विद्यते, यो जलबिन्दुरिव जलराशेः सतो विविच्येत। सदेव तु उपाधिसम्पर्काज्जीव इत्युपचर्यते इत्यसकृत्प्रपञ्चितम्। एवं सति यावदेकोपाधिगता बन्धानुवृत्तिः, तावदेकजीवव्यवहारः। उपाध्यन्तरगतायां तु बन्धानुवृत्तौ जीवान्तरव्यवहारः। स एवायमुपाधिः स्वापप्रबोधयोः बीजाङ्कुरन्यायेन — इत्यतः स एव जीवः प्रतिबुध्यत इति युक्तम् ॥ ९ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यथा घटाकाशो नाम न परमाकाशादन्यः । अथ चान्य इव यावद्-घटम् अनुवर्तते । न चासौ दुर्विवेचस् तद् उपाधेर् घटस्य विविक्तत्वात् । एवम् अनाद्यनिर्वचनीयाविद्योपधानभेदोपाधिकल्पितो जीवो न वस्तुतः परमात्मनो भिद्यते तदुपाद्युद्भवाभिभवाभ्यां चोद्भूत इवाभिभूत इव प्रतीयते । ततश् च सुषुप्तादावपि अभिभूत इव जाग्रद्-अवस्थादिषूद्भूत इव । तस्य चाविद्यातद्-वासनोपाधेर् अनादितया कार्य-कारण-भावेन प्रवहतः सुविवेचतया तद् उपहितो जीवः सुविवेच इति ॥ ९ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अपि चेति ।**  
 ब्रह्माभेदाच् च जीवस्य जल-बिन्दु-वैषम्यमित्याह -  
@@ -566,7 +715,7 @@ Moreover, what is called individual soul is not really different from the highes
 स्थूल-सूक्ष्मात्मना तिष्ठत्येकोपाधिर् इत्यर्थः ॥९॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अपि चेति ।**  
 प्रकारान्तरेण दृष्टान्त-वैषमाह -  
@@ -591,6 +740,17 @@ Moreover, what is called individual soul is not really different from the highes
 **इत्यत इति ॥ ९ ॥**  
 सुप्तस्यैवोत्थानाद् अज्ञात-ब्रह्मणा तद् अवस्थानं सिद्धमित्युपसंहरति -  
 इत्यत इति ॥ ९ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वाधिकरणेन सङ्गतिमाह-तस्याः पुनरिति । पूर्वाधिकरणप्रतिपादितां सुप्तिमवलम्ब्येह विचारप्रवर्तनात् सङ्गतिः । न स एव पुनरुत्थातुमिति । ननु, य एव सुप्तस्सएव उत्तिष्ठतीति लोकप्रसिद्धं कथं पूर्वपक्षिणाऽपलप्यते । अथ लोकप्रसिद्धमपि सुप्तस्यैवोत्थानं सुप्तौ ब्रह्मसम्पत्तिमभ्युपगच्छता उपपाद्यितुमशक्यमित्यभिप्रायः , तदपि न सम्भवति । सुप्तावपि सूक्ष्मेण रूपेण पुण्यपापादेरज्ञानस्य चोपगमेन सिद्धान्तिना सुप्तस्यैव पुनरुत्थानमित्युपपादयितुं शक्यत्वात् । यदि तु सुप्तौ ब्रह्मैक्यमुपगच्छता अज्ञानादिशेषः उपपादयितुं न शक्यते । यथा हि सुप्तौ ऽअथास्मिन् प्राण एवैकधा भवतिऽ त्यादिवाक्यैर्ब्रह्मैक्यं प्रतिपाद्यते, तथा सर्वद्वैतोपशमोऽपि प्रतिपाद्यत एव । सुप्तिं प्रकृत्य ऽन तु तद्द्वितीयमस्ति ततोऽन्यद्विभक्तं यत्पश्येदिऽति ऽसलिल एको द्रष्टाद्वैतो भवतीऽति चात्ममात्रपरिशेषस्यापि प्रतिपादनात् ऽअनन्वागतं पुण्‍येन अनन्वागतं पापेन तीर्णो हि तदा सर्वाञ्छोकान् हृदयस्य भवतीऽति पुण्यादिनिवृत्तेरपि प्रतिपादनाच्च । अतस्सुप्तावज्ञानाद्यवस्थानासम्भवात् मुक्तस्येव ब्रह्मैक्यमापन्नस्य सुप्तस्य पुनरुत्थानं न सम्भवतीत्यभिप्रायः । तथासति कथमनियमपूर्वकपक्षः । अन्य एवोत्तिष्ठतीत्येव हि पूर्वपक्षयितुमुचितम् । ईश्वरो वेति कोटिश्चात्यन्तानिरलम्बना । पुण्यपापनिमित्तस्य जाग्रद्रूपेणोत्थानस्येश्वरे असम्भवादिति चेत्, उच्यते—व्यवस्थितविकल्पन्यायेनानियमपूर्वकपक्षः। यदि ब्रह्मैक्यं सुप्तावुपगम्यते, तन्मुक्ताविवात्यन्तिकमेव वर्णनीयमिति अन्यस्यैवोत्थानं तदा वक्तव्यम्। यदि तु सिद्धान्ते स्फुटीकरिष्यमाणैः कर्मानुस्मृतिशब्दविधिभिस्सुप्तस्यैवोत्थानमवगम्यते, तदा पूर्वोक्तं ब्रह्मात्मैक्यं परित्यज्य नाडीषु पुरीतति वा जीवस्य शयनमङ्गीक्रियतामिति । अन्योत्थानपक्षे हि अपूर्वस्यैव कस्य चिज्जीवस्य पुण्यपापादिकं विनोत्थानं वक्तव्यम्, तद्वदीश्वरस्यापि पुण्यपापादिरहितस्य उत्थानमस्त्विति सम्भवमात्रेण इयं कोटिः । अयमत्र सिद्धान्ताभिप्रायः—पूर्वाधिकरणोक्ता ब्रह्मसम्पत्तिस्तावन्नान्यथाकर्तुं शक्यते । परं तु मुक्ताविव सा नात्यन्तिकी । अन्तःकरणदेहाद्युपाध्यवच्छिन्नस्यैवांशस्य तदुपाध्युपगमेन स्वरूपावस्थानाभ्युपगमात् । अज्ञानोपाधिकस्तु भेदस्तदापि अनुवर्तत एव । ऽ नाह खल्वयमेवं सम्प्रत्यात्मानं जानाति सति सम्पद्य न विदुः अनृतेन हि प्रत्यूढा,ऽ इत्यादिवारीवैतावन्तं कालं सुखमस्वाप्सं न किञ्चिदवेदिषमिति प्रतिबुद्धानुसन्धानेन च सुप्तावज्ञानपरिशेषोपगमात् कर्मानुस्मृतिशब्दविधिभ्यश्च प्रलय इव पुण्यपापादीनामपि संस्कारात्मनावस्थानोपगमात् । ऽ अनन्वागतं पुण्‍येने ऽ त्यादिवाक्यं तु तस्यां दशायां पुण्यादिकार्यभोगाभावाभिप्रायं व्याख्येयम् । ऽन तु तद्द्वितीयमस्ती ऽ त्यादिद्वैतनिषेधकानामपि वाक्यानां सुप्तौ विद्यमानस्यापि द्वैतस्य दर्शनायोग्यत्वादविद्यमानप्रायं तदित्यभिप्रायो द्रष्टव्यः । ततश्चाज्ञानतत्कार्यवासनाविशिष्टतया सुप्तौ विद्यमानस्य जीवस्य पुनर्भोगप्रापककर्मोद्बोधनेनोत्थाने न काचिदनुपपत्तिरिति । प्रतिन्यायं सुप्तस्य जागरणार्थं हृदयान्निर्गमनं न्यायः, प्रतिसूर्निगमनं, प्रतियोनि आदद्रवति योनिरस्तत्तदिन्द्रियगोलकम् । तथा च यस्येन्द्रियस्य यत् गोलकं, तत्प्रति तत्तदिन्द्रियद्वारारा स एव जीवः आगच्छतीत्यर्थः । अत्र च ऽ स वा एष एतस्मिन् सम्प्रसादऽ इति सुप्तं प्रकृत्य बुद्धायातायाद्वतीति प्रतिपादनात् सुप्तस्यैवोत्थानमवगम्यते । अहरहः ब्रह्म हार्दं, ब्रह्मैव लोक इति कर्मधारयः । अत्राहरहरिति वीप्साबलादेकस्यैवानेकसुप्तिसम्बन्धोऽवगम्यते । ततश्च सुप्तस्यैव पुनरुत्थानं सूचयति । ते सुप्ता व्याघ्रादिषु मशकान्तेषु मध्ये यद्यद्रूपेण भवन्ति सुप्तेः प्राक्, ते पुनरुत्थितास्तत्तद्रूपेण भवन्ति सामस्त्येन भवन्ति । बीजाङ्कुरन्यायेनेति । कार्योपाध्याभिप्रायमेतत् । अत्र पूर्वाधिकरणोक्तायास्सत्सम्पत्तेरेवाक्षिप्य व्यवस्थापनात् पूर्वाधिकरणप्रयोजनमेवात्रापि प्रयोजनं द्रष्टव्यम् ।
+इति कर्मानुस्मृत्यधिकरणम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+स्त्वेव यदि जीवः, तर्ह्येक एव जीवः स्यादित्याशङ्कयाह—एवं सतीति ॥ ननूपाधिभेदाच्चेज्जीवस्य भेदव्यवहारः, तर्हि पूर्वोत्तरवासरयोरुपाधिभेदात् जीवभेदप्रसङ्ग इत्याशङ्कयाह — स एव चायमिति ॥ यद्यप्यन्तःकरणादेः व्यक्ताकारो नश्यति सुषुप्ते तथाप्यव्यक्ताकारेण वर्तमानत्वादद्यस्य य उपाधिः स एव बीजाङ्कुरवद्व्यक्ताव्यक्तरूपेण वर्तत इति न जीवभेदो युक्त इत्यर्थः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

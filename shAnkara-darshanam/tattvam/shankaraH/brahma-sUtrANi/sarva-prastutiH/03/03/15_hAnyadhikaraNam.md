@@ -15,12 +15,25 @@ title = "१५ हान्यधिकरणम्"
 26. Where the getting rid (of good and evil) is mentioned (the obtaining of this good and evil by others has to be added) because the statement about the obtaining is supplementary (to the statement about the getting rid of), as in the case of the kuśās, the metres, the praise and the singing. This (i.e. the reason for this) has been stated (in the Pūrva Mīmāṁsā).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+But where (only) the discarding (of good and evil) is mentioned, (the receiving of this good and evil by others has to be included), on account of this word 'receiving' being supplementary (to the word 'discarding'), as in the case of Kusas, metres, praise, and recitation. That (viz. that it should be so done) has been stated (by Jaimini in Purva Mimâmsâ).
+
+हानौ Where (only) the discarding (of good and evil) is mentioned तु but उपायन-शब्दशेषत्वात् on account of the word 'receiving' being supplementary (to the word 'discarding') कुशा-छन्दः-स्तुति-उपगानवत् as in the case of Kusas (sticks for keeping count of hymns) metres, praise, and recitation तत् that उक्तम् has been stated (by Jaimiṇi).
+
+Having dealt with the combination of particulars with respect to similar Vidyâs, the author now proceeds to deal with the combination of the effects with respect to the Upâsaka.
+
+Jaimini has said that statements with respect to Kusas, metres, praise, and hymns have to be completed from other texts. In some places Kusas are simply mentioned, but another text specifies that they are to be made of fig wood. The first Sruti will have to be completed in the light of the other. Similarly with respect to metres, praise, and recitation. This principle is here applied to the effects of the Upâsaka's actions in connection with the Vidyâs mentioned in the Upanishads. We find certain texts mention the discarding of good and evil by a person attaining Knowledge. Vide Chh. 8. 13. Another text not only mentions this, but also adds that the good and evil are obtained by his friends and enemies respectively. Vide Kau. 1. 4. This Sutra says that the obtaining of the good and evil by his friends and enemies has to be inserted in the Chhândogya text, according to Jaimini's principle explained above.
+
+This Sutra may also be explained in another way if the discussion on 'discarding' is different. It may be argued that the verb 'Dhu' in the text of the Chhândogya and Kaushitaki may be interpreted as trembling and not as getting rid of, in which case it would mean that good and evil still cling to a person who attains Knowledge, though their effects are retarded owing to the Knowledge. This Sutra says that such a meaning is not correct, for the subsequent portion of the text in the Kaushitaki shows that others get this good and evil, and this is not possible unless the person who attains Knowledge discards them.
+</details>
+
 <details><summary>मूलम्</summary>
 
 हानौ तूपायनशब्दशेषत्वात्कुशाच्छन्दस्तुत्युपगानवत्तदुक्तम् ॥ २६ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 उपायनम् अनाहार्यं हानायाऽऽह्नियते ऽथ वा ॥  
 अश्रुतत्वाद् अनाक्षेपाद् विद्या-भेदाच् च नाऽऽहृतिः ॥ ३१ ॥  
@@ -29,20 +42,96 @@ title = "१५ हान्यधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
+
+विधूननं चालनं स्याद् धानं वा चालनं भवेत् ॥  
+दोधूयन्ते ध्वजाग्राणीत्यादौ चालन-दर्शनात् ॥ ३३ ॥  
+हानम् एव भवेद् वाक्य-शेषे ऽन्योपायन-श्रवात् ॥  
+कर्त्रा न ह्यपरित्यक्तम् अन्यः स्वीकर्तुम् अर्हति ॥ ३४ ॥  
+--वैयासिकन्यायमाला
+</details>
+
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(पञ्चदशे ज्ञानिनः कर्मणां हान्युपायनाधिकरणे सूत्रम् - )  
+पञ्चदशाधिकरणमारचयति -  
+प्रथमवर्णकमाह -  
+उपायनमनाहार्यं हानायाऽऽह्नियतेऽथ वा ॥  
+अश्रुतत्वादनाक्षेपाद्विद्याभेदाच्च नाऽऽहृतिः ॥ ३१ ॥  
+विद्याभेदेऽप्यर्थवाद आहार्यः स्तुतिसाम्यतः ॥  
+हानस्य प्रत्यभिज्ञानादेकविंशादिवादवत् ॥ ३२ ॥  
+शाट्यायनिनः पठन्ति - "तस्य पुत्रा दायमुपयन्ति, सुहृदः साधुकृत्याम् , द्विषन्तः पापकृत्याम्" इति । अस्यायमर्थः - 'ज्ञानिनः पुत्रस्थानीयाः सर्वे प्राणिनस्तदीयं वित्तस्थानीयं कर्म यथायोग्यं गृह्णन्ति' - । ताण्डिनस्तु पठन्ति -  
+"अश्व इव रोमाणि विधूय पापं चन्द्र इव राहोर्मुखात्प्रमुच्य धूत्वा शरीरम्" इति । तथाऽऽथर्वणिकाः पठन्ति - "तदा विद्वान्पुण्यपापे विधूय निरञ्जनः परं साम्यमुपैति" इति । निरञ्जनो भाविजन्मकारणरहितः, साम्यं ब्रह्मस्वरूपम् , इत्यर्थः । तत्र तत्त्वज्ञानिनः पापपुण्यपरित्यागप्रतिपादिकासु श्रुतिषु परित्यक्तयोः पुण्यपापयोरितरपुरुषस्वीकारो नोपसंहर्तव्यः, त्यागश्रुतिषु क्वाप्यन्यस्वीकारस्याश्रुतत्वात् । अश्रुतमप्याक्षिप्यते - इति चेत् । न । अनुपपत्तेरभावात् । इतरस्वीकारमन्तरेणापि ज्ञानिनां परित्याग उपपद्यत एव । किञ्च – इतरस्वीकारवाक्यं सगुणविद्यायां पठितम् । त्यागवाक्यं तु निर्गुणविद्यायाम् । तस्मात् - केवलायां हानौ श्रूयमाणायामुपायनं नोपसंहर्तव्यम् ॥  
+इति प्राप्ते, ब्रूमः - सत्यं विद्या भेदोऽस्ति । अत एव न वयमुपायनमनुष्ठेयधर्मतयोपसंहरामः । किं त्वर्थवादत्वेन । यथा श्रूयमाणेन पुण्यपापपरित्यागेन ब्रह्मविद्या स्तूयते, तथेतरस्वीकारेणापि स्तोतुं शक्यत एव । नच – अर्थवादत्वमात्रेण हानोपायनश्रुत्योः स्वार्थे तात्पर्याभावः, मानान्तरप्रसिद्धिविरोधयोरभावेन भूतार्थवादत्वात् । यत्तु - हानश्रुतिषु न काप्युपायनं श्रुतम् - इत्युक्तम् । तदसत् , कौषितकीश्रुतौ हानोपायनयोरुभयोरवगमात् । "तत्सुकृतदुष्कृते विधूनुते । तस्य प्रिया ज्ञातयः सुकृतमुपयन्ति, अप्रिया दुष्कृतम्" इति । तत्तत्र ब्रह्मलोकप्राप्तिवेलायामित्यर्थः । एवं च सति कौषीतकीश्रुतस्य हानस्याऽऽथर्वणिकताण्डिशाखयोः प्रत्यभिज्ञानात्कौषीतकीप्रोक्तस्योपायनस्योपसंहारो युक्तः । ननु - अर्थवादान्तरापेक्षोऽर्थवादो न क्वचिदृष्टचरः - इति चेत् । न, सामोपास्तिस्तावकत्वेन श्रुतस्य "एकविंशो वा इतोऽसावादित्याः" इत्यर्थवादस्यैकविंशत्वनिर्णयाय तैत्तिरीयक गतसत्रप्रकरणस्थार्थवादापेक्षत्वात् । "द्वादश मासाः, पञ्चर्तवः, त्रय इमे लोकाः, असावादित्य एकविंशः" इति हि तत्र सङ्ख्यानिर्वाह उक्तः । तस्मात् - अर्थवादत्वेऽप्युपायनमुपसंहर्तव्यम् ॥  
+द्वितीयवर्णकमाह -  
+विधूननं चालनं स्याद्धानं वा चालनं भवेत् ॥  
+दोधूयन्ते ध्वजाग्राणीत्यादौ चालनदर्शनात् ॥ ३३ ॥  
+हानमेव भवेद्वाक्यशेषेऽन्योपायनश्रवात् ॥  
+कर्त्रा न ह्यपरित्यक्तमन्यः स्वीकर्तुमर्हति ॥ ३४ ॥  
+"सुकृतदुष्कृते विधूनुते" इत्यत्र विधूननशब्दस्य 'दोधूयन्ते' इत्यादाविव चालनमर्थः । नतु परित्यागः ॥  
+इति प्राप्ते, ब्रूमः - वाक्यशेषे श्रूयमाणस्येतरस्वीकारस्य विना परित्यागमनुपपत्तेश्चालनवाचिना विधूननशब्देन परित्याग उपलक्ष्यते ॥
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+ताण्डिनो निर्गुणविद्यां प्रकृत्याधीयते— ‘अश्व इव रोमाणि विधूय पापं चन्द्र इव राहोर्मुखात्प्रमुच्य धूत्वा शरीरमकृतं कृतात्मा ब्रह्मलोकमभिसंभवामि’ इति । कौषीतकिनस्तु पर्यङ्कविद्यायां सगुणायामामनन्ति— ‘तत्सुकृतदुष्कृते विधूनुते तस्य प्रिया ज्ञातयः सुकृतमुपयन्त्यप्रिया दुष्कृतम्’ इति । तत्र संशयः— यत्र हानमेव सुकृतदुष्कृतयोः श्रूयते, तत्रोपायनं संनिपतेन्न वेति; क्वचिद्धानसंनिधौ उपायनस्य श्रुतत्वाद्विद्यान्तरगतत्वाच्च । यथा पूर्वत्र विद्यासंनिधौ श्रुतस्यापि मन्त्रादेर्विद्यायामसामर्थ्यादनुपसंहार उक्तः, एवं हानसंनिधौ श्रुतस्याप्युपायनस्य तदन्तरेणापि हानसंभवेन हानोपपादनसामर्थ्याभावादनुपसंहारः । तत्र— ऋतेऽप्युपायनाद्धानसंभवात्सगुणे श्रुतम् । निर्गुणे नोपसंहार्यं सुकृतादेरुपायनम् ॥ न तावत् ‘विधूय पापम्’ इत्यादिहानवाक्ये उपायनं श्रु-
+विद्याभेदेऽपि सिद्धस्य स्तुत्यर्थं संक्रमाद्भवेत् । अश्वरोमादिवत्त्यक्तकर्मणोऽन्यैरुपायनम् ॥
+परकृतस्य कर्मफलस्य परत्र संचारासंभवः; पित्रादिकृतवैश्वानरेष्ट्यादिफलस्य पुत्रादिगामित्वाम्नानात् । तस्मान्निर्गुणविद्या हानोपायनाभ्यां स्तोतव्या । प्रयोजनं तु विदुषि सौहार्दमाचरितव्यम्, न दौहार्दमिति ॥
+वर्णकान्तरं वर्ण्यते—
+ऽअश्व इव रोमाणि विधूय पापम्ऽ इत्यादौ किं विधूननं सुकृतदुष्कृतयोश्चालनं किं वा हानमिति संशयः; धुनोतेः कम्पने प्रसिद्धत्वात् उपायनशब्दसंनिधानाच्च । पूर्वत्र वेधादिमन्त्राणां विद्यानुपयोगादनुपसंहार उक्तः, न हीह, विद्याविरुद्धकर्मणां फलारम्भात् चालनस्य विद्योपयोगात् शब्दस्य तदर्थकत्वम् ॥
+यदा ह्यमूर्तयोः पुण्यपापयोः स्वाश्रयत्याग आश्रयान्तरसंचारश्चानुपपन्नः, एवं चालनमप्यनुपपन्नम्; तत्र विरुद्धार्थद्वयलक्षणाद्वरं स्वफलारम्भाच्चालनमेव लक्ष्यतामिति प्राप्ते, अभिधीयते—
+अत्यक्तयोः सुकृतदुःष्कृतयोः परैरुपायनानुपपत्तेः उपायनसंनिधौ श्रुतविधूननेन त्यागो लक्षयितव्यः; तथा च केवलविधूननश्रवणेऽपि प्रवृत्तत्वात्तस्यैव लक्षणा युक्ता, न फलप्रच्यावनस्य । न चामूर्तयोः सुकृतदुष्कृतयोः मुख्यं चालनं तवापि संभवति; प्रमाणप्रापितत्वाच्च सुकृतादेः फलद्वारेण स्वाश्रयाद्वियोगः आश्रयान्तरसंचारश्च कल्प्यमानो न गौरवदोषमावहति इति ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे विद्यास्तुतिप्रकर्षासिद्धिः, सिद्धान्ते तूपादानस्यात्रोपसंहाराद् विद्यास्तुतिप्रकर्षसिद्धिरिति फलभेदः । अत्र शाट्यायनिनः पठन्ति—ऽतस्य पुत्रा दायमुपयान्ति सुहृदः साधुकृत्यां द्विषन्तः पापकृत्याम्ऽ इति । ताण्डिनस्तु—ऽअश्व इव रोमाणि विधूय पापम्ऽ इत्याद्यामनन्ति । तथाथर्वणिकाः—ऽतथा विद्वान् पुण्यपापे विधूयऽ इत्याद्यामनन्ति । तत्र शाट्यायनिश्रुतौ पुण्यपापयोरुपादानमात्रं श्रुतम् । तच्च त्यागं विना न सम्भवतीति पुण्यपापत्याग आक्षिप्यते । यत्र तु ताण्ड्याथर्वणवाक्यद्वये पुण्यपापत्यागमात्रं श्रुतं, तत्र त्यक्तयोरुपादानमन्यत्र श्रुतमत्रोपसंहर्तव्यं न वेति सन्देहे नेति पूर्वः पक्षः । सिद्धान्तस्तु सौत्रतुशब्दः कैवल्यवाची । तथा च केवलहानौ श्रुतायां सत्यां तत्रोपादानमुपसंहर्तव्यम् । कुतः, उपायनशब्दशेषत्वात् । ऽतत्सुकृतदुष्कृते विधूनुते तस्य प्रिया ज्ञातयः सुहृत्तमुपयन्त्यप्रिया
+दुष्कृतम्ऽ इति कौषीतकिरहस्ये (१-४) हानसन्निधौ श्रूयमाणस्य हानशब्देनापेक्षितस्योपादानार्थकोपायनशब्दस्य हानं प्रति शेषत्वावगमादित्यर्थः । अश्वरोमदृष्टान्तेन विधूतयोः पुण्यपापयोः परत्रावस्थानसापेक्षत्वात् परैरुपादानमावश्यकामिति भावः । शाखान्तरस्योऽपि विशेषः शाखान्तरेऽप्यपेक्षित उपसंहरणीय इत्यत्र दृष्टान्तमाह - कुशाच्छन्दस्तुत्युपगानवत् कुशावत् छन्दोवत् स्तुतिवदुपगानवत् । तत्र यथा ऽकुशा वानस्पत्याऽ इति भाल्लविनां श्रुतौ कुशानामविशेषेण वनस्पतियोनित्वश्रवणे शाट्यायनिनामौदुम्बरा इति विशेषवचनादौदुम्बर्यः कुशा आश्रीयन्ते, यथा ऽछन्दोभिः स्तुवतऽ इत्यत्र देवासुरच्छन्दसामविशेषेण पौर्वापर्यप्रसङ्गे ऽदेवच्छन्दांसि पूर्वाणिऽ इति पेङ्गिश्रुत्या प्रतीयते, यथा षोडशिनः पात्रविशेषस्य ग्रहणेऽङ्गभूतं स्तोत्रं कदा कर्तव्यमित्यपेक्षायां छन्दोगानां कालाविशेषप्राप्तौ ऽसमयाध्युषिते सूर्येऽ इत्यादितैत्तिरीयकश्रुत्या कालविशेषः प्रतीयते, यथा ऽऋत्विज उपगायन्तीऽति सामान्यवाक्यं शाखान्तरीयं ऽनाध्वर्युरुपगायतीऽति विशेषमपेक्ष्याध्वर्युवर्जिता ऋत्विज उपगायन्तीत्येतदर्थपरतया निर्धीयते, एवं च यथा कुशादिषु श्रुत्यन्तरगतविशेषान्वयः, तथा हानावुपायनान्वय इति सिद्धम् । श्रुत्यन्तरगतं विशेषं श्रुत्यन्तरनभ्युपगच्छतः सर्वत्राष्टदोषदुष्टविकल्पः स्यात् । स चान्याय्यः सत्यां गतौ । तदुक्तं द्वादशलक्षण्यां जैमिनिना - ऽप्रतिषेधे विकल्पः स्याद्ऽ (१०-८-१५) इति ॥ प्रथमवर्णकम् ॥
+पूर्वं मन्त्रादीनां विद्यासन्निधेरकिञ्चित्करत्वमुक्तं यथा, तथात्रापि विधूननशब्दस्योपायनशब्दसन्निधिरप्रयोजक इति दृष्टान्तसङ्गत्या वर्णकान्तरमाह —
+हानौ तूपायनशब्दशेषत्वात् कुशाच्छन्दस्तुत्युपगानवत् तदुक्तम् । अत्र पूर्वपक्षे विद्यावशात् सुकृतादिहान्यसिद्धिः, सिद्धान्ते तत्सिद्धिरिति फलभेदः । उदाहृतश्रुतिष्वेव किं पुण्यपापयोर्विधूनंनं हानमभिप्रेतम् उत तयोः फलतश्चालनमिति विशये चालनमेवेति पूर्वः पक्षः । सिद्धान्तस्तु हानावेवायं विधूननशब्दो वर्तितुमर्हति । कुतः, उपायनशब्दशेषत्वाद् उपायनशब्दसन्निधौ श्रूयमाणस्य विधूनशब्दस्योपायनशब्दं प्रति शेषत्वादित्यर्थः । एवञ्चोपादानात्मकोपायनस्य हानं विनासम्भवाद् विधूननशब्देन ऽधून् कम्पनऽ इति धात्वर्थचलनवाचकेनापि हानमेव लक्ष्यमिति भावः । ननूपायनशब्दसन्निधौ श्रूयमाणविधूननशब्दस्य हानलक्षकत्वेऽपि केवलविधूननशब्दस्य न तल्लक्षकत्वं निश्चायकाभावादित्याशङ्कचाह - कुशा-
+यथा कुशादिस्थले शाखान्तरीयविशेषश्रवणं निर्णायकं तथेहापि कचिद्विधूननसन्निधौ श्रूयमाणमुपायनं सर्वत्र विधूनन्स्य हानलक्षकत्वे निश्चायकमित्यर्थः । तदुक्तमिति पूर्ववद्व्याख्येयम् ।
+पूर्वं विद्यायाः कर्महानिहेतुत्वं सिद्धं कृत्वा केवलहानश्रवणे उपायनोपसंहार उक्तः । सम्प्रति विद्यायाः कर्महानिहेतुत्वं नास्तीत्याक्षेपसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+न वेत्यनुषज्यते । मैवं वाच्यम् । यद्यपि मन्त्रस्थहृदयादिपदानि
+यथा मन्त्रादेर्विद्यायामनुपयोगादनुपसंहारस्तथा ऽ श्यामाच्छबलं प्रपद्ये शबलाच्छ्यामं प्रपद्येऽश्व इव रोमाणि विधूय पापं चन्द्र इव राहोर्मुखात्प्रमुच्य धूत्वा शरीरमकृतं कृतात्मा ऽ [ छा० ८।
+दुष्कृतम्ऽ [ कौषी० १ । ४ ] इति कौषीतकिपर्यङ्कविद्यावाक्योक्तं विद्वत्प्रियाप्रियगतफलजनकत्वरूपं पुण्यपापस्योपेयमानत्वमपि नोपसंहार्यमुपेयमानत्वं विनाऽपि विद्यामाहात्म्येनैव विधुतत्वसंभवेन विधुतत्ववाक्य उपेयमानत्वस्यानुपयोगादिति प्रत्याह -
+२ ] ऽ जयतीमांल्लोकान् ऽ [ बृ० ५ ।
+
+पुण्यपापस्य फलाजनकत्वहानिबोधक ताण्डिवाक्य उपेयमानत्वमप्युपसंहार्यम् । कौषीतकिवाक्यस्योपायनबोधकशब्दघटितत्वाद्द्रियास्तुतिपरेऽपि वाक्ये देवताधिकरणन्यायेन हानोपायनाद्यंशे प्रामाण्यात्कीर्तितान्यकर्मणां फलैकनाश्यत्वस्य क्लृप्तत्वाच्च स्तुतिबुद्ध्युपकारार्थमुपसंहार आवश्यक इति भावः । यथा भाल्लविनां ऽ कुशा वानस्पत्याः ऽ इत्यविशेषेण श्रवणेऽपि शाट्यायनिनामौदुम्बरा इति विशेषः । यथा वा क्वचिद्देवासुरच्छन्दसामविशेषे ऽ देवच्छन्दांसि पूर्वाणि ऽ इति पैङ्ग्याम्नानात्पूर्वत्वम् । यथा वा षोडशिस्तोत्रे कालानिश्चये ऽ समयाध्युषिते सूर्ये ऽ इति विशेषः । यथा वा भाल्लविनामुपगानविशेषोऽन्यत्र गृह्यते तथा प्रकृत एकत्रोक्तमुपायनमन्यत्रापि गृह्यते । तदुक्तमिति तत्तादृशमेकार्थवादसापेक्षमर्थवादान्तरस्थमुक्तमपि यथा ऽ एकविंशो वा इतोऽसावादित्यः ऽ [ छा० २ ।
+[ १५ ]
+विद्यायाः कर्मविधूननहेतुत्वमुक्तं तन्न । ऽ स आगच्छति विरजां नदीं तां मनसैवात्येति तत्सुकृतदुष्कृते विधुनुते ऽ [ कौषी० १ । ४] इत्यत्र पञ्चम्यन्ततच्छब्देन प्रक्रान्तनदीतरणस्य ब्रह्मलोकगमनमार्गावच्छिन्नस्य कर्मविधूननहेतुत्वोक्तेरिति प्रत्याह -
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यत्र हानोपायने श्रूयेते तत्राविवादः संनिपाते यत्राप्युपायन-मात्र-श्रवणं तत्रापि नान्तरीयकतया हानम् आक्षिप्तमित्य् अस्ति संनिपातः । यत्र तु हान-मात्रं सुकृत-दुष्कृतयोः श्रुतं न श्रूयते उपायनं, तत्र किम् उपायनम् उपादानं संनिपतेन्न वेति संशयः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+हानौ तूपायनशब्दशेषत्वात् कुशाच्छन्दस्तुत्युपगानवत्तदुक्तम् ॥२६॥ यथा विद्यासन्निधौ श्रुतस्यापि मन्त्रादेर्विद्यायामसामर्थ्यादनुपसंहारः , एवं हानसन्निधौ श्रुतस्याप्युपायनस्य तदन्तरेणापि हानसंभवेन हानोपपादनसामर्थ्याभावादनुपसंहार इति प्रापय्य प्रतिविधीयते । उपायनमित्यस्य व्याख्यानमुपादानमिति । सगुणनिर्गुणत्वेनेति । कौषीतकिशाखागतपर्यङ्कविद्या हि सगुणेति ।  
+यद्यपि सगुणविद्यायां हानसन्निधावुपायनं श्रुतम् ; तथापि निर्गुणविद्यास्थं हानं तदाक्षिपति , तदन्तरेण तदनुपपत्तेरिति शङ्कते –
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 यथाऽश्वो रजो-युक्तानि जीर्ण-रोमाणि त्यक्त्वा निर्मलो भवति तथाहम् अपि पापं विधूय कृतात्मा निर्मलीकृत-चित्तः सन् यथा वा राहुग्रस्तश्चन्द्रो राहुमुखात्प्रमुच्य स्पष्टो भवति तथा शरीरं धूत्वा त्यक्त्वा देहाभिमानान् मुक्तः सन्नकृतं कूटस्थं ब्रह्मात्मकं लोकम् अभिप्रत्यक्त्वेन संभवामीत्यर्थः । यथा नद्यः समुद्रं प्राप्य नाम-रूपे त्यजन्ति तथा विद्वानित्यर्थः । तस्य मृतस्य विदुषः, दायं धनं, तत् तेन विद्याबलेन सुकृत-दुष्कृते त्यजतीत्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 विद्यासंनिधौ श्रुतस्यापि मन्त्रादेर् विद्यायामसामर्थ्याद् अनुपसंहारवत् क्वचिद् एव हान-संनिधौ श्रुतस्योपायनस्य तद् अन्तरेणापि हान-सम्भवेन तद् उपपादनासामर्थ्याद् अनुपसंहार इत्य् आशङ्क्याह -  
 हानौ त्विति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+भाष्यम्
+
+प्रकटार्थविवरणम् ननु उक्तं प्रकरणमित्याशङ्कयाह — अपि चेति ॥ एकस्योभयार्थतायां स्वतो विरुद्धायां तुल्यप्रमाणसंबन्धादविरोध इष्यते, अत्र तु वाक्येन सन्निधेर्बाधादध्ययनधर्मसाम्येनापि सन्निध्युपपत्तेः न विद्यासु विनियोग इति न सर्वैरनुष्ठेयत्वमित्यर्थः ॥ हानौ तूपायनशब्दशेषत्वात्कुशाच्छन्दस्तुत्युपगानवत्तदुक्तम् ॥ विषयं दर्शयितुं वाक्यानि तावत् पठति—अस्तीत्यादिना ॥ यथाश्वो रोमाणि रजःसंपृक्तानि विधूय निर्मलो भवति, तथा पापं विधूय निर्मलोऽहं ब्रह्मलोकमभिसंभवामीति संबन्धः । यथा राहोर्मुखात्प्रमुच्य चन्द्रः स्वच्छो भवति, तथा शरीरमकृतमशुद्धं धूत्वा हित्वा कृतात्मा स्वच्छः सन्नित्यर्थः । वाक्या-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -53,15 +142,6 @@ title = "१५ हान्यधिकरणम्"
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 वेऱु वित्यैयायिरुन्दालुम् कूड पुगऴुदल् ऎऩ्ऱ साम्यम् इरुप्पदाल्, अर्त्त वादम् सेर्त्तुक् कॊळ्ळ वेण्डियदु ताऩ्। विडुवदु ञाबगत्तिऱ्कु वरुवदाल्, इरुबत्तियॊऩ्ऱु ऎऩ्बदु मुदलियदैच् चॊल्वदु पोल।
-</details>
-
-<details><summary>वैयासिक-न्याय-माला</summary>
-
-विधूननं चालनं स्याद् धानं वा चालनं भवेत् ॥  
-दोधूयन्ते ध्वजाग्राणीत्यादौ चालन-दर्शनात् ॥ ३३ ॥  
-हानम् एव भवेद् वाक्य-शेषे ऽन्योपायन-श्रवात् ॥  
-कर्त्रा न ह्यपरित्यक्तम् अन्यः स्वीकर्तुम् अर्हति ॥ ३४ ॥  
---वैयासिकन्यायमाला
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -106,12 +186,17 @@ title = "१५ हान्यधिकरणम्"
 In the text of the Tāṇḍins we meet with the following passage: 'Shaking off all evil as a horse shakes his hair, and shaking off the body as the moon frees herself from the mouth of Rāhu, I obtain self made and satisfied the uncreated world of Brahman' (Cḥ. Up. VIII, 13). Again, in the text of the Ātharvaṇikas, we read, 'Then knowing, shaking off good and evil he reaches the highest oneness, free from passion' (Mu. Up. III. 1, 3). The Sāṭyāyanins read, 'His sons obtain his inheritance, his friends the good, his enemies the evil he has done.' And the Kaushītakins, 'He shakes off his good and his evil deeds. His beloved relatives obtain the good, his unbeloved relatives the evil he has done' (Kau. Up. I, 4).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: The Tāṇḍins have this Upaniṣadic text: “Like a horse becoming clean by shaking away its (dead) hair (along with dust), or the moon becoming bright by freeing itself from the mouth of Rāhu (who causes an eclipse), I shall cast off (i.e. become free from identity with) the body, and becoming identified with the ever-existing Self, I shall attain the world of Brahman” (Ch. VIII. xiii. 1). So also those belonging to the Atharva-Veda have the text, “Then the illumined one completely shakes off both virtue and vice, becomes taintless, and attains absolute equality” (Mu. III. i. 3).footnote{Some editions quote Mu. III. ii. 8.} Similarly the Śāṭyāyanins have this text: "His sons inherit his properties, the friends his virtuous deeds, and the enemies his vicious deeds". Similarly also the Kauṣītakins have, "He shakes off both virtues and vices; his beloved relatives get his virtues and his hated relatives his vices" (Kau. I. 4). Thus it is seen that in some texts virtues and vices are spoken of as being rejected; in some texts as being shared separately by the people loved and hated; and in some texts both acceptance and rejection are spoken of.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अस्ति ताण्डिनां श्रुतिः — ‘अश्व इव रोमाणि विधूय पापं चन्द्र इव राहोर्मुखात्प्रमुच्य धूत्वा शरीरमकृतं कृतात्मा ब्रह्मलोकमभिसम्भवामि’ (छा. उ. ८। १३। १) इति। तथा आथर्वणिकानाम् — ‘तदा विद्वान्पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति’ (मु. उ. ३। १। ३) इति। तथा शाट्यायनिनः पठन्ति — ‘तस्य पुत्रा दायमुपयन्ति सुहृदः साधुकृत्यां द्विषन्तः पापकृत्याम्’ इति। तथैव कौषीतकिनः — ‘तत्सुकृतदुष्कृते विधूनुते तस्य प्रिया ज्ञातयः सुकृतमुपयन्त्यप्रिया दुष्कृतम्’(कौ॰उ॰ १-४) इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अस्तीत्यादिना ।**  
 विषयं वक्तुं तत्-तच्-छाखास्थ-वाक्यान्य् उदाहरति -  
@@ -182,14 +267,14 @@ This latter text calls for no remark; nor again that one which refers only to hi
 तदिह क्वचित् सुकृतदुष्कृतयोर्हानं श्रूयते। क्वचित्तयोरेव विभागेन प्रियैरप्रियैश्चोपायनम्। क्वचित्तु उभयमपि हानमुपायनं च। तद्यत्रोभयं श्रूयते तत्र तावत् न किञ्चिद्वक्तव्यमस्ति। यत्राप्युपायनमेव श्रूयते, न हानम् , तत्राप्यर्थादेव हानं सन्निपतति, अन्यैरात्मीययोः सुकृतदुष्कृतयोरुपेयमानयोः आवश्यकत्वात्तद्धानस्य। यत्र तु हानमेव श्रूयते, नोपायनम् — तत्रोपायनं सन्निपतेद्वा, न वेति विचिकित्सायाम् —
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 उपायनं ग्रहणं तस्य त्याग-पूर्वकत्वात्, अत्यक्तयोर् ग्रहणायोगात्त्यागो ऽर्थादायति । यत्र तु त्याग एव श्रुतः तत्र हानोपायनयोः सह-भावस्यावश्यकत्वानावश्यकत्वाभ्यां संशयम् आह -  
 यत्र त्विति ।  
 अत्र पूर्व-पक्षे स्तुति-प्रकर्षासिद्धिः सिद्धान्ते तत्-सिद्धिर् इति फलम् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तद् इति ।**  
 विषय-परिशेषार्थमापाततो वाक्यार्थम् आह -  
@@ -216,6 +301,11 @@ This latter text calls for no remark; nor again that one which refers only to hi
 हानोपायनयोः सह-भावस्यावश्यकत्वानावश्यकत्वाभ्यां संशयम् आह -  
 तत्रेति ।  
 अत्र च विद्या-स्तुति-प्रकर्ष-प्रयोजनस्योपायनोपसंहारस्योक्त्या वाक्यार्थधी-हेतु-वर्णनात्पादादि-सङ्गतिः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् नामापाततोऽर्थमाह —तदिह क्वचिदिति ॥ सन्देहं दर्शयितुमसन्दिग्धमंशमाह—तद्यत्रोभयमिति ॥ उपायनस्य हानसन्निधिश्रवणार्थभावाभावाभ्यां संशयमाह-यत्र तु हानमेवेति ॥ यथा तैत्तिरीयके पुरुषस्य यज्ञत्वश्रवणा२० दनुपसंहार उक्तः, तथोत्राप्यनुपसंहारो हानावुपायनस्येत्याह-अश्रवणादिति ॥ यथा च पूर्वस्मिन्नधिकरणे मन्त्राणां कर्मणां चान्यशेषत्वावगमाद्विद्यायामनुपसंहारः, तथात्रापि कौषीतकिनां हानानन्तरं श्रुतस्योपायनस्य सगुणविद्याशेषत्वात् छन्दोगादिषु नास्त्युपसंहारो निर्गुणविद्यानामित्याह— विद्यान्तरेति ॥ उपायनमन्तरेणापि हानोपपत्तेः अर्थवादत्वेन प्रयोजना२५ भावाच्च नोपसंह्रियत इत्याह-अपि चेति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -245,7 +335,7 @@ Here the pūrvapakshin maintains that the latter circumstance is not to be suppl
 अश्रवणादसन्निपातः, विद्यान्तरगोचरत्वाच्च शाखान्तरीयस्य श्रवणस्य। अपि च आत्मकर्तृकं सुकृतदुष्कृतयोर्हानम्। परकर्तृकं तु उपायनम्। तयोरसत्यावश्यकभावे, कथं हानेनोपायनमाक्षिप्येत ? तस्मादसन्निपातो हानावुपायनस्येति ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **असंनिपात इति ।**  
 अत्र पूर्वपक्षं गृह्णाति –  
@@ -263,7 +353,19 @@ Here the pūrvapakshin maintains that the latter circumstance is not to be suppl
 ग्रहणं हि न स्वामिनो ऽपगमम् अन्तरेण भवतीति ग्रहणाद् अपगम-सिद्धिर् अवश्यम्-भाविनी । अपगमस्त्वसत्य् अप्य् अन्येन ग्रहणे दृष्टो यथा प्रायश्चित्तेनापग-तिरेन स इति । कर्तृ-भेद-कथनं त्वेतद्-उपोद्बलनार्थं न पुनर्-अवश्यम्-भावस्य प्रयोजकम् उपायनेनानैकान्त्याद् इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**ननु यथेति ।**  
+कर्तृभेदो नानावश्यकत्वे प्रयोजकः ; परकर्तृकहाननियतेन स्वकर्तृकोपायनेनानेकान्तादित्यर्थः ।  
+यदुक्तं विद्याभेदादनुपसंहार इति , तत्राह –  
+कर्मान्तर इति ।  
+अश्वरोमादिवद्विधूतयोरिति योजना ।  
+यदप्युक्तं हाने उपायनं नावश्यकमिति , तत्राह –  
+न तावत्प्रायश्चित्तेनेति ।  
+न केवलमश्वरोमदृष्टान्तात् सुकृतादिविलयाभावः , किं तु विधूय प्रमुच्येति श्रुतिभ्यामपीत्याह –
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अश्रवणाद् इति ।**  
 पूर्व-पक्षे स्तुति-प्रकर्षासिद्धिः सिद्धान्ते तत्-सिद्धिर् इति मत्वा पूर्व-पक्षं गृह्णाति -  
@@ -324,14 +426,34 @@ The separation of the different passages would indeed have to be insisted upon, 
 अस्यां प्राप्तौ पठति — हानाविति। हानौ तु एतस्यां केवलायामपि श्रूयमाणायाम् उपायनं सन्निपतितुमर्हति। तच्छेषत्वात् — हानशब्दशेषो हि उपायनशब्दः समधिगतः कौषीतकिरहस्ये। तस्मादन्यत्र केवलहानशब्दश्रवणेऽप्युपायनानुवृत्तिः। यदुक्तम् — अश्रवणात् विद्यान्तरगोचरत्वात् अनावश्यकत्वाच्च असन्निपात इति, तदुच्यते — भवेदेषा व्यवस्थोक्तिः, यद्यनुष्ठेयं किञ्चिदन्यत्र श्रुतम् अन्यत्र निनीष्येत। न त्विह हानमुपायनं वा अनुष्ठेयत्वेन सङ्कीर्त्यते। विद्यास्तुत्यर्थं तु अनयोः सङ्कीर्तनम् — इत्थं महाभागा विद्या, यत्सामर्थ्यादस्य विदुषः सुकृतदुष्कृते संसारकारणभूते विधूयेते, ते च अस्य सुहृद्द्विषत्सु निविशेते इति ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 सिद्धान्तमुपक्रमते –  
 अस्यां प्राप्ताव् इति ।  
 अयम् अस्यार्थः कर्मान्तरे विहितं हि न कर्मान्तर उपसंह्रियते प्रमाणाभावात् । यत् पुनर् न विधीयते किन्तु स्तुत्य्-अर्थं सिद्धतया सङ्कीर्त्यते तद् असति बाधके देवताधिकरण-न्यायेन शब्दतः प्रतीयमानं परित्यक्तुम् अशक्यम् । तथाच विधूतयोः सुकृत-दुष्कृतयोर्निर्गुणायां विद्यायाम् अश्व-रोमादिवत् किं भवत्वित्याकाङ्क्षायां न तावत् प्रायश्चित्तेनेव तद् विलय-सम्भवस्तथा सत्य् अश्व-रोम-राहु-दृष्टान्तानुपपत्तेः । न जात्व् अश्व-रोम-राहु-मुखयोर् विलयनम् अस्ति । अपि त्वश्व-चन्द्राभ्यां विभागः । न च नष्टे विधूनन-प्रमोचनार्थ-सम्भवः । तस्माद् अर्थ-वादस्यापेक्षायां शब्द-संनिधि-कृतो ऽपि विशेष उपायनं बुद्धौ संनिधापयितुं शक्नोत्य् अपेक्षां पूरयितुम् इति । निर्गुणापि विद्या हानोपायनाभ्यां स्तोतव्या । स्तुति-प्रकर्षस् तु प्रयोजनं न प्रमाणम् । अप्रकर्षे ऽपि स्तुत्य्-उपपत्तेः । न चार्थवादान्तरापेक्षार्थवादान्तराणां न दृष्टा ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**न च नष्ट इति ।**  
+शब्दसन्निधिकृतोऽपि विशेष इति । हानोपायनशब्दयोः कौषीतकिशाखायां सन्निधिरस्ति तत्कृतो विशेष इत्यर्थः ।  
+यद्यश्वरोमदृष्टान्ताद्विधूतयोः सुकृतदुष्कृतयोः परत्रावस्थानसापेक्षत्वादन्यत्र हानसन्निधौ श्रुतमुपायनं केवलहानश्रवणेऽप्यपेक्षितत्वादायातीति व्याख्यायते , कथं तर्हि भाष्यकारः स्तुतिप्रकर्षलाभायेति स्तुतिप्रकर्षमुपायनोपसंहारकल्पकं प्रमाणमाचष्टे ? अत आह –  
+स्तुतिप्रकर्षस्त्विति ।  
+स्तुतिर्हि विद्यायाः कार्या , सा च केवलश्रुतहानेनाप्युपपद्यते । एवं हि प्रकर्षोऽपेक्ष्येत यद्यप्रकर्षे स्तुतिर्न स्यात्तच्च नास्ति , तस्मात्प्रमाणासिद्धस्योपायनोपसंहारस्य प्रयोजनं भाष्ये उक्तमित्यर्थः ।  
+भाष्ये केनापि प्रकारेण पुरुषान्तरे सुकृतदुष्कृतयोरसङ्क्रान्तिरङ्गीकृतेति भाति , तच्चायुक्तम् ; फलद्वारेण सङ्क्रान्तिसंभवादित्याशङ्क्याह –  
+यद्यपीति ।  
+वैश्वानरीयेष्ठ्यधिकरणं द्वितीयसूत्रेऽनुक्रान्तम् । भाष्ये अतीवशब्दः सुकृतादिस्वरूपपरः । स्तुत्यर्थत्वाच्चेति भाष्यस्य चान्यत्र विद्यासामर्थ्यात्सुकृतदुष्कृतफलसंचाररूपमोक्षाभिधानेन विद्यास्तुत्यत्वादित्यर्थः ।  
+गुणोपसंहारविवक्षायामुपायनार्थशैवानुवृत्तिं ब्रूयादिति भाष्येऽप्युपायनार्थशब्देन सुकृतदुष्कृतस्वरूपोपायनं विवक्षितं फलत उपायनस्योक्तत्वादित्यभिप्रेत्याह –
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+हानौ तूपायनशब्दशेषत्वात् कुशाछन्दस्तुत्युपगानवत्तदुक्तम् ॥२६॥  
+**परत्रावस्थानसापेक्षत्वादिति ।**  
+अवश्यं हि कुतश्चित्प्रहीणं किंचिदुपैति , यथाऽश्वात्प्रहीणं रोमवृन्दं भूप्रदेशमिति हानस्योपायनापेक्षा , विद्यमानयोः सुकृतदुष्कृतयोः फलजननावश्यम्भावादपि तदपेक्षाऽस्तीति भावः ।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **विद्यान्तरेति ।**  
 यद्यपि ताण्ड्याथर्वण-श्रुत्योर् निर्गुण-विद्यार्थयोः कर्म-हानम् एव श्रुतं नोपायनं तथापि कौषीतकिश्रुतौ पर्यङ्क-स्थ-सगुण-ब्रह्म-विद्यायाम् उपायनं श्रुत-मत्रोपसंहर्तव्यमित्याशङ्क्य विद्याभेदान्नोपसंहार इत्याह -  
@@ -348,7 +470,7 @@ The separation of the different passages would indeed have to be insisted upon, 
 मन्यते सूत्र-कार इत्य् अर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अस्याम् इति ।**  
 सिद्धान्तयति -  
@@ -388,6 +510,18 @@ The separation of the different passages would indeed have to be insisted upon, 
 इत्थम् इति ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+न्ताभिप्रायः - कौषीतकिवाक्ये हानसन्निधावुपायनाम्नानेनायमर्थोऽवगम्यते - विद्यया हि विदुषि पुण्यपापयोः फलाणारम्भकत्वे हानवाक्येनावगते, तर्हि विद्वद्गतं पुण्यपापादिकं किं सर्वात्मना निष्फलं, यथा कीर्तनप्रायश्चित्तादिना नष्टं पुण्यपापम्, अथवा पुत्रादिकृतपुण्यपापयोः पित्रादाविवान्यत्र क्वचित् फलारम्भकतेति विशये उपायनश्रवणेन सुहृद्विषद्वतफलारम्भकता, न त्वत्यन्तं तयोः फलाभाव इति निर्धार्यते । एवं च ऽनाभुक्तं क्षीयते कर्मऽत्यादि शास्त्रानुग्रहोऽपि भवति । प्रायश्चित्तादौ तु वचनप्रामाण्याददत्तफलस्यैव नाश उपेयते । अतः कौषीतकिशाखायामन्यकर्तृकमप्युपायनमुक्तगत्या हानोपपादकं भवत्येवेति हानोपायनयोर्र्शेषशेषिभावस्सिध्यति । न चैवमपि कौषीतकिशाखायां पर्यङ्कविद्याफलभूतस्य पुण्यपापहानस्य शेषभूतमप्युपायनं कथं ऽतथा विद्वान् पुण्यपापे विधूय निरञ्जनः परमं साम्यमिऽति निर्विशेषविद्याफलत्वेनावगते अश्व इव रोमाणि विधूयेत्यस्य ऽआकाशो हवै नाम नामरूपयोर्निर्वहिताऽ त्याकाशविद्यारम्भे समाम्नानेन तद्विद्याफलत्वेनावगते च पुण्यपापहाने उपसंह्रियेते । विद्याभेदेन तत्फलस्य हानस्यापि भिन्नत्वादिति वाच्यम् । अत्रापि विदुषि फलानारम्भकयोः पुण्यपापयोरत्यन्तनिष्फलत्वकल्पनाया अनुपपत्त्या विद्यान्तरदृष्टस्यापि विशेषस्यानुषङ्गोपपत्तेः । एवं चाश्व इव रोमाणीति दृष्टान्तोऽपि समञ्जसो भविष्यति । एते च हानोपायने सविशेषविद्यायामनुचिन्तनीये एव । तत्क्रतुन्यायेन फलस्यापि सविशेषविद्यायां ध्येयत्वात् । निर्विशेषविद्यायां तु न ध्येये ।
+
+एतदभिप्रायेणोक्तं भाष्येन त्विह हानमुपायनं वानुष्ठेयत्वेन सङ्कीर्त्यत इति । निर्विशेषविद्यायाः स्तुत्यर्थत्वोक्तिरपि नासदालम्बना । स्वरूपेण पुण्यपापयोस्सञ्चारासम्भवेऽपि फलद्वारा तदुपपत्तेः । तथा च विद्यास्तुत्यर्थत्वाच्चेत्यादिभाष्यमपि अन्यदीययोः पुण्यपापयोरन्यत्र स्वरूपेण सञ्चारो न भवतीत्येतदभिप्रायमेव योजनीयम् । कुशाः उद्गातॄणां प्रस्तावकर्मणि स्तोत्रसङ्ख्यागणनार्था दारुशलाकाविशेषाः । देवासुरच्छन्दांसि देवासुरप्रकाशका मन्त्रविशेषाः । समयाध्युषिते अस्तमयकालसन्निहिते । उपगानं उद्गातृषु गायत्सु अन्यैः क्रियमाणं हो इति शब्दोच्चारणम् । तत् अन्यैः ऋत्विग्भिः कर्तव्यमिति क्वचित् सामान्यतः प्रतिपादितम् । तत्र ऽनाध्वर्युंरुपगायेदिऽति विशेषवचनम् अध्वर्युव्यतिरिक्तैः कर्तव्यमिति बोधयति । अत्र पुण्यपापयोर्हानं कचिदुपायनशिरस्कं, कचिन्नेति पूर्वपक्षे व्यवस्थितविकल्पः प्रसज्यते, स मा भूदिति शाखान्तरे श्रुतस्योपायनस्याप्यन्यत्रापि सम्बन्धः प्रतिपादितः । तथा च सर्वत्रोपायनाशिरस्कमेव हानमिति सिध्यति । अत्र जैमिनिसम्मतिप्रदर्शनाय सूत्रे तदुक्तमित्यंशः । तं व्याचष्टे - तदुक्तं द्वादशलक्षण्यामिति । इदमत्रोदाहरणं-ऽदीक्षितो न ददाति न जुहोतीऽत्यादिनिषेधाः ज्योतिष्टोमप्रकरणे समाम्नाताः। ते किमुपदेशातिदेशाभ्यां प्राप्तानां क्रत्वङ्गभूतानां होमादीनां प्रतिषेधकाः, उत दूरस्थाग्निहोत्रादिवाक्यशेषभूतास्सन्तः अदीक्षितो यावज्जीवमग्निहोत्रं जुहोतीत्येवमाद्यर्थपर्यवसिताः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् विवादाध्यासितं हानमुपायनसंन्धि, विदुषः सुकृतदुष्कृतहानत्वात् , कौषीतकिगतसुकृतादिहानवदित्यनुमानेन स्तुतिप्रकर्षप्रयोजनाय उपायनमुपसंहियत इत्याह—हानौ त्वित्यादिना ॥ अश्रुतमपि श्रुत्यन्तरानुसारेण ग्राह्यमित्यत्र दृष्टान्तमाह—प्रसिद्धा चेत्यादिना ॥ यज्ञस्य पुरुषाकारककल्पनायां सेन्द्रियत्वाय त्रिष्टुभौ भवत इत्युक्तं बह्वृचब्राह्मणे । तत्र त्रिष्टुप्शब्देन छन्दोमात्रविधानात् कथं सेन्द्रियत्वमित्याकाङ्क्षायां वाजसनेयके त्रिष्टुभ इन्द्रियत्वेन स्तुतत्वात् तद्ग्रहणमित्यर्थः । ननु श्रुत्यन्तरप्रसिद्धमप्युपायनं न हानावुपसंहर्तव्यम्, परकीययोः सुकृतदुष्कृतयोः परेणोपादानासंभवात् इत्याशङ्कयाह— स्तुत्यर्थत्वाच्चेति ॥ ननु सूत्रकारेण हानावुपायनानुवृत्तेः दर्शितत्वात् न
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 सित्तान्दम्: ऎऩ्ऱु इदु एऱ्पडुम्बोदु “विट्टु विडुवदिलो”, ऎऩ्ऱु सॊल्गिऱार्। इन्द विडुदल् तऩिया कवे सॊल्लप्पट्टिरुन्दालुम्गूड, ऎडुत्तुक्कॊळ्वदु सेरुवदु न्यायम्, अदऱ्कु सेषमायिरुप्पदाल्। विडुदल् ऎऩ्ऱ सप्तत्तिऱ्कु सेषमायल्लवा ऎडुत्तुक्कॊळ्वदु ऎऩ्ऱ सप्तम् कौषीदगि रहस्यत्तिल् (उबनिषत्तिल् अऱियप्पडुगिऱदु? आगैयाल्, मऱ्ऱविडङ्गळिलुम्, वॆऱुम् विडुदल् ऎऩ्ऱ सप्तम् मात्तिरम् सॊल्लप्पट्टु इरुन्द पोदिलुम्, ऎडुत्तुक्कॊळ्वदु कूडवे वरुम्।
@@ -423,13 +557,13 @@ The passage thus being glorificatory only, the teacher is of opinion that, to th
 स्तुत्यर्थे च अस्मिन्संकीर्तने, हानानन्तरभावित्वेनोपायनस्य, क्वचिच्छ्रुतत्वात् अन्यत्रापि हानश्रुतावुपायनानुवृत्तिं मन्यते — स्तुतिप्रकर्षलाभाय। प्रसिद्धा च अर्थवादान्तरापेक्षा अर्थवादान्तरप्रवृत्तिः — ‘एकविंशो वा इतोऽसावादित्यः’ (छा. उ. २। १०। ५) इत्येवमादिषु। कथं हि इह एकविंशता आदित्यस्याभिधीयेत, अनपेक्ष्यमाणेऽर्थवादान्तरे — ‘द्वादश मासाः पञ्चर्तवस्त्रय इमे लोका असावादित्य एकविंशः’(तै॰सं॰ ५-१-१०) इत्येतस्मिन्। तथा ‘त्रिष्टुभौ भवतः सेन्द्रियत्वाय’ इत्येवमादिवादेषु ‘इन्द्रियं वै त्रिष्टुप्’ इत्येवमाद्यर्थवादान्तरापेक्षा दृश्यते ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 न च तैर्न पूरणम् इत्याह –  
 प्रसिद्धा चेति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **स्तुति-प्रकर्षलाभायेति ।**  
 ननु श्रुतहानार्थवादेनापि स्तुति-सिद्धौ किम्-अर्थम् उपायनार्थ-वाद आनीयते, तत्राह -  
@@ -441,7 +575,7 @@ The passage thus being glorificatory only, the teacher is of opinion that, to th
 इतो भूलोकादित्यर्थः । हेमन्तशिशिरयोर् ऐक्यात् पञ्चर्तवः । यज्ञस्य पुरुष-रूप-कल्पनायां सेन्द्रियत्वाय त्रिष्टुभौ भवत इत्य्-उक्तं बह्वृचब्राह्मणे, तत्र त्रिष्टुभश्छन्दो-मात्रत्वात् कथम् इन्द्रियत्व-कल्पनेत्याकाङ्क्षायां यजुर्वाक्यं संवाद्यत इत्य् अर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **स्तुत्य्-अर्थे चेति ।**  
 अस्तु स्तुत्य्-अर्थं सङ्कीर्तनं तथापि किम्-अर्था हानावुपायनानुवृत्तिः, तत्राह -  
@@ -518,12 +652,21 @@ As in these parallel cases, so we have to proceed in the case under discussion a
 [^fn_149]: 228:2 The general text is, according to the commentators, 'The priests join in the singing;' the defining text of the Bhāllavins, 'The adhvaryu does not join in the singing.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: As to that, if both the facts are clearly stated, we have nothing to say. Where the acceptance alone is spoken of, but not the rejection, there also the rejection is to be understood through "presumptive implication"; for when one's good and evil deeds are received by others, their (earlier) rejection becomes a necessity. But where rejection alone is spoken of and not acceptance, and the doubt arises whether the acceptance will take place or not, the conclusion is that it will not take place, since it is not heard of, and since what is heard of in another branch belongs to some other kind of meditation. Moreover, the rejection of the virtues and vices is by the actor himself, whereas their acceptance is by others; now how can rejection imply any acceptance where both these are not connected inevitably? Hence acceptance is not implied in a case of (mere) rejection.
+
+Vedāntin: This being the position, the answer is given in the aphorism, "But where only the rejection of virtue and vice is spoken of" etc. Even if rejection alone be heard of in a text, acceptance should become added to it, since it forms a counterpart of rejection; and in the Kauṣītaki Upaniṣad, the word "acceptance" is heard of as a correlative of "rejection". Hence acceptance follows as a matter of course even at other places where the word "rejection" alone is heard of. As for the argument that the one does not follow the other, because it has not been mentioned by the Upaniṣad, because it is included in some other meditation, and because there is no inevitable connection, that is being answered: This pronouncement of restrictionfootnote{When the conceptions differ, the traits remain confined to their contexts; but when the conceptions are the same, they are combined.} would be right in a case where something to be done has been spoken of at one place and then it is sought to be extended somewhere else. But neither rejection nor acceptance is here declared as something to be undertaken, they being spoken of only for the sake of praising knowledge thus: This knowledge of Brahman is so glorious that by its power are shaken off good and evil from the enlightened man, even though they are the causes of transmigration; and then they get lodgement in his friends and foes (respectively). Since this declaration is made by way of praise, and since acceptance is mentioned in some texts as occurring immediately after rejection, the aphorist thinks that in other texts also, wherever there is a mention of rejection, acceptance will also follow consequentially, so that the eulogy may be complete. It is a well-known fact that one corroborative statement (Arthavāda) derives its application by drawing on another, as for instance such passages as, "The yonder sun is the twenty-first counting from this earth" (Ch. II. x. 5), and others. How can it be asserted here that the sun is the twenty-first in order unless one draws upon the other corroborative statement contained in the text, "The months are twelve, the seasons are five, these worlds are three, and that sun is the twenty-first"? Similarly in the cases of the corroborative statements like, "The two triṣṭubhs (metres of that name) are conceived of for the sake of endowing (the sacrifice, which is thought of as a person) with organs", it is noticed that one has to draw upon such other corroborative texts as, "Then organ is indeed the triṣṭubha". The statement about "acceptance" being meant as a (corroborative) eulogy for knowledge, one must not worry oneself too much over the problem as to how the good and evil of one can be taken over by others. And by using the word "term" in "on account of the term reception being a counter-correlative of rejection", the aphorist indicates that the succession of acceptance after rejection is mentioned merely for the sake of eulogy; for if the combination of the characteristics had been meant, it would have been stated that the "thing itself (viz virtue) denoted by the word acceptance follows the "thing" (viz vice) denoted by the word rejection. (As a matter of fact, he speaks of "term" and not "thing"). Hence in the course of the discussion about the combination of characteristics, this aphorism occurs (as a side issue) by way of showing the process of combining the corroborative passages.
+
+The portion, "on the analogy of kuśas (i.e. wooden sticks for keeping count of the hymns sung), metres, praise, and recitation" is stated by way of citing illustrations. Thus in the text of the Bhāllavins, "O kuśas, you have been fashioned from the great trees. Such as you are, you protect me (the sacrificer)", we hear of the origin of the kuśas from great trees in a general way; but according to the text of the Śāṭyāyanins, viz "The Kuśas are made of the Audumbara tree", where a specific mention occurs, the kuśas made of the Audumbara wood are resorted to. Or take another illustration: In some texts about the metres of the gods (having more than nine syllables to a quarter) and the metres of Asuras (with nine syllables only to a quarter), when the possibility arises of their being used indiscriminately either first or last, the decision is taken according to the text of the Paiṅgins which says, "The metres of the gods have precedence" There is still another illustration: When in some text no particular time for the chanting of the hymn meant for taking up the vessel called Ṣoḍaśin (in the course of the Atirātra sacrifice) is in evidence, the particular time is ascertained from the text, "Near about the time of the sunrise, the hymn is to be chanted", which occurs in the scriptural statement in the Ṛg-Veda. There is also this other illustration: In some texts the chanting of hymns is prescribed for the priests in general; but according to the special mention in the text of the Bhāllavins that the Adhvaryu is not to sing, he is left out. The idea conveyed (by these illustrations) is that just as in the cases of these kuśa etc., the special characteristic has to be borrowed from other texts, so also must "receiving" be combined with "rejection". For unless the special characteristic mentioned in one Vedic text, be accepted in another, it will lead to an option (alternativeness) everywhere; but that is improper where there is a way out. Hence it has been said in the Pūrva-Mīmāṁsā (Jai. Sū. X. viii. 15), "What is really meant is the ruling out of the other in conformity with the complementary passage, for if a simple negation be the meaning it will lead to alternativeness which is a defect”.footnote{It is enjoined that the mantra, “We also perform the sacrifice” is to be used in all the sacrifices; and it is also enjoined that in an Anuyāja this mantra is not to be used. Somebody may, however, conclude that since an Anuyāja is also a sacrifice, the mantra should be used there; and this will give rise to an alternativeness. The conclusion is that the injunction is not a simple negation, but a restriction—the mantra is to be used in all sacrifices other than an Anuyāja. Or—In connection with the Jyotiṣṭoma sacrifice it is enjoined; “The initiated man (dīkṣita) shall not offer any gift, shall not perform any sacrifice, shall not cook”. But this contradicts the injunction that “one has to perform the Agnihotra sacrifice as long as one lives.” Hence the meaning is not a simple negation in the first sentence, but rather “A man other than a dīkṣita shall perform the sacrifice etc.” By this interpretation, the optional use in either case is avoided.} (This is the first interpretation).
+</details>
+
 <details><summary>मूलम्</summary>
 
 विद्यास्तुत्यर्थत्वाच्च अस्योपायनवादस्य, कथमन्यदीये सुकृतदुष्कृते अन्यैरुपेयेते इति नातीवाभिनिवेष्टव्यम्। उपायनशब्दशेषत्वादिति च शब्दशब्दं समुच्चारयन् स्तुत्यर्थामेव हानावुपायनानुवृत्तिं सूचयति। गुणोपसंहारविवक्षायां हि उपायनार्थस्यैव हानावनुवृत्तिं ब्रूयात्। तस्मात् गुणोपसंहारविचारप्रसङ्गेन स्तुत्युपसंहारप्रदर्शनार्थमिदं सूत्रम्। कुशाच्छन्दस्तुत्युपगानवदिति उपमोपादानम्। तद्यथा — भाल्लविनाम् ‘कुशा वानस्पत्याः स्थ ता मा पात’ इत्येतस्मिन्निगमे कुशानामविशेषेण शाट्यायनिनाम् ‘औदुम्बराः कुशा’ इति विशेषवचनात् औदुम्बर्यः कुशा आश्रीयन्ते ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **विद्यास्तुत्य्-अर्थत्वाच्चास्योपायन-वादस्येति ।**  
 यद्यप्य् अन्यदीये अपि सुकृत-दुष्कृते अन्यस्य फलं प्रयच्छतः, यथा पुत्रस्य श्राद्धकर्म पितुस्तृप्तिं यथा च पितुर्वैश्वानरीयेष्टिः पुत्रस्य । नार्याश् च सुरापानं भर्तुर्नरकम् । तथाप्य् अन्यदीये अपि सुकृत-दुष्कृते साक्षाद् अन्यस्मिन् न सम्भवत इत्याशयेन शङ्का । फलतः प्राप्त्या स्तुतिर् इति परिहारः । गुणोपसंहार-विवक्षायामित्य् अपि न स्वरूपतः सुकृत-दुष्कृत-सञ्चाराभिप्रायम् ।
@@ -534,7 +677,68 @@ As in these parallel cases, so we have to proceed in the case under discussion a
 विद्या-गुणोपसंहार-प्रसङ्गतः स्तुति-गुणोपसंहारो विचारितः । प्रयोजनं चोपासके सौहार्दमाचरितव्यं न त्व-सौहार्दम् इति छन्द एवाच्छन्द आच्छादनादाच्छन्दो भवति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**न स्वरूपत इति ।**  
+संचार इत्यभिप्रायमितीतिशब्दोऽध्याहर्तव्यः ।  
+स्तुतिगुणेति ।  
+स्तुत्युपयोगी गुणः सुकृतदुष्कृतयोः परत्र संचारः , तदुपसंहारो विचारितो यद्यपि स नोपास्य इत्यर्थः ।  
+कुशशब्दो हि न स्त्रीलिङ्गः ; अस्त्री कुशमित्यमरसिंहेनानुशिष्टत्वाद् , अतस्तदविरोधेन सूत्रेण पदं छिनत्ति –
+
+**आच्छन्द इति ।**  
+आडुपसर्गस्यार्थमाह –  
+आच्छादनादिति ।  
+अनुष्ठातारं पापादाच्छादयतीति आच्छन्द इत्यर्थः । श्रूयते हि छादयन्ति हि वा एनं छन्दांसि पापत्कर्मण इति । अत्र समिधः कुशा इत्युच्यन्ते । औदुम्बरा इति विशेषणात्समिद्वाची कुशाशब्दोऽन्य एव स्त्रीलिङ्ग इति लिङ्गानभिज्ञानाद्वाचस्पतिः पदं चिच्छेदेति – केचित् । तदतिमन्दम् ; अनेकशब्दत्वस्यान्याय्यत्वात् । कुशसंबन्धात् समित्सु कुशशब्दस्य तु लाक्षणिकत्वोपपत्तेः , यज्ञसंबन्धादिव गार्हपत्ये इन्द्रशब्दस्य । यदि तु कस्यांचिछ्रुतावौदुम्बर्य इति प्रयोगः स्यात्तर्हि स छान्दसो भवेद्भाष्ये च तस्यानुकारमात्रम् । तस्मात् - पदवाक्यप्रमाणाब्धेः परं पारमुपेयुषः । वाचस्पतेरियत्यर्थेऽप्यबोध इति साहसम् ॥१॥  
+विकल्पपरिहारार्थं वाक्यस्य पर्युदासार्थत्वमाह –  
+तदेतदिति ।  
+अष्टदोषा विकल्पस्य , तदभावो नाडीषु इत्यत्र दर्शिताः ।  
+पर्युदासाधिकरणविषयमाह –  
+एवमिति ।  
+‘‘आश्रावयेति चतुरक्षरम् अस्तु श्रौषडिति चतुरक्षरं यजेति द्व्याक्षरं येयजामहे इति पञ्चाक्षरं द्व्यक्षरो वषट्कार एष वै’’ इति सप्तदशाक्षरो मन्त्रगणः प्रजापतित्वेन स्तूयते ; प्रजापतेरपि सप्तदशकलिङ्गशरीरसमष्टिरूपत्वात् । यज्ञे यज्ञेऽन्वायत्तोऽनुगत इत्यनारभ्यवादेन वाक्येन सर्वयज्ञेषु मन्त्रगणो विनियुक्तः । तत्र यदि नानुयाजेष्वित्ययं प्रतिषेधः तर्हि विधिप्रतिषेधसन्निपाताद्विकल्पः स्यात् ।  
+अथ पर्युदासः ततो विधेरेव वाक्यशेषः सन्ननुयाजातिरिक्तयागेषु येयजामहविधिपरः स्यात् , तदर्थं संशयमाह –  
+तत्रेति ।  
+ननु प्रतिषेधेऽपि कथं विकल्पप्राप्तिः ? प्रतिषेधेस्य प्रतिषेध्यं प्रति प्रबलत्वाद् भुजङ्गायाङ्गुलिर्न देयेतिवदिति शङ्कां निराकुर्वन्पूर्वपक्षमाह –  
+मा भूदित्यादिना ।  
+अर्थप्राप्तस्य भ्रमगृहीतविषयसौन्दर्यसामर्थ्यात् प्राप्तस्य शास्त्रीयेण निषेधेन विकल्पो मा भूत् ।  
+अत्र कारणमाह –  
+दृष्टं हीति ।  
+तात्कालिकश्रेयःसाधनत्वं प्रत्यक्षबोधितं , प्रतिषेधेन तु कालान्तरीयदुरितहेतुत्वं ज्ञाप्यत इति विषयभेदेन तुल्यार्थोपनिपाताभावान्न विकल्प इत्यर्थः ।  
+तर्हि कथं बाध्यबाधकभावस्तत्राह –  
+आयत्यां भविष्यत्काले दुःखतो बिभ्यतमिति ।  
+यदिदानीं प्रवृत्तस्य सुखं दृश्यते तत्तुल्यमेव चेद्दुःखं कालान्तरे भवेत् , तर्हि व्यर्थोऽयं प्रतिषेधः ; प्रवृत्तेर्दुःखकरत्ववन्निवृत्तेरपि सुखविगमे हेतुत्वात् । ततश्च दृष्टात्सुखादधिकं दुःखमस्तीति प्रतिषेधेन गमिते सत्यास्तिकानां प्रवृत्तेरुपरमात् प्रतिषेधस्य फलतो बाधकत्वमित्यर्थः ।  
+ननु कथं षोडशिग्रहणाग्रहणयोर्विकल्पः ? अकरणेऽपि क्रतूपकारसिद्धौ करणवैयर्थ्यादत आह –  
+तत्र हीति ।  
+उपकारभूमार्थिनोऽनुष्ठानमुपकारमात्रार्थिनोऽननुष्ठानमिति विकल्प इत्यर्थः ।  
+शास्त्रीयविधिनिषेधयोस्तुल्यबलत्वमित्यत्र जैमिनीयं सुत्रमुदाहरति –  
+तथाऽऽहेति ।  
+तुल्यहेतुत्वादिति प्रतिषेध्यप्राप्तेः प्रतिषेधस्य च तुल्यप्रमाणकत्वादित्यर्थः । तदेव दर्शयति – उभयं प्रवृत्तितत्प्रतिषेधरूपं शब्दलक्षणं शब्दप्रमाणकमित्यर्थः ।  
+शास्त्रीयत्वेऽपि विधिनिषेधयोः सामान्यविशेषविषयत्वेनातुल्यबलवत्वमाशङ्क्याह –  
+न च वाच्यमिति ।  
+यजतिषु यागेषु येयजामहकरणं यागसामान्यं यावद्विषयीकरोति तावन्निषेधोऽनुयाजे यागविशेष एव येयजामहानुष्ठानं निषेधति ।  
+निषिद्धे च विधेः सामान्यद्वारा विशेषसंक्रान्तिर्निरुध्यते इति न च वाच्यम् ; कुतः ? अत आह –
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+**समिध इति ।**  
+उद्गातॄणां प्रस्तावकर्मणि स्तोत्रसंख्यागणनार्था दारुशलाकाविशेषा इत्यर्थः ।  
+औदुम्बरा इति विशेषणादिति ।  
+अनेन शाट्यायनिशाखायां कुशशब्दः पुल्लिङ्ग इति सूचितम् । स्त्रीलिङ्गत्वे त्वौदुम्बर्य इति स्यात् ।  
+यदि तु कस्यांचिदिति ।  
+औदुम्बर्य इति भाष्यप्रयोगं दृष्ट्वा तदनुकार्य श्रुत्युन्नयनम् ।  
+पर्युदासाधिकरणविषयमाहेति ।  
+ननु – नदीक्षिताधिकरणसिद्धान्तसूत्रं भाष्यकारैः पठितं , तत्किमिति टीकाकारैः पर्युदासाधिकरणसिद्धान्तसूत्रमत्र पठितमापाद्य पर्युदासाधिकरणमनुक्रम्यते ? किमिति च तदनुमोदनमाचार्यैः क्रियते ? इत्थं हि नदीक्षिताधिकरणम् । दीक्षितो न जुहोतीति ज्योतिष्टोमप्रकरणाम्नातं वाक्यं क्रत्वर्थपुरुषार्थसाधारण्येन सर्वेषामपि होमानां प्रतिषेधकम् , अथवा क्रत्वर्थेषु प्रत्यक्षशिष्टान् विहायातिदेशप्राप्तानां क्रत्वर्थानां पुरुषार्थानां च होमानां प्रतिषेधकमिति पूर्वपक्षेऽप्यग्निहोत्रादिहोमानां स्वस्वविधिभिः क्रतुमध्ये कर्तव्यतया नदीक्षितवचनेनाकर्तव्यतया च पर्युदासाधिकरणपूर्वपक्षन्यायेन प्रतिषेधाङ्गीकारे विकल्पः स्यात् , तत्परिहाराय नदीक्षितवाक्यस्याग्निहोत्रादिवाक्यशेषत्वमभ्युपगम्य नञः पर्युदासवृत्तिराश्रयणीया , तेनादीक्षितो यावज्जीवमग्निहोत्रं जुहोतीत्यग्निहोत्रादिवाक्यानामर्थः संपद्यत इति। तदेव चाधिकरणं प्रदेशान्तरस्थवाक्यस्य प्रदेशान्तरस्थवाक्यशेषतायां प्रसाधनीयत्वेन प्रस्तुतायां दृष्टान्तत्वेनोदाहर्तुं युक्तं न पर्युदासाधिकरणमिति – चेत् , उच्यते ; नदीक्षितवाक्ये प्रतिषेधाश्रयणे वस्तुतो विकल्पो न प्रसज्यते ; होमनिषेधः क्रत्वर्थो होमः पुरुषार्थ इति विधिनिषेधयोर्विषयभेदात् । उभयोरपि क्रत्वर्थत्वेन विषयैक्ये हि षोडशिग्रहणाग्रहणरीत्या तयोरन्यतरस्य यस्य कस्यचित्परिग्रहेऽपि क्रतोः साद्गुण्याद्विकल्पो भवेत् , इह तु होमनिषेध एव क्रत्वर्थ इति होमपक्षे क्रतोर्वैगुण्याद्विकल्पस्य न प्रसक्तिः । कृत्वा चिन्तया तु तत् सूत्रं प्रवृत्तम् । यदि प्रतिषेधाश्रयणे विकल्पः प्रसज्यते , तदा नदीक्षितवाक्यस्याग्निहोत्रादिवाक्यशेषत्वमङ्गीकृत्यापि सुपरिहरणीयम् । किंचित्प्रकरणाम्नातस्यैकस्य शब्दस्य प्रदेशान्तरआम्नातानेकवाक्यशेषभावादपि पापीयान् विकल्प इति न्यायं व्युत्पादयितुम् । अतः पर्युदासाधिकरणपूर्वपक्षे एव वस्तुतो विकल्पप्राप्तिरिति तदधिकरणसिद्धान्तसूत्रमेवात्र पठितव्यमित्याशयेन टीकाकारैर्भाष्यमन्यथा कृतम् । आचार्यैश्च तदनुमोदितम् । भाष्यकाराणां त्वयमाशयः – प्रतिषेधपक्षे विकल्पो भवत्येव । अग्निहोत्राद्यनुष्ठाने सोमयागवैकल्यं तदननुष्ठाने यावज्जीवाग्निहोत्रसंकल्पवैकल्यमित्यन्यतरवैकल्याभ्युपगमेनाग्निहोत्रज्योतिष्टोमानुष्ठानस्य तयोर्विकल्पं विना गत्यन्तराभावात् । किंच चोदकप्राप्तक्रत्वर्थहोमप्रतिषेधे पर्युदासाधिकरणपूर्वपक्षन्यायेन प्रत्यक्षशिष्टहोमप्रतिषेधे च चतुर्विंशन्मन्त्रतत्प्रतिषेधन्यायेनानिवार्यो विकल्पः । यदि च विकल्पप्रसक्त्यभावेऽपि प्रदेशान्तरस्थवाक्यशेषभावेन तदन्वयादपि विकल्पः पापीयानिति न्यायव्युत्पादनार्थं नदीक्षिताधिकरणं स्यात् , तदा सुतरां तदधिकरणसूत्रोदाहरणं प्रकृतोपयोगि ; प्रदेशान्तरस्थानां कुशाछन्दःस्तुत्युपगानविशेषवाक्यानां हानोपादानोभयविषयवाक्यस्य च प्रदेशान्तरस्थवाक्यशेषभाव एव युक्तो न विकल्प इत्युपपादयितुं खलूदाहरणमन्विष्यत इति। ननु "न तौ पशौ करोती"त्यर्थवाद इति टीकोक्तमयुक्तम् ; पूर्वमीमांसकैः खल्वपूर्वे चार्थवादः स्या (जै. भ. १० पा. ८ सू. ५) दित्यधिकरणे "न तौ पशौ करोती"ति पशावाज्यभागयोः, प्रतिषेधार्थः न तु दार्शपौर्णमासिकाज्यभागस्तुत्यर्थोऽनुवादः ; पशावाज्यभागप्रतिषेधस्याप्राप्तत्वात् , अधिकरणं तु न सोमेऽध्वर इत्येतद्विषयम् । तदित्थम् । अयं प्रतिषेधोऽर्थवादो वेति संशये सोमाङ्गेषु दीक्षणीयादिषु चोदकप्राप्तयोराज्यभागयोरयं प्रतिषेधः "तस्यैकशतं प्रयाजानूयाजा" इत्यत्र दीक्षणीयाद्यङ्गानां प्रयाजानूयाजानामिव तथाभूतयोराज्यभागयोरपि सोमसंबन्धित्वेन कीर्तनोपपत्तेरिति प्राप्ते तथा सति “न तौ पशौ करोती”त्येतद्वैयर्थं स्यात् ; न सोमेऽध्वर इत्यत एव दीक्षणीयादिवत्सोमाङ्गे अग्नीषोमीयपशौ तद्विकृतिषु सवनीयादिषु चाज्यभागप्रतिषेधलाभात् । अतस्तौ न पशावित्यस्यायं प्रतिवस्तूपमाविधया दृष्टान्तसमर्पणेन स्तुत्यर्थोऽर्थवाद इति।  
+तस्मादयुक्तं "न तौ पशावि"त्यस्य टीकोक्तमर्थवादत्वमित्याशङ्क्याह –  
+तथा क्वचित्पशुप्रकरणेऽपीति ।  
+अयमाशयः – न तौ पशौ करोतीति पशुप्रकरणेऽपि किंचिद्वाक्यं टीकाकारैर्दृष्टमस्ति , तस्याज्यभागवर्ज्यं प्रकृतिवत्कुर्यादिति पर्युदासकृत्त्या प्रकृतिवच्छब्दशेषत्वेनान्वये सति तल्लब्धस्य पशावाज्यभागाभावस्यानुवादो न तौ पशाविति न सोमे इति सोमे नित्यप्राप्तस्य तदभावस्यानुवादः ।  
+उभयमपि विधेयाज्यभागस्तुत्यर्थमिति ।  
+एवं च प्रतिषेधपक्षे पशावाज्यभागयोर्विकल्पः , पर्युदासपक्षे नित्यमेव वर्जनमिति विशेषः । यद्यपि दर्शपूर्णमासप्रकरणाम्नातस्यैव "न तौ पशा"वित्यस्य प्रकरणादुत्कृष्टस्य पर्युदासवृत्त्या पाशुकप्रकृतिवच्छब्दशेषत्वं वक्तुं शक्यम् , प्राभाकरैरपि पर्युदासपक्षं समर्थयमानैस्तथैवोक्तम् ; तथापि टीकोक्तमनुवादत्वं पशुप्रकरणे तथाभूतं वाक्यं विना न निर्वहतीति तत्सद्भावोङ्गीकृतः ॥  
+अवधूतेति ।  
+लोके त्यक्तसकलकर्माणमवधूतमाहुः । तत्र धूननस्य त्यागार्थत्वं प्रसिद्धमित्यर्थः । यद्यप्यवधूतशब्दस्योक्तार्थपरतायामवधूतकर्मेति प्रयोक्तव्यम् ; तथापि विभक्तधनेषु भ्रातृषु विभक्ता भ्रातर इतिवद्गम्यमानत्वादुत्तरपदस्याप्रयोगः । धातूनां निर्दिष्टार्थव्यतिरेकेणाप्यर्थान्तरसद्भावे शाब्दिका ज्ञापकमाहुः । धातुपाठे कुर्द खुर्द गुर्द गुद क्रीडायामेवेत्येवकारः पठ्यते , स धात्वन्तराणां धातुपाठे निर्दिष्टादर्थान्तरमप्यस्तीति ज्ञापयति ; अन्यथाऽर्थनिर्देशादेव क्रीडामात्रार्थत्वसिद्धेरेवकारवैयर्थ्यादिति ॥२६॥  
+इति पञ्चदशं हान्यधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **विद्या-स्तुत्य्-अर्थत्वाच् चेति ।**  
 नन्वमूर्तयोः पुण्य-पापयोः उपादानस्यासंभवाद् अनुपसंहार इत्य् अत आह -  
@@ -561,7 +765,7 @@ As in these parallel cases, so we have to proceed in the case under discussion a
 कुशा उद्गातृणां स्तोत्र-गणनार्थाः शलाका दारुमय्यः, भो कुशाः, यूयं वानस्पत्याः वनस्थ-महा-वृक्षो वनस्-पतिः तत्-प्रभवाः स्थ ता इत्थं-भूता यूयं मा पात मां रक्षतेति यजमान-प्रार्थना । अत्र ता इति स्त्री-लिङ्ग-निर्देशादौदुम्बर्य इति भाष्याच् च शलाकासु कुश-शब्दस्य स्त्रीत्वं मन्तव्यं दर्भ-विषयस्य न स्त्रीत्वं, अस्त्री कुशमित्य्-अनुशासनात् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **विद्येति ।**  
 ननु श्रुत्य्-अन्तर-श्रुतम् अप्य् उपायनं न हानावुपसंहर्तव्यं परकीय-सुकृत-दुष्कृतोपादानस्य परेण कर्तुम् अशक्यत्वात् , तत्राह -  
@@ -590,6 +794,11 @@ As in these parallel cases, so we have to proceed in the case under discussion a
 तद् इदम् उपमानं यथा तथा व्याख्येयम् इति प्रतिज्ञाय कुशादृष्टान्तं व्याचष्टे -  
 भाल्लविनाम् इति ।  
 भोः कुशाः शङ्कवः, यूयं वानस्पत्या वनस्-पति-प्रभावाः स्थ भवथ ता मा मां पात रक्षतेति यजमानस्य वचनम् । औदुम्बरा इति श्रुतेर् दर्भ-विषय-कुश-शब्दस्यास्त्रीत्वम् । अत एवास्त्री कुशमित्य् अमरसिंहेनानुशिष्टम् । औदुम्बर्य इति भाष्यात् कुश-शब्दस्य शङ्कु-विषयस्य स्त्रीत्वम् अपीति विवेक्तव्यम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+१५ प्रकटार्थविवरणम् स्तुतिमात्रमित्याशङ्कयाह - उपायनशब्देति ॥ उपायनस्य शेषत्वादिति वक्तव्ये शब्दशब्दोच्चारणात् स्तुत्यर्थत्वमेव सूत्रकारस्याभिमतमित्यर्थः । शाखान्तरगतोऽपि विशेषः शाखान्तरेऽप्याश्रयणीय इत्यत्र कुशादृष्टान्तं व्याचष्टे - तद्यथेति ॥ भोः कुशांः यूयं वानस्पत्या वनस्पतिप्रभवाः स्थ भवत । ता मा २० मां पात रक्षतेत्यर्थः ॥ औदुम्बर्यः कुशा इति ॥ समित् [समिद्वाचि] कुशाशब्दस्य स्त्रीलिङ्गत्वापरिज्ञानात् ऽछन्द एवाच्छन्दःऽ इति पदं चिच्छेद वाचस्पतिः। छन्दोदृष्टान्तं व्याचष्टे - यथा चेति ॥ "पञ्च दशाक्षरादीनि देवच्छन्दांसि; नवाक्षरादीनि आसुराणि; तेषां क्वचिन्नवाक्षरमसुराणामपच्छन्द आसीत् सप्ताक्षरं परमम्" इत्यादौ छान्दोग्ये पौर्वापर्यविशेषाभावे पैङ्ग्याम्नानाद्विशेषनिश्चय इत्यर्थः । २५ स्तुतिं विवृणोति - यथा च षोडशीति ॥ अतिरात्रे षोडशिनः पात्रविशेषस्य
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -624,12 +833,19 @@ The passages about the shaking (off) can be viewed as giving rise to a different
 The pūrvapaksha will in that case have to be established in the following manner. Shaking (dhū) here does not mean 'getting rid of,' since the root 'dhū' according to grammar means shaking in an intransitive sense or trembling; of flags streaming in the wind we say, for instance, 'the flags are shaking' (dodhūyante). We therefore take the word in the same sense in the passages under discussion and understand by the 'trembling' of the good and evil deeds the fact of their not meeting, for a certain time, with their results.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Or the alternative interpretation is this: With regard to these very texts about “(vidhūnana) shaking”, the point to be considered is whether by this mention of “shaking” is conveyed the idea of rejection (i.e. shaking off) of good and evil or something else.
+
+Opponent: As to that, the conclusion to be drawn is that the verb “to shake (dhū)” does not mean rejection, since grammar says that the root dhūñ is used in the sense of fluttering, as it is seen in such expressions as, “The tips of the flags flutter”, when the tips of the flags are moved by wind. Hence by vidhūnana is meant causing disturbance, and that disturbance means the prevention of good and evil results from their fruition, they being kept in abeyance for some time.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा च क्वचित् देवासुरच्छन्दसामविशेषेण पौर्वापर्यप्रसङ्गे, देवच्छन्दांसि पूर्वाणीति पैङ्ग्याम्नानात्प्रतीयते। यथा च षोडशिस्तोत्रे केषाञ्चित्कालाविशेषप्राप्तौ, ‘समयाध्युषिते सूर्ये’ इत्यार्चश्रुतेः कालविशेषप्रतिपत्तिः। यथैव च अविशेषेणोपगानं केचित्समामनन्ति विशेषेण भाल्लविनः — यथा एतेषु कुशादिषु श्रुत्यन्तरगतविशेषान्वयः, एवं हानावप्युपायनान्वय इत्यर्थः। श्रुत्यन्तरकृतं हि विशेषं श्रुत्यन्तरेऽनभ्युपगच्छतः सर्वत्रैव विकल्पः स्यात्। स च अन्याय्यः सत्यां गतौ। तदुक्तं द्वादशलक्षण्याम् — ‘अपि तु वाक्यशेषत्वादितरपर्युदासः स्यात्प्रतिषेधे विकल्पः स्यात्’ (जै॰सू॰ १०-८-१५) इति ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **यथैव चाविशेषेणोपगानम् इति ।**  
 ऋत्विज उपगायन्तीत्य् अविशेषेणोपगानम् ऋत्विजाम् । भाल्लविनस्तु विशेषेण नाध्वर्युरुपगायतीति । तदेतस्माद् भाल्लविनां वाक्यमृत्विज उपगायन्तीत्येतच् छेषं विज्ञायते । एतद् उक्तं भवति - अध्वर्यु-वर्जिता ऋत्विज उपगायन्तीति । कस्मात् पुनर् एवं व्याख्यायते ।
@@ -648,7 +864,60 @@ The pūrvapaksha will in that case have to be established in the following manne
 स चान्याय्य इति शेषः । एवं किल श्रूयते “एष वै सप्तदशः प्रजापतिर् यज्ञे यज्ञे ऽन्वायत्त” इति । ततो नानुयाजेषु येयजामहं करोतीति । तद् अत्रानारभ्य कञ्चिद्यज्ञं यज्ञेषु येयजामह-करणम् उपदिष्टम् । तद् उपदिश्य चाम्नातं नानुयाजेष्व् इति । तत्र संशयः किं विधि-प्रतिषेधयोर् विकल्प उत पर्युदासो ऽनुयाज-वर्जितेषु येयजामहः कर्तव्य इति । मा भूदर्थ-प्राप्तस्य शास्त्रीयेण निषेधे विकल्पः । दृष्टं हि तादात्विकीमस्य सुन्दरतां गमयति नायतौ दोषवत्तां निषेधति । तस्य तत्रौदासीन्यात् । निषेध-शास्त्रं तु तादात्विकं सौन्दर्यम् अबाधमानम् एव प्रवृत्त्य्-उन्मुखं नरं निवारयद् आयत्याम् अस्य दुःखफलत्वमवगमयति । यथाह “अकर्तव्यो दुःखफलः” इति । ततो रागतः प्रवृत्तमप्यायत्यां दुःखतो बिभ्यतं पुरुषं शक्नोति निवारयितुम् इति बलीयान् शास्त्रीयः प्रतिषेधो रागतः प्रवृत्तेर् इति न तया विकल्पम् अर्हति । शास्त्रीयौ तु विधिनिषेधौ तुल्य-बलतया षोडशिग्रहणवद् विकल्प्येते । तत्र हि विधि-दर्शनात् प्रधानस्योपकारभूयस्त्वं कल्प्यते । निषेध-दर्शनाच् च वैगुण्ये ऽपि फल-सिद्धिर् अवगम्यते । तथाह “अर्थ-प्राप्तवदिति चेन्न तुल्यत्वाद् उभयं शब्द-लक्षणं” इति । न च वाच्यं यावद् यजतिषु येयजामह-करणं यावद् यजति-सामान्य-द्वारेणानुयाजं यजति-विशेषमुपसर्पति तावद् अनुयाजगतेन निषेधेन तन्-निषिद्धम् इति शीघ्र-प्रवृत्तेः सामान्य-शास्त्राद् विशेष-निषेधो बल-वानिति । यतो भवत्व्-एवंविधिषु ब्राह्मणेभ्यो दधि दीयतां तक्रं कौण्डिन्यायेति । तत्र तक्र-विधिर् न दधि-विधिम् अपेक्षते प्रवर्तितुम् इह तु प्राप्ति-पूर्वकत्वात् प्रतिषेधस्य येयजामहस्य चान्यतो ऽप्राप्तेस् तन्-निषेधेन निषेध-प्राप्त्यै तद् विधिर्-अपेक्षणीयः । न च सापेक्षतया निषेधाद् विधिर् एव बलीयानित्य-तुल्य-शिष्टतया न विकल्पः किन्तु निषेधस्यैव बाधनम् इति साम्प्रतं, तथा सति निषेध-शास्त्रं प्रमत्त-गीतं स्यात् । न च तद् युक्तं तुल्यं हि साम्प्रदायिकम् । न च न तौ पशौ करोतीतिवद्-अर्थ-वादता । असमवेतार्थत्वात् । पशौ हि नाज्यभागौ स्त इत्युपपद्यते । न चात्र तथा येयजामहाभावः, यजतिषु येयजामह-विधानात् । अनुयाजानां च तद् भावात् । न च पर्युदासस् तदा ननुयाजेष्व् इति, कात्यायनमतेन नियम-प्रसक्तेः । तस्माद् विहित-प्रतिषिद्धतया विकल्प इति प्राप्तम् । एवं प्राप्त उच्यते उक्तं षोडशिग्रहणयोर् विकल्प इति । नहि तत्रान्या गतिर् अस्ति । तेनाष्ट-दोष-दुष्टो ऽपि विकल्प आस्थीयते पक्षे ऽपि प्रामाण्यान् मा भूत् प्रमत्त-गीततेति । इह तु पर्युदासेनाप्य् उपपत्तौ सम्भवन्त्यामन्याय्यं विकल्पाश्रयणम् अयुक्तम् । एवं हि तदा नञः सम्बन्धो ऽननुयाजेषु यजतिष्वनुयाज-वर्तितेषु येयजामहः कर्तव्य इति । किमतो यद्य् एवम् । एतदतो भवति - नानुयाजेष्वित्येतद् वाक्यमपरिपूर्णं साकाङ्क्षं पूर्व-वाक्यैक-देशेन सम्भन्त्स्यते यद् एतद् येयजामहङ् करोतीत्य् एतन् नानुयाजेषु यावद् उक्तं स्याद् अनुयाज-वर्जितेष्व् इति तावद् उक्तं भवति नानुयाजेष्व् इति । तथाच यजिति-विशेषणार्थत्वाद् अननुयाज-विधिर् एवायम् इति प्रतिषेधाभावान्न विकल्पः । न चाभियुक्ततर-पाणि-निविरोधे कात्यायनस्या सद्वादित्वं नित्य-समास-वादिनः सम्भवति । स हि विभाषाधिकारे समासं शास्ति । तस्माद् अनुयाज-वर्जितेषु येयजामह-विधानम् इति सिद्धम् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**यत इति ।**  
+विध्योर्हि सामान्यविशेषविषययोर्विधिर्बलवान् ; परस्परं निरपेक्षत्वाद् , निषेधस्तु विधिप्राप्तं निषेधद् विशेषविषयोऽपि न विधेरधिकबलः ; प्राप्तिसापेक्षत्वेन विध्युपजीवित्वादित्यर्थः ।  
+तर्हि विधिरेव निषेधेनोपजीव्यत्वात्प्रबलः स्यात् , तथा च कथं विकल्पावकाशस्तत्राह –  
+न च सापेक्षतयेति ।  
+अनन्यगतिकत्वान्निषेधस्य विधिना तुल्यबलत्वं कल्प्यमित्यर्थः ।  
+ननु नानन्यगतित्वमर्थवादत्वेन गतिसंभवादित्याशङ्क्याह –  
+न च न ताविति ।  
+तावाज्यभागौ पशौ न करोति इति दर्शपूर्णमासयोः श्रूयते । तथा क्वचित्पशुप्रकरणेऽपि । पशुप्रकरणस्थं तु वाक्यमतिदेशवाक्यं प्रति शेषत्वेन पर्युदासः यत्प्रकृतिवत्पशौ कर्तव्यं तदाज्यभागवर्जमिति । दर्शपूर्णमासप्रकरणगतं तु वाक्यं ज्योतिष्टोमगतद्वादशोपसत्तावाक्यवत् पशुगताज्यभागाभावानुवादद्वारेणार्थवादः । पशावप्याज्यभागौ न क्रियेते । तौ पुनर्दर्शपूर्णमासयोः क्रियेते । तस्मात्प्रशस्तौ दर्शपूर्णमासाविति । नैवमिहार्थवादः ।  
+हेतुमाह –  
+असमवेतेति ।  
+उदाहरणे तु समवेतार्थत्वेन वैषम्यमाह –  
+पशौ हीति ।  
+उपपद्यतेऽर्थवादतेत्यनुषङ्गः ।  
+असमवेतार्थत्वादित्येतद्विवृणोति –  
+न चात्रेति ।  
+अस्तु तर्हि पर्युदासत्वं गतिर्नेत्याह –
+
+**न च पर्युदास इति ।**  
+नानुयाजेष्वित्ययं यदि पर्युदासः स्यात्तदा सुबन्तेन नञो योगात्समासः स्यात्कात्यायनेन समासनियमस्य स्मृतत्वादित्यर्थः ।  
+न हि तत्रान्येति ।  
+विधिनिषेधयोरुभयोरपि विशेषनिष्ठत्वान्न पर्युदाससंभव इत्यर्थः ।  
+ननु पर्युदासेऽपि किमिति न विकल्पः स्यात् ? अनुयाजवर्जितेष्वित्युक्ते येयजामहस्यानुयाजविच्छेदप्रतीतेः सामान्यविधिना च संबन्धप्रतीतेरिति शङ्कते –
+
+**किमत इति ।**  
+परिहरति –  
+एतदिति ।  
+अनुयाजव्यतिरिक्तेष्वित्युक्ते के त इति न ज्ञायन्ते ततोऽपर्यवसितं वाक्यं येऽनुयाजादन्ये ते यागा इति पर्यवसातुं पूर्ववाक्यमपेक्षते , न पृथक् पर्यवस्यतीति न विकल्प इत्यर्थः ।  
+नन्वनुयाजवर्जितेष्वित्युक्ते वर्जनाभिधानान्निषेधत्वमिति , नेत्याह –  
+तथा चेति ।  
+पूर्ववाक्ये येयजामहं प्रति शेषत्वेन बोधितानां यागानामननुयाजत्वं विशेषणमज्ञातमनेन ज्ञाप्यत इति विधिशेषत्वान्न प्रतिषेधतेत्यर्थः ॥  
+अमृर्तयोः सुकृतदुष्कृतयोश्चालनाऽनुपपत्तेः पूर्वपक्षासम्भवमाशङ्क्य सिद्धान्तेऽपि साम्यमाह –  
+यथा हीति ।  
+ननूपायनं च विधूननं च यत्र कौषीतक्यादौ श्रूयते , तत्रोपायनसिद्ध्यर्थं हानमन्यत्र सञ्चार इति वक्तव्यं , तद्वदन्यत्राप्यस्तु , तत्राह –  
+यत्र विधूननमात्रमिति ।  
+ननु विधूननशब्दस्य लाक्षणिकत्वाविशेषे किमिति फलारम्भाच्चालनमेव लक्ष्यते ? न पुनरन्यत्र संचार इति , तत्राह –  
+कल्पनागौरवेति ।  
+अमूर्तयोः सुकृतदुष्कृतयोः स्वाश्रयादपसरणमन्यत्र चावस्थानमिति विरुद्धार्थद्वयलक्षणात् स्वाश्रयस्थयोरेव तयोः फलात् प्रधावनं लघुत्वाल्लक्षणीयमित्यर्थः ।  
+उपायनसन्निधौ श्रुतौ विधूननशब्दस्तावत्त्यागं लक्षयति , ततोऽन्यत्रापि केवलविधूननशब्दश्रुतौ प्रवृत्तत्वात् सैव लक्षणा बुद्धिस्था भवतीति न स्वफलाच्चालनलक्षणा , तस्या निवृत्तत्वादित्याह –  
+यत्र तावदिति ।  
+ननु क्वचिद्येन शब्देन योऽर्थो लक्षितः स एव तस्यान्यत्राप्यर्थ इति न नियतं , न ह्यग्निरधीत इत्यत्र माणवको लक्षित इत्यग्निर्ज्वलतीत्यत्रापि तदर्थता , अत आह –  
+एवं हीति ।  
+यदि केवलविधूननशब्दश्रवणे चालनमर्थो लभ्येत , तर्हि प्रयोगान्तरे प्राप्तो लाक्षणिकार्थो न परिगृह्येत , न त्वेतदस्तीति प्राप्तत्याग एव लक्ष्यत इत्यर्थः ।  
+नन्वस्मिन्पक्षे कल्पनागौरवमुक्तमत आह –  
+न च प्रामाणिकमिति ।  
+प्रवृत्तस्य लक्ष्यार्थस्य प्रयोगान्तरेऽपि बुद्धौ सन्निधानं प्रमाणं , तत आयातं प्रामाणिकम् ।  
+ननु चालने मुख्यो विधूननशब्दस्त्यागे तु गौण इति , नेत्याह –  
+प्राचुर्येणेति ।  
+अवधूत इत्यादौ त्यागे धुनोतेः प्रयोगदर्शनादित्यर्थः । अश्वो यथा जीर्णानि रोमाणि विधुनुते त्यजत्येवं पापं विधूय यथा चन्द्रो राहोर्मुखात्प्रमुच्य भास्वरो भवति ; एवं धूत्वा शरीरं स्वच्छो भूत्वा ब्रह्मलोकमभिसम्भवामि प्राप्नोमीत्यन्वयः । कृतः सिद्धः न पुनरपूर्वपुण्योपचयेन साध्य आत्मा यस्य स कृतात्मा कृतकृत्य इत्यर्थः । ब्रह्मैव लोको ब्रह्मलोकः ॥२‍६॥  
+इति पञ्चदशं हान्यधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **यथा चेति ।**  
 छन्दो दृष्टान्तं व्याचष्टे -  
@@ -676,7 +945,7 @@ The pūrvapaksha will in that case have to be established in the following manne
 ज्योतिष्टोम-प्रकरणे 'दीक्षितो न जुहोति', इति श्रुतं 'यावज् जीवम् अग्निहोत्रं जुहुयात्' इति चान्यत्र श्रुतं तत्र यदि न दीक्षित-वाक्यं होम-प्रतिषेधकं स्यात् तदा क्रत्वर्थत्वान्निषेधो ऽनुष्ठेयः, यावज्-जीव-विधिना होमो वानुष्ठेय इति विकल्पः स्यात्, स चान्याय्यः । अपि तु यावज्-जीव-वाक्यं प्रति न दीक्षित-वाक्यस्य शेषत्वान् नकार इतर-पर्युदासार्थकः स्याद्दीक्षितान्यलक्षकः स्यात्, न होम-प्रतिषेधकः, तस्माद् अदीक्षितो यावज्-जीवं जुहुयाद् इत्य् एक-वाक्यतेति न दीक्षिताधिकरण-सिद्धान्त-सूत्रार्थः । अत्र भगवत्-पादैः सूत्रम् एव पठितं, मिश्रैस् तु पर्युदासाधिकरण-सिद्धान्त-सूत्रं 'अपि तु वाक्य-शेषः स्याद् अन्याय्यत्वाद् विकल्पस्य विधीनाम् एक-देशः स्यात्' इति स्थितमत्रार्थतः पठितमित्य् उक्तं तच्-चिन्त्यम् । सूत्रार्थस्तु यज्ञ-मात्रे येयजामहे इति प्रयोक्तव्यम् इति श्रुतं, नानुयाजेषु येयजामहं करोतीत्यपि श्रुतं, तत्र नकारस्य निषेधकत्वेऽप्यतिरात्रे षोडशिग्रहणाग्रहणयोर् इवानुयाजेषु यज्ञत्वाविशेषात् प्रयोक्तव्यं निषेधान्न प्रयोक्तव्यम् इति विकल्पः स्यात्, तस्यान्याय्यत्वात्येयजामह-विधेर् एव नानुयाज-वाक्यम् एक-देशः स्यात्, पर्युदास-वृत्त्या विधि-वाक्य-शेषः स्याद् इति यावत् । तथा चानुयाज-भिन्नेषु यागेषु येयजामह इति प्रयोक्तव्यमित्य् एक-वाक्यतेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यथा चेति ।**  
 छन्दो दृष्टान्तं व्याचष्टे -  
@@ -730,6 +999,18 @@ The pūrvapaksha will in that case have to be established in the following manne
 एष वै सप्तदशः प्रजापतिर् यज्ञम् अन्वायत्त इत्य् उपक्रम्याश्रावयेति चतुर्-अक्षरम् अस्तु श्रौषडिति चतुर्-अक्षरं यजेति द्व्यक्षरं ये यजामह इति पञ्चाक्षरं द्व्यक्षरे वषट्कार इति सप्त-दशाक्षरं मन्त्र-गणं सप्त-दशक-लिङ्ग-देह-समष्टि-रूप-प्राजपतित्वेन स्तुत्वा यज्ञे यज्ञे ऽन्वायत्तो ऽनुगत इत्य् अनारभ्यवादेन सर्व-यज्ञेषु मन्त्र-गणो विनियुक्तः । तत्र च यज्ञेषु येयजामह-करणम् उक्त्वा नानुयाजेष्व् इति श्रुतम् । तत्र नानुयाजेष्व् इतिनिषेधाद् विधि-निषेध-संनिपाताद् विकल्पो वा स्यात्पर्युदासेनानुयाजं वर्जयित्वेतरेषु यजतिषु येयजामहः कर्तव्य इति वाक्य-शेषः सन् विधिर् एव वेति सन्देहे विधि-निषेधयोः शास्त्रीयतया तुल्य-बलवत्त्वेन षोडशिग्रहणाग्रहणवद् विकल्पे प्राप्ते सिद्धान्तितम् अपि त्विति । नानुयाजेष्व् इत्य् अयं न निषेधो ऽपि तु येयजामह-करण-विधेर् वाक्य-शेषः सन् पर्युदासः स्यान् निषेधे तु विकल्पो भवेत्तस्यान्याय्यत्वाद्येयजामह-करण-विधीनां नानुयाजेष्व् इति पर्युदासः सन्नेक-देशः स्याद् अतः षोडशि-ग्रहणाग्रहणयोर् अगत्या विकल्पे ऽपि प्रकृते प्रर्युदासेनोपपत्तौ तद् अभावाद् अनुयाज-वर्जितेषु यजतिषु येयजामहः कर्तव्य इति विधिरेवायमित्यर्थः ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+तत्र पूर्वपक्षः - युक्तं ऽ यजतिषु ये यजामहं करोति नानुयाजेष्विऽ ति वाक्ये यजतिपदैकवाक्यतया ऽनानुयाजेष्वि ऽ त्यस्य पर्युदासपरत्वम्, इह तु यावज्जीवादिवाक्येनैतेषां निषेधानाम् एकवाक्यताया अक्लृप्तत्वान्न पर्युदासाश्रयणं युज्यते, तस्मात् प्रतिषेधा इति। सिद्धान्तस्तु - तथासति विकल्पस्स्यात् । उपदेशातिदेशाभ्यां क्रत्वर्थतया विहितत्वादेनेन वचनेन क्रतावेव निषेधाच्च स मामूदिति दूरस्थेनापि ऽअग्निहोत्रं जुहोतीऽ त्यादिवचनेन एकवाक्यतां प्रकल्प्य पर्युदासवृत्तिरेवाश्रयणीयेति । ननु, नात्र विकल्पः प्रसरति । यदि हि क्रत्वर्थानामेवायं प्रतिषेध इति कल्प्येत, तदा खलु विकल्पस्स्यात् । अयं तु पुरुषार्था ये अग्निहोत्रहोमादयः क्रतुकालेऽपि यावज्जीवादिवाक्येन प्राप्ताः , तेषां प्रतिषेधः । तथा च भिन्नविषयत्वान्न विकल्पः । अपि तु पुरुषार्थहोमविधायकतया क्रतोर्बहिरपि सावकाशानामग्निहोत्रादिवाक्यानां क्रतुवैगुण्यापादका यागदानहोमादयः पुरुषार्थाः इत्येवं बोधयता निरवकाशेन निषेधेन बाध एव । अतः प्रतिषेधपक्षे यदि विकल्पस्स्यात्तर्हात्रापि दूरस्थवाक्यैकवाक्यतया पर्युदासवृत्तिरेव ज्यायसीति कृत्वाचिन्तापरमिदमधिकरणमित्याहुः । तन्नयोजनं दूरस्थितवाक्यैकवाक्यताकल्पनमपेक्ष्याष्टदोषदुष्टो विकल्पः पापीयानिति न्यायव्युत्पादनम् । अयं च जैमिनिसूत्रार्थः- अपित्विति पूर्वपक्षव्यावृत्तिः । ऽदीक्षितो न जुहोतीऽत्यादिवाक्यस्य ऽयावज्जीवमग्निहोत्रं जुहोतीऽत्यादिवाक्यशेषत्वादितरस्य दीक्षितस्य पर्युदासो व्यावृत्तिस्स्याददीक्षितो यावज्जीवं जुहुयादिऽति प्रतिषेधपक्षे यतो विकल्पो भवेदिऽति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् ग्रहणे यदङ्गभूतं स्तोत्रं तत्कस्मिन्काले गेयमिति छन्दोगानां विशेषाश्रवणात् कालविशेषाप्राप्तौ सूर्ये समयाध्युषिते सूर्योदयसमीपं इति कालविशेषप्रतीतिः, ऋचोऽधीयत इत्यार्चाः, तदीयश्रुतेर्भवतीत्यर्थः । उपगानं विवृणोति-यथैव चेति ॥ “ऋत्विज उपगायन्ति” इत्यविशेषेण; “नाध्वर्युंरुपगायति” इति विशेषेणार्धाने इदानीं विवक्षितांशमाह-यथैतेष्विति ॥ विपक्षे दोषमाह-श्रुत्यन्तरकृतं हीति ॥ सत्यां गतौ विकल्पो न न्याय्योऽष्टदोषदुष्टत्वात् अगतिकागतिन्यायेन व्रीहियववाक्ययोस्तदाश्रयणम् । तथा हि-यदा “व्रीहिभिर्यजेत” इति वाक्यमाश्रीयते तदा “यवैर्यजेत” इत्यस्य इष्टप्रामाण्यत्यागः, अनिष्टेऽप्रामाण्योपादानम्, कदाचित्तस्यापि प्रामाण्योपादाने परित्यक्तोपादानम्, उपात्तत्यागश्चेति एकस्मिन्वाक्ये चत्वारो दोषाः । एवमितरत्रापीति । तदुक्तम्“एवमेषोऽष्टदोषोऽपि यद्व्रीहियववाक्ययोः । विकल्प आश्रितस्तत्र गतिरन्या न विद्यते ॥” इति । विकल्पपरिहाराय श्रुत्यन्तरगतो विशेषः समाश्रयणीय इत्येतद्द्वादशाध्याय्यां मीमांसायामप्युक्तमित्याह-तदुक्तमिति ॥ “नानूयाजेषु येयजामहं
+
+करोति” इत्यत्र निषेधपर्युदासयोः संशये सिद्धान्तितम्—नायं प्रतिषेध इति । स विकल्पः स्याद्यजतिषु येयजामहकरणस्य विहितत्वात्, षोडशिग्रहणाग्रहणवत् । स च सत्यां गतौ न न्याय्यः; अपि तु येयजामहकरणविधेः वाक्यशेषत्वात् इतरेषामनूयाजानां पर्युदासः स्यात् अनूयाजवर्जीतेषु यजतिषु येयजामहः कर्तव्यः इति विधिः परिपूर्णो भवतीत्यर्थः ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 सिलविडङ्गळिल् तेवच्चन्दस् असुरच्चन्दस् इवैगळुक्कु पॊदुवाय् मुऩ्बिऩ् ऎऩ्ऱु एऱ्पडुम् पोदु “तेवच्चन्दस्कळ् मुन्दिऩवै” ऎऩ्ऱु पैङ्गिग ळुडैय वेदत्तिलिरुन्दु तॆरिगिऱदु, ऎऩ्बदुबोल,
@@ -778,14 +1059,14 @@ To this pūrvapaksha we make the following reply. The word 'shaking' has to be t
 अथवा एतास्वेव विधूननश्रुतिषु एतेन सूत्रेण एतच्चिन्तयितव्यम् — किमनेन विधूननवचनेन सुकृतदुष्कृतयोर्हानमभिधीयते, किं वा अर्थान्तरमिति। तत्र च एवं प्रापयितव्यम् — न हानं विधूननमभिधीयते, ‘कम्पने’ इति स्मरणात् , ‘दोधूयन्ते ध्वजाग्राणि’ इति च वायुना चाल्यमानेषु ध्वजाग्रेषु प्रयोगदर्शनात्। तस्मात् चालनं विधूननमभिधीयते। चालनं तु सुकृतदुष्कृतयोः कञ्चित्कालं फलप्रतिबन्धनात् — इत्येवं प्रापय्य, प्रतिवक्तव्यम् —
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 वर्णकान्तरम् आह –  
 अथवैतास्विति ।  
 यथा हि सुकृत-दुष्कृतयोर् अमूर्तयोः कल्पनं नाञ्जसं मूर्त्य्-अनुविधायित्वात् कम्पस्य । तथान्यदीययोर् अन्यत्र सञ्चारोऽप्यनुपपन्नो ऽमूर्तत्वाद् एव । तस्माद् यत्र विधूनन-मात्रं श्रुतं तत्र कम्पनेन वरं स्व-कार्यारम्भाच् चालन-मात्रम् एव लक्ष्यतां न तु ततो ऽपगत्यान्यत्र सञ्चारः कल्पनागौरव-प्रसङ्गात् । तस्मात्स्व-कार्यारम्भाच् चालनं विधूननम् इति प्राप्ते ऽभिधीयते - यत्र तावद् उपायन-श्रुतिस्तत्रावश्यं त्यागो विधूननं वक्तव्यम् । क्वचिद् अपि चेद् विधूननं त्यागे वर्तते तथा सत्यन्यत्रापि तत्रैव वर्तितुम् अर्हति । एवं हि न वर्तेत यदि विधूननम् इह मुख्यं लभ्येत । न चैतदस्ति । तत्रापि स्व-कार्याच् चालनस्य लक्ष्यमाणत्वात् । न च प्रामाणिकं कल्पनागौरवं लोह-गन्धितामाचरति । अपिचानेकार्थत्वाद् धातूनां त्यागे ऽपि विधूयेति मुख्यम् एव भविष्यति । प्राचुर्येण त्यागे ऽपि लोके प्रयोग-दर्शनात् । विनिगमन-हेतोर् अभावात् । गण-कारस्य चोपलक्षणत्वेनाप्य् अर्थ-निर्देशस्य तत्र दर्शनात् । तस्माद् धानार्थ एवात्रेति युक्तम् ॥ २६ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अथवेति ।**  
 वर्णकान्तरम् आह -  
@@ -798,7 +1079,7 @@ To this pūrvapaksha we make the following reply. The word 'shaking' has to be t
 विधूननस्य हि फल-द्वयम् अश्वरोमादिषु दृष्टं पूर्व-स्वभावात् च्युतिर् अन्यत्र संक्रान्तिश् चेति । तत्र संक्रान्ति-रूप-हानिर्-लक्षणीया किंवा च्युतिर् इति संशयार्थः । तत्र विधूनन-शब्दस्य कम्पनं मुख्यार्थ इति तावत् सर्व-संमतम् । तच्चामूर्तयोः पुण्य-पापयोर् न संभवति । अतस् तयोर् यः स्वभावः फल-दातृत्व-शक्तिस् ततश्चालनं विद्यया प्रतिबन्धाच् च्युतिः सा लक्षणीया न हानिरमूर्तयोर् अन्यत्र संक्रान्त्य्-अयोगाद् अन्यसापेक्षत्वाच् चेति पूर्व-पक्षार्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अथवेति ।**  
 वर्णकान्तरम् आह -  
@@ -837,6 +1118,16 @@ To this pūrvapaksha we make the following reply. The word 'shaking' has to be t
 उपायन-शब्द-शेषत्वादित्युपायन-शब्द-संनिधौ विधूनन-शब्दस्य श्रुतत्वादित्यर्थः ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+विधूय पापमित्यादौ विधूयेत्यादिपदैर्विदुषि सर्वात्मना पुण्यपापयोस्सम्बन्धो नास्तीति प्रतिपाद्यत इति सिद्धवत्कृत्योपायनं परमस्ति, नास्तीति सन्दिह्य निर्णयः प्रदर्शितः । इदानीं तु धूञ्धातुना सर्वात्मना पुण्यपापास्सम्बन्धो न प्रतिपाद्यत इति शङ्कानिराकरणाय वर्णकान्तरमारभते-अथ वेति । ननु, विधूननं चालनमिति पूर्वपक्षिणापि मुख्यार्थो वक्तुं न शक्यते-अमूर्तयोः पुण्यपापयोर्वृक्षादिवच्चालनानुपपत्तेरित्याशङ्कयाहचालनं त्विति । ततश्च धूञ्धातुप्रयोगस्य किञ्चित्कालं फलानारम्भमात्रप्रतिपादकतयोपपत्तौ ऽनाभुक्तं क्षीयते कर्मेऽति शास्त्रबाधेनात्यन्तं विदुषि पुण्यपापयोरसम्बन्ध इति न स्वीकार्य्यमिति भावः । तस्यानुगुण्येन हानमेव विधूननमिति विदुषः प्रहीणयोः पुण्यपापयोः फलजनकताशक्तिरत्यन्तं प्रहीणा मा भूदित्येतदर्थमेव हि परैरुपायनं प्रतिपाद्यते । तथा च वाक्यशेषानुसारेणैव नामुक्तमिति शास्त्रोपपादनसम्भवेन स्वकपोलकल्पनया विदुषि किञ्चित्कालं फलानारम्भकतेति व्याख्या उपपद्यते । अतः उपायनप्रतिपादकवाक्यशेषानुसारेण विदुषि सर्वात्मना पुण्यपापयोरसम्बन्ध इत्येवोपे᳙यम् । कुशाच्छन्द इत्याद्यंशं पूर्ववर्णकार्थसङ्ग्राहकंतया व्याचष्टेक्वचिच्चेति । अनेकार्थत्वाच्चेति । यदाहुः ऽक्रियावाचित्वमाख्यातुमेकोऽर्थः प्रतिपादितः । प्रयोगतोऽनुसर्तव्या अनेकार्था हि धातवः ।ऽ इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकारान्तरेणाधिकरणमाविष्करोति—अथवेति ॥ धात्वर्थस्य मुख्यत्वलाभेन पूर्वपक्षमाह—तत्र चैवमिति ॥ नन्वमूर्तत्वात्सुकृतदुष्कृतयोश्चालनं नोपपद्यते, तस्य मूर्त्यनुविधायित्वात् । “असर्वगतद्रव्यपरिमाणं च मूर्तिः” इत्याशङ्कयाह—चालनं त्विति ॥ किंचित्कालं फलदानायोन्मुखीभावलक्षणात्स्वभावात् प्रच्यवनं विद्याप्रतिबन्धाच्चालनं लक्ष्यत इति भावः । मुख्यार्थासंभवेन शब्दस्य लक्षणोपादाने सन्निहितपदानुसारेण लक्षणा न्याय्येत्युपायनशब्दसन्निधानाद्धानमेव लक्ष्यत इत्याह—हानावैवेष इति ॥ ननु उपायनशब्दस्याप्यत्र मुख्यार्थत्वायोगात् कथं तद्वलेन हानं लक्ष्यत
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 (वर्णगान्दरम् - वेऱुविदमाग विसारम्)
@@ -871,12 +1162,17 @@ To this pūrvapaksha we make the following reply. The word 'shaking' has to be t
 Against the pūrvapakshin's view we further remark that good and evil deeds cannot be said to 'tremble' in the literal sense of the word, like flags in the wind, since they are not of substantial nature.--(Nor must it be said that of the horse which exemplifies the shaking, the text only says that it shakes its hair, not that it casts anything off, for) the horse when shaking itself shakes off dust and also old hairs. And with that shaking (which at the same time is a shaking off) the text expressly compares the shaking (off) of evil.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: After propounding the opponent’s view thus, the answer has to be given: It is but proper that this word vidhūnana should mean rejection, since it has as its complementary the word acceptance. For unless the good and evil accruing to somebody be discarded by him, they cannot be received by another. Although it is not possible for the good and evil of one to be received by another in the proper sense, still in accordance with the fact that it has been declared so by the Upaniṣad, it can be ascertained that rejection itself is denoted by vidhūnana. And even though this reception is heard of only in some particular context, in the proximity of vidhūnana (shaking off), it becomes a determining factor everywhere in the matter of ascertaining the meaning by supplying a lacuna in all those places, even as it is by the Vedic passages in the cases of the kuśas, metres, praise, and recitation. Moreover, it is not possible to shake virtue and vice like the tip of a flag, since they are not material substances. Again (in the case of) the horse, when it discards the dust by shaking its hair, it also "shakes off" its old hair; and the brāhmaṇa text is, "Shaking off sin like a horse shaking off its hair" (Ch. VIII. xiii. 1). Since a verbal root can have many meanings, there is no contradiction with grammar. The portion taduktam has been already explained.
+</details>
+
 <details><summary>मूलम्</summary>
 
 हानावेव एष विधूननशब्दो वर्तितुमर्हति, उपायनशब्दशेषत्वात्। न हि परपरिग्रहभूतयोः सुकृतदुष्कृतयोः अप्रहीणयोः परैरुपायनं सम्भवति। यद्यपि इदं परकीययोः सुकृतदुष्कृतयोः परैरुपायनं न आञ्जसं सम्भाव्यते, तथापि तत्सङ्कीर्तनात्तावत् तदानुगुण्येन हानमेव विधूननं नामेति निर्णेतुं शक्यते। क्वचिदपि च इदं विधूननसन्निधावुपायनं श्रूयमाणं कुशाच्छन्दस्तुत्युपगानवत् विधूननश्रुत्या सर्वत्रापेक्ष्यमाणं सार्वत्रिकं निर्णयकारणं सम्पद्यते ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **हानावेवेति ।**  
 सिद्धान्तयति -  
@@ -892,7 +1188,7 @@ Against the pūrvapakshin's view we further remark that good and evil deeds cann
 क्वचिद् अपीति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नहीति ।**  
 तद् एव प्रपञ्चयति -  
@@ -934,7 +1230,7 @@ Nor do we when assigning different meanings to one and the same root enter there
 न च चालनं ध्वजाग्रवत् सुकृतदुष्कृतयोर्मुख्यं सम्भवति, अद्रव्यत्वात्। अश्वश्च रोमाणि विधून्वानः त्यजन् रजः सहैव तेन रोमाण्यपि जीर्णानि शातयति — ‘अश्व इव रोमाणि विधूय पापम्’ (छा. उ. ८। १३। १) इति च ब्राह्मणम्। अनेकार्थत्वाभ्युपगमाच्च धातूनां न स्मरणविरोधः। तदुक्तमिति व्याख्यातम् ॥ २६ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **न चेति ।**  
 विधूननं मुख्यं किम् इति नोच्यते, तत्राह -  
@@ -955,7 +1251,7 @@ Nor do we when assigning different meanings to one and the same root enter there
 शाखान्तर-स्थमुपायनं विधूननस्य हानत्व-निश्चायकमित्यत्र जैमिनिसूत्रं तद् उक्तम् इति गृहीतपूर्वं व्याख्यातमित्यर्थः । एवं विधूननस्य हानित्व-सिद्धेः केवलहानावुपायनोपसंहार इति सिद्धम् ॥२६॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नचेति ।**  
 यत्तु लौकिक-प्रयोगाद् विधूननं कम्पनम् एवेति, तत्राह -  
@@ -978,6 +1274,13 @@ Nor do we when assigning different meanings to one and the same root enter there
 **तद् उक्तम् इति ॥ २६ ॥**  
 स चायुक्तः सत्यां गताविति पर्युदासाधिकरणे व्युत्पादितमित्याह -  
 तद् उक्तम् इति ॥ २६ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम्
+
+इत्याशङ्क्याह — यद्यपीदमिति ॥ ननु उपायनं न सर्वत्र विधूननसंनिधौ श्रूयते ; तत्कथं निर्णयकारणमित्याशङ्क्याह—क्वचिदपि चेदमिति ॥ कुशाच्छन्दस्तुत्युपगानैर्यथा शाखान्तरगतो विशेषोऽपेक्ष्यते तद्वदपेक्ष्यमाणमित्यर्थः । ध्वजाग्रहदृष्टान्तोऽपि न सम इत्याह—न च चालनमिति ॥ ननु हानपक्षे श्रौतो दृष्टान्तो नानुकूलः स्यादित्याशङ्क्याह—अश्वश्चेति ॥ नन्वश्वो जीर्णानि रोमाणि त्यजतीति यद्यपि प्रत्यक्षसिद्धम्, तथापि तद्दृष्टान्तप्रहाणे न प्रमाणमित्याशङ्क्याह—अश्व इव रोमाणीति ॥ प्रहाणपक्षे धातुस्मरणविरोधोऽपि नास्तीत्याह — अनेकार्थत्वेति ॥ तस्माद्यत्र विधूननमेव केवलं श्रूयते, तत्रापि शाखान्तरीयादुपायनशब्दाद्धानं ग्राह्यम्, अन्यथा विकल्पप्रसङ्गात्; तस्य चान्याय्यत्वं पूर्वतन्त्रेऽभिहितमित्यर्थः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

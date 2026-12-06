@@ -15,12 +15,21 @@ title = "१० रश्म्यधिकरणम्"
 18. (The soul after having passed forth from the body) follows the rays.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(The soul of a knower of the Saguna Brahman when he dies) follows the rays (of the sun).
+
+रश्मि-अनुसारी Following the rays.
+
+In the Chhândogya Upanishad we have, “. . . so do these rays of the sun go to both the worlds, this as well as the other. They proceed from the sun and enter into these nerves” (8. 6. 2); again, “When he thus departs from this body, then along these very rays he proceeds upwards” etc. (8. 6. 5). In these texts we learn that the soul of the knower of the Saguna Brahman, after departing from the body along the Sushumnâ, follows the rays of the sun. A doubt arises whether the soul of one who passes away in the night also follows the rays. The Sutra says that the soul, whether it departs in the night or during the day, follows the rays.
+</details>
+
 <details><summary>मूलम्</summary>
 
 रश्म्यनुसारी ॥ १८ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 अहन्यव मृतो रश्मीन् याति निश्यपि वा निशि ॥  
 सूर्य-रश्मेर् अभावेन मृतो ऽहन्येव याति तम् ॥ १९ ॥  
@@ -29,12 +38,43 @@ title = "१० रश्म्यधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(दशमे रात्रिमृतस्यापि रश्म्यनुसारित्वाधिकरणे सूत्रे - )  
+दशमाधिकरणमारचयति -  
+अहन्यव मृतो रश्मीन्याति निश्यपि वा निशि ॥  
+सूर्यरश्मेरभावेन मृतोऽहन्येव याति तम् ॥ १९ ॥  
+यावद्देहं रश्मिनाड्योर्योगो ग्रीष्मक्षपास्वपि ॥  
+देहदाहाच्छ्रुतत्वाच्च रश्मीन्निश्यपि यात्यसौ ॥ २० ॥  
+"अथैतैरेव रश्मिभिरूर्ध्वमाक्रमते" इति मूर्धन्यनाड्या निर्गतस्य रश्मिसम्बन्धः श्रूयते । स चाहन्येव मृतस्य सम्भवति । न तु रात्रौ, रश्म्यभावात् ॥  
+इति प्राप्ते, ब्रूमः - रश्मिनाड्योः सम्बन्धो यावद्देहभावी । अत एव ग्रीष्मनिशासु देहदाह उपलभ्यते । ऋत्वन्तरेषु तु प्रतिषिद्धत्वादनुपलम्भः । श्रुतिश्च रश्मिनाड्योरवियोगं दर्शयति - "अमुष्मादादित्यात्प्रतायन्ते ता आसु नाडीषु सृप्ताः, आभ्यो नाडीभ्यः प्रतायन्ते तेऽमुष्मिन्नादित्ये सृप्ताः" इति तस्मात् - निश्यपि मृतो रश्मीन्याति ॥
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+‘अथ यत्रैतदस्माच्छरीरादुत्क्रामति अथैतैरेव रश्मिभिरूर्ध्व आक्रमते’ इति मूर्धन्यनाड्योत्क्रमतो रश्मिद्वारा ब्रह्मलोकगमनं श्रुतम्; तत्र रात्रिप्रतो विद्वान् रश्मिमार्गं प्राप्नोति न वेति, रात्रौ रश्म्यभावभावाभ्यां संशये, मार्गपर्वणोर्नाडीरश्म्योः क्रमात्तदनुबद्धविचारयोः क्रमः। तत्र,
+आद्ये रश्मिभिरेवोर्ध्वं आक्रमत इत्यवधारणं दिवाप्रेतविषयमिति पूर्वः पक्षः । तत्फलं चानियतमार्गपर्वत्वाद्रश्मयो न ध्येया इति । द्वितीयतृतीययोर्विद्याया नियतफलत्वानुपपत्तिः । मृतेरनियतकालत्वादहरागमात्प्राग्देहोपघातसंभवाच्च । तृतीये त्वरावचनानुपपत्तिश्चाधिकेति प्राप्ते,
+उच्यते—
+पूर्वपक्षोक्ताभिरित्यर्थः ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे रात्रौ मृतस्य रश्मिप्राप्त्यर्थं सूर्योदयप्रतीक्षास्ति, सिद्धान्ते नास्तीति फलभेदः । अत्र ऽअथैतेरेव रश्मिभिरूर्ध्वमाक्रमतेऽ (छा. ८-६-५) इति मूर्धन्यनाड्या निर्गतस्य रश्मिसम्बन्धः श्रूयते । तत्र किं रश्म्यनुसारित्वमहनि मृतस्यैव उत रात्रावपीति सन्देहे अहन्येवेति पूर्वः पक्षः । सिद्धान्तस्तु अहनि रात्रौ वा मृतो रश्म्यनुसारी भवतीति ।
+पूर्वपक्षबीजमुपन्यस्य दूषयति—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+मूर्धन्यनाड्योत्क्रामन्नरश्मिमालम्ब्य गच्छति । ‘अथ या एता हृदयस्य नाड्यः’ [ छा० ८।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 रात्रावहनि चाविशेषेण रश्म्यनुसारी सन्नादित्य-मण्डलं प्राप्नोतीति सिद्धान्त-पक्ष-प्रतिज्ञा ॥ १८ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 नाडी-द्वारा निष्क्रान्तस्य यद् इदं रश्म्य्-अनुसारित्वं तन्-निशायाम् अपि तुल्यमित्याह -  
 रश्मीति ।
@@ -84,12 +124,21 @@ A doubt here arises as to whether the soul of him who dies by night as well as o
 Since scripture mentions no difference, the Sūtra teaches that the souls follow the rays in both cases.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Starting with the sentence, "Now then, there is the palace of Brahman in the shape of the tiny lotus of the heart that is within the body; in that exists (Brahman called) the small inner Space" (Ch. VIII. i. 1), a meditation about the heart is enjoined. In the course of describing this meditation, the start is made with, "Now these nerves of the heart" (Ch. VIII. vi. 1), and then a connection is elaborately shown between the nerves (in the heart) and the rays (of the sun) in the passage, "Then when anyone departs from this body thus, he goes up along these rays" (Ch. VIII. vi. 5), and again it is stated, "Going up through that nerve one gets immortality" (Ch. VIII. vi. 6). From this it is known that the soul, while emerging through the hundred and first nerve, goes out along the rays.
+
+Now the doubt arises as to whether the soul follows the rays equally, irrespective of the occurrence of the death during the day-time or night, or it does so only when dying in the daytime.
+
+Vedāntin: This being the doubt, the aphorist declares that the soul progresses by the way of the rays irrespective of the time of death, for the Upaniṣad speaks in general terms.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अस्ति हार्दविद्या ‘अथ यदिदमस्मिन्ब्रह्मपुरे दहरं पुण्डरीकं वेश्म’ (छा. उ. ८। १। १) इत्युपक्रम्य विहिता। तत्प्रक्रियायाम् ‘अथ या एता हृदयस्य नाड्यः’ (छा. उ. ८। ६। १) इत्युपक्रम्य सप्रपञ्चं नाडीरश्मिसम्बन्धमुक्त्वा उक्तम् — ‘अथ यत्रैतदस्माच्छरीरादुत्क्रामत्यथैतैरेव रश्मिभिरूर्ध्वमाक्रमते’ (छा. उ. ८। ६। ५) इति। पुनश्चोक्तम् — ‘तयोर्ध्वमायन्नमृतत्वमेति’ (छा. उ. ८। ६। ६) इति। तस्मात् शताधिकया नाड्या निष्क्रामन् रश्म्यनुसारी निष्क्रामतीति गम्यते। तत् किम् अविशेषेणैव अहनि रात्रौ वा म्रियमाणस्य रश्म्यनुसारित्वम् , आहोस्विदहन्येव — इति संशये सति, अविशेषश्रवणात् अविशेषेणैव तावत् रश्म्यनुसारीति प्रतिज्ञायते ॥ १८ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अस्तीत्यादिना ।**  
 प्रकरण-शोधन-पूर्वकम् उपासकस्य रश्म्य्-अनुसारित्वं विषयम् आह -  
@@ -106,7 +155,7 @@ Since scripture mentions no difference, the Sūtra teaches that the souls follow
 अविशेषेणेति ॥१८॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अस्तीति ।**  
 प्रकरण-शोधन-पूर्वकं विषयम् आह -  
@@ -128,6 +177,11 @@ Since scripture mentions no difference, the Sūtra teaches that the souls follow
 **अविशेषेति ॥ १८ ॥**  
 सिद्धान्ते स यावत्-क्षिप्येदित्यादि-श्रुतेस् तदैव तत्-प्राप्तिर् इत्य् उपेत्य सिद्धान्तं प्रतिजानीते -  
 अविशेषेति ॥ १८ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकरणपरिशोधनेन विषयमाह — अस्तीत्यादिना ॥ रश्मिनाडीसंबन्धस्य कालविशेषाश्रवणाद्रात्रौ रश्म्यभावावगमाच्च संशयमाह —
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -158,12 +212,33 @@ Since scripture mentions no difference, the Sūtra teaches that the souls follow
 19. (Should it be said that the soul does) not (follow the rays) by night; (we reply) not so, because the connexion (of veins and rays) exists as long as the body; and (scripture) also declares this.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+If it be said (that the soul does) not (follow the rays) in the night, (we say) not so, because the connection (of the nerves and the rays) continues as long as the body lasts; (the Sruti) also declares (this).
+
+निशि In the night न not इति चेत् if it be said न not संबन्धस्य यावत्-देह-भावित्वात् because the connection continues as long as the body lasts दर्शयति (the Sruti) declares च also.
+
+The text quoted in the last Sutra, Chh. 8. 6. 2, shows that the connection between the rays and the nerves lasts as long as the body lasts. So it is immaterial whether the soul passes out by day or by night. Moreover, the sun's rays continue even during the night, though we do not feel their presence owing to the fact that at night their number is limited. The Śruti also says, "Even by night the sun sheds his rays." The result of knowledge cannot be made to depend on the accident of death by day or night.
+</details>
+
 <details><summary>मूलम्</summary>
 
 निशि नेति चेन्न सम्बन्धस्य यावद्देहभावित्वाद्दर्शयति च ॥ १९ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अहनि सूर्यरश्मिनाडीसम्बन्धस्य सत्त्वात् तत्रैव मृतो रश्म्यनुसारी भवति, निशि तु न, तदसत्त्वादिति चेद्, न, नाडीरश्मिसम्बन्धस्य यावद्देहभावित्वात् । तच्च दर्शयति श्रुतिः ऽअमुष्मादादित्यात् प्रतायन्ते ता आसु नाडीषु सृप्ता आभ्यो नाडीभ्यः प्रतायन्ते तेऽमुष्मिन्नादित्ये सृप्ताऽ (छा. ८-६-२) इति । तस्मान्निश्यपि मृतो रश्म्यनुसारीति सिद्धम् ।
+उत्तरन्यायमन्यत्रातिदिशति—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+ननु निशि न नाडीरश्मिसंबन्धस्तथा च निशि प्रेतानां दिवापेक्षणे देहस्य रात्रौ दाहादिना नाडीरश्मिसंबन्धस्यासंभवाद्रश्मिद्वाराऽऽदित्यमार्गेण विद्याफलाप्त्यसंभव इति चेन्न । नाडीरश्मिसंबन्धस्य यावद्देहभावित्वात् । चो हेतौ । ‘अमुष्मादादित्यात्प्रतायन्ते ता आसु नाडीषु सृप्ता आभ्यो नाडीभ्यः प्रतायन्ते तेऽमुष्मिन्नादित्ये सृप्ताः [छा० ८।
+(१०)
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **निशि नेति चेन् ।**  
 पूर्व-पक्षम् आशङ्कते सूत्रावयवेन –  
@@ -177,10 +252,15 @@ Since scripture mentions no difference, the Sūtra teaches that the souls follow
 अमुष्मादादित्यात् प्रतायन्ते रश्मयस्त आसु नाडीषु सृप्ता भवन्ति य आभ्यो नाडीभ्यः प्रतायन्ते विस्तार्यन्ते ते रश्मयो ऽमुष्मिन्नादित्ये सृप्ताः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 सूत्रावयवेन पूर्व-पक्षयित्वा तद् अवयवेन परिहरति -  
 निशीति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् तत्किमविशेषेणैवेति ॥ सिद्धान्तमेव तावदाह-अविशेषश्रवणादिति ॥ निशि नेति चेन्न संबन्धस्य यावद्देहभावित्वात् दर्शयति च ॥ सूत्रभागेन पूर्वपक्षमुपन्यस्य दूषयति-निशि नेतीत्यादिना ॥ न केवलं श्रौत एव रश्मिसंबन्धः, उष्णकाले चौष्ण्योपलब्धिलिङ्गगम्योऽपीत्याह - निदाघसमये चेति ॥ तर्हि हेमन्तादिरात्रिष्वपि किमित्यौष्ण्यं नोपलभ्यत
 </details>
 </details>
 
@@ -214,12 +294,19 @@ This the following scriptural passage also shows,' Day he makes in the night.'
 If, moreover, he who dies at night mounted upwards without following the rays, the following of the rays would be generally meaningless. For the text gives no special direction to the effect that he who dies by day mounts upwards by means of the rays, while he who dies by night mounts without them.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: The nerve and the sun's rays remain connected during the day, so that a man dying in the day may well follow the rays (in his upward course); but that is not possible for a man dying at night because the connection between the nerve and the rays is then snapped.
+
+Vedāntin: Not so, for the connection between the nerve and the rays lasts as long as the body itself, for the nerve and the rays remain in association as long as the embodied state continues; (the connection is not broken by night). This fact is revealed by the Upaniṣad in, "Extending from that solar orb they (the rays) enter into the nerves, and spreading out from the nerves they enter the solar orb" (Ch. VIII. vi. 2). In summer the presence of the rays, even during nights, is perceived from their effect of producing heat etc. If it is difficult to perceive them during the nights in other seasons, it is because they are present in very small measures even as they are in cloudy days during winter. The text, "The sun makes of it a day even at night", reveals this very fact. Were a man, dying at night, to proceed upward even without following the rays, the pursuit of the rays itself would become useless. The Upaniṣad does not mention separately that those who die in the day-time proceed upward by following the rays, while those who die at night do so without depending on the rays. On the contrary if it be supposed that even a man of knowledge cannot proceed upward owing to the offence of his dying at night, then the fruit of knowledge will become uncertain, so that men will have no inducement to it, for one cannot regulate the time of one's death. It cannot be that a soul that has become detached from the body at night, must wait till day dawns; for even when day dawns, its body may not come in contact with the solar rays, it (the body) having been already consigned to fire etc. The text, "In the little time that the mind takes to travel from one object to another, the man of knowledge reaches the sun" (Ch. VIII. vi. 5), also shows that there is no waiting (for daybreak). Therefore the soul's pursuit of the rays is the same whether it departs at night or in the day.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अस्ति अहनि नाडीरश्मिसम्बन्ध इति अहनि मृतस्य स्यात् रश्म्यनुसारित्वम्। रात्रौ तु प्रेतस्य न स्यात् , नाडीरश्मिसम्बन्धविच्छेदात् — इति चेत् , न, नाडीरश्मिसम्बन्धस्य यावद्देहभावित्वात्। यावद्देहभावी हि शिराकिरणसम्पर्कः। दर्शयति चैतमर्थं श्रुतिः — ‘अमुष्मादादित्यात्प्रतायन्ते ता आसु नाडीषु सृप्ता आभ्यो नाडीभ्यः प्रतायन्ते तेऽमुष्मिन्नादित्ये सृप्ताः’ (छा. उ. ८। ६। २) इति। निदाघसमये च निशास्वपि किरणानुवृत्तिरुपलभ्यते, प्रतापादिकार्यदर्शनात्। स्तोकानुवृत्तेस्तु दुर्लक्ष्यत्वम् ऋत्वन्तररजनीषु , शैशिरेष्विव दुर्दिनेषु। ‘अहरेवैतद्रात्रौ दधाति’ इति च एतदेव दर्शयति। यदि च रात्रौ प्रेतः विनैव रश्म्यनुसारेण ऊर्ध्वमाक्रमेत, रश्म्यनुसारानर्थक्यं भवेत्। न ह्येतत् विशिष्य अधीयते — यो दिवा प्रैति, स रश्मीनपेक्ष्योर्ध्वमाक्रमते, यस्तु रात्रौ सोऽनपेक्ष्यैवेति ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 आदि-ग्रहणेन चन्द्रापः सङ्गृह्यन्ते ।  
 चन्द्रमसा खल्वम्मयेन सम्बध्यमानानां सूरीणां भासां चन्द्रिकात्वम् ।  
@@ -229,7 +316,7 @@ If, moreover, he who dies at night mounted upwards without following the rays, t
 यदि च रात्रौ प्रेत इति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **निशीत्यादिना ।**  
 पूर्वपक्ष-बीजम् उपन्यस्य दूषयति -  
@@ -249,7 +336,7 @@ If, moreover, he who dies at night mounted upwards without following the rays, t
 तस्माद् यदा कदाचिन्मृतस्य रश्मि-प्राप्त्या झटिति ब्रह्म-लोक-प्राप्तिर् इति ॥१९॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अस्तीति ।**  
 तत्र पूर्वपक्षं विवृणोति -  
@@ -285,6 +372,17 @@ If, moreover, he who dies at night mounted upwards without following the rays, t
 **नहीति ।**  
 दिवामरण-विषयम् एतद् इत्य् आशङ्क्याह -  
 नहीति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+मूर्द्धन्यनाडीनिष्क्रमणानन्तरं रश्मिसम्बन्ध इति पूर्वाधिकरणेनास्य सङ्गतिः। सप्रपञ्चं नाडीरश्मिसम्बन्धमुक्त्वेति । ऽतद्यथा महापथ आतत उभौ ग्रामौ गच्छतीमञ्चामुञ्च एवमेवैता आदित्यस्य रश्मयः उभौ लोकौ गच्छन्तीमञ्चामुञ्चामुष्मादादित्यात् प्रतायन्ते ता आसु नाडीषु सृप्ता आभ्यो नाडीभ्यः प्रतायन्ते तेऽमुष्मिन्नादित्ये सृप्ताऽ इति वाक्येन ग्रामद्वयसम्पृक्तमहामार्गवत् आदित्यरश्मीनां शरीरगतनाडीरारभ्यादित्यपर्यन्तं व्याप्तिर्दर्शिता । रश्मिपदस्योभयलिङ्गत्वान् ऽता आसु तेऽमुष्मिन्निऽ त्यत्र स्त्रीलिङ्गपुल्लिङ्गतत्पदाभ्यां रश्मिपरामर्शः ।
+सिद्धान्तेनोपक्रम्य पूर्वपक्षनिरासपूर्वकं पुनस्सिद्धान्तप्रदर्शनार्थम् सूत्रम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् इत्याशङ्कयाह-स्तोकानुवृत्तेश्चेति॥ अहरेवैतद्रात्रौ दधाति सवितेति धारणाभिधानं स्तोकरश्म्यनुवृत्त्यभिप्रायमेवेत्यर्थः । विपक्षे दोषमाह-यदि चेति॥ ननु किमिति वाक्यानर्थक्यम् ? दिवाप्रेतविषयं भविष्यतीत्याशङ्कयाह-न ह्येतदिति॥ तर्हि रात्रौ प्रेतस्य माभूदूर्ध्वमाक्रमणम्, रश्म्यनुसारित्वश्रुतेः अर्थवत्त्वायैत्याशङ्कयाह-अथ तु विद्वानपीति ॥ तर्हि दिवसोदयपर्यन्तं प्रतीक्षा भवत्वित्याशङ्कयाह-अथापीत्यादिना ॥ दिवसोदयेऽप्यस्य कदाचिद्रश्मिसंबन्धार्ह शरीरं न भवति वह्न्यादिसंपर्कात्; अतः स्थिराकिरणसंपर्काभावात् व्यर्थं प्रतीक्षणं स्यादित्यर्थः । श्रुतिविरोधाच्च न प्रतीक्षाकल्पनेत्याह - स यावदिति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -323,7 +421,7 @@ For all these reasons the soul follows the rays by night as well as by day.
 अथ तु विद्वानपि रात्रिप्रायणापराधमात्रेण नोर्ध्वमाक्रमेत, पाक्षिकफला विद्येति अप्रवृत्तिरेव तस्यां स्यात्। मृत्युकालानियमात्। अथापि रात्रावुपरतोऽहरागमम् उदीक्षेत, अहरागमेऽप्यस्य कदाचित् अरश्मिसम्बन्धार्हं शरीरं स्यात् पावकादिसम्पर्कात्। ‘स यावत्क्षिप्येन्मनस्तावदादित्यं गच्छति’ (छा. उ. ८। ६। ५) इति च श्रुतिः अनुदीक्षां दर्शयति। तस्मात् अविशेषेणैव इदं रात्रिंदिवं रश्म्यनुसारित्वम् ॥ १९ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **अथ तु विद्वान् अपीति ।**  
 नह्य् एतद् विशिष्याधीयते ऽध्येतारः ।  
@@ -338,7 +436,38 @@ For all these reasons the soul follows the rays by night as well as by day.
 न चापेक्षा शक्यावगमा उपबन्ध-विरोधाद् इति ॥ १९ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+रश्म्यनुसारी॥१८॥ सूत्रं योजयति –  
+**रात्रावहनि वेति॥१८॥**  
+सिद्धान्तहेतुस्तूत्तरसूत्रगतोत्तरावयव इति ।  
+प्रमाणान्तरादिति ।  
+निश्यप्यौष्ण्यग्राहकादित्यर्थः । अनेन सौत्रश्चशब्दो व्याख्यातः ।  
+व्याख्यानपूर्वकं वाक्यमुदाहरति –  
+अमुष्मादिति ।  
+चन्द्रगतप्रकाशान्यथानुपपत्त्याऽस्ति रात्रौ सूर्यरश्मिरित्याह –  
+आदिग्रहणेति ।  
+ननु चन्द्रमस एव प्रकाशोऽस्तु, तत्राह –  
+अम्मयेनेति ।  
+रत्रावुत्क्रान्तस्याहःप्रतीक्षा नास्तीत्यत्र हेतुमाह –  
+यावत्तावदिति ।  
+स यावत्क्षिप्येन्मनस्तावदादित्यं गच्छतीति श्रुतौ यावच्छब्दोपबन्धेन शैघ्र्यपरेणानपेक्षा गतिः श्रुता, एवं चापेक्षा न शक्यावगमा; यावत्तावच्छाब्दयोरुपबन्धेनैव निरोधादित्यर्थः । अथ विशेषविज्ञानोपशमानन्तरम् । एतदिति क्रियाविशेषणम् । एतत्करोतीत्यर्थः ।  
+तदेव दर्शयति –  
+अस्मादिति ।  
+यद्रात्रौ ताप उपलभ्यते इति एतदहरेव रात्रौ दधाति सविता॥१९॥  
+इति दशमं रश्म्यधिकरणम्॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+रश्म्यनुसारी ॥१८॥  
+ग्रीष्मे दिवा सौरातपौष्ण्यप्रकर्षाद्रात्रावूष्मदर्शनेन सूर्यरश्मीनामेव स ऊष्मेत्यवसीयत इवि भावः।  
+**अम्मयेति।**  
+चन्द्रमण्डलस्य जलमयत्वं सलिलमये शशिनि रवेर्दीधितयो मूर्च्छिताः प्रतिफलन्तीत्यादिज्योति: शास्त्रवचनसिद्धम्। यदि विद्याफलं नियतमेतैरेव रश्मिभिरिति श्रुतिप्राप्तो रश्मिनियमस्त्यक्तव्यः। न च रश्मिनियम आद्रियते विद्याफलनियमस्त्यक्तव्यः रात्रिमरणे विद्याफलप्रापकरश्म्यभावात्। अथ नियमद्वयमप्याद्रियते तदा रात्रौ मृतस्याहरागमप्रतीक्षणात् स यावत् क्षिप्येदिति त्वरावचनपरित्यागः रात्रावेव देहनाड्याऽनुप्रविष्टरश्मिद्वारा विद्याफलप्राप्तिर्न संभवतीति रश्मिविद्याफलनियमयोरन्यतरपरित्याग इत्येषा सर्वापि शङ्का रात्रौ रश्मिसद्भावसमर्थनेन निरस्ता ॥१८॥१९॥  
+इति दशमं रश्म्यधिकरणम् ॥
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अथ त्विति ।**  
 तर्हि रश्म्य्-अनुसारित्व-श्रुतेर् अर्थवत्त्वाय विदुषो रात्रौ प्रेतस्य फल-सम्बन्धो नास्ति, तत्राह -  
@@ -361,6 +490,12 @@ For all these reasons the soul follows the rays by night as well as by day.
 **तस्माद् इति ॥ १९ ॥**  
 अपर-विद्या-विदो रश्म्य्-अनुसारित्वस्याविशेषम् उपसंहरति -  
 तस्माद् इति ॥ १९ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+सुगमम् । नन्वत्रापि पूर्वपक्षे रश्मिसम्बन्धस्यानियतत्वात् न मार्गान्तर्गततया तस्य चिन्तनम् । सिद्धान्ते तु नियततया चिन्तनमिति फलभेदः ।
+इति रश्म्यधिकरणम् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

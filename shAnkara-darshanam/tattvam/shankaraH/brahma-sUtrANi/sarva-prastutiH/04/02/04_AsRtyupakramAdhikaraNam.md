@@ -15,12 +15,21 @@ title = "०४ आसृत्युपक्रमाधिकरणम्"
 7. And common (to him who knows and him who does not know) (is the departure) up to the beginning of the way; and the immortality (of him who knows) (is relative only) without having burned (nescience and so on).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And common (is the mode of departure at the time of death for both the knower of the Saguna Brahman and the ignorant) up to the beginning of their ways; and the immortality (of the knower of the Saguna Brahman is only relative), not having burnt (ignorance).
+
+समाना Common च and आ सृति-उपक्रमात् up to the beginning of their ways अमृतत्वं immortality च and अनुपोष्‍य not having burnt (ignorance).
+
+For the knower of the Nirguna Brahman there is no departure at all. Leaving his case, the opponent says that the mode of departure from the body for the knower of the Saguna Brahman and the ignorant ought to be different, as they attain different abodes after death, the former reaching Brahmaloka and the latter being reborn in this world. This Sutra says that the knower of the Saguna Brahman enters at death the nerve Sushumnâ, and then goes out of the body, and takes to the path of the gods, while the ignorant enter some other nerve and go by another way to have rebirth. But till they enter on their respective ways, the method of departure at death is common to both, for it is something pertaining to this life, and like happiness and misery it is the same for both.
+</details>
+
 <details><summary>मूलम्</summary>
 
 समाना चासृत्युपक्रमादमृतत्वं चानुपोष्य ॥ ७ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 ज्ञान्य्-अज्ञोत्क्रान्तिर् असमा समा वा, न हि सा समा ॥  
 मोक्ष-संसार-रूपस्य फलस्य विषम-त्वतः ॥ ७ ॥  
@@ -29,23 +38,58 @@ title = "०४ आसृत्युपक्रमाधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(चतुर्थे ज्ञान्यज्ञानिनोरुत्क्रान्तिसामान्याधिकरणे सूत्रम् - )  
+चतुर्थाधिकरणमारचयति -  
+ज्ञान्यज्ञोत्क्रान्तिरसमा समा वा, न हि सा समा ॥  
+मोक्षसंसाररूपस्य फलस्य विषमत्वतः ॥ ७ ॥  
+आसृत्युपक्रमं जन्म वर्तमानमतः समा ॥  
+पश्चात्तु फलवैषम्यादसमोत्क्रान्तिरेतयोः ॥ ८ ॥  
+'निर्गुणब्रह्मज्ञानिनस्तावदुत्क्रान्तिरेव नास्ति' - इति वक्ष्यति । या तु सगुणब्रह्मज्ञानिन उत्कान्तिः नासावज्ञान्युत्क्रान्त्या समाना, ब्रह्मलोकरूपस्य मोक्षस्य, तद्विप रीतसंसारस्वरूपस्य च फलस्य विषमत्वेन तत्प्राप्तिद्वारभूताया उत्क्रान्तेर्वैषम्यस्योचितत्वात् ॥  
+इति प्राप्ते, ब्रूमः - सगुणज्ञानिनो मूर्धन्यनाडीप्रवेशः, उत्तरमार्गोपक्रमः, ज्ञानरहितस्य नाड्यन्तरप्रवेशो मार्गान्तरोपक्रमः, मार्गपर्यन्तमिदमेव वर्तमानं जन्म, अत ऐहिकसुखदुःखवदुत्क्रान्तिरपि समाना । उपक्रान्ते तु मार्गे त्वदुक्तफलभेदाद्वैषम्यमस्तु ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे दहराद्युपासकस्योत्क्रान्यभावादिहैव मुक्तिः, सिद्धान्ते तूत्क्रान्तिसम्भवाद् ब्रह्मलोकप्राप्तिरिति फलभेदः । किमुत्क्रान्तिरविदुष एव, उत दहरादिसगुणब्रह्मोपासकस्यापीति सन्देहे ऽतयोर्ध्वमायन्नमृतत्वमेतिऽ (छा. ८-६-६) इत्युपासकस्य मोक्षश्रवणादविदुष एवेति पूर्वः पक्षः । सिद्धान्तस्तु आसृत्युपक्रमाद् देवयानमार्गोपक्रमात् प्राग् येयमुत्क्रान्तिः सा विद्वद्विदुषोः समाना भवितुमर्हति । कुतः, ऽवाङ् मनसीऽत्याद्यविशेषश्रवणात् । ननु कथं तार्हि सगुणविद्यायाममृतत्वश्रवणमिति तत्राह — अमृतत्वं चानुपोष्य । अदग्ध्वात्यन्तमविद्याक्लेशजातम् । एतदमृतत्वमापेक्षिकमित्यर्थः ।
+ननूत्क्रान्तिः समानेत्ययुक्तम् अमृतस्य स्वरूपत एवात्यन्तं ब्रह्मसम्पत्तेरित्याक्षेपसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+सेयमुत्क्रान्तिर्निर्गुणविदि निषिद्धाऽपि सगुणविदः समाना निर्विद्यसाधारणी । चो हेतौ । सृतिर्दक्षिणोत्तरमार्गस्तदुपक्रममभिव्याप्य यतः सा वर्तते । ननु ‘विद्ययाऽमृतमश्नुते’ [ ईशावा० ११ ] इति श्रुतेः सगुणविदो न सृत्युपक्रमस्तच्छुतिरप्यत एव स्तुतिपरेत्यत्राऽऽह अमृतत्वमिति । ‘स एकधा भवति द्विधा भवति’ [ छा० ७ ।
+२६ । २ ] इत्यादिनानाविधसगुणविद्याफलश्रुतेस्तद्भोगानुरोधेन सृतेरावश्यकत्वात्तदुपक्रमात्पूर्वमविद्यामनुपोष्यादग्ध्वैव भोगानन्तरमेव सगुणविदोऽमृतत्वमित्यर्थः ।
+( ४ ) ननूक्ता फलश्रुतिर्भोगश्रुतिश्चाविद्वद्विषयैव भविष्यति ‘तेजः परस्याम्’ [ छा० ६ ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अत्रामृतत्व-प्राप्ति-श्रुतेः पर-विद्यावन्तं प्रत्येतदिति मन्वानस्य पूर्वः पक्षः ।  
 विशयानानां सन्दिहानानां पुंसाम् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+समाना चासृत्युपक्रमादमृतत्वं चानुपोष्य॥७॥ निरूपिताया उत्क्रान्तेरपरविद्यास्वन्वय इह प्रदर्श्यते । ननु दहरादिविद्याविदामुत्क्रान्तिर्नास्तीति इह पूर्वपक्षः, स न साधुः ; तद्विद्यासु देशान्तरीयफलास्वावश्यकत्वादुत्क्रान्तेरत आह –
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 एवं बाह्येन्द्रियाणां मनसि प्रथमं वृत्ति-लय-लाभात्ततो मनो-वृत्तेः प्राणे लयः प्राण-वृत्तेर् भूतोपहित-जीवे लय इत्य् उत्क्रान्ति-व्यवस्थोक्ता ।  
 सा च सर्वप्राणिषु तुल्येत्याह -  
 समाना चानुपोष्य ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 उक्तोत्क्रान्तेर-पर-विद्यान्वयम् अन्वाचष्टे -  
 समाना चेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+समाना चासृत्युपक्रमादमृतत्वं चानुपोष्य ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -77,12 +121,19 @@ The question here arises whether the departure of the soul, as described hithert
 There is a difference, the pūrvapakshin maintains. For the departure as described has for its abode the elements, and this abiding in the elements is for the purpose of a new birth. But he who possesses true knowledge cannot be born again, since scripture declares that 'He who knows reaches immortality.' Hence only he who is devoid of knowledge departs in the way described.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: Is this departure from the body the same for the enlightened and the unenlightened persons? Or is there any distinction?
+
+Opponent: When under such a doubt, the conclusion that can be arrived at is that this departure has got a distinction, inasmuch as this departure occurs in conjunction with the subtle elements, and it is for rebirth that the elements are resorted to. Moreover, there can be no rebirth for the enlightened man, for the Upaniṣad declares that the man of knowledge attains immortality. Hence this departure is related to the unenlightened man alone.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सेयमुत्क्रान्तिः किं विद्वदविदुषोः समाना, किं वा विशेषवती — इति विशयानानां विशेषवतीति तावत्प्राप्तम्। भूताश्रयविशिष्टा ह्येषा। पुनर्भवाय च भूतान्याश्रीयन्ते। न च विदुषः पुनर्भवः सम्भवति; अमृतत्वं हि विद्वानश्नुते — इति स्थितिः। तस्मादविदुष एव एषा उत्क्रान्तिः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 'पुरुषस्य प्रयतो वाङ्मनसि' इत्य् अविशेष-श्रुतेः 'विद्ययामृतम् अश्नुते' इति श्रुतेश् च संशयम् आह -  
 सेयम् इति ।  
@@ -91,7 +142,7 @@ There is a difference, the pūrvapakshin maintains. For the departure as describ
 ततो ऽनूत्क्रान्त उपासको मुक्तिमश्नुत इति फलम् , सिद्धान्ते तूत्क्रान्तो ब्रह्म-लोकभागीति फल-भेदः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **सेयम् इति ।**  
 उत्क्रान्तिर् विषयस् तत्र ‘विद्यया ऽमृतम् अश्नुते’ इति श्रुतेर् अस्य सोम्य पुरुषस्येत्य् अविशेष-श्रुतेश् च संशयम् आह -  
@@ -107,6 +158,11 @@ There is a difference, the pūrvapakshin maintains. For the departure as describ
 **भूतेति ।**  
 अविदुष एवोत्क्रान्तिरिति विशेषवत्त्वम् एव दर्शयति -  
 भूतेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+२० अनन्तरनिरूपितोत्क्रान्तिर्विषयः । तत्र "विद्ययामृतमश्नुते" इति श्रुतेः "अस्य सौम्य पुरुषस्य" इत्यविशेषश्रुतेश्च संशयमाह-सेयमिति ॥ विशयानानां सन्दिहानानां सताम् । अविदुष एवेति विशेषवतीति पूर्वपक्षत्वेन प्राप्तमित्यर्थः । पूर्वपक्षमाक्षिप्य समाधत्ते-ननु विद्येत्यादिना ॥ स्रुतेर्मार्गस्योपक्रमात् अर्वा-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -149,12 +205,21 @@ But as that departure is described in chapters treating of knowledge it can belo
 Not so, the pūrvapakshin replies. In the same way as sleep and the like, the departure of the soul is only referred to in the texts as something established elsewhere (not as something to be taught as part of true knowledge). Passages such as 'When a man sleeps,--is hungry,--is thirsty' (Cḥ. Up. VI, 8), although forming part of chapters concerned with true knowledge, mention sleep and so on which are common to all living beings, because they assist the comprehension of the matter to be taught, but do not aim at enjoining them specially for those who know. Analogously the texts about the soul's departure refer to that departure only in order to teach that 'that highest deity in which the heat of the dying man is merged, that is the Self, that art thou.' Now that departure is (in other scriptural passages) specially denied of him who knows; it therefore belongs to him only who does not know.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: Since this discussion occurs in the scripture under the topic of knowledge, this must be about the man of knowledge.
+
+Opponent: No, since this departure is described there as a fact already known (or a matter of natural occurrence) just like sleep etc. Just as even in a context of knowledge, sleep etc., occurring to all creatures, are described in such texts as, "When a man comes to be known as 'He sleeps' " (Ch. VI. viii. 1), "When he comes to be known as 'He wants to eat' " (Ch. VI. viii. 3), "When he comes to be known as 'He wants to drink' " (Ch. VI. viii. 5); and this is done so because this is helpful to the comprehension of the subject being explained but not for describing the man of knowledge as possessed of such distinctions; similarly this departure from the body that is common to men in general is being described in order to establish the fact that the supreme Deity in which the fire of the departing man merges is the Self and that "Thou art That". Besides, this departure is denied in the case of a man of knowledge in, "His organs do not depart" (Bṛ. IV. iv. 6). Therefore this departure is of the unenlightened man alone.
+
+Vedāntin: This being the position, we say.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु विद्याप्रकरणे समाम्नानात् विदुष एव एषा भवेत् — न, स्वापादिवत् यथाप्राप्तानुकीर्तनात्। यथा हि ‘यत्रैतत्पुरुषः स्वपिति नाम’ (छा. उ. ६। ८। १), ‘अशिशिषति नाम’ (छा. उ. ६। ८। ३) ,‘पिपासति नाम’ (छा. उ. ६। ८। ५) इति च सर्वप्राणिसाधारणा एव स्वापादयोऽनुकीर्त्यन्ते विद्याप्रकरणेऽपि प्रतिपिपादयिषितवस्तुप्रतिपादनानुगुण्येन, न तु विदुषो विशेषवन्तो विधित्स्यन्ते; एवम् इयमपि उत्क्रान्तिः महाजनगतैवानुकीर्त्यते, यस्यां परस्यां देवतायां पुरुषस्य प्रयतः तेजः सम्पद्यते स आत्मा तत्त्वमसि — इत्येतत्प्रतिपादयितुम्। प्रतिषिद्धा च एषा विदुषः — ‘न तस्य प्राणा उत्क्रामन्ति’ (बृ. उ. ४। ४। ६) इति। तस्मात् अविदुष एवैषेति ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **ननु विद्याप्रकरण इति ।**  
 चोदयति –  
@@ -168,13 +233,38 @@ Not so, the pūrvapakshin replies. In the same way as sleep and the like, the de
 न तु विदुषः सकाशाद् विशेषवन्तो ऽविद्वांसो विधीयन्ते येन विद्या-प्रकरण-व्याघातो भवेद् अपि तु विद्यां प्रतिपादयितुं लोक-सिद्धानां तद् अनुगुणतया तेषामनुवाद इति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**अत्रेति ।**  
+अत्राधिकरणे विषयभूतदहरविद्यायाममृतत्वमेतीत्यमृतत्वप्राप्तिश्रुतेरमृतत्वस्य च परविद्याफलत्वात्, परविद्यावन्तं प्रत्येतदमृतत्वं परविद्यायां चोत्क्रान्तिर्निषिध्यत इति यो मन्यते तस्य मतेनायं पूर्वपक्षः । वस्तुतस्तु नास्ति पूर्वपक्षः । ‘‘तयोर्ध्वमाय’’न्नित्युत्क्रान्तिमुपन्यस्यामृतत्वस्य श्रावितत्वादिति द्योतितं मन्वानग्रहणेन । अथवा - सगुणस्यापि व्यापित्वाद् ब्रह्मणो न तत्प्राप्तुमुत्क्रान्त्यपेक्षेति पूर्वपक्षोऽत्र वास्तवः| तस्या मुक्ते सधर्मा अवस्थाः सुषुप्त्याद्याः, विधर्मा जाग्रदाद्याः ।  
+नन्वेता अपि प्रतिपाद्यन्ता किं मुक्त्यर्थतया तदनुवादेनात आह –  
+न त्विति ।  
+येन हेतुना विद्याप्रकरणे व्याघातस्तेन विदुषः सकाशादविद्वांस उत्क्रान्त्यादिविशेषवन्तो न प्रतिपाद्यन्ते, नापि विद्वान् अमृतत्वश्रुतिविरोधादेवेत्यर्थः । अनेन न तु विदुष इति भाष्यं व्याख्यातम् । भाष्यकृद्भिरासृत्युपक्रमादित्येतत् प्रतिज्ञाविशेषणत्वेन व्याख्यातम् । अविशेषश्रवणादिति च हेतुरध्याहृतः ।  
+स्वयंत्वासृत्युपक्रमादेतदेव हेतुत्वेन योजयति –
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+समाना चासृत्युपक्रमादमृतत्वं चानुपोष्य ॥७॥  
+**अत्राधिकरण विषयभूतेति।**  
+इहाऽमृतत्वफलश्रवणेन सगुणविदामुत्क्रान्त्यभावः शङ्क्यतेऽमृतत्वफलं च सगुणविद्यासु दहरविद्यायां श्रूयते। अतो दहरविद्याधिकरणविषय इति भावः। यदि विद्ययाऽमृतमश्नुत इति श्रुतिः सकलसगुणविद्यासाधारणी तदा तत्र दहरविद्याग्रहणं सगुणविद्यान्तराणामप्युपलक्षणं द्रष्टव्यम्।  
+ननु दहरविद्यायां तयोर्ध्वमायन् अमृतत्वमेतीत्यत्रामृतत्वफलं श्रूयते तत्रैवोत्क्रान्तावपि श्रूयमाणायां कथं तदभावेन पूर्वपक्ष इत्याशङ्क्य न वास्तवोऽयं पूर्वपक्ष इति टीकायामेव द्योतितमित्याह-  
+तयोर्ध्वमिति।  
+ननु न तु विदुषः सकाशादित्यादिना व्याघातो भवेदित्यन्तेन टीकाग्रन्थेन विदुषः सकाशादविदुषां विशेषवत्वोत्क्रान्तिर्न विधीयते तथा सति विद्याप्रकरणव्याघातः स्यादित्युच्यते अयं प्रसक्तप्रतिषेधः विद्याप्रकरणाद् विदुषः खलूत्क्रान्तिशङ्का प्रवृत्ता अत आह-  
+येन हेतुनेति।  
+विद्याप्रकरणे स्वापादिवदुत्क्रान्तेरप्यनुवाद एव न विधानमित्युक्त्यनन्तरं विधानं किं न स्यादित्याशङ्कायां किमविदुषो विधानं विदुषो वेति विकल्पं मनसि निधायाद्यविकल्पः प्रकरणविरोधेन टीकायां निरस्तः। अमृतत्वफलविरोधेन द्वितीयविकल्पनिरासः स्पष्ट इति तत्र कण्ठतो न कृत इति भावः। यद्यपि वाङ्मनसि संपद्यत इत्यादिश्रुतिर्न सगुणविद्याप्रकरणास्नाता तथापि सगुणनिर्गुणविद्या-विशेषाविवेचनेन तामवलम्ब्य सगुणविदामुत्क्रान्तिप्रतिपादनमाशङ्कितं स्वापादिव-त्साधारण्येन प्राप्ताया उत्क्रान्तेरनुकीर्तनमिति परिहारश्च कृतः। अस्य फलं प्रतिषेधादिति चे (ब्र. अ. ४ पा. २ सू. १२) दित्यधिकरणसिद्धान्ते द्रष्टव्यम्।  
+सगुणब्रह्मप्राप्तिमात्रस्येति।  
+गतिश्रुतिबलात् लोकविशेषे तत्प्राप्तिरेव फलपर्यन्तेति भावः ॥७॥  
+इति चतुर्थमासृत्युपक्रमाधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 पूर्व-पक्षम् आक्षिप्य समाधत्ते -  
 ननु विद्येत्यादिना ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 पूर्व-पक्षम् आक्षिपति -  
@@ -223,12 +313,17 @@ Not so, the pūrvapakshin replies. In the same way as sleep and the like, the de
 To this we make the following reply. That departure which is described in the passage, 'speech is merged in mind,' &c., must be 'common' to him who knows and him who does not know 'up to the beginning of the way;' because scripture records no distinction. The soul destitute of true knowledge having taken its abode in the subtle elements which constitute the seed of the body and being impelled by its works, migrates into a new body; while the soul of him who knows passes into the vein, revealed by true knowledge, which is the door of release. In this sense the Sūtra says 'up to the beginning of the way.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+It is but proper that the departure as described in such texts as, "Speech is withdrawn into the mind" (Ch. VI. viii. 6), should be "the same for the knower and the ignorant" upto the point where they start for their respective separate paths; for this is spoken of without any distinctive specification. The ignorant man moves on, resting on the subtle elements constituting the seed of the next body and under the impulsion of his past works, for the sake of fresh experiences in a new body. But the man of knowledge pursues the path through the nerve (passing out of the crown of the headfootnote{The ignorant move through the other inferior nerves—this is the difference.} and) lighted up by knowledge and leading to liberation. This fact is stated in the aphorism by saying, "Up to the beginning of the path (of the gods)".
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं प्राप्ते, ब्रूमः — समाना चैषा उत्क्रान्तिः ‘वाङ्मनसि’ इत्याद्या विद्वदविदुषोः आसृत्युपक्रमात् भवितुमर्हति, अविशेषश्रवणात्। अविद्वान् देहबीजभूतानि भूतसूक्ष्माण्याश्रित्य कर्मप्रयुक्तो देहग्रहणमनुभवितुं संसरति, विद्वांस्तु ज्ञानप्रकाशितं मोक्षनाडीद्वारमाश्रयते — तदेतत् ‘आसृत्युपक्रमात्’ इत्युक्तम् ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **समाना चैषोत्क्रान्तिर् वाङ्-मनसीत्याद्या विद्वद्-अविदुषोः ।**  
 एवं प्राप्ते ऽभिधीयते –  
@@ -246,7 +341,19 @@ To this we make the following reply. That departure which is described in the pa
 उपपूर्वाद् उष दाह इत्य् अस्माद् उपोष्येति प्रयोगः ॥ ७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**कुत इति ।**  
+आसृति सृतिपर्यन्तम् उपक्रमादित्यर्थः । ब्रह्मलोकप्राप्तितद्गतविशिष्टभोगफलपर्यन्तत्वाद्विद्यानुष्ठानप्रारम्भस्य ब्रह्मलोकस्य चोत्क्रम्य गत्वैव प्राप्यत्वादस्ति सगुणविद उत्क्रान्तिरित्यर्थः । एतेन वास्तवोऽपि पूर्वः पक्षो व्युदस्तः; सगुणब्रह्मप्राप्तिमात्रस्यापुमर्थत्वादिति ।  
+उपक्रमेति प्रकृत्यर्थमुक्त्वा पञ्चम्यर्थमाह –  
+तस्मादिति ।  
+प्रेप्सते प्राप्तुमिच्छते । उत्क्रान्तिभेद उत्क्रान्तिविशेषः । मूर्धन्यनाड्या निष्क्रमणम् ।  
+वस निवासे इत्यस्माद्धातोरिदं न भवति; तथा सत्यनुपोष्येत्यस्य मुक्त्वेत्येवमर्थत्वापातात्, अतो व्याचष्टे –  
+उष दाहे इतीति॥७॥  
+इति चतुर्थमासृत्युपक्रमाधिकरणम्॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 विद्ययामृतम् इति श्रुति-निर्गुण-विद्यावत् परा ।  
 न तस्य प्राणा उत्क्रामन्तीति प्रतिषेधो ऽपि तद् विषयः ।  
@@ -255,7 +362,7 @@ To this we make the following reply. That departure which is described in the pa
 सृतिर् मार्गस् तस्योपक्रमो ऽर्चिः-प्राप्तिस् ततः प्राक्तना उत्क्रान्तिस् तुल्या, तत उपासको मूर्धन्यनाडी-द्वारार्चिरादि-मार्गं प्राप्नोति नान्य इति विशेषः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **एवम् इति ।**  
 सृतेर् मार्गस्योपक्रमाद् अर्वाक्कर्मिणां सगुणोपासकानां च तुल्यैवोत्क्रान्तिर् इति सिद्धान्तयति -  
@@ -294,12 +401,19 @@ But he who knows reaches immortality, and immortality does not depend on a chang
 That immortality, we reply, is 'without having burned.' i.e. for him who, without having altogether burned nescience and the other afflictions, is about to obtain, through the power of the lower knowledge, a relative immortality only, there take place the entering on the way and the abiding in the elements. For without a substratum the prāṇas could not move. There is thus no difficulty.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: The enlightened man has to attain immortality, which does not depend on going from one place to another; so how can there be any resort to the elements and the commencement of a path?
+
+Vedāntin: As to that, the answer is that this immortality is relative for the man whose blemishes have not been totally burnt away—for one who wants to attain a relative immortality by virtue of his knowledge of the qualified Brahman without completely burning away his ignorance. In such a case both reliance on the elements and the commencement of a path are possible. For the sense-organs cannot move without something to rest on. Hence there is no fault.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु अमृतत्वं विदुषा प्राप्तव्यम् , न च तद्देशान्तरायत्तम् , तत्र कुतो भूताश्रयत्वं सृत्युपक्रमो वेति ? अत्रोच्यते — अनुपोष्य च, इदम् , अदग्ध्वा अत्यन्तमविद्यादीन्क्लेशान् , अपरविद्यासामर्थ्यात् आपेक्षिकममृतत्वं प्रेप्सते, सम्भवति तत्र सृत्युपक्रमः भूताश्रयत्वं च — न हि निराश्रयाणां प्राणानां गतिरुपपद्यते; तस्माददोषः ॥ ७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 यत्तु दहरोपासकस्यामृतत्वं श्रुतं 'तयोर्ध्वमायन्न् अमृतत्वम् एति' इति तद् आपेक्षिकम् एव न मुख्यं
 
@@ -310,7 +424,7 @@ That immortality, we reply, is 'without having burned.' i.e. for him who, withou
 उष दाह इति धातोर् इदं रूपम् ॥७॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 अवशिष्ट-सूत्रावयव-व्यावर्त्यां शङ्काम् आह -  
@@ -327,6 +441,11 @@ That immortality, we reply, is 'without having burned.' i.e. for him who, withou
 **तस्माद् इति ॥ ७ ॥**  
 अपर-विद्यास्व् अमृतत्वम् आपेक्षिकम् इति स्थिते तत्रोत्क्रान्त्य्-अन्वयो युक्त इत्युपसंहरति -  
 तस्माद् इति ॥ ७ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+उत्क्रान्तिर्निर्गुणविदां नास्तीति वक्ष्यते । सगुणविदामस्ति न वेति चिन्ता। यद्यपि सगुणविदामुत्क्रान्तिः, तथापि विदुषामविदुषां च सा समाना, उतोऽस्ति वैषम्यमिति । तत्र पूर्वः पक्षः—सगुणविदामपि ब्रह्मस्वरूपभूतमुमृतत्वमेव । ऽन च पुनरावर्ततऽ इति तान् प्रत्यपुनरावृत्तेश्श्रवणात् फलं वक्तव्यम् । ब्रह्मस्वरूपं तु व्यापीति न तत्प्राप्त्यर्थं तेषां गतिरपेक्षिता । तदभावे गत्यर्थोत्क्रान्तिरपि तेषां नास्तीत्येकः पूर्वपक्षिणोऽभिमानः । अर्चिरादिमार्गेण ब्रह्मप्राप्तिकथनं तु अश्वमेधादिना ब्रह्मलोकप्राप्त्यभिप्रायं नेतव्यम् । न च सगुणब्रह्मप्रकरणविरोधः । लिङ्गेन प्रकरणबाधोपपत्तेरिति । ननु, ऽअस्य सोम्य पुरुषस्य प्रयतऽ इति निर्विशेषप्रकरणे उत्क्रान्तेराम्नानान्निर्विशेषविदामपि यद्योत्क्रान्तिः, तदा सविशेषविदां सास्तीति किमु वक्तव्यमित्यभिप्रायेण शङ्कते - नन्विति । यथा निर्विशेषप्रकरणे स्वापादिकीर्तनं ब्रह्मस्वरूपप्रतिपत्त्यर्थम्, एवमुत्क्रान्तिकीतर्नमपि ब्रह्मस्वरूपप्रतिपत्त्यर्थं, न विदुष उत्क्रान्तिं साधयितुं शक्नोतीत्यभिप्रायेण परिहरति - न स्वापादिवदिति । सविशेषविदामुत्क्रान्तिस्तावदपेक्षिता अर्चिरादिमार्गेण ब्रह्मप्रतिपत्त्यर्थम् । ब्रह्मस्वरूपस्य व्यापित्वेऽपि न सगुणोपासनानुरूपभोगोपयुक्तं तत्स्वरूपं ब्रह्मलोकावच्छिन्नमेव । सविशेषप्रकरणेषु ऽतयोर्ध्वमायन्नमृतत्वमेतीऽति अमृतत्वफलकीर्तनमपि आभूतसम्प्लवस्थानममृतत्वं हि भाष्यत इति अमुख्यामृतत्वाभिप्रायं भविष्यति । अपुनरावृत्तिश्रवणमपि क्रममुक्त्यभिप्रायम् । एवं च सविशेषप्रकरणेष्वर्चिरादिना ब्रह्मप्राप्तिकथनं न प्रकरणादुत्क्रष्टव्यं भवति । अयं सिद्धान्तः ऽसूत्रे अमृतत्वं चानुपोष्येऽ त्यंशेन सङ्गृहीतः। उपपूर्वादुषदाह इत्यस्मात् क्त्वाप्रत्यये रूपमुपोष्येति । ततो नञ्समासः । यद्यपि सविशेषविदामुत्क्रान्तिः, तदापि अविद्वदुत्क्रान्तिमपेक्ष्य सा विलक्षणोपैया । विद्वदविदुषोः प्राप्यस्य फलस्य • विलक्षणत्वेन तदुपयोगिन्या उत्क्रान्तेरपि विलक्षणत्वावश्यंभावात् । कारणवैलक्षण्येन हि कार्यवैलक्षण्यमित्यपरः पूर्वपक्ष्याशयः। तस्योत्तरं - समाना चासृत्युपक्रमादिति । स्रुतिः मार्गः मूर्धन्यनाडीमारभ्य ब्रह्मलोकप्राप्त्यर्थं समाम्नातः। तावत्पर्यन्तं समानेवोत्क्रान्तिः विद्वदविदुषोः । अनन्तरं विद्वान् मूर्धन्यनाडीं प्राप्तो भवति, अविद्वान् नाड्यन्तरम् । तथा च उत्क्रान्तौ किञ्चित्सालक्षण्ये सत्यपि मूर्धन्यनाडीमारभ्य वैलक्षण्यस्य विद्यमानतया न फलवैलक्षण्यानुपपत्तिः ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

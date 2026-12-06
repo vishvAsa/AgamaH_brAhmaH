@@ -15,12 +15,21 @@ title = "०३ ब्राह्माधिकरणम्"
 5. By (a nature) like that of Brahman (the soul manifests itself); (thus) Jaimini (opines); on account of reference and the rest.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(The liberated soul exists) as possessed of the attributes of Brahman; (so says) Jaimini, on account of the reference etc.
+
+ब्राह्मेण As possessed of the attributes of Brahman जैमिनिः (so says) Jaimini उपन्यासादिभ्यः on account of the reference etc.
+
+It has been said that the liberated soul attains Brahman. But Brahman has two aspects; one the unconditioned aspect as Pure Intelligence and Knowledge; the other as described in the Chhândogya 8. 7. 1, “The Self which is free from evil, undecaying, undying, free from sorrow, hunger and thirst, with true desires and volition” etc. The question is, which aspect does the liberated soul attain? Jaimini says that it is the conditioned aspect. Why? On account of the reference to the nature of the Self as being such in the text cited. ‘Etc.’ includes Vidhi and Vyapadesa. The Vidhi or injunction referred to is, “That is to be sought after,” which the same Chhândogya text enjoins later on, and Vyapadesa or assertion is the mention of the qualities of omniscience and omnipotence in the same text—“Obtains all worlds and all desires.” On these grounds Jaimini thinks that the liberated soul attains the conditioned aspect of Brahman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ब्राह्मेण जैमिनिरुपन्यासादिभ्यः ॥ ५ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 क्रमेण युगपद्वाऽस्य सविशेषाविशेषते ॥  
 विरुद्धत्वात् काल-भेदाद् व्यवस्था श्रुतयोस् तयोः ॥ ५ ॥  
@@ -29,7 +38,38 @@ title = "०३ ब्राह्माधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(तृतीये सविशेषत्वादिव्यवस्थानिराकरणाधिकरणे सूत्राणि - )  
+तृतीयाधिकरणमारचयति -  
+क्रमेण युगपद्वाऽस्य सविशेषाविशेषते ॥  
+विरुद्धत्वात्कालभेदाद्व्यवस्था श्रुतयोस्तयोः ॥ ५ ॥  
+मुक्तामुक्तादृशोर्भेदाद्व्यवस्थासम्भवे सति ॥  
+अविरूद्धं योगपद्यमश्रुतं क्रमकल्पनम् ॥ ६ ॥  
+मुक्तस्य स्वरूपभूतं ब्रह्म श्रुतिषु द्विधा प्रतिपाद्यते - क्वचित्सविशेषम् । क्वचिन्निर्विशेषम् । तथाहि - "य आत्माऽपहतपाप्मा विजरो विमृत्युर्विशोको विजिघत्सोऽपिपासः सत्यकामः सत्यसङ्कल्पः" इति सविशेषत्वश्रुतिः । "स यथा सैन्धवघनोऽनन्तरोऽबाह्यः कृत्स्नो रसघन एव" एवं वा अरेऽयमात्माऽनन्तरोऽबाह्यः कृत्स्नः प्रज्ञानघन एव इति निर्विशेषत्वश्रुतिः । ते एते सविशेषत्वनिर्विशेषत्वे मुक्तिदशायां ब्रह्मणो न युगपत्सम्भवतः, परस्परविरुद्धत्वात् । अतः कालभेदेनोभे व्यवस्थापनीये ॥  
+इति प्राप्ते, ब्रूमः - प्रतिपत्तृभेदाद्युगपदेव सविशेषत्वनिर्विशेषत्वे उपपद्येते । मुक्तप्रतिपत्त्या निर्विशेषत्वमेव, बद्धप्रतिपत्त्या तु सविशेषं मुक्तस्वरूपं ब्रह्म सर्वज्ञत्वादिगुणविशिष्ट सज्जगत्कारणत्वेनावभासते । न हि मुक्ताः पुरुषाः कदाचिदपि 'सर्वज्ञत्वसत्यसङ्कल्पत्वादिगुणयुक्ता वयम्' इति प्रतिपद्यन्ते, तत्प्रतिपत्तिहेतुभूताया अविद्याया विनाशितत्वात् । बद्धस्वरूपास्त्वविद्यायुक्ताः सन्तो निर्विशेषमेव ब्रह्म "सर्वज्ञत्वादिविशिष्टम्" इति कल्पयन्ति । अतः प्रतिपत्तृभेदाद्व्यवस्थासिद्धौ किमनेन कालभेदकल्पनेन । तस्मात् - युगपदेव सविशेषत्वनिर्विशेषत्वे ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र तत्त्वपक्षसिद्धिरेव फलं द्रष्टव्यम् । स किं ब्रह्मात्मको मुक्तः सत्येन सर्वज्ञत्वादिना युक्तोऽवतिष्ठते, उत सर्वज्ञत्वादेः शशविषाणवदत्यन्तासत्त्वाच्चिन्मा-
+त्रात्मनावतिष्ठते, आहोस्विद्ब्रह्मस्तुतश्चिन्मात्रो जीवान्तरव्यवहारदृष्ट्या कल्पितसर्वज्ञत्वादिमानिवावतिष्ठत इति सन्देहे सत्येन सर्वज्ञत्वादिना युक्तो मुक्तोऽवतिष्ठत इति जैमिनिराचार्यो मन्यते । कुतः, उपन्यासविधिव्यपदेशेभ्यः । तत्र ऽसोऽन्वेष्टव्यःऽ इति विधानार्थमागतो ऽय आत्मा अपहतपाप्माऽ (छा. ८-७-१) इत्यादिरुद्देश उपन्यासः । ऽतस्य सर्वेषु लोकेषु कामचारो भवतिऽ (छा. ७-२५-२) इत्यादिरज्ञातज्ञापको विधिः । ऽयः सर्वज्ञऽ (मु. १-१-९) इत्यादिर्व्यपदेशः । सोऽयं नोद्देशो विध्यभावात् । नापि विधिः सिद्धवन्निर्देशाद्, अपि तूभयविलक्षणः । अतस्तेभ्यो हेतुभ्यः सप्रपञ्च एव मुक्तात्मेत्याचः पूर्वपक्षः ।
+द्वितीयं पूर्वपक्षमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+स्वरूपेणाभिनिष्पद्यत इत्युक्तं तत्स्वरूपं ब्राह्ममैश्वरमपहतपाप्मत्वादिसत्यसंकल्पत्वान्तं सर्वज्ञत्वं सर्वेश्वरत्वं च ऽ य आत्माऽपहतपाप्मा विजरो विमृत्युर्विशोको विजिघत्सोऽपिपासः सत्यकामः सत्यसंकल्पः सोऽन्वेष्टव्यः ऽ [ छा० ८ ।
+७ । १ ] इति प्रत्यगात्मस्वरूपोपन्यासात् । ऽ तस्य सर्वेषु लोकेषु कामचारो भवति ऽ [ छा० ७ ।
+२१ । २ ] इति ऽ स तत्र पर्येति जक्षत्क्रीडन्तममाणः ऽ [ छा० ८ ।
+१२ । ३ ] इत्यादिनैश्वर्यावेदनात् ऽ ऽ यः सर्वज्ञः सर्वेश्वरः ऽ इत्यादि व्यपदेशाच्चेति । न चास्थूलादिवाक्यैर्नेति नेतीत्यादिवाक्यैश्च तत्त्वंपदार्थयोर्निर्वेशेषत्वप्रमापनात्सत्यसंकल्पत्वादीनामस्वाभाविकत्वनिर्णयात्तैरभिनिष्पत्त्यसंभव इति वाच्यम् । उक्तवाक्यानां साधनकोटित्वेन प्राप्तिसापेक्षत्वेन च तदपेक्षया फलप्रत्यासन्नस्योक्तोपन्यासादेर्बलवत्त्वेन तत्स्वाभाविकत्वनिश्चायकत्वात्तदन्यविषय एव तत्प्रवृत्तेरिति जैमिनिर्वक्ति ।
+१३ ] ऽनेति नेति ऽ [ बृ० २ ।
+१५ ) ऽ न तु तद्द्वितीयमस्ति ऽ ( बृ० ४ ।
+३ ] इत्यादिप्रत्यक्षोपदेशाज्जगत्सृष्ट्यादावपि विदुष ऐश्वर्यमिति चेन्न । ऽ आप्नोति मनसस्पतिं वाक्पतिश्चक्षुष्पतिः श्रोत्रपतिर्विज्ञानपतिश्च भवति ऽ [ तै० १ ।
+२३ ] इत्यादिलिङ्गादपि सगुणविदो भोगमात्रेण सगुणसाम्यं लभ्यते न तु जगत्कर्तृत्वाधिकं सायुज्यशब्देन तादात्म्यमात्रस्य सलोकताशब्देन तत्समानभोगमात्रस्य लाभात् । अन्यथा सर्वलोकाभिमानिदेवतातादात्म्यापन्नस्य तत्समानलोकत्वोक्तिवैयर्थ्यादिति भावः ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 उपन्यास उद्देशो ज्ञातस्य यथा य आत्मापहत-पाप्मेत्यादिः ।  
 तथा ज्ञात-ज्ञापनं विधिः ।  
@@ -46,10 +86,33 @@ title = "०३ ब्राह्माधिकरणम्"
 नो खलु धर्मिणो धर्मा भिद्यन्ते, मा भूद् गवाश्ववद् धर्मि-धर्म-भावाभाव इति जैमिनिराचार्य उवाच ॥ ५ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+ब्राह्मेण जैमिनिरुपन्यासादिभ्यः॥५॥ ब्रह्मात्मतां प्राप्तस्यापि जीवस्य सप्रपञ्चत्वशङ्कनात्सङ्गतिः । सौत्रहेतुं व्याचष्टे –  
+**उद्देश इत्यादिना ।**  
+ज्ञातस्येति ।  
+ब्रह्मैश्वर्यस्येत्यर्थः । य आत्मेति हि वाक्ये यच्छब्दोपबन्धादन्यतो नेतिनेत्यादिवाक्यै सृष्टिवाक्यैश्च प्रतीतस्य पाप्माद्यभावस्य सत्यसङ्कल्पत्वादेश्चोद्देशः प्रतीयते, स उपन्यास इत्यर्थः । उद्देशापेक्षितश्च विधिरिह सोऽन्वेष्टव्य इत्यादिरिति बोद्धव्यम् ।  
+आदिशब्दार्थमाह –  
+अज्ञातज्ञापनमिति ।  
+विधिमेव दर्शयति –  
+यथेति ।  
+यच्छब्दोपबन्धाभावात् फलत्वेन च प्रतिपाद्यत्वादित्यर्थः ।  
+विधेयान्तराभावादिति ।  
+यद्यपि यः सर्वज्ञ इत्युपक्रम्य तस्मादेतन्नामरूपादि जायत इत्यस्ति विधेयान्तरं, यद्यपि चैष सर्वेश्वर इति प्रस्तुत्येषां लोकानामसंभेदायेति विधीयते; तथापि जीवोपयोगि किंचिदुपासनं फलं वा न विधेयान्तरमस्तीत्यर्थः ।  
+कथं तर्ह्येवंविधाद्व्यपदेशात् जीवः सर्वेश्वरत्वादिरूपो मुक्ताविति गम्येतात आह –  
+तन्निर्वचनसामर्थ्यादिति ।  
+तेषां सर्वेश्वरत्वादीनां निर्वचनं निष्कृष्य तात्पर्यतः प्रथनं, तस्मादनन्तरवक्ष्यमाणश्लोकप्रतिपाद्योऽयमर्थः प्रतीयते, इतरथा पराग्भूतेश्वरकथनस्य प्रयोजनाभावादित्यर्थः । एवं सौत्रं हेतुं व्याख्याय सौत्री प्रतिज्ञां व्याचष्टे - भावात्मकैरित्यारभ्य जैमिनिरित्यन्तेन श्लोकेन । यो मुक्तः स भाविकैः परमार्थभूतैर्धर्मैः स्वैः स्वस्येश्वराऽभेदात्स्वकीयैः सह परमेश्वरः संपद्यत इत्यर्थः ।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 ब्रह्मात्मतां प्राप्तस्यापि जीवस्य सप्रपञ्चत्वं चोदयति -  
 ब्राह्मेणेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+ब्राह्मेण जैमिनिरुपन्यासादिभ्यः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -96,12 +159,21 @@ The mentioning of such qualities as omniscience and omnipotence is vyapadeśa, i
 Again, the passage, 'He there moves about eating, playing, rejoicing,' shows that the Self possesses lordly power; so also the passage, 'For him there is free movement in all worlds' (Cḥ. Up. VIII, 1, 6). And thus also there is justification for such designations as 'All-knowing; all-powerful.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+This is well settled now that in the text “in its own form” (Ch. VIII. xii. 3), what is meant is that it becomes established in itself as the Self, and not in any extraneous adventitious form. But now when the desire to know in detail arises, it is being said that “in its own form” means in the form of Brahman that is its own real form and that is possessed of the characteristics beginning with freedom from sin etc. and ending with true desire (Ch. VIII. vii. 1), as also omnipresence and rulership over all. It becomes established in that form which is its own. This is how the teacher Jaimini thinks.
+
+How is this known?
+
+For such a fact is known from the references in the Upaniṣads and other reasons (i.e. fresh information etc.). Thus it is that through the very reference contained in the text beginning with, “This Self that is beyond sin” etc., and ending with, “Having true desires and inevitable will” (ibid.), the Upaniṣad makes us understand that the individual soul is the same as the supreme Self possessing these attributes. Similarly through the (fresh information in the) text, “There he roams about eating, playing, and making merry” (Ch. VIII. xii. 3), as also, “He gets freedom of movement in all the worlds” (Ch. VII. xxv. 2), it presents its form of divine majesty. From this view-point, the statements like, “He is omniscient and ruler of all” etc. become quite logical.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्थितमेतत् ‘स्वेन रूपेण’ (छा. उ. ८। ३। ४) इत्यत्र — आत्ममात्ररूपेणाभिनिष्पद्यते, न आगन्तुकेनापररूपेणेति। अधुना तु तद्विशेषबुभुत्सायामभिधीयते — स्वम् अस्य रूपं ब्राह्मम् अपहतपाप्मत्वादिसत्यसङ्कल्पत्वावसानं तथा सर्वज्ञत्वं सर्वेश्वरत्वं च, तेन इति जैमिनिराचार्यो मन्यते। कुतः ? उपन्यासादिभ्यस्तथात्वावगमात्; तथा हि ‘य आत्मापहतपाप्मा’ (छा. उ. ८। ७। १) इत्यादिना ‘सत्यकामः सत्यसङ्कल्पः’ (छा. उ. ८। ७। १) इत्येवमन्तेन उपन्यासेन एवमात्मकतामात्मनो बोधयति। तथा ‘स तत्र पर्येति इति ऐश्वर्यरूपमावेदयति , ‘तस्य सर्वेषु लोकेषु कामचारो भवति’ (छा. उ. ७। २५। २) इति च। ‘सर्वज्ञः सर्वेश्वरः’ इत्यादिव्यपदेशाश्च एवमुपपन्ना भविष्यन्तीति ॥ ५ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अधुनेत्यादिना ।**  
 उक्तं ब्रह्म स्वरूपम् उपजीव्य स किं सत्येन सर्वज्ञत्वादि-धर्मेण युक्तस् तिष्ठति उत धर्मस्य शश-शृङ्गवद् अत्यन्तासत्त्वाच् चिन्-मात्रात्मना तिष्ठति किं वा वस्तुतश् चिन्-मात्रो ऽपि जीवान्तर-व्यवहार-दृष्ट्या कल्पित-सर्वज्ञत्वादिमान् इति मुनि-विप्रतिपत्तेः संशये सत्याद्यं पूर्व-पक्षम् आह -  
@@ -116,7 +188,7 @@ Again, the passage, 'He there moves about eating, playing, rejoicing,' shows tha
 सर्व-ज्ञ इत्य् आदिस् तु व्यपदेशो ऽयं हि नोद्देशः विध्यभावान् नापि विधिः सिद्धवन्-निर्देशाद् इत्य् अर्थः ॥५॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **स्थितम् इति ।**  
 वृत्तं कीर्तयति -  
@@ -148,6 +220,21 @@ Again, the passage, 'He there moves about eating, playing, rejoicing,' shows tha
 विधेयान्तर-रहितत्वेनानुद्देश्यस्याप्रतिपाद्यत्वेनाविधेयस्य च सिद्धवद्-अभिधानं व्यपदेशः ॥ ५ ॥
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+ब्रह्माभेदेनाभिव्यक्तं मुक्तस्वरूपं सविशेषमेवेति प्रत्यवस्थानात् सङ्गतिः । ननु, सविशेषविषयत्वमाविद्यकमिति तत्रतत्र व्यवस्थापितम् । अतो मुक्तः परमार्थगत्या सविशेष इति कथं पूर्वः पक्षः कर्तुं शक्यत इति चेत्, एवं--मुक्तौ श्रूयमाणं सविशेषत्वं आविद्यकमिति वक्तुं न शक्यते । तदानीमविद्याया अभावात् । अतस्तत्पारमार्थिकमेवेति । सूत्रे उपन्यासादिभ्य इति उपन्यासपदमुपक्रमपरम् । प्रजापतिविद्यायां ह्युपक्रमे श्रुतमपहतपाप्मत्वादिगुणजातमाविर्भूतस्वरूपजीवगतमेवेत्युक्तम् ऽउत्तराच्चेदाविर्भूतस्वरूपऽ स्त्वित्यत्र । तथा ऽसर्वांश्च लोकानाप्नोतीऽत्यादिकमपि परविद्याफलत्वेनोपक्रमे श्रूयते । आदिपदेन ऽस तत्र पर्येति जक्षन् क्रीडन् रममाणऽ इत्याद्युपसंहारभूमविद्यागतं ऽस स्वराड्भवति तस्य सर्वेषु लोकेषु कामचारो भवतीऽत्यादिकं च गृह्यते । न चेदं सर्वलोककामावाप्त्यादि दहरविद्यादिफलं भविष्यतीति शङ्कनीयम् । विद्यान्तरगतस्य विद्यान्तरविषयकत्वकल्पनानुपपत्तेः ।
+
+प्रज्ञानघन एवेत्येवकारेण ज्ञानव्यतिरिक्तरूपान्तरप्रतिषेधात् ऽअसङ्गो ह्ययं पुरुषः अथात आदेशो नेति नेतीऽति च सर्वप्रतिषेधात् विशेषाणामाविद्यकत्वे प्रबलप्रमाणसिद्धे क्वचिन्मुक्तौ श्रूयमाणं जक्षणादिकमर्थवादो भविष्यति । तथा च ऽयत्र त्वस्य सर्वमात्मैवाभूऽदित्यादिना मुक्तावपि सर्वविशेषप्रतिषेधो दृश्यते ।
+
+यद्यपि मुक्तजीवगताविद्या निवृत्ता, तथापि बद्धजीवसम्बद्धाभिरविद्याभिरीश्वरे सर्वज्ञत्वादिकमारोपितम्, अन्येषु जीवेषु च जक्षणादिकम् । तथा च ब्रह्मात्मनावस्थिते ब्राह्ममपहतपाप्मत्वादिकं मुक्ते उपपद्यते । सर्वात्मकत्वादेव जीवान्तरगतं ब्राह्मलौकिकं जक्षणादिकमुपपद्यते । न च व्यावहारिकं सत्यका मत्वादिकं ब्राह्मं जैवं जक्षणादिकं च पारमार्थिकेन निर्विशेषचिदात्मना विरुध्यते । अतो नोपन्यासादीनां निरालम्बनाथैवत्त्वमात्रं कल्पयितुमुचितमिति भावः ।
+इति ब्राह्माधिकरणम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+वृत्तानुवादपूर्वकं संबन्धमाह—स्थितमेतदिति ॥ तस्य मोक्षस्वरूपस्य असमञ्जसत्वसमञ्जसत्वलक्षणविशेषबुभुत्सायामसमञ्जसत्वपक्षोऽभिधीयते — स्वमस्येत्यादिना ॥ आदिशब्दार्थमाह -- तथा स तत्र पर्येतीति ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 (मुक्तऩ् सत्यगामत्वम् मुदलाऩ विसेषङ् गळुडऩ् कूडिऩवऩा अल्लदु निर्विसेष सैदऩ्य मात्र स्वरूबऩा ऎऩ्ऱु सन्देहम्। जैमिऩि मुदल् पक्षत्तैयुम् ओௗटुलोमि इरण्डावदु पक्षत्तैयुम् कूऱुगिऱार्गळ्। जैमिऩि विसेषङ्गळ् सत्यमॆऩ्ऱुम् ऒळडुलोमि असत् ऎऩ्ऱुम् कूऱुगिऱार्। सविसेषम् निर्विसेषम् इरण्डुम् ऒऩ्ऱुक्कॊऩ्ऱु विरुत्तमादलाल् मुदलिल् सविसेषमायुम् पिऩ्ऩाल् निर्विसेषमायुमा किऱाऩ् ऎऩ्ऱु पूर्वबक्षम्।
@@ -176,12 +263,37 @@ Again, the passage, 'He there moves about eating, playing, rejoicing,' shows tha
 6. By the sole nature of intelligence (the soul manifests itself), as that is its Self; thus Auḍulomi (opines).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(The liberated soul exists) solely as Pure Intelligence, that being its true nature; thus Audulomi (thinks).
+
+चिति-तन्मात्रेण Solely as Pure Intelligence तत्-आत्मकत्वात् that being its true nature इति thus औडुलोमिः Audulomi (thinks).
+
+This Sutra gives another view about the liberated state, which is that of the sage Audulomi. The soul being solely of the nature of Pure Intelligence, it exists as such in the liberated state. Qualities like being free from sin and omniscience are fanciful, and mean only the absence of sin etc.
+</details>
+
 <details><summary>मूलम्</summary>
 
 चितितन्मात्रेण तदात्मकत्वादित्यौडुलोमिः ॥ ६ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+जीवात्मनस्तदात्मकत्वाच्चैतन्यात्मकत्वाच्चितितन्मात्रेण चैतन्यात्मनावस्थिते मुक्ते ब्रह्मणि सर्वज्ञत्वादिशब्दा निरर्थका एव प्रयुज्यन्त इत्यौडुलोमिराचार्यो मन्यते सर्वज्ञत्वादिधर्माणामत्यन्तासत्त्वादिति ।
+सिद्धान्तस्तु—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+चितिरूपं यत्तन्मात्रं निर्विशेषं तेनैवाभिनिष्पद्यते निर्विशेषसाक्षात्कारफलस्य तदात्मकत्वान्निवृत्ताज्ञानपूर्णानन्दैकरसचिन्मात्रात्मकत्वात् । तथा च स्वरूपप्रमापकवाक्यानामेव फलसमर्पकत्वात् । ऽसत्यं ज्ञानमनन्तं ब्रह्मऽ [तै०२।
+१ ] ऽअस्थूलमनणु ऽ [ बृ० ३ ।
+८ । ८ ] इत्यादि ऽ अयमात्माऽनन्तरोऽबाह्यः कृत्स्नः प्रज्ञानघनःऽ [ बृ० ४ ।
+१२ । ३ ] इत्यादिकं तु स्तुतिपरतयैवाविरुद्धमित्यौडुलोमिर्वक्ति ।
+२ ] ऽ सर्वेऽस्मै देवा बलिमावहन्ति ऽ [ तै० १ ।
+२ ] इत्यनन्तरवाक्येणाऽऽधिकारिकस्य सवितृमण्डलादिस्थस्य पूर्वसिद्धेश्वरस्य मनस्पतिशब्दितस्य वाक्पतित्वाद्यैश्वर्यमात्रलाभार्थं विद्वत्प्राप्यत्वेनोक्तेः । आप्नोति स्वाराज्यमित्यादेश्च सर्वदेवतापूज्यत्वादिवोधकत्वेऽपि जगत्सृष्ट्यादिसामर्थ्ये मानाभावात् ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **चिति-तन्मात्रेण तद् आत्मकत्त्वाद् इत्यौडुलोमिः ।**  
 अनेकाकारतैकस्य नैकत्वान् नैकता भवेत् ।  
@@ -206,17 +318,62 @@ Again, the passage, 'He there moves about eating, playing, rejoicing,' shows tha
 अपहत-पाप्मत्वादयो न तु सांव्यवहारिका अपीति ॥ ६ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**अभावात्मान इति ।**  
+अवस्तुत्वादभावात्मकानामद्वैताव्याघातकत्वम्॥५॥  
+अनेकाकारतेति ।  
+एकस्यात्मनोऽनेकाकारता सर्वेश्वरत्वाद्यनेकाकारात्मकता न भवति , अत्र हेतुः –  
+एकत्वादिति ।  
+विपक्षे दण्डमाह –  
+नैकतेति ।  
+एकस्यानेकाकारत्वं वदन्प्रष्टव्यः किमेकस्यानेकाकारतावन्मात्रत्वम्, उतानेकाकाराणामेकवस्तुतावन्मात्रत्वम् । आद्ये एकस्यैकता न भवेत्, एवमनेकेषामेकतावन्मात्रत्वेऽनेकतापि न भवेदिति द्रष्टव्यम् ।  
+अथात्मन आकारैराकाराणां चात्मना सह भेदाभेदौ, तत्राह –  
+परस्परेति ।  
+भेदे वेति ।  
+धर्म्याभिन्नानामपि इतरेतरभेदे तैरभिन्नधर्मिणोऽपि भेदप्रसङ्गादित्युक्तम् - आत्मरूपं वा भिद्येतेति ग्रन्थेनेत्यर्थः । यद्येकत्र भेदाभेदौ विरोधान्न भवतः, तर्हि मा भूतां भेद एवास्तु धर्माणाम् ।  
+न चाद्वैतव्याघातः; अभावरूपधर्माणामवस्तुत्वेन सदद्वैताविघातकत्वमित्युक्तत्वादत आह –  
+अभावरूपाणामिति ।  
+एतेनेति भेदाभेदनिषेधाद् भेदे च भावरूपत्वे सत्यकामत्वादीनां भवत्येवाद्वैतविघातकत्वम् । तस्मात्सत्यकामत्वादयोऽप्यौपाधिका विकल्परूपा इत्यर्थः॥६॥ अतिशौण्डीर्यमतिप्रागल्भ्यं दुर्वैदग्ध्यं धर्माणां तुच्छत्वाभ्युपगमप्रयुक्तं न मृष्यते न सहते ।  
+किमौडुलोमीयं मतं कलयाऽपि न स्वीचकार बादरायणः, नेत्याह –  
+मृष्यन्नभिहितं मतमिति ।  
+धर्माणामवस्तुत्वमित्यौडुलोमिनाऽभिहितं मतं मृष्यन् सहमान एवेति । मृष्यन्नपि हि तन्मतमिति पाठे तस्यौडुलोमेर्मतमित्यर्थः॥७॥  
+इति तृतीयं ब्रह्माधिकरणम्॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+ब्राह्मेण जैमिनिरुपन्यासादिभ्यः ॥५॥  
+**अनेकाकारतेति**  
+श्लोके यदेकताहतेरिति विपक्षबाधकं तद्धर्मिणोऽनेकाकाररूपत्वमिति धर्मपरिशेषपक्षे अनेकाकाराणामेकधर्मिरूपत्वमिति धर्मिपरिशेषपक्षे त्वनेकताहतेरिति विपक्षबाधकं द्रष्टव्यमिति योजयति-  
+एकस्यानेकाकारत्वं वदन्प्रष्टव्य इत्यादिना।  
+श्लोकस्योत्तरार्धमवतारयति-
+
+**अथात्मन इति।**  
+सत्यद्वैताविघातकत्वमिति।  
+भावाद्वैताविघातकत्वमित्यर्थः। अभावरूपा धर्मा वस्तुतः सन्ति चेत् ते भावा द्वैतं न निघ्नन्तीति वक्तुं शक्यं न तु ते वस्तुतः सन्ति प्रतियोगिनां काल्पनिकत्वेन तदधीननिरूपणानां तेषामपि काल्पनिकत्वावश्यम्भावादिति परिहारार्थः ॥५॥६॥
+
+**धर्माणां तुच्छत्वाभ्युपगमप्रयुक्तं न मृष्यत इति।**  
+गताः कलाः पञ्चदश प्रतिष्ठाः षोडशकलाः पुरुषायणा इति श्रुत्योरिति सर्वेश्वरत्वादिगुणकत्वचिन्मात्ररूपत्वश्रुत्योरपि व्यावहारिकपारमार्थिकदृष्टिभ्यामविरोधे संभवति कस्याश्चन श्रुतेर्निरालम्बनत्वकल्पना न युक्ता। मुक्तस्यायुक्तरूपप्रतिबिम्ब-प्रतियोगिकबिम्बरूपपरमेश्वरभावापत्तिश्चावर्जनीया तद्भावापत्तौ च मुक्तौ तुदीयगुणा-विर्भावोऽप्यनिवार्यः। न चैतावता मुक्तस्य चिन्मात्ररूपत्वहानिः। परमेश्वरस्येव तद्भावापन्नस्य तस्यापि वस्तुतश्चिन्मात्ररूपत्वोपपत्तेरिति भावः ॥७॥  
+इति तृतीयं ब्राह्माधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 सत्यत्वादि-धर्माणां सत्यत्वं दूषयन्नत्यन्तासत्त्व-पक्षम् आह -  
 चिति-तन्मात्रेणेति ।  
 चितिश् चैतन्यम्, शब्द-ज्ञानाद्यो विकल्पो ऽसन्-प्रत्ययस् तज्-जाः अत्यन्तासन्त इति यावत् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 पूर्व-पक्षान्तरम् आह -  
 चिति-तन्मात्रेणेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् चितितन्मात्रेण तदात्मकत्वादित्यौडुलोमिः ॥
 </details>
 </details>
 
@@ -240,19 +397,24 @@ Again, the passage, 'He there moves about eating, playing, rejoicing,' shows tha
 Although the text enumerates different qualities, such as freeness from sin, &c., these qualities rest only on fanciful conceptions due to difference of words; for what the text intimates is only absence in general of all qualities such as sin and the rest. Intelligence alone constitutes the nature of the Self, and hence it is proper to conclude that it manifests itself in a nature consisting of that only. This conclusion will also agree with other scriptural texts, such as Br̥. Up. IV, 5, 13. 'Thus this Self has neither inside nor outside, but is altogether a mass of knowledge.' Qualities, on the other hand, such as having true wishes, are indeed mentioned by the text as real (positive) attributes, the meaning being that his wishes are true, i.e. truly existent; but all the same they, as depending on the connexion with limiting adjuncts, cannot constitute the true nature of the Self, as intelligence does. For all manifoldness of character has to be denied of Brahman, as we have shown under III, 2, 11.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Although the attributes, such as freedom from sin etc., are enumerated as though they are different from one another, still they are based on false concepts arising from dependence on mere words; for all that can be understood there is a mere negation of sin etc. The real nature of the soul, however, is consciousness alone, so that it is proper that the liberated soul should be established in that nature only. And thus only the Upaniṣadic texts like, "Even so, my dear, is the Self without interior and exterior, entire and pure intelligence alone" (Bṛ. IV. v. 13), become duly honoured. Even though "having true desires—satyakāma" etc. are spoken of as if they are real attributes belonging intrinsically to some entity in the derivative sense of "he that is possessed of true desire", still such attributes are dependent on association with limiting adjuncts, so that they cannot constitute the true nature of the entity like consciousness; for the Self is denied to have many forms inasmuch as a diversity of forms is denied about Brahman in the aphorism, "Even from difference of place a twofold characteristic cannot be predicated of Brahman" (III. ii. 11). Hence even the declaration about eating etc. (Ch. VIII. xii. 3) is made merely for praise, meaning thereby only an absence of sorrow; and this is just like the phrases, "delighting in his own Self" (Ch. VII. xxv. 2) etc. For any delight, play, or merry-making can never be described as happening in the Self in the primary sense, since all these presuppose the presence of a second entity. Hence the teacher Auḍulomi thinks that the freed soul manifests itself as the Self in which there is no trace of phenomenal existence, which is consciousness itself, which is serene and happy, and which defies all verbal description.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यद्यपि अपहतपाप्मत्वादयो भेदेनैव धर्मा निर्दिश्यन्ते, तथापि एव एते। पाप्मादिनिवृत्तिमात्रं हि तत्र गम्यते। चैतन्यमेव तु अस्य आत्मनः स्वरूपमिति तन्मात्रेण स्वरूपेण अभिनिष्पत्तिर्युक्ता तथा च श्रुतिः ‘एवं वा अरेऽयमात्मानन्तरोऽबाह्यः कृत्स्नः प्रज्ञानघन एव’ (बृ. उ. ४। ५। १३) इत्येवंजातीयका अनुगृहीता भविष्यति। सत्यकामत्वादयस्तु यद्यपि वस्तुस्वरूपेणैव धर्मा उच्यन्ते — सत्याः कामा अस्येति, तथापि उपाधिसम्बन्धाधीनत्वात्तेषां न चैतन्यवत् स्वरूपत्वसम्भवः, अनेकाकारत्वप्रतिषेधात्। प्रतिषिद्धं हि ब्रह्मणोऽनेकाकारत्वम् ‘न स्थानतोऽपि परस्योभयलिङ्गम्’ (ब्र. सू. ३। २। ११) इत्यत्र ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **सत्य-कामेति ।**  
 अस्त्व् अभाव-धर्माणाम् असत्त्वं भावधर्माणां तु सत्त्वम् इत्याशङ्क्य तेषाम् अप्य् औपाधिकत्वाद् असत्त्वमित्याह -  
 सत्य-कामेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यद्य्-अपीति ।**  
 उपन्यासादिना नानारसत्वे दर्शिते कथञ्चिद् एक-रसत्वम् इत्याशङ्क्याह -  
@@ -277,6 +439,11 @@ Although the text enumerates different qualities, such as freeness from sin, &c.
 **अनेकेति ।**  
 उपाधीनाम् अपि तद्-अभेदाद् वास्तवम् एव धर्मत्वम् इत्याशङ्क्याह -  
 अनेकेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+मतान्तरमाह—चितितन्मात्रेणेति ॥ जैमिनीयमतविरुद्धमौडुलोमिमतमिति व्याख्याति—यद्यपीत्यादिना ॥ अपहतपाप्मत्वादयो धर्माः यद्यपि भेदेनैव निर्दिश्यन्ते, तथापि नैते भावरूपाः, किं तु शब्दोत्थानिर्वस्तुकप्रत्ययमात्रा एवेत्यर्थः । किं तर्हि स्वरूपम्, येन स्वरूपेण मुक्तोऽवतिष्ठत इत्याशङ्क्याह— चैतन्यमेव त्विति ॥ ननु चैतन्यमेव स्वरूपं सत्यका मत्वा दीनां भावरूपाणां स्वरूपत्वेन निर्देशादित्याशङ्क्याह-सत्यकामत्वादयस्त्विति ॥ कथं चैतन्यमात्रेणावस्थाने जक्षणादिश्रवणं घटत इत्याशङ्क्याह-अत एव चेति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -309,7 +476,7 @@ For the same reason the mention made of eating and so on, means only the absence
 अत एव च जक्षणादिसङ्कीर्तनमपि दुःखाभावमात्राभिप्रायं स्तुत्यर्थम् ‘आत्मरतिः’ इत्यादिवत्। न हि मुख्यान्येव रतिक्रीडामिथुनानि आत्मनि शक्यन्ते वर्णयितुम् , द्वितीयविषयत्वात्तेषाम्। तस्मान्निरस्ताशेषप्रपञ्चेन प्रसन्नेन अव्यपदेश्येन बोधात्मना अभिनिष्पद्यत इत्यौडुलोमिराचार्यो मन्यते ॥ ६ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अत एव चेति ।**  
 चिन्-मात्रे मुक्ते जक्षणादि-श्रुतिः कथं तत्राह -  
@@ -317,7 +484,7 @@ For the same reason the mention made of eating and so on, means only the absence
 सर्व-धर्म-निषेधाद् एवेत्यर्थः ॥६॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अत इति ।**  
 उपन्यासस्येव विधि-व्यपदेशयोर् गतिम् आह -  
@@ -356,23 +523,49 @@ For the same reason the mention made of eating and so on, means only the absence
 7. Thus also, on account of the existence of the former (qualities), (admitted) owing to reference and so on, there is absence of contradiction, (as) Bādarāyaṇa (thinks).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+Even if it be so (i.e. if the liberated soul exists as Pure Intelligence), on account of former qualities existing owing to reference (we can accept them from the relative standpoint, for) there is no contradiction (between the two); (so thinks) Bâdarâyana.
+
+एवम् Thus अपि even उपन्यासात् on account of reference पूर्वभावात् the former qualities existing अविरोधं there is no contradiction बादरायणः (so says) Bâdarâyana.
+
+Even though from the absolute standpoint the nature of the liberated soul is Pure Intelligence, yet from the relative standpoint qualities referred to by Jaimini can be accepted, as this does not contradict Audulomi's view. The released soul never thinks of itself as omniscient, omnipotent, etc., but exists as Pure Intelligence. But from our relative standpoint we can say of such a released soul as being omniscient etc., because Pure Intelligence is beyond our conception. The two views describe the liberated soul from two different standpoints, and so there is no contradiction between the two. So says Bâdarâyana.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवमप्युपन्यासात्पूर्वभावादविरोधं बादरायणः ॥ ७ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+एवमपि पारमार्थिकचैतन्यमात्रस्वरूपाभ्युपगमेऽपि पूर्वोक्तोपन्यासादिभ्यः पूर्वभावात् पूर्वस्य ब्रह्मस्वरूपस्य सर्वज्ञत्वादेर्व्यावहारिकस्य भावाद् ब्रह्मणो मुक्तात्मनः सप्रपञ्चत्वनिष्प्रपञ्चत्वयोरविरोधं बादरायण आचार्यो मन्यते इत्यर्थः । आविद्यकधर्माणां सर्वज्ञत्वादीनामुपपत्त्चेर्न तेषां तुच्छत्वमिति भावः ।
+४ सङ्कल्पाधिकरणम् पूर्वत्र ब्रह्मणि विशेषासम्भवादविशेषप्रवृत्तौपि सविशेषत्वश्रुतिरौपाधिकविषये व्यवस्थापिता । न तथेहाविशेषप्रवृत्तमनुमानमयोगिविषये व्यवस्थापनीयं योगिन्यपि सङ्कल्पादतिरिक्तसाधनसम्भवादिति प्रत्युदाहरणसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+एवं तत्त्वविद्विश्चिन्मात्ररूपेणाभिनिष्पत्तावपि बद्धपुरुषदृष्ट्या सत्यसंकल्पत्वादीनामीश्वरे सत्त्वादीश्वरस्य च वस्तुतश्चिन्मात्रत्वाद्वद्धदृष्ट्यभिप्रायेणैवोपन्यासाद्यवगतस्य पूर्वस्य सत्यसंकल्पत्वादेर्भावादुभयोर्मतयोरविरोधं बादरायणोऽहं वदामि ।
+( ३ )
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 तद् एतद् अति-शौण्डीर्यम् औडुलोमेर् न मृष्यते ।  
 बादरायण आचार्यो मृष्यन्नपि हि तन्-मतम् ॥  
 एवम् अपीत्यौडुलोमि-मतम् अनुजानाति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **एवम् अपीति ।**  
 सिद्धान्तयति -  
 एवम् अपीति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् एवमप्युपन्यासात् पूर्वभावादविरोधं बादरायणः ॥ उक्तन्यायेन जैमिन्यौडुलोमिमतयोः परस्परविरोधान्मोक्षेऽनाश्वासे प्राप्ते सिद्धान्तं स्मारयति — एवमपीति ॥ चैतन्यमात्रं पारमार्थिकं स्वरूपम्, ऐश्वर्यादिकं मायोपाधिकस्येति असकृदुक्तम्; ततः परमार्थब्रह्मविच्चैतन्यमात्ररूपेणावतिष्ठते सोपाधिकब्रह्मवित् । सोपाधिकमैश्वर्यादि प्राप्नोतीति न जैमिन्यौडुलोमिभ्यामपि विवदितव्यम् । अतः श्रुतीनामपि व्यवस्थितविषयत्वात् विरोधगन्धाभावात्समञ्जस एवायं मोक्ष इत्यर्थः ॥ अत्र भास्करेण चुक्रोशे ऽचैतन्यमात्रावस्थाने चेन्मोक्षः, तदा निःसंबोधितत्त्वेन[बोधत्वेन]अपपुरुषार्थत्वप्रसङ्गः; तस्मात् सर्वज्ञत्वादिलक्षणसंबोधवन्मोक्षः सूत्रकृतोऽभिप्रेतःऽ इति; तत्रोच्यते-किमागन्तुकबोधेन ससंबोधत्वं किं वा स्वाभाविकेन ? आद्ये तत्कारणं मनआदि वक्तव्यम्; तदा च कलाविलयश्रुतिबाधैः; तस्य च ब्रह्मीभूतत्वात् ब्रह्मण एव मनआदिसापेक्षं सर्वज्ञत्वमुक्तं स्यात्; न च स्वरूपज्ञानेन सर्वज्ञत्वं तस्य स्वतो विषयोपरागाभावात्, "असङ्गो ह्ययं पुरुषः" इत्यादिश्रुतेः । तेनापि स्वात्मन्येव संसारदुःखं पश्यति, किं वा भेदेन ? प्रथमे वरं संसरणम्; चरमे "यत्रान्यत्पश्यत्यन्यच्छृणोत्यन्यद्विजा-
 </details>
 </details>
 
@@ -388,19 +581,24 @@ For the same reason the mention made of eating and so on, means only the absence
 Thus also, i.e. although it be admitted that intelligence only constitutes the true nature of the Self, also the former nature, i.e. lordly power like that of Brahman, which is intimated by reference and the rest, is--with a view to the world of appearances--not rejected; and hence there is no contradiction. This is the opinion of the teacher Bādarāyaṇa.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+"Even so", even though it be admitted that the soul manifests itself in its own real nature of pure consciousness, still (its possession of) the earlier form, the divine majesty of (the qualified) Brahman that is known from such reasons as Upaniṣadic reference is not denied from the empirical point of view; and hence there is no contradiction. This is what the teacher Bādarāyaṇa thinks.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवमपि पारमार्थिकचैतन्यमात्रस्वरूपाभ्युपगमेऽपि व्यवहारापेक्षया पूर्वस्यापि उपन्यासादिभ्योऽवगतस्य ब्राह्मस्य ऐश्वर्यरूपस्य अप्रत्याख्यानादविरोधं बादरायण आचार्यो मन्यते ॥ ७ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 शौण्डीर्यं तु न सहत इत्याह –  
 व्यवहारापेक्षयेति ।  
 एतद् उक्तं भवति - सत्यं तात्त्विकानन्द-चैतन्य-मात्र एवात्मा, अपहतपाप्मसत्य-कामत्वादयस्त्व् औपाधिकतया तात्त्विका अपि व्यावहारिक-प्रमाणोपनीततया लोक-सिद्धा नात्यन्तासन्तो येन तच्छब्दा राहोः शिर इतिवद् अवास्तवा इत्य् अर्थः ॥ ७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 धर्माणां सत्यत्वम् अत्यन्तासत्त्वं चेति पक्ष-द्वयमयुक्तम् ।  
 अद्वैत-श्रुतीनां सर्वज्ञत्वादि-श्रुति-व्यवहारयोश् च बाधापातादतस्तृतीय-पक्षः श्रेयान् इति सिद्धान्त-यति -  
@@ -413,10 +611,15 @@ Thus also, i.e. although it be admitted that intelligence only constitutes the t
 प्रकृति-नानात्वं प्रतिजीवं प्रपञ्च-भेद इत्याद्य्-अप्रामाणिकानेकार्थ-गौरवाद् इति सर्व-वृद्ध-सम्मत एकाविद्या-पक्ष एव श्रेयान्, अंश-भेदेन च बन्ध-मुक्ति-व्यवस्थेति सङ्क्षेपः ॥७॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 चिन्-मात्रस्यापि सतो ब्रह्मणस् तत्त्वातत्त्व-विभागाद् विधात्व-सिद्धिर् इति सूत्रार्थं विवृणोति -  
 एवम् इत्यादिना ॥ ७ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् नास्ति तदल्पं यदल्पं तन्मर्त्यम्" इति श्रुतिबाधः; स्वप्रकाशकतया सुषुप्तिव्यावृत्तमात्रं चेत् ससंबोधत्वं तदिष्टमेवास्माकमपीति परमात्मैक्यप्रतिपत्तिपरायणपरमहंसपरिव्राजकप्रद्वेषानलप्रज्वलितकलेबरभास्करसारमेयशुक्रोशेत्युपशम एव श्रेयान् ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

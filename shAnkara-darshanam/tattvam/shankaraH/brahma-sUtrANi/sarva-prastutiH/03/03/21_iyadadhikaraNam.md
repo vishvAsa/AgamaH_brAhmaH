@@ -15,12 +15,21 @@ title = "२१ इयदधिकरणम्"
 34. On account of (the same) number being recorded.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+Because (the same thing) is described as such and such.
+
+इयत्-आमननात् On account of describing as this much.
+
+"Two birds of beautiful plumage . . . one of them eats the sweet and bitter fruits thereof, the other witnesses without eating" (Mu. 3. 1. 1). Again we have, "There are the two . . . enjoying the results of their good deeds" etc. (Kath. 1. 3. 1). In these two texts do we have two different Vidyâs, or one only? The opponent holds that these are two Vidyâs, for unlike the meditation on the Immutable, where the object of meditation was one, as shown in the previous Sutra, here there are different objects of meditation. That it is so is clear, for of the texts cited above, the Mundaka text says only one eats the fruit, while the other does not; in Katha, however, both of them enjoy the results of their good actions. So the object of meditation is not identical. The Sutra refutes it and says that they form one Vidyâ, for both describe the same Lord as existing thus and thus, i.e. in the form of the Jiva. In other words, the object of the two texts is to teach about the Supreme Brahman and show the identity of the Jiva and Brahman. It has been explained in 1. 2. 11 that the Supreme Lord does not actually enjoy the fruits of actions, but is said to do so because of His being mentioned along with the Jiva, which does, as when we say, 'The men with the umbrella', where only one of them has the umbrella. Therefore the object of the meditation being one, the Vidyâs are also one.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इयदामननात् ॥ ३४ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 पिबन्तौ द्वा सुपर्णेति द्वे विद्ये अथवैकता ॥  
 भोक्तारौ भोक्त्रभोक्ताराविति विद्ये उभे इमे ॥ ४५ ॥  
@@ -29,15 +38,88 @@ title = "२१ इयदधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(एकविंशे मन्त्रद्वयस्य विद्यैक्यताधिकरणे सूत्रम् - )  
+एकविंशाधिकरणमारचयति -  
+पिबन्तौ द्वा सुपर्णेति द्वे विद्ये अथवैकता ॥  
+भोक्तारौ भोक्त्रभोक्ताराविति विद्ये उभे इमे ॥ ४५ ॥  
+पिबन्तौ भोक्त्रभोक्तारावित्युक्तं हि समन्वये ॥  
+इयत्ताप्रत्यभिज्ञानाद्विद्यैका मन्त्रयोर्द्वयोः ॥ ४६ ॥  
+"ऋतं पिबन्तौ सुकृतस्य लोके" - इत्यस्मिन्मन्त्रे द्विवचनेन द्वयोर्भोक्तृत्वं प्रतीयते । "द्वा सुपर्णा" - इत्यस्मिन्मन्त्रे "तयोरन्यः पिप्पलं स्वाद्वत्ति" इत्येकस्यैव कर्मफलभोक्तृत्वम्, "इतरस्य तु अनश्नन्नन्योऽभिचाकशीति" इत्यभोक्तृत्वम् । ततो वेद्यस्वरूपभेदाद्विद्याभेदः ॥  
+इति प्राप्ते, ब्रूमः - प्रथमाध्यायस्य द्वितीयपादे तृतीयाधिकरणे - "पिबन्तौ" इति शब्दस्य जीवब्रह्मपरत्वेन भोक्त्रभोक्तारावर्थः - इत्युक्तम् । अतो न वेद्यभेदः । द्वित्वसङ्ख्या चोभयत्र प्रत्यभिज्ञायते । तस्मात् - एका विद्या ॥
+</details>
+
+<details><summary>चित्सुखः - अधिकरणमञ्जरी (यान्त्रिक-पाठः)</summary>
+
+एकार्थता द्वा सुपर्णावृतमित्यादिमन्त्रयोः
+तथैव चैकविद्यात्वं कहोलोषस्तवाक्ययोः
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+ऽद्वा सुपर्णाऽ इति मन्त्रमाथर्वणिकाः श्वेताश्वतराश्च पठन्ति ; कठाश्च ऽऋतं पिबन्तौऽ इति । अत्र विद्याया एकत्वं
+शरीरम्ऽ इत्यादिनात्मविद्याङ्गत्वेन योग उक्तः । तस्य सर्वस्य शाखत्रयेऽप्युपसंहारः ॥ -
+
+ऽयत्साक्षादपरोक्षाद्ब्रह्म य आत्मा सर्वान्तरस्तं मे व्याचक्ष्वऽ इत्येवं द्विरुषस्तिकहोलप्रश्नयोर्नैरन्तर्येण वाजसनेयिनः समामनन्ति । तत्र संशयः - एका विद्या नाना वेति ; अभ्यासात्, सर्वान्तरत्वप्रत्यभिज्ञानाच्च । पूर्वत्र ऽपिबन्तौऽ इत्यस्य लाक्षणिकत्वमुपादाय मन्त्रद्वयेऽपि भोक्तृभोक्तृपरत्वेनार्थैक्याद्विद्यैक्यमुक्तम् । इहार्थैक्येऽपि न विद्यैक्यम्, अभ्यासात् - इति रूपैक्यस्यापवादमभ्यासमाशङ्कथ प्रतिविधानं क्रियतेपुनःश्रुत्यर्थवत्त्वाय प्राणादिव्यतिरेकिणः । एकत्रोपासनान्यत्र बुभुक्षाद्यतिलङ्घिनः ॥
+उषस्तिप्रश्ने हि ऽयः प्राणेन प्राणिति स आत्मा सर्वान्तरःऽ इत्यादिना प्राणादिव्यतिरिक्त आत्मा उपास्यः, कहोलप्रश्ने तु ऽयोऽशनायापिपासे अत्येतिऽ इत्यादिना स एवाशनायाद्यतीतो ध्येयः । स्यादेतत्, यथैकस्यामपि विद्यायाम् ऽतत्त्वमसिऽ इति वेद्यं ब्रह्मात्मैक्यं नवकृत्वोऽभ्यस्यते तत्तदाशङ्कानिराकरणेन, एवमत्रापीति । तथाहि - सुषुप्त्युत्क्रान्त्याद्यवस्थासु येन रूपेण जीवः संपद्यते तत्सदसीति पित्रा बोधितः श्वेतकेतुराशङ्कते - सुषुप्तौ तत्संपन्नाः जीवाः
+प्राप्ते विधेरनुपपत्तिरिदं तु सिद्धं पथ्यं पुनःपुनरपि प्रतिपादनीयम् । प्राणादिभित्तिरशनादिनिवृत्तिरथों भिन्नौ समं च सकलान्तरमत्र वस्तु ॥
+त आत्मा सर्वान्तरःऽ इति प्रतिवचने च प्रसिद्धं वस्तु निरूप्यते, नोपास्तिर्विधीयते ; तत्र विधेः प्रवर्तकत्वेनाप्राप्तं गोचरः, प्राप्तौ तु तत एव प्रवृत्तेस्तद्वैयर्थ्यमिति समिदादौ भेदकत्वम् ; वस्तुस्वरूपं तु हितं पुनःपुनरुपदिशन्त्यादरेण प्रतिपत्त्यर्थमान्नाः, विशेषतस्तु वेदः पितृभ्यामभ्यर्हितः । न च सर्वथा पौनरुक्त्यम्; उपस्तिब्राह्मणे आत्मनः प्राणादिभेदप्रतिपादनात् कहोसब्राह्मणे चाशनायाद्यत्ययाम्नानात् ; तेन ऽतत्त्वमसिऽ इतिवदत्राप्यभ्यासः शङ्कानिवृत्त्यर्थः । यथा च तत्र ऽभूय एवऽ इत्येकवाक्यताप्रतीतिः एवमत्रापि ऽयदेवऽ इत्येवकारात् । यत्साक्षादेवेत्यन्वये तु व्यवहितान्वयः स्यात् । अपि च सर्वान्तरत्वादिरूपात्मोभयत्र प्रत्यभिज्ञायते । तस्मादेका विद्येति ॥
+
+आथर्वणिकाद्युपनिषदारम्भे ‘सर्वं प्रविध्य हृदयं प्रविध्य धमनीः प्रवृज्य’ इत्यादयो मन्त्राः, प्रवर्गादीनि च कर्माणि विद्यासंनिधौ श्रूयन्ते; तानि मन्त्रकर्माणि विद्याङ्गम्, अतश्चान्यत्रोपसंहर्तव्यानि, न वेति संशयः; विद्यासंनिधिपठितत्वात्, मन्त्रस्य लिङ्गेनाभिचारे, प्रवर्ग्यस्य वाक्येन च ज्योतिष्टोमे विनियुक्तत्वाच्च । एवं मन्त्रान्तरे कर्मान्तरे च द्रष्टव्यम् । ननु वाक्यलिङ्गयोः संनिधेः सकाशाद्वलीयस्त्वात् तद्विरोधे कथं संनिधिमात्रात् मन्त्रकर्मणां विद्यार्थत्वम् ? नैष दोषः; मन्त्राणां विद्यासमवेतहृदयादिप्रकाशकत्वेन विद्यायामपि सामर्थ्याविशेषात् । प्रवर्यादीनां च कर्मणां यद्यपि वाक्यादि ज्योतिष्टोमादिशेषत्वप्रतिपादकमस्ति, प्रवर्ये तावत् ऽपुरस्तादुपसदां प्रवर्ग्यं प्रवृणक्तिऽ इति श्रवणात्, उपसदां च ज्योतिष्टोमाविनाभावात्तद्वारा ज्योतिष्टोमसंबंधः; तथापि न बलवदित्येव वाक्यं दुर्बलं संनिधिं बाधते, अपि तु सति विरोधे; न चात्र विरोधः, विद्यार्थस्यापि कर्मार्थत्वसंभवात्, क्रत्वर्थस्य खदिरत्वस्य पुरुषार्थत्ववत् । तत्र विनियोजकवाक्ययोस्तुल्यबलत्वमिति चेत्, सत्यम्, अर्थाविरोघे सति वाक्यसंनिधिभ्यां प्रबलदुर्बलाभ्यामपि प्रवर्ग्यस्य कर्मार्थत्वं विद्यार्थत्वं चाविरुद्धम्, तत उपपन्नः संशयः । पुरुषयज्ञवत्संनिधेर्विद्याङ्गत्वमिति संगतिः ॥ तन्न रक्तपटन्यायादाकाङ्क्षोत्थापनक्रमात् । विद्यायां निरपेक्षायामङ्गं मन्त्रादि संनिधेः ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे विद्याभेदादन्योन्यं गुणानुपसंहारः, सिद्धान्ते तदभेदादुपसंहार इति फलभेदः । आथर्वणे ऽद्वा सुपर्णा सयुजाऽ (मु. ३-१-१) इत्यादिमन्त्रः श्रूयते, काठकेऽपि ऽऋतं पिबन्तौऽ (३-१) इत्यादिः । तत्र किमनयोर्मन्त्रयोर्विद्याभेद उताभेद इति विशये भेद इति पूर्वः पक्षः । सिद्धान्ते मन्त्रद्वये विद्याभेद एव । कुतः, इयत इयत्तावच्छिन्नस्य द्वित्वावच्छिन्नस्योभयत्राप्यभिन्नत्वेनामननाद् अभिधानादित्यर्थः । अत्र हि मन्त्रद्वये भोक्तृत्वानुवादेन परमात्मभेदः प्रतिपाद्यः ।
+पिबन्ताविति प्रयोगस्तु भोक्तृजीवसाहचर्याद्भोक्त्रीश्वरे छत्रिणो गच्छन्तीतिवदुपपद्यत इत्यविरोधः ।
+पूर्वे पिबन्तावित्यस्य पदस्य लाक्षणिकत्वेन वेदैक्याद्विद्यैक्यमभाणि । इह तु वेद्याभेदेऽपि न विद्याभेदः ऽसमिधो यजतीऽत्यादौ यजत्यभ्यासवदात्माभ्यासादिति प्रत्युदाहरणसङ्गत्येदमाह—
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 “गुहां प्रविष्टाव् आत्मानौ”(ब्र. सू. १ । २ । ११) इत्य्-अत्र सिद्धोऽप्यर्थः प्रपञ्च्यते । एकत्र भोक्त्रभोक्त्रोर्वेद्यता, अन्यत्र भोक्त्रोरेवेति वेद्य-भेदाद् विद्या-भेद इति । न च सृष्टिर् उपदधातीतिवत्पिबद् अपिबल्-लक्षणापरं पिबन्ताविति नेतुम् उचितम् । सति मुख्यार्थ-सम्भवे तद् आश्रयणायोगात् । न च वाक्य-शेषानुरोधात् तद् आश्रयणम् । सन्देहे हि वाक्य-शेषान्निर्णयो न च मुख्य-लाक्षणिक-ग्रहण-विषयो विषयः सम्भवति, तुल्य-बलत्वाभावात् । प्रकरणस्य च ततो बलीयसा वाक्येन बाधनात् । तस्माद् वेद्य-भेदाद् विद्या-भेद इति प्राप्त उच्यते - द्वासुपर्णेत्य्-अत्र ऋतं पिबन्तावित्यत्र च द्वित्व-सङ्ख्योत्पत्तौ प्रतीयते तेन समानतौत्सर्गिकी । पिबन्ताविति द्वयोः पिबन्ता या सा बाधनीया, सा चोपक्रमोपसंहारानुरोधेन न द्वयोर् अपि तु छत्रिन्यायेन लाक्षाणिकी व्याख्येया । येन ह्युपक्रम्यते येन चोपसंस्थियते तद् अनुरोधेन मध्यं ज्ञेयम् । यथा जामित्व-दोषसङ्कीर्तनोपक्रमे तत्-प्रतिसमाधानोपसंहारे च सन्दर्भे मध्य-पातिनो विष्णु-रूपांशु यष्टव्यो ऽजामित्वायेत्यादयः पृथग्-विधित्वमलभमाना विधित्वमविवक्षित्वार्थ-वादतया नीतास्तत्कस्य हेतोर् एकवाक्यता हि साधीयसी वाक्य-भेदाद् इति । तथेहापि तद् अनुरोधेन पिबदपिबत्समूहपरं लक्षणीयं पिबन्तावित्यनेन । तथाच वेद्या-भेदाद् विद्या-भेद इति । अपि च त्रिष्वप्य् एतेषु वेदान्तेषु प्रकरण-त्रये ऽपि पौर्वापर्य-पर्यालोचनया परमात्म-विद्यैवावगम्यते ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+इयदामननात् ॥३४॥  
+पुनरुक्तिमाशङ्क्याह –  
+**गुहामिति ।**  
+पूर्वत्र प्रतिपाद्यब्रह्मप्रत्यभिज्ञानाद्विद्यैक्येऽक्षरधियामुपसंहारः उक्तः , इह तु प्रतिपाद्यभेदाद्विद्याभेद इत्याह –  
+एकत्रेति ।  
+सिद्धोऽर्थः प्रपञ्च्यत इत्युक्तम् , तमेव प्रपञ्चप्रकारमाह –  
+न च सृष्टीति ।  
+यथा ‘‘सृष्टीरुपपदधाती’’ति सृष्ट्यसृष्टिमन्त्रकेष्टकासमूहलक्षणया सर्वसमूहिपरो भवति , एवं पिबच्छब्दोऽपि पिबदपिबत्पर इत्यर्थः । सृष्ट्यधिकरणं गुहाप्रविष्टाधिकरणे (ब्र.अ.१ पा.२ सू.११)ऽनुक्रान्तम् । ननु ‘यः सेतुरीजानानामक्षरं ब्रह्म यत्पर’मिति वाक्यशेषे परमात्मप्रतिपादनात्तस्यैव जीवद्वितीयत्वादभोक्तृत्वाच्च पिबन्तावित्यत्र भोक्त्रभोक्तारौ प्रतिपाद्येते ।  
+तथा च छत्रिन्यायेन पिबन्तावित्येतल्लाक्षणिकमिति , नेत्याह –  
+न च वाक्यशेषानुरोधादिति ।  
+ननु ‘‘अन्यत्र धर्मादि’’ति प्रकरणात् पिबन्तावित्यत्र जीवद्वितीयः परमात्म प्रतीयते इति , नेत्याह –  
+प्रकरणस्येति ।  
+उत्पत्तौ प्रथमप्रतीतौ । वस्तुप्रतीत्यनन्तरं प्रतीतौ हि न संख्याया वस्त्वैक्यगमकत्वं स्यादिति । न वयं वाक्यशेषाद्वा केवलात्प्रकरणाद्वा पिबन्तावित्यस्य लाक्षणिकत्वं ब्रूमः , किं तु उभाभ्याम् । तथा च सन्दर्भस्यैकवाक्यत्वावगमात् जीवपरमात्मपरत्वम् ।  
+तथा च तन्मध्यपतितं पिबन्तावित्येतदपि लाक्षणिकमित्याह –  
+सा चोपक्रमोपसंहारेति ।  
+उपांशुयाजाधिकरणं समन्वयसूत्रे (ब्र.अ.१.पा.१. सू.४)ऽनुक्रान्तम् । पिबदपिबतोर्यत्समूहि तत्परं केवलं लक्षणीयमित्यर्थः । पिबच्छब्दोऽपि पिबदपिबतोः समूहं लक्षयति तद्द्वारा च समूहिनाविति । त्रिष्वपीति । मुण्डककठवल्लीश्वेताश्वतरेषु ॥३४॥  
+इत्येकविंशमियदधिकरणम् ॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+**इयदामननात् ॥३४॥**  
+अत्र गुहाधिकरणेन पौनरुक्त्यमाशङ्क्य तत्रोक्ता पिबच्छब्दस्य लक्षणा न युक्ता ; मुख्यार्थसंभवात् । न च प्रकरणेन वाक्यशेषेण वा लक्षणा ; ताभ्यां बलीयसो वाक्यस्य बाधायोगादित्यधिकाशङ्कामुद्भाव्य न केवलं प्रकरणेन वाक्यस्य बाघ उच्यते , किंतूपक्रमोपसंहारैकरूप्यावगमितमहावाक्यविरोधेनावान्तरवाक्यस्य बाध उच्यत इति परिहारव्युत्पादनार्थत्वेनाधिकरणस्य साफल्यमुक्तमिति प्रतीयते । तत्रोपक्रमोपसंहारानुसारेण मध्यमवाक्यं नेयमित्येतदपि प्रतर्दनाधिकरणादिषु बहुशः क्षुण्णम् । तस्मादित्थमधिकरणस्य साफल्यं वक्तव्यम् । मन्त्रयोरौत्पत्तिकद्वित्वविशिष्टमाध्यात्मिकं वस्तुद्वयं तावत्प्रतिपाद्यं , तच्चोभयत्राप्यभिन्नमिति प्रतीयते । तुल्याभिधानरूपसमाख्याप्रमाणवशादिति टीकोक्तन्यायव्युत्पादनार्थमिदमधिकरणम् । न च समाख्यायाः किंचिद्बाधकमस्ति , प्रत्युतानुग्राहकमेवास्तीति बाधकाभावं व्यतिरेकमुखेन व्यवस्थापयितुमुपक्रमोपसंहारप्रदर्शनमिति ॥३४॥  
+इत्येकविंशमियदधिकरणम् ॥
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 प्रतिरपाद्य-ब्रह्म-प्रत्यभिज्ञानाज्ज्ञानैक्ये ऽक्षर-धियाम् उपसंहार-वत् प्रतिपाद्यभेदाद् विद्याभेदः स्याद् इत्याशङ्क्याह -  
 इयद् इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+[ इयदधिकरणम् ]
+
+प्रकटार्थविवरणम् पूर्वतन्त्रसंमतिमाह—तदुक्तमिति ॥ अस्ति तावदग्न्याधानम् "य एवं विद्वानग्निमाधत्ते" इति, तद्याजुर्वेदिकम्; तत्र सामगानमामनन्ति "य एवं विद्वान् वारवन्तीयं गायते, य एवं विद्वान् यज्ञायज्ञियं गायते, य एवं विद्वान् वामदेव्यं गायते" इति । किं तदुच्चैः कार्यं किं वोपांशु इति सन्देहे निर्णयमाह— गुणमुख्यव्यतिक्रम इति ॥ गुणभूतं सामगानम्, तस्योच्चैः स्वरप्रधानमाधानम्, तस्योपांशुस्वर इत्येवं गुणमुख्ययोः व्यतिक्रमे वैपरीत्ये सति मुख्याधानानुसारेण वेदसंयोगः सामगानस्य याजुर्वेदिकोपांशुस्वरसंबन्धः कृतः, तदर्थत्वात् प्रधानसिद्धयर्थत्वात्, गुणानुष्ठानस्येत्यर्थः ॥ इयदामननात् ॥ विषयवाक्यं निर्णीतार्थमपि उपसंहारप्रसङ्गेन पुनः पठति-द्वा सुपर्णेति ॥ प्रतिपादनप्रकारभेदेन विद्याभेदप्रतिभानात् प्रतिपाद्यासंसार्यात्मप्रतिभानाच्च
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -73,12 +155,19 @@ The Ātharvaṇikas exhibit, with reference to the Self, the following mantra, '
 The doubt here arises whether the two sections introduced by these mantras constitute one vidyā or two vidyās.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: They of the Atharva Veda, as also the Śvetāśvataras, recite this verse in the context of the body, "Two birds that are ever associated and have similar names, cling to the same tree. Of these, the one eats the fruit of divergent tastes and the other looks on without eating" (Mu. III. i. 1, Śv. IV. 6). The Kaṭhas also have this verse: "The knowers of Brahman, the worshippers of the five fires, and those who perform the Nāciketa sacrifice thrice, compare to shade and light, the two enjoyers of the inevitable results of work, who have entered into the cavity (of the heart) which is the supreme abode of the most High (Brahman)" (Ka. I. iii. 1). The doubt here is whether the conceptions are the same or different. What should be the conclusion?
+
+Opponent: The conceptions are different.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते। तयोरन्यः पिप्पलं स्वाद्वत्त्यनश्नन्नन्यो अभिचाकशीति’ (मु. उ. ३। १। १) — इत्यध्यात्माधिकारे मन्त्रमाथर्वणिकाः श्वेताश्वतराश्च पठन्ति। तथा कठाः — ‘ऋतं पिबन्तौ सुकृतस्य लोके गुहां प्रविष्टौ परमे परार्ध्ये। छायातपौ ब्रह्मविदो वदन्ति पञ्चाग्नयो ये च त्रिणाचिकेताः’ (क. उ. १। ३। १) इति। किमत्र विद्यैकत्वम् , उत विद्यानानात्वमिति संशयः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **द्वा सुपर्णेति ।**  
 गुहां प्रविष्टावित्यत्र सिद्धार्थम् अपि वाक्यम् उपसंहारानुपसंहार-प्रसङ्गात् पुनरुदाहरति -  
@@ -123,19 +212,28 @@ Here the pūrvapakshin maintains that we have to do with two separate vidyās, b
 As thus the objects of knowledge differ in character, the vidyās themselves must be looked upon as separate.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Why? Owing to obvious distinction. In the mantra "two birds" etc., one is noticed to be enjoying and the other abstaining, while in the mantra "the two enjoyers of the inevitable results of work" etc., both are seen to be enjoying. Thus the objects of the conceptions being distinct, the resulting conceptions must be distinct as well.
+
+Vedāntin: This being the position, the aphorist says that the conceptions are the same.
+
+How is it so?
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं तावत्प्राप्तम् ? विद्यानानात्वमिति। कुतः ? विशेषदर्शनात् — ‘द्वा सुपर्णा’ इत्यत्र हि एकस्य भोक्तृत्वं दृश्यते, एकस्य च अभोक्तृत्वं दृश्यते। ‘ऋतं पिबन्तौ’ इत्यत्र उभयोरपि भोक्तृत्वमेव दृश्यते। तत् वेद्यरूपं भिद्यमानं विद्यां भिन्द्यादित्येवं प्राप्ते ब्रवीति —
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 मन्त्र-द्वये ऽपि प्रतिपादन-प्रकार-भेदात् ज्ञेयैक्य-भानाच् च संशयम् आह -  
 किमत्रेति ।  
 ऋतपान-वाक्ये 'अक्षरं ब्रह्म यत्परम्' इति गुणाः श्रुताः, सुपर्णवाक्ये ऽनश्नत्वादयस्तेषां मिथो ऽनुपसंहार इति पूर्वपक्ष-फलं, सिद्धान्ते तूपसंहारे ब्रह्मस्वरूप-वाक्यार्थैक्याद् उपसंहार इति विवेकः । अस्तु वेद्यैक्याद् अक्षर-धियाम् उपसंहारः । इह तु वेद्यभेदान्नोपसंहार इति प्रत्युदाहरणेन पूर्वपक्षः । नन्व् अयं गुणाधिकरणे निरस्त इति चेत्, सत्यं, किन्तु पिबत्पदस्य मुख्यार्थत्वाय स्वतः कल्पनया च पानकृत्य्-आश्रयौ बुद्धि-जीवौ पिबन्तौ ग्राह्यौ, सुपर्णौ तु जीवेश्वरावित्यधिकाशङ्कायां मन्त्र-द्वये ऽपि द्विवचन-शब्द-सामान्याद् औत्पत्तिक-द्वित्व-विशिष्टतया तुल्यवस्तु-द्वय-प्रत्यभिज्ञानस्य बाधकाभावात् प्रकरणाद्य्-अनुग्रहाच् च जीवानुवादेनासंसारि-ब्रह्मणि मन्त्र-द्वय-तात्पर्यम् इति प्रपञ्चार्थम् इदं सूत्रम् इति भावः ॥३४॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **किमिति ।**  
 मन्त्र-द्वयं विषयी-कृत्य प्रतिपादन-प्रकार-भेदाद् विद्या-भेद-भानात् प्रतिपाद्यासंसार्यात्म-दृष्टेस् तद् ऐक्य-दृष्टेश् च संशयम् आह -  
@@ -196,12 +294,19 @@ But has not the pūrvapakshin shown that there exists a certain difference of ch
 By no means, we reply. Both texts intimate one and the same matter, viz. the Lord together with the individual soul. In the Muṇḍaka-text the clause, 'The other looks on without eating,' intimates the highest Self which is raised above all desire; the same highest Self forms also the subject of the complementary passage, 'But when he sees the other Lord contented.' And the Kaṭḥa-text intimates the same highest Self which is raised above all desire; only, as it is mentioned together with the enjoying individual soul, it is itself metaphorically spoken of as enjoying; just as we speak of the 'men with the umbrella,' although only one out of several carries an umbrella.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Because in both these mantras, the Upaniṣads mention the nature of the entity to be known as circumscribed by a limit, and as having a second (associate), and (hence) non-different.
+
+Opponent: Has not the difference in nature been pointed out (by me)?
+</details>
+
 <details><summary>मूलम्</summary>
 
 विद्यैकत्वमिति। कुतः ? यतः उभयोरप्यनयोर्मन्त्रयोः इयत्तापरिच्छिन्नं द्वित्वोपेतं वेद्यं रूपम् अभिन्नम् आमनन्ति। ननु दर्शितो रूपभेदः — नेत्युच्यते; उभावप्येतौ मन्त्रौ जीवद्वितीयमीश्वरं प्रतिपादयतः, नार्थान्तरम्। ‘द्वा सुपर्णा’ इत्यत्र तावत् — ‘अनश्नन्नन्यो अभिचाकशीति’ इत्यशनायाद्यतीतः परमात्मा प्रतिपाद्यते। वाक्यशेषेऽपि च स एव प्रतिपाद्यमानो दृश्यते ‘जुष्टं यदा पश्यत्यन्यमीशमस्य महिमानम्’ (श्वे. उ. ४। ७) इति। ‘ऋतं पिबन्तौ’ इत्यत्र तु जीवे पिबति, अशनायाद्यतीतः परमात्मापि साहचर्यात् छत्रिन्यायेन पिबतीत्युपचर्यते ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **एवम् इति ।**  
 मन्त्रयोर् विद्या-नानात्वम् अनुपसंहारश् चेति पक्षमनूद्य बहिरेव सिद्धान्तम् आह -  
@@ -236,6 +341,13 @@ By no means, we reply. Both texts intimate one and the same matter, viz. the Lor
 तम् एव दर्शयति । तथापि काठके भोक्रोर् एवोक्तेर् नेश्वरार्थतेत्याशङ्क्याह -  
 ऋतम् इति ।  
 मन्त्र-द्वये ऽपि द्वित्व-सङ्ख्या-दृष्टेर् उभयोस् तुल्यतां विना च द्वित्व-सङ्ख्या-योगाच् चेतनस्य जीवस्य परमात्मैव चेतनत्वात् तुल्य इति पिबन्तावित्यस्य लक्षणा बलाद् आयातीत्यर्थः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् संशयमाह—किमत्रेति ॥ पूर्वत्र प्रतिपादनप्रकारसामान्येन तद्रूपप्रत्यभि - ज्ञानेन च विद्यैक्यमुपादाय अपुनरुक्तपदोपसंहारः कृतः । इह तदभावोद्विद्याभेदोऽनयोर्मन्त्रयोरूप[योरनुप]संहारश्चेति पूर्वपक्षाशयः ॥
+
+बह्निरेव सिद्धान्तं प्रतिज्ञाय हेतुत्वेन सूत्रं योजयति—विद्यैकत्वमित्या- २५ दिना ॥ वाक्यार्थनिरूपणाय जीवोद्देशेनासंसारी परमात्मैवोभयत्र प्रतिपाद्यत इति प्रतिपाद्यैकरूप्याद्विद्यैक्यं मन्त्रयोरिति भावः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -276,19 +388,24 @@ For that in the Kaṭḥa-text also the highest Self forms the general subject-m
 Moreover, if we carefully examine the context of the three mantras quoted, we observe that they are concerned merely with the knowledge of the highest Self, and that they mention the individual soul not as a new object of instruction but merely to show its identity with the highest Self. And that, as far as the knowledge of the highest Self is concerned, the question as to the oneness or separateness of vidyās cannot be even raised, we have already shown above. The present Sūtra therefore merely aims at a fuller discussion of the matter, the practical outcome of which is that any particulars stated in one of the texts only have to be supplied in the others also.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: The answer is, no; for both these mantras describe God as having the individual being as a second, but they do not describe (the individual as) something different. To explain: In the mantra "two birds" etc., the supreme Self that transcends (all feelings of) hunger etc. is shown in the portion "the other looks on without eating". And in the complementary portion of the topic also, in the text "when he sees the other one, the worshipful God" (Śv. IV. 7), the very same God is seen to form the subject-matter. Even when the individual being enjoys, the supreme Self, though transcending (all feelings of) hunger etc., is spoken of in the text, "the two enjoyers of the inevitable results of work" etc., as (though) enjoying, on the analogy of the statement "the people with umbrella are moving"footnote{When a king moves with one umbrella held over his head, his followers are referred to as "the people with umbrella", though they have none.}; and this is so because the supreme Self is associated with the individual being. This is of course a context of the supreme Self, for the commencement was made with, "Tell (me) of that thing which you see as different from virtue and different from vice" (Ka. I. ii. 14). And even here the very same subject is presented in the complementary portion in, "that which is the undecaying supreme Brahman, beyond fear, for those who want to cross over (the world)" (Ka. I. iii. 2). This was also elaborated under the aphorism, "The two who have entered into the cavity are the individual Self and the supreme Self" (I. ii. 11). Hence there is no difference as regards the entity to be known, and hence also the meditations are the same. Moreover, all that is gathered from a consideration of the trend of all these three Upaniṣads is the knowledge of the supreme Self; the individual being is introduced in order to reveal its identity (with the Self) and for nothing else. It was stated earlier that so long as a discussion is concerned with the supreme Self, there is no scope for any consideration as to whether there is any difference-cum-non-difference. Hence this (present) attempt is meant merely for elaborating that very truth. Hence also it follows that the additional attributes have to be combined.
+</details>
+
 <details><summary>मूलम्</summary>
 
 परमात्मप्रकरणं हि एतत् — ‘अन्यत्र धर्मादन्यत्राधर्मात्’ (क. उ. १। २। १४) इत्युपक्रमात्। तद्विषय एव च अत्रापि वाक्यशेषो भवति — ‘यः सेतुरीजानानामक्षरं ब्रह्म यत्परम्’ (क. उ. १। ३। २) इति । ‘गुहां प्रविष्टावात्मानौ हि’ (ब्र. सू. १। २। ११) इत्यत्र च एतत्प्रपञ्चितम्। तस्मान्नास्ति वेद्यभेदः। तस्माच्च विद्यैकत्वम्। अपि च त्रिष्वप्येतेषु वेदान्तेषु पौर्वापर्यालोचने परमात्मविद्यैव अवगम्यते। तादात्म्यविवक्षयैव जीवोपादानम् , नार्थान्तरविवक्षया। न च परमात्मविद्यायां भेदाभेदविचारावतारोऽस्तीत्युक्तम्। तस्मात्प्रपञ्चार्थ एव एष योगः। तस्माच्चाधिकधर्मोपसंहार इति ॥ ३४ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यद्य् एवं कथं तर्हि जीवोपादानमस्त्वित्यत आह –  
 तादात्म्य-विवक्षयेति ।  
 नास्यां जीवः प्रतिपाद्यते किन्तु परमात्मनो ऽभेदं जीवस्य दर्शयितुमसावनूद्यते । परमात्म-विद्यायाश् चाभेद-विषयत्वान्न भेदाभेद-विचारावतारः । तस्माद् ऐक-विद्यम् अत्र सिद्धम् ॥ ३४ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **परमात्मेति ।**  
 किञ्च प्रकरणाद् अपि परमात्मैवात्र भातीत्याह -  
@@ -328,6 +445,12 @@ Moreover, if we carefully examine the context of the three mantras quoted, we ob
 **तस्माच् चेति ॥ ३४ ॥**  
 गुणोपसंहार-प्रस्तावे मन्त्रद्वय-विवरणं कुत्रोपयुक्तं, तत्राह -  
 तस्माच् चेति ॥ ३४ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वत्राक्षरविद्यायास्सर्वत्रैकत्वात् गुणोपसंहार इत्युक्ते ऽद्वा सुपर्णा ऋतं पिबन्ताविऽत्यत्र विद्याभेदान्नोपसंहार इति प्रत्यवस्थानात् सङ्गतिः । ऽऋतं पिबन्ताविऽत्यत्र तुभयोरपि भोक्तृत्वमिति । ननु, ऽगुहां प्रविष्टावात्मानौ हि तद्दर्शनादिऽत्यत्रास्य मन्त्रस्य जीवद्वितीयपरमेश्वरपरत्वं स्थापयित्वा पिबन्तावित्येतच्छत्रिन्यायेन व्याख्येयमिति प्रतिपादितम् । तथाचेहापीश्वरस्याभोक्तृतोपगमात् कथं ऽद्वा सुपर्णेऽति मन्त्रेण भिन्नार्थतेति चेत्, न । ऽगुहां प्रविष्टाविऽ त्यधिकरणे हि जीवद्वितीया बुद्धिरिति पूर्वपक्षेऽपि पिवत्पदस्य मुख्यताया अभावात् प्रकरणाद्यनुरोधेन परमेश्वरद्वितीयजीवपरतोपगता । इह तु पिबन्तावित्यस्य मुख्यतोपपत्तये जीवद्वयप्रतिपादकता मन्त्रस्यास्त्विति पुनराक्षिप्यते । तथा च ऽद्वा सुपर्णेऽ तिमन्त्रात् भिन्नार्थतेति सिध्यति । न चैवंसति प्रकरणे ऋतं पिबन्तावित्यस्य समावेशो न स्यात् । जीवद्वयप्रतिपादनस्य ब्रह्मप्रकरणाननुगुणत्वादिति वाच्यम् । पिबन्ताविति पदसमभिव्याहारात्मकस्य वाक्यस्य प्रबलतया तदनुसारेण मन्त्रस्य प्रकरणादुत्कर्षोपपत्तेरिति पूर्वपक्षाशयः । अयमत्र सिद्धान्ताभिप्रायः - यद्यपि प्रकरणं वाक्याद्दुर्बलं, तथापि नेह प्रकरणस्य दौर्बल्यं वक्तुं शक्यते । उपक्रमोपसंहारैकरूप्यावगतं महाप्रकरणं ब्रह्मविषयं मन्त्रेऽप्यनुवर्तते । तच्च श्रुत्यादिभ्यो बलीय इति प्रतर्द्दनाधिकरणे व्यवस्थापितम् । अतस्तदनुसारेण पिबन्ताविति पदं च्छत्त्रिन्यायेनैव व्याख्येयम् । न च तात्पर्याग्राहकलिङ्गोपेतस्योत्तरस्यापि प्रमाणस्य पूर्वप्रमाणापेक्षया प्राबल्यं चेत् प्रतर्द्दनाधिकरण एव दर्शितं, तर्हीदं तेन गतार्थं स्यादिति वाच्यम् । ऽऋतं पिबन्ताविऽत्यादिषु त्रिषु मन्त्रेषु द्वित्वोपेतं वस्तु प्रतिपाद्यते । तथा चैतेषां तुल्यार्थाभिधायकत्वं सिद्धम् । एवं च सति बाधकाभावे तुल्यार्थाभिधायकत्वमपि विद्यैक्यावगमकमिति न्यायान्तरव्युत्पादनेन मन्त्राणां विद्यैक्यप्रदर्शनपरत्वान्न गतार्थता । नन्विहास्ति बाधकम् । ऽद्वा सुपर्णेऽति मन्त्रो हि पैङ्गिब्राह्मणानुसारेण जीवस्यैवाभोक्तृताप्रतिपादनपर इति प्रथमाध्याये व्युत्पादितम् । ऽऋतं पिबन्तावितिऽमन्त्रस्तु प्रकरणाद्यनुसारेण जीवद्वितीयेश्वरप्रतिपादक इति अर्थभेदावगमादिति चेन्न । पैङ्गिब्राह्मणं नास्तीति कृत्वाचिन्तयेदमधिकरणम् । तत्प्रयोजनं तुल्यार्थाभिधायकत्वमपि विद्यैक्यावगमकमिति न्यायव्युत्पादनमेव ।
+इति इयदधिकरणम् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

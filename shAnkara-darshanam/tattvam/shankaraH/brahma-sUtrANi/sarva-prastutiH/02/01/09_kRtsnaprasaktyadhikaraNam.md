@@ -20,12 +20,34 @@ title = "०९ कृत्स्नप्रसक्त्यधिकरण�
 कृत्स्नप्रसक्तिर्निरवयवत्वशब्दकोपो वा ॥ २६ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
+
+(नवमे ब्रह्मणः परिणामित्वाधिकरणे सूत्राणि - )  
+नवमाधिकरणमारचयति -  
+न य़ुक्तो युज्यते वाऽस्य परिणामो न युज्यते ॥  
+कार्त्स्न्याद्ब्रह्मानित्यताप्तेरंशात्सावयवं भवेत् ॥ १७ ॥  
+मायाभिर्बहुरूपत्वं न कार्त्स्न्यान्नापि भागतः ॥  
+युक्तोऽनवयवस्यापि परिणामोऽत्र मायिकः ॥ १८ ॥  
+आरम्भणाधिकरणे (२ । १ । ६) कार्यकारणयोरभेदः प्रतिपादितः । अतो न वैशेषिकवदारम्भवादो ब्रह्मवादिनोऽभिमतः । तस्मात् - क्षीरदधिन्यायेन परिणामोऽभ्युपगन्तव्यः । तत्र किं ब्रह्म कार्त्स्न्येन परिणमते, उत – एकदेशेन । नाऽऽद्यः - अशेषपरिणामे ब्रह्मणः क्षीरवदनित्यत्वप्रसङ्गात् । द्वितीये - सावयवत्वप्रसङ्गः । तस्मात् - न परिणामः ॥  
+इति प्राप्ते, ब्रूमः - "इन्द्रो मायाभिः पुरुरूप ईयते" इति श्रुतेर्ब्रह्मणो मायाशक्तिभिर्जगद्रूपपरिणामः । न त्वसौ वास्तवः । तेन कृत्स्नैकदेशविकल्पयोर्नात्रावकाशः । तस्मात् - युज्यते परिणामः ॥
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+निरवयवाद्ब्रह्मणो जगत्सर्गं ब्रुवतः समन्वयस्य, सावयवस्यैव नानाकार्योपादानत्वम् इति न्यायेन विरोधसंदेहे, पूर्वाधिकरणोक्तक्षीरदृष्टान्तात् परिणामि ब्रह्मेति भ्रमे जाते, स निरस्यते । कात्स्न्र्येन कार्यभावाप्तौ ब्रह्मानित्यं प्रसज्यते । एकदेशेन तत्प्राप्तौ ब्रह्म सावयवं भवेत् ॥ सिद्धान्तस्तु— मायाभिर्बहुरूपत्वं न कात्स्न्र्यान्नापि भागन्तः । इति निर्भागता कार्यभावाप्त्योरविरुद्धता ॥
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 ननु न ब्रह्मणस् तत्त्वतः परिणामो येन कार्त्स्न्य-भाग-विकल्पेनाक्षिप्येत । अविद्याकल्पितेन तु नाम-रूप-लक्षणेन रूप-भेदेन व्याकृताव्याकृतात्मना तत्त्वान्यत्वाभ्यामनिर्वचनीयेन परिणामादि-व्यवहारास्पदत्वं ब्रह्म प्रतिपद्यते । न च कल्पितं रूपं वस्तु स्पृशति । नहि चन्द्रमसि तैमिरिकस्य द्वित्व-कल्पना चन्द्रमसो द्वित्वमावहति । तद् अनुपपत्त्या वा चन्द्रमसो ऽनुपपत्तिः । तस्मादवास्तवी परिणाम् अकल्पनानुपपद्यमानापि न परमार्थ-सतो ब्रह्मणो ऽनुपपत्तिमावहति । तस्मात् पूर्व-पक्षाभावाद् अनारभ्यम् इदम् अधिकरणम् इति, अत आह
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+कृत्स्नप्रसक्तिर्निरवयवत्वशब्दकोपो वा॥२६॥ सावयवस्यैव नानाकार्योपादानतेति न्यायेन समन्वयस्य विरोधसन्देहे पूर्वाधिकरणोक्तक्षीरदृष्टान्तात् परिणामित्वभ्रमे तन्निरासात् संगतिमाह –
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 पूर्वाधिकरणोक्त-क्षीरादिदृष्टान्तात्परिणामित्व-भ्रमे तन्-निराकरणार्थम् अधिकरणम् अवतारयन्पूर्व-पक्षयति -  
 कृत्स्न-प्रसक्तिर् इति ।  
@@ -54,12 +76,34 @@ title = "०९ कृत्स्नप्रसक्त्यधिकरण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+From reasoning and another Sruti text (this relation between cause and effect is established).
+
+युक्तेः From reasoning शब्दान्तरात् from another Sruti text च and.
+
+From reasoning also we find that the effect is non-different from the cause and exists before its origination. Otherwise everything could have been produced from anything. Particular causes producing particular effects only shows this relationship between cause and effect. Before creation the effect exists in the cause as unmanifest. Otherwise something new being created, anything could have been created from all things. The fact is, it gets manifested on creation, that is all. That which is absolutely non-existent like the horns of a hare can never come into existence. So the cause cannot produce altogether a new thing which was not existing in it already. Moreover, that the effect exists even before creation we find from such Sruti texts as "In the beginning, my dear, this was only existence, one without a second" (Chh. 6. 2. 1).
+</details>
+
 <details><summary>मूलम्</summary>
 
 न य़ुक्तो युज्यते वाऽस्य परिणामो न युज्यते ॥  
 कार्त्स्न्याद्ब्रह्मानित्यताप्तेरंशात्सावयवं भवेत् ॥ १७ ॥  
 मायाभिर्बहुरूपत्वं न कार्त्स्न्यान्नापि भागतः ॥  
 युक्तोऽनवयवस्यापि परिणामोऽत्र मायिकः ॥ १८ ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+पूर्वाधिकरणस्य भ्रमोत्पादक(त्वंमेव तस्य?) कार्यत्वमिति बोध्यम् । फलं तु पूर्ववत् । सावयवस्यैव नानाकारेण परिणाम इति न्यायेन निरवयवत्वाद् ब्रह्मणो जगत्सर्गं ब्रुवन् समन्वयो विरुध्यते न वेति सन्देहे पूर्वः पक्षः । सिद्धान्ती प्रष्टव्यः किं ब्रह्म निरवयवं परिणमते सावयवं वा । आद्ये कृत्स्नस्य ब्रह्मणः कार्याकारेण परिणामप्रसक्तिः । ततश्च कार्यातिरिक्तं ब्रह्म न स्यात् । द्वितीये कृत्स्नप्रसक्तिर्नास्ति एकांशपरिणामेऽप्यपरांशस्थितिसम्भवात् । तथापि ऽनिष्कलऽमित्यादिनिरवयवत्वशब्दकोपः । उभयपक्षेऽप्यनित्यत्वप्रसङ्ग इति ब्रह्मण उपादानत्ववादी समन्वयो विरुध्यत इति ।
+सिद्धान्तस्तु—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+यथा च देवादि योगैश्वर्यादिधर्मसहकारेणैव विचित्रस्वशरीरादि सृजति तथा ब्रह्मापि प्रपञ्चमिति । तथा चोक्तनियम एवासिद्ध इति भावः ।
+( ८ )
+क्षीरवच्चेद्व्रह्म कारणं तदा परिणामि तत्त्वं च ब्रह्मणः कात्स्न्येन चेदनित्यत्वं स्यात् । एकदेशेनेति चेत् ‘ निष्कलं निष्क्रियं शान्तम् ’ [ श्वे० ६ । १९ ] इत्यस्य निरवयवत्वबोधकशब्दस्य विरोध इति शङ्कते-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -108,12 +152,53 @@ Now, another objection is raised for the purpose of throwing additional light on
 The consequence of the Vedānta doctrine, it is said, will be that we must assume the entire Brahman to undergo the change into its effects, because it is not composed of parts. If Brahman, like earth and other matter, consisted of parts, we might assume that a part of it undergoes the change, while the other part remains as it is. But Scripture distinctly declares Brahman to be devoid of parts. Compare, 'He who is without parts, without actions, tranquil, without fault, without taint' (Śve. Up. VI, 19); 'That heavenly person is without body, he is both without and within, not produced' (Mu. Up. II, 1, 2); 'That great Being is endless, unlimited, consisting of nothing but knowledge' (Br̥. Up. II, 4, 12); 'He is to be described by No, no' (Br̥. Up. III, 9, 2,6); 'It is neither coarse nor fine' (Br̥. Up. III, 8, 8); all which passages deny the existence of any distinctions in Brahman.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+From reasoning also, as well as another Upaniṣadic text, it is known that the effect exists before its creation and that it is non-different from the cause. Of these, the reasoning is being adduced first. In the world it is seen that people wanting curds, pots, necklaces, etc. take up their well-established respective (material) causes—milk, clay, gold, etc. Not that a man wanting curds takes up earth, or a man wanting a pot takes up milk. This fact does not fit in with the theory of the non-existence of the effect before origination. If everything be equally non-existent everywhere before creation, why should curds be produced from milk alone and not from clay; and why should a pot come out of clay and not out of milk? It may be said that although non-existence before creation is indistinguishable, still curds have some special property (of being latent) in milk alone, but not in clay, and the pot has some special property (of being latent) in clay alone, but not in milk. (Or—“Milk, but not clay, has some special potency for curds, and clay, but not milk, has some special potency for a pot”). But then as a result of this possession of potency by the state preceding origination, the theory of the non-existence of the effect before creation will fall through,footnote{Is the special quality (latency or potency) an attribute of the effect or cause?
+
+In the former case, the effect, as possessed of an attribute even before creation, cannot be pronounced non-existent.} and the theory of the pre-existence of the effect will stand confirmed. Again, when some potency is assumed in the cause, to determine the effect, that potency cannot influence the effect by being different (from the cause and effect) or non-existent (like the effect), since (on either supposition) non-existence and difference will pertain to that potency as much as to the effect.footnote{If the potentiality be different from both cause and effect or if it be non-existent, it may produce anything rather than the effect, for its features of being different and non-existent are equally present in relation to other things.} Therefore the potency must be the very essence of the cause, and the effect must be involved in the very core of the potency. Besides, we do not have any such idea of difference between cause and effect, substance and qualities, and such other pairs as between a horse and a buffalo; and hence their non-difference has to be admitted.
+
+Even if a relationship of inherence be postulated,footnote{To the objection that if cause and effect be (substantially) different, they should be perceived as such, the opponent may reply that the difference is not perceived owing to the relation of inherence (invariable concomitance) between them.} it will lead to an infinite regress, since if the inherence has to be related to a thing in which it is to inhere by the assumption of another relation (between the inherence and the thing), one will be forced to fancy another relation to connect this one with inherence, etc., and still another relation to connect the new relation, and so on. Or if this new relation be not admitted, the things will remain disconnected. If it be said that inherence being itself a relation, it becomes connected with entities by itself without the help of any intermediate relation, then the relationship of conjunction also, being a relation, should become so connected (with entities) without the help of inherence.footnote{According to Nyāya philosophy, the relation between substance and quality, genus and individuals, etc. is inherence. But two things become joined through conjunction, which becomes connected with each through inherence. Conjunction is an attribute and not a relation.} Moreover, since identity between substance and qualities etc. is actually apprehended, it is vain to assume a relationship of inherence. And while subsisting in the cause (i.e.
+
+the component parts), in what way will the product, constituted by parts, subsist in its cause, viz the component parts? Will it inhere in the parts as a whole or correlatively in them part by part? If it exists on the parts as a whole, then there will be no perception of the product, since it is impossible to have a (simultaneous) sense-perception of all the parts; for the whole, existing in all its bases taken together, is not apprehended by perceiving its bases separately. If, however, the effect subsists in all the (constituent) parts correlatively (part by part), still we have to postulate some (fresh) parts for that product other than those constituent parts themselves, by virtue of which the product may reside correlatively in the parts producing it; for a sword fills up a scabbard through such of its component parts as are different from the components of the scabbard. And this will lead to an infinite regress, for we shall have to imagine at every step some new components to be inserted into the earlier ones. Again, if it subsists (successively) in all the parts taken separately, then when action takes place in one part, there will be no action in others; for when Devadatta is present at Srughna, he is not present on that very day at Pāṭaliputra. If presence in various parts at the same time be meant, that will presuppose a multiplicity of (causal) entities, as in the case of Devadatta and Yajñadatta residing in Srughna and Pāṭaliputra (respectively).
+
+Opponent: There is no fault since the inherence can be like the (single) genus "cowhood" inhering in its entirety in all the cows individually.
+
+Vedāntin: No, since it is not perceived thus. If the whole (composite product) resided in its entirety in all the components individually like cowhood etc., then just as cowhood is directly perceived in each of the individual cows, so also the whole should have been perceived wholly in all the separate parts. But this does not occur invariably. Moreover, if the whole (composite product) abides in its totality in each part, then since the whole has competence to perform all its own functions, and since it is the same (even when existing separately on all the parts) it should perform the duties of the teats even through the horn (of the animal), and the duties of the back through the chest. But this is not our experience.
+
+Furthermore, if the effect does not exist before origination, the creative action will be without any agent and without any reality. But creation is an act, which, like motion etc., must have an agent. It is a contradiction in terms that there can be an act but no agent.footnote{When one says, "The pot moves", the pot is the agent in the sense of providing the basis for the act of moving. So when one says, "The pot originates, the pot must precede the act so that it can be the agent providing the basis for the act of origination. So also the creative action has to take place on some material. Without the material, action can have no meaning.} When, therefore, somebody would speak of the origin of a pot (as "The pot originates"), the act of origin would not have the pot itself as the subject.
+
+What will be the subject then?
+
+It has to be imagined that the origin has something else as the subject (of the verb). Similarly, when the origin of the (two) parts of a pot is spoken of, it will have to be imagined that the origin has some other thing (and not the two halves) as the subject. And if that be so, then when it is asserted that a (non-existing) pot is originating, it will mean that the agents like the potter etc. are originating. But it is not a fact of common experience that when the origin of a pot is spoken of, the emergence of the potter etc. is perceived. Rather, what is perceived is that the potter etc. have already originated.
+
+If it be argued again that the origin of a thing means but the relation in inherence that the product has with its own cause or with existence (sattā), and that is also what constitutes its emergence into being, then one should explain how a thing can have any relationship with others before it has any being. For a relationship can subsist between two existing things, but neither between the existing and non-existing, nor between two non-existing things. Besides, non-existence has no name and form (i.e. it is unreal), and hence it is illogical to indicate any limit for it by saying, "non-existence before its creation". For in the world we see boundaries set to fields and houses, that is to things that exist, and not to non-existing ones. About the unreal son of a barren woman it is not asserted, "The son of a barren woman became a king before the enthronement of Pūrṇavarman", whereby he can be allotted to a certain period of time in the sense that he became, is becoming, or will become a king. Were it possible for the son of a barren woman to emerge into being after the accessories of production (causal agents) were activated, then could it be equally asserted that the effect, non-existing (before origin), would originate after the activity of the causal agents. But as a matter of fact what we find is that since the son of a barren woman and the non-existence of an effect (before origin) are equally non-existent, the non-existent effect cannot spring into being even after the causal agents become activated, just as much as the barren woman's son does not after the operation of the causal agents.
+
+Opponent: In that case the activity of the causal agent will become useless. Just as nobody tries to bring into existence or cause what already exists, so also nobody will make any effort to bring about an effect which already exists (in the cause) and is non-different from it. But people do engage. Accordingly, in order to make the activity of the causal agent purposeful, we think that the effect does not exist before its production.
+
+Vedāntin: That is not damaging since the activity of the causal agent gains a meaning by transforming the cause into the shape of the effect. For we have said already that the aspect that the effect assumes is also non-different from the cause, and that anything not existing already in the cause cannot be produced. A thing does not become different just because of the appearance of some peculiarity; for Devadatta, even though noticed in different attitudes when he has his hands and feet contracted or extended, does not differ in his personality, since the recognition of identity persists as, "It is he himself". Similarly though the positions, in which father and other relatives are placed every day, do not remain the same all along, still the father and others do not become some other persons, they being recognized as, "My father", "My brother", "My son", and so on.
+
+Opponent: Since birth and death do not intervene, that kind of recognition is possible in those cases only, but not elsewhere.
+
+Vedāntin: No, since even milk etc. are recognized as having assumed the form of curds etc. When (tiny) invisible things like the seeds of a banyan tree grow in size through the accretion of additional cells of the same class and become visible as sprouts etc., it is called their birth; and when they become invisible again through a decay of those very cells, it is called their death. Now then, if from the intervention of such birth and death, the non-existent should be considered to come into existence and the existent should be considered to become non-existent,footnote{Neither the parts nor the whole has any birth or death as such; but that kind of terminology is used on account of the addition or diminution of parts. If the opponent still argues that even if this be the meaning of birth and death, still the things experiencing them are substantially different and have no identity, then this is wrong.} then there arises this predicament that the child lying in its mother's womb and lying on its back after birth must be different. Similarly the contingency arises that a person will become different in boyhood, youth, and old age, and all such conventional relationships as father etc. will cease to exist. For the same reason the (Buddhist) theory of the momentariness of everything is to be understood as repudiated. Again, in the case of one who believes that the effect does not exist before origin, the activity of a causal agent will have no purpose in view, since non-existence cannot stand for the object of any effort, and it will be tantamount to wielding various weapons with the purpose of killing space.
+
+Opponent: The activity of the causal agent will have for its object the (material) causes that produce the effect (through inherence).
+
+Vedāntin: No, since it will overshoot the mark if it is argued that the causal agent, concerned with one thing (viz the material) will produce something else (which is not the material).
+
+Opponent: The effect is nothing but some sort of a peculiar disposition of the inherent cause.
+
+Vedāntin: Then that will lead to the theory of the pre-existence of the effect (in the cause). Thus since things like milk etc., are themselves called products when they exist in the forms of curds etc., therefore nobody can establish even in a hundred years that the effect differs from its cause. Similarly it is the primary cause (Brahman) Itself that like an actor evolves into the respective products up to the last one, and thus becomes the object of all empirical dealings. From such reasoning it is known that the effect exists before its origin and that it is non-different from the cause.
+
+This is also known from "another Upaniṣadic text". Since texts denoting non-existence were referred to under the previous aphorism, "another" here means a passage which is different from those and which refers to existence, for instance, "O amiable one, in the beginning all this was but Existence, one without a second" (Ch. VI. ii. 1). Again, the theory of non-existence is first alluded to in the words, "with regard to this some say, 'All this was but non-existence in the beginning'." Then this is challenged by saying, "How can existence come out of non-existence?" And lastly it is asserted, "O amiable one, in the beginning all this was Existence to be sure" (Ch. VI. ii. 1-2). In that passage we find that the word "this", meaning the product (i.e. creation), is placed in apposition with Existence, from which fact the product is established to be both existing (in) and non-different (from the cause). If the effect were non-existing before its origin, and inhered in the cause after the origin, then it would be different from the cause, and in that case the declaration, "That by (knowing) which the unheard becomes heard" (Ch. VI. i. 3), would be set at naught. But it can be upheld only by understanding that the effect exists before its birth and it is non-different from the cause.
+</details>
+
 <details><summary>मूलम्</summary>
 
 चेतनमेकमद्वितीयं ब्रह्म क्षीरादिवद्देवादिवच्चानपेक्ष्य बाह्यं साधनं स्वयं परिणममानं जगतः कारणमिति स्थितम्। शास्त्रार्थपरिशुद्धये तु पुनराक्षिपति। कृत्स्नप्रसक्तिः कृत्स्नस्य ब्रह्मणः कार्यरूपेण परिणामः प्राप्नोति, निरवयवत्वात् — यदि ब्रह्म पृथिव्यादिवत्सावयवमभविष्यत् , ततोऽस्यैकदेशः पर्यणंस्यत् , एकदेशश्चावास्थास्यत। निरवयवं तु ब्रह्म श्रुतिभ्योऽवगम्यते — ‘निष्कलं निष्क्रियं शान्तं निरवद्यं निरञ्जनम्’ (श्वे. उ. ६। १९) ‘दिव्यो ह्यमूर्तः पुरुषः सबाह्याभ्यन्तरो ह्यजः’ (मु. उ. २। १। २) ‘इदं महद्भूतमनन्तमपारं विज्ञानघन एव’ (बृ. उ. २। ४। १२) ‘स एष नेति नेत्यात्मा’ (बृ. उ. ३। ९। २६) ‘अस्थूलमनणु’ (बृ. उ. ३। ८। ८) इत्याद्याभ्यः सर्वविशेषप्रतिषेधिनीभ्यः ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **चेतनम् एकम् ।**  
 यद्यपि श्रुति-शतादैकान्तिकाद्वैत-प्रतिपादन-परात् परिणामो वस्तुतो निषिद्धस् तथापि क्षीरादि-देवतादृष्टान्तेन पुनस् तद् वास्तवत्व-प्रसङ्गं पूर्व-पक्षोपपत्त्या सर्वथायं पक्षो न घटयितुं शक्यत इत्यपबाध्य
@@ -128,7 +213,7 @@ The consequence of the Vedānta doctrine, it is said, will be that we must assum
 पीति चोद्यमविद्या-कल्पितत्वोद्घाटनाय । नहि निरवयवत्व-सावयवत्वाभ्यां विधान्तरमस्त्येक-निषेधस्येतर-विधानान्तरीयकत्वात् । तेन प्रकारान्तराभावान् निरवयवत्व-सावयवत्वयोश् च प्रकारयोर् अनुपपत्तेर्ग्रावप्लवनाद्य्-अर्थवादवद् अप्रमाणं शब्दः स्याद् इति चोद्यार्थः । परिहारः सुगमः ॥ २६ ॥ ॥ २७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **चेतनम् इति ।**  
 क्षीर-दृष्टान्तेन ब्रह्म परिणामीति भ्रमोत्पत्त्या पूर्वपक्षे प्राप्ते शास्त्रार्थो विवर्तो न परिणाम इति निर्णयार्थम् इदम् अधिकरणम् इति पूर्वाधिकरणेनोत्तराधिकरणस्य कार्यत्वं सङ्गतिम् आह -  
@@ -144,7 +229,7 @@ The consequence of the Vedānta doctrine, it is said, will be that we must assum
 पर्यणंस्यत्परिणतो ऽभविष्यत् । एकदेशश्चावास्थास्यद् अपरिणतो ऽभविष्यत् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **चेतनम् इति ।**  
 स किं सावयवस्यैव नानाकार्योपादानतेति न्यायेन विरुध्यते न वेति तद् अनाभासत्वाभासत्वाभ्यां सन्देहे वक्ष्यमाण-पूर्व-पक्षस्य मायामयत्वेन परिहाराद् अधिकरणानारम्भम् आशङ्क्य सङ्गति-माह -  
@@ -256,7 +341,7 @@ Hence the Vedāntic point of view cannot be maintained in any way.
 ततश्चैकदेशपरिणामासम्भवात्कृत्स्नपरिणामप्रसक्तौ सत्यां मूलोच्छेदः प्रसज्येत। द्रष्टव्यतोपदेशानर्थक्यं च आपद्येत, अयत्नदृष्टत्वात्कार्यस्य, तद्व्यतिरिक्तस्य च ब्रह्मणोऽसम्भवात्। अजत्वादिशब्दकोपश्च। अथैतद्दोषपरिजिहीर्षया सावयवमेव ब्रह्माभ्युपगम्येत, तथापि ये निरवयवत्वस्य प्रतिपादकाः शब्दा उदाहृतास्ते प्रकुप्येयुः। सावयवत्वे चानित्यत्वप्रसङ्ग इति — सर्वथायं पक्षो न घटयितुं शक्यत इत्याक्षिपति ॥ २६ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **ततश् चेति ।**  
 उक्त-श्रुतिभ्यो निरवयवत्व-सिद्धेः फलितं दोषम् आह -  
@@ -275,7 +360,7 @@ Hence the Vedāntic point of view cannot be maintained in any way.
 अथेत्यादिना ॥२६॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **स एष इति ।**  
 मूर्तामूर्त-द्वैत-निषेधाच्च तथेत्याह -  
@@ -343,18 +428,42 @@ Hence the Vedāntic point of view cannot be maintained in any way.
 27. But (this is not so), on account of scriptural passages, and on account of (Brahman) resting on Scripture (only).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+But (it cannot be like that) on account of scriptural texts (supporting both the apparently contradictory views) and on account of (Brahman) being based on the scripture only.
+
+श्रुतेः On account of scriptural texts तु but शब्दमूलत्वात् on account of being based on the scripture.
+
+'But' refutes the view of the former Sutra. The entire Brahman does not undergo change, though the scriptures say that the world originates from Brahman. Witness such texts as, "One foot (quarter) of Him is all beings, and three feet are what is immortal in heaven" (Chh. 3. 12. 6). And as in matters supersensuous the Srutis alone are authority, we have to accept that both these opposite views are true, though it does not stand to reason. The thing is, the change in Brahman is only apparent and not real. Hence both the views expressed by the Śruti are true. It is on this basis that the apparently contradictory texts become reconciled and not otherwise.
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्रुतेस्तु शब्दमूलत्वात् ॥ २७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+तुः पूर्वपक्षनिरासार्थः । न तावत्कृत्स्नप्रसक्तिः, कुतः, श्रुतेः ब्रह्मणो जगदुपादानत्वश्रवणाद् ऽतावानस्य महिमाऽ (छा. ३-१२-६) इत्यादौ कार्यव्यतिरेकेण सत्ताश्रवणात् । एवञ्च विवर्त्तवादः श्रुत्यैव स्फुटोक्तः । न हि परिणामवादे कार्यव्यतिरेकेण सत्ता समस्ति । अतः कार्यातिरेकेण ब्रह्मणोऽवस्थानश्रुतेर्नोक्तदोषावकाशः । ननूक्तयुक्तिबाधितत्वाच्छ्रुतिर्वा कथं कार्यातिरेकेण ब्रह्मणः सत्तां बोधयेदित्यत आह शब्दमूलत्वाद् ब्रह्मणः शब्दैकप्रमाणकत्वाद् यथाशब्दं कार्योपादानत्वं तदतिरेकेण सत्त्वं चाविरुद्धमित्यर्थः ।
+जगतो ब्रह्मविवर्त्तत्वेन स्वप्नप्रपञ्चवन्मायिकत्वात् तदुपादानत्वेऽपि ब्रह्मणो न कृत्स्नप्रसक्त्यादिदोषः स्वप्नसाक्षिण इवेत्याह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+समाधत्ते-
+
+तुशब्दान्नैवम् । ‘ स ऐक्षत हन्ताहमिमास्तिस्रो देवता अनेन जीवेनाऽऽत्मनाऽनुप्रविश्य ’ [ छा० ६ ।
+३ । २ ] इति प्रपञ्चे ब्रह्मणः प्रवेशश्रुतेः कात्स्न्येनापरिणामात् । तिस्रो देवतास्तेजोबलपृथिव्यीः ।
+न चैवमेकदेशेन परिणामे निरवयवत्वश्रुतिकोपः । उपादानत्वनिरवयवत्वयोर्द्वयोः श्रुतिमूलत्वात् । कथं विरुद्धं द्वयं श्रुतिमूलं तत्राऽऽह-
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 परिणाम-पक्षो दुर्घट इति यद् उक्तं तद् अस्मद्-इष्टम् एवेति विवर्त-वादेन सिद्धान्तयति -  
 श्रुतेर् इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 सिद्धान्त-सूत्रम् आदत्ते -  
 श्रुतेर् इति ।
@@ -398,12 +507,17 @@ We deny this and maintain that our view is not open to any objections.
 That the entire Brahman undergoes change, by no means follows from our doctrine, 'on account of sacred texts.' For in the same way as Scripture speaks of the origin of the world from Brahman, it also speaks of Brahman subsisting apart from its effects. This appears from the passages indicating the difference of cause and effect ('That divinity thought) let me enter into these three divinities with this living Self and evolve names and forms;' and, 'Such is the greatness of it, greater than it is the Person; one foot of him are all things, three feet are what is immortal in heaven' (Cḥ. Up. III, 12, 6);
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: By the word "but" the objection is ruled out. No defect certainly attaches to our point of view. For instance, there is no possibility of change (of Brahman) as a whole.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तुशब्देनाक्षेपं परिहरति। न खल्वस्मत्पक्षे कश्चिदपि दोषोऽस्ति। न तावत्कृत्स्नप्रसक्तिरस्ति। कुतः ? श्रुतेः — यथैव हि ब्रह्मणो जगदुत्पत्तिः श्रूयते, एवं विकारव्यतिरेकेणापि ब्रह्मणोऽवस्थानं श्रूयते — प्रकृतिविकारयोर्भेदेन व्यपदेशात् ‘सेयं देवतैक्षत हन्ताहमिमास्तिस्रो देवता अनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणि’ (छा. उ. ६। ३। २) इति, ‘तावानस्य महिमा ततो ज्यायाँश्च पूरुषः। पादोऽस्य सर्वा भूतानि त्रिपादस्यामृतं दिवि’ (छा. उ. ३। १२। ६) इति चैवंजातीयकात् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तुशब्देनेत्यादिना ।**  
 स्व-पक्षे पूर्वोक्त-दोष-द्वयं नास्तीति सूत्र-योजनया दर्शयति -  
@@ -414,7 +528,7 @@ That the entire Brahman undergoes change, by no means follows from our doctrine,
 सेयं देवतेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तुशब्देनेति ।**  
 परिणामवादमेवाश्रित्य प्रथमं व्याचष्टे -  
@@ -479,12 +593,19 @@ further, from the passages declaring the unmodified Brahman to have its abode in
 Nor do we violate those texts which declare Brahman to be without parts; we rather admit Brahman to be without parts just because Scripture reveals it. For Brahman which rests exclusively on the holy texts, and regarding which the holy texts alone are authoritative--not the senses, and so on--must be accepted such as the texts proclaim it to be. Now those texts declare, on the one hand, that not the entire Brahman passes over into its effects, and, on the other hand, that Brahman is without parts.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Whence is it so?
+
+"On the authority of Upaniṣadic texts." The Upaniṣads speak as much about transcendence of all modifications by Brahman, as they do about the creation of the universe from It; for the material cause and its product are mentioned separately in such texts as, "That Deity that was such, deliberated, 'Let this be so, that I manifest name and form after Myself entering into these three gods as the individual soul' " (Ch. VI. iii. 2), "That much is His glory. But Puruṣa is higher than that. All beings are but one foot of His, But His three immortal feet exist in heaven" (Ch. III. xii. 6). This also follows from the declaration of the heart as His seat, and absorption in Existence (in sleep). Had Brahman wholly evolved as this creation, it would have been unreasonable to speak of any speciality in the state of deep sleep, as is done in, "O amiable one, he then becomes absorbed in Existence" (Ch. VI. viii. 1), for in that case an individual would have been ever in union with the transmuted Brahman, so that there would have been no unchanged Brahman left over (into which to merge). This follows also from the denial of Brahman as an object of the senses, whereas all transformations are objects of perception. Hence Brahman does exist as an unchanged Entity. There is no violation of the texts about partlessness, since partlessness is accepted on account of its very "mention in the Upaniṣads", and the Upaniṣads are the only authority about It, but not so are the senses etc. Hence It has to be accepted just as It is presented by the Upaniṣads. The Upaniṣads prove both the facts for Brahman—the non-transformation of Brahman as a whole and partlessness. Even the things of this world like gems, incantations, herbs, and so on, are seen to possess many powers capable of producing incompatible effects under the influence of a variety of space (environment), time, and cause. And even these powers can be known not from mere reasoning but from such instruction as, "Such a thing has such kinds of potency with the aid of such things, on such things, and for such purposes". So what need has one to argue that the nature of Brahman, whose power is beyond all thought, cannot be ascertained unless it be through the Vedas? So also it has been said by an author of a Purāṇa, "Do not bring those things within the range of argumentation which are beyond thought. The nature of a thing beyond thought consists in its being other than the things within Nature." Hence a supersensuous thing is truly known from the Vedic source alone.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा हृदयायतनत्ववचनात्; सत्सम्पत्तिवचनाच्च — यदि च कृत्स्नं ब्रह्म कार्यभावेनोपयुक्तं स्यात्, ‘सता सोम्य तदा सम्पन्नो भवति’ (छा. उ. ६। ८। १) इति सुषुप्तिगतं विशेषणमनुपपन्नं स्यात् , विकृतेन ब्रह्मणा नित्यसम्पन्नत्वादविकृतस्य च ब्रह्मणोऽभावात्। तथेन्द्रियगोचरत्वप्रतिषेधात् ब्रह्मणो, विकारस्य चेन्द्रियगोचरत्वोपपत्तेः। तस्मादस्त्यविकृतं ब्रह्म। न च निरवयवत्वशब्दकोपोऽस्ति, श्रूयमाणत्वादेव निरवयवत्वस्याप्यभ्युपगम्यमानत्वात्। शब्दमूलं च ब्रह्म शब्दप्रमाणकम्। नेन्द्रियादिप्रमाणकम्। तद्यथाशब्दमभ्युपगन्तव्यम्। शब्दश्चोभयमपि ब्रह्मणः प्रतिपादयति — अकृत्स्नप्रसक्तिं निरवयवत्वं च ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तावानिति ।**  
 न्यूनाधिक-भावेनापि पृथक् सत्त्वं श्रुतमित्याह -  
@@ -510,7 +631,7 @@ Nor do we violate those texts which declare Brahman to be without parts; we rath
 यदा लौकिकानां प्रत्यक्ष-दृष्टानाम् अपि शक्तिर् अचिन्त्या तदा शब्दैक-समधिगम्यस्य ब्रह्मणः किमु वक्तव्यम् । अतो ब्रह्मणो निरवयवत्वं द्विधाभावश् चेत्य् उभयं यथा-शब्दम् अभ्युपगन्तव्यम् । न तर्केण बाधनीयमित्य् अर्थः । प्रकृतिभ्यः प्रत्यक्ष-दृष्टवस्तु-स्वभावेभ्यो यत् परं विलक्षणं केवलोपदेश-गम्यं तदचिन्त्य-स्वरूपम् इति स्मृत्य्-अर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **न तावद् इति ।**  
 यद् उक्तं ब्रह्मणो जगदाकारेण परिणामे कृत्स्न-प्रसक्तिर् इति, तत्राह -  
@@ -527,6 +648,11 @@ Nor do we violate those texts which declare Brahman to be without parts; we rath
 **यथेति ।**  
 यत् तु ब्रह्मणो विरुद्धाकारेण परिणामे मूलोच्छेदाद्द्रष्टव्यतोपदेशानर्थक्यमिति तत्-परिहरन्हेतुं विवृणोति -  
 यथेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+लोके सावयवानामुपादानत्वस्य दर्शनात् निरवयवं नोपादानमिति युक्तिबाध्यो वेदान्तसमन्वयः न वेति सन्देहे पूर्वं विचित्रशक्तियोगात् सत्यसङ्कल्पत्वाच्च ब्रह्मण उपादानत्वं कर्तृत्वं च सम्भवतीत्युक्तम् । तत्र कृत्स्नप्रसक्त्यादिदोषेणोपादानत्वाक्षेपात् सङ्गतिः । ननु, सावयवमेव उपादानमिति नास्ति नियमः । तार्किकमते निरवयवस्यैव परमाणोरुपादानत्वाभ्युपगमात् । साङ्ख्यमतेऽपि निरवयवानामेव सत्त्वरजस्तमसामुपादानत्वाभ्युपगमात् एवं निरवयवस्य ब्रह्मणण उपादानत्वं भविष्यति । न चैवमपि निरवयवस्यैव ब्रह्मणो विकारापत्तौ उपगतायामैकदेशिकविकारापत्तेरसम्भवात् कृत्स्नस्य ब्रह्मणो विकारोपयुक्तत्वात् अधुना विशुद्धब्रह्मपरिशेषो न स्यादिति दोष इति वाच्यम् । भवेदय दोषः परिणामवादे, न तु विवर्तवादे । अनृतविकारोपयुक्तस्यापि परमार्थतो विशुद्धस्य नित्यमवस्थानात् । अतः पूर्वपक्षाभावात् अयुक्तमिदमधिकरणम् । न च विवर्तवादोद्घाटनार्थमिदमधिकरणम् । तदनन्यत्वमित्यत्रैव तस्योद्घाटितत्वात्, उच्यतेमन्दमतीनामुपासनादिषूपयुक्तः आपाततः प्रतीयमानः परमार्थः सविशेषमेव ब्रह्मेति वादोऽपि ऽन बुद्धिभेदं जनयेदिऽतिन्यायेन तत्त्वविद्भिर्व्यवह्रियते । तत्र च जगतो विवर्ततामनुद्घाट्यैव कृत्स्नप्रसक्त्यादिदोषनिवृत्तिः प्रतिपादनीया । अतो विवर्तवादो नास्तीति कृत्वाचिन्तया प्रथमं समाधानं श्रुतेस्तु शब्दमूलत्वादिति । कृत्वाचिन्तोद्घाटनं तु आत्मनि चैवं विचित्राश्च हीति । अपि च विवर्तवादेऽपि शङ्काविशेषोऽत्र निराकर्तव्योऽस्ति । आरोपिता हि शुक्तिरजतादयो भ्रान्तिसमानकाला एव भवन्ति । न त्वज्ञातसत्ताका एव । तथा च वियदादिसृष्टिक्रमार्द्रेध्यारोपितत्वे ज्ञातैकसत्ताकत्वं वक्तव्यम् । सृष्टिसमये च तज्ज्ञानं भ्रान्तिरूपं नेश्वरस्य वक्तुं शक्यम् । तस्य निर्दोषस्य भ्रान्त्यसम्भवात् । नापि जीवानां तदानीं भ्रान्तिस्सम्भवति । शरीराभावेन तदानीं सुप्तप्रायत्वात् तेषाम् । तथा च भ्रान्तिनियतस्यारोपितस्य भ्रान्त्यभावेऽसम्भवात् विवर्तवादे सृष्ट्यादिश्रुतिरसदार्थिकैव स्यात् इत्याशङ्कायाः पूर्वोक्तस्य विवर्तवादस्य स्मारणेनेत्थं समाधानं विवक्षितंश्रुत्या प्रपञ्चस्य मिथ्यात्वेऽवधृते अनृता अपि द्विप्रकारा भविष्यन्तीति कल्प्यते । शुक्तिरजतादयो ज्ञातैकसत्ताकाः । सृष्ट्यादयस्तु स्वसमानकालभ्रान्त्यभावेऽपि स्वरूपेणारोपिता इति। सर्गप्रतिपादकश्रुतिकृता तु परोक्षभ्रान्तिस्सर्गानन्तरं जीवानां सम्भवत्येवेति । यथा चात्मनि विचित्रा स्वाप्नरथादिसृष्टिस्स्वरूपानुपमर्देनैव, यथा च मायाविनि स्वरूपानुपमर्देनैव विचित्रा हस्त्यश्वादिसृष्टयः, एवं ब्रह्मण्यपि स्वरूपानुपमर्देनैव विचित्रा वियदादिसृष्टिर्भविष्यतीति सूत्रं योजयति-अपि चेति ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -569,7 +695,7 @@ Even certain ordinary things such as gems, spells, herbs, and the like possess p
 लौकिकानामपि मणिमन्त्रौषधिप्रभृतीनां देशकालनिमित्तवैचित्र्यवशाच्छक्तयो विरुद्धानेककार्यविषया दृश्यन्ते। ता अपि तावन्नोपदेशमन्तरेण केवलेन तर्केणावगन्तुं शक्यन्ते — अस्य वस्तुन एतावत्य एतत्सहाया एतद्विषया एतत्प्रयोजनाश्च शक्तय इति। किमुताचिन्त्यस्वभावस्य ब्रह्मणो रूपं विना शब्देन न निरूप्येत। तथा चाहुः पौराणिकाः — ‘अचिन्त्याः खलु ये भावा न तांस्तर्केण योजयेत्। प्रकृतिभ्यः परं यच्च तदचिन्त्यस्य लक्षणम्’ इति। तस्माच्छब्दमूल एवातीन्द्रियार्थयाथात्म्याधिगमः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **प्रकृतीति ।**  
 विकारातिरेकेण स्थितं ब्रह्मेति श्रुतिर् अश्रुता, तत्कुतस्तथाविधं ब्रह्माधिकृत्य द्रष्टव्यतोपदेशस्यार्थवत्तेत्याशङ्क्याह -  
@@ -670,12 +796,17 @@ Even certain ordinary things such as gems, spells, herbs, and the like possess p
 But--our opponent will say--even the holy texts cannot make us understand what is contradictory. Brahman, you say, which is without parts undergoes a change, but not the entire Brahman. If Brahman is without parts, it does either not change at all or it changes in its entirety. If, on the other hand, it be said that it changes partly and persists partly, a break is effected in its nature, and from that it follows that it consists of parts. It is true that in matters connected with action (as, for instance, in the case of the two Vedic injunctions 'at the atirātra he is to take the shoḍaśin-cup,' and 'at the atirātra he is not to take the shoḍaśin-cup') any contradiction which may present itself to the understanding is removed by the optional adoption of one of the two alternatives presented as action is dependent on man; but in the case under discussion the adoption of one of the alternatives does not remove the contradiction because an existent thing (like Brahman) does not (like an action which is to be accomplished) depend on man. We are therefore met here by a real difficulty.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Even the Vedas cannot make us understand a self-contradictory thing, when they say for instance, that the partless Brahman changes (into the world), but not wholly. If Brahman be partless, then either It will not change at all, or else It will change wholly. If, however, it be said that Brahman changes in some aspects, but remains intact in others, then from this imagination of aspects, Brahman will surely become heterogeneous. It is only when a contradiction appears in the context of some action, as for instance with regard to the two injunctions "One should take up the (vessel called) Ṣoḍaśin during the Atirātra sacrifice", "One should not take up the Ṣoḍaśin during the Atirātra sacrifice", that one has to resort to an optional course for resolving the contradiction; for the performance of an act is dependent on the person concerned. But the contradiction cannot be resolved here even by taking shelter under option, since a thing, as such, is not dependent on any person. Hence this (contradiction) is difficult to reconcile. Vedāntin: That is nothing damaging, since it is admitted that this difference of aspects is created by ignorance. For a thing does not become multiformed just because aspects are imagined on it through ignorance. Not that the moon, perceived to be many by a man with blurred vision (timira—diplopia), becomes really so. Brahman becomes subject to all kinds of (phenomenal) actions like transformation, on account of the differences of aspects, constituted by name and form, which remain either differentiated or non-differentiated, which cannot be determined either as real or unreal, and which are imagined through ignorance. In Its real aspect Brahman remains unchanged and beyond all phenomenal actions. And since the differences of name and form, brought about by ignorance, are ushered into being through mere speech, the partlessness of Brahman is not violated. Besides, this text about transformation is not meant to establish transformation as a fact, for no fruit is seen to result from such a knowledge. But this is meant to establish the fact that all this is in essence one with Brahman that is beyond all phenomenal processes; for some fruit is seen to result from such a realization. Thus after starting with, "That which is the Self is known as 'Not this, not this'", it is said, "O Janaka, you have certainly attained that which is beyond fear" (Bṛ. IV. ii. 4). Hence there is no possibility of any defect arising from our point of view.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु शब्देनापि न शक्यते विरुद्धोऽर्थः प्रत्याययितुम् — निरवयवं च ब्रह्म परिणमते न च कृत्स्नमिति। यदि निरवयवं ब्रह्म स्यात् , नैव परिणमेत, कृत्स्नमेव वा परिणमेत। अथ केनचिद्रूपेण परिणमेत केनचिच्चावतिष्ठेतेति, रूपभेदकल्पनात्सावयवमेव प्रसज्येत। क्रियाविषये हि ‘अतिरात्रे षोडशिनं गृह्णाति’ ‘नातिरात्रे षोडशिनं गृह्णाति’ इत्येवंजातीयकायां विरोधप्रतीतावपि विकल्पाश्रयणं विरोधपरिहारकारणं भवति, पुरुषतन्त्रत्वाच्चानुष्ठानस्य। इह तु विकल्पाश्रयणेनापि न विरोधपरिहारः सम्भवति, अपुरुषतन्त्रत्वाद्वस्तुनः। तस्माद्दुर्घटमेतदिति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **ननु शब्देनापीति ।**  
 आशयानवबोधेन शङ्कते -  
@@ -691,7 +822,7 @@ But--our opponent will say--even the holy texts cannot make us understand what i
 क्रियेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 आकाङ्क्षादि-वशेन शब्दस्यार्थ-प्रत्यायकत्वाद् विरुद्धार्थ-प्रत्यायने चाकाङ्क्षाद्य्-अभावान्न शब्दस्यापि तथा-विधार्थ-बोधकतेत्येकदेशिव्याख्यानमाक्षिपति -  
@@ -771,7 +902,7 @@ No, we reply, the difficulty is merely an apparent one; as we maintain that the 
 नैष दोषः, अविद्याकल्पितरूपभेदाभ्युपगमात्। न ह्यविद्याकल्पितेन रूपभेदेन सावयवं वस्तु सम्पद्यते। न हि तिमिरोपहतनयनेनानेक इव चन्द्रमा दृश्यमानोऽनेक एव भवति। अविद्याकल्पितेन च नामरूपलक्षणेन रूपभेदेन व्याकृताव्याकृतात्मकेन तत्त्वान्यत्वाभ्यामनिर्वचनीयेन ब्रह्म परिणामादिसर्वव्यवहारास्पदत्वं प्रतिपद्यते। पारमार्थिकेन च रूपेण सर्वव्यवहारातीतमपरिणतमवतिष्ठते, वाचारम्भणमात्रत्वाच्चाविद्याकल्पितस्य नामरूपभेदस्य — इति न निरवयवत्वं ब्रह्मणः कुप्यति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **नैष दोष इति ।**  
 निरवयवत्वे ब्रह्मणः प्रकृतित्व-श्रुति-विरोधः, सावयवत्वे निरवयवत्व-शब्द-विरोधः, विकल्पश् च वस्तुन्ययुक्तः, अतः प्रकारान्तरानुपलम्भाच् छ्रुतीनां प्रामाण्यं दुर्घटम् इति प्राप्ते स्वाशयमुद्धाटयति -  
@@ -795,7 +926,7 @@ No, we reply, the difficulty is merely an apparent one; as we maintain that the 
 तस्माद् इति ॥२७॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नैष दोष इति ।**  
 विवर्तवादम् आदाय सिद्धान्ती परिहरति -  
@@ -868,7 +999,7 @@ Hence our view does not involve any real difficulties.
 न चेयं परिणामश्रुतिः परिणामप्रतिपादनार्था, तत्प्रतिपत्तौ फलानवगमात्। सर्वव्यवहारहीनब्रह्मात्मभावप्रतिपादनार्था त्वेषा, तत्प्रतिपत्तौ फलावगमात्; ‘स एष नेति नेत्यात्मा’ इत्युपक्रम्याह ‘अभयं वै जनक प्राप्तोऽसि’ (बृ. उ. ४। २। ४) इति; तस्मादस्मत्पक्षे न कश्चिदपि दोषप्रसङ्गोऽस्ति ॥ २७ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **सर्वेति ।**  
 किम्परा तर्हीयं श्रुतिर् इत्य् आशङ्क्याह -  
@@ -909,17 +1040,41 @@ Hence our view does not involve any real difficulties.
 [^fn_309]: 352:1 This is the way in which Śankara divides the Sūtra; Ān. Gi. remarks to 'loke#po, &c.: ātmani ceti vyākhyāya vicitrāś ca hīti vyācashṭe.'
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And because in the individual soul also (as in the case of magicians etc.) diverse (creation exists). Similarly (with Brahman).
+
+आत्मनि In the individual soul च and एवं thus विचित्रा: diverse च also हि because.
+
+This Sutra establishes the view of the former by citing an example.
+
+In the dream state there appears in the individual self, which is one and indivisible, diversity resembling the waking state (See Brih. 4. 3. 10), and yet the indivisible character of the self is not marred by it. We see also magicians, for instance, producing a multiple creation without any change in themselves. Similarly this diverse creation springs from Brahman through Its inscrutable power of Mâyâ, though Brahman Itself remains unchanged.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आत्मनि चैवं विचित्राश्च हि ॥ २८ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+हि यस्माद्धेतोरेकस्मिन्नात्मनि स्वप्नदृशि निरवयवे विचित्राः सृष्टयः श्रूयन्ते–ऽन तत्र रथा न रथयोगाःऽ (बृ. ४-३-१०) इत्यादौ। यथा च लोके मायाविनि स्वरूपानुपमर्देनैव हस्त्यश्वादिविचित्राः सृष्टयो दृश्यन्ते, एवमेकस्मिन्नपि ब्रह्मणि विविधसृष्टिरित्यर्थः ।
+ऽयश्चोभयोः समो दोषऽ इति न्यायेन कृत्स्नप्रसक्त्यादीनामनुद्धाव्यत्वं दर्शयति—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+आत्मनि स्वप्नादिद्रष्टर्य्येवं स्वरूपानुपमर्द्देनैव विचित्राः स्वाप्नवस्तुशुक्तिरजतेन्द्रजालादीनां सृष्टयो हि यस्माज्जायन्ते ताश्च सर्वानुभवसिद्धाः ‘ अथ रथान्रथयोगान्पथः सृजते ’ [ बृ० ४ ।
+३ । १० ] इत्यादिश्रुत्याऽप्यनूक्ताः । कार्यस्य निर्वक्तुमशक्योऽपि कश्चन तादात्म्य-
+रूपः संबन्धो विषयतात्वाश्रयो भासकचैतन्येन समं वाच्यो यमादाय ऽतस्य भासा सर्वमिदं विभातिऽ [ का० ५।१५ ] इति श्रुतिः प्रवृत्ता । तथा च तादृशसंबन्धावच्छिन्नकार्यता निरूपिततादात्म्यसंबन्धावच्छिन्नकारणत्वमेव विवर्तोपादानत्वम् । न च कार्योत्पत्त्यधिकरणे ब्रह्मणि तादात्म्यसंबन्धेन तस्यासंबद्धतया कथमुपादानत्वम् । न चात्यन्ताभेदे तादात्म्यं सिद्धान्ते स्वी क्रियत इति वाच्यम् । कार्योत्पत्त्यव्यवहितपूर्वक्षणोपहिते कार्योत्पत्त्युपलक्षिते ब्रह्मणि ब्रह्मणस्तादात्म्यसत्त्वात् । तत्र तत्तादात्म्याभावेऽपि तद्वृत्तिर्यः प्रतियोगिवृत्तिभेदस्तदप्रतियोगित्वेनैवोपादानत्वसंभवाच्च । कार्योत्पत्त्यधिकरण उपहिते ब्रह्मणि शुद्धब्रह्मणो हि संबन्धो विषयता तादृशसंबन्धस्य भासकतानियामकत्वेऽपि परोक्षवृत्तिविषयीभूतस्याऽऽवृतत्वादेवामानाद्वहिनिःसृतापरोक्षवृत्त्यैवाऽऽवरणनिवृत्त्याऽनावृतसाक्षितापन्नचैतन्यस्य तादृशसंबन्धसंभवेन साक्षात्करोमीति धीसंभवादाध्यात्मिकसंबन्धेन चैतन्यं संबध्याऽऽवृणोति विक्षेपरूपेण परिणमते चाज्ञानं चैतन्यस्यापरिणामित्वात् । ऽमायां तु प्रकृतिं विद्यान्मायिनं तु महेश्वरम् ।ऽ [ श्वे० ४ । १० ] ऽबह्वीः प्रजाः सृजमानाम्ऽ [ श्वे० ४ । ५ ] इत्यादिश्रुत्या तस्योपादानत्वश्रुतेश्च । कारणसमसत्ताकतादात्म्यावच्छिन्नकारणतानिरूपिततादात्म्यसंबन्धावच्छिन्नकारणत्वं च परिणाम्युपादानत्वमिति न ब्रह्मणः स्वरूपोच्छेदरूपकृत्स्नप्रसक्त्याद्यापत्तिरिति भावः ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अनेन स्फुटितो मायावादः । स्वप्नदृगात्मा हि मनसैव स्वरूपानुपमर्देन रथादीन् सृजति ॥ २८ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 उक्तं विवर्तवादं सूत्र-काराभिप्रेतत्वेन स्पष्टयति -  
 आत्मनीति ।
@@ -951,19 +1106,24 @@ Hence our view does not involve any real difficulties.
 Nor is there any reason to find fault with the doctrine that there can be a manifold creation in the one Self, without destroying its character. For Scripture teaches us that there exists a multiform creation in the one Self of a dreaming person, 'There are no chariots in that state, no horses, no roads, but he himself creates chariots, horses, and roads' (Br̥. Up. IV, 3, 10). In ordinary life too multiform creations, elephants, horses, and the like are seen to exist in gods, &c., and magicians without interfering with the unity of their being. Thus a multiform creation may exist in Brahman also, one as it is, without divesting it of its character of unity.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Moreover, there is no occasion for dispute here as to how there can be creation of various kinds in the same Brahman without changing Its nature; for we read in the Upaniṣad that a diverse creation occurs in the same soul in dream without any change of nature: "There are no chariots, nor animals to be yoked to them, nor roads there, but he creates the chariots, animals, and roads" (Bṛ. IV. iii. 10). In the world also it is seen in the case of gods, as also jugglers and others that various kinds of creation of elephants and so on take place without any destruction of their nature. Similarly even in the same Brahman there can be a diverse creation without any destruction of Its nature.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च नैवात्र विवदितव्यम् — कथमेकस्मिन्ब्रह्मणि स्वरूपानुपमर्देनैवानेकाकारा सृष्टिः स्यादिति। यत आत्मन्यप्येकस्मिन्स्वप्नदृशि स्वरूपानुपमर्देनैवानेकाकारा सृष्टिः पठ्यते — ‘न तत्र रथा न रथयोगा न पन्थानो भवन्त्यथ सृजते’ (बृ. उ. ४। ३। १०) इत्यादिना। लोकेऽपि देवादिषु मायाव्यादिषु च स्वरूपानुपमर्देनैव विचित्रा हस्त्यश्वादिसृष्टयो दृश्यन्ते। तथैकस्मिन्नपि ब्रह्मणि स्वरूपानुपमर्देनैवानेकाकारा सृष्टिर्भविष्यतीति ॥ २८ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 पूर्वावस्थानाशेनावस्थान्तरं परिणामः, यथा दुग्धस्य दधि-भावः । पूर्व-रूपानुपमर्देनावस्थान्तरं विवर्तः, यथा शुक्तेः रजत-भावः । तत्र ब्रह्मणो विवर्तोपादानत्वं स्वप्न-साक्षि-दृष्टान्तेन द्रढयन्मायावादं स्फुटयति सूत्र-कारः -  
 आत्मनि चेति ।  
 रथ-योगाः अश्वाः ॥२८॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अपि चेति ।**  
 सूत्रार्थं विवृण्व्-अन्दृष्टान्त-सद्भावाद् विवर्तवादे विवादो नास्तीत्याह -  
@@ -1020,18 +1180,40 @@ Nor is there any reason to find fault with the doctrine that there can be a mani
 29. And because the objection (raised against our view) lies against his (the opponent's) view likewise.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And on account of the opponent’s own view being subject to these very objections.
+
+स्वपक्ष-दोषात् On account of the opponent’s view being subject to these very objections च and.
+
+If the Pradhâna is taken to be the First Cause, as the opponents of the Vedântic view (the Sânkhyas) hold, in that case also, as the Pradhâna too is with-out parts, the Sânkhyan view will be equally subject to the objections raised against Brahman as the First Cause. The Vedânta viewpoint has, however, answered all these objections, while the Sânkhyas and Vaisesikas cannot answer them, the changes being real according to them.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वपक्षदोषाच्च ॥ २९ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+साङ्ख्यादयोऽपि निरवयवं प्रधानं जगत्परिणामीत्यङ्गीचक्रुः। तथा च कृत्स्नप्रसक्त्यादिदोषः समानः। अणुवादिनोऽपि परमाणुद्वयसंयोगेन द्व्यणुकादिसृष्टिमुरीचक्रुः। स संयोगः किं व्याप्यवृत्तिरव्याप्यवृत्तिर्वा। आद्ये दृष्टविरोधः। द्वितीये सावयवत्वं विनाव्याप्यवृत्तिसंयोगानुपपत्तिर्निरवयवत्वव्याकोप इत्यादिदोषः समानः। ब्रह्मवादे स दोषो न समस्ति। तस्मादुपपन्नो ब्रह्मकारणवादः ।
+पूर्वोक्तविचित्रकार्यशक्तिमत्त्वविषयशङ्कानिरासेन समर्थनात्मकत्वाद् विषय-विषयिभावसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+स्वस्य प्रपञ्चसत्यत्ववादिनः पक्षेऽप्युक्तदोषापत्तेः । यदि च गुणत्रयस्य प्रधानस्य प्रतिगुणं कार्यवैचित्र्यसूचितविचित्रशक्तिसत्त्वात्तदंशानामेव परिणामान्नानित्यत्वमवयवानारभ्यत्वाच्च न सावयवत्वमित्युच्यते तदा तत्तच्छक्तीनामेव परिणाम्युपादानत्वं वाच्यम् । तच्च न संगच्छते । तासां स्वरूपनाशापातात् । तस्मात्स्थिते नष्टे वा परिणामिनि परिणामवादायोगादनिर्वचनीयवाद एव युक्त इति भावः ।
+( ९)
+मायावित्त्वाद्बिवर्तोपादानत्वमुक्तमयुक्तं विचित्रकार्याणामेकजातीयादुत्पत्त्यसंभवादिति प्रत्याह-
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 किञ्च कृत्स्न-प्रसक्त्यादीनां साङ्ख्यादि-पक्षे ऽपि दोषत्वान्नास्मान् प्रत्युद्भावनीयत्वम् , 'यश्चोभयोः समो दोषः' इति न्यायाद् इत्याह सूत्र-कारः -  
 स्वपक्षेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 ‘यश् चोभयोः’ इति न्यायेन कृत्स्न-प्रसक्त्यादीनामनुद्भाव्यत्वं दर्शयति -  
 स्वपक्षेति ।
@@ -1075,12 +1257,25 @@ So that the objection lies against the Sānkhya view likewise.
 [^fn_311]: 353:2 The last clause precludes the justificatory remark that the stated difficulties can be avoided if we assume the three guṇas in combination only to undergo modification; if this were so the inequality of the different effects could not be accounted for.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The others also have the same defect attaching to their own point of view. For the view of the believers in Pradhāna is also the same, viz that Pradhāna which is partless, limitless, attributeless (devoid of sound), and so on, becomes the cause of a product that is composite, limited, and possessed of sound etc. In that case also arises the possibility of Pradhāna changing as a whole, since Pradhāna is partless; else there arises the possibility of the theory of partlessness being contradicted.
+
+Opponent: But they do not certainly believe in a partless Pradhāna. For there are its three constituents—sattva, rajas, and tamas (representing intelligence, activity, and inertia); Pradhāna is the state of their balance. Pradhāna has parts on account of these constituents.
+
+Vedāntin: The defect under consideration cannot be avoided by (accepting) this kind of heterogeneity, for each one of these sattva, rajas, and tamas is equally partless; and each one of these individually, in co-operation with the other two, becomes the material cause of a creation (which must be) homogeneous with itself. In this way arises the predicament of their own view being equally open to these charges.footnote{The three qualities acting as a whole cannot produce a heterogeneous world, so that each must have some free hand in creation. Now does each change wholly or partially? Either point of view is open to the above objection.}
+
+Opponent: In keeping with the maxim that reasoning has no conclusiveness, Pradhāna has to be accepted as heterogeneous (by discarding the inconclusive arguments about Pradhāna's partlessness).
+
+Vedāntin: Even so there arises the contingency of such defects as impermanence etc.
+</details>
+
 <details><summary>मूलम्</summary>
 
 परेषामप्येष समानः स्वपक्षे दोषः — प्रधानवादिनोऽपि हि निरवयवमपरिच्छिन्नं शब्दादिहीनं प्रधानं सावयवस्य परिच्छिन्नस्य शब्दादिमतः कार्यस्य कारणमिति स्वपक्षः। तत्रापि कृत्स्नप्रसक्तिर्निरवयवत्वात्प्रधानस्य प्राप्नोति, निरवयवत्वाभ्युपगमकोपो वा। ननु नैव तैर्निरवयवं प्रधानमभ्युपगम्यते। सत्त्वरजस्तमांसि हि त्रयो गुणाः। तेषां साम्यावस्था प्रधानम्। तैरेवावयवैस्तत्सावयवमिति — नैवंजातीयकेन सावयवत्वेन प्रकृतो दोषः परिहर्तुं पार्यते, यतः सत्त्वरजस्तमसामप्येकैकस्य समानं निरवयवत्वम् एकैकमेव चेतरद्वयानुगृहीतं सजातीयस्य प्रपञ्चस्योपादानमिति — समानत्वात्स्वपक्षदोषप्रसङ्गस्य ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **ननु नैवेति ।**  
 चोदयति  
@@ -1092,7 +1287,46 @@ So that the objection lies against the Sānkhya view likewise.
 यद्यपि समुदायः सावयवस् तथापि प्रत्येकं सत्त्वादयो निरवयवाः । नह्य् अस्ति सम्भवः सत्त्व-मात्रं परिणमते न रजस्तमसी इति । सर्वेषां सम्भूय-परिणामाभ्युपगमात् । प्रत्येकं चानवयवानां कृत्स्न-परिणामे मूलोच्छेद-प्रसङ्गः । एकदेश-परिणामे वा सावयवत्वमनिष्टं प्रसज्येत ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**क्षीरेति ।**  
+तस्मादविकृतं ब्रह्मेति भाष्यं तदस्तीति तत्त्वत इति च पदाध्याहारेण व्याचष्टे –  
+तस्मादिति ।  
+इतरथा हि मायामयविकारनिषेधे जगत्सर्गो न स्यादस्तीत्यनुक्तौ च साकाङ्क्षत्वं स्यादिति निरवयवेऽपि ब्रह्मणि विचित्रशक्तिवशेनाकृत्स्नप्रसक्तेरुक्तत्वाच्चोद्यानुपपत्तिमाशङ्क्य शक्तीनामवस्तवत्वकथनार्थत्वेन परिहरति –  
+अविद्येति॥२६॥२७॥२८॥  
+अवस्तुत्वात्समुदायो न परिणमते , समुदायिष्वपि यदि सत्त्वमात्रं परिणमते , न रजस्तमसी , ततो मूलोच्छेदो न स्यान्न चैतदस्ति इत्याह –
+
+**यद्यपि समुदाय इति ।**  
+द्व्यणुकमारब्धुमणुना संयुज्यमानोऽणुरुपर्यधःपार्श्वतश्चतसृष्वपि दिक्षुकदाचित् कश्चित्संयुज्यते , ते च सर्वे तेन समानदेशा इति प्रथिमानुपपत्तेर्द्व्यणुकपिण्डः परमाणुमात्रः प्रसज्येतेत्यर्थः । अव्याप्यवृत्तौ संयोगस्य तावन्नैकत्र भावाभावावित्युक्तम् ।  
+अथ प्रदेशभेदेन भावाभावौ तत्राह –  
+अव्यापने वेति ।  
+कार्यकारणभाव आरम्भः॥२९॥  
+इति नवमं कृत्स्नप्रसक्त्यधिकरणम्॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+कृत्स्नप्रसक्तिर्निरवयवत्वशब्दकोपो वा ॥ २६ ॥  
+**द्व्यणुकमिति ।**  
+द्व्यणुकारम्भार्थमेकः परमाणुरण्वन्तरेणाऽधश्चोर्ध्वं च पार्श्वतश्चतस्रो दिशश्चेति षण्णां दिशां मध्ये यत्किंचिद्दिग्गतेन यदा संसृज्यते तदा देवावशिष्टपञ्चदिग्गतेरपि कैश्चिदणुभिरस्य संगर्गो भवन्न निवारयितुं शक्यः । ते च षडपि परमाणवो मध्यगतपरमाणौ भिन्नभिन्न प्रदेशावच्छिन्ने संसृज्यन्ते चेत्स परमाणुः षडंशः स्यादिति तत्परिहाराय समानदेशा इति वक्तव्यम् । तथा च प्रथिमानुपपत्तिरित्यर्थः । द्व्यणुकएव प्रथिमानुपपत्तिदोषे वक्तुं शक्येऽपि तार्किकाऽनभिमतं सप्तपरमाण्वारब्धं द्रव्यं युक्त्या अङ्गीकर्तव्यमापाद्य तत्रैतद्दोषाभिधानम्-bषट्केन युगपद्योगात्परमाणोः षडंशता ।bषण्णां समानदेशत्वे पिण्डः स्यादणुमात्रकः ॥bइति न्यायवार्तिकोदाहृतं परमाणुवाददूषणश्लोकमनुसृत्य । ननु मूर्तानां समानदेशताविरोधादेकस्मिन् परमाणौ षट्परमाणुसंयोगा व्यापका न संभवन्तीति सप्तपरमाण्वारब्धद्रव्याऽसंभवाद् द्व्यणुक एव प्रथिमानुपपत्तिदोषो वक्तुं युक्त इति चेन्न द्व्यणुकैस्त्र्यणुकारम्भं वदतस्तार्किकस्य मते परमाणुषु मूर्त्तत्वेऽपि समानदेशताविरोधस्य वक्तुमशक्यत्वादेकद्व्यणुकारम्भकपरमाणुसंयोगे सत्येव तदारम्भकपरमाण्वन्तरे द्व्यणुकान्तरारम्भकपरमाणुसंयोगस्यापि तेनाङ्गीकर्तव्य-त्वात् कारणाऽकारणसंयोगात्कार्याऽकार्यसंयोग इति तन्मते यदवयवावच्छेदेनावयविद्वयसंयोगस्तयोरवयवयोरपि संयेागावश्यम्भावात् । तस्मात् षण्णां समानदेशत्व इति श्लोकानुसरणं युक्तमेव । तदनुसरणं च द्व्यणुके कैमुतिकन्यायेनैतद्दोषसंयोजनार्थं शङ्कान्तरनिवर्तनार्थं च । तत्र शङ्कान्तरमेवं मा भूत्- परमाण्वारब्धद्रव्येषु महत्त्वं तदारब्धेषु त्र्यणुकेषु तत्संभवाद् दृश्यमानघटादिमहत्त्वोपपत्तिः इति तन्निवर्तनमेव विवक्षितम् । त्र्यणुकेषु वा कथं महत्त्वं भवेत् कारणमहत्वाभावात् । कारणबहुत्वाद्भवेदिति चेन्न । सप्तपरमाण्वारब्धद्रव्ये सत्यपि कारणबहुत्वे महत्त्वाऽभावाद् व्यभिचारेण कारणबहुत्वस्य कार्यमहत्त्वाऽप्रयोजकत्वात् । ननु- निरवयवेष्वसंयुक्तप्रदेशा-संभवेन तद्बहुत्वस्य कार्यमहत्वाप्रयोजकत्वेऽपि सावयवककारणबहुत्वं कार्यमहत्त्वप्रयोजकं स्यादिति चेत् न । सावयवानामपि परमाण्वारब्धद्रव्याणां संयोगस्तदारम्भकपरमाणुद्वयसंयोगावच्छेदेन वाच्यः हस्तपुस्तकसंयोगावच्छेदेनेव कायपुस्तकसंयोगः । परमाणुद्वयसंयोगश्चेद्व्याप्यवृत्तिस्तदा तत्कार्यद्रव्यसंयोगो-ऽपि तदवच्छेदेन भवन् व्याप्यवृतिरेव स्यादिति परमाण्वारब्धद्रव्येष्विव तदारब्धेषु त्र्यणुकेष्वपि महत्त्वापत्तिः समानैव ।
+
+**द्व्यणुकपिण्ड इति ।**  
+कैमुतिकन्यायसिद्धार्थप्रदर्शनार्थं द्व्यणुकग्रहणम् ।  
+अव्याप्यवृत्ताविति ।  
+व्याप्यवृत्त्यभावे संयोगस्य तत्र वृत्तिरेव न स्यादित्यव्याप्नुवन्वेत्यादि-ग्रन्थेनोक्तमित्यर्थः ।  
+अव्यापने वेत्यनुवादस्याव्याप्नुवन्वेत्यनुवादाद् भिन्नार्थत्व-सिद्धये प्रदेशभेदेनाव्याप्यवृत्तित्वं तदर्थमाह-  
+अथेति ।  
+तत्राहेति ।  
+ननु- परमाणूनामवयवाभावेऽपि नानादिगवच्छेदभेदेन तत्संयोगानामव्याप्य-वृत्तितोपपद्यत इति चेन्न । दिशामप्यसंबद्धानामवच्छेदकत्वासम्भवे तत्संबन्धानां संयोगरूपाणां व्याप्यवृत्तित्वेनातिप्रसक्ततया तदव्याप्यवृत्तितोपपादकावच्छेदकत्वा-ऽसम्भवात् तत्राप्यवच्छेदकान्तरान्वेषणे अनवस्थानात् । ननु मेरुसर्षपपरिमाण-साम्यप्रसङ्गरूपप्रतिकूलतर्केण मूर्त्तत्वलिङ्गकोक्तानुमानपराहतिर्वक्तुं न शक्यते । अनन्तक्षणघटितयोरवान्तरकल्पमहाकल्पयोरिवाऽनन्तपरमाण्वारब्धयोर्मेरुभूगोलकयोरिव चानन्त्यविशेषोपपत्तेरित्याशङ्क्य नानेनेत्थं प्रतिकूलतर्कपराहतिरुच्यते किं तु मेरुसर्षपौ समानपरिमाणौ मूर्त्तत्वात्संप्रतिपन्नसाध्यघटद्वयवदित्यनुमानस्य धर्मिग्राहकप्रत्यक्षेणेव शङ्कितानुमानस्य धर्मिग्राहकानुमानेन बाध उच्यते लाघवसहकृतेनानुमानेन परमाणोर्निरवयवत्वेन सिद्धेरित्याहुः ।  
+यदि प्रत्यक्षेति ।  
+एवं च बाध एवात्र विपक्षे दण्डो विवक्षितः । इत्थं परप्रक्रियेहानूदिता । न हि स्वमते परमाणोस्तन्निरवयवत्वस्य वा सिद्धिरभ्युपगम्यते ।
+
+**कार्यकारणभाव इति ।**  
+कार्यकारणयोर्भाव इति द्विवचनान्ताद् भावशब्देन तयोः पृथग्भावो लभ्यत इत्यारम्भवादे पर्यवसानम् । अन्यत्रापि कृत्स्नैकदेशविकल्पेन दूषणं विवक्षितम् । अवयव्यवयवे वर्तमान: कार्त्स्न्येन वर्तते एकदेशेन वा । आद्ये क्वचिदेवावयवेऽवयविपरिसमाप्तेरवयवान्तरस्य तदनारम्भकत्वप्रसङ्गः । द्वितीये त्वेकदेशोऽवयव एवेति नात्राप्यवयविनो वृत्तिविकल्पेऽनवस्था । तथा अवयवः कृत्स्नमवयविनमारभते तदेकदेशं वा । आद्ये अवयवान्तरस्याननुप्रवेशप्रसङ्गः । द्वितीये सोऽप्येकदेशोऽवयव इति तस्याप्येकदेशान्तरारम्भकत्वे अनवस्थेति। इदं दूषणमारम्भणाधिकरणभाष्येण सिद्धमित्यत्र नोपन्यस्तम् ॥२९॥  
+इति नवमं कृत्स्नप्रसक्त्यधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **नन्व् इति ।**  
 प्रधानस्य निरवयवत्वे कृत्स्न-प्रसक्तिः सावयवत्वे च निरवयवत्वाभ्युपगम् अविरोध इत्य्-अत्र शङ्कते -  
@@ -1117,7 +1351,7 @@ So that the objection lies against the Sānkhya view likewise.
 अथेत्यादिना ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **परेषाम् इति ।**  
 सूत्राक्षराणि व्याचष्टे -  
@@ -1262,17 +1496,24 @@ As therefore all views are equally obnoxious to the objections raised, the latte
 [^fn_312]: 354:1 As an atom has no parts it cannot enter into partial contact with another, and the only way in which the two can combine is entire interpenetration; in consequence of which the compound of two atoms would not occupy more space than one atom.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Again, if it be your contention that the various powers of Pradhāna, inferable from the diversity seen in its products, are its constituents, then such powers can be equally upheld by the believers in Brahman.
+
+Similarly also in the case of the believers in atoms, when one atom unites with another, then since an atom has no parts, it must unite as a whole, so that no magnitude will arise from that combination;footnote{The combination of the second with the first leaves the first alone, which has no dimension.} and hence this will end in an atom only. Or if it should unite in one part, then the theory that the atom has no part will fall through. So the fault vitiates equally their own point of view as well. And since the defect is shared equally, it should not be directed against one of the disputants (viz the Vedāntin) only. But as a matter of fact, the believer in Brahman has freed his own point of view from this defect.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तर्काप्रतिष्ठानात्सावयवत्वमेवेति चेत् — एवमप्यनित्यत्वादिदोषप्रसङ्गः। अथ शक्तय एव कार्यवैचित्र्यसूचिता अवयवा इत्यभिप्रायः, तास्तु ब्रह्मवादिनोऽप्यविशिष्टाः। तथा अणुवादिनोऽप्यणुरण्वन्तरेण संयुज्यमानो निरवयवत्वाद्यदि कार्त्स्न्येन संयुज्येत, ततः प्रथिमानुपपत्तेरणुमात्रत्वप्रसङ्गः। अथैकदेशेन संयुज्येत, तथापि निरवयवत्वाभ्युपगमकोप इति — स्वपक्षेऽपि समान एष दोषः। समानत्वाच्च नान्यतरस्मिन्नेव पक्षे उपक्षेप्तव्यो भवति। परिहृतस्तु ब्रह्मवादिना स्वपक्षे दोषः ॥ २९ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 वैशेषिकाणां ह्यणुभ्यां संयुज्य द्व्यणुकम् एकम् आरभ्यते, तैस्त्रिभिर्द्व्य्-अणुकैस्त्र्य्-अणुकम् एकम् आरभ्यत इति प्रक्रिया । तत्र द्वयोरण्वोरनवयवयोः संयोगस्तावणू व्याप्नुयात् । अव्य्-आप्नुवन् वा तत्र न वर्तेत । नह्य् अस्ति सम्भवः स एव तदानीं तत्र वर्तते न वर्तते चेति । तथा चोपर्यधःपार्श्वस्थाः षडपि परमाणवः समान-देशा इति प्रथिमानुपपत्तेर् अणु-मात्रः पिण्डः प्रसज्येत । अव्यापने वा षड-वयवः परमाणुः स्याद् इत्य् अनवयवत्व-व्याकोपः । अशक्यं च सावयवत्वमुपेतुं, तथा सत्य् अनन्तावयवत्वेन सुमेरुराज-सर्षपयोः समान-परिमाणत्व-प्रसङ्गः । तस्मात् समानो दोषः । आपात-मात्रेण साम्यम् उक्तम् , परमार्थतस् तु भाविकं परिणामं वा कार्य-कारण-भावं वेच्छताम् एष दुर्वारो दोषो न पुनर् अस्माकं मायावादिनामित्याह
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तथेति ।**  
 अणुवादे ऽपि दोष-साम्यम् आह -  
@@ -1285,7 +1526,7 @@ As therefore all views are equally obnoxious to the objections raised, the latte
 उक्तं हि मायावादे स्वप्नवत् सर्वं सामञ्जस्यम् , अतो निरवयवे ब्रह्मणि समन्वयस्याविरोध इति सिद्धम् ॥२९॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **समानत्वाच् चेति ।**  
 त्वं चोर इत्य् उक्ते त्वम् अपि चोर इतिवत्स्वस्य दोषोद्भावने परस्यापि तद् उद्भावन-मात्रेण न तत्-परिहार-सिद्धिर् इत्य् आशङ्क्य परस्य यः परिहारः स एवास्माकमपीत्य्-अभिप्रेत्याह -  
@@ -1295,6 +1536,12 @@ As therefore all views are equally obnoxious to the objections raised, the latte
 आपाततः साम्यम् उक्त्वा पारमार्थिकं कार्य-कारणत्वम् इच्छताम् एव चायं दोषो नास्माकं विवर्त-वादिनां कार्यं कारणं च कल्पितम् इच्छताम् इत्य् आह -  
 परिहृतस्त्व् इति ॥ २९ ॥  
 पूर्वाधिकरणे ब्रह्मणो विचित्र-शक्ति-युक्तत्वाद् युक्तं कारणत्वमित्युक्तम् ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+समानत्वात्स्वपक्षदोषप्रसङ्गस्य, तर्काप्रतिष्ठानादिति । प्रतिष्ठितस्तर्कस्सम्भवति । यः परपक्ष एव दूषणमापादयेत् । यस्तु स्वपक्षे परपक्षे च दूषणमावहति, नासौ प्रतिष्ठितस्तर्क इति भावः । सत्त्वरजस्तमसामपि प्रत्येकं सावयवत्वमेवास्त्विति शङ्कते—सावयवत्वमेवेति । एवमप्यनित्यत्वादीति । आदिपदेन तेषामप्यवयवानामनवयवान्तरमुत्तरोत्तरं प्रसज्यत इत्यनवस्था दर्शिता । तथाणुवादिनोऽपी ति । इयं हि तार्किकप्रक्रिया-परमाणुर्निरवयवः । द्वयोश्च परमाण्वोः संयोगे द्यणुकाख्यं कार्यं ततोऽधिकपरिमाणं जायत इति । तत्र द्वयोः परमाण्वोस्संयोगः किं व्याप्यवृत्तिरव्याप्यवृत्तिर्वा । आद्ये परमाणुमपेक्ष्य द्यणुकस्य प्रथिमा नोपपद्यते । व्याप्यवृत्तिता हि संयोगस्य तदा स्यात्, यावति देशे एकः परमाणुः सम्मितः, तावत्येव देशे यद्यपरोऽपि सम्मितो भवेत् । तथा च न प्रथिमा सम्भवति । सति प्रथिम्नि परमाणुदेशापेक्षया द्यणुकस्याधिकदेशव्याप्तेरावश्यकत्वात् । अथान्याप्यवृत्तिरण्वोस्संयोगः । तथासति द्वयोः मृत्पिण्डयोरेकैकपार्श्वसंयोगेन महतो मृत्पिण्डस्येवाण्वोरप्येकैकपार्श्वसंयोगेन द्यणुकारम्भे प्रथिमा सम्भवति । परं त्वव्याप्यवृत्तित्वे संयोगस्य तत्रैवाभावो वक्तव्यः । तयोश्च संयोगतदभावयोर्विरोधपरिहाराय वृक्षादिषु शाखादिमूलादिरूपावयवा इव नेहावयवभेदा अवच्छेदकास्सम्भवन्ति। निरवयवत्वात् । न च दिग्भेदा एवावच्छेदका भविष्यन्ति । तेषामप्यसंयुक्तानाम् अवच्छेदकत्वासम्भवेन संयोगाङ्गीकारे पूर्वोक्तविकल्पानिवृत्तिः ।
+॥ इति कृत्स्नप्रसक्त्यधिकरणम् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

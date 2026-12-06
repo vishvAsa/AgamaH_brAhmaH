@@ -15,12 +15,48 @@ title = "०४ प्राणश्रैष्ठ्याधिकरणम�
 8. And the best (i.e. the chief vital air).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And the chief Prâna (vital force) (is also produced).
+
+श्रेष्ठः The chief Prâna (vital force) च and.
+
+"From this (Self) is produced the vital force" Mu. 2. 1. 3); again we have, "By Its own law It alone was moving without wind (the vital force)" (Rig-Veda 10. 129. 2). Here the words "was moving" seem to refer to the function of the vital force, and so it must have existed before creation and was therefore not created. Hence there appears to be a contradiction with respect to its origination. This Sutra says that even the vital force is produced from Brahman. The words "was moving" are qualified by 'without wind' and so does not intimate that the vital force existed before creation. It only intimates the Brahman, the Cause, existed before creation, as is known from texts like "Existence alone was there before this" (Chh. 6. 2. 1). It is called the 'chief', because it functions before all other Prânas and senses, i.e. from the very moment the child is conceived, and also on account of its superior qualities; "We shall not be able to live without you" (Brih. 6. 1. 13).
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्रेष्ठश्च ॥ ८ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
+
+(चतुर्थे प्राणस्य जन्यताधिकरणे सूत्रम् - )  
+चतुर्थाधिकरणमारचयति -  
+मुख्यः प्राणः स्यादनादिर्जायते वा न जायते ॥  
+आनीदिति प्राणचेष्टा प्राक्सृष्टेः श्रूयते यतः ॥ ७ ॥  
+आनीदिति ब्रह्मसत्त्वं प्रोक्तं वातनिषेधनात् ॥  
+एतस्माज्जायते प्राण इत्युक्तेरेष जायते ॥ ८ ॥  
+मुखबिले सञ्चरन्नुच्छ्वासकारी यो वायुः स प्राणः । सोऽनादिः । कुतः - "नासदासीत्" - इति सूक्ते - "आनीदवातम्" इति 'आनीत्' शब्देन सृष्टेः प्राक्प्राणचेष्टाश्रवणात् ॥  
+इति प्राप्तेः, ब्रूमः - 'आनीत्' शब्दो न प्राणव्यापारं वक्ति, "अवातम्" इति तन्निषेधात् । किं तर्हि - ब्रह्मसत्त्वं ब्रूते, "सदेव सौम्येदमग्र आसीत्" इत्यादिभिः सृष्टिप्रागवस्थाप्रतिपादकश्रुत्यन्तरैः समानार्थत्वात् । "एतस्माज्जायते प्राणः" इति श्रुतिस्तु स्पष्टमेव प्राणजन्म प्रतिपादयति । तस्मात् - इन्द्रियवत्प्राणो जायते ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अतिदेश्यत्वाच्च पृथक्सङ्ख्यापेक्षा । अत्र ऽएतस्माज्जायते प्राणःऽ (मु. २-१-३)
+इति मुख्यप्राणोत्पत्तिश्रुतेः ऽआनदि शतम्ऽ (ऋ सं. ८-७-१७) इति सृष्टेः प्राङ्महाप्रलये प्राणसद्भावश्रुत्या विरोधोऽस्ति न वेति सन्देहे अस्तीति पूर्वः पक्षः । सिद्धान्तस्तु इन्द्रियवच्चेष्टोऽपि प्राणो ब्रह्मणो जायते । अत ऽआनीदवातमिति श्रुतावानीच्छब्दः कारणसद्भावं दर्शयति । अवातं प्राणरहितमिति विशेषणाच्च तया श्रुत्या प्राणोत्पत्तिश्रुतेर्विरोध इति सिद्धम् ।
+उत्पत्तिचिन्तानन्तरमुत्पत्तिमतः प्राणस्य स्वरूपं चिन्त्यत इति प्रसङ्गसङ्त्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+त इन्द्रियरूपाः प्राणाः सूक्ष्मास्तत्तद्देहमात्रवृत्तय इति यावत् । अतथात्वे प्रतिनियतदेशकालावच्छेदेन ग्राहकत्वायसंभवादुत्क्रान्त्यादेर्मुख्यत्वे बाधकाभावादानन्त्यश्रुतेः ‘यो हैताननन्तानुपास्ते’ [बृ० १।
+(३)
+तथाऽपि वायुरूपः प्राणो नोत्पद्यते । महाप्रलयं प्रकृत्य ‘आनीदवातं स्वधया तदेकं तस्माद्धान्यन्न परः किंचनाऽऽस [ऋ० सं० ८ ।
+७] इति श्रुत्या ब्रह्म महाप्रलये स्थितं तच्च परमार्थतो वातहीनमप्यननव्यापारवद्व्यावहारिकप्राणसंबन्धादिति बोधनादानीदित्यस्य निषेधबोधकत्वेन बलवत्यां श्रुतौ संबन्धत्वेन बलित्वात् ‘एतस्माज्जायते प्राणः’ [मु० १।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 न केवलम् इतरे प्राणा ब्रह्म-विकाराः ।  
 श्रेष्ठश् च प्राणो ब्रह्म-विकारः ।  
@@ -31,7 +67,23 @@ title = "०४ प्राणश्रैष्ठ्याधिकरणम�
 तस्माद् बहु-श्रुत्य्-अनुरोधान् मुख्यस्यापि प्राणस्य ब्रह्म-विकारत्वम् इति सिद्धम् ॥ ८ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+श्रेष्ठश्च॥८॥ पादाद्यधिकरणन्यायोऽत्रातिदिश्यते । ज्ञातेषु चक्षुरादिषु तद्व्यापारात् प्राणस्य भेदचिन्ता वक्ष्यमाणा सुकरेति तदनन्तरमनतिदेशः । आनीदित्यस्य महाप्रलयविषयत्वेनाधिकाशङ्कामाह –
+
+**नासदासीदितीति॥८॥**  
+इति चतुर्थं प्राणश्रैष्ठ्याधिकरणम्॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+श्रेष्ठश्च ॥ ८ ॥  
+**आनीदित्यस्येति ।**  
+सदसदात्मकसकलप्रपञ्चाभिव्यक्त्या महाप्रलयविषयत्वमानीदित्यस्यावगम्यत इत्यर्थः ॥८॥  
+इति चतुर्थं प्राणश्रैष्ठ्याधिकरणम् ॥
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 मुख्य-प्राणातिरिक्त-प्राणानां सृष्ट्य्-आदि शिष्ट्वा मुख्ये ऽपि प्राणे प्रथमाधिकरण-न्याय इत्य् अतिदिशति -  
 श्रेष्ठश् चेति ।
@@ -103,12 +155,21 @@ But, an objection may be raised, it has already been stated of all prāṇas wit
 We reply: For the purpose of removing further doubt. For in the Nāsadiya-sūkta whose subject is Brahman there occurs the following mantra: 'There was neither death nor the Immortal; nor manifestation of either night or day. By its own law the One was breathing without wind; there was nothing different from that or higher than it' (R̥. Saṁh. X, 129, 2). Here the words, 'was breathing' which denote the proper function of breath, intimate that breath existed as it were before the creation. And therefrom it might be concluded that prāṇa is not produced; an idea which the Sūtrakāra discards by the formal extension (to prāṇa of the quality of having originated from Brahman).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The conclusion (that the other prāṇas are the products of Brahman) is being extended to the chief Prāṇa to imply that it too is a product of Brahman like the other prāṇas. And this is thus: It has been said in a general way that all the prāṇas are the products of Brahman, for in the Upaniṣadic text, "From Him originates the vital force (Prāṇa) as well as the mind and all the senses" (Mu. II. i. 3), we hear of the origin of Prāṇa separately from the origin of the mind associated with the organs; and we also have this from such texts as, "He created Prāṇa" (Pr. VI. 4).
+
+Opponent: What again is the need for this extended application?
+
+Vedāntin: It is meant for removing another doubt. For in the Nāsadīya Sūkta (hymn starting with "nāsad āsīt") which has Brahman as its subject-matter, there is a descriptive verse (of dissolution): "Then there was neither death, nor even nectar; there was neither (moon) the symbol of night, nor (sun) the symbol of day. Only the one Brahman breathed (or vibrated, i.e. existed) together with the Māyā held in Itself, but without any air. Apart from it, nothing existed either as different or higher". (Ṛ V. VIII. vii. 17). Since in the word "ānīt (lit. vibrated or breathed)", the activity of prāṇa is mentioned, (it may be argued that) the text indicates as though Prāṇa existed before creation. From this somebody may arrive at the conclusion that Prāṇa is birthless. That misconception is being removed with the help of the extended application (of the previous conclusion). Even the word ānīt does not indicate the existence of Prāṇa before creation, for it is modified by the word avātam (without air). Moreover, in the text, "He is without Prāṇa and without mind; He is pure" (Mu. II. i. 2), it is shown that the ultimate material cause is free from all such attributes as the Prāṇa. Accordingly, the word ānīt (in the sense of āsīt) is here used only to show the existence of the cause (Brahman).footnote{According to the opponent, ānīt means "breathed or vibrated"; but the Vedantin interprets it as "āsīt—existed".}
+</details>
+
 <details><summary>मूलम्</summary>
 
 मुख्यश्च प्राण इतरप्राणवद्ब्रह्मविकारः — इत्यतिदिशति। तच्च अविशेषेणैव सर्वप्राणानां ब्रह्मविकारत्वमाख्यातम् — ‘एतस्माज्जायते प्राणो मनः सर्वेन्द्रियाणि च’ (मु. उ. २। १। ३) इति सेन्द्रियमनोव्यतिरेकेण प्राणस्योत्पत्तिश्रवणात् , ‘स प्राणमसृजत’ (प्र. उ. ६। ४) इत्यादिश्रवणेभ्यश्च। किमर्थः पुनरतिदेशः ? अधिकाशङ्कापाकरणार्थः — नासदासीये हि ब्रह्मप्रधाने सूक्ते मन्त्रवर्णो भवति — ‘न मृत्युरासीदमृतं न तर्हि न रात्र्या अह्न आसीत्प्रकेतः। आनीदवातं स्वधया तदेकं तस्माद्धान्यन्न परः किञ्चनास’ (ऋ. सं. ८। ७। १७) इति। ‘आनीत्’ इति प्राणकर्मोपादानात् प्रागुत्पत्तेः सन्तमिव प्राणं सूचयति। तस्मादजः प्राण इति जायते कस्यचिन्मतिः; तामतिदेशेनापनुदति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **किमर्थ इति ।**  
 अतिदेशत्वान्न सङ्गत्याद्य्-अपेक्षा ।  
@@ -128,7 +189,7 @@ We reply: For the purpose of removing further doubt. For in the Nāsadiya-sūkta
 परिहारः सुबोधः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **मुख्यश् चेति ।**  
 ज्ञाते चक्षुर्-आदौ तद् व्यापारात् प्राणस्य भेद-चिन्ता सुकरेति चक्षुर्-आदि-निरूपणानन्तरमतिदेशो न विरुध्यते ।  
@@ -176,6 +237,20 @@ We reply: For the purpose of removing further doubt. For in the Nāsadiya-sūkta
 तामिति ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+इन्द्रियाणामुत्पत्तिं प्रतिपाद्य तत्प्रसङ्गात्तेषां सङ्ख्यादिकमपि विचारितम् । इदानीमिन्द्रियोत्पत्तिन्यायः मुख्यप्राणोत्पत्तावतिदिश्यते इति तेनैवास्य सङ्गतिः । नासदासीय इति । नासदासीदितिशब्दमारभ्य प्रवृत्तं नासदासीयम् । ऽएतस्माज्जायते प्राणऽ इति श्रुतेः ऽआनीदवातमिऽतिश्रुतेश्च विरोधादप्रामाण्यमिति पूर्वः पक्षः। ऋषयो वाव ते अग्रे सदासीऽदिति श्रुतिरवान्तरकल्पविषया न प्राणानां महाप्रलये स्थितिं प्रतिपादयतीत्युक्तम् । नात्र तथावक्तुं शक्यम् । ऽनासदासीन्नो सदासीऽदिति वचनानुसारेण परोक्षापरोक्षकृत्स्नकार्यनिषेधावगमेन महाप्रलयपरत्वावसायान्नेदं वाक्यमवान्तरप्रलयविषयं व्याख्यातुं शक्यमिति विशेषाशङ्का । मुख्यप्राणस्याप्यनेकश्रुत्यनुसारेण कार्यत्वावश्यंभावादासीदवातमिति वाक्यं ब्रह्मपरम् । अवातमिति विशेषणं हि वायुतादात्म्यापन्ने मुख्यप्राणे क्लिष्टम् । वायुभिन्नत्वस्य वायुराहित्यस्य वा तत्रासम्भवात् । ब्रह्मणि तु प्रलये वायुरूपकार्याभावादुपपन्नम् । अत आनीदिति पदं जीवनरूपं प्राणं प्रतिपादयत् स्वरूपसत्तातिरेकेण ब्रह्मणः प्रलये अन्यस्य प्राणनस्यासम्भवादासीदित्यर्थकं, स्वधापदं च मायापरमिति द्रष्टव्यम् । पूर्वपक्षे अजन्यत्वजन्यत्वाभ्यां जीवप्राणयोर्विवेको निर्धारयितुं न शक्यते । सिद्धान्ते तु सम्भवति तथा निर्धारणमिति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+मुख्यश्च प्राण इतरप्राणवद्ब्रह्मविकारः—इत्यतिदिशति । तच्चाविशेषेणैव सर्वप्राणानां ब्रह्मविकारत्वमाख्यातम्—‘‘एतस्माज्जायते प्राणो मनः सर्वेन्द्रियाणि च’’ इति सेन्द्रियमनोव्यतिरेकेण प्राणस्योत्पत्तिश्रवणात्, ‘‘स प्राणमसृजत’’ इत्यादिश्रवणेभ्यश्च । किमर्थः प्रकटार्थविवरणम् १५ पूर्वपक्षमाह—सर्वगतानामपीति ॥ प्राणाः सर्वगताः, सर्वत्रदृष्टकार्यत्वात्, आकाशवत् ; ‘‘सर्वेऽनन्ताः’’ इत्यादिश्रुत्यनुमानाभ्यां सर्वगतत्वं सांख्याः प्रतिजानते च [ते; न च] सर्वगतत्वे सर्वत्र तेषामुपलम्भप्रसङ्गः, शरीरदेश एव व्यक्तिलाभादित्यर्थः । दूषयति—नेति ॥ हेतोरसिद्धत्वात् श्रुतेश्चोपासनपरत्वान्नास्ति सर्वगतत्वे तावन्मानम् ; रूपादिदर्शनसाधनस्य चास्माकं करण- २० त्वाभ्युपगमान्न संज्ञामात्रे विवादः कर्तव्य इत्यर्थः ॥ श्रेष्ठश्च ॥ एवं तावन्मुख्यप्राणातिरिक्तानां प्राणानां सृष्ट्यादिकमुपपाद्य इदानीं मुख्येऽप्यतिदिशति—मुख्यश्चेति ॥ कुतस्तर्हि ब्रह्मविकारत्वमित्याशङ्कयाह— तच्चेति ॥ पूर्वोक्तन्यायेनैव सिद्धं चेत् किं तर्ह्यतिदेशेनेत्याह—किमर्थ इति ॥ २५
+
+१० प्रकटार्थविवरणम्
+
+अतिदेशप्रयोजनमाह—आशङ्कापाकरणार्थ इति ॥ आशङ्कारूपं तावदाह— नासदासीये हीति ॥ “नासदासीत्” इत्यारभ्य प्रवृत्तं सूक्तं नासदासीयम्; तस्मिन् ब्रह्मपरे सूक्ते; मन्त्र एव वर्णयतीति मन्त्रवर्णः; भवति दृश्यते इत्यर्थः । तर्हि तस्मिन् महाप्रलयकाले न मृत्युर्मारक आसीत्; अमृतमपि देवानामपभोग्यं १५ नासीत्; तथा रात्रेर्दिवसस्य चोदयास्तमयाभ्यां प्रकेतश्चिह्नभूतः सवितापि नासीत्; स्वधया सह इति सम्बन्धः; स्वधेति पितृभ्यो दीयमानमन्नम्; पित्राद्यर्चनमपि नासीदित्यर्थः। किंन्त्ववातमविक्रयं तदेककानीत्; तस्माच्च किलान्यत् किंचन परं प्रकृष्टं नास न बभूवेत्यर्थः । अत्र मन्त्रे विवक्षितांशमाह—आनीदितीति ॥ स मन्त्रः सन्तमेव प्राणं सूचयति; कुतः ? आनीदचलत् इति प्राणव्या२० पारोपादानादित्यर्थः । प्राणव्यापारोपादानं लिङ्गम् “स प्राणमसृजत” इत्यादिबहुश्रुतिविरोधे बाध्यत इति सिद्धान्ताशयः । किंच धातूनां नानार्थत्वात् आनीच्छब्दोऽप्यासीच्छब्दार्थे व्याख्येय इत्याह—आनीच्छब्दोऽपीति ॥ अस्त्वेवं निराकरणप्रकारः; तथापि श्रेष्ठशब्दस्य प्राणे प्रसिद्धयभावात् कथं
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 (इदुवरै मूऩ्ऱु अदिगरणङ्गळाल् इन्दिरियङ् गळैप्पऱ्ऱि विसारित्तुविट्टु इन्द अदिगरणत्तिल् मुक्य पिराणऩैप्पऱ्ऱि विसारिक्किऱार्। इन्दिरियङ्गळ्, मऩस्, पिराणऩ् ऎल्लावऱ्ऱिऱ्कुम् पिराणऩ् ऎऩ्ऱ पॆयरिरुन्द पोदिलुम् मुगत्तिलुळ्ळ वायु रूबमाऩ पिराणऩुक्कु मुक्य पिराणऩ् ऎऩ्ऱु पॆयर्। इन्द पिराणऩ्गळुक्कुळ् मुक्य पिराणऩ् कर्बत्तिल् मुदलिल् पिरवेसिप्पदाल् ज्येष्टऩ्। पिराणवायु इल्लामल् कण् मुदलाऩ वैगळ् सरीरत्तिल् इरुक्क मुडियादादलाल् इवऩे सिरेष्टऩ्। इन्द मुक्य पिराणऩ् अनादिया, उत्पत्ति यडैगिऱाऩा ऎऩ्ऱु सन्देहम्। मुक्य पिराणऩ् अनादि उत्पत्ति किडैयादु। एऩॆऩिल् सुरुदियिल् 'aाप्' ऎऩ्ऱ पदत्ताल् ऎल्लामऴिन्द महाबिरळयत्तिल् कूड मूच्चुविट्टुक्कॊण्डिरुन्ददु ऎऩ्ऱु कूऱप्पडुगिऱदु। मूच्चु विडुवदु ऎऩ्बदु मुक्य पिराणऩुडैय वेलै। इदऩाल् अप्पॊऴुदु मुक्य पिराणऩ् इरुन्ददागत् तॆरिगिऱदु। आगैयाल् पिराणऩुक्कु उत्पत्ति इल्लै ऎऩ्ऱु पूर्वबक्षम्।
@@ -220,12 +295,17 @@ Moreover the word 'breathed' does not intimate that prāṇa existed before the 
 The term 'the best' (employed in the Sūtra) denotes the chief vital air, according to the declaration of scripture, 'Breath indeed is the oldest and the best' (Cḥ. Up. V, 1, 1). The breath is the oldest because it begins its function from the moment when the child is conceived; the senses of hearing, &c., on the other hand, begin to act only when their special seats, viz. the cars, &c., are formed, and they are thus not 'the oldest.' The designation 'the best' belongs to the prāṇa on account of its superior qualities and on account of the passage, 'We shall not be able to live without thee' (Br̥. Up. VI, 1, 13).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The word śreṣṭha (foremost) denotes the chief vital force, for this is pointed out by the Upaniṣadic text, "Prāṇa is indeed the first born and the foremost" (Ch. V. i. 1). Prāṇa is the eldest because it starts functioning from the very act of depositing the seed (in the womb). Were Prāṇa inactive at the time, the seed deposited in the uterus would either suppurate or fail to lead to conception. But none of the other organs—ear and the rest—is the eldest; since it can function only after its aperture, such as the ear-hole, is developed. And Prāṇa is the foremost, because of its superior qualities; for the Upaniṣad declares: "We cannot live without you" (said the other organs), (Bṛ. VI. i. 13).
+</details>
+
 <details><summary>मूलम्</summary>
 
 आनीच्छब्दोऽपि न प्रागुत्पत्तेः प्राणसद्भावं सूचयति, ‘अवातम्’ इति विशेषणात् , ‘अप्राणो ह्यमनाः शुभ्रः’ इति च मूलप्रकृतेः प्राणादिसमस्तविशेषरहितत्वस्य दर्शितत्वात्। तस्मात्कारणसद्भावप्रदर्शनार्थ एवायम् आनीच्छब्द इति। ‘श्रेष्ठः’ इति च मुख्यं प्राणमभिदधाति, ‘प्राणो वाव ज्येष्ठश्च श्रेष्ठश्च’ (छा. उ. ५। १। १) इति श्रुतिनिर्देशात्। ज्येष्ठश्च प्राणः, शुक्रनिषेककालादारभ्य तस्य वृत्तिलाभात् — न चेत्तस्य तदानीं वृत्तिलाभः स्यात् , योनौ निषिक्तं शुक्रं पूयेत, न सम्भवेद्वा। श्रोत्रादीनां तु कर्णशष्कुल्यादिस्थानविभागनिष्पत्तौ वृत्तिलाभान्न ज्येष्ठत्वम्। श्रेष्ठश्च प्राणः, गुणाधिक्यात् — ‘न वै शक्ष्यामस्त्वदृते जीवितुम्’ (बृ. उ. ६। १। १३) इति श्रुतेः ॥ ८ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **श्रेष्ठ इति चेति ।**  
 ननु श्रेष्ठ-शब्दस्य प्राणे प्रसिद्ध्य्-अभावात् कथं सूत्रम् इति, तत्राह -  
@@ -240,7 +320,7 @@ The term 'the best' (employed in the Sūtra) denotes the chief vital air, accord
 एवमानीच्छ्रुत्य्-अविरोधात् प्राणोत्पत्ति-श्रुतीनां ब्रह्मणि समन्वय इति सिद्धम् ॥८॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **आनीदिति ।**  
 ‘एतस्माज् जायते प्राणः’ इति प्राण-जन्म श्रुतम् ।  

@@ -15,25 +15,82 @@ title = "१० सर्वोपेताधिकरणम्"
 30. And (the highest divinity is) endowed with all (powers) because that is seen (from Scripture).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+It has been said earlier that a kaleidoscopic phenomenal creation can very well stem out from the same Brahman on account of Its being endowed with multifarious powers.
+
+Opponent: How, again, is it known that the supreme Brahman is endowed with diverse powers?
+
+Vedāntin: That is being answered: "The supreme Deity is possessed of all powers, it having been revealed thus." It has to be accepted that the supreme Deity is endowed with all powers.
+
+How does this follow?
+
+Because so it is revealed. Thus the Upaniṣads show that the supreme Deity is possessed of all the powers in such passages as, "He is the doer of all (good) actions; He is possessed of all (good) desires, all (good) smells, all (good) tastes, and He pervades all this. He is without the organ of speech, and has no hankering" (Ch. III. xiv. 4), "His desires are true, and His will is inviolable" (Ch. VIII. vii. 1). "He who is all-knowing in general and particular" (Mu. I. i. 9), "Under the mighty rule of this Immutable, O Gārgī, the sun and the moon are held in their positions" (Bṛ. III. viii. 9).
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And (Brahman is) endowed with all (powers), because it is seen (from the scriptures).
+
+सर्वोपेता Endowed with all च and तद्-दर्शनात् because it is seen.
+
+Generally we see that men endowed with a physical body possess such powers. But since Brahman has no body, it is not likely that It can possess such powers—so says the opponent.
+
+This Sutra gives proof of Brahman's being endowed with Mâyâ Sakti, the power of Nescience. Various scriptural texts declare that Brahman possesses all powers. "The great Lord is the Mâyin (the ruler of Mâyâ)" (Svet. 4. 10). See also Chh. 3. 14. 4 and 8. 7. 1.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वोपेता च तद्दर्शनात् ॥ ३० ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
+
+(दशमे ब्रह्मणोऽशरीरस्यैव मायासद्भावाधिकरणे सूत्रे - )  
+दशमाधिकरणमारचयति -  
+नाशरीरस्य मायाऽस्ति यदि वाऽस्ति, न विद्यते ॥  
+ये हि मायाविनो लोके ते सर्वेऽपि शरीरिणः ॥ १९ ॥  
+बाह्यहेतुमृते यद्वन्मायया कार्यकारिता ॥  
+ऋतेऽपि देहं मायैवं ब्रह्मण्यस्तु प्रमाणतः ॥ २० ॥  
+लोके मायाविनामैन्द्रजालिकानां शरीरित्वदर्शनादशरीरस्य ब्रह्मणो माया न सम्भवति ॥  
+इति प्राप्ते, ब्रूमः - गृहादिनिर्मातृणां स्वव्यतिरिक्तमृद्दारुतृणादिबाह्मसाधनसापेक्षत्वदर्शनेऽप्यैन्द्रजालिकस्य बाह्यसाधनानैरपेक्ष्येण यथा गृहादिनिर्मातृत्वम् , तथा लौकिकमायाविनः शरीरसापेक्षत्वदर्शनेऽपि ब्रह्मणो मायासिद्ध्यर्थं तदपेक्षा मा भूत् । अथोच्येत – ऐन्द्रजालिकस्य बाह्यहेतुनैरपेक्ष्येण निर्मातृत्वे प्रत्यक्षं प्रमणमस्ति, - तर्हि ब्रह्मणोऽपि शरीरनैरपेक्ष्येण मायासद्भावे "मायिनं तु महेश्वरम्" इति श्रुतिः प्रमाणमस्तु ॥
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+मायाशक्तिमद्ब्रह्मणो जगत्सर्गं वदतः समन्वयस्य, न माया अशरीरस्य इति न्यायेन विरोधो अस्ति न वेति संदेहे, अन्तर्याम्यधिकरणे अविद्योपार्जितत्वसंबन्धे जगद्ब्रह्मणोः सिद्धे, शरीररहितस्यापि नियन्तृत्वसंभव उक्तः ; इह तु अशरीरस्य न माया संभवति इत्याक्षिप्यते— ये हि मायाविनो लोके ते सर्वेऽपि शरीरिणः । अशरीरस्य मायित्वं न व्यापकनिवृत्तितः ॥ सिद्धान्तस्तु— बाह्यहेतुमृते यद्वन्मायया कार्यकारिता । ऋतेऽपि देहं मायैवं ब्रह्मण्यस्तु प्रमाणतः ॥ मायाविनो यद्यपि शरीरिणः, तथापि बाह्यसाधनानपेक्षाः कार्याय प्रभवन्ति । कुलालादयस्तु न । यथेदं वैचित्र्यम् एवं शरीरेण विनापि माया ब्रह्मण्यस्तु । यदि पुनरन्यत्र दृष्टं शरीरित्वं मायावित्वेन ब्रह्मणि साध्येत, तर्हि कुलालादिषु दृष्टं बाह्यहेत्वपेक्षित्त्वं कर्तृत्वेन मायाविष्वप्यापाद्येत । तेषु बाह्यहेतुमन्तरेण मायया कर्तृत्वप्रतीतेः नानुमानमिति चेत्, तर्हि ब्रह्मण्यपि शरीरमन्तरेण मायाशक्तिमत्त्वं प्रमीयते, ‘न तस्य कार्यं करणं च विद्यते परास्य शक्तिर्विविधैव श्रूयते’ इति समानम् ॥
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 विचित्र-शक्तित्वमुक्तं ब्रह्मण, तत्र श्रुत्य्-उपन्यास-परं सूत्रम्  
 सर्वोपेता च तद् दर्शनात् ॥ ३० ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+सर्वोपेता च तद्दर्शनात्॥३०॥ मायाशक्तिमद्ब्रह्मणः जगत्सर्वं वदतः समन्वयस्याशरीरस्य न मायेति न्यायेन विरोधसंदेहे संगतिमाह –  
+**विचित्रेति ।**  
+अन्तर्याम्यधिकरणे (ब्र.अ.१.पा.३.सू.१८) त्वविद्योपार्जितत्वसम्बन्धे जगद्ब्रह्मणोः सिद्धे शरीररहितस्यापि नियन्तृत्वसम्भव उक्तः , इह त्वशरीरस्याविद्यैवाक्षिप्यत इति भेदः॥३०॥  
+तदुक्तमित्येतद्देवादिवदपीति (ब्र.अ.२.पा.१.सू.२८) सूत्रोक्तिपरत्वेन व्याचष्टे –
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+सर्वोपेता च तद्दर्शनात् ॥ ३० ॥  
+**अशरीरस्य न मायेति ।**  
+शरीरग्रहणमिन्द्रियवर्गस्याप्युपलक्षणम् । विवरणत्वादिति हि सूत्रकृता पूर्वपक्षबीजमुद्भावयिष्यते । सूत्रेऽपि करणग्रहणं शरीरस्याप्युपलक्षणम् । शरीरेन्द्रियरहितस्य मायाशक्तिर्न संभवतीति तर्कस्य श्रुतेस्तु शब्दमूलत्वादि (ब्र. अ. २ पा. १ सू. २७) त्यत एव परिहारे सिद्धेऽपि शुष्कतार्किकः श्रुतिमात्रेण न परितुष्येदिति तत्परितोषाय प्रमेयसम्भावनाजनकश्रुत्यनुग्राहकन्यायप्रदर्शनार्थ-मधिकरणारम्भः । तदर्थमेव पूर्वाधिकरणेऽपि श्रुतेस्त्विति तुशब्दद्योत्यतच्छ्रुत्यनु-ग्राहक न्यायोपन्यासः ॥३०॥३१॥  
+इति दशमं सर्वोपेताधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 माया-शक्तिमतो ब्रह्मणो जगत्-सर्गं वदतः समन्वयस्याशरीरस्य न मायेति न्यायेन विरोधो ऽस्ति न वेति सन्देहे न्यायस्यानाभासत्वाद् अस्तीति पूर्व-पक्षे पूर्वोक्त-शक्तिमत्त्व-समर्थनाद् एक-विषयत्वं सङ्गतिं वदन् सिद्धान्त-सूत्रं व्याचष्टे -  
 एकस्येत्यादिना ।  
 पूर्वोत्तर-पक्षयोर् विरोधाविरोधौ फलमित्य् उक्तम् एवापाद-समाप्तेर् अवगन्तव्यम् । अभ्यात्तः अभितो व्याप्तः । अवाकी वागिन्द्रिय-शून्यः । अनादरो निष्कामः ॥३०॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 इदानीं तस्य विचित्र-शक्तित्वे प्रमाणम् आह –  
 सर्वोपेता चेति ।  
@@ -64,12 +121,34 @@ title = "१० सर्वोपेताधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And as in the case of the different Prânas.
+
+यथा As च and प्राणादि in the case of Prânas.
+
+When the five different Prânas (vital forces) are controlled by Prânâyâma, they merge and exist as the chief Prâna (which regulates respiration) merely maintaining life. From this we find that the effects, the various Prânas are not different from their cause, the chief Prâna. So also with all effects; they are not different from their cause. Therefore it is established that the effect, the world, is identical with its cause, Brahman. Hence by knowing It everything is known.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नाशरीरस्य मायाऽस्ति यदि वाऽस्ति, न विद्यते ॥  
 ये हि मायाविनो लोके ते सर्वेऽपि शरीरिणः ॥ १९ ॥  
 बाह्यहेतुमृते यद्वन्मायया कार्यकारिता ॥  
 ऋतेऽपि देहं मायैवं ब्रह्मण्यस्तु प्रमाणतः ॥ २० ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+फलं पूर्ववत्। ऽअशरीरस्य न मायेऽति न्यायेन मायाशक्तिमतो ब्रह्मणो जगत्सर्गं ब्रुवन् समन्वयो विरुध्यते न वेति सन्देहे विरुध्यत इति पूर्वः पक्षः। सिद्धान्तस्तु सर्वोपेता सर्वशक्तियुक्ता परा देवता, कुतः, तद्दर्शनात् तस्य सर्वशक्तियोगस्य ऽसर्वकर्मा सर्वकामःऽ (छा. ३-१४-४) इत्यादिश्रुतौ दर्शनादित्यर्थः ।
+पूर्वपक्षमनुभाष्य दूषयति—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+ऽश्रुतेस्तुऽ [ ब्र० सू० २ ।
+१ । २७ ] इत्यादिसूत्रात्तुशब्दोऽनुवृत्तेनैवम् । चो हेतौ । यस्माद्ब्रह्म चित्कारणीभूतमायाशक्त्यवस्थैः सर्वकार्यैरुपेता । ऽसर्वकर्मा सर्वकामः सर्वगन्धः सर्वरसः सर्वमिदमभ्यात्तःऽ [ छा० ३ ।
+१४ । ४ ] इति श्रुतौ ऽपराऽस्य शक्तिर्विविधाऽ [ श्वे० ६ । ८ ] इत्यादिश्रुतौ च । तथा च मायाशक्तिवैचित्र्यमेव कार्यवैचित्र्यनियामकमिति भावः ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -118,12 +197,17 @@ We have stated that this multiform world of effects is possible to Brahman, beca
 How then--it may be asked--do you know that the highest Brahman is endowed with various powers?-He is, we reply, endowed with all powers, 'because that is seen.' For various scriptural passages declare that the highest divinity possesses all powers, 'He to whom all actions, all desires, all odours, all tastes belong, he who embraces all this, who never speaks, and is never surprised' (Cḥ. Up. III, 14, 4); 'He who desires what is true and imagines what is true' (Cḥ. Up. VIII, 7, 1); 'He who knows all (in its totality), and cognizes all (in its detail') (Mu. Up. I,1,9); 'By the command of that Imperishable, O Gārgī, sun and moon stand apart' (Br̥. Up. III, 8, 9); and other similar passages.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+In the world it is seen that when through prāṇāyāma (control of breath) the different forms of the vital force—outgoing and incoming breath etc.—are stopped, when these remain only in their causal form, the mere act of living is continued, but not so the other acts of expansion, contraction, etc. Again, when those very forms of the vital force become active, then expansion, contraction, etc. are performed in addition to mere sustaining of life. But the various forms of the vital force, though distinct from one another, are not different from the vital force itself, since they equally partake of the nature of air (energy). Similarly the cause is non-different from the effect. Accordingly, since the whole world is a creation from and non-different from Brahman, the Upaniṣadic assertion, “That by knowing which the unheard becomes heard, the unthought becomes thought, and the unknown becomes known” (Ch. VI. i. 1) stands vindicated.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एकस्यापि ब्रह्मणो विचित्रशक्तियोगादुपपद्यते विचित्रो विकारप्रपञ्च इत्युक्तम्। तत्पुनः कथमवगम्यते — विचित्रशक्तियुक्तं परं ब्रह्मेति ? तदुच्यते — सर्वोपेता च तद्दर्शनात्। सर्वशक्तियुक्ता च परा देवतेत्यभ्युपगन्तव्यम्। कुतः ? तद्दर्शनात्। तथा हि दर्शयति श्रुतिः सर्वशक्तियोगं परस्या देवतायाः — ‘सर्वकर्मा सर्वकामः सर्वगन्धः सर्वरसः सर्वमिदमभ्यात्तोऽवाक्यनादरः’ (छा. उ. ३। १४। ४) ‘सत्यकामः सत्यसङ्कल्पः’ (छा. उ. ८। ७। १) ‘यः सर्वज्ञः सर्ववित्’ (मु. उ. १। १। ९) ‘एतस्य वा अक्षरस्य प्रशासने गार्गि सूर्याचन्द्रमसौ विधृतौ तिष्ठतः’ (बृ. उ. ३। ८। ९) इत्येवंजातीयका ॥ ३० ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **एकस्येति ।**  
 तस्य किम् अशरीरस्य नास्ति मायेति न्यायेन विरोधो ऽस्ति न वेति तद् अनाभासत्व-भासत्वाभ्याम् एव सन्देहे सङ्गतिमाह -  
@@ -145,6 +229,11 @@ How then--it may be asked--do you know that the highest Brahman is endowed with 
 **तथा हीति ॥ ३० ॥**  
 सिद्धान्तहेतुं नाना-विध-श्रुत्य्-अवष्टम्भेन विवृणोति -  
 तथा हीति ॥ ३० ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+निरवयवस्यापि ब्रह्मणो विचित्रशक्तियोगात् न कृत्स्नप्रसक्त्यादिदोष इत्युपपादितम् । तन्न सम्भवति । शरीरेन्द्रियरहितस्य विचित्रशक्तियोग एव न सम्भवतीत्याक्षिप्यते । अतस्सङ्गतिः । यश्शरीरी, स एव शक्तियोगात् सृजति , नाशरीर इतिन्यायापनोदनीयो न वा अशरीरस्यैव ब्रह्मणो जगत्स्रष्टृत्वमित्येवग्विषयको वेदान्तसमन्वय इति सन्देहे उक्तन्यायस्यानाभासत्वात् । बाधनीय एवेति पूर्वपक्षः । न च ऽअन्तर्याम्यधिदैवादिष्विऽत्यनेन पुनरुक्तता । तत्र ह्यशरीरस्यापि परमात्मनो अविद्याशक्तियोगात् अन्तर्यामिता भविष्यतीत्युक्तम् । इह तु देहेन्द्रियरहितस्याविद्याशक्तिरेव न सम्भवतीति शङ्क्यते — सर्वकर्मेति । यद्यपि सर्वं कर्म कार्यं यस्येति व्युत्पत्त्या सर्वकर्तृत्वादिकमेवोदाहृतश्रुत्या प्रतिपाद्यते, तथापि कार्येकोन्नेया शक्तिः सर्वकर्तृत्वाद्यन्यथानुपपत्त्या कल्प्यत इति तात्पर्यम् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -184,26 +273,56 @@ How then--it may be asked--do you know that the highest Brahman is endowed with 
 31. If it be said that (Brahman is devoid of powers) on account of the absence of organs; (we reply that) this has been explained (before).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+If it be said that because (Brahman) is devoid of organs (it is) not (able to create, though endowed with powers), (we say) this has (already) been explained.
+
+विकरणत्वात् Because devoid of organs न not इति चेत् if it be said तत् that उक्तम् has been explained.
+
+As Brahman is devoid of organs, It cannot create. Moreover, It is described as "Not this, not this", which precludes all attributes; so how can It possess any powers? This Sutra replies that it has already been explained in 2. 1. 4. and 2. 1. 25 that with respect to Brahman the scripture alone is authority and not reason. The scripture declares that Brahman, although devoid of organs, possesses all capacities. "Grasping without hands, moving swiftly without feet" etc. (Svet. 3. 19). Though Brahman is without attributes, yet on account of Mâyâ or Nescience It can be taken to possess all powers.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विकरणत्वान्नेति चेत्तदुक्तम् ॥ ३१ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+सर्वशक्तियुक्तानामपि देवादीनां चक्षुरादिकरणवतामेव विचित्रकार्यकर्तृत्वमवगम्यते ब्रह्मणः ऽअचक्षुष्कमश्रोत्रम्ऽ (बृ. ३-८-८) इत्यादिना विकरणत्वावगमान्न कर्तृत्वमिति चेद् अत्र यदुत्तरं वक्तव्यं तत् पूर्वमेव ऽन विलक्षणत्वाद्ऽ (ब्र. २-१-४), ऽदेवादिवदपि लोकेऽ (ब्र. २-१-२५) इत्यादावुक्तम् । अथवा ऽअपाणिपादो जवनऽ (श्वे. ३-१९) इत्यादिश्रुत्योत्तरमुक्कामिति श्रुत्येकसमधिगम्यत्वान्न तर्केण विरोधशङ्कावकाश इति ।
+पूर्वं श्रुत्यवष्टम्भेन सर्वशक्तिमतो ब्रह्मणः कर्तृत्वमवादि । तदाक्षिप्य समाधानादाक्षेपसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+हस्तादिकरणशून्यत्वान्न ब्रह्म मायावित्वेनोपादानमिति चेन्नेत्यनुषज्यते । यतस्तदुक्तम्—ऽअपाणिपादो जवनो ग्रहीता पश्यत्यचक्षुः स शृणोत्यकर्णःऽ [ श्वे० ३ । १९ ] ऽन तस्य कार्यं करणं च विद्यतेऽ ऽपराऽस्य शक्तिर्विविधैवऽ [ श्वे० ६ । ८ ] इत्यादिश्रुतौ जवनः पादकार्यकारी ग्रहीता हस्तकार्यकारी पश्यति रूपसाक्षात्कारी शृणोति शब्दसाक्षात्कारी कार्यं शरीरं करणमिन्द्रियम् ।
+( सुखं दुःखाभावस्तत्साधनं प्रयोजनं स्वस्य ) तदिच्छतां तत्साधनत्वज्ञानवतामेव कर्तृत्वान्न ब्रह्मणः कर्तृत्वमित्याशङ्कते—
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 एतदाक्षेप-समाधान-परं सूत्रम्  
 विकरणत्वान्नेति चेत् तद् उक्तम् ।  
 कुलालादिभ्यस् तावद् बाह्य-करणापेक्षेभ्यो देवादीनां बाह्यानपेक्षाणाम् आन्तर-करणापेक्षसृष्ठीनां प्रमाणेन दृष्टो यथा विशेषो नापह्नोतुं शक्यः, यथा तु जाग्रत्-सृष्टेर् बाह्य-करणापेक्षायास् तद् अनपेक्षान्तर-करणम् आत्र-साध्या दृष्टा स्वप्ने रथादि-सृष्टिर् अशक्यापह्नोतुम् , एवं सर्व-शक्तेः परस्या देवताया आन्तर-करणानपेक्षाया जगत्-सर्जनं श्रूयमाणं न सामान्यतो दृष्टमात्रेणापह्नवमर्हतीति ॥ ३१ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**कुलालादिभ्य इति ।**  
+आत्मनि चैव (ब्र.अ.२.पा.१.सू.२५) मिति सूत्रोक्तिपरत्वेनापि व्याचष्टे –  
+यथा त्विति ।  
+शक्तिमन्तो देवादयो यद्यपि शरीरिणः , तथापि बाह्यसाधनानपेक्षाः । यदि तु तत्र दृष्टं शरीरित्वं शक्तिमत्त्वेन ब्रह्मण्यापाद्यते , तर्हि कर्तृत्वेन कुलालादिषु दृष्टं बाह्यसाधनापेक्षत्वं देवादिष्वप्यापाद्येतेति प्रतिबन्ध्या प्रमेयसंभावनोक्ता । श्रूयमाणम् इति प्रमाणमुक्तम्॥३१॥  
+इति दशमं सर्वोपेताधिकरणम्॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 पूर्व-पक्ष-न्यायम् अनूद्य दूषयति -  
 विकरणत्वाद् इति ।  
 देवादि-चेतनानां शक्तानाम् अपि देहाभिमाने सत्य् एव कर्तृत्वं दृष्टं तद् अभावे सुषुप्ते तन् न दृष्टम् , अतो ब्रह्मणः शक्तत्वेऽप्यदेहत्वान्न कर्तृत्वम् । नाप्यदेहस्य शक्तिः सम्भवतीति शङ्कार्थः । विकरणस्य जीवस्य कर्तृत्वासम्भवे ऽपीश्वरस्य सम्भवतीति, 'देवादिवदपि लोके' इत्यत्रोक्तम् । तत्र शरीरस्य कल्पितस्य मायाश्रयत्वायोगान्निर्विशेषचिन्-मात्रस्यैव मायाधिष्ठानत्वं युक्तम् इति समाधानार्थः ॥३१॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 पूर्वपक्षमनुभाष्य दूषयति -  
 विकरणत्वाद् इति ।
@@ -238,12 +357,17 @@ The appropriate reply to this question has been already given above.
 [^fn_313]: 355:1 The Sūtra is concerned with the body only as far as it is an instrument; the case of extraneous instruments having already been disposed of in Sūtra 24.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: It may be so. But the scripture teaches that the supreme Deity is without organs, as in such texts, "without eyes or ears, without the vocal organ or mind" (Bṛ. III. viii. 8). How can He be able to perform action even though omnipotent? For it is known that even though the gods are sentient and equipped with all kinds of power, still they can accomplish their respective duties only when they are in possession of bodies and organs in a physical context. Now how can the Deity from whom all distinction is ruled out by saying, "Not this, not this" (Bṛ. IV. v. 15), become associated with all kinds of powers?
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्यादेतत् — विकरणां परां देवतां शास्ति शास्त्रम् — ‘अचक्षुष्कमश्रोत्रमवागमनाः’ (बृ. उ. ३। ८। ८) इत्येवंजातीयकम्। कथं सा सर्वशक्तियुक्तापि सती कार्याय प्रभवेत् ? देवादयो हि चेतनाः सर्वशक्तियुक्ता अपि सन्त आध्यात्मिककार्यकरणसम्पन्ना एव तस्मै तस्मै कार्याय प्रभवन्तो विज्ञायन्ते। कथं च ‘नेति नेति’ (बृ. उ. ३। ९। २६) इति प्रतिषिद्धसर्वविशेषाया देवतायाः सर्वशक्तियोगः सम्भवेत् , इति चेत् — यदत्र वक्तव्यं तत्पुरस्तादेवोक्तम् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **स्याद् एतद् इति ।**  
 यद्यप्य् अन्तर्याम्य्-अधिकरणे जगद्-ब्रह्मणोर् मायार्जितत्व-सम्बन्धे सिद्धे कार्य-करण-विरहिणोऽपि नियन्तृत्वमुक्तं, तथापि कार्य-कारण-विरहिणो मायासम्बन्ध एव न सम्भवतीति विवक्षितत्वात् कुलालादीनां कार्य-करणवतां मृदाद्य्-अधिष्ठातृत्व-दर्शनाद् ब्रह्मणस् तद्धीनस्य नाधिष्ठातृत्वेन कारणत्वम् इति चोद्यं विवृणोति -  
@@ -330,9 +454,19 @@ The appropriate reply to this question has been already given above.
 The transcendent highest Brahman can be fathomed by means of Scripture only, not by mere reasoning. Nor are we obliged to assume that the capacity of one being is exactly like that which is observed in another. It has likewise been explained above that although all qualities are denied of Brahman we nevertheless may consider it to be endowed with powers, if we assume in its nature an element of plurality, which is the mere figment of Nescience. Moreover, a scriptural passage ('Grasping without hands, hastening without feet, he sees without eyes, he hears without ears' Śve. Up. III, 19) declares that Brahman although devoid of bodily organs, possesses all possible capacities.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: Whatever can be stated in this matter has already been stated earlier (B. S. II. i. 27). This supreme and sublime Brahman is to be known from the Vedas alone, but not from reasoning. Moreover, there cannot be any such rule that since somebody is seen to have some power in some way, another should also have it in the same way. Moreover, this also has already been stated that even though all distinctions are denied in Brahman, still It can have an accession of all powers owing to the presence of a variety of aspects conjured up by ignorance. In support of this is the scripture, “He moves and grasps even though He is without feet and hands, He sees without eyes, and hears without ears” (Śv. III. 19), which shows the possession of all kinds of power by Brahman, even though It is devoid of organs.
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्रुत्यवगाह्यमेवेदमतिगम्भीरं ब्रह्म न तर्कावगाह्यम्। न च यथैकस्य सामर्थ्यं दृष्टं तथान्यस्यापि सामर्थ्येन भवितव्यमिति नियमोऽस्तीति। प्रतिषिद्धसर्वविशेषस्यापि ब्रह्मणः सर्वशक्तियोगः सम्भवतीत्येतदप्यविद्याकल्पितरूपभेदोपन्यासेनोक्तमेव। तथा च शास्त्रम् — ‘अपाणिपादो जवनो ग्रहीता पश्यत्यचक्षुः स शृणोत्यकर्णः’ (श्वे. उ. ३। १९) इत्यकरणस्यापि ब्रह्मणः सर्वसामर्थ्ययोगं दर्शयति ॥ ३१ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वसूत्रसूचितं पूर्वपक्षमनूद्य तद्दूषणाय इदं सूत्रम् । करणानीन्द्रियाणि । तानि शरीरस्याप्युपलक्षणानि । तथा च शरीरेन्द्रियरहितत्वादिति शङ्काभागगतहेतोरर्थः । तदुक्तमित्येतत् ऽश्रुतेस्तु शब्दमूलत्वादिऽति सूत्रोक्तत्वाभिप्रायेण व्याचष्टे—श्रुत्यवगाह्यमिति । ऽआत्मनि चैवं विचित्राश्च हीऽति सूत्रोक्तत्वाभिप्रायेण व्याचष्टे—प्रतिषिद्धेति । यथा देवादीनां बाह्यसाधनानपेक्षाणामपि श्रुतिप्रामाण्यात् सङ्कल्पमात्रेण विचित्रसृष्टिकर्तृत्वं कुलालादिष्वदृष्टमप्युपेयते , यथा वा विद्यमानशरीराभिमानरहितस्यापि स्वप्नमुजो वासनामात्रेणैव विचित्रसृष्टिकर्तृत्वं प्रत्यक्षदृष्टत्वादेवोपेयते, तथा अशरीरस्यापि परमात्मनो विचित्रशक्तियोगोपपत्त्या सूष्टृत्वं श्रुतिप्रामाण्यादेवोपेयमिति परिहाराभिप्रायः । न चैवं ऽश्रुतेस्तु शब्दमूलत्वादिऽत्यनेनैव गतार्थता । निराकर्तव्यतर्कभेदात् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

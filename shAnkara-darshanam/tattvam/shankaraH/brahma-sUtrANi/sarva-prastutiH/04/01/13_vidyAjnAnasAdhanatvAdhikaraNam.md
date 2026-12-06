@@ -15,12 +15,21 @@ title = "१३ विद्याज्ञानसाधनत्वाधि�
 18. For (the text) 'Whatever he does with knowledge' (intimates that).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+Because (the statement), “Whatever (he does) with knowledge,” indicates this.
+
+यत् एव Whatever विद्यया with knowledge इति thus हि because.
+
+Regular works (Nitya Karma) which help the origination of Knowledge are of two kinds, those combined with meditations, those unaccompanied by them. Since work combined with meditations is superior to work done without meditations, the opponent holds that the former alone helps the origination of Knowledge. This Sutra refutes it and says that in the statement, “That alone which is performed with knowledge . . . becomes more powerful” (Chh. 1. 1. 10), the comparative degree shows that works done without knowledge, that is, not combined with meditations, are not altogether useless, though the other class is more powerful.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदेव विद्ययेति हि ॥ १८ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 किमङ्गोपास्ति-संयुक्तम् एव विद्योपयोग्युत ॥  
 केवलं वा, प्रशस्तत्वात्सोपास्त्येवोपयुज्यते ॥ २५ ॥  
@@ -29,12 +38,94 @@ title = "१३ विद्याज्ञानसाधनत्वाधि�
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(त्रयोदशे नित्यकर्मणोर्विद्यासाधनताधिकरणे सूत्रम् - )  
+त्रयोदशाधिकरणमारचयति -  
+किमङ्गोपास्तिसंयुक्तमेव विद्योपयोग्युत ॥  
+केवलं वा, प्रशस्तत्वात्सोपास्त्येवोपयुज्यते ॥ २५ ॥  
+केवलं वीर्यवद्विद्यासंयुक्तं वीर्यवत्तरम् ॥  
+इति श्रुतेस्तारतम्यादुभयं ज्ञानसाधनम् ॥ २६ ॥  
+विद्यासाधनं नित्यकर्म द्विविधं सम्भाव्यते - अङ्गावबद्धोपास्तिसहितम् , तद्रहितं च । तत्र – सोपासनस्य कर्मणः प्रशस्तत्वात्तदेव विद्यासाधनम् , न तूपास्तिरहितम् ।  
+इति प्राप्ते, ब्रूमः - "यदेव विद्यया करोति तदेव वीर्यवत्तरं भवति" इति श्रुतिः "सोपासनस्य कर्मणोऽतिशयेन वीर्यमस्ति" इति वदन्ती निरुपासनस्यापि वीर्यमात्रमभ्यनुजानाति । अन्यथा तरप्रत्ययानुपपत्तेः । तस्मात् - सोपासननिरुपासनयोस्तारतम्येन विद्यासाधनत्वम् ॥
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+इहाङ्गावबद्धोपास्तीनां किं नित्यकर्मवत्तत्कार्यत्वम्, उत काम्यकर्मवद्विद्यया निवृत्तिरिति कर्माङ्गत्वानङ्गत्वाभ्यां संदेहे, पूर्वन्यायापवादात्संगतिः । अङ्गत्वानङ्गत्वसंदेहश्चैतदर्थो भाष्ये दर्शितः । यद्यपि ऽतन्निर्धारणानियमःऽ इति अङ्गत्वं निराकृतम्, तथापि, निन्दानिषेधौ कल्प्येते विद्यावत्त्वप्रशंसया । कर्मणः केवलस्यात उन्मज्जत्यङ्गता पुनः ॥
+अङ्गत्वे च प्रधानैः सह तत्कार्यत्वान्न काम्यवद्विद्यया निवॄत्तिरङ्गावाबद्धोपास्तीनामिति प्राप्ते, उच्यते—
+कर्मणः साङ्गविद्यस्य तरबर्थेन संस्तवात् । शुद्धमप्यभ्यनुज्ञातं नाङ्गोपास्यङ्गता ततः ॥
+यदि विद्यावतो वीर्यवत्त्वेनैव स्तुतिः स्यात् तर्हि इतरन्निन्दितं निषिद्धं च स्यात्; इह तु विद्यावतः तरबर्थेन स्तुतेरितरदपि वीर्यवत्त्वेनानुज्ञातम्; ततश्चाङ्गोपासनानामकर्माङ्गतया स्वतन्त्रत्वात्काम्यकर्मभिः सह विद्यया निवृत्तिरिति ॥
+
+यस्मिन्द्देहे विद्योत्पत्तिस्तत उपरितनप्रारब्धकर्मनिमित्तदेहान्तरोर्पाजितसुकृतदुष्कृतयोर्विद्यया नाश्लेषः, किं वा अश्लेष इति तेषु देहेषु विद्यानुवृत्त्यसंभवसंभवाभ्यां संशयः । आमुष्मिकविषयत्वेनागन्तुकत्वादन्ते निवेशोऽस्य विचारस्य ॥
+मृतिजन्मान्तरायेण विद्याविस्मृतिसंभवात् । विद्धद्देहान्तरोपात्तकर्माश्लेषो न विद्यया ॥
+न चान्यतस्तन्निवृत्तिरिति तन्निमित्तः पुनः संसारप्रवाहप्रसङ्गः प्रारब्धकर्मक्षयेऽपीति प्राप्ते, उच्यते—
+प्राक्तनविदुषां जन्मव्यवधानेऽपि ज्ञानाप्रमोषस्मरणात्, ऽतावदेवऽ इत्यवधारणाच्च कल्प्यते प्रारब्धकर्मनिमित्तदेहान्तरेष्वप्यनुवर्तमानज्ञानात् तत्रोत्पन्नकर्मणामश्लेष इति । ततः प्रारब्धकर्मक्षये मोक्षनियम इति प्रयोजनम् ॥
+
+पूर्वयोर्विनाशः प्रारब्धकार्यकर्मणोरपि, उत तत्पर्युदासेनेति हेतुसाम्यात्, जीवन्मुक्तिशास्त्राच्च संदेहः ॥ कर्मणामविशेषेण नाशे हेत्वविशेषतः । प्राप्ते प्रारब्धकार्येषु स इदानीमपोद्यते ॥ प्रारब्धकर्मप्रतिबद्धशक्ति ज्ञानं तदारम्भकमोहलेशम् । न द्रागिवोन्मूलयतीति कल्प्यं श्रुतप्रतीक्षानुपपत्तिमानात् ॥ विदुषां देहधारणतत्प्रतीक्षाश्रुत्योरन्यथानुपपत्त्या प्रारब्धकर्मप्रतिबद्धं ज्ञानं तन्मूलाविद्यालेशं प्रतिबन्धनिवृत्त्यनन्तरं निवर्तयति न पूर्वमिति कल्प्यम् । प्रयोजनं तु ‘उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस्तत्त्वदर्शिनः’ इति स्मृतेः, ‘तस्मादात्मज्ञं ह्यर्चयेद्भूतिकामः’ इति श्रुतेश्च जीवन्मुक्तादुपदेशग्रहणं तत्पूजादिकरणं परेषामिति ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे केवलस्य नित्यादेर्ज्ञानहेतुत्वासिद्धिः, सिद्धान्ते तत्सिद्धिरिति फलभेदः । किं नित्यादिकमज्ञाश्रितोपास्तिसहितमेवानुष्ठेयमिति नियमः किं वा त-त्सहितं केवलं वेत्यनियम इति सन्देहे नियम इति पूर्वः पक्षः । सिद्धान्तस्तु अनि-यम एव युक्तः । तथा हि ऽयदेव विद्यया करोतिऽ ऽतदेव वीर्यवत्तरं भवतिऽ (छा. १-१-१०) इति श्रुतिर्विद्यासहितस्य कर्मणो वीर्यवत्तरत्वं ब्रुवती विद्याहीनस्य कर्म-णो वीर्यवत्त्वं दर्शयति । तच्च केवलस्यं कर्मणो ज्ञानहेतुत्वे युक्तं स्यादित्यर्थः ।
+१४ भोगाधिकरणम् पूर्वमनारब्धकर्मणः क्षयोक्तावारब्धस्य कथं क्षय इत्याकाङ्क्षायामस्योत्थानादुत्थापकत्वलक्षणसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+नित्यानां काम्यानां च व्यवस्थोक्ता तत्राग्निहोत्राद्यङ्गावबद्धोपास्तीनां काम्यवद्व्यवस्था न तु नित्यवत् । हि यस्मात् ऽ यदेव विद्यया करोति श्रद्धयोपनिषदा तदेव वीर्यवत्तरं भवति ऽ [ छा० १ ।
+( १३ )
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अस्ति विद्यासंयुक्तं यज्ञादि य एवं विद्वान् यजेतेत्यादिकम् । अस्ति च केवलम् । तत्र यथा ब्राह्मणाय हिरण्यं दद्याद् इत्य् उक्ते विदुषे ब्राह्मणाय दद्यान्न ब्राह्मण-ब्रुवाय मूर्खायेति विशेष-प्रतिलम्भः तत्कस्य हेतोस्तस्यातिशयवत्त्वात् । एवं विद्या-रहिताद्यज्ञादेर् विद्यासहितमतिशयवदिति तस्यैव पर-विद्या-साधनत्वम् उपात्त-दुरित–क्षय-द्वारा नेतरस्य । तस्माद्विविदिषन्ति यज्ञेनेत्य् अविशेष-श्रुतम् अपि विद्यासहिते यज्ञादावुपसंहर्तव्यम् इति प्राप्ते ऽभिधीयते - यद् एव विद्यया करोति तद् एवास्य वीर्य-वत्तरम् इति तरबर्थश्रुतेर् विद्या-रहितस्य वीर्य-वत्ता-मात्रम् अवगम्यते । न च सर्वथाकिञ्चित् करस्य तद् उपपद्यते । तस्माद् अस्त्यस्यापि कयापि मात्रया पर-विद्योत्पादोपयोग इति विद्या-रहितम् अपि यज्ञादि पर-विद्यार्थिनानुष्ठेयम् इति सिद्धम् ॥ १८ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+यदेव विद्ययेति हि॥१८॥ पूर्वोक्ताग्निहोत्रादिष्वेवाङ्गावबद्धोपास्तिसाहित्यानियम इह चिन्त्यते । ननु तन्निर्धारणानियम इत्यनेनैतद्गतं, स्वर्गादाविव विद्याफलसिद्ध्यप्रतिबन्धस्य पृथक्संभवादत आह –
+
+**यथा ब्राह्मणायेति ।**  
+विद्यायुक्तकर्मप्रशंसया विद्याविहीननिषेधः कल्प्यते, न च विधिविरोधः; केवलं कर्म कुर्यादित्यश्रवणात्कर्मस्वरूपविधेश्च पारशाखिकाङ्गनियमे इवोपास्तिनियमेप्युपपत्तेः । अतश्च विद्यानां पुनरङ्गत्वोन्मज्जने तन्निवृत्त्यर्थ आरम्भ इत्यर्थः॥ अन्ये त्वाहुः -  
+विद्यार्थत्वं यदा यायुरनाश्रमिकृताः क्रियाः ।  
+तदोपास्तिविहीनेषु का कथाऽऽश्रमकर्मसु॥  
+ततः प्रक्षिप्तमेतत् स्यात्स्नातकेन तु केनचित् ।  
+इति॥ नैवं नेतव्यम् ; यतः –  
+नाश्रमोक्तक्रियास्वस्ति विधुरादेरधिक्रिया ।  
+तस्मात्तदीयजप्यादि विद्यासाधनमीरितम्॥  
+विद्योपेतेषु शक्तस्य तत्त्यागादन्यकारिणः ।  
+न विद्या सेत्स्यतीत्येषा शङ्का केन निवार्यते॥  
+एवं हि भट्टपादाः प्रतिपादयन्ति -  
+‘‘प्रभुः प्रथमकल्पस्य योऽनुकल्पेन वर्तते ।  
+स नाप्नोति फलं तस्य परत्रेति विचारितम्’’
+
+**इति॥**  
+यदि विद्यायुक्तं कर्म वीर्यवदित्येतावदुच्येत, तत इतरस्यार्थादवीर्यत्वेन निन्दा गम्येत, न चैवमस्ति; अत्र हि तरप् प्रयोगेण विद्यासंयुक्तस्य वीर्यवत्त्वातिशयबोधनादर्थात्केवलकर्मणोऽपि वीर्यवत्त्वमात्रं विधिबललब्धमभ्यनुज्ञायेताऽतो न निन्दावकाश इति सिद्धान्तयति –  
+यदेव विद्ययेत्यादिना ।  
+पयसि सर्वं प्रतिष्ठितमिति विन्द्वान्यदहरेवाग्निहोत्रं जुहोति॥१८॥  
+इति त्रयोदशं विद्याज्ञानसाधनत्वाधिकरणम्॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+यदेव विद्ययेति हि ॥१८॥  
+**विद्यायुक्तकर्मप्रशंसयेति।**  
+इदमुपलक्षणम् प्रस्तोतर्या देवता प्रस्तावमन्वायत्ता तां चेदविद्वान् प्रस्तोष्यसि मूर्धा ते विपतिष्यतीति साक्षाद्विद्याविहीनकर्मनिन्दयाऽपि तन्निषेधकल्पना द्रष्टव्या। तथा च विद्याविहीनकर्मनिषेधेन विद्यायाः कर्माङ्गत्वसिद्धिरिति भावः। विद्ययेति तृतीयाश्रुत्या साक्षादपि तत्सिद्धिर्द्रष्टव्या।  
+अन्ये त्वाहुरिति।  
+भास्करेणैतत्सूत्रमनर्थकमित्युपेक्षितं तदीयास्तदभिप्रायमाहुरित्यर्थः। विद्यार्थत्वं यदा यायुरित्येषा षट्पदी गाथा। नाश्रमोक्तक्रियास्वस्तीति यज्ञाद्यनधिकारिणो जप्यादिना शूद्रस्य शुश्रूषामात्रेणैव सिद्धिरस्तीत्येतावता तदधिकारिणोऽङ्गविकलं यज्ञादि न फलाय कल्पत इति भावः।  
+ननु सर्वाङ्गानुष्ठानाशक्तस्या-शक्याङ्गप्रहाणेनानुष्ठानमपि यथाशक्त्यधिकरणसिद्धम् अतो विद्याविहीनमपि यज्ञादिकं कार्यकरं स्यादित्याशङ्क्याह-  
+विद्योपेतेष्विति।  
+कर्मभागमात्रविदामौपनिषदविद्याविवेकरहितानां विद्याविहीनमपि यथाशक्ति नित्यकर्मानुष्ठानमस्तु नाम औपनिषदविद्याविवेकवतां दहराद्युपासकानाम् अद्वैतब्रह्मविविदिषोत्पत्त्यर्थं यज्ञाद्यनुतिष्ठतां च विद्यानुष्ठानशक्तिरस्तीति तेषां विद्याविहीनं कर्म न कार्यकरम्। अत एव विद्याविवेकराहित्याद् विद्याविहीनमेव स्तोष्यत्सूद्गातृषु समागतेनोषस्तिना मदुपदेशेन विद्यां लब्ध्वा विद्यासहितकर्मानुष्ठाने संभवति तद्रहितं कर्म नानुष्ठेयमिति तन्निन्दा कृता। न च विद्याधिगमोपायाभावाद् विद्यारहितमेव स्तोष्याम इति संकल्प्याऽऽस्तावोपविष्टेषूद्गातृषु पुनर्विद्या नापेक्षणीयेति कथं तत्र विद्याविहीनकर्मनिन्देति वाच्यम्। यथाशक्ति शास्त्रं संपादयाम इत्येव हि संकल्पः न तु विद्याविहीनमेव स्तोष्याम इत्यपि। अतो यदि तदैव विद्याधिगमोपायो लभ्यते तदा तद्विहीनं कर्म न कर्तव्यमिति तन्निन्दा युक्तैव। अत एव मुख्याधिगमे मुख्यमागमो हि तदभावा (जै. अ. ६ पा. ३ सू. ३५) दित्यधिकरणे यदा यूपार्थं मुख्यं खदिरमलभ्यं मत्वा तत्प्रतिनिधिं कदरमुपादातुं प्रस्थितो मध्ये मुख्यं लभते चेद् मुख्य एवं ग्राह्यः कदरं गृहीत्वा तक्षणादिषु केषुचित्संस्कारेषु कृतेषु प्राक् पशुनियोजनाद् मुख्यं लभते चेदपि मुख्य एव ग्राह्य इति व्यवस्थापितम्। तस्माद् विद्यासहितकर्मानुष्ठानशक्ता उपासका अपि तद्रहितं कर्म यद्यनुतिष्ठेयुस्तदा ते -  
+प्रभुः प्रथमकल्पेऽपि योऽनुकल्पं निषेवते।  
+न सांपरायिकं तस्य दुर्मतेर्विद्यते फलम् ॥  
+इति मानवधर्मशास्त्रोक्तं दोषं नातिवर्तेरन्निति भावः।  
+तरप्प्रयोगेणेति।  
+न तावदल्पाच्तरमित्यादाविव स्वार्थिकोऽयं तरप्प्रत्ययः अधिकार्थसंभवे स्वार्थिकत्वायोगात्। अतो वीर्यवत्तरमित्यस्य फलजननानुकूलसामर्थ्यातिशयव-त्त्वमर्थः। स च सामर्थ्यातिशयो यथाशक्त्यधिकरणन्यायसिद्धानुवादः समस्ताङ्ग-साधारणन्यायसिद्धानुवादे प्रयोजनाभावात्। अतो विद्यारहिताद्विद्यासहितस्य विलक्षण एव कश्चिदतिशयः सिद्धान्नौचित्यात् प्रबलैः कर्मभिरप्रतिबद्धरूप एव पर्यवस्यति। एवं च पृथक् फलत्वान्न विद्या कर्माङ्गम्। विद्ययेति तृतीयाश्रुतिस्तु उपकारकत्वमात्रपरा। तेनोभौ कुरुतो यश्चैतदेवं वेद यश्च न वेदेति विद्यारहितकर्माभ्यनुज्ञानोपक्रमानुरोधात्। न चायं यथा शक्त्यधिकरणन्याय-सिद्धार्थानुवादः अङ्गत्वाभावरूपाऽपूर्वार्थबोधकत्वसंभवात् मूर्धा ते विपतिष्यतीति वचनं तु धनायया समागतस्योषस्तेः स्वागमनमनादृत्य स्तोतुमारभन्त इति क्रोधप्रयुक्तं शापवचनं न तु विद्याराहित्येनाङ्गवैकल्यप्रयुक्तम्। अत एव शापवचनमाकर्ण्य स्तोत्रारम्भादुपरतेषूद्गातृषु राज्ञाऽनुनीतेन यावत्तेभ्यो धनं दद्याः तावन्मम दद्या इति राजानं पृष्ट्वा तथेति राजानुमतिं लब्धवतोषस्तिनोद्गातृभ्यः प्रस्तावादिदेवतोपदेशानन्तरं तां चेदविद्वान् प्रास्तोष्यो मूर्धा ते व्यपतिष्यत् तथोक्तस्य मयेत्यादिवाक्यत्रयेऽपि स्वशापवचनं क्रोधप्रयुक्तम् नत्वङ्गवैकल्यप्रयुक्तमिति स्फुटीकृतम्। अधिकरणप्रयोजनं विविदिषूपासककर्तृकेष्वग्निहोत्रादिषु विद्यानियमा-भाव इति भाष्ये व्यक्तम्। शास्त्रदर्पणे त्वङ्गत्वे नित्यकर्मवद्विद्यार्थत्वमनङ्गत्वे काम्यकर्मवद्विद्याया निवृत्तिरिति प्रयोजनान्तरमुक्तम्। तच्चिन्त्यम्। अनङ्गत्वेऽप्य-प्रतिबन्धफलकत्वेन विद्याया अपेक्षिततया नित्यकर्मतौल्यात्। न हि काम्यमपि देहधारणार्थवृष्ट्यारोग्यादिफलकं कर्म विद्यानिवर्त्यम् ॥१८॥  
+इति त्रयोदशं विद्याज्ञानसाधनत्वाधिकरणम् ॥
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 पूर्वोक्ताग्निहोत्रादिष्वेवाङ्गाव-बद्धोपास्ति-साहित्या-नियमं निरूपयति -  
 यद् एवेति ।
@@ -72,7 +163,7 @@ Works of permanent obligation such as the Agnihotra, if performed by a person de
 समधिगतमेतदनन्तराधिकरणे — नित्यमग्निहोत्रादिकं कर्म मुमुक्षुणा मोक्षप्रयोजनोद्देशेन कृतमुपात्तदुरितक्षयहेतुत्वद्वारेण सत्त्वशुद्धिकारणतां प्रतिपद्यमानं मोक्षप्रयोजनब्रह्माधिगमनिमित्तत्वेन ब्रह्मविद्यया सह एककार्यं भवतीति। तत्र अग्निहोत्रादि कर्माङ्गव्यपाश्रयविद्यासंयुक्तं केवलं चास्ति —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **समधिगतम् इति ।**  
 वृत्तं कीर्तयति -  
@@ -81,6 +172,15 @@ Works of permanent obligation such as the Agnihotra, if performed by a person de
 **तत्रेति ।**  
 विचार-विषयं दर्शयति -  
 तत्रेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् २० पर्याभ्यां मोक्षहेतुत्वमुक्तम् । इदानीं सगुणविद्याविषयत्वे सूत्रस्य सामञ्जस्यमाह—सगुणासु तु विद्यास्विति ॥
+
+सूत्रान्तरमवतारयति—किंविषयं पुनर्नेरिति ॥
+
+समधिगतमेतदनन्तराधिकरणे - नित्यमग्निहोत्रादिकं कर्म मुमुक्षुणा ५ मोक्षप्रयोजनोद्देशेन कृतम् उपात्तदुरितक्षयहेतुत्वद्वारेण सत्त्वशुद्धिकारणतां प्रतिपद्यमानं मोक्षप्रयोजनब्रह्माधिगमनिमित्तत्वेन ब्रह्मविद्यया सहैककार्य भवतीति; तत्राग्निहोत्रादि कर्माङ्गव्यपाश्रयविद्यासंयुक्तं केवलं चास्ति - "य एवं विद्वान्यजति" "य एवं विद्वान् जुहोति" "य एवं विद्वाञ्छंसति" "य एवं विद्वान्यायति" "तस्मादेवंविदमेव ब्रह्माणं १० कुर्वीत नानेवंविदम्" "तेनोभौ कुरुतो यश्चैतदेवं वेद यश्च न वेद" इत्यादिवचनेभ्यो विद्यासंयुक्तमस्ति, केवलमप्यस्ति । तत्रेदं विचार्यतेकिं विद्यासंयुक्तमेवाग्निहोत्रादिकं कर्म मुमुक्षोर्विद्याहेतुत्वेन तया सहैककार्यत्वं प्रतिपद्यते, न केवलम्, उत विद्यासंयुक्तं केवलं चाविशेषेणेति। कुतः संशयः ? "तमेतमात्मानं यज्ञेन विविदिषन्ति " इति १५ यज्ञादीनामविशेषेणात्मवेदनाङ्गत्वेन श्रवणात्, विद्यासंयुक्तस्य चाग्निहोत्रादेर्विशिष्टत्वावगमात् । किं तावत्प्राप्तम् ? विद्यासंयुक्तमेव कर्माग्निहोत्राद्यात्मविद्याशेषत्वं प्रतिपद्यते, न विद्याहीनम्, विद्योपेतस्य विशिष्टत्वावगमाद्विद्याविहीनात्- "यदहरेव जुहोति तदहः पुनर्मृत्युमपजयत्येवंविद्वान्" इत्यादिश्रुतिभ्यः, "बुद्ध्या युक्तो यया पार्थ कर्मबन्धं
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -128,19 +228,28 @@ This appears from scriptural texts such as 'He who knowing this sacrifices; he w
 We have now to consider the question whether only such Agnihotras and so on as are connected with knowledge cause knowledge on the part of him who desires release and thus operate towards the same effect as knowledge; or whether both kinds of works--those connected with knowledge and those not so connected--equally act in that way. The doubt concerning this point arises on the one hand from scriptural passages such as 'That Self they seek to know by sacrifice' (Br̥. Up. IV, 4, 22), which represent sacrifices and the like, without difference, as auxiliary to the knowledge of the Self; and on the other hand from our observing that a superiority is conceded to Agnihotras, &c., if connected with knowledge.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: Under the topic just finished it has been well established that when the obligatory duties like Agnihotra etc. are done for the purpose of getting liberation by one aspiring for it, they become the cause of exhausting the accumulated sins, and thereby the cause for purifying the mind. Becoming in this way contributory to the realization of Brahman, which leads to liberation, they come to have the same result as the knowledge of Brahman itself. Now these Agnihotra etc. may be performed along with meditations that are based on the auxiliaries of rites or without them. For from the following texts we know that Agnihotra etc. can be done either separately or along with meditation: "One who possessed of such knowledge makes a sacrifice", "One who possessed of such knowledge pours the oblation", "One who knowing thus chants the hymn", "One who knowing thus sings", "Therefore one should select a man possessed of this knowledge as (the priest called) Brahmā, and not one who is ignorant of this" (Ch. IV. xvii. 10), "With that Om both perform rites—the one who knows and the one who does not" (Ch. I. i. 10). Now the point to be considered is whether Agnihotra and other rites, not just as they are but as associated with meditation, become the cause of knowledge to an aspirant for liberation and thus come to produce the same result as knowledge, or such rites do so, equally without distinction, either by themselves or in association with knowledge.
+
+Why does this doubt crop up?
+
+Since in the text, "They seek to know it through sacrifice" (Bṛ. IV. iv. 22), the rites like Agnihotra are heard of without any reservation as the causes of knowledge, and since Agnihotra etc. when associated with meditation are known to acquire a special advantage. What should be the conclusion then?
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘य एवं विद्वान्यजति’ ‘य एवं विद्वाञ्जुहोति’ ‘य एवं विद्वाञ्शंसति’ ‘य एवं विद्वान्गायति’ ‘तस्मादेवंविदमेव ब्रह्माणं कुर्वीत नानेवंविदम्’ (छा. उ. ४। १७। १०) ‘तेनोभौ कुरुतो यश्चैतदेवं वेद यश्च न वेद’ (छा. उ. १। १। १०) इत्यादिवचनेभ्यो विद्यासंयुक्तमस्ति, केवलमप्यस्ति। तत्रेदं विचार्यते — किं विद्यासंयुक्तमेव अग्निहोत्रादिकं कर्म मुमुक्षोर्विद्याहेतुत्वेन तया सह एककार्यत्वं प्रतिपद्यते न केवलम्; उत विद्यासंयुक्तं केवलं च अविशेषेणेति। कुतः संशयः ? ‘तमेतमात्मानं यज्ञेन विविदिषन्ति’ इति यज्ञादीनामविशेषेण आत्मवेदनाङ्गत्वेन श्रवणात् , विद्यासंयुक्तस्य च अग्निहोत्रादेर्विशिष्टत्वावगमात् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 उक्त-नित्यादिकं विषयम् उपजीव्य सबीजं संशयम् उक्त्वा पूर्व-पक्षम् आह -  
 विद्या-संयुक्तमेवेति ।  
 अत्र पूर्व-पक्षे कर्माङ्गोपास्ति-हीनकर्मणो ज्ञानार्थत्वासिद्धिः, सिद्धान्ते तत्-सिद्धिर् इति भेदः । भवतु विद्याविशिष्टस्य कर्मणो ज्ञानं प्रति शीघ्र-कारित्वाख्यः कश्चिद् अतिशयो विद्यासामर्थ्यात् । नैतावता केवलस्य वैयर्थ्यं विविदिषा श्रुति-विरोधात् । न च तत्र श्रुतौ यज्ञादि-शब्दानां विद्योपेत-कर्म-परतया सङ्कोचो युक्तः । हि यतः । 'यद् एव विद्यया' इति श्रुतिः केवलस्यापि वीर्यवत्त्वं गमयतीति सिद्धान्त-ग्रन्थार्थः ॥१८॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **य एवम् इति ।**  
 अङ्गसङ्गिविद्या-संयुक्तत्वे प्रमाणम् आह -  
@@ -190,12 +299,19 @@ We have now to consider the question whether only such Agnihotras and so on as a
 Here the pūrvapakshin maintains that only such sacrificial works as are connected with knowledge are helpful towards the cognition of the Self, since we understand from various scriptural and Smr̥ti passages that works connected with knowledge are superior to those destitute of knowledge; cp. e.g. 'On the very day on which he sacrifices on that day he overcomes death again, he who knows this' (Br̥. Up. I, 5, 2); and 'Possesser of this knowledge thou wilt cast off the bonds of action;' 'Action is far inferior to concentration of mind' (Bha. Gītā II, 39; 49).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Rites like Agnihotra etc. when associated with meditation can alone become helpful to the knowledge of the Self, but not so those that are devoid of meditation. For a man of knowledge is known to have an advantage over the man without knowledge from such Upaniṣadic texts as, "He who knows as above conquers further death the very day he makes that offering" (Bṛ. I. v. 2), and from such Smṛti texts as, "Endowed with which wisdom, O son of Pṛthā, thou shalt break through the bonds of karma" (Gītā, II. 39), "Work with desire is verily far inferior to that performed with the mind undisturbed by the thoughts of results, O Dhanañjaya" (Gītā, II. 49).
+
+Vedāntin: This being the position, the aphorist explains:
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं तावत्प्राप्तम् ? विद्यासंयुक्तमेव कर्म अग्निहोत्रादि आत्मविद्याशेषत्वं प्रतिपद्यते, न विद्याहीनम् , विद्योपेतस्य विशिष्टत्वावगमाद्विद्याविहीनात् — ‘यदहरेव जुहोति तदहः पुनर्मृत्युमपजयत्येवं विद्वान्’(बृ॰उ॰ १-५-२) इत्यादिश्रुतिभ्यः, ‘बुद्ध्या युक्तो यया पार्थ कर्मबन्धं प्रहास्यसि’ (भ. गी. २। ३९) ‘दूरेण ह्यवरं कर्म बुद्धियोगाद्धनञ्जय’ (भ. गी. २। ४९) इत्यादिस्मृतिभ्यश्च इत्येवं प्राप्ते प्रतिपाद्यते —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नेत्यादिना ।**  
 अविशेषतो यज्ञेनेत्यादि-श्रुतेर् उभयस्यापि कर्मणो विद्याङ्गतेत्याशङ्क्य ब्राह्मणाय दद्यादित्युक्ते विदुषे न तद्धीनायेति विशेषलाभवदिहापीत्याह -  
@@ -212,6 +328,16 @@ Here the pūrvapakshin maintains that only such sacrificial works as are connect
 **एवम् इति ।**  
 केवलस्याग्निहोत्रादेर्धीहेतुत्वाभावान् मोक्षान्वयो नेति प्राप्तम् अनूद्य सिद्धान्तयति -  
 एवम् इति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+अयं भावः-ययोः पुण्यपापयोः अश्लेषविनाशौ, तयोरेव सुहृद्द्विषत्संक्रमणम् । अपेक्षानुसारिआदिति ऽहानौ तूपायनशब्दशेषत्वादिऽत्यत्र निरूपितम् । अतो दायदृष्टान्तेन एतद्विवक्षितं-यथा विदुषानुभोग्यस्य स्थितस्य दायस्यान्यैरुपभोगः, एवं विद्यामाहात्म्यात् विदुषानुपभोग्ययोः पुण्यपापयोः सुहृद्द्विषद्भोग इति, न तु संक्रमणेऽपि तुल्यकालत्वम् । अतो नानुपपत्तिरिति ।
+इति अग्निहोत्राद्यधिकरणम् ।
+
+येषां कर्मणां विद्योपयोग उक्तः, तेषामेव विद्यावैशिष्ट्यचिन्तेति सङ्गतिं द्योतयन् वृत्तं कीर्तयति-समधिगतमिति । विद्यासंयुक्तमेवाग्निहोत्रादीति । ननु, विद्यानां विविदिषोपयुक्तकर्मानङ्गतत्वासंभावात् विद्यासंयुक्तमेवाग्निहोत्रादीति कथमुच्यते । न च विद्यानां कर्मसु सर्वत्रानङ्गत्वेऽद्विविदिषुकर्मस्वपि विद्यानुप्रवेशो भवेदिति वाच्यम् । ऽतन्निर्धारणा नियमऽ इत्यत्र कर्माङ्गत्वता विद्यासु निरासात् । उच्यतेविद्यासंयुक्तानां कर्मणां ऽपयसि हीदं सर्वं प्रतिष्ठितं यच्च प्राणिति यच्च न यदहरेव जुहोति तदहः पुनर्मृत्युमपजयतीऽत्यादिवाक्यैः प्रशंसावगम्यते । ऽप्रस्तोतर्या देवता प्रस्तावमन्वायत्ता तां चेदविद्वान् प्रस्तोष्यसि मूर्धा ते विपतिष्यतीऽत्यादिषु च विद्यारहितानां प्रस्तावादिकर्मणां निन्दावगम्यते । अतो विद्यानां पुनः कर्माङ्गत्वनित्याशङ्का । न च ऽप्रस्तोतर्या देवतेऽत्यास्मिन्नेव सन्दर्भे विद्यारहितानामेव प्रस्तोत्रादीनामार्त्विज्यमुपलभ्यते । ऽयदेव विद्यया करोतीऽत्यादिवाक्ये च ऽतदेव वीर्यवत्तरं भवतीऽति पृथक् फलं च विद्यानामवगम्यत इति कथं कर्माङ्गत्वेति वाच्यम् । नित्येषु कर्मसु तावत् यथाशक्त्यनुष्ठानं तत्र प्रस्तोत्रादीनां विद्वत्त्वाभावात् विद्यानुष्ठानशक्त्यभावेन केवलप्रस्तावादिकर्मसु प्रवृत्तिर्नानुपपन्ना । अत एवोषस्त्यागमनानन्तरं तत उपदेशं लब्ध्वा साङ्गकर्मकरणसम्भवात् तद्रहितकर्मकरणे उपास्तिना शाप उपाक्षिप्तः । वीर्यवत्तरमित्यत्र तरप्प्रत्ययश्च स्वार्थिको भविष्यति अल्पात्तरमित्यादीविव । यदि तु अर्थाधिक्यसम्भवे स्वार्थकता न न्याय्या, तदा सर्वाङ्गोपेतात् कर्मणः फलाधिक्यावश्यम्भावात् यथाशक्ति किञ्चिदङ्गविकात् कर्मणः सर्वाङ्गयुक्तं शक्तस्य कर्म वीर्यवत्तरमिति भविष्यति । न चैवमप्यशक्तस्य विविदिषार्थं केवलकर्मसम्भवात् कथं विविदिषार्थेषु कर्मसु अङ्गावबद्धोपासना नियम इति वाच्यम् । शक्तस्य विद्यानुष्ठाने विविदिषोपयोगिकर्म विद्यायुक्तमेव भविष्यतीति पूर्वपक्षिणोऽभिप्रायः । ऽयदेव विद्ययेऽति वाक्यं न सर्वाङ्गयुक्तकर्मकरणपक्षे विद्यमानं यत्फलाधिक्यं,
+तत्प्रतिपादनपरम् । तस्य न्यायसिद्धतया वाक्यस्यानुवादकतापत्तेः । अतः पृथग्ध्य् प्रतिबन्धः फलमित्यत्रोक्तन्यायेन विद्यानां फलान्तरकथनपरमेव । अतः पृथक् फलत्वान् न कर्माङ्गतोपपद्यते । प्रशंसापि विद्यासंयुक्तस्य कर्मणः प्रतिबन्धराहित्यफलान्तरसम्बन्धादेव । ऽताञ्चेदविद्वान् प्रस्तोष्यसि मूर्धाते विपतिष्यतीतिऽ अविद्वत्तायां शापस्तु उषस्तेः स्वमाहात्म्यप्रकटनार्थ एव शापानन्तरं प्रस्तोत्रादीनां कर्मभ्य उपरमोऽपि शापभयादेव, न तु विद्याभावे कर्म विगुणं भविष्यतीत्यभिप्रायेण । अयं चार्थ उपस्तिचाक्रायणोपाख्यानपर्यालोचनया अवगम्यत एव । अतो न विविदिषार्थे कर्मणि विद्यानियमः ।
+इति यदेवैवाधिकरणम् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -241,12 +367,19 @@ Here the pūrvapakshin maintains that only such sacrificial works as are connect
 To this the Sūtrakāra replies, 'For what with knowledge only.' It is true that works such as the Agnihotra if joined with knowledge are superior to works destitute of knowledge, in the same way as a Brāhmaṇa possessed of knowledge is superior to one devoid of knowledge. Nevertheless works such as the Agnihotra even if not connected with knowledge are not altogether ineffective; for certain scriptural texts declare that such works are, all of them without any difference, causes of knowledge; so e.g. the passage, 'That Self they seek to know through sacrifices.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+It is true that Agnihotra and other rites when associated with meditation are better than the Agnihotra etc. not associated with meditation, just as much as a learned Brāhmaṇa is better than a Brāhmaṇa without learning. Even so, Agnihotra and other rites are not absolutely useless when they are not associated with meditation.
+
+Why?
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदेव विद्ययेति हि। सत्यमेतत् — विद्यासंयुक्तं कर्म अग्निहोत्रादिकं विद्याविहीनात्कर्मणोऽग्निहोत्राद्विशिष्टम् , विद्वानिव ब्राह्मणो विद्याविहीनाद्ब्राह्मणात्; तथापि नात्यन्तमनपेक्षं विद्याविहीनं कर्म अग्निहोत्रादिकम्। कस्मात् ? ‘तमेतमात्मानं यज्ञेन विविदिषन्ति’ इत्यविशेषेण अग्निहोत्रादेर्विद्याहेतुत्वेन श्रुतत्वात् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **सत्यम् इति ।**  
 किं विद्यायुक्तस्य कर्मणो विद्या-हीनाद् अन्तरङ्गत्वमुच्यते किंवा केवलं कर्म विद्या-हेतुर् एव नेति । तत्राद्य्-अमङ्गीकरोति -  
@@ -307,6 +440,13 @@ But, as we understand from scripture that works connected with knowledge are sup
 By no means, we reply. The proper assumption is that the Agnihotra and so on, if accompanied by knowledge, possess a greater capability of originating knowledge and therefore are of superior causal efficiency with regard to the cognition of the Self; while the same works if devoid of knowledge possess no such superiority. We cannot, however, admit that the Agnihotra and similar works which scripture, without making any distinction, declares to subserve knowledge (cp. 'they seek to know through sacrifices') should not subserve it.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Since in the Upaniṣadic text, "They seek to know It through sacrifice" (Bṛ. IV. iv. 22), the rites like Agnihotra etc. are heard of without any reservation as the means of knowledge.
+
+Opponent: Since it is known that Agnihotra etc. when associated with meditation have a distinct advantage over those without meditation, it is but proper to say that Agnihotra etc. when unassociated with meditation are not conducive to knowledge.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु विद्यासंयुक्तस्य अग्निहोत्रादेर्विद्याविहीनाद्विशिष्टत्वावगमात् विद्याविहीनमग्निहोत्रादि आत्मविद्याहेतुत्वेनानपेक्ष्यमेवेति युक्तम् — नैतदेवम्; विद्यासहायस्याग्निहोत्रादेर्विद्यानिमित्तेन सामर्थ्यातिशयेन योगात् आत्मज्ञानं प्रति कश्चित्कारणत्वातिशयो भविष्यति, न तथा विद्याविहीनस्य — इति युक्तं कल्पयितुम्। न तु ‘यज्ञेन विविदिषन्ति’ इत्यत्राविशेषेणात्मज्ञानाङ्गत्वेन श्रुतस्याग्निहोत्रादेरनङ्गत्वं शक्यमभ्युपगन्तुम् ।
@@ -337,9 +477,26 @@ By no means, we reply. The proper assumption is that the Agnihotra and so on, if
 With this our conclusion agrees the scriptural text, 'Whatever he performs with knowledge, faith, and the Upanishad that is more powerful' (Cḥ. Up. I, 1, 10); for this text--in speaking of the greater power of work joined with knowledge and thus proclaiming the superiority of such work with regard to its effect--intimates thereby that work destitute of knowledge possesses some power towards the same effect. By the 'power' of work we understand its capacity of effecting its purpose. We therefore accept as settled the following conclusion: All works of permanent obligation, such as the Agnihotra--whether joined with or devoid of knowledge--which have been performed before the rise of true knowledge, either in the present state of existence or a former one, by a person desirous of release with a view to release; all such works act, according to their several capacities, as means of the extinction of evil desert which obstructs the attainment of Brahman, and thus become causes of such attainment, subserving the more immediate causes such as the hearing of and reflecting on the sacred texts, faith, meditation, devotion, &c. They therefore operate towards the same effect as the knowledge of Brahman.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: That is not so. It is rather proper to think that since Agnihotra etc., when associated with meditation, acquire a certain distinction owing to the presence of meditation, therefore they have just a special efficacy in producing knowledge, while it is not so in the case of mere Agnihotra etc. that are not similarly associated; from that, however, one cannot conclude that Agnihotra etc., heard of in a general way in the text, "They seek to know through sacrifices", as auxiliaries of knowledge, are not their auxiliaries. For the passage which declares, "Whatever one does along with knowledge, faith, and meditation, becomes more efficacious" (Ch. I. i. 10), speaks of the rites like Agnihotra etc. as becoming "more efficacious" in producing their own results when they are associated with their own meditations; it thereby shows that the very same Agnihotra etc. have at least some efficacy in producing their results even when not in association with meditation. The efficacy of a rite consists in its being able to fulfil its own purpose. Hence the conclusion is this: The obligatory rites like Agnihotra etc., both as associated and unassociated with meditation, that were undertaken either in this life or the previous life before the dawn of knowledge, with a view to attaining liberation by one who hankers after it, become the destroyers as far as possible of the accumulated sins that stand in the way of the realization of Brahman. Thus indirectly they become the cause of the realization of Brahman Itself, so that in collaboration with such proximate causes of enlightenment as hearing, reflection, faith, meditation, devotedness, etc., they come to have the same result as the knowledge of Brahman has.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा हि श्रुतिः — ‘यदेव विद्यया करोति श्रद्धयोपनिषदा तदेव वीर्यवत्तरं भवति’ (छा. उ. १। १। १०) इति विद्यासंयुक्तस्य कर्मणोऽग्निहोत्रादेः वीर्यवत्तरत्वाभिधानेन स्वकार्यं प्रति कञ्चिदतिशयं ब्रुवाणा विद्याविहीनस्य तस्यैव तत्प्रयोजनं प्रति वीर्यवत्त्वं दर्शयति। कर्मणश्च वीर्यवत्त्वं तत् , यत्स्वप्रयोजनसाधनप्रसहत्वम्। तस्माद्विद्यासंयुक्तं नित्यमग्निहोत्रादि विद्याविहीनं च उभयमपि मुमुक्षुणा मोक्षप्रयोजनोद्देशेन इह जन्मनि जन्मान्तरे च प्राग्ज्ञानोत्पत्तेः कृतं यत् , तद्यथासामर्थ्यं ब्रह्माधिगमप्रतिबन्धकारणोपात्तदुरितक्षयहेतुत्वद्वारेण ब्रह्माधिगमकारणत्वं प्रतिपद्यमानं श्रवणमननश्रद्धातात्पर्याद्यन्तरङ्गकारणापेक्षं ब्रह्मविद्यया सह एककार्यं भवतीति स्थितम् ॥ १८ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+अनारब्धकार्य एवत्वित्यस्याग्निहोत्रादिनित्यकर्मसु अपवादे दर्शिते तत्प्रसङ्गात् ब्रह्मविद्योपयुक्तेषु कर्मसु शङ्गांनवद्धोपास्तिनियमो निराकृत इति प्रसक्तानुप्रसक्तमधिकरणद्वयं विहाय व्यवहिताधिकरणेन सङ्गतिमाह— अनारब्धकार्ययोरिति । अयमत्र पूर्वपक्षामिप्रायः—विक्षेपांशेनाविद्या प्रारब्धोपयोगितया सत्यपि ब्रह्मसाक्षात्कारे अनुवृत्ता । अतस्तस्या ब्रह्मसाक्षात्कारादपि प्रबलतया न तेन निरासः सम्भवति । नापि निरासकमन्यत् किञ्चिदुपलभ्यते । अतः प्रारब्धक्षपणानन्तरमपि तदंशस्यानुवृत्तत्वात् विद्यायाः कैवल्यहेतुता नोपपद्यते । अपि च येषामनेकजन्मप्रापकं प्रारब्धमस्ति । तेषां जन्मान्तरे ब्रह्मसाक्षात्कारसंस्कारोच्छेदात् तत्र च पापादिकर्मणः यस्यकस्यचित् प्रसक्तस्याश्लेषासम्भवात् पुनरपि जन्मान्तरमिति न मोक्षः प्रारब्धक्षयेऽपि सम्भवति । न चापरोक्षीकृतब्रह्मतत्त्वानां न जन्मान्तरे संस्कारोच्छेद इति वाच्यम् । मरणस्य संस्कारविच्छेदकतया तथाकल्पनानुपपत्तेः । न च ऽतस्य तावदेव चिरमिऽति वाक्येन कैवल्यप्राप्तौ प्रारब्धक्षयावधिकरणान् तथा कल्पनीयमिति वाच्यम् । येषामेव जन्मप्रापकं प्रारब्धं, तदभिप्रायेण तच्छ्रुत्युपपत्तेः । एवं सविशेषोपासकानामपि यदि केनचित्प्रबलेन प्रारब्धेन जन्मान्त रं, तदा तेषामपि संस्कारप्रमोषेण विद्यानुवृत्तेरसम्भवात् न जन्मान्तरेऽपि फलप्राप्तिरिति अमुं पूर्वपक्षाभिप्रायं ऽननु, सत्यपि सम्यग्दर्शनऽ इति, ऽनन्वपरः कर्माशयऽ इति चानूद्य स्वयमेव निराकरिष्यति । प्रथमतस्सिद्धान्तं दर्शयन् सूत्रं योजयति—इतरे त्वारब्धकार्ये इति । अयमत्र परिहाराभिप्रायः—प्रारब्धक्षपणानन्तरम विद्याया निरासको ब्रह्मसाक्षात्कार एव । पूर्वं प्रारब्धरूपप्रतिबन्धकवशेन तस्यानिवर्तकत्वेऽपि प्रतिबन्धकाभावे निवृत्त्युपपत्तेः । नापि येषामनेकजन्मप्रापकं प्रारब्धं, तेषां संस्कारप्रमोषस्सम्भवति । अधिकारिपुरुषाणां संस्काराप्रमोषस्य श्रुतिस्मृतिसिद्धत्वात् । अन्येषामपि विदुषां ज्ञानस्य मुक्तिसाधनताप्रतिपादकशास्त्रानुसारेण संस्काराप्रमोषस्य कल्पनीयत्वात् । यदि हि येषामनेकजन्मप्रापकं प्रारब्धं, तेषां संस्कारप्रमोषेण जन्मान्तरकृतकर्मणां विद्यया नाशाभावात् मुक्तिर्नास्तीति सम्भाव्ये त,तदानेकजन्मप्रापकप्रारब्धसम्भावनया कस्यापि प्रवृत्तिर्न स्यात्। अतो मोक्षशास्त्रसार्थक्याय पूर्वकृतदृढसंस्कारवशात् जन्मान्तरेऽपरिमूषितसंस्कारात् ब्रह्मविदः प्रारब्धक्षये स्वभावसिद्धब्रह्मसाक्षात्कारेण अविद्यालेशं दग्ध्वा सम्पद्यन्ते । एवं सविशेषविदामपि आप्रायणकृतोपासनासम्पन्नसंस्कारदाढर्यात् सहकारिकर्मसामर्थ्याच्च जन्मान्तरे अपरिमूषितस्मृतित्वं द्रष्टव्यम् । ‘तस्य तावदेव चिरं यावन्न विमोक्ष्य’ इति श्रुतिरपि प्रारब्धबलायत्तशरीरविमोक्षो यावन्न भवति, तावानेव विलम्ब इति प्रारब्धक्षयमवधीकरोति । सा नैकशरीरमात्राभिप्राया व्याख्येया इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+वृत्तसङ्कीर्तनेन विचारारम्भमाह - समधिगतमिति ॥ सबीजं संशयमुक्त्वा पूर्वपक्षमाह- विद्यासंयुक्तमेवेति ॥ विद्याविहीनात्कर्मणः सकाशात् विद्यासंयुक्तस्य वीर्यवत्तरत्ववचनात् विशिष्टत्वावगमादित्यर्थः । श्रुतिस्मृति२५ लिङ्गाच्च विशिष्टत्वमाह - यदहरेवेति ॥ मृत्युमधर्मम् । "यदेव विद्यया" इति
+
+प्रकटार्थविवरणम् श्रुतेर्हि बह्लाद्वियासहितस्य वीर्यवत्तरत्वाभिधानेनेतरस्यापि वीर्यवत्तरत्वमव- २५ गम्यते, तस्मात्तदप्यपेक्षितव्यमिति संक्षेपः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

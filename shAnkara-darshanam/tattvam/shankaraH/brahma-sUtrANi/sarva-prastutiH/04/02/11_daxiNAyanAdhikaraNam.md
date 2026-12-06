@@ -15,12 +15,21 @@ title = "११ दक्षिणायनाधिकरणम्"
 20. And for the same reason (the departed soul follows the rays) also during the southern progress of the sun.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And for the same reason (the soul follows the rays) even during the sun's southern course.
+
+अतः For the same reason च and अयने during the sun's course अपि even दक्षिणे southern.
+
+An objection is raised by the opponent that the soul of the knower of Brahman who passes away during the southern course of the sun does not follow the rays to Brahmaloka, as both the Śruti and Smṛti say that only one who dies during the northern course of the sun goes there. Moreover, it is also written that Bhīshma waited for the northern course of the sun to leave the body. This Sūtra says that for the same reason as mentioned in the last Sūtra, i.e. the unreasonableness of making the result of knowledge depend on the accident of death happening at a particular time, the knower of the Saguna Brahman goes to Brahmaloka even if he should die during the southern course of the sun. In the text, "Those who know thus . . . go to light, from light to day, from day to the bright half of the month, and from that to the six months of the northern course of the sun" (Chh. 5. 10. 1), the points in the northern course of the sun do not refer to any division of time but to deities as will be shown under 4. 3. 4. Bhishma's waiting, however, was for upholding approved custom and for showing that on account of his father's boon he could die at will.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अतश्चायनेऽपि दक्षिणे ॥ २० ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 अयने दक्षिणे मृत्वा धीफलं नैत्यथैति वा ॥  
 नैत्युत्तरायणाद्य्-उक्तेर् भीष्मस्यापि प्रतीक्षणात् ॥ २१ ॥  
@@ -29,13 +38,54 @@ title = "११ दक्षिणायनाधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(एकादशे, अयनाधिकरणे - तत्त्वविदो दक्षिणायनेऽपि विद्याफलाधिकरणे सूत्रे - )  
+एकादशाधिकरणमारचयति -  
+अयने दक्षिणे मृत्वा धीफलं नैत्यथैति वा ॥  
+नैत्युत्तरायणाद्युक्तेर्भीष्मस्यापि प्रतीक्षणात् ॥ २१ ॥  
+आतिवाहिकदेवोक्तेर्वरख्यात्यै प्रतीक्षणात् ॥  
+फलैकान्त्याच्च विद्यायाः फलं प्राप्नोत्युपासकः ॥ २२ ॥  
+दक्षिणायने मृतस्योपासकस्य न विद्याफलं ब्रह्मलोकप्राप्तिः सभवति, उत्तरायणस्य ब्रह्मलोकमार्गस्य श्रुतिस्मृत्योः पाठात् । दक्षिणायने मृतस्यापि विद्याफलाङ्गीकारे भीष्मस्योत्तरायणप्रतीक्षणं निरर्थकं स्यात् ॥  
+इति प्राप्ते, ब्रूमः - 'नोत्तरायणशब्देन कालो विवक्षितः किं त्वातिवाहिकदेवता' इति (ब्र० सू० ४ । ३ । ४) वक्ष्यति । भीष्मस्य प्रतीक्षणं तु पितृप्रसादलब्धस्वच्छन्दमरणवरख्यापनाय । यदि कालविशेषमरणापराधेन फलं न प्राप्नुयात् , तर्हि पाक्षिकफला विद्या प्रसज्येत । तस्मात् - दक्षिणायणे मृतोऽपि विद्याफलं प्राप्नोति ॥  
+इति श्रीमत्परमहंसपरिव्राजकाचार्य श्रीभारतीतीर्थमुनिप्रणीतायां वैयासिकन्यायमालायां चतुर्थाध्यायस्य द्वितीयः पादः ॥ २ ॥  
+अत्र पादे आदितः  
+अधिकरणानि ११ १७९  
+सूत्राणि २१ ५१८
+</details>
+
+<details><summary>चित्सुखः - अधिकरणमञ्जरी (यान्त्रिक-पाठः)</summary>
+
+इति चतुर्थस्य द्वितीयः पादः
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+दक्षिणायने प्रेतो विद्वानुत्तरायणदेवताधिष्ठितदेवयानं प्राप्नोति न वेति, तदोत्तरायणदेवतासंभवासंभवाभ्यां संशये, पूर्वातिदेशत्वादुपदेशनानन्तर्यम् ॥
+इति पूर्ववत्पूर्वपक्षसिद्धान्तौ । अधिकाशङ्का तु मरणस्य प्रशस्तस्य प्रसिद्धेरुत्तरायणे । भीष्मेणोद्वीक्षणाच्चास्य तदपेक्ष्यं मृताविति ॥
+प्रशस्तिरतिदेशेनाविदुष्येवेति कल्प्यते । भीष्मस्योद्वीक्षणं चैवमाचारपरिपालनम् ॥
+इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमदनुभवानन्दपूज्यपादशिष्यभगवदमलानन्दविरचिते शास्त्रदर्पणे चतुर्थाध्यायस्य द्वितीयः पादः ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अस्यातिदेशत्वान्न पृथक् सङ्गत्यपेक्षा । अत्र पूर्वपक्षे दक्षिणायने मृतस्य फलाभावादुत्तरायणमरणार्थं यत्नापेक्षा, सिद्धान्ते हेत्वसिद्धेस्तदनपेक्षेति फलभेदः । किं दक्षिणायने मृतो विद्वान् विद्याफलं प्राप्नोति न वेति सन्देहे उत्तरायणप्राश-स्यप्रसिद्धेर्भीष्मस्य तत्प्रतीक्षास्मरणाच्च न प्राप्नोतीति पूर्वः पक्षः । सिद्धान्तस्तु अत एव कालान्तरप्रतीक्षानुपपत्तेः विद्याया नित्यवत्फलसम्बन्धश्रवणाच्च दक्षिणेऽप्ययने मृतो विद्वान् फलं प्राप्नोत्येवेत्यर्थः । प्राशस्त्यप्रसिद्धिरविद्वद्विषया । भीष्मस्य च प्रतीक्षापरिपालनमाचारपरिपालनार्थं पितृप्रसादलब्धस्वेच्छामरणज्ञापनार्थं चेति भावः ।
+ननु ऽयत्र काले त्वनावृत्तिमावृत्तिं चैव योगिनः । प्रयाता यान्ति तं कालं वक्ष्यामि भरतर्षभ!ऽ ॥ (गी. ८-२३) ऽअग्निर्ज्योतिरहः शुक्लः षण्मासा उत्तरायणम्ऽ (गी. ८-२४)
+इति स्मृतिविरोधात् कथं रात्रौ दक्षिणायने वा मृतस्यानावृत्तिः स्यादित्याशङ्कयाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+अतः फलमुद्दिश्य विद्याविधायकशास्त्रान्यथानुपपत्तेरेव दक्षिणेऽयने प्रेतोऽपि विद्वानुत्तरायणायभिमानिदेवताघटितमार्गेण गच्छत्येव । उत्तरायणस्य प्राशस्त्यप्रसिद्धित्वविद्वद्विषया । भीष्मस्योत्तरायणापेक्षाऽपि पितृप्रसादलब्धस्वच्छन्दमृत्युताख्यापनाय ।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 एवं दक्षिणायने मृतो विद्वान् विद्या-फलम् आप्नोति न वेति विद्याया नित्यवत् फल-श्रुतेर् उत्तरायण-प्राशस्त्य-शास्त्राच् च सन्देहे पूर्वोक्त-हेतून् अतिदिशति -  
 अतश्चायने ऽपि दक्षिणे ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 पूर्वाभिर् एव युक्तिभी रात्राव् इव दक्षिणायने ऽपि मृतस्य फल-प्राप्तिर् अविशिष्टेत्याह -  
 अतश् चेति ।  
@@ -71,16 +121,22 @@ For the same reason, viz. because waiting is impossible, and because the fruit o
 अत एव च उदीक्षानुपपत्तेः, अपाक्षिकफलत्वाच्च विद्यायाः, अनियतकालत्वाच्च मृत्योः, दक्षिणायनेऽपि म्रियमाणो विद्वान् प्राप्नोत्येव विद्याफलम् ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अत एवेत्य् उक्त-हेतु-परामर्श इत्याह –  
 अत एव चोदीक्षानुपपत्तेर् इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 सिद्धान्ते हेतु-सिद्धेस् तादृक् प्रयत्नो नातीव फलवान् इत्य् अभिप्रेत्य सिद्धान्तम् आह -  
 अत इति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वस्मिन्नधिकरणे रात्रौ प्रयतस्यापि रश्मिसम्बन्ध उपपद्यत एवं । रात्रावपि सूर्यकिरणसद्भावात् । यदि तु रात्रौ मृतस्य सूर्यकिरणसम्बन्धो नोपेयेत, तदा अथैतैरेव रश्मिभिरूध्वं आक्रमतऽ इति नियमवचनं पीड्येत । यदि तु दिवसप्रतीक्षा स्वीक्रियेत , तदा त्वरावचनम् । यदि तु रात्रौ प्रेतस्य रश्मिसम्बन्धाभावात् विद्याफलं ब्रह्मलोकप्राप्तिर्नास्तीत्युच्येत, तदा विद्यायाः पाक्षिकफलत्वेन मरणकालानिश्रयात् कस्यापि विद्यायां प्रवृत्तिर्न स्यात् , इति न्यायः स्थितः दक्षिणायनमृतेऽपि विदुषि अतिदिश्यते । दक्षिणायनमृतोऽपि विद्वान् रश्मिभिस्सम्बध्य ब्रह्मलोकं गच्छत्येव । नाडीकिरणसम्बन्धस्य यावद्देहभावितया दक्षिणायनेऽपि तस्यानपायात् दक्षिणायनमृतस्याप्युत्तरायणोदीक्षणं तु नोपपद्यते । मार्गप्रतिपत्त्यर्थं त्वरावचनविरोधात् । दक्षिणायनापराधमात्रेणार्चिरादिमार्गप्राप्त्यभावे विद्यायाः पाक्षिकफलत्व-
+प्रसक्त्या कस्यापि प्रवृत्तिर्नस्यादिति विशेषाशङ्कामाह- उत्तरायणेति । ऽदिवसरशुकपक्षश्च उत्तरायणमेवच । मुमूर्षतां प्रशस्तानि विपरीतं तु गर्हितमिऽ तिवचनादित्यर्थः । आपूर्यमाणपक्षादिति । यद्यप्यत्रातिवाहिकाः प्रतिपाद्यन्ते, तथापि तत्तत्कालाभिमानिनीनां देवतानामातिवाहिकत्वं तत्कालमृत्व उपपद्यत इत्याशयः। अत एव ऽयत्र काले त्वनावृत्तिमावृत्तिञ्चैव योगिनः । प्रयाता यान्ति तं कालं वक्ष्यामि भरतर्षभ । इति कालमुपक्रम्यैव ऽअग्निर्ज्योतिरहश्शुक्लष्ण्मासा उत्तरायणम् । ऽतत्र प्रयाता गच्छन्ति ब्रह्म ब्रह्मविदो जनाःऽ । इतिगीतात्त्वचनमुपपद्यते । प्राशस्त्यमसिद्धिरविद्वद्विषयेति । विदुषस्सर्वप्रतिबन्धकनिवृत्त्या फलप्राप्तेरवश्यम्भावित्वात् दिवस इत्यादिवचनमविद्वद्विषयम् । भीष्मस्य मरणाय उत्तरायणप्रतीक्षणमपि यद्भारते प्रतिपादितं, तदविदुषः प्रति तत्प्राशस्त्यप्रतिपादनाय । पितृप्रसादात् भीष्मस्य स्वच्छन्दमरणं भारत एव प्रसिद्धम् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -114,12 +170,17 @@ Bhīshma's waiting for the sun's northern progress was due to his wish of uphold
 And the sense of the scriptural passage quoted will be explained under IV, 3, 4.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Just because of this—because there is no need for waiting, because the result of knowledge is not uncertain, and because the time of death is unpredictable—if a man of knowledge should die during the southward course of the sun, he will get the result of his knowledge all the same. By this aphorism the aphorist demolishes the misconception about the necessity of waiting till the sun starts northward that may arise from the facts that the sanctity of the northern course is well recognized, that Bhīṣma is known to have waited for it, and that the Upaniṣad says, "From the bright fortnight he goes to the six months during which the sun moves northward" (Ch. IV. xv. 5). The well-known sanctity is a fact in relation to the men of ignorance. As for Bhīṣma's waiting for departure during the northern course, it was by way of showing respect to popular sentiment and demonstrating the validity of his father's boon that his death would be at his own command. As for the meaning of the Upaniṣadic text, it will be explained under the aphorism, "These are deities conducting the soul for there are indicatory marks to that effect" (B. S. IV. iii. 4).
+</details>
+
 <details><summary>मूलम्</summary>
 
 उत्तरायणमरणप्राशस्त्यप्रसिद्धेः, भीष्मस्य च प्रतीक्षादर्शनात् , ‘आपूर्यमाणपक्षाद्यान्षडुदङ्ङेति मासाँस्तान्’ (छा. उ. ४। १५। ५) इति च श्रुतेः, अपेक्षितव्यमुत्तरायणम् — इतीमामाशङ्काम् अनेन सूत्रेणापनुदति। प्राशस्त्यप्रसिद्धिः अविद्वद्विषया। भीष्मस्य तूत्तरायणप्रतिपालनम् आचारपरिपालनार्थं पितृप्रसादलब्धस्वच्छन्दमृत्युताख्यापनार्थं च। श्रुतेस्तु अर्थं वक्ष्यति ‘आतिवाहिकास्तल्लिङ्गात्’ (ब्र. सू. ४। ३। ४) इति ॥ २० ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **उत्तरायण-मरण-प्राशस्त्य इति ।**  
 पूर्वपक्ष-बीजम् आह –  
@@ -138,7 +199,36 @@ And the sense of the scriptural passage quoted will be explained under IV, 3, 4.
 तस्माद् अविरोधः ॥ २० ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+अतश्चायनेऽपि दक्षिणे॥२०॥ प्राशस्त्यप्रसिद्धेरविद्वद्विषयत्वेन सङ्कोचे हेतुमाह –  
+**अतःपदपरामृष्टेति ।**  
+प्रतीक्षणमित्यत उपर्यविदुष इति द्वितीयाबहुवचनम्॥२०॥  
+अग्निर्ज्योतिरादीति ।  
+अग्निरर्चिरादिदेवता ज्योतिरादित्यदेवता ।  
+विषयव्यवस्थयेति ।  
+स्मार्तकालविधेर्निर्गुणपुरुषमात्रविवेकचित्तवृत्तिनिरोधात्मकसांख्ययोगविषयत्वेन श्रौतातिवाहिकदेवताविधेः सगुणविद्याविषयत्वेन च व्यवस्थयेत्यर्थः ।  
+अथ तु प्रत्यभिज्ञानमिति ।  
+स्मृतावग्न्यादिशब्दैः श्रौतार्चिरादिदेवतानां प्रत्यभिज्ञानमित्यर्थः॥२१॥  
+इत्येकादशं दक्षिणायनाधिकरणम्॥  
+इति श्रीमत्परमहंसपरिव्राजकश्रीमदनुभवानन्दपूज्यपादशिष्यभगवदमलानन्दविरचिते वेदान्तकल्पतरौ चतुर्थाध्यायस्य द्वितीयः पादः॥२॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+अतश्चायनेऽपि दक्षिणे ॥२०॥  
+**द्वितीयाबहुवचनमिति।**  
+ग्राहयतेर्द्विकर्मकत्वादिति भावः।  
+ज्योतिरादित्यदेवतेति।  
+श्रुतावहरादिभ्यः पश्चादादित्यदेवता तदनुसारेण स्मृतौ पाठक्रमो नादर्तव्य इति भावः।  
+निर्गुणेति।  
+निर्गुणः सत्वरजस्तमोरहितः पुरुषः सांख्योक्तपुरुषः तस्य प्राकृताद् बुद्ध्यादेर्यो विवेकः सांख्योक्तः यश्च योगश्चित्तवृत्तिनिरोध इति योगशास्त्रोक्तो योगः तद्विषयत्वेनेत्यर्थः ॥२०॥२१॥  
+इत्येकादशं दक्षिणायनाधिकरणम् ॥  
+इति श्रीमद्भरद्वाजकुलजलधिकौस्तुभश्रीमदद्वैतविद्याचार्यश्रीविश्वजिद्याजिश्रीरङ्ग- राजाध्वरिवरसूनोरप्पयदीक्षितस्य कृतौ वेदान्तकल्पतरुपरिमले चतुर्थस्याध्यायस्य द्वितीयः पादः ॥ ॥  
+इति चतुर्थस्याध्यायस्योत्क्रान्तिगतिनिरूपणाख्यो द्वितीयः पादः ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 पूर्व-पक्षम् आशङ्क्यापनुदति -  
 उत्तरायणेत्यादिना ।  
@@ -147,7 +237,7 @@ And the sense of the scriptural passage quoted will be explained under IV, 3, 4.
 तथा च देवतायाः सदा सत्त्वाद् विद्यया दक्षिणायन-काले ऽपि तत्-प्राप्तिर् अविरुद्धेति भावः ॥२०॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **उत्तरायणेति ।**  
 पूर्वाधिकरण-न्यायेन सिद्धान्तम् उक्त्वा पूर्वपक्षम् आह -  
@@ -174,6 +264,11 @@ And the sense of the scriptural passage quoted will be explained under IV, 3, 4.
 उत्तरायणस्य मार्ग-पर्वत्वेनापेक्षेणीयत्वं श्रुतम् इत्युक्तं तत्कुतो दक्षिणायने मृतो विद्वान् विद्या-फलम् आप्नुयाद् इत्याशङ्क्याह -  
 श्रुतेस्त्विति ।  
 नहि काल-वादिनी श्रुतिः किं त्वातिवाहिक-देवतार्थेत्यर्थः ॥ २० ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+अत एव च उदीक्षानुपपत्तेः, अपाक्षिकफलत्वाच्च विद्यायाः, अनियतकालत्वाच्च मृत्योः, दक्षिणायनेऽपि म्रियमाणो विद्वान् प्राप्नोत्येव विद्याफलम् । उत्तरायणमरणप्राशस्त्यप्रसिद्धेः भीष्मस्य च प्रतीक्षादर्शनात्, “आपूर्यमाणपक्षाद्यान्षडुदङ्ङेति मासांस्तान्” इति च श्रुतेः अपेक्षितव्यमुत्तरायणम्—इतीमामाशङ्काम् अनेन सूत्रेणापनुदति ; प्राशस्त्यप्रसिद्धिः अविद्वद्विषया; भीष्मस्य प्रतिपालनम् आचारप्रतिपालनार्थं पितृप्रसादलब्धस्वच्छन्दमृत्युताख्यापनार्थं च । श्रुतेस्तु अर्थं वक्ष्यति “आतिवाहिकास्तल्लिङ्गात्” इति ॥ ननु च— “यत्र काले त्वनावृत्तिमावृत्तिं चैव योगिनः । प्रयाता यान्ति तं कालं वक्ष्यामि भरतर्षभ ॥” इति कालप्राधान्येन उपक्रम्य अह्रादिकालविशेषः स्मृतावनावृत्तये नियतः; कथं रात्रौ दक्षिणायने वा प्रयातोऽनावृत्तिं यायात्—इत्यत्रोच्यते— प्रकटार्थविवरणम् अतश्चायनेऽपि दक्षिणे ॥ दिवसमरणनियमाभावोक्तहेतूनुत्तरायणमरणनियमाभावेऽप्यतिदिशति— अत एवेति ॥ पूर्वपक्षमुपन्यस्यति — उत्तरायणेति ॥ अपनो᳙दप्रकारमाह—प्राशस्त्यप्रसिद्धिरिति ॥ फलमुद्दिश्य विद्याविधानान्यथानुपपत्त्या लोकप्रसिद्ध्यादिबाधादुत्तरायणाभिमानिदेवतायाः नित्यत्वेन दक्षिणायनेऽपि मार्गपर्वत्वसंभवात् दक्षिणायनमृतानामपि विद्याफलमस्तीति भावः ॥ स्मृतिबलात्कालनियमं शङ्कते—ननु चेति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -205,7 +300,7 @@ But we have the following Smr̥ti-text, 'At what times the Yogins depart either 
 ननु च ‘यत्र काले त्वनावृत्तिमावृत्तिं चैव योगिनः। प्रयाता यान्ति तं कालं वक्ष्यामि भरतर्षभ’ (भ. गी. ८। २३) इति कालप्राधान्येन उपक्रम्य अहरादिकालविशेषः स्मृतावनावृत्तये नियमितः। कथं रात्रौ दक्षिणायने वा प्रयातोऽनावृत्तिं यायात् — इत्यत्रोच्यते —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 काल एवात्र प्राधान्येनोच्यते नातिवाहिकी देवतेति स्मृतिम् आश्रित्य शङ्कते -  
 नन्व् इति ।
@@ -229,12 +324,35 @@ But we have the following Smr̥ti-text, 'At what times the Yogins depart either 
 21. (These details) are recorded by Smr̥ti with reference to the Yogins; and both (Sāṅkhya and Yoga) are Smr̥ti (only).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And (these times) the Smriti declares with respect to the Yogis; and these two (Yoga and Sânkhya according to which they practise Sâdhanâ) are classed as Smritis (and not Srutis).
+
+योगिनः प्रति With respect to the Yogis च and स्मर्यते the Smriti declares स्मार्ते belonging to the class of Smritis च and एते these two.
+
+In the Gitâ we have passages which declare that persons who die during the day etc. do not return any more to this mortal world. Vide Gitâ 8. 23, 24. On the strength of these texts, the opponent says that the decision of the previous Sutra cannot be correct. This Sutra refutes that objection saying that these details as to time mentioned in the Gitâ apply only to Yogis who practise Sâdhanâ according to Yoga and Sânkhya systems; and these two are Smritis, not Srutis. Hence the limitations as to time mentioned in them do not apply to those who meditate on the Saguna Brahman according to the Sruti texts.
+</details>
+
 <details><summary>मूलम्</summary>
 
 योगिनः प्रति च स्मर्यते स्मार्ते चैते ॥ २१ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+योगिनः स्मार्तविद्योपासकान् प्रत्यय महरादिकालविशेषः स्मर्यते स्मार्तत्वप्रत्यासत्तेः, न श्रौतदहराद्युपासकान् प्रति । ननु योगिनो दहराद्युपासका एव स्मृत्युक्ताः किं न स्युरित्यत आह— स्मार्ते चैते ब्रह्मार्पणबुद्ध्यानुष्ठितं कर्म योगः ऽअनाश्रितः कर्मफलम्ऽ (गी, ६-१) इत्यादिस्मृतेः । धारणापूर्वकाकर्तृत्वानुभवः साङ्गत्वं ऽइन्द्रियाणीन्द्रियार्थेषु वर्तन्त इति धारयन्ऽ (गी. ५-९) इति स्मृतेः । एवं चैते योगसाङ्गत्वे स्मार्ते एव न श्रौते । तथा च श्रुतिस्मृत्योरर्थभेदान्न श्रौतोपास्तिषु कालनियमः । यदि श्रौतार्थप्रत्यभिज्ञया कालशब्दस्तदभिमानिदेवतापरस्तर्ह्यैकार्थ्यमेवेत्यनवद्यम् । तस्माद् विद्वान् सर्वदैव मृतो विद्याफलमाप्नोतीति अतिशोभनम् ॥
+अस्मिन् पाद एकादशाधिकरणानि, सूत्राण्येकविंशतिः ॥
+इत्थमुत्क्रान्ति निरूप्य तत्साध्यं मार्गं निरूपयितुमिमं पादमारभते । पूर्वं यदाकदाचिन्मृतस्यापि फलप्राप्तिरुक्ता । तद्वचेन केनचिन्मार्गेण गतिरिति दृष्टान्तसङ्गत्येदमधिकरणमारभ्यते—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+एते आवृत्त्यनावृत्ती स्मार्ते योगस्मृत्युक्तानुष्ठानफले न तु श्रुत्युक्तविद्याफले । यतःऽयत्र काले त्वनावृत्तिमावृत्तिं चैव योगिनः । प्रयाता यान्ति तं कालं वक्ष्यामि भरतर्षभऽ [ म० गी० ८।२३ ] इत्युपक्रम्य योगानुष्ठानवतः प्रति तदुभयं स्मर्यते । तथा च विषयभेदादविरोधः । चकारात्स्मृतेरप्यहराद्यभिमानिदेवतापरत्वे सुतरामविरोधः । तस्माद्रात्राविव दक्षिणायनेऽपि प्रेतेन विदुषा विद्याफलं लभ्यत एव ।
+(११)
+उत्क्रान्तस्य विदुषो देवयानपथनिरूपणं तृतीयार्थः । तत्र ऽअथैतैरेव रश्मिभिरूर्ध्व आक्रमतेऽ [ छा० ८ ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 स्मार्तीमुपासनां प्रत्ययं स्मार्तः काल-भेद-विनियोगः प्रत्यासत्तेः न तु श्रौतीं प्रतीत्य्-अर्थः ।  
 अत्र यदि स्मृतौ काल-भेद-विधिः श्रुतौ चाग्निज्योतिरादि-विधिस् तत्राग्न्यादीनाम् आति-वाहिकतया विषय-व्यवस्थया विरोधाभाव उक्तः ।  
@@ -242,7 +360,7 @@ But we have the following Smr̥ti-text, 'At what times the Yogins depart either 
 इति श्री-वाचस्पति-मिश्र-विरचिते शारीरक-भाष्य-विभागे भामत्यां चतुर्थस्याध्यायस्य द्वितीयः पादः ॥ २ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 तद् उत्तरत्वेन सूत्रम् अवतारयति -  
 अत्रेति ।
@@ -275,12 +393,19 @@ But, an objection is raised, we have such passages as the following one, 'Fire, 
 Our refutation, we reply, of the claims of Smr̥ti applies only to the contradiction which may arise from the teaching of Smr̥ti regarding the legitimate time of dying. 'I will tell you the time,' &c. In so far as Smr̥ti also mentions Agni and the other divinities which lead on the departed soul, there is no contradiction whatever.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: In the Smṛti the start is made with the verse, "Now I shall tell thee, O thou mightiest of the Bharatas, of the time travelling in which, the Yogins return, (and again of that taking which) they do not return" (Gītā, VIII. 23), and then the special times like day, calculated to lead to cessation from rebirth, are defined in the main; so how can a man departing at night or during the southern course of the sun be freed from rebirth? Vedāntin: As to that, the answer is:
+
+These limitations of time etc. as leading to the cessation of rebirth are mentioned in the Smṛtis for the Yogins. These (paths of Yoga and Sāṁkhyafootnote{Yoga means the performance of the obligatory daily duties like Agnihotra as an offering to God; Sāṁkhya means a feeling of not being the agent of any work (vide Gītā). Both these are different from the Upaniṣadic meditation.} belong to the Smṛtis and not to the Vedas. Thus owing to a difference of the subject-matters and the special qualifications of the people following them, the fixation of time found in the Smṛtis is not to be applied to the Upaniṣadic context. Opponent: The paths of the gods and the manes, just as they are presented in the Upaniṣads, can be recognized as recounted in the Smṛtis as well: "Fire, flame, day-time, the bright fortnight, the six months of the northern passage of the sun. ... Smoke, night-time, the dark fortnight, the six months of the southern passage of the sun" (Gītā, VIII. 24-25). Vedāntin: The answer is that since a promise about the time is made thus in the Smṛti, "I shall tell thee of the time" (Gītā, VIII. 23), therefore the aphorist apprehends a contradiction and so shows how that can be resolved. In reality, there will be no contradiction in the Smṛti as well if there too the gods conducting the souls are meant by those terms (as they are in fact in the Upaniṣads).
+</details>
+
 <details><summary>मूलम्</summary>
 
 योगिनः प्रति च अयम् अहरादिकालविनियोगः अनावृत्तये स्मर्यते। स्मार्ते चैते योगसाङ्ख्ये, न श्रौते। अतो विषयभेदात् प्रमाणविशेषाच्च नास्य स्मार्तस्य कालविनियोगस्य श्रौतेषु विज्ञानेषु अवतारः। ननु ‘अग्निर्ज्योतिरहः शुक्लः षण्मासा उत्तरायणम् ।’ (भ. गी. ८। २४) ‘धूमो रात्रिस्तथा कृष्णः षण्मासा दक्षिणायनम्’ (भ. गी. ८। २५) इति च श्रौतावेतौ देवयानपितृयाणौ प्रत्यभिज्ञायेते स्मृतावपीति, उच्यते — ‘तं कालं वक्ष्यामि’ (भ. गी. ८। २३) इति स्मृतौ कालप्रतिज्ञानात् विरोधमाशङ्क्य अयं परिहारः उक्तः। यदा पुनः स्मृतावपि अग्न्याद्या देवता एव आतिवाहिक्यो गृह्यन्ते, तदा न कश्चिद्विरोध इति ॥ २१ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **योगिन इति ।**  
 श्रौत-दहराद्य्-उपासकस्यास्माभिः कालानपेक्षोक्ता, स्मार्त-योगिनां तु कालापेक्षा स्मृतावुच्यत इत्य् अविरोधम् आह -  
@@ -308,7 +433,7 @@ Our refutation, we reply, of the claims of Smr̥ti applies only to the contradic
 इति चतुर्थस्याध्यायस्योत्क्रान्ति-गति-निरूपणाख्यो द्वितीयः पादः ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **योगिन इति ।**  
 स्मार्तम् उपासनं प्रत्ययं काल-भेद-विनियोगः स्मार्तो ऽभ्युपगम्यते प्रत्यासत्तेर् इति व्याचष्टे -  
@@ -332,6 +457,19 @@ Our refutation, we reply, of the claims of Smr̥ti applies only to the contradic
 काल-भेद-विधि-परत्वम् अङ्गीकृत्य विषय-व्यवस्थोक्ता प्रत्यभिज्ञानेन कालाभिधान-द्वारा देवतोक्तौ श्रुति-स्मृत्योर् एकार्थत्वमेवेति कुतो विरोधशङ्केत्याह -  
 उच्यत इति ।  
 तद् एवं दक्षिणायने मृतस्यापि विदुषो विद्या-फलम् अवश्यम्भावीत्य् अधिकरणार्थम् उपसंहर्तुम् इतीत्य् उक्तम् ॥ २१ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+सूत्रे योगपदं साङ्ख्यपरम् । पातञ्जलशास्त्रोक्तो योग इह योगपेदन विवक्षितः । कपिलोक्तो बुद्धिपुरुषविवेकस्साङ्ख्यपदोदितः । अस्मिन्पक्षे गीताक्वचने योगपदमपि साङ्ख्यस्याप्युपलक्षणम् । तथा च प्रत्यासत्त्या स्मृत्युक्तः कालनियमः स्मृत्युक्तयोगसाङ्ख्यविषय इति द्रष्टव्यः । गीताक्वचनमपि अर्चिराद्यातिवाहिकविषयमिति वक्तुं शङ्कते-नन्विति । अभ्युपेत्यवादत्वं सूत्रस्य दर्शयति-उच्यत इत्यादिना । वास्तविकं गीताक्वचनार्थं स्वयमाह-यदा पुनरिति । अस्मिन्पक्षे यत्र काल इति कालपदेनोपक्रमस्तु आतिवाहिकगणे कालाभिमानिदेवतासत्त्वात्तल्लक्षणार्थ एव । योगपदमपि कर्मोपासनात्मकयोगपरं गीतायां द्रष्टव्यम् ।
+इति अयनाधिकरणम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+योगिनः प्रति च अयमहरादिकालविनियोगोऽनावृत्तये स्मर्यते ; स्मार्ते चैते योगसांख्ये, न श्रौते ; अतो विषयभेदात् प्रमाणविशेषाच्च नास्य स्मार्तस्य कालविनियोगस्य श्रौतेषु विज्ञानेषु अवतारः । ननु— “अग्निर्ज्योतिरहः शुक्लः षण्मासा उत्तरायणम् । धूमो रात्रिस्तथा कृष्णः षण्मासा दक्षिणायनम् ॥” इति च श्रौतावेतौ देवयानपितृयाणौ प्रत्यभिज्ञायेते स्मृतावपीति, उच्यते—“तं कालं वक्ष्यामि” इति स्मृतौ कालप्रतिज्ञानात् विरोध-
+
+योगिनः प्रति च स्मर्यते स्मार्ते चैते ॥ श्रौतदहराद्युपासकस्य अस्माभिः कालनियमो नास्तीत्युक्तम् । स्मृतौ त्वन्यस्यैव कालनियम उच्यते, ततो भिन्नविषयत्वान्न विरोध इत्याह— योगिन इति ॥ ननु योगी दहराद्युपासक एव किं न भवतीत्याशङ्क्याह— स्मार्ते चैत इति ॥ नित्यमग्निहोत्रादीश्वराराधानरूपेणैव यदनुष्ठीयते स योगः । “अनाश्रितः कर्मफलं कार्यं कर्म करोति यः” इति स्मृतेः “इन्द्रियाणीन्द्रियार्थेषु वर्तन्ते” इति धारणापूर्वकोऽकर्तृत्वानुभवः साङ्ख्यमित्यर्थः । श्रुतिस्मृत्योरेकविषयत्वप्रत्यभिज्ञानात् भिन्नविषयत्वं नास्तीत्याह — नन्वग्निरिति ॥ प्रत्यभिज्ञायाः कालप्रतिज्ञाविरोधामाशङ्क्य भिन्नविषयत्वेन सूत्रकारेण परिहारोऽभिहित इत्याह—उच्यत इति ॥ यदा तु स्मृतावपि कालस्य
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -361,7 +499,14 @@ Our refutation, we reply, of the claims of Smr̥ti applies only to the contradic
 चतुर्थाध्यायस्य द्वितीयः पादः ॥
 </details>
 
-<details><summary>तमिऴ्</summary>
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् विवक्षितत्वम्, तदा नास्ति प्रत्यभिज्ञायाः कश्चिद्विरोध इति दक्षिणायनेऽपि मृतः प्राप्नोत्येव विद्याफलमिति भावः ॥ इति श्रीमच्छारीरकमीमांसाभाष्यविवरणे प्रकटार्थे चतुर्थस्याध्यायस्य द्वितीयः पादः समाप्तः
+
+भाष्यम्
+</details>
+
+<details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 நான்காவது அத்யாயத்தில்  
 இரண்டாவது பாதம் முற்றும்.

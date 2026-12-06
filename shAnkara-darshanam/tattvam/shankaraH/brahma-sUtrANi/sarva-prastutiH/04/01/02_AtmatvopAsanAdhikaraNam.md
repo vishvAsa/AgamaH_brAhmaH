@@ -15,12 +15,21 @@ title = "०२ आत्मत्वोपासनाधिकरणम्"
 3. But as the Self (scriptural texts) acknowledge and make us comprehend (the Lord).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+But (the Sruti texts) acknowledge (Brahman) as the self (of the meditator) and also teach others (to realize It as such).
+
+The question whether Brahman is to be comprehended by the individual soul as identical with it or separate from it, is taken up for discussion. The opponent holds that Brahman is to be comprehended as different from the individual soul on account of their essential difference. For one is subject to misery, while the other is not. This Sutra refutes the view and holds that Brahman is to be comprehended as identical with one's self; for in reality the two are identical, the experience of misery etc. by the individual soul—in other words, the Jivahood—being due to the limiting adjunct, the internal organ. (Vide 2. 3. 29 ante.) For instance, the Jâbâlas acknowledge it. "I am indeed Thou, O Lord, and Thou art indeed myself." Other scriptural texts also say the same thing: "I am Brahman" (Brih. 1. 4. 10); "This self is the Brahman" (Mâ. 2). These texts are to be taken in their primary, and not secondary sense, as in, "The mind is Brahman" (Chh. 3. 18. 1), where the text presents the mind as a symbol for contemplation.
+
+Hence we have to meditate on Brahman as being the self.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आत्मेति तूपगच्छन्ति ग्राहयन्ति च ॥ ३ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 ज्ञात्रा स्वान्यतया ब्रह्म ग्राह्यमात्मतयाऽथ वा ॥  
 अन्यत्वेन विजानीयाद्दुःख्यदुःखिविरोधतः ॥ ३ ॥  
@@ -29,15 +38,54 @@ title = "०२ आत्मत्वोपासनाधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(द्वितीये, आत्मत्वेन ब्रह्मणो ग्रहणाधिकरणे सूत्रम् - )  
+द्वितीयाधिकारणमारचयति -  
+ज्ञात्रा स्वान्यतया ब्रह्म ग्राह्यमात्मतयाऽथ वा ॥  
+अन्यत्वेन विजानीयाद्दुःख्यदुःखिविरोधतः ॥ ३ ॥  
+औपाधिको विरोधोऽत आत्मत्वेनैव गृह्यताम् ॥  
+गृह्णन्त्येवं महावाक्यैः स्वशिष्यान्ग्राहयन्ति च ॥ ४ ॥  
+यच्छास्त्रप्रतिपाद्यं ब्रह्म, तज्जीवेन ज्ञात्रा स्वव्यतिरिक्ततया ग्रहीतव्यम् , दुःख्यदुःखिनोर्जीवब्रह्मणोरेकत्वविरोधात् ॥  
+इति प्राप्ते, ब्रूमः - 'वस्तुतो ब्रह्मस्वरूपस्यैव सतो जीवस्यान्तःकरणोपाधिकृतो दुःखित्वादिसंसारधर्मः' इति वियत्पादे (ब्र० सू० अ० २ पा० ३) जीवविचारे प्रपञ्चितम् । अतो वास्तवविरोधाभावादात्मत्वेनैव ब्रह्म गृह्यताम् । अत एव "अहं ब्रह्मास्मि" "अयमात्मा ब्रह्म" इत्यादिमहावाक्यैस्तत्त्वविद आत्मत्वेनैव ब्रह्म गृह्णन्ति । तथा "तत्त्वमसि" इत्यादिमहावाक्यैः स्वशिष्यान्ग्राहयन्त्यपि । तस्मात् - आत्मत्वेनैव ब्रह्म ग्रहीतव्यम् ॥
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यद्यपि तत्त्वम् असीत्याद्याः श्रुतयः संसारिणः परमात्मभावं प्रतिपादयन्ति तथापि तयोर् अपहतपाप्मत्वानपहतपाप्मत्वादि-लक्षण-विरुद्ध-धर्म-संसर्गेण नानत्वस्य विनिश्चयाच् छ्रुतेश् च तत्वम् असीत्यद्याया “मनो ब्रह्म”(छा. उ. ३ । १८ । १) , “आदित्यो ब्रह्म”(छा. उ. ३ । १९ । १) इत्य्-आदिवत्प्रतीकोपदेश-परतयाप्युपपत्तेः प्रतीकोपदेश एवायम् । न च यथा समारोपितं सर्पत्वम् अनूद्य रज्जुत्वं पुरो वर्तिनो द्रव्यस्य विधीयत एवं प्रकाशात्मनो जीव-भावम् अनूद्य परमात्मत्वं विधीयत इति युक्तम् । युक्तं हि पुरोवर्तिनि द्रव्ये द्राघीयसि सामान्य-रूपेणालोचिते विशेष-रूपेणागृहीते विशेषान्तर-समारोपणम् । इह तु प्रकाशात्मनो निर्विशेष-सामान्यस्यापराधीन-प्रकाशस्य नागृहीतम् अस्ति किञ्चिद् रूपम् इति कस्य विशेषस्याग्रहे किं विशेषान्तरं समारोप्यताम् । तस्माद् ब्रह्मणो जीव-भावारोपासम्भवाज्जीवो जीवो ब्रह्म च ब्रह्मेति तत्त्वम् असीति प्रतीकोपदेश एवेति प्राप्तम् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+आत्मेति तूपगच्छन्ति ग्राहयन्ति च॥३॥ ब्रह्मात्मैक्यसाक्षात्काराय श्रवणाद्यावर्तनीयमित्युक्तम्, तत्र ब्रह्मात्मैक्यमेव नास्ति, कस्य साक्षात्काराय श्रवणाद्यावृत्तिरिति प्रत्यवस्थानात्सङ्गतिः । ननु प्रथमे एवाध्याये शब्दादेव प्रमित (व्या.अ.१ पा ३ सू.२४) इत्याद्यधिकरणेषु जीवब्रह्मैक्यस्य श्रुतिभिर्निर्णयाद् गतार्थत्वमित्याशङ्क्य तासामेव श्रुतीनां विरुद्धार्थत्वादुपचरितश्रुतिविषयत्वमाशङ्क्यत इत्याह –
+
+**यद्यपीत्यादिना ।**  
+यद्यप्यविरोधलक्षणे इयं चिन्तोचिता; तथापि महावाक्यार्थविरोधसमाधानस्य समाधावन्तरङ्गत्वादिहानीता ।  
+जीवपरविभागस्याध्यस्तत्वादविरोधमाशङ्क्य स्वप्रकाशस्य भ्रमाधिष्ठानत्वानुपपत्तेरध्यासायोगमाह –  
+न च यथेत्यादिना ।  
+कथं पुनः प्रत्यगात्मनीत्यत्र तु शास्त्रोपक्रमे श्रोतृप्रवृत्त्यर्थमत्रत्य एव न्याय आचार्यैराकृष्टः । द्राघीयसि दीर्घतरे ।  
+नन्वभ्यासे पौनरुक्त्यमेव कथमर्थमुख्यत्वलाभः, तत्राह –  
+अभ्यासे हीति ।  
+अर्थस्य भूयस्त्वमुपादेयत्वातिशयोऽभ्यासे भवति लोकवदित्यर्थः । दवीयो दूरतरम् । न च मानान्तरविरोधादत्राऽप्रामाण्यमिति । पौर्वापर्ये पूर्वदौर्बल्यमिति न्यायेन श्रुतेरेव प्रामाण्यमिति शास्त्रोपक्रमे उक्तमित्यर्थः ।
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+आत्मेति तूपगच्छन्ति ग्राहयन्ति च ॥३॥  
+**कस्य साक्षात्कारायेति।**  
+नित्यापरोक्षो जीवः नित्यपरोक्षस्ततो भिन्न ईश्वरः अतः कस्यापि साक्षात्कारः श्रवणाद्यावृत्तिसाध्यो नास्तीत्यर्थः ॥३॥  
+इति द्वितीयम् आत्मत्वोपासनाधिकरणम् ॥
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 श्रवण-मनन-निदिध्यासनादि-साधनान्यावृत्त्या ऽनुष्ठेयानीत्य् उक्तम् । तत्र निदिध्यासन-काले कथं प्रत्ययावृत्तिः, तत्राह -  
 आत्मेतित्विति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+आत्मेति तूपगच्छन्ति ग्राहयन्ति च ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -66,6 +114,11 @@ title = "०२ आत्मत्वोपासनाधिकरणम्"
 The Sūtrakāra now considers the question whether the highest Self whose characteristics scripture declares is to be understood as the 'I' or as different from me.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The aphorist discusses whether the supreme Self which is possessed of the characteristics as presented in the scriptures is to be realized as identical with oneself or different from oneself.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यः शास्त्रोक्तविशेषणः परमात्मा,  
@@ -74,7 +127,7 @@ The Sūtrakāra now considers the question whether the highest Self whose charac
 — एतद्विचारयति।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **य इति ।**  
 पूर्वत्र ध्यानादेरावृत्तिर् उक्ता तामुपजीव्य तत्त्व-ज्ञानार्थं ध्यानावृत्तिकाले किम् अहं ब्रह्मेति ध्यातव्यम् उत मत्स्वामीश्वर इत्य् ऐक्य-भेदमानाभ्यां संशयम् आह -  
@@ -85,7 +138,7 @@ The Sūtrakāra now considers the question whether the highest Self whose charac
 कथम् इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **य इति ।**  
 यद्यपि शब्दाद् एव प्रमित इत्यादिषु जीव-ब्रह्मैक्यं श्रुतिभिर् उक्तं तथापि तासाम् एव विरुद्धार्थत्वाद् उपचरित-विषयत्वमाशङ्क्यात्र समाधीयते । विरोध-समाधेरविरोधाध्याय-सङ्गतत्वे ऽपि महा-वाक्यार्थ-विरोध-समाधेः समाधाव् अन्तरङ्गत्वाद् इह सङ्गतिर् इति मत्वा विषयोक्ति-पूर्वकम् उभयथा-प्रसिद्धेः संशयम् आह -  
@@ -94,6 +147,11 @@ The Sūtrakāra now considers the question whether the highest Self whose charac
 **कथम् इति ।**  
 संशयाभावाद् अधिकरणम् आक्षिपति -  
 कथम् इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+श्रवणमनननिदिध्यासनादीनि साधनान्यावृत्त्यानुष्ठेयानि इत्युक्तम्; तत्र ध्यानकाले कथं प्रत्ययावृत्तिः कर्तव्येत्येतद्विचारयति — यः शास्त्रोक्तेति ॥ विचारारम्भमाक्षिप्य समाधत्ते—कथं पुनरिति ॥ भेदस्यापि प्रामाणिकत्वं २० मन्यमानस्यायं संशयो युक्त इत्यर्थः । अस्मत्स्वामी परमेश्वर इत्ययमेव प्रत्ययः कार्य इत्याह—नाहमिति ॥ परस्परविरुद्धभूतत्वादेकत्वप्रत्ययोऽशक्यकरण इत्यर्थः। किं च ईश्वरस्य शारीरमात्रत्वं वा शारीरस्य चे षे]श्वरमात्रत्वमिति विक-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -118,6 +176,11 @@ considering that scripture exhibits the term 'Self'
 whose sphere is the inward Self?
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: When the word Self is heard of in the Upaniṣads as referring to the innermost Self, why should any such doubt arise?
+</details>
+
 <details><summary>मूलम्</summary>
 
 > कथं पुनरात्मशब्दे प्रत्यगात्मविषये श्रूयमाणे संशय?  
@@ -125,7 +188,7 @@ whose sphere is the inward Self?
 इति, उच्यते —
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **उच्यत इति ।**  
 भेदश्रुत्य्-अनुग्रहाद् भेद-प्रत्यक्षादि-प्राबल्यम् आलम्ब्य संशय इत्याह -  
@@ -137,7 +200,7 @@ whose sphere is the inward Self?
 नाहम् इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **उच्यत इति ।**  
 आत्म-शब्दस्य मुख्यार्थत्वे सत्यभेद-सिद्धिस् तत्-सिद्धौ च तस्य मुख्यार्थत्व-सिद्धिर् इत्य् अन्योन्याश्रयान् मानान्तर-विरोधाच् च तन्मुख्यार्थत्वासिद्धेस् तद् आलम्बनेन संशयानाक्षेपाद् अधिकरणम् आरभ्यम् इत्य् आह -  
@@ -180,6 +243,11 @@ whose sphere is the inward Self?
 
 This term 'Self'--a reply may be given--may be taken in its primary sense,  
 provided it be possible to view the individual soul and the Lord as non-different;
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: The answer is this: This word "Self" can be taken in its primary sense only if the Self and God be non-different; otherwise it has to be understood in a secondary sense. That is how the aphorist thinks. What should be the conclusion then?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -328,7 +396,7 @@ The pūrvapakshin maintains that the term 'Self is not to be taken as meaning th
 > ततः शास्त्रानर्थक्यम्।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 किञ्च किम् ईश्वरस्य जीव-मात्रत्वम् ऐक्यं जीवस्येश्वर-मात्रत्वं वेति विकल्प्य क्रमेण दूषयति -  
 ईश्वरस्य चेत्यादिना ।
@@ -357,6 +425,11 @@ The pūrvapakshin maintains that the term 'Self is not to be taken as meaning th
 The latter assumption would moreover run counter to perception and the other means of proof.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: It is to be understood as different from 'I' (oneself). For the entity, possessed of such qualities as not being blemished by sin and so on, cannot be understood to be possessed of the opposite qualities; and the entity, possessed of the opposite qualities, cannot be understood to be possessed of the qualities of not being blemished by sin and so on. The entity, possessed of the attributes of being free from sin and so on, is the supreme Lord, while the entity, possessed of the opposite attributes, is the embodied soul. Now, if God becomes identical with the transmigrating soul, God will cease to exist; and as a result, the scriptures will become useless. Similarly if the transmigrating soul becomes God, there will be none to follow the scriptures, which will certainly become useless. This will also contradict such means of proof as common experience.
+</details>
+
 <details><summary>मूलम्</summary>
 
 > संसारिणोऽपि ईश्वरात्मत्वे  
@@ -364,7 +437,7 @@ The latter assumption would moreover run counter to perception and the other mea
 > प्रत्यक्षादि-विरोधश् च।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **संसारिणोऽपीति ।**  
 द्वितीयं प्रत्याह -  
@@ -402,6 +475,11 @@ The latter assumption would moreover run counter to perception and the other mea
 > the answer is that this contemplation may take place,
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: Even though there be difference, one has to resort to the idea of identity on the authority of the scriptures, just as one has to think of Viṣṇu in images etc.
+</details>
+
 <details><summary>मूलम्</summary>
 
 > > अन्यत्वेऽपि तादात्म्य-दर्शनं शास्त्रात् कर्तव्यम् —  
@@ -411,7 +489,7 @@ The latter assumption would moreover run counter to perception and the other mea
 > कामम् एवं भवतु।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अन्यत्वे ऽपीति ।**  
 एकत्व-श्रुति-प्रामाण्यायैक्यध्यानं कार्यम् इति शङ्कते -  
@@ -423,7 +501,7 @@ The latter assumption would moreover run counter to perception and the other mea
 कामम् इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अन्यत्वे ऽपीत्यादिना ।**  
 एकत्वोपदेशानां तर्हि का गतिर् इत्य् आशङ्क्य व्याजेन तद् गतिमाह -  
@@ -432,6 +510,11 @@ The latter assumption would moreover run counter to perception and the other mea
 **न त्विति ।**  
 तादात्म्य-दर्शनाङ्गीकारे नास्ति विप्रतिपत्तिर् इत्य् आशङ्क्याह -  
 न त्विति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् हृष्याह—ईश्वरस्य चेत्यादिना ॥ भेदवादिनापि तत्त्वमस्यादिशास्त्रप्रामाण्यादवश्यं तादात्म्यदर्शनमभ्युपगन्तव्यम् । एवं चेत्तादात्म्यमप्यभ्युपगम्यतामित्याह—अन्यत्वेऽपीति ॥ तादात्म्यदर्शनं भवतु; न प्रमाणविरुद्धं तादात्म्यमित्याह—काममेवमिति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -451,6 +534,11 @@ The latter assumption would moreover run counter to perception and the other mea
 <details><summary>Thibaut</summary>
 
 > but that therefrom we must not conclude that the Lord is the real Self of the transmigrating soul.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: This may well be so if it pleases you; but then you must not lead us to admit that God is the Self of the transmigrating being in the primary sense.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -482,7 +570,7 @@ To all this we make the following reply.
 एवं प्राप्ते, ब्रूमः —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 एकत्व-श्रुतीनां प्राप्तमुपचरितार्थत्वम् अनूद्य सिद्धान्तयति -  
 एवम् इति ।
@@ -511,7 +599,7 @@ The highest Lord must be understood as the Self.
 आत्मेत्येव परमेश्वरः प्रतिपत्तव्यः।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **आत्मेत्येवेति ।**  
 सिद्धान्त-सूत्रं योजयति -  
@@ -526,13 +614,13 @@ The highest Lord must be understood as the Self.
 
 समादाऩम्: आत्मा ऎऩ्ऱे ताऩ् परमेसुवरऩ् अऱियप्पडवेण्डुम्।
 </details>
-</details>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > एवं प्राप्तेऽभिधीयते - श्वेतकेतोर् आत्मैव परमेश्वरः प्रतिपत्तव्यो न तु श्वेतकेतोर् व्यतिरिक्तः परमेश्वरः ।
 >
 > इति भामती।
+</details>
 </details>
 
 स्
@@ -554,7 +642,7 @@ For in a chapter treating of the highest Lord the Jābālas acknowledge him to b
 तथा हि परमेश्वर-प्रक्रियायां जाबाला आत्मत्वेनैव एतम् उपगच्छन्ति —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 आत्मत्वोपगमान्तराणि दर्शयति -  
 तथेति ।  
@@ -642,7 +730,7 @@ Moreover certain Vedānta-texts make us comprehend the Lord as the Self,
 ग्राहयन्ति च आत्मत्वेनैव ईश्वरं वेदान्तवाक्यानि —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 सूत्रावयवमवशिष्टं व्याचष्टे -  
 ग्राहयन्तीति ।
@@ -682,6 +770,11 @@ Moreover certain Vedānta-texts make us comprehend the Lord as the Self,
 <details><summary>Thibaut</summary>
 
 > 'He is thy Self, the ruler within, the immortal' (Br̥. Up. III, 7, 3);
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+To this we (Vedāntins) say that the supreme Lord is of course to be realized as one's Self. Thus it is that the Jābālas, while speaking of the supreme Lord, present Him as identical with the Self in, "O blessed Deity, I indeed am Thee, and Thou indeed art me, O Deity". Similarly also the other texts like "I am Brahman" (Bṛ. I. iv. 10) are to be understood as postulating the identity of the Self with Brahman. As a matter of fact, the Vedic texts make us understand God as our very Self, as for instance, "This is your Self that is within all" (Bṛ. III. iv. 1), "This is the internal Ruler, your own immortal Self" (Bṛ. III. vii. 3), "That is Truth, that is the Self, and That thou art" (Ch. VI. viii. 7).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -744,7 +837,7 @@ and in the second place there is a difference of syntactical form.
 वाक्य-वैरूप्याच् च।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यद् उक्तम् इत्यादिना ।**  
 परोक्तम् अनूद्य दूषयति -  
@@ -811,7 +904,7 @@ it conveys its meaning through a single enunciation
 सकृद् एव तत्र वचनं भवति —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **प्राग् इति ।**  
 अधिकार्य-भावादिरेकत्व-ज्ञानात् पूर्वम् ऊर्ध्वं वेति विकल्प्याद्यं निराह -  
@@ -937,6 +1030,11 @@ Compare e.g.
 > he does not know' (Br̥. Up. I, 4, 10);
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+As for the argument that on the analogy of an image being Viṣṇu, this is only a meditation with the help of an image (which in this case is "I"), that is improper, since that would amount to a figurative interpretation (of the texts about unity). It is also improper because the syntactical forms of the passages are different. Where the intention is that a symbol should have an idea superimposed on it, a sentence occurs only unilaterally, as for instance, "The mind is Brahman" (Ch. III. xviii. 1), "The sun is Brahman" (Ch. III. xix. 1). But here the Upaniṣad says, "I am Thee, and Thou art me". Hence identity is to be understood from this kind of texts that are dissimilar to those dealing with symbols. Moreover, the dualistic conception is condemned, as in, "While he who worships another God thinking, 'He is one, and I am another', does not know" (Bṛ. I. iv. 10), "He goes from death to death who sees difference as it were in It" (Bṛ. IV. iv. 19), "All ousts one who knows it as different from the Self" (Bṛ. IV. v. 7); and there are many other Upaniṣadic texts of this kind which denounce the dualistic conceptions.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा हि —  
@@ -1024,6 +1122,11 @@ things with contrary qualities cannot be identical;
 for this opposition of qualities can be shown to be false.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+It was argued that the two things of opposite characteristics cannot be identical with each other. That is nothing damaging as the reasonable position is that the opposition in characteristics is unreal.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यत् तु उक्तम् — "न विरुद्ध-गुणयोर् अन्योन्यात्मत्व-सम्भव" इति, नायं दोषः,  
@@ -1071,6 +1174,15 @@ For in these matters scripture alone is authoritative,
 <details><summary>Thibaut</summary>
 
 and we, moreover, do not at all admit that scripture teaches the Lord to be the Self of the transmigrating soul,
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+And it is a false argument that God will cease to be so, because one has to accept scriptural authority and because such a position is not held by us. For we do not admit that the scriptures speak of God Himself as the transmigrating soul.
+
+What do you admit then?
+
+We hold that the scriptures aim at establishing the identity of the transmigrating soul with God Himself by removing from the soul all vestiges of transmigration. From this point of view it becomes affirmed that God is possessed of the characteristics of being untouched by sins etc., and that the opposite characteristics of the soul are unreal.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1164,12 +1276,21 @@ Nor is it true that the doctrine of identity would imply that nobody is entitled
 Nor do we mind your objecting that if perception, &c., cease to be valid, scripture itself ceases to be so; for this conclusion is just what we assume. For on the ground of the text, 'Then a father is not a father' up to 'Then the Vedas are not Vedas' (Br̥. Up. IV, 3, 22), we ourselves assume that when knowledge springs up scripture ceases to be valid.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The criticism is also unfounded that no one will be left over to practise the Vedāntic path and that direct perception etc. will be outraged. For the transmigratory state is conceded before enlightenment, and the activities like perception are confined within that state only, because texts as this, "But when to the knower of Brahman everything has become the Self, then what should one see and through what?" (Bṛ. II. iv. 14), point out the absence of perception etc. in the state of enlightenment.
+
+Opponent: In the absence of perception etc. the Vedas also will cease to exist.
+
+Vedāntin: That is no defect, since that position is admitted by us. For according to the texts starting with, "In this state the father is no father" and ending with "The Vedas are no Vedas" (Bṛ. IV. iii. 22), we do admit the absence of the Vedas themselves in the state of enlightenment.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदप्युक्तम् — अधिकार्यभावः प्रत्यक्षादिविरोधश्चेति, तदप्यसत् , प्राक्प्रबोधात् संसारित्वाभ्युपगमात् , तद्विषयत्वाच्च प्रत्यक्षादिव्यवहारस्य। ‘यत्र त्वस्य सर्वमात्मैवाभूत्तत्केन कं पश्येत्’ (बृ. उ. २। ४। १४) इत्यादिना हि प्रबोधे प्रत्यक्षाद्यभावं दर्शयति। प्रत्यक्षाद्यभावे श्रुतेरप्यभावप्रसङ्ग इति चेत् , न, इष्टत्वात्। ‘अत्र पिताऽपिता भवति’ (बृ. उ. ४। ३। २२) इत्युपक्रम्य, ‘वेदा अवेदाः’ (बृ. उ. ४। ३। २२) इति वचनात् इष्यत एव अस्माभिः श्रुतेरप्यभावः प्रबोधे ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **एवम् इत्यादिना ।**  
 अभेद-श्रुतीनां फलवदपूर्वार्थ-तात्पर्येण गौणत्वायोगाद् भेद-श्रुतीनां कल्पित-भेदानुवादित्वात् प्रत्यक्षादेर् अपि तद् विषयत्वाद् बिम्ब-प्रतिबिम्बयोर् इव विरुद्ध-धर्माणां मिथ्यात्वान् मुख्यम् ऐक्यम् इति सिद्धान्ययति -  
@@ -1184,7 +1305,7 @@ Nor do we mind your objecting that if perception, &c., cease to be valid, script
 प्रत्यक्षाद्य्-अभाव इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **प्रत्यक्षादीति ।**  
 श्रुतिश्रद्धालुतया शङ्कते -  
@@ -1193,6 +1314,20 @@ Nor do we mind your objecting that if perception, &c., cease to be valid, script
 **नेष्टत्वाद् इति ।**  
 तत्त्व-ज्ञानाद् ऊर्ध्वं श्रुत्य्-अभावस्येष्टत्वान्नानिष्टापत्तिर् इत्याह -  
 नेष्टत्वाद् इति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वस्मिन्नधिकरणे ब्रह्मप्रतिपत्तिसाधनानि श्रवणादीन्यावर्तनीयानीत्युक्तम् । तत्र प्रतिपत्तिविषयीभूतं ब्रह्मात्राधिकरणे प्रत्यगभिन्नं निर्धार्यत इति सङ्गतिः । ननु, तत्रतत्र प्रत्यगभेदो ब्रह्मणश्श्रुत्या तदविरोधिन्यायेन च प्रतिपादितः । पुनः किमर्थोऽयमारम्भ इति चेत्, उच्यते-शङ्काविशेषनिराकरणार्थोऽयमारम्भः । यदि हि ब्रह्म निर्विशेषानन्दमात्रं जीवस्वरूपं भवेत्, तदा जीवस्य स्वप्रकाशतया सदाभासमानत्वात् तद्रूपं ब्रह्मापि सदायनं विनैव भासेत । न च जीवस्वरूपभूतमपि ब्रह्मावृतत्वान्न भासत इति वाच्यम् । न हि स्वप्रकाशानन्दस्वरूपब्रह्मरूपादन्यज्जीवस्य स्वरूपमस्ति । अतिरिक्तस्वरूपाभ्युपगमे ब्रह्माभेदानुपपत्तेः । ततश्चावरणोपगमे किमपि जीवस्वरूपं न भासेत । भासमानत्वे वा ब्रह्मस्वरूपं नित्यमेव भायात् । अतो जीवब्रह्मणोर्भेदमुपेत्यैव ब्रह्मणो भानं समर्थनीयमिति शङ्का । अयमत्र परिहारः--भासत एवानन्दरूपेण जीवः, परं तु तत्राविद्यादिदोषाणामारोपात् सविशेषमेव तत् भासते, निर्विशेषमात्मतत्त्वं नास्तीति व्यवहारयोग्यं च भवति । अतो निर्विशेषात्मना तदावृतमित्युच्यते । न चाभ्युपगम्यमांनाविद्या ब्रह्मविषया तन्नारोपिता च वक्तव्या । सा च न सम्भवति । प्रकाशमाने वस्तुनि अविद्याविषयत्वानुपपत्तेः अधिष्ठानावरणं विना अविद्यारोपानुपपत्तेश्चेति वाच्यम् । अविद्यारोपस्यानादितया तस्य स्वपरनिर्वाहकत्वेन तदर्थमन्येन केनचित् ब्रह्मस्वरूपावरणस्यानपेक्षितत्वात् । स्वप्रकाशस्फुरणं च नाविद्याविषयत्वविरोधि, अपि तु सामग्रीविशेषजन्यमात्मतत्त्वज्ञानमेव तद्विरोधीति विशदतया प्रथमसूत्र एव प्रतिपादितमिति । एतौ शङ्काविशेषपरिहारौ ऽकस्य पुनरयं प्रबोधऽ इत्यादिशङ्कापरिहारभाष्येण सूचितौ ।
+इति आत्माधिकरणम् ।
+इति प्रतीकाधिकरणम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+सिद्धान्ते सूत्रं व्याचष्टे—आत्मत्येवेति ॥ पराभ्युपगममनूद्य दूषयति— यदुक्तमित्यादिना ॥ वेदसत्यत्वश्रद्धालुः शङ्कते —प्रत्यक्षाद्यभाव इति ॥
+
+अयं दोषो नास्माकम् , वेदस्यापि वस्तुत्वाभावस्येष्टत्वादित्याह—नेष्टत्वादिति॥ तथा हि—न तावद्वर्णमात्रं वेदः, ककारादौ वेदबुद्ध्यभावात्; नापि विभूनां नित्यानां च वर्णानां देशकालक्रमः, कपिः पिकः इति युगपदेकस्य पूर्वापरीभावविरोधात्; न च वस्तुक्रमोऽपि, परोच्चारणोपलभ्योः परस्याप्रत्यक्षत्वात्; न तत्क्रमविशिष्टानां वर्णानां प्रत्यक्षता, समारोपितक्रमविशिष्टानां कल्पितत्वात्; न चोपलक्षणक्रमः, वैशिष्ट्यानुभवविरोधात्, क्रमं[क्रमं विना] कदाचिदपि वेदबुद्ध्यदर्शनाच्चेति । अप्रबोधावस्थायामेव वेदसत्यत्वाभिनिवेशपूर्वको व्यवहारः; प्रबोधे
 </details>
 </details>
 
@@ -1220,19 +1355,42 @@ This also disposes of the objection, urged by some, that a system of non-duality
 Hence we must fix our minds on the Lord as being the Self.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Who is it then that has this unenlightenment?
+
+Vedāntin: We say that it is you yourself who ask thus.
+
+Opponent: Is it not stated by the Upaniṣad that I am God?
+
+Vedāntin: If that is so, you are already an enlightened man, and so nobody has unenlightenment. Hereby is also refuted the criticism of some people who say that the Self becomes associated with a second entity owing to the very presence of nescience, so that non-dualism becomes untenable.footnote{Nescience is indeterminate and hence ceases to exist on the rise of enlightenment.} Hence one should fix one's mind on the Self which is God.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कस्य पुनरयम् अप्रबोध इति चेत् , यस्त्वं पृच्छसि तस्य ते, इति वदामः। ननु अहमीश्वर एवोक्तः श्रुत्या — यद्येवं प्रतिबुद्धोऽसि, नास्ति कस्यचिदप्रबोधः। योऽपि दोषश्चोद्यते कैश्चित् — अविद्यया किल आत्मनः सद्वितीयत्वात् अद्वैतानुपपत्तिरिति, सोऽपि एतेन प्रत्युक्तः। तस्मात् आत्मेत्येव ईश्वरे मनो दधीत ॥ ३ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 एवं प्राप्ते ऽभिधीयते - श्वेत-केतोरात्मैव परमेश्वरः प्रतिपत्तव्यो न तु श्वेत-केतोर् व्यतिरिक्तः परमेश्वरः । भेदे हि गौणत्वापत्तिर् न च मुख्य-सम्भवे गौणत्वं युक्तम् । अपि च प्रतीकोपदेशे सकृद्-वचनं तु प्रतीयते भेद-दर्शन-निन्दा च( ? ) । अभ्यासे हि भूयस्त्वम्-अर्थस्य भवति, नाल्पत्वमतिदवीय एवोपचरितत्वम् । तस्मात् पौर्वापर्यालोचनया श्रुतेस् तावज् जीवस्य परमात्मता वास्तवीत्य् एतत् परता लक्ष्यते । न च मानान्तरवीरोधाद् अत्राप्रामाण्यं श्रुतेः । न च मानान्तर-विरोध इत्यादि तु सर्वम् उपपादितं प्रथमे ऽध्याये । निरंशस्यापि चानाद्य्-अनिर्वाच्याविद्या तद् वासना-समारोपित-विविध-प्रपञ्चात्मनः सांशस्येव कस्यचिद् अंशस्याग्रहणाद् विभ्रम इव परमार्थस् तु न विभ्रमो नाम कश्चिन्न च संसारो नाम । किन्तु सर्वम् एतत् सर्वानुपपत्ति-भाजनत्वेनानिर्वचनीयम् इति युक्तम् उत्पश्यामः । तदनेनाभिसन्धिनोक्तम् –  
 यद्य् एवं प्रतिबद्धो ऽसि नास्ति कस्यचिदप्रतिबोध इति ।  
 अन्येऽप्याहुः “यद्य् अद्वैते न तोषो ऽस्ति मुक्त एवासि सर्वदा” इति । अतिरेहितार्थम् अन्यद् इति ॥ ३ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**न च मानान्तरविरोध इति ।**  
+प्रमाणान्तराणामविद्योपस्थापितव्यावहारिकविषयत्वमध्यासभाष्ये वर्णितमित्यर्थः । आदिशब्देन तत्त्वमस्यादेः संपदादिपरत्वनिरासग्रहणम् ।  
+निरंशस्यापीति ।  
+यथा ह्याकाशस्य तत्तदुपाध्यवच्छेदाद् ग्रहणाग्रहणे, एवमित्यर्थः ।
+
+**यद्यद्वैत इति ।**  
+हे शिष्य अद्वैते द्वैतध्वंसरूपे द्वैतस्य सत्त्वप्रसङ्गाद्यपि न तोषोऽस्ति, तर्हि वस्तुतो द्वैतं नाभूदस्ति भविष्यति, अतोऽप्रसक्तद्वैतस्त्वं मुक्त एवासि सर्वदेत्यर्थः॥३॥  
+इति द्वितीयमात्मत्वोपासनाधिकरणम्॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **नेति ।**  
 वर्णेषु क्रमस्वरयोर् अभावाद् उपलब्ध-ध्वनि-स्थयोर् आरोपो वाच्यस् तथा चारोपित-क्रमस्वर् अविशिष्ट-वर्णात्मक-वेदस्य मिथ्यात्वं दुर्वारम् , वादिनां सत्यत्वाग्रहस्त्वविद्या-विजृम्भित इति वेद-सत्यत्वाभावो न दोष इत्याह -  
@@ -1260,7 +1418,7 @@ Hence we must fix our minds on the Lord as being the Self.
 योऽपीति ॥३॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अत्रेति ।**  
 तद् एव स्पष्टयति -  
@@ -1289,6 +1447,13 @@ Hence we must fix our minds on the Lord as being the Self.
 **तस्माद् इति ॥ ३ ॥**  
 अभेदश्रुतीनां सिद्धे मुख्यार्थत्वे फलितमुपसंहरति -  
 तस्माद् इति ॥ ३ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् तु न तत्र वस्तुबुद्धिरित्युकम्; तत्राविद्यामसहमान आह—कस्य पुनरिति ॥ प्रष्टुरज्ञत्वस्य प्रसिद्धत्वात् तवैव प्रष्टृत्वादज्ञत्वं सिद्धमिति प्रश्नानुपपत्तिमाह— यस्त्वमिति ॥ सर्वज्ञेश्वराभेदान्न ममाज्ञत्वमित्याह—नन्वहमिति ॥ यद्येवं सर्वज्ञेश्वराभेदं प्रतिबुद्धोऽसि, तर्हि नास्ति कस्यचिद्विषयस्य तवाप्रबोध इति प्रश्नानुपपत्तिरित्यर्थः । तस्मात्स्वानुभवसिद्धाप्रबोधाधीन एव प्रमातृत्वादिव्यवहार इति स्थितं यावदविद्यं प्रमाणादिव्यावहारः; प्रबोधे तु तत्र वस्तुबुद्धिर्निवर्तत इति । एतेन न्यायेन चोद्यान्तरमपि चूर्णितम् , सर्वस्यापि भेदस्यावस्तुत्वादित्याह—योऽपि दोष इति ॥ न प्रतीके न हि सः॥ विषयमनूद्योपासनेषु उभयथाभावदर्शनात् संशयमाह—मनो ब्रह्मेत्या-
+
+प्रकटार्थविवरणम्
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

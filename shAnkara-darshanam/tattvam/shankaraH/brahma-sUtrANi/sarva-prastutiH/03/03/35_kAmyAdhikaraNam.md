@@ -15,12 +15,21 @@ title = "३५ काम्याधिकरणम्"
 60. But (vidyās) connected with wishes may, according to one's liking, be cumulated or not; on account of the absence of the former reason.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+But Vidyâs for particular desires may be combined or not according to one's desire on account of the absence of the reason (mentioned in the) previous (Sutra).
+
+काम्याः Vidyâs for particular desires तु but यथाकामम् according to one's desire समुच्चीयेरन् one may combine न वा or not पूर्व-हेतु-अभावात् on account of the absence of the preceding reason
+
+In the last Sutra it was said that any one of the Vidyâs about Brahman should be taken up, and that more than one at a time should not be taken up, because each Vidyâ was quite sufficient and more than one would distract the mind. Now there are various Vidyâs which are practised not for the realization of Brahman, but to yield some particular desire. As, for example, in the Chhândogya 3. 15. 2; 7. 1. 5. The question is whether one is to restrict oneself to only one of these Vidyâs, or can practise more than one at a time. This Sutra says that as the results are different, unlike that of the Brahma Vidyâs, one can take up more than one Vidyâ or not according to one's pleasure.
+</details>
+
 <details><summary>मूलम्</summary>
 
 काम्यास्तु यथाकामं समुच्चीयेरन्न वा पूर्वहेत्वभावात् ॥ ६० ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 प्रतीकेषु विकल्पः स्याद् याथाकाम्येन वा मतिः ॥  
 अहङ्ग्रहेष्व् इवैतेषु साक्षात्कृत्यै विकल्पनम् ॥ ७३ ॥  
@@ -29,12 +38,52 @@ title = "३५ काम्याधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(पञ्चत्रिंशे लौकिकप्रतीकेषु याथाकाम्याधिकरणे सूत्रम् - )  
+पञ्चत्रिंशाधिकरणमारचयति -  
+प्रतीकेषु विकल्पः स्याद्याथाकाम्येन वा मतिः ॥  
+अहङ्ग्रहेष्विवैतेषु साक्षात्कृत्यै विकल्पनम् ॥ ७३ ॥  
+देवो भूत्वेतिवन्नात्र काचित्साक्षात्कृतौ मितिः ॥  
+याथाकाम्यमतोऽमीषां समुच्चयविकल्पयोः ॥ ७४ ॥  
+प्रतीकोपासनेषु पूर्वाधिकरणन्यायः ॥  
+इति प्राप्ते, ब्रूमः - अस्त्यत्र महद्वैषम्यम् । "देवो भूत्वा देवानप्येति" इति 'जीवन्नेव भावनाप्रकर्षवशाद्देवसाक्षात्कारं प्राप्य मृतो देवत्वमुपैति' इति यथाऽहङ्ग्रहेष्ववगम्यते, न तथा प्रतीकेषु साक्षात्कारफलत्वे किञ्चिन्मानमस्ति । साक्षात्करफलत्वभावे च तत्र तत्र प्रोक्ता भोग्यवस्तुप्राप्तयः फलत्वेनाभ्युपगन्तव्याः । तथा च सति भिन्नफलत्वान्नान्यानर्थकत्वम् । विक्षेपशङ्का तु दूरापेता, एकं प्रतीकं केषुचित्क्षणेषूपास्य क्षणान्तरे प्रतीकान्तरोपासने पूर्वोपास्तिजन्यस्यापूर्वस्याविनाशात् । तस्मात् - विकल्पेनैकमेव वा, बहूनि समुच्चित्य वा, याथाकाम्येन प्रतीकमुपासितव्यम् ॥
+</details>
+
+<details><summary>चित्सुखः - अधिकरणमञ्जरी (यान्त्रिक-पाठः)</summary>
+
+अहंग्रहोपासनासु विकल्पोऽनियमेन तु
+अनहंग्रहरूपासु यथाकामं समुच्चयः
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे व्रीह्यादिष्विवानुष्ठाननियमः, सिद्धान्ते फलवशादनियम इति फलभेदः । याश्च प्रतीकोपास्तयो ऽनाम ब्रह्मेत्युपासीतऽ (छा. ७-१-५) इत्यादिकाः, तासु किं विकल्प उत यथाकाममनुष्ठानमिति विशये विकल्प एवेति पूर्वः पक्षः । सिद्धान्तस्तु काम्यास्तु अहष्टद्वारा फलहेतवो विद्या यथाकामं समुच्चीयेरन् वा, न वा समुच्चीयेरन् । कुतः, पूर्वहेतोरविशिष्टफलत्वस्य विकल्पप्रयोजकस्यात्राभावादित्यर्थः ।
+पूर्वे यथा प्रतीकोपास्तीनां स्वतन्त्रत्वाद्यथाकाममनुष्ठानं, न तथेहाङ्गाश्रितोपास्तीनामङ्गतन्त्रत्वादिति प्रत्युदाहरणसङ्गत्येदमाह —
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यासूपासनासु विनोपास्य-साक्षात्-करणमदृष्टेनैव काम्य-साधनं तासां काम्य-दर्श-पौर्ण-मासादिवत्पुरुषेच्छावशेन विकल्प-समुच्चयाव् इति साम्प्रतम् ॥ ६० ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+काम्यास्तु यथाकामं समुच्चीयेरन्न वा पूर्वहेत्वभावात् ॥६०॥  
+प्रतीकोपास्तीनामुपास्तित्वादहंग्रहोपास्तिवद्विकल्पनियममाशङ्क्याहंग्रहासु साक्षात्कारसाधनत्वमुपाधिमाह –
+
+**यास्त्विति ।**  
+यो वायुं दिशां वत्सं वेद स नित्यमवियुक्तवत्सोपासनान्न पुत्ररोदं पुत्रनिमित्तरोदनं करोति जीवत्पुत्रो भवतीत्यर्थः ॥६०॥  
+इति पञ्चत्रिंशं काम्याधिकरणम् ॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+काम्यास्तु यथाकामं समुच्चीयेरन्न वा पूर्वहेत्वभावात् ॥६०॥  
+इति पञ्चत्रिंशं काम्याधिकरणम् ॥
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 अहङ्ग्रहोपास्तीनाम् अनुष्ठान-प्रकारम् उक्त्वा प्रतीकोपास्तीनां तत्-प्रकारम् आह -  
 काम्यास्त्विति ।
@@ -72,19 +121,24 @@ The above Sūtra supplies a counter-instance to the preceding Sūtra.
 We have, on the other hand, vidyās connected with definite wishes; as e.g. Cḥ. Up. III, 15, 2, 'He who knows that the wind is the child of the regions never weeps for his sons;' Cḥ. Up. VII, 1, 5, 'He who meditates on name as Brahman, walks at will as far as name reaches.' In these vidyās which, like actions, effect their own special results by means of their 'unseen' Self, there is no reference to any intuition, and one therefore may, according to one's liking, either cumulate them or not cumulate them; 'on account of the absence of the former reason,' i.e. because there is not the reason for option which was stated in the preceding Sūtra.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The present aphorism is by way of illustrating the opposite of what was stated under, "because their result is the same" (III. iii. 59). In meditations (through symbols) which are undertaken for prosperity etc., as mentioned in such texts as, "One who knows thus that Air is the calf of the directions, does not have to lament for the death of a son" (Ch. III. xv. 2), "He who meditates on names as Brahman, moves about freely at will in all places where names exist" (Ch. VIII. 1. 5), and so on, and which like rites yield their own fruits by being first converted into adṛṣṭa (unseen potential result), there is no expectancy of direct perception. These may be combined or not combined at will, "since the previous reason does not exist", "since the previous reason", viz possession of the same result, "does not exist" here to determine an alternative adoption at will.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अविशिष्टफलत्वादित्यस्य प्रत्युदाहरणम्। यासु पुनः काम्यासु विद्यासु ‘स य एतमेवं वायुं दिशां वत्सं वेद न पुत्ररोदँ रोदिति’ (छा. उ. ३। १५। २) ‘स यो नाम ब्रह्मेत्युपास्ते यावन्नाम्नो गतं तत्रास्य यथाकामचारो भवति’ (छा. उ. ७। १। ५) इति चैवमाद्यासु क्रियावत् अदृष्टेनात्मना आत्मीयं फलं साधयन्तीषु, साक्षात्करणापेक्षा नास्ति; ता यथाकामं समुच्चीयेरन् , न वा समुच्चीयेरन् — पूर्वहेत्वभावात् — पूर्वस्य अविशिष्टफलत्वादित्यस्य विकल्पहेतोः अभावात् ॥ ६० ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 तटस्थोपास्तयो ऽत्र विषयस्तासु किं विकल्प उत यथा-कामम् अनुष्ठानम् इति पूर्ववत् संशये सत्य् उपास्तित्वाविशेषाद् अहङ्ग्रहवद् विकल्प इति प्राप्ताव् अपवादं सिद्धान्तयति -  
 अविशिष्टेति ।  
 स यः कश्चिद् एतं वायुम् एवं गोत्वेन कल्पितानां दिशां वत्सं वेदोपास्ते नासौ पुत्र-मरण-निमित्तं रोदनं रोदिति लभते नित्यम् एव जीवत्पुत्रो भवतीत्यर्थः । अहङ्ग्रह-दृष्टान्ते साक्षात्-कार-द्वारत्वमुपाधिर् इति भावः ॥६०॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अविशिष्टेति ।**  
 अनहङ्ग्रहाण्य-कर्माङ्गावबद्धानि च मनो ब्रह्मेत्य् उपासीतेत्य् एवमादीन्य् अभ्युदय-फलान्य् उपासनानि विषयस्तेषु किं विकल्प-नियमो याथाकाम्यं वेत्य्-उभयोपपत्त्या संशये प्रतीकोपास्तीनाम् उपास्तित्वाद् अहङ्ग्रहोपास्तिवद्विकल्प-नियमे प्राप्ते तद् वैपरीत्यम् आह -  
@@ -100,6 +154,21 @@ We have, on the other hand, vidyās connected with definite wishes; as e.g. Cḥ
 अहङ्ग्रहोपास्तिपु साक्षात्-कार-साधनत्वमुपाधिर् इति मत्वा विशिनष्टि -  
 साक्षाद् इति ।  
 विमतान्युपासनानि यथाकाम्येनानुष्ठेयान्य् अविरुद्ध-भिन्न-फलत्वाच् चित्रा-ज्योतिष्टोमादिवद् इति भावः ॥ ६० ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+उपासनात्वसामान्यात् नामादिषु ब्रह्मदृष्ट्यादिरूपाणामप्युपासनानां विकल्पनियमप्राप्तौ सिद्धान्तमाह—यासु पुनरित्यादिना । न पुत्ररोदं रोदिति पुत्रविपत्तिनिमित्तं रोदनं न प्राप्नोति, पुत्रो दीर्घायुर्भवतीति यावत् ।
+इति यथाकामाधिकरणम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+५ अविशिष्टफलत्वादित्यस्य प्रत्युदाहरणम् । यासु पुनः काम्यासु विद्यासु “स य एतमेवं वायुं दिशां वत्सं वेद न पुत्ररोदं रोदिति” “स यो नाम ब्रह्मेत्युपास्ते यावन्नाम्नो गतं तत्रास्य यथाकामचारो भवति” इति चैवमाद्यासु क्रियावत् अदृष्टेनात्मन आत्मीयं फलं साधयन्तीषु, साक्षात्करणापेक्षा नास्ति; ता यथाकामं समुच्चीयेरन्, न वा १० समुच्चीयेरन्—पूर्वहेत्वभावात्—पूर्वस्य अविशिष्टफलत्वादित्यस्य विकल्पहेतोरभावात् ॥
+
+काम्यास्तु यथाकामं समुच्चीयेरन्न वा पूर्वहेत्वभावात् ॥
+
+अनहङ्गग्रहाणि अकर्माङ्गावबद्धानि उपासनारन विषयः । तेषु किं विकल्प१५ नियमो याथाकाम्यं वेति संशये अहंग्रहोपासनवदुपासनत्वाविशेषात् विकल्पनियमे प्राप्ते तद्वैपरीत्यमाह—अविशिष्टफलत्वादित्यस्येति ॥ स यः कश्चिद्देवं वायुं दिशां गोत्वेन कल्पितानां वत्सं वेद नासौ पुत्रमरणनिमित्तं रोदनं रोदिति लभत इत्यर्थः । एतानि याथाकाम्येनानुष्ठेयान्यविरुद्धविभिन्नफलत्वात् स्वर्गपश्वर्थचित्राज्योतिष्टोमवदित्यर्थः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

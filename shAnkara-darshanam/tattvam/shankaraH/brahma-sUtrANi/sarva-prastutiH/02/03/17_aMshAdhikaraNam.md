@@ -15,16 +15,97 @@ title = "१७ अंशाधिकरणम्"
 43. (The soul is) a part of the Lord, on account of the declarations of difference, and (because) in a different way also some record that (Brahman) is of the nature of slaves, fishers, and so on.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: It was stated earlier that as between the individual soul and God, there exists (a relationship based on) a feeling of one being the favoured and the other the favourer. And such a relationship is seen to subsist in the world between two mutually related entities, as for instance a servant and his master, or a fire and its sparks. Thus when it is admitted that the individual and God are mutually the beneficiary and the benefactor, the question arises, whether their relationship is like that between the master and the servant, or like that between fire and its sparks.
+
+Opponent: When this doubt arises, the conclusion may be either that the relationship is irregular, or since the feeling as between the ruler and the ruled is well known to be of the pattern subsisting between the master and the servant, it must be similar to that here as well.
+
+Vedāntin: Hence the aphorist says, "A part" etc. The individual should be a part of God even as a spark is of fire. The individual is a part only apparently, for the partless Brahman can have no part in the literal sense.
+
+Opponent: Why should not the individual be God Himself on this very ground of partlessness (of God)?
+
+Vedāntin: (No), "because of the mention that they are different". Unless there is some dissimilarity, the statement of difference, as contained in, "He is to be searched for, He is to be sought to be known" (Ch. VIII. vii. 1), "Knowing It alone one becomes a sage" (Bṛ. IV. iv. 22), "He who dwells in the soul and controls the soul from within" (Ś. B. XIV. vi. 7), and similar texts, cannot be justified.
+
+Opponent: This reference to difference fits in more aptly if it be understood to be like that between a master and his servant.
+
+Vedāntin: Hence the aphorist says: "it is mentioned otherwise also" etc. Not that the individual is known merely to be a part from the mention of difference. What else then? The mention is made in other ways also to establish non-difference. Thus the followers of a certain section of the Atharva Veda read in their hymn to Brahman of the identity of Brahman with the Dāśas, Kitavas, and others in, "The Dāśas are Brahman; the Dāsas are Brahman; even these gamblers are but Brahman" etc. The Dāśas are the people known as Kaivartas (fishermen); the Dāsas are those others (i.e. slaves) who surrender their bodies to a master; and (kitavas are) those others who are the gamblers engaged in playing dice; they are all nothing but Brahman. With the help of these illustrations of inferior beings the text shows that all individual souls are Brahman, who have entered into the aggregates of body and organs created by name and form. Similarly elsewhere also, when dealing with Brahman Itself, this very idea is elaborated: "You are woman, you are man, you are a young man or even a maid; you are old tottering about with the help of a stick; having taken birth, you have your face everywhere" (Śv. IV. 3), and "One becomes immortal by knowing that intelligent One who, after having created all the forms and names, (and after having entered there) goes on uttering (i.e. making use of) them" (Tai. Ā. III. xii. 16). This idea finds confirmation from such Vedic texts as, "There is no other witness but Him" (Bṛ. III. vii. 23). And consciousness is common to both God and the individual beings even as heat is to fire and a spark. Thus since both difference and nondifference are known (from texts), it is gathered that the individual is a part.
+
+Why, again, should it be known to be a part?
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(The soul is) part (of the Lord) on account of difference (between the two) being declared and otherwise also (i.e. as non-different from Brahman); for in some (Sâkhâs or recensions of the Vedic texts) (Brahman) is spoken of as being fishermen, knaves, etc.
+
+अंश: Part नानाव्यपदेशात् on account of difference being declared अन्यथा otherwise च and अपि also दाशकितवादित्वम् being fishermen, knaves, etc. अधीयते read एके some (Sâkhâs of the Vedas).
+
+In the last topic it has been shown that the Lord rules the soul. This brings us to the question of the relation between the two. Is it that of master and servant, or as between fire and its sparks? The Sutra says that the relation is as between fire and its sparks, that is, of whole and part. But then, the soul is not actually a part, but a part, as it were—an imagined part, for Brahman cannot have any parts. Why then should it be taken as a part and not identical with the Lord? Because the scriptures declare a difference between them in texts like, "Knowing It alone one becomes a sage" (Brih. 4. 4. 22), "The Ātman is to be seen" (Brih. 2. 4. 5). This difference, however, is spoken of from the empirical standpoint; from the absolute standpoint they are identical. The text, "Brahman is the fishermen, Brahman the slaves, Brahman these knaves," etc. shows that even such humble persons as these are in reality Brahman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अंशो नानाव्यपदेशादन्यथा चापि दाशकितवादित्वमधीयत एके ॥ ४३ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
+
+(सप्तदशे जीवेश्वरव्यवस्थाधिकरणे सूत्राणि - )  
+सप्तदशाधिकरणमारचयति -  
+किं जीवेश्वरसाङ्कर्यं व्यवस्था वा श्रुतिद्वयात् ॥ अभेदभेदविषयात्साङ्कर्यं न निवार्यते ॥ ३४ ॥ अंशोऽवच्छिन्न आभास इत्यौपाधिककल्पनैः ॥ जीवेशयोर्व्यवस्था स्याज्जीवानां च परस्परम् ॥ ३५ ॥  
+"तत्त्वमसि" इत्यादिश्रुतिर्जीवेशयोरभेदं प्रतिपादयति । "आत्मा वा अरे द्रष्टव्यः" इत्यादिना द्रष्टृद्रष्टव्यरूपेण भेदः प्रतीयते । तथाच सति भेदश्रुतिबलात् 'जीवो नास्ति' इत्यपलपितुमशक्यम् । अभेदश्रुत्या चेश्वरात्पृथक्त्वेन व्यवस्थापयितुं न शक्यते । तस्माद्विद्यमानस्य जीवस्येश्वरेण साङ्कर्यं दुर्वारम् । परस्परं च जीवानामीश्वरादभेदद्वारा साङ्कर्यमानुषङ्गिकम् । तस्मात् - ब्रह्मवादिनो न जगद्व्यवस्था ॥  
+इति प्राप्ते, ब्रूमः - यद्यपि - गोमहिषवज्जीवेश्वरयोरत्यन्तभेदो वास्तवो नास्ति । तथाऽपि व्यवहारदशायामुपाधिकल्पितं भेदमाश्रित्य शास्त्राणित्रेधा जीवं निरूपयन्ति -  
+"ममैवांशो जीवलोके जीवभूतः सनातनः" ।  
+इत्यंशत्वमवगम्यते । "स समानः सन्नुभौ लोकावनुसञ्चरति" इति श्रुतौ विज्ञानमयस्य जीवस्य विज्ञानशब्दवाच्यया बुद्ध्या समानपरिमाणनिर्देशाद्घटाकाशवदवच्छिन्नत्वं प्रतीयते -  
+"एक एव तु भूतात्मा भूते भूते व्यवस्थितः ।  
+एकधा बहुधा चैव दृश्यते जलचन्द्रवत्" ।  
+इत्याभासत्वमवगम्यते तस्मात्सुलभैव ब्रह्मवादिनो जीवेश्वरव्यवस्था । जीवानां च परस्परमनेकजलपात्रस्थबहुसूर्यप्रतिबिम्बवद्व्यवहारव्यवस्था सुतरामुपपद्यते । तस्मात् - न कोऽपि दोषः - इति सिद्धम् ॥  
+इति श्रीमत्परमहंसपरिव्राजकाचार्य श्रीभारतीतीर्थमुनिप्रणीतायां वैयासिकन्यायमालायां द्वितीयाध्यायस्य तृतीयः पादः ॥ ३ ॥  
+अत्र पादे आदितः  
+अधिकरणानि १७ ७८  
+सूत्राणि ५३ ३७०
+</details>
+
+<details><summary>चित्सुखः - अधिकरणमञ्जरी (यान्त्रिक-पाठः)</summary>
+
+इति द्वितीयस्य तृतीयः पादः
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+ऽसोऽन्वेष्टव्यः स विजिज्ञासितव्यःऽ ऽय आत्मनि तिष्ठन्नात्मानमन्तरो यमयतिऽ इत्यादिज्ञातृज्ञेयत्वनियन्तृनियम्यत्वादिश्रुतिभिः जीवेश्वरयोः भेदः प्रतीयते; ऽब्रह्मदाशा ब्रह्मदासाःऽ इत्यादिश्रुतेरभेदः; तथा—ऽपादोऽस्य सर्वा भूतानिऽ इति श्रुतम्; ऽममैवांशो जीवःऽ इति च स्मर्यते; तत्र
+जीवब्रह्मभेदाभेदश्रुतीनां विरोधः। पूर्वत्र जीवनियन्ता ईश्वर इत्युक्तम्, इदानीमीश्वरमाक्षिपन्नेकदेशी श्रुतीनामविरोधं च वदन्प्रत्यवतिष्ठते—
+अभेदं भेदगीर्बाधाद्भेदेऽभेदश्रुतेर्हतः। भेदाभेदविरोधाच्च नेश्वरोऽस्तीति मन्महे ॥
+जीवब्रह्माभेदे ईशित्रीशितव्यादिश्रुतिविरोधः; भेदे च ऽब्रह्मदाशाःऽ इत्याद्यभेदश्रुतिविरोधः। न च भेदाभेदश्रुतिवशात् अंशत्वश्रुतिस्मृतिभ्यां च जीवो ब्रह्मांश इति युक्तम्; अंशित्वे ब्रह्मणः कार्यत्वापातात्। अंशभूतजीवदुःखानां च अंशिब्रह्मण्यापत्तेः—देवदत्त इव पादादिदुःखानाम्। भेदाभेदयोश्चैकत्र विरोधात् । न चैवं ब्रह्मैव सत्, असन्तस्तु जीवा इति युक्तम्; तथा सति मुक्तसंसारिविभागस्य अनुज्ञापरिहारविभागानां च विलोपप्रसङ्गात्। तस्माज्जीवा एव सन्तः, न ब्रह्म; एकत्वश्रुतयस्तु जातिदेशकालप्रयुक्ताभेदोपचारात् इति प्राप्ते, अभिधीयते—
+अप्राप्तेः प्रक्रमादेश्च वेदान्तैर्ब्रह्म मीयते । तस्यैव प्रतिबिम्बत्वाज्जीवानां स्याद्व्यवस्थितिः ॥
+प्रमाणान्तरागम्यत्वाद्ब्रह्मणः, तस्मिन्नेव वेदान्तानां प्रक्रममध्योपसंहारप्रसङ्गात् लोकप्राप्तजीवानुवादेन तस्य ब्रह्मैक्यं ते प्रतिपादयन्ति । जीवानां च ब्रह्मप्रतिबिम्बत्वात्सुखदुःखबन्धमोक्षादिव्यवस्था उपपद्यन्ते; प्रतिबिम्बाशुद्धावपि बिम्बशुद्धिवत् जीवानां संसारित्वेऽपि ब्रह्म न संसारि इष्यते ॥
+इति श्रीमत्परमहंसपरिव्राजकाचार्य श्रीमदनुभवानन्दपूज्यपादशिष्यभगवदमलानन्दविरचिते शास्त्रदर्पणे द्वितीयाध्यायस्य तृतीयः पादः ॥
+
+‘एष ह्येव साधु कर्म कारयति तं यमेभ्यो लोकेभ्य उन्निनीषते’ इत्यादिश्रुतीनाम् ‘यजेत’ इत्यादिश्रुतीनां च विरोधसंदेहे, औपाधिक एव कर्तृत्वे प्रवर्तकविचारणात्संगतिः । एकदेश्याह— रागत्प्रवृत्तेः पापानामीशानुज्ञाविरो च्रोwद् : । विधिश्रुत्यर्थवत्त्वाच्च न जीवं प्रेरयेत्परः ॥ स्वत एव रागद्वेषाभ्यां प्रवर्तमानस्य जीवस्य नेश्वरापेक्षा । सुखदुःखवैषम्यं च सृजत ईश्वरस्य पक्षपातापातः । न च कर्मापेक्षत्वाददोषः, कर्मणामपि तत्कारितत्वात् । पापकर्मणि कारुणिकस्य स्वतन्त्रस्य प्रेरकत्वायोगात्; ईश्वराधीनप्रवृत्तौ च जीवे विधिप्रतिषेधवैयर्थ्यम् । न हि बलवदनिलनुद्यमाने नरे विध्याद्यर्थवत्ता । तस्मात् ‘एष ह्येव’ इत्यादिश्रुतयः समस्तविधिनिषेधश्रुतिविरोधाल्लोकविरोधाच्च ऐश्वर्यप्रशंसापरा नेया इति प्राप्ते, अभिधीयते—
+ऽएष हिऽ इत्यादिश्रुतयस्तावत् जीवकर्तृत्वमीश्वराधीनमाहुः; तदसति बाधके न प्रशंसामात्रं युक्तम् । न च रागादिभ्यः प्रवृत्तिसिद्धौ ईश्वरकल्पनानुपपत्तिर्बाधिका, ईश्वरप्रवर्तकत्वस्य श्रुतिसिद्धत्वेनाकल्प्यत्वात् । दृष्टकारणक्लृप्तौ हि केवलव्यतिरेकापेक्षा । अन्यथा विषयेन्द्रियसंप्रयोगात्सुखाद्युत्पत्तौ धर्मादिवैयर्थ्यापातात् । न च ईश्वरप्रेर्यत्वे जन्तूनामशुभकर्मानुपपत्तिर्बाधिका, पूर्वपूर्वक़ताशुभवशादिदानीमशुभकर्मणि प्रेरकत्वोपपत्तेः ईश्वरस्य माध्यस्थ्याव्याघातात् । न च ईश्वरतन्त्रस्य जीवस्य विधिनिषेधवैयर्थ्यापत्तिर्बाधिका; विधिनिषेधप्रमितयोरिष्टानिष्टसाधनयोः रागद्वेषोपसंहारमुखेन ईश्वरस्य प्रेरकत्वात् ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र ऽतत्त्वमस्याऽद्यभेदश्रुतिजातस्य ऽय आत्मनि तिष्ठन्ऽ इत्यादिभेदश्रुतिजातेन विरोधोऽस्ति न वेति सन्देहे जीवेश्वरयोः पूर्वोक्तोपकार्योपकारकभावस्य स्वामिभृत्यवद् भेदाधीनस्वगन्धसापेक्षत्वाद् भेदश्रुतिजातेन विरोधोऽस्तीति पूर्वः पक्षः । सिद्धान्तस्तु जीव ईश्वरस्यांश इवांशो न तु स्वाभाविकांशः तस्य ऽनिष्कलम्ऽ (श्वे. ६-१९) इत्यादिनिरंशत्वश्रवणात् । अतः काल्पितांशो जीवः । कुतः पुनर्जीवेश्वरयोरंशांशिभावः, ऽय आत्मनि तिष्ठन्ऽइत्यादिना तयोर्नानाव्यपदेशान्नानात्वस्य व्यपदेशाद्, अन्यथा चाप्यनानात्वस्यापि व्यपदेशात् । तथा हि—एके शाखिन आथर्वणिकाः ऽब्रह्म दाशा ब्रह्म दासा ब्रह्मैवेमे कितवाऽ इति दाशकितवादित्वमधीयते । दाशाः कैवर्ताः, दासा भृत्याः, कितवा द्यूतकृतः तद्भावमामनन्तीत्यतो नानात्वस्याभेदस्य च व्यपदेशः । तत्र भेदवादिश्रुतिजातस्य प्रत्यक्षसिद्धभेदानुवादेनाभेदपरत्वात् काल्पितभेदवानंशो जीव इति ।
+किञ्च—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+नानाव्यपदेशं लौकिकभेदव्यवहारमपेक्ष्य जीवोऽशो नियम्यत्वादिभेदवाञ्श्रुतावुक्तो न तु तात्पर्यतः । चस्त्वर्थोऽपिरेवार्थः । एक आथर्वणिकाद्यस्त्वन्यथैव लोकानवगतसप्रयोजनत्वेन तात्पर्यवन्तं ब्रह्मणि दाशकितवाद्यभेदमूक्तश्रुत्याऽधीयते । तथा च भेदश्रुतिरतात्त्विकभेदानुवादमात्रमभेदश्रुतिस्तु तात्त्विकाभेदतात्पर्यवतीति न विरोधः । उक्तश्रुतौ दाशाः कैवर्ता दासाः सेवकाः कितवा द्यूतकराः । हीनजीवाभेदप्रदर्शनं जीवमात्रभेदसूचनाय । अत एव ऽ त्वं स्त्री त्वं पुमान् ऽ [ श्वे० ४ । ३ ] इत्यादिश्रुतिः ।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 जीवात्मन्यारोपितं कर्तृत्वम् ईश्वरायत्तमित्य् उक्तम् ।  
 इदानीं निर्धारित-योग्यत्वस्य तस्य ब्रह्मैक्यं साधयति -  
 अंश इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् मित्यादिना ॥ पूर्वोक्तदोषप्रसङ्गेति ॥ वैषम्यनैर्घृण्यादिप्रसङ्गेनेत्यर्थः । इदमधिकरणं वाचस्पतेर्दुर्योजम्, यतःप्रेरकत्वे परेशस्य जीवस्य भ्रान्तिकर्तृता । जीवभ्रान्त्या परेशस्य प्रेरकत्वं सुदुर्घटम् ॥ अंशो नानाव्यपदेशादन्यथा चापि दाशकितवादित्वमधीयत एके ॥ वृत्तं सङ्कीर्त्य संशयपूर्वपक्षौ दर्शयति-जीवेश्वरयोरित्यादिना ॥ सूत्रं योजयति-जीव ईश्वरस्येति ॥ न केवलं श्रुतिभ्य एवमेवावगमः,
 </details>
 </details>
 
@@ -37,6 +118,15 @@ title = "१७ अंशाधिकरणम्"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And on account of (the Sruti) teaching (its) wandering about.
+
+विहार-उपदेशात् On account of the Sruti teaching wandering about.
+
+“It, taking the organs, moves about as it pleases in its own body” (Brih. 2. 1. 18). This text which describes the wandering of the soul in the dream state clearly shows that it is an agent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -85,7 +175,7 @@ The pūrvapakshin maintains that either the matter is to be considered as undete
 जीवेश्वरयोरुपकार्योपकारकभाव उक्तः। स च सम्बद्धयोरेव लोके दृष्टः — यथा स्वामिभृत्ययोः, यथा वा अग्निविस्फुलिङ्गयोः। ततश्च जीवेश्वरयोरप्युपकार्योपकारकभावाभ्युपगमात् किं स्वामिभृत्यवत्सम्बन्धः, आहोस्विदग्निविस्फुलिङ्गवत् इत्यस्यां विचिकित्सायाम् अनियमो वा प्राप्नोति, अथवा स्वामिभृत्यप्रकारेष्वेव ईशित्रीशितव्यभावस्य प्रसिद्धत्वात्तद्विध एव सम्बन्ध इति प्राप्नोति ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **जीवेश्वरयोर् इति ।**  
 अवान्तर-सङ्गतिम् आह  
@@ -121,7 +211,71 @@ The pūrvapakshin maintains that either the matter is to be considered as undete
 एवम् अविद्योपधान-विगमे जीवे ब्रह्म-भाव इति सिद्धं जीवो ब्रह्मांश इव तत्-तन्त्रतया न त्वंश इति तात्पर्यार्थः ॥ ४३ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+अंशो नानाव्यपदेशादन्यथा चापि दाशकितवादित्वमधीयत एके॥४३॥ जीवब्रह्मभेदाभेदश्रुतिविरोधसंदेहे पूर्वत्र जीवनियन्तेश्वर इत्युक्तम् , इदानीं स ईश्वर आक्षिप्य समर्थ्यत इति संगतिमाहेति दर्शयति –
+
+**अवान्तरेति ।**  
+भाष्ये स्वामिभृत्यवत् संबन्ध इति न पूर्वपक्ष उक्तः , तथा सति तद्वन्नियन्तृनियन्तव्यत्वसंभवात्पूर्वोक्ताक्षेपरूपसंगत्यसिद्धेरतो विरोधैकशृङ्गप्रदर्शनम् । अत एव टीकाकारो न ब्रह्मैकमद्वयमिति ब्रह्माभावेन पूर्वपक्षमुपसंहरिष्यति।  
+जीवेश्वरयोरुपकार्योपकारकभावाभ्युपगमादिति भाष्ये उत्पाद्योत्पादकत्वमुक्तमिति भ्रमं व्युदस्यति –  
+उपकार्येति ।  
+निश्चयहेत्वाभासेति ।  
+अभेदश्रुतिषु सतीषु भेदो निश्चेतुं न शक्यते इत्याभासत्वमत एकं शृङ्गं दर्शितमित्यर्थः ।  
+विरोधोद्धाटनाय शृङ्गान्तरं दर्शयति –  
+न च ब्रह्मेति ।  
+भेदे इति च्छेदः ।  
+उभयीनां श्रुतीनामविरोधमाशङ्क्याह –  
+न चैताभिरिति ।  
+न च युज्यत इत्युपरितनेनान्वयः ।  
+ननु जीवनामीश्वरांशत्वसिद्धावपि नेश्वरस्य जीवनियन्तृत्वं , चेतनत्वेन जीवैरविशेषादित्याशङ्क्याह –  
+निरतिशयेति ।  
+अधिष्ठानेऽतिशयानाधायिन्यो जीवाश्रया अविद्या निरतिशयाः ताभिर्विषयीकृतत्वाद् ब्रह्मणस्ता उपाधितयोक्ताः , निरतिशया उपाधिसंपत् सा यस्य स विभूतियोगस्तथोक्तः । विभूतेरनवच्छिन्नरूपस्य योगो घटकं तेनेत्यर्थः ।  
+अविरोधवाद्याह –  
+तस्मादिति ।  
+यदुक्तमीशित्रीशिक्तव्यभावश्चत्यादि तत्राह –
+
+**तत्र भेद इति ।**  
+प्रमेयापूर्वत्वलक्षणतात्पर्यलिङ्गादद्वैतश्रुतिर्बलीयसीत्युक्त्वोपक्रमाद्यैकरूप्यादपीत्याह –  
+येन चेति ।  
+यदुक्तं ब्रह्मभावं गतस्य समस्तजीवगतवेदनाप्रसङ्ग इति।  
+तत्राह –
+
+**यथा च दर्पणापनय इति ।**  
+दर्पणस्यापगमे तत्रत्यं मुखप्रतिबिम्बं बिम्बभावेनावतिष्ठते , न तु प्रतिबिम्बान्तररूपेण ; यद्यपि बिम्बात्मतामापन्नं तत्र तद्रूपेण कृपाणे प्रतिबिम्बितं ; तथापि बिम्बप्रतिबिम्बयोरवदातत्वश्यामत्वादिव्यवस्थानात्तद्धर्मसांकर्यमित्यर्थः । दार्ष्टान्तिकमाह – एवमिति॥४३॥४४॥४५॥४६॥ ॥ जीवे ब्रह्मभाव एव न जीवान्तरापत्तिरित्यर्थः ।  
+भाष्योदाहृतस्मृतौ सप्तदशकपदं व्याचष्टे –  
+सप्तदशेति ।  
+निश्चयः संशयश्चेति वृत्तिभेदमात्रेण॥४७॥  
+ननु प्रवर्तयितुः स्वामिनोऽभिमतोपाय इति मत्वा प्रवृत्ते भृत्ये पुनरहिताशङ्क्या सहसा निवृत्तौ स्वामिनोऽनुज्ञा प्रवृत्तप्रवर्तनी , सा च प्रवर्तयितुः स्वामिनोऽभिप्रायानुरोधिनी न वेदे संभवति , तत्कथमनुज्ञेति सूत्रनिर्देशस्तत्राह –  
+विधिरिति ।  
+क्रत्वर्थायामिति ।  
+क्रत्वर्थग्रहणं पुरुषार्थे फलकामनया सामान्यतः प्रवृत्तस्त प्रवर्तको विधिरनुज्ञापि स्यादिति शङ्कां वारयितुम् ।  
+अपि च पुरुषार्थेऽपि सामान्यतः प्रवर्ततां गोदोहनादिसाधनविशेषनियमे पश्वाद्यर्थीविधितः प्रागप्रवृत्त इति नानुज्ञा संभवतीत्याह –  
+पुरुषार्थेऽपीति ।  
+ननु विपरीतप्रत्ययस्य कथं देहाद्यात्मसंबन्धत्वं तस्यात्ममात्रनिष्ठत्वादत आह –  
+अस्यामिति ।  
+भ्रान्तविषयमिथ्यातादात्म्यं संबन्ध इति कथयितुं भाष्ये विपरीतप्रत्ययोत्पत्तिरुक्ता इत्यर्थः । यदि देहात्मनोर्मिथ्या तादात्म्यं संबन्धस्तर्हि देहव्यतिरेकज्ञस्य स नास्तीति देहसंबन्धनिमित्तविधिनिषेधौ ब्रह्मविद इव न स्ताम् ।  
+न चानिष्टप्रसङ्गः ; देहव्यतिरेकविद एव नियोज्यत्वादित्याह –  
+व्यतिरेकदर्शिन एवेति ।  
+अस्थिस्नायुमज्जात्वङ्मांसशोणितानि षट् कोशाः । तत्कृतं षाट्कौशिकं स्थूलशरीरम् । तन्मात्रविवेकिनोऽपि सूक्ष्मदेहविवेकाभावान्न देहसंबन्धाभाव इति विधिगोचरता । निष्प्रपञ्चब्रह्मात्मतासाक्षात्कारिणस्तु न विधिगोचरता । न च यथेष्टचेष्टा ; तथाविधाभिमानाभावादित्यर्थः । अभिमानाभासस्तु न स्वैरचेष्टाहेतुः , तत्त्वबोधाग्निदग्धत्वादित्यर्थः । उक्तं हि वार्तिककारैः - उत्पन्नात्मप्रबोधानामात्माविद्या तदुद्भवम् । सम्यग्ज्ञानाग्निना नित्यं दह्यमानं प्रजायते॥४८॥४९॥ भाष्ये साक्षात्प्रत्येकमात्मनः सुखादिसंबन्धमङ्गीकृत्य सर्वेषां तदीयसुखादिसंबन्धश्च आपादितः ।  
+तत्र निर्विशेषस्य न संबन्धोऽपीत्याह –
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+अंशो नानाव्यपदेशादन्यथा चापि दाशकितवादित्वमधीयत एके ॥ ४३॥ निरतिशयोपाधिसंपद्विभूतियोगादित्यस्य सकलाविद्योपाधिसम्बन्धादित्यर्थः प्रतीयते सोऽर्थो न युक्तः जीवानामेवाविद्याश्रयत्वाद् ब्रह्मणस्तदनाश्रयत्वादित्या-शङ्क्यान्यथा व्याचष्टे-
+
+**अधिष्ठानेति ।**  
+अनेनाधिष्ठाने ब्रह्मणि निरतिशयानां स्वकृतदोषरूपातिशयानाधायिना-मुपाधीनां संपद् अविद्योपाधिविषयीकरणं यस्य तस्माद्विभूतियोगाद् अविद्यादोषकृतैश्वर्यपरिच्छेदरहितपारमेश्वररूपसंपादनादिति व्याख्यानं कृतम् । इत्थमपि व्याख्यातुं शक्यम् - उपाधिशब्देन मायोपाधिकृताः सृष्ट्यादिशक्तय उच्यन्ते ताश्च निरतिशया न तु जीवशक्तिवत्कतिपयसृज्यादिविषयत्वेन सातिशयास्तासां संपद्बाहुल्यं सैव विभूतिरैश्वर्यं तदयोगादिति। एवं च लेकेऽप्यधिकशक्तयो राजादयोऽल्पशक्तीनां प्रजादीनामीशत इति दर्शनात्तथैव निरतिशयशक्तिशाली परमेश्वरो निकृष्टोपाधीनामल्पशक्तीनां देवमनुष्यादि-जीवानामीष्ट इति वाक्यार्थः परिनिष्पन्नो भवति। निरतिशयोपाधिसंपन्नश्चेश्वरो हीनोपाधिसंपन्नान् जीवान् प्रशास्तीति भाष्यस्याप्येवमेवार्थः । अयमिह पूर्वपक्ष:- सन्ति तावज् ज्ञातृज्ञेयध्यातृध्येयनियम्यनियामकाधेयाधिकरणभावादिविषया भेदश्रुतयः । सन्ति चाभेदश्रुतयः । यथाऽऽथर्वणिकानां संहितोपनिषदि ब्रह्मसूक्ते ब्रह्मदाशा ब्रह्मदासा ब्रह्मेमे कितवा उत स्त्रीपुंसौ सब्रह्मणो जातौ स्त्रियो ब्रह्मोत वा पुमानिति मन्त्रः । यथा वा श्वेताश्वतरोपनिषदादिषु त्वं स्त्री त्वं पुमानित्यादयः । न चोभयविधश्रुत्यनुग्रहाय भेदाभेदपचाभ्युपगमो युक्तः तस्य विरोधादिभिर्दुत्वात् ।
+
+**तस्मादप्रमाणमेताः श्रुतय इति ।**  
+अत्र टीकानुसारेण सिद्धान्त्येकदेशिमतम् - ईश्वर एव नास्ति। यतो जीवानां भेदाभेदचिन्ता तद्विषयश्रुतयस्तु केवलमर्थवादा: भेदपक्षेऽभेदपक्षे भेदाभेदपक्षे च दोषदर्शनात् । न च तद्दोषपरिहाराय जीवा न सन्तीति वक्तुं युक्तम् तेषां प्रत्यक्षादिसिद्धत्वात् । अतो जीवानामेव जात्यैक्यमवलम्ब्याद्वितीयश्रुतय- इति। भाष्यानुसारेण तु - भेदश्रुतयः स्वार्थपरा: पूर्वाधिकरणनिर्णीतस्य प्रवर्त्यप्रवर्तकभावस्य भेदापेक्षत्वात् स्वामिभृत्ययोस्तथात्वदर्शनात् अभेदश्रुतयस्तु चेतनत्वसाम्यैक्यनिबन्धना उपचरितार्थाः अभेदे सुखदुःखवैचित्र्यानुज्ञापरिहारादेरनुपपत्तेरिति। एवमीश्वरापलापेनैव सिद्धान्त्येकदेशिमतं द्रष्टव्यम् ।  
+ननु क्रत्वर्थग्रहणेन गोदोहनादिपुरुषार्थप्रवृत्तिः पुरुषाभिप्रायानुरोध्यनुज्ञाधीनाभ्युपगता भवेदिति शङ्कां परिहरतीत्याह-  
+अपि च पुरुषार्थेऽपीति ॥५०॥५१॥५२॥५३॥  
+इति सप्तदशं अंशाधिकरणम् ॥  
+इति श्रीमद्वरद्वाजकुलजलधिकौस्तुभश्रीमदद्वैतविद्याचार्यश्रीविश्वजिद्याजि-श्रीरङ्गराजाध्वरिवरसूनोरप्पयदीक्षितस्य कृतौ श्रीवेदान्तकल्पतरुपरिमले द्वितीयाध्यायस्य तृतीयः पादः ॥b॥इति द्वितीयाध्यायस्य पञ्चमहाभूत्-जीवश्रुतीनां विरोधपरिहाराख्यस्तृतीयः पादः ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **ततश् चेति ।**  
 > 'नित्यः स्व-प्रकाशो ऽनणुर् अकर्ता जीव'
@@ -138,7 +292,7 @@ The pūrvapakshin maintains that either the matter is to be considered as undete
 एवं तत्त्वम् असीत्यादि-श्रुति-सिद्धा भेद-कोटिर् द्रष्टव्या, तथा च भेदाभेद-श्रुतीनां सम-बलत्वाद् विरोधे सति सम्बन्धानिश्चयात् सम्बन्धापेक्षस्य पूर्वोक्तोपकार्योपकारक-भावस्यासिद्धिर् इत्याक्षेपात् सङ्गतिः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **जीवेति ।**  
 विषयं वक्तुं वृत्तं कीर्तयति -  
@@ -166,6 +320,12 @@ The pūrvapakshin maintains that either the matter is to be considered as undete
 अत्र च जीव-ब्रह्म-भेदाभेद-श्रुति-विरोध-निरासेनैकरसे ब्रह्मणि समन्वय-साधनात् पादादि-सङ्गतयः ।  
 पूर्व-पक्षे भेदाभेद-श्रुतीनां विरोधादप्रामाण्यादुक्त-समन्वयासिद्धिः ।  
 सिद्धान्ते तासामविरोधात् प्रामाण्यात् तत्-सिद्धिः ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वाधिकरणेन सङ्गतिमाह - जीवेश्वरयोरुपकार्योपकारकभाव उक्त इति । ऽतत्त्वमस्ययमात्मा ब्रह्मेऽत्यादीनां जीवब्रह्मैक्यप्रतिपादकानां ऽ य आत्मनि तिष्ठन्नात्मनोऽन्तरऽ इत्यादीनां नियन्तृनियन्तव्यभावेन जीवब्रह्मणोर्भेदसूचकानां वचनानां विरोधादप्रामाण्येन पूर्वपक्षे अभेदप्रतिपादकानां वचनानां मुख्यार्थत्वे उपगते भेदप्रतिपादकानि वचनानि क्लेशेन नेयानि । ऽनाहं सर्वज्ञऽ इति प्रत्यक्षबाधश्चाश्र-
+षणीयः । अत उभयानुग्रहायाभेदप्रतिपादकवचनान्येव मुक्तानि व्याख्येयानीत्येकदेशिमते प्राप्ते सिद्धान्तः-प्रत्यक्षं तावद्दुर्बलं नाभेदश्रुत्यन्यथानयने समर्थम्। नियन्तृनियन्तव्यभावादिना भेदप्रतिपादिकाश्च श्रुतयोऽद्वैतविषयोपक्रमोपसंहारैकरूप्याद्यनेकतातपर्य्यलिङ्गावधृतनिर्विशेषप्रत्यगभिन्नब्रह्मप्रकरणान्तर्गतव्यावहारिकभेदावलम्बिन्योऽद्वैतानुसारेण व्याख्येया इति सिद्धान्तः । अग्निविस्फुलिङ्गवदिति प्रदर्शनार्थं बिम्बप्रतिबिम्बमहाकाशघटाकाशदृष्टान्तानाम् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -212,7 +372,7 @@ To this the Sūtra replies that the soul must be considered a part of the Lord, 
 अतो ब्रवीति अंश इति। जीव ईश्वरस्यांशो भवितुमर्हति, यथाग्नेर्विस्फुलिङ्गः। अंश इवांशः। न हि निरवयवस्य मुख्योंऽशः सम्भवति। कस्मात्पुनः निरवयवत्वात् स एव न भवति ? नानाव्यपदेशात्। ‘सोऽन्वेष्टव्यः स विजिज्ञासितव्यः’ ‘एतमेव विदित्वा मुनिर्भवति’ ‘य आत्मनि तिष्ठन्नात्मानमन्तरो यमयति’ इति च एवंजातीयको भेदनिर्देशो नासति भेदे युज्यते ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अत इत्य् आदिना ।**  
 लोक-सिद्धानर्थात्मक-भेदानुवादित्वेन भेद-श्रुतीनां दुर्बलत्वाद् अज्ञात-फलवदभेद-श्रुत्य्-अनुसारेण प्रकल्पित-भेद-निबन्धनों 'शांशिभावः सम्बन्ध इति सिद्धान्तयति -  
@@ -224,7 +384,7 @@ To this the Sūtra replies that the soul must be considered a part of the Lord, 
 जीव इत्य् अनुषङ्गः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अत इति ।**  
 पूर्वपक्षम् अनूद्य प्रतिज्ञामवतार्य व्याकरोति -  
@@ -276,7 +436,7 @@ But, it may be said, these statements of difference would agree better with a re
 ननु च अयं नानाव्यपदेशः सुतरां स्वामिभृत्यसारूप्ये युज्यत इति, अत आह — अन्यथा चापीति। न च नानाव्यपदेशादेव केवलादंशत्वप्रतिपत्तिः। किं तर्हि ? अन्यथा चापि व्यपदेशो भवत्यनानात्वस्य प्रतिपादकः। तथा ह्येके शाखिनो दाशकितवादिभावं ब्रह्मण आमनन्त्याथर्वणिका ब्रह्मसूक्ते — ‘ब्रह्म दाशा ब्रह्म दासा ब्रह्मैवेमे कितवाः’ इत्यादिना। दाशा य एते कैवर्ताः प्रसिद्धाः, ये च अमी दासाः स्वामिष्वात्मानमुपक्षपयन्ति, ये च अन्ये कितवा द्यूतकृतः, ते सर्वे ब्रह्मैव — इति हीनजन्तूदाहरणेन सर्वेषामेव नामरूपकृतकार्यकरणसङ्घातप्रविष्टानां जीवानां ब्रह्मत्वमाह ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **ननु चेति ।**  
 भेद एव चेत्स्वस्वामिभावो युक्तो नांशांशि-भाव इति शङ्कते -  
@@ -288,7 +448,7 @@ But, it may be said, these statements of difference would agree better with a re
 वञ्चसि गच्छसि यद् आस्ते यो नाम-रूपे निर्माय प्रविश्य व्यवहरन्वर्तते तं विद्वान् अमृतो भवतीति श्रुत्य्-अर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **स इति ।**  
 व्यतिरेकेण व्याकरोति -  
@@ -368,14 +528,14 @@ From these two views of difference and non-difference there results the comprehe
 तथा अन्यत्रापि ब्रह्मप्रक्रियायामेवायमर्थः प्रपञ्च्यते — ‘त्वं स्त्री त्वं पुमानसि त्वं कुमार उत वा कुमारी। त्वं जीर्णो दण्डेन वञ्चसि त्वं जातो भवसि विश्वतोमुखः’ (श्वे. उ. ४। ३) इति, ‘सर्वाणि रूपाणि विचित्य धीरो नामानि कृत्वाभिवदन्यदास्ते’ इति च । ‘नान्योऽतोऽस्ति द्रष्टा’ (बृ. उ. ३। ७। २३) इत्यादिश्रुतिभ्यश्च अस्यार्थस्य सिद्धिः। चैतन्यं च अविशिष्टं जीवेश्वरयोः, यथाग्निविस्फुलिङ्गयोरौष्ण्यम्। अतो भेदाभेदावगमाभ्यामंशत्वावगमः ॥ ४३ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 श्रुति-सिद्धा-भेदे युक्तिम् आह -  
 चैतन्यं चेति ।  
 जीवो ब्रह्मैव चेतनत्वात् ब्रह्मवद् इत्यर्थः ॥४३॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **चैतन्यं चेति ।**  
 न केवलं श्रुतितो ऽभेदो न्यायतश् चेत्याह -  
@@ -385,6 +545,11 @@ From these two views of difference and non-difference there results the comprehe
 **अत इति ॥ ४३ ॥**  
 व्यपदेशाभ्यामुपपत्तेश् च फलितम् आह -  
 अत इति ॥ ४३ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् किं तु तर्कतोऽपि इत्याह—चैतन्यं चाविशिष्टमिति ॥ जीवो नात्यन्तं ब्रह्मणो भिद्यते, चिद्रूपत्वात्, ब्रह्मवदेवेत्यर्थः । फलितमाह—अतो भेदाभेदावगमाभ्यामिति ॥ अंशत्वमेव सूत्रद्वयेनाह—कुतश्चेत्यादिना ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -406,12 +571,17 @@ From these two views of difference and non-difference there results the comprehe
 The following Sūtra supplies a further reason.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The individual soul is an agent for this further reason that in a context dealing with the soul, the Upaniṣad speaks of the soul’s roaming about in the intermediate state (of dream): “(Himself immortal), he goes wherever he likes” (Bṛ. IV. iii. 12), and “It moves about, as it pleases, in its own body” (Bṛ. II. i. 18).
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतश्च अंशत्वावगमः ? —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 अंशत्व-सिद्धौ हेत्व्-अन्तरत्वेनान्तर-सूत्रम् अवतारयति -  
 कुतश् चेति ।
@@ -435,9 +605,29 @@ The following Sūtra supplies a further reason.
 44. And on account of the mantra.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+Also from the words of the Mantra (it is known that the soul is a part of the Lord).
+
+मन्त्रवर्णात् From the words of the Mantra च also.
+
+A further reason is given to show that the soul is a part of the Lord. "One foot of it are all these beings" (Chh. 3. 12. 6)—where beings, including souls, are said to be a foot or part of the Lord.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मन्त्रवर्णाच्च ॥ ४४ ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ऽपादोऽस्य (विश्वा?) (सर्वा) भूतानिऽ (छा. ३-१२·६) इति मन्त्रवर्णात् परमेश्वरस्याविद्याकल्पितपादांशो भूतशब्दवाच्यो जीव इति गम्यते ।
+अपि च—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+ऽ ज्याया२श्च पूरुषः । पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि ऽ [ छा० ३ ।
 </details>
 </details>
 
@@ -456,12 +646,17 @@ The following Sūtra supplies a further reason.
 A mantra also intimates the same view. 'Such is the greatness of it; greater than it is the Person. One foot of it are all beings, three feet of it are the Immortal in heaven' (Cḥ. Up. III, 12, 6). Here the word 'beings' denotes all moving and non-moving things, among which the souls occupy the first place; in accordance with the use of the word in the following passage, 'Not giving pain to any being (bhūta) except at the tīrthas' (Cḥ. Up. VIII, 15). Herefrom also we conclude that the individual soul is a part of the Lord.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The mantra text also reveals this fact: "Thus far (i.e. the whole creation) constitutes His glory; Puruṣa (i.e. the infinite Being) is greater even than that (creation). All bhūtas (beings) are merely a foot (part) of His; His other three immortal feet are in heaven" (i.e. transcendental) (Ch. III. xii. 6). By bhūtas (beings) is (suggestively) indicated here everything that moves or does not move, the living creatures being the most prominent among them; for we come across such a use, "(One attains the world of Brahman) by practising non-injury to all the bhūtas on all occasions apart from where the scriptures sanction it" (Ch. VIII. xv. 1). The words aṁśa (part), pāda (foot or quarter) are synonymous with bhāga (a portion). From this also the individual is known to be a part.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मन्त्रवर्णश्चैतमर्थमवगमयति — ‘तावानस्य महिमा ततो ज्यायाँश्च पूरुषः। पादोऽस्य सर्वा भूतानि त्रिपादस्यामृतं दिवि’ (छा. उ. ३। १२। ६) इति। अत्र भूतशब्देन जीवप्रधानानि स्थावरजङ्गमानि निर्दिशति, ‘अहिंसन्सर्वभूतान्यन्यत्र तीर्थेभ्यः’ इति प्रयोगात्; अंशः पादो भाग इत्यनर्थान्तरम्; तस्मादप्यंशत्वावगमः ॥ ४४ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अहिंसन्निति ।**  
 अस्य सहस्र-शीर्ष-पुरुषस्य तावान्प्रपञ्चो महिमा विभूतिः पुरुषस् तस्मात् प्रपञ्चात् ज्यायान् महत्तरः ।  
@@ -475,7 +670,7 @@ A mantra also intimates the same view. 'Such is the greatness of it; greater tha
 अंशः पाद इति ॥४४॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **मन्त्रेति ।**  
 तद् व्याचष्टे -  
@@ -509,6 +704,16 @@ A mantra also intimates the same view. 'Such is the greatness of it; greater tha
 तस्माद् इति ॥ ४४ ॥
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+ननु, ऽपादोऽस्य विश्वा भूतानीऽत्यत्र भूतशब्दवाच्यानामाकाशादीनां ब्रह्मांशत्वावगमात् कथं जीवस्यानेन ब्रह्मांशत्वमवगन्तुं शक्यमत आह-अत्र भूतशब्देनेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् मन्त्रवर्णाच्च ॥ ननु भूतशब्दस्य महाभूतेषु रूढत्वात् नात्र जीवानामंत्रत्वमुच्यत इत्याशङ्क्याह—अत्र भूतशब्देनेति ॥ तीर्थेभ्यः शास्त्रविहितेभ्यः। ऽअन्यत्र सर्वं भूतान्यहिंसान्ऽ इति प्रयोगान्महाभूतेषु रूढत्वं नास्तीत्यर्थः। तथापि भूतानां पादत्वमेवात्रोच्यते, न त्वंशत्वमित्याशङ्क्याह—अंशः पाद इति ॥ अनर्थान्तरम् एतेषां अर्थान्तरं नास्ति, एते पर्याया इत्यर्थः ॥ अपि च स्मर्यते ॥ संमति परोक्तमनूद्य दूषयति—यत्तूक्तमित्यादिना ॥ ननु द्वयोर्द्वपि
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 मन्दिरवर्णमुम् इन्द विषयत्तै अऱिविक्किऱदु। “इदऱ्कु अव्वळवु महिमै, अदैविडप् पॆरियवर् पुरुषऩ्; इवरुडैय काल्बागम् ऎल्ला पूदङ्गळुम्; इवरुडैय मुक्काल् पागम् मरणमऱ्ऱदाग त्युलो कत्तिल् इरुक्किऱदु" (सान्। III।१२-६) ऎऩ्ऱु। इङ्गे पूदम् ऎऩ्ऱ सप्तत्तिऩाल् जीवऩै पिरदाऩमायुळ्ळ स्तावरजङ्गमङ्गळै कुऱिक्किऱदु, “तीर्त्तङ्गळुक्कु (विदिक्कप्पट्ट इडङ्गळुक्कु) वेऱिडत्तिल् ऎव्विद पूदङ्गळैयुम् हिंसिक्कामल्" ऎऩ्ऱु पिरयोग मिरुप्पदाल्। अंसम्, काल्, पागम् ऎऩ्बदु वॆव्वेऱु अर्त्तमिल्लै। आगैयिऩालुम् अंसत्तऩ्मै अऱियप्पडुगिऱदु।
@@ -528,12 +733,17 @@ A mantra also intimates the same view. 'Such is the greatness of it; greater tha
 And again from the following reason.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+What more is the reason for knowing it to be a part?
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतश्च अंशत्वावगमः ? —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 न केवलं श्रुतेर् एव जीवस्येश्वरांशत्वं किन्तु स्मृतेर् अपीति सूत्रान्तरमुत्थापयति -  
 कुतश् चेति ।
@@ -557,12 +767,35 @@ And again from the following reason.
 45. Moreover it is so stated in Smr̥ti.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And it is also (so) stated in the Smriti.
+
+अपि Also च and स्मर्यते it is (so) stated in the Smriti.
+
+"An eternal portion of myself having become a living soul" (Gîtâ 15. 7).
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपिच स्मर्यते ॥ ४५ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ऽममैवांशो जीवलोके जीवभूतः सनातनःऽ (१५-७) इति भगवद्गीतासु चेश्वरस्याविद्याकल्पितांशो जीव इति स्मर्यते ।
+नन्वु जीवस्येश्वरांशत्वे तद्दुःखेनेश्वरस्य दुःखित्वं स्यादित्यत आह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+ऽ ममैवांशो जीवलोके जीवभूतः [ भ० गी० १५ । ७ ] इत्यादिना ।
+चेन्न । तत्रापि शरीरस्वामित्वादेर्नियामकाविशेषादात्मान्तराविशेषादिदोषस्यान्तर्भावादिति ।
+५३ ॥ (१७) इति द्वितीयाध्यायस्य तृतीयः पादः ।
+चतुर्थे भौतिकश्रुतीनामविरोधः । तत्र ऽअसद्वा इदमग्र आसीत्ऽ [तै०२। ७] ऽतदाहुः किं तदसदासीदित्यृषयो वाव तेऽग्रेऽसदासीरन् । तदाहुः के ते ऋषयः । प्राणा वाव ऋषयः । ते यत्पुराऽस्मात्सर्वस्मादिदमिच्छन्तः श्रमेण तपसा अऋषंस्तस्मादृषयःऽ इत्यत्र प्राक्सृष्टेः सर्वेन्द्रियाभिमानिहिरण्यगर्भात्मकप्राणानां सत्त्वोक्तेः । ऽअस्मादात्मनः सर्वे प्राणा व्युच्चरन्तिऽ [बृ० २।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 जीवस्य पुरुषसूक्तमन्त्रोक्त-भगवदंशत्वे भगवद्-गीतामुदाहरति सूत्र-कारः -  
 अपि चेति ।
@@ -584,12 +817,17 @@ And again from the following reason.
 In the Īśvaragitās (Bhagavad-gītā) also it is said that the soul is a part of the Lord, 'an eternal part of me becomes the individual soul in the world of life' (Bha. Gī. XV, 7). With regard to the assertion made above, viz. that in ordinary life the relation of ruler and ruled is known to hold good in the case of master and servant &c. only, we remark that, although that may be the case in ordinary life, we ascertain from scripture that the relation of part and whole and that of ruler and ruled may go together. Nor is there anything contradictory in assuming that the Lord who is provided with superexcellent limiting adjuncts rules the souls which are connected with inferior adjuncts only.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+In the Bhagavad-Gītā also (which is a Smṛti) it is stated that the individual is a part of God: "An eternal portion of myself having become an individual soul in the world of the creatures" (XV. 7). From this also it is known that it is a part. As for the argument that in common experience it is well recognized that the relation of the ruler and the ruled obtains only among such persons as the master and the servant, although that is the well-known fact in the world, still it is ascertained from the scriptures that the relationship here is like that between a part and a whole as also like that between the ruled and the ruler. And it involves no contradiction to hold that God, having His unsurpassable limiting adjunct, rules over the individual souls having their inferior limiting adjuncts.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ईश्वरगीतास्वपि च ईश्वरांशत्वं जीवस्य स्मर्यते — ‘ममैवांशो जीवलोके जीवभूतः सनातनः’ (भ. गी. १५। ७) इति। तस्मादप्यंशत्वावगमः। यत्तूक्तम् , स्वामिभृत्यादिष्वेव ईशित्रीशितव्यभावो लोके प्रसिद्ध इति — यद्यप्येषा लोके प्रसिद्धिः, तथापि शास्त्रात्तु अत्र अंशांशित्वमीशित्रीशितव्यभावश्च निश्चीयते। निरतिशयोपाधिसम्पन्नश्चेश्वरो निहीनोपाधिसम्पन्नाञ्जीवान् प्रशास्तीति न किञ्चिद्विप्रतिषिध्यते ॥ ४५ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **यत्त्वित्यादिना ।**  
 अत्यन्त-भिन्ने शित्रीशितव्य-भाव-प्रसिद्धेः ईशितव्य-जीवस्य कथम् ईश्वरांशत्वम् इत्य् आशङ्क्य कल्पितभेदेनापीशितव्यत्वोपपत्तेः, अनन्यथा-सिद्धा-भेद-शास्त्रबलाद् अंशत्वमित्याह -  
@@ -607,7 +845,7 @@ In the Īśvaragitās (Bhagavad-gītā) also it is said that the soul is a part 
 इति ॥४५॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **ईश्वरेति ।**  
 तद् व्याकरोति -  
@@ -631,6 +869,17 @@ In the Īśvaragitās (Bhagavad-gītā) also it is said that the soul is a part 
 एकस्मिन्नेव पूर्णे चिद्-आत्मन्य् अनाद्यनिर्वाच्याविद्या-कल्पितो जीवेश्वर-जगद्-भेदः ।  
 तत्र कल्पितोपाध्य्-उत्कर्ष-निकर्ष-वशादीशित्रीशितव्य-व्यवस्था ।  
 वस्तुतस् तु सर्व-कल्पनातीतं चिद्-एकतानमद्वितीयं तत्त्वम् इति भावः ॥ ४५ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+ननु, जीवेश्वरयोरैक्याभ्युपगमे कथमीशित्रीशितव्यभाव इत्यत आहनिरतिशयेति । सर्वज्ञत्वादय उत्कृष्टोपाधयः परमात्मनः सन्ति । किञ्चिज्ज्ञत्वादयः हीनोपाधयो जीवस्येति उपपद्यत ईशित्रीशितव्यभाव इति ।
+नन्वभेदवादिन इयं धर्मव्यवस्था कथमिति शङ्कयोत्तरसूत्रमवतारयतिअत्रोहेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् चिन्मात्रत्वाविशेषे केन विशेषेणैको नियम्यः, अपरो नियामक इति तत्राह— निरतिशयेति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -664,12 +913,17 @@ To this the following Sūtra replies.
 [^fn_42]: 63:1 Viz. by participating in all pain.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Here the (opponent) says: If the individual be admitted to be a part of God who is the whole, then God will have to experience the pain of the transmigratory existence suffered by (all) the individuals, even as in the ordinary world, Devadatta, possessed of his own hands, feet, etc. suffers pain when it occurs to any one of the limbs. From this it will follow that those who reach Godhood will suffer greater pain; and as compared with this liberation, the earlier state of worldly existence will be preferable, so that the predicament will arise of full enlightenment becoming useless.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत्राह — ननु जीवस्येश्वरांशत्वाभ्युपगमे तदीयेन संसारदुःखोपभोगेनांशिन ईश्वरस्यापि दुःखित्वं स्यात् — यथा लोके हस्तपादाद्यन्यतमाङ्गगतेन दुःखेन अङ्गिनो देवदत्तस्य दुःखित्वम् , तद्वत्। ततश्च तत्प्राप्तानां महत्तरं दुःखं प्राप्नुयात्। अतो वरं पूर्वावस्थः संसार एवास्तु — इति सम्यग्दर्शनानर्थक्यप्रसङ्गः स्यात् — इति। अत्रोच्यते —
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अत्राहेति ।**  
 उत्तरसूत्रम् अवतारयति -  
@@ -682,7 +936,7 @@ To this the following Sūtra replies.
 ज्ञानात् सर्वांश-दुःखसमष्टि-प्राप्त्य्-अपेक्षया संसारो वरं तत्र स्वदुःख-मात्रानुभवादित्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अत्रेति ।**  
 उत्तर-सूत्र-व्यावर्त्यां शङ्कामाह -  
@@ -713,6 +967,11 @@ To this the following Sūtra replies.
 अत्रेति ।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+उत्तरसूत्रनिरस्याशङ्कामाह— अत्राहत्यादिना ॥ ईश्वरः स्वांशगतैः दुःखैः दुःखी स्यात्, अंशित्वात्, देवदत्तवदित्यर्थः । ततः किं भवतीत्याशङ्कयाहततश्चेति ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 इङ्गे सॊल्गिऱाऩ् - जीवऩुक्कु ईसुवरऩिऩ् अंसमायिरुक्कुम् तऩ्मैयै ऒप्पुक्कॊण्डाल् अवऩु टैय संसार तुक्कत्तिऩ् अऩुबवत्तिऩाल् अंसियाऩ ईसुवरऩुक्कुम्गूड तुक्कमुडैय तऩ्मै एऱ्पडुमे? ऎप्पडि उलगत्तिल् कै, काल् मुदलिय एदोवॊरु अङ्गत्तिलुळ्ळ तुक्कत्तिऩाल् अङ्गत्तैयुडैय तेवदत्तऩुक्कु तुक्कमुडैय तऩ्मै एऱ्पडुगिऱदो अप्पडि अदिऩाल् अदै (ईसुवरऩै) यडैन्दवर्ग ळुक्कु मिगवुम् अदिगमाऩ तुक्कमे एऱ्पडुम्; अदै विड मुऩ् निलैयाऩ संसारमे नल्लदु। इरुक्कट्टुम् ऎऩ्ऱु सम्यक् तरिसऩत्तिऱ्कु पिरयोजऩमऱ्ऱ तऩ्मै एऱ्पडुमे ऎऩ्ऱु, अव्विषयत्तिल् सॊल्लप्पडुगिऱदु:-
@@ -731,16 +990,37 @@ To this the following Sūtra replies.
 46. (As the soul is affected by pleasure and pain) not so the highest (Lord); as in the case of light and so on.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+The Supreme Lord is not (affected by pleasure and pain) like this (individual soul), even as light etc. (are not affected by the shape of the things they touch).
+
+प्रकाशादिवत् Like light etc. न is not एवं like this परः the Supreme Lord.
+
+If the soul is a part of the Lord, the question may arise that the Lord also experiences pleasure and pain like the soul, even as a cloth is soiled if its threads are soiled. This Sutra refutes it and says that the Lord does not experience pleasure and pain like the soul, which on account of ignorance identifies itself with the body and mind, and thereby partakes of their pleasure and pain. Just as the light of the sun, which is all-pervading, becomes straight or bent by coming in contact with particular objects, or as the ether enclosed in a jar seems to move when the jar is moved, or as the sun appears to tremble when the water in which it is reflected trembles, but in reality none of them undergoes those changes, so also is the Lord not affected by pleasure and pain, which are experienced by that imagined part of it, the individual soul, which is a product of ignorance and is limited by the Buddhi etc.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रकाशादिवन्नैवं परः ॥ ४६ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+यथा जीवोऽविद्यावेशवशाद् देहाद्यात्मभावमिव गतस्तत्कृतेन दुःखेन दुःख्यहमित्यभिमन्यते नैवं परः ईश्वरः, प्रकाशादिवद्, यथा सौरश्चन्द्रमसो वा प्रकाशो नभो व्याप्य वर्तमानो वक्रकाष्ठाद्युपाधिकृतवक्रभावमिवापन्नोऽपि न वस्तुतो वक्रभावमापद्यते, तद्वज्जीवोऽपि न परमार्थतो दुःखित्वमभिमन्यत इत्यर्थः ।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 ईश्वरः स्वांश-गतैर् दुःखैर्दुःखी स्यात् , अंशित्वात् देवदत्तवद् इत्य् अत्र तन्-निमित्त-भ्रमवत्त्वोपाधेरप्रयोजको हेतुर् इत्य् उक्तम् ।  
 इदानीं तात्त्विकं प्रातीतिकं वा दुःखित्वम् ईश्वरे साध्यम् इति विकल्प्याद्ये यद् अंशाश्रितं तदंशिनि वस्तुतः स्यादित्यत्र व्यभिचारम् आह -  
 प्रकाशेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकाशादिवन्नैवं परः ॥
+
+पूर्वं स्वशरीरमात्रगतमेव दुःखमासीत् । सम्यग्ज्ञानात्तु सकलसंसारदुःखानुषङ्गो भवतीति व्यर्थमेव तत्स्यादित्यर्थः । "नैवं परः" इति सूत्रभागं व्याचष्टे—यथा जीव इति ॥ देवदत्तस्य नांशित्वाद्दुःखित्वम् ; किन्तु अविद्याकामकर्मारब्धदुःखसाधनत्वात् ; अतोऽप्रयोजको हेतुरित्यर्थः । ननु जीवस्य स्वाभाविकमेव दुःखित्वम्, नाविद्यादिकृतमित्याशङ्कयाह—जीवस्यापीति ॥
 </details>
 </details>
 
@@ -764,7 +1044,7 @@ We maintain that the highest Lord does not feel the pain of the saṁsāra-state
 यथा जीवः संसारदुःखमनुभवति, नैवं पर ईश्वरोऽनुभवतीति प्रतिजानीमहे। जीवो हि अविद्यावेशवशात् देहाद्यात्मभावमिव गत्वा, तत्कृतेन दुःखेन दुःखी अहम् इति अविद्यया कृतं दुःखोपभोगम् अभिमन्यते। नैवं परमेश्वरस्य देहाद्यात्मभावो दुःखाभिमानो वा अस्ति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 नैवम्पर इति प्रतिज्ञानं विभजते -  
 यथा जीव इति ।  
@@ -772,7 +1052,7 @@ We maintain that the highest Lord does not feel the pain of the saṁsāra-state
 उक्तं चैतद्-अभेदे ऽपि बिम्ब-प्रतिबिम्बयोर् धर्म-व्यवस्थेति भावः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यथेति ।**  
 नैवं पर इति भागं विभजते -  
@@ -826,16 +1106,21 @@ The pain of the individual soul also is not real, but imaginary only, caused by 
 जीवस्याप्यविद्याकृतनामरूपनिर्वृत्तदेहेन्द्रियाद्युपाध्यविवेकभ्रमनिमित्त एव दुःखाभिमानः, न तु पारमार्थिकोऽस्ति। यथा च स्वदेहगतदाहच्छेदादिनिमित्तं दुःखं तदभिमानभ्रान्त्यानुभवति, तथा पुत्रमित्रादिगोचरमपि दुःखं तदभिमानभ्रान्त्यैवानुभवति — अहमेव पुत्रः, अहमेव मित्रम् इत्येवं स्नेहवशेन पुत्रमित्रादिष्वभिनिविशमानः। ततश्च निश्चितमेतदवगम्यते — मिथ्याभिमानभ्रमनिमित्त एव दुःखानुभव इति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 दुःखस्य भ्रान्तिकृतत्वं प्रपञ्चयति -  
 जीवस्यापीत्यादिना ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 अन्वयेनोक्तं निगमयति -  
 ततश् चेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् सोपाध्यविद्ययां कृतो यो नामरूपाभ्यां निर्वृत्तेन देहेन्द्रियाद्युपाधिना सहाविवेकभ्रमः तादात्म्यभ्रमः तन्निबन्धन एवायं दुःखानुभवो न पारमार्थिकः, अन्निर्मोक्षप्रसङ्गादित्यर्थः । उक्तमेवान्वयमुखेनोदाहरणतः स्पष्टयति— यथा चेत्यादिना ॥ सति मिथ्याभिमाने दुःखम् — इत्यन्वयो दर्शितः। इदानीं मिथ्याभिमानाभावे दुःखमपि नास्तीति व्यतिरेकादपि मिथ्याभिमानकार्यत्वमवगम्यत इत्याह—व्यतिरेकेति ॥ इतरेषु चेति ॥ अभिमानहीनेषु परिव्राजकादिष्वित्यर्थः ॥ विषयशून्यादिति ॥ अविषयादित्यर्थः ॥ नित्यचैतन्येति ॥ बिम्बभूतब्रह्मरूपेण व्यवस्थितस्येत्यर्थः । पूर्वं हेतोरप्रयोजकत्वमुक्त्वेदानीं अनैकान्तिकत्वमाह — प्रकाशादिवदिति ॥ अङ्गुल्यादिसंपृक्तः प्रकाशांशो
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -866,7 +1151,7 @@ At the same conclusion we arrive on the ground of negative instances. Let us con
 व्यतिरेकदर्शनाच्च एवमवगम्यते। तथा हि — पुत्रमित्रादिमत्सु बहुषूपविष्टेषु तत्सम्बन्धाभिमानिष्वितरेषु च, पुत्रो मृतो मित्रं मृतमित्येवमाद्युद्घोषिते, येषामेव पुत्रमित्रादिमत्त्वाभिमानस्तेषामेव तन्निमित्तं दुःखमुत्पद्यते, न अभिमानहीनानां परिव्राजकादीनाम्। अतश्च लौकिकस्यापि पुंसः सम्यग्दर्शनार्थवत्त्वं दृष्टम् , किमुत विषयशून्यादात्मनोऽन्यद्वस्त्वन्तरमपश्यतो नित्यचैतन्यमात्रस्वरूपस्येति। तस्मान्नास्ति सम्यग्दर्शनानर्थक्यप्रसङ्गः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **व्यतिरेकेति ।**  
 भ्रान्तौ सत्यां दुःखमित्यन्वयम् उक्त्वा भ्रान्त्य्-अभावे दुःखाभाव-दर्शनाच् च भ्रान्तिकृतं दुःखम् इति निश्चीयत इत्याह -  
@@ -878,7 +1163,7 @@ At the same conclusion we arrive on the ground of negative instances. Let us con
 अतश् चेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **व्यतिरेकेति ।**  
 तम् एवार्थं व्यतिरेकेण स्फोरयति -  
@@ -933,12 +1218,19 @@ To illustrate this view the Sūtra introduces a comparison 'like light,' &c. Jus
 Thus there is no occasion to conclude that the highest Self is affected by the pain of the individual soul.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: To this comes the reply:
+
+We solemnly declare that God does not suffer the woes of the world like an individual being. The individual soul, under the influence of ignorance, seems to become identified with the body etc., and it suffers the sorrows occurring to the body, owing to its belief that the sufferings created by ignorance are its own. But God has no such identity with the body etc. nor any conception of suffering in Himself. In the case of the individual soul as well, the feeling of suffering that it has, arises from an error consisting in not realizing its difference from the limiting adjunct constituted by the body, organs, etc. which are created by name and form that are the products of ignorance; but in reality it has no suffering. Just as a man, owing to his erroneous identity with the body, feels the pain caused to his body by a burn, a bruise, etc., so also he feels the pain caused to his son, friend, and others, owing to an erroneous identity with them under the idea, "I am the same as my son", "I am the same as my friend", arising from strong attachment to the son, friend, etc. caused by his love for them. From this it becomes known as a certainty that the feeling of sorrow is caused by an error of false identity. And this is understood from an observation of the opposite instances. Thus it is that when many sit together—both those who have sons, friends, etc. and have a feeling of relationship with them, and those that have no such conception—and such pieces of news are broken that a son is dead, a friend is dead, and so on, then from that news, sorrow comes only to those who have the belief of having friends and sons, but not to those, e.g. monks and others who have no such belief. Thus since complete (i.e. discriminating) knowledge is seen to serve some purpose even for a man under ordinary circumstances, what more need we speak of its purposefulness in the case of one who does not see anything apart from the Self which is never an object, and who has become one with what is by nature eternal consciousness? Hence there can be no question of complete enlightenment being useless. "As light etc." is said by way of an illustration. As the light of the sun or moon spreads over the whole sky, and yet when it comes in contact with a conditioning factor like a finger etc., it seems to become straight or bent like them as these things become so, but not so in reality; or as space seems to move when pots etc. change places, but not so in reality; or as the reflection of the sun in a plate of water etc. seems to shake with the shaking of those things, but not so the sun that is the prototype; similarly even though a part of God, which is conjured up by nescience, conditioned by the intellect etc., and called an individual soul, suffers pain, still God, the possessor of that part, has no suffering. And we said that even the suffering of the individual being is brought about by ignorance. Hence it is that the Upaniṣadic texts, as for instance, "That thou art" (Ch. VI. viii. 7), establish the soul's identity with Brahman Itself through a negation of the state of individuality caused by ignorance. Hence there can be no question of God becoming afflicted with pain owing to the individual's suffering.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रकाशादिवदिति निदर्शनोपन्यासः — यथा प्रकाशः सौरश्चान्द्रमसो वा वियद्व्याप्य अवतिष्ठमानः अङ्गुल्याद्युपाधिसम्बन्धात् तेषु ऋजुवक्रादिभावं प्रतिपद्यमानेषु तत्तद्भावमिव प्रतिपद्यमानोऽपि न परमार्थतस्तद्भावं प्रतिपद्यते, यथा च आकाशो घटादिषु गच्छत्सु गच्छन्निव विभाव्यमानोऽपि न परमार्थतो गच्छति, यथा च उदशरावादिकम्पनात्तद्गते सूर्यप्रतिबिम्बे कम्पमानेऽपि न तद्वान्सूर्यः कम्पते — एवमविद्याप्रत्युपस्थापिते बुद्ध्याद्युपहिते जीवाख्ये अंशे दुःखायमानेऽपि न तद्वानीश्वरो दुःखायते। जीवस्यापि दुःखप्राप्तिरविद्यानिमित्तैवेत्युक्तम्। तथा च अविद्यानिमित्तजीवभावव्युदासेन ब्रह्मभावमेव जीवस्य प्रतिपादयन्ति वेदान्ताः — ‘तत्त्वमसि’ इत्येवमादयः। तस्मान्नास्ति जैवेन दुःखेन परमात्मनो दुःखित्वप्रसङ्गः ॥ ४६ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **प्रकाशादिवदिति ।**  
 एवमंशित्वे हेतोः सोपाधिकत्वम् उक्त्वा यों 'शी स वस्तुतः स्वांश-धर्मवानिती व्याप्तिं स्थल-त्रये व्यभिचारयति -  
@@ -955,7 +1247,7 @@ Thus there is no occasion to conclude that the highest Self is affected by the p
 दुःखित्वे तद्भावोपदेशो न स्याद् इत्यर्थः ॥४६॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यथेति ।**  
 प्रकाश-दृष्टान्तं व्याचष्टे -  
@@ -986,6 +1278,16 @@ Thus there is no occasion to conclude that the highest Self is affected by the p
 तस्माद् इति ॥ ४६ ॥
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+ऽयथा ह्ययं ज्योतिरात्मा विवस्वानपो भिन्ना बहुधैकोऽनुगच्छन् । उपाधिना क्रियते भेदरूपो देवः क्षेत्रेष्वेवमजोऽयमात्मा । मायी सृजते विश्वमेतत्तस्मिंश्चान्यो मायया सन्निरुद्धऽ इति मायिकस्य भेदस्य जीवेश्वरात्मना एकस्मिन्नेव चैतन्ये श्रुत्या प्रदर्शिततया धर्मव्यवस्थोपपद्यत इति परिहाराभिप्रायः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+यद्यपि ऋजुवक्रादिभावं मिथ्यैवापद्यते, तथाप्युपाध्यसंपृक्तस्वरूपो वक्रादिभावं नापद्यते, औपाधिकांशरूपेण निरुपाधिकस्यांशिकल्पस्य दुष्टत्वादर्शनादनैकान्तिकत्वमिति भावः । यदुक्तं जीवस्यापि पारमार्थिकं दुःखित्वं नास्तीति तदनूद्य लिङ्गान्तरमाह-जीवस्यापीत्यादिना ॥ पारमार्थिके दुःखित्वे सति जीवत्वापोहेन ब्रह्मभावोऽपि नोपदिश्येतेत्यर्थः ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 “पिरगासम् मुदलियदैप्पोल” ऎऩ्ऱु तिरुष् टान्दम् काट्टप्पडुगिऱदु। सूर्यऩुडैयदो सन्दिरऩु टैयदो पिरगासम् आगासत्तै वियाबित्तुक् कॊण्डि रुन्दबोदिलुम् विरल् मुदलाऩ उबादियिऩ् सम्बन्दत् तिऩाल् अवैगळ् (विरल् मुदलियवैगळ्) नेर्, कोणल् मुदलाऩ तऩ्मैयै अडैयुम्बोदु अन्दन्द तऩ्मैयैप्पोल अडैन्दालुम् वास्तवत्तिल् अन्दत् तऩ्मैयै ऎप्पडि अडैवदिल्लैयो, कुडम् मुदलियवै सॆल्लुम्बोदु आगासम् पोवदु पोल् काणप्पट्टालुम् ऎप्पडि वास्तवमागच् चॆल्गिऱदु इल्लैयो, जलमुळ्ळ सरावम् मुदलियदु असैव तिऩाल् अदिलुळ्ळ सूर्य पिरदिबिम्बम् असैन्द पोदिलुम् अदै (पिरदिबिम्बत्तै)युडैय सूर्यऩ् ऎप्पडि असैवदु इल्लैयो, इव्विदमे अवित्यै यिऩाल् एऱ्पट्टवऩाय् पुत्ति मुदलियदुडऩ् सेर्न्दव ऩाय् जीवऩ् ऎऩ्ऱ पॆयरुडैय अंसम् तुक्कप्पट्टालुम् अदैयुडैय ईसुवरऩ् तुक्कप्पडुवदिल्लै। जीवऩुक्कुम् कूड अवित्यै निमित्तमागत्ताऩ् तुक्कम् एऱ्पडुवदु ऎऩ्ऱु सॊल्लप्पट्टुविट्टदु। अप्पडिये अवित्यैयै निमित्तमायुळ्ळ जीवत्तऩ्मैयै विलक्कि जीवऩुडैय पिरह्ममायिरुक्कुम् तऩ्मैयैये “तत् त्वम् असि” ऎऩ्बदु मुदलाऩ उबनिषत्तुक्कळ् पिरदिबादिक्किऩ्ऱऩ।
@@ -1009,9 +1311,33 @@ Thus there is no occasion to conclude that the highest Self is affected by the p
 47. And the Smr̥tis state (that).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+The Smritis also state (that).
+
+स्मरन्ति The smritis state च and.
+
+"Of the two, the Supreme Self is said to be eternal and devoid of qualities. It is not touched by the fruits of actions any more than a lotus leaf is by water. . . ." Smriti texts like this declare that the Supreme Lord does not experience pleasure and pain. The Śrutis too do the same.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्मरन्ति च ॥ ४७ ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+ऽतत्र यः परमात्मासौ स नित्यो निर्गुणः स्मृतः । न लिप्यते फलैश्चापि पद्मपत्रमिवाम्भसा ॥ऽ इत्यादिना व्यासादय ईश्वरस्य सांसारिकदुःखासंस्पर्शित्वं स्मरन्तीत्यर्थः ।
+ननु ऽनान्योऽतोऽस्ति द्रष्टाऽ (बृ. ३-७-२३) इत्यादिनात्मभेदमात्रनिषेधात् कथं ऽमित्रं सेव्यंऽ ऽशत्रवः परिहर्तव्याऽ इत्याद्यनुज्ञापरिहारौ स्यातामित्यत आह—
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+स्मरन्ति च ॥
+
+इदानीं स्मृतिविरोधात् वेदविरोधाच्च कालात्ययापदिष्टत्वमाहस्मरन्ति चेति ॥ कर्मात्मा कर्माश्रयः; पञ्च ज्ञानेन्द्रियाणि पञ्च कर्मेन्द्रियाणि
+
+प्रकटार्थविवरणम्
 </details>
 </details>
 
@@ -1050,18 +1376,23 @@ On the ground of the particle 'and' (in the Sūtra) we have to supply 'and scrip
 [^fn_43]: 65:1 I.e. the subtle body consisting of the ten sense-organs, the five prāṇas, manas, and buddhi.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Moreover, Vyāsa and others recollect (i.e. mention) (in their Smṛtis), how the supreme Self is not afflicted by the suffering of the individual being: "Among these two, that which is the supreme Self is stated to be eternal and without attributes; and like the lotus leaf unaffected by water, It remains untouched even by the results of work. The other one that is the basis of all works, is subject to bondage and liberation, and it is he that becomes again associated with the (subtle body constituted by) the seventeen factors."footnote{Ten organs of perception and action, five vital forces, mind, and intellect.} By the word "and" (in the aphorism) it is to be understood that "the Upaniṣads also state this", for instance, "Of these two, the one eats the fruit of divergent taste, and the other looks on without eating" (Mu. III. i. 1, Śv. iv. 6), and "Similarly the Self, that is but one in all beings, is not tainted by the sorrows of the world, It being transcendental" (Ka. II. ii. 11).
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्मरन्ति च व्यासादयः — यथा जैवेन दुःखेन न परमात्मा दुःखायत इति; ‘तत्र यः परमात्मा हि स नित्यो निर्गुणः स्मृतः ।’,‘ न लिप्यते फलैश्चापि पद्मपत्रमिवाम्भसा। कर्मात्मा त्वपरो योऽसौ मोक्षबन्धैः स युज्यते ॥’,‘ स सप्तदशकेनापि राशिना युज्यते पुनः’ इति। चशब्दात् समामनन्ति च — इति वाक्यशेषः — ‘तयोरन्यः पिप्पलं स्वाद्वत्त्यनश्नन्नन्यो अभिचाकशीति’ (श्वे. उ. ४। ६) इति, ‘एकस्तथा सर्वभूतान्तरात्मा न लिप्यते लोकदुःखेन बाह्यः’ (क. उ. २। २। ११) इति च ॥ ४७ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 सप्तदश-सङ्ख्या-परिमितो राशिर्गणः सप्त-दशकः ।  
 तद् यथा बुद्धि-कर्मेन्द्रियाणि बाह्यानि दश बुद्धिमनसी वृत्ति-भेद-मात्रेण भिन्ने अप्य् एकीकृत्यैकमन्तःकरणं शरीरं पञ्च विषया इति सप्त-दशको राशिः ॥ ४७ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **स्मरन्ति चेति ।**  
 स्मृत्याप्यनुमानं बाध्यम् इत्याह -  
@@ -1091,7 +1422,7 @@ On the ground of the particle 'and' (in the Sūtra) we have to supply 'and scrip
 तामित्यादिना ॥४७॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तत्रेति ।**  
 कासौ स्मृतिस् तामाह -  
@@ -1113,6 +1444,11 @@ On the ground of the particle 'and' (in the Sūtra) we have to supply 'and scrip
 **स्मरन्ति चेत्यादिना ।**  
 तत्र स्मृति-विरोधं विभजते -  
 स्मरन्ति चेत्यादिना ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+सप्तदशकेनापीति । ज्ञानकर्मेन्द्रियाणि दश, पञ्च प्राणाः, मनो बुद्धिरिति लिङ्गशरीरात्मकः सप्तदशको राशिः । बाह्यः दुःखाद्यसंसर्गस्वभावो न जैवैर्दुःखैर्लिप्यते ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1148,12 +1484,21 @@ Here the pūrvapakshin raises a new objection.
 If there is only one internal Self of all beings, what room is there for permissions and prohibitions, worldly as well as Vedic? You must not reject this objection on the ground of your having proved that the individual soul is a part of the Lord, and that thus injunctions and prohibitions may, without any mutual interference, apply to the soul which is different from the Lord. For there are other scriptural passages which teach that the soul is not different from the Lord, and therefore not a part of him, as, for instance, the following ones: Having sent forth that he entered into it' (Taitt. Up. 11, 6); There is no other seer but he' (Br̥. Up. III, 7, 23); 'From death to death goes he who perceives therein any diversity' (Br̥. Up. IV, 4, 19); 'Thou art that' (Cḥ. Up. VI, 8, 7); 'I am Brahman' (Br̥. Up. I, 4, 10).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Somebody (an opponent) says here: If then the innermost Self of all beings be the same, then how will acquiescence and inhibition (i.e. injunction and prohibition)—both scriptural and human—fit in?
+
+Objection: Has it not been said that the individual soul is a part of God? And because of this difference among them (i.e. God and His various parts), injunction and prohibition, which centre round this difference, can well maintain their distinction. So what is the point in your question here?
+
+The answer (of the Opponent) is this: This cannot be so, for the Vedic texts, speaking of non-difference, establish the other fact also that the individual is not a part, as in, "After creating it, He entered into it" (Tai. II. vi. 1), "There is no other witness but Him" (Bṛ. III. vii. 23), "He goes from death to death, who sees difference as it were, in It" (Bṛ. IV. iv. 19), "That thou art" (Ch. VI. viii-xvi), "I am Brahman" (Bṛ. I. iv. 10), and other passages of the same class.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत्राह — यदि तर्ह्येक एव सर्वेषां भूतानामन्तरात्मा स्यात् , कथमनुज्ञापरिहारौ स्यातां लौकिकौ वैदिकौ चेति। ननु च अंशो जीव ईश्वरस्य इत्युक्तम्। तद्भेदाच्चानुज्ञापरिहारौ तदाश्रयावव्यतिकीर्णावुपपद्येते। किमत्र चोद्यत इति, उच्यते — नैतदेवम्। अनंशत्वमपि हि जीवस्याभेदवादिन्यः श्रुतयः प्रतिपादयन्ति — ‘तत्सृष्ट्वा तदेवानुप्राविशत्’ (तै. उ. २। ६। १) ‘नान्योऽतोऽस्ति द्रष्टा’ (बृ. उ. ३। ७। २३) ‘मृत्योः स मृत्युमाप्नोति य इह नानेव पश्यति’ (बृ. उ. ४। ४। १९) ‘तत्त्वमसि’ (छा. उ. ६। ८। ७) ‘अहं ब्रह्मास्मि’ (बृ. उ. १। ४। १०) इत्येवंजातीयकाः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अत्रेति ।**  
 अंशांशित्वम् उपेत्यांशित्व-हेतोर् अप्रयोजकत्वाद् युक्तम् ।  
@@ -1192,6 +1537,11 @@ If there is only one internal Self of all beings, what room is there for permiss
 नन्व् इति ।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+पञ्च वायवो मनो बुद्धिश्चेति सप्तदशसंख्यावच्छिन्नेन समूहेन संबध्यत इत्यर्थः । एवं तावदंशांशिभावमभ्युपगम्य अंशित्वात् इत्यस्य हेतोः अप्रयोजकत्वादि दूषणमुक्तम् । इदानीं यदुक्तमंश इवांश इति तदाक्षेपसमाधानपूर्वकं स्पष्टीकर्तुं स्वरूपैक्यमुपादायाक्षिपति — यदि तर्हीत्यादिना ॥ अनुज्ञा-
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 इङ्गु सॊल्गिऱाऩ्। ऎल्ला पिराणिगळिलुम् उळ्ळेयिरुक्कुम् आत्मा ऒरुवरेयाऩल् लौगिगमागवुम् वैदिगमागवुमुळ्ळ अऩुमदि परिहारम् इव्विरण्डुम् ऎप्पडि इरुक्क मुडियुम्?
@@ -1221,12 +1571,19 @@ If there is only one internal Self of all beings, what room is there for permiss
 Should you say that just from this concurrence of intimations of difference on the one hand and non-difference on the other hand it follows that the soul is a part of the Lord, we reply that such might be the case if the intention of the texts were to teach difference as well as non-difference. But the fact is that the texts aim solely at teaching non-difference, because through the knowledge of Brahman being the universal Self the highest end of man is obtained. About difference on the other hand mere occasional statements (anuvāda) are made as about something already established naturally (i.e. apart from scripture). Moreover, we have already maintained that Brahman as not composed of parts can have no parts. Hence it follows that the one highest Self which is within all beings appears as individual soul, and it therefore remains to show how injunctions and prohibitions are possible.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: Was it not said that from coming across both difference and non-difference (in the texts), the conclusion to be arrived at is that the individual is a part?
+
+Opponent: This could be so if both difference and non-difference were intended as facts to be established; but it is non-difference alone that is sought to be taught here, for the highest human goal is achieved through the realization of the identity of the individual soul with Brahman. The difference, comprehended empirically, is referred to only by way of a restatement of a known fact. And it was said that the individual cannot be a part of Brahman in the literal sense, for Brahman is partless. Hence it is the same supreme Self, which is the innermost Self of all beings, that assumes the state of the individual souls. This being the position, the logicality of injunction and prohibition has to be explained. Vedāntin: That is being explained by us:
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु भेदाभेदावगमाभ्यामंशत्वं सिध्यतीत्युक्तम् — स्यादेतदेवम् , यद्युभावपि भेदाभेदौ प्रतिपिपादयिषितौ स्याताम्। अभेद एव त्वत्र प्रतिपिपादयिषितः, ब्रह्मात्मत्वप्रतिपत्तौ पुरुषार्थसिद्धेः। स्वभावप्राप्तस्तु भेदोऽनूद्यते। न च निरवयवस्य ब्रह्मणो मुख्योंऽशो जीवः सम्भवतीत्युक्तम्। तस्मात्पर एवैकः सर्वेषां भूतानामन्तरात्मा जीवभावेनावस्थित इत्यतो वक्तव्या अनुज्ञापरिहारोपपत्तिः। तां ब्रूमः —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **स्याद् इति ।**  
 उभय-दृष्ट्यां ऽशत्वम् उभयोः प्रतिपाद्यत्वे स्यात् ।  
@@ -1288,12 +1645,21 @@ Should you say that just from this concurrence of intimations of difference on t
 48. (The possibility of) injunctions and prohibitions (results) from the connexion (of the Self) with bodies; as in the case of light and so on.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+Injunctions and prohibitions (are possible) on account of the connection (of the Self) with the body; as in the case of light etc.
+
+अनुज्ञापरिहारौ Injunctions and prohibitions देहसम्बन्धात् on account of the connection with the body ज्योतिरादिवत् like light etc.
+
+Even though the Self is one and indescribable, and with reference to it there can be no injunctions and prohibitions, yet as connected with a body, such injunctions and prohibitions are possible. Fire is one; but the fire of the funeral pyre is rejected, and that of a sacrifice is accepted. Similar is the case with the Ātman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अनुज्ञापरिहारौ देहसम्बन्धाज्ज्योतिरादिवत् ॥ ४८ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अनुज्ञा विधिर् अभिमतो न तु प्रवृत्त-प्रवर्तना ।  
 अपौरुषेये प्रवर्तयितुर् अभिप्रायानुरोधासम्भवात् ।  
@@ -1321,10 +1687,15 @@ Passages such as 'He is to approach his wife at the proper time,' and 'he is not
 ‘ऋतौ भार्यामुपेयात्’ इत्यनुज्ञा, ‘गुर्वङ्गनां नोपगच्छेत्’ इति परिहारः। तथा ‘अग्नीषोमीयं पशुं संज्ञपयेत्’ इत्यनुज्ञा, ‘न हिंस्यात्सर्वा भूतानि’ इति परिहारः। एवं लोकेऽपि मित्रमुपसेवितव्यमित्यनुज्ञा, शत्रुः परिहर्तव्य इति परिहारः —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 वैदिकानुज्ञा-परिहारौ ज्ञानसौकर्यार्थमुदाहरति -  
 ऋताविति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+"ऋतौ भार्यामुपेयात्" इत्यनुज्ञा, "गुर्वङ्गनां नोपगच्छेत्" इति परिहारः; तथा "अग्नीषोमीयं पशुं संज्ञपयेत्" इत्यनुज्ञा, "न हिंस्यात्सर्वा भूतानि" इति परिहारः; एवं लोकेऽपि ऽमित्रमुपसेवितव्यम्ऽ इत्यनुज्ञा, ऽशत्रुः परिहर्तव्यःऽ इति परिहारः; एवं प्रकारावनुज्ञापरिहारावेकत्वेऽप्यात्मनो देहसंबन्धात् स्याताम् । देहैः संबन्धो देहसंबन्धः; कः पुनर्देहसंबन्धः? देहादिरयं संघातो᳙ऽहमेवेत्यात्मनि विपरीतप्रत्ययोत्पत्तिः; दृष्टा च सा सर्वप्राणिनाम्-अहं गच्छामि, अहमागच्छामि, अहमन्धः, अहमनन्धः, अहं मूढः, अहममूढ इत्येवमात्मिका; न ह्यस्याः सम्यग्दर्शनादन्यन्निवारकमस्ति; प्राक्च सम्यग्दर्शनात्प्रततैषा भ्रान्तिः सर्वजन्तुषु । तदेवमविद्यानिमित्तदेहाद्युपाधिसंबन्धकृताद्विशेषादैकात्म्याभ्युपगमेऽप्यनुज्ञापरिहा‌राववकल्पेते । सम्यग्दर्शिनस्तर्ह्यनुज्ञा-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1356,12 +1727,17 @@ Of what kind then is that connexion?
 It consists in the origination in the Self of the erroneous notion that the Self is the aggregate consisting of the body and so on. This erroneous notion is seen to prevail in all living beings, and finds its expression in thoughts such as the following: 'I go,' 'I come,' 'I am blind,' 'I am not blind,' 'I am confused,' 'I am not confused.' That erroneous notion cannot be removed by anything but perfect knowledge, and before the latter supervenes, it remains spread among all living beings. And thus, although the Self must be admitted to be one only, injunctions and prohibitions are possible owing to the difference effected by its connexion with bodies and other limiting adjuncts, the products of Nescience.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+“One shall approach one’s wife at the proper time” is an injunction; “One shall not approach one’s teacher’s wife” is a prohibition. Similarly, “One shall sacrifice an animal to Agni and Soma” is an injunction; “One shall not injure any being” is a prohibition. So also in common life, “One shall entertain one’s friend” is an injunction; “One shall avoid one’s enemy” is a prohibition. Even though the Self is one, this kind of injunction and prohibition are possible owing to “physical association”. “Physical association” means the contact with different bodies. What is this bodily contact? It consists in a rise of a perverse idea to the effect, “This aggregate of body etc. is but myself”. This is seen to. exist in all creatures and to take such forms as: “I go”, “I come”, “I am blind”, “I am not blind”, “I am dull”, “I am not dull”, and so on. There is nothing else apart from full enlightenment that can eradicate this. Before the dawn of that enlightenment, this error permeates all creatures. In this way, even though the Self is admitted to be one, still injunction and prohibition can find scope owing to the distinctions created through the association with the limiting adjuncts like the body etc., conjured up by ignorance. Opponent: In that case, injunction and prohibition are meaningless for one who is fully enlightened.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवंप्रकारावनुज्ञापरिहारौ एकत्वेऽप्यात्मनः देहसम्बन्धात् स्याताम्। देहैः सम्बन्धो देहसम्बन्धः। कः पुनर्देहसम्बन्धः ? देहादिरयं सङ्घातोऽहमेव — इत्यात्मनि विपरीतप्रत्ययोत्पत्तिः। दृष्टा च सा सर्वप्राणिनाम् — अहं गच्छामि अहमागच्छामि, अहमन्धः अहमनन्धः, अहं मूढः अहममूढः इत्येवमात्मिका। न हि अस्याः सम्यग्दर्शनादन्यन्निवारकमस्ति। प्राक्तु सम्यग्दर्शनात्प्रततैषा भ्रान्तिः सर्वजन्तुषु। तदेवमविद्यानिमित्तदेहाद्युपाधिसम्बन्धकृताद्विशेषादैकात्म्याभ्युपगमेऽप्यनुज्ञापरिहाराववकल्पेते ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **कः पुनर्-देह-सम्बन्ध इति ।**  
 नहि कूटस्थ-नित्यस्यात्मनो ऽपरिणामिनो ऽस्ति देहेन संयोगः समवायो वान्यो वा कश्चित् सम्बन्धः सकल-धर्मातिगत्वाद् इत्य् अभिसन्धिः ।  
@@ -1374,7 +1750,7 @@ It consists in the origination in the Self of the erroneous notion that the Self
 गूढाभिसन्धिश् चोदयति
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **एवम् इति ।**  
 लौकिकावपि तौ दर्शयति -  
@@ -1443,12 +1819,19 @@ No, we reply, (they are not purportless for him, but they do not refer to him), 
 Should it be said that injunctions and prohibitions apply to all those who discern that the soul is something different from the body (and therefore also to him who possesses perfect knowledge), we reply that (such an assertion is too wide, since) obligation depends on a man's imagining his Self to be (actually) connected with the body. It is true that obligation exists for him only who views the soul as something different from the body; but fundamentally all obligation is an erroneous imagination existing in the case of him only who does not see that his Self is no more connected with a body than the ether is with jars and the like. For him, on the other hand, who does not see that connexion no obligation exists, much less, therefore, for him who discerns the unity of the Self.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: No, for he is beyond the range of scriptural direction, as he has already got all that can be achieved. One who has to be directed will be directed with regard to something to be avoided or something to be accepted. But how can one be directed who does not see anything other than the Self? Not that the Self can be asked to be engaged in action on Itself.
+
+Opponent: It is precisely one who knows that the Self is different from the body that can be directed (by the scriptures).
+</details>
+
 <details><summary>मूलम्</summary>
 
 सम्यग्दर्शिनस्तर्ह्यनुज्ञापरिहारानर्थक्यं प्राप्तम् — न, तस्य कृतार्थत्वान्नियोज्यत्वानुपपत्तेः — हेयोपादेययोर्हि नियोज्यो नियोक्तव्यः स्यात्। आत्मनस्त्वतिरिक्तं हेयमुपादेयं वा वस्त्वपश्यन् कथं नियुज्येत। न च आत्मा आत्मन्येव नियोज्यः स्यात्। शरीरव्यतिरेकदर्शिन एव नियोज्यत्वमिति चेत् , न; तत्संहतत्वाभिमानात् — सत्यं व्यतिरेकदर्शिनो नियोज्यत्वम्। तथापि व्योमादिवद्देहाद्यसंहतत्वमपश्यत एव आत्मनो नियोज्यत्वाभिमानः। न हि देहाद्यसंहतत्वदर्शिनः कस्यचिदपि नियोगो दृष्टः, किमुतैकात्म्यदर्शिनः ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **न ।**  
 उत्तरं  
@@ -1473,7 +1856,7 @@ Should it be said that injunctions and prohibitions apply to all those who disce
 समस्त-बुद्ध्यादि-व्यतिरेक-वेदिनस्तु कर्म-भोक्तृत्वाभिमान-रहितस्य नाधिकारः कर्मणि तथाच न यथेष्ट-चेष्टा, अभिमान-विकलस्य तस्या अप्य् अभावाद् इति ॥ ४८ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **न ह्यस्या इत्य् आदिना ।**  
 ननु भ्रान्तेः कुतश्चिन्निवृत्तौ व्यवहार-विच्छेदः स्यादित्यत आह -  
@@ -1502,7 +1885,7 @@ Should it be said that injunctions and prohibitions apply to all those who disce
 अज्ञस्यापि भ्रान्त्यभाव-काले नियोज्यत्वं न दृष्टं किमु वाच्यम् आत्म-विद इत्य् अर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **सम्यग् इति ।**  
 द्वितीयम् आलम्बते -  
@@ -1556,6 +1939,20 @@ Should it be said that injunctions and prohibitions apply to all those who disce
 देहादिष्व-संहतत्व-दर्शिनः संहतत्वधीशून्यस्य सुषुप्तस्येति यावत् ।
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वसूत्रेण लौकिकानां सुखदुःखादीनां व्यवस्थोपपादिता । अनेन तु वैदिकानां धर्माणां व्यवस्था प्रतिपाद्यते । अनुज्ञा विधिः । परिहारो निषेधः । ननु, सम्यग्दर्शनं देहातिरिक्तात्मदर्शनं, तद्वतश्चेन्नाधिकारः । तथासति देहात्मैक्यज्ञानवतोऽप्यनधिकारात् शास्त्रं बाधितमेव स्यादिति शङ्कते-- शरीरव्यतिरेकदर्शिन एवेति । सम्यग्दर्शिनो द्विविधाः- देहातिरिक्तात्मदर्शिनः केचित् । तेषां कर्मस्वधिकारो न वार्यते । अन्ये त्वसङ्गब्रह्मात्मतादर्शिनः । ते तु सम्यग्दर्शिनो नाधिक्रियन्त इत्याह--न तत्संहतत्वाभिमानादिति । सङ्ग्रहवाक्यं विवृणोतिसत्यमिति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+परिहारव्यवस्थाऽन्यथानुपपत्त्या स्वरूपभेदो वक्तव्य इत्यर्थः । अन्यथाप्युपपत्तिमाह-तां ब्रूम इति ॥ अनुज्ञापरिहारौ देहसंबन्धात् ज्योतिरादिवत् ॥ यदि स्वरूपैक्येऽपि अविद्यासिद्धदेहसंबन्धावच्छेदात् क्वचिदनुज्ञा क्वचित्परिहार इति व्यवस्था कल्प्यते, तदा सम्यग्दर्शिनोऽविद्याभावात् अनुज्ञादिशास्त्रानर्थक्यं प्राप्तमित्याह-सम्यग्दर्शिनस्तर्हीति ॥ यथा बृहस्पति-
+
+प्रकटार्थविवरणम्
+
+सर्वशास्त्रानर्थक्यं क्षत्रियं प्रति न दूषणम्, तत्र तस्यानियोज्यत्वात्, तथा सम्यग्दर्शिनं प्रत्यनुज्ञादिशास्त्रानर्थक्यमप्यदूषणमित्याह-न तस्येति ॥ सम्यग्ज्ञान्यपि नियोज्यः, विवेकित्वात्, देहव्यतिरिक्तात्मदर्शिवदित्याहशरीरव्यतिरेकेति ॥ नैतत्संहतत्वाभिमानादिति परिहारं विवृणोति-सत्यमित्यादिना ॥ असंहतत्वदर्शिन इति ॥ संहतत्वादशिनः सुषुप्तस्येत्यर्थः । तर्हि सम्यग्दर्शिनो विधिप्रतिषेधाभावे यथेष्टाचरणप्रसङ्ग इत्याशङ्क्याहन च नियोगाभावादिति ॥ विषयाभिनिविष्टचेतसो ज्ञानोदयासंभवादवश्यं तावत्साधकावस्थायां विषयाभिनिवेशवर्जनेन भाव्यम्, तस्य सम्यग्ज्ञानोदयेऽपि पूर्ववासनावशात् विषयाभिनिवेशाभावान्नियत एवार्थे प्रवृत्तिः संभवतीत्यर्थः । एवं प्रासङ्गिकं परिहृत्य प्रकृतमुपसंहरति-तस्मादिति ॥ उपाधिविशेषवशादनुज्ञापरिहारयोः दृष्टान्तमाह - ज्योतिरादिवदिति ॥ क्रव्यं मांसं अत्तीति क्रव्यात्, श्मशानादिसम्बन्धीत्यर्थः ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 अप्पडियाऩाल्, सम्यक्तर्सऩम् उळ्ळवऩुक्कु अऩुक्ञै परिहारम् पिरयोजऩमऱ्ऱदॆऩ्ऱु एऱ्पडुमे? अप्पडियल्ल, अवऩ् किरुदार्त्तऩाय् (सॆय्य वेण्डियदै ऎल्लाम् सॆय्दु पिरयोजऩत्तै अडैन्दु विट्टवऩाय्) इरुप्पदाल्, एवप्पडुम् तऩ्मै अवऩुक्कुप् पॊरुन्दाददिऩाल्। तळ्ळ वेण्डियदु ऎडुक्क वेण्डियदु ऎऩ्ऱ विषयङ्गळिल् एवक्कूडियवऩ् अल्लवा एवप्पड वेण्डियवऩावाऩ्। तऩक्कु वेऱाग तळ्ळ वेण्डियदागवो ऎडुत्तुक् कॊळ्ळवेण्डिय तागवो वस्तुवैप् पार्क्कादवऩ् ऎप्पडि एवप्पड मुडियुम्? मेलुम्, आत्मा आत्माविषयमागवे एवप्पडुबवऩाग इरुक्कमुडियादु, सरीरम् वेऱु ऎऩ्ऱु पार्क्किऱवऩुक्के एवप्पडुम् तऩ्मै ऎऩ्ऱाल्, सरियिल्लै, अदऩुडऩ् सेर्न्दिरुप्पदाग अबिमाऩ मिरुप्पदाल्। वेऱु ऎऩ्ऱु पार्क्किऱवऩुक्कु एवप्पडुम् तऩ्मै ऎऩ्बदु वास्तवम्; अप्पडियाऩालुम्, आगासम् मुदलियदैप्पोल। तेहम् मुदलाऩदुडऩ् सेरामलि रुक्कुम् तऩ्मैयैप् पार्क्कामलिरुक्कुम् आत्मावुक् कुत्ताऩ् एवप्पडुबवदायुळ्ळ अबिमाऩम्। तेहम् मुदलियदुडऩ् सेर्न्ददिल्लैयॆऩ्ऱु पार्क्कुम् ऎवऩुक् कुम् एवुदल् काणप्पडुवदिल्लैये? अप्पडियिरुक्क आत्मा ऒऩ्ऱे ऎऩ्ऱु पार्क्किऱवऩुक्कुक् केट्पाऩेऩ्?
@@ -1583,12 +1980,17 @@ Nor does it result from the absence of obligation, that he who has arrived at pe
 From all this it follows that injunctions and prohibitions are based on the Self s connexion with the body; 'as in the case of light' The case under discussion is analogous to cases such as the following: Light is one only, and yet we shun a fire which has consumed dead bodies, not any other fire. The sun is one only; yet we shun only that part of his light which shines on unholy places, not that part which falls on pure ground. Some things consisting of earth, are desired, e.g. diamonds and beryls; other things likewise consisting of earth are shunned, e.g. dead bodies. The urine and dung of cows are considered pure and used as such; those of other animals are shunned. And many similar cases.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: No, for (such fitness for injunction follows when) one has still a notion that one is the aggregate of body etc.footnote{An intellectual conception of the difference between the body and soul cannot remove the notion of the identity with the body that one actually has. Till that notion is removed by direct, actual realization, one is well within scriptural domination.} Though it is true that one is directed (by the scriptures) only when one knows (intellectually) the Self to be different from the body, still only that person alone can have the idea that he is being directed (by the scriptures) who does not realize the Self to be (actually) dissociated from body etc. even as space etc. (are from jar etc.). For nobody who understands the Self to be dissociated from the body etc. is ever seen to come under the range of direction, what to speak of one who realizes the unity of the Self? And it cannot be said that if the man of enlightenment is beyond all (scriptural) obligation, he may as well behave capriciously; for it is self-identity (with body etc.) that is seen to promote action everywhere, but in the case of the enlightened one there is no such self-identity. Therefore injunction and prohibition become possible only as a result of association with the body, "as it is in the case of light". As fire from the cremation ground is avoided, but not the others, though as fire they are all the same; as sunlight falling on an unholy place is avoided, but not so the sunlight on holy ground, though as sunlight it is all the same; as diamonds, beryls, etc., which are particles of earthly matter, are accepted, but not so human corpses etc., though they are equally earthly things; as also the urine and dung of a cow are accepted, (the cow being holy), but not so the excreta of other species; so also is the case here.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न च नियोगाभावात् सम्यग्दर्शिनो यथेष्टचेष्टाप्रसङ्गः, सर्वत्राभिमानस्यैव प्रवर्तकत्वात् , अभिमानाभावाच्च सम्यग्दर्शिनः। तस्माद्देहसम्बन्धादेवानुज्ञापरिहारौ — ज्योतिरादिवत् — यथा ज्योतिष एकत्वेऽप्यग्निः क्रव्यात्परिह्रियते, नेतरः। यथा च प्रकाश एकस्यापि सवितुरमेध्यदेशसम्बद्धः परिह्रियते, नेतरः शुचिभूमिष्ठः। यथा भौमाः प्रदेशा वज्रवैडूर्यादय उपादीयन्ते, भौमा अपि सन्तो नरकलेबरादयः परिह्रियन्ते। यथा मूत्रपुरीषं गवां पवित्रतया परिगृह्यते, तदेव जात्यन्तरे परिवर्ज्यते — तद्वत् ॥ ४८ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **न चेति ।**  
 अनियोज्यत्वे बाधकम् आशङ्क्य परिहरति -  
@@ -1606,7 +2008,7 @@ From all this it follows that injunctions and prohibitions are based on the Self
 क्रव्यं मांसमत्तीति क्रव्याद-शुचिः श्मशानाग् निर् इत्य् अर्थः ॥४८॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नचेति ।**  
 तर्हि सम्यग्-दर्शिनो विधि-निषेधाभावाद्यथेष्ट-चेष्टापत्तिः, नेत्य् आह -  
@@ -1622,6 +2024,11 @@ From all this it follows that injunctions and prohibitions are based on the Self
 उपाधि-वशाद् अनुज्ञा-परिहारावित्यत्र दृष्टान्तम् आह -  
 ज्योतिर् इति ।  
 क्रव्यं मांसमत्तीति श्मशानादि-सम्बन्धी वह्निर् अत्र क्रव्यादित्युच्यते ॥ ४८ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+देशसंबद्धः परिहियते, नेतरः शुचिभूमिष्ठः; तथा भौमाः प्रदेशा वज्रवैडूर्यादय उपादीयन्ते, भौमा अपि सन्तो नरकलेबरादयः परिहियन्ते; तथा मूत्रपुरीषं गवां पवित्रतया परिगृह्यते, तदेव जात्यन्तरे परिवर्ज्यते— तद्वत् ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1647,12 +2054,30 @@ From all this it follows that injunctions and prohibitions are based on the Self
 49. And on account of the non-extension (of the individual soul), there is no confusion (of the results of actions).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And on account of the non-extension (of the soul beyond its own body) there is no confusion (of results of actions).
+
+असन्ततेः Non-extension (beyond its own body) च and अव्यतिकरः there is no confusion (of results of actions).
+
+An objection is raised that on account of the unity of the Self there would result a confusion of the results of actions; that is, everyone would get the results of the actions of everyone else. This Sutra refutes such a possibility; for an individualized soul means the connection of the Âtman with a particular body, mind, etc., and since these are not overlapping, the individual souls are different from each other. Hence there is no such possibility of confusion.
+</details>
+
 <details><summary>मूलम्</summary>
 
 असन्ततेश्चाव्यतिकरः ॥ ४९ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+उक्तावनुज्ञापरिहारौ सर्वत्रात्मनोऽखण्डैकरसत्वेऽपि देहतद्भात्म्यसम्बन्धात् सङ्गच्छेते ज्योतिरादिवत्, यथा ज्योतिषोऽग्नेरेकत्वेऽपि श्मशानसम्बन्ध्यग्निः परिहार्यो नेतरः, तद्वदात्मापीत्यर्थः ।
+नन्वेवमपि स्वाम्येकत्वात् कर्मफलसङ्करो दुर्वार इत्यत आह—
+
+कर्मफलसम्बन्धस्याव्यतिकरः असङ्करः, कुतः, असन्ततेः उपाधिपरिच्छिन्नस्यात्मनः सर्वैः शरीरैरसम्बन्धादित्यर्थः ।
+किञ्च—
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 अनुज्ञादेर् उक्त-रीत्या सिद्धिम् उपेत्य कर्म-फल-सम्बन्ध-व्यतिकरम् आशङ्क्य परिहरति -  
 असन्ततेश् चेति ।
@@ -1680,12 +2105,19 @@ From the admission, however, of the unity of the Self it follows that there must
 This is not so, we reply, because there is no extension of the acting and enjoying Self, i.e. no connexion on its part with all bodies. For, as we have shown, the individual soul depends on its adjuncts, and owing to the non-extension of those adjuncts there is also non-extension of the soul. Hence there is no confusion of actions or fruits of actions.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Conceded that injunction and prohibition will be possible owing to the association with particular bodies even though the Self be the same. But as regards the association with the results of work, it will all become a jumble on the assumption of a single Self, for the possessor (of experiences) will be but one.
+
+Vedāntin: This will not be so, because the connection is not universal. The soul, either as an agent or as an experiencer, has no connection with all the bodies. For it has been stated that the individual soul is dependent on its limiting adjunct. As this limiting adjunct does not spread everywhere, so also the soul has no universal connection. Thus there can be no intermixture of either works or their results.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्यातां नाम अनुज्ञापरिहारावेकस्याप्यात्मनो देहविशेषयोगात्। यस्त्वयं कर्मफलसम्बन्धः, स च ऐकात्म्याभ्युपगमे व्यतिकीर्येत, स्वाम्येकत्वादिति चेत् , नैतदेवम् , असन्ततेः। न हि कर्तुर्भोक्तुश्चात्मनः सन्ततः सर्वैः शरीरैः सम्बन्धोऽस्ति। उपाधितन्त्रो हि जीव इत्युक्तम्। उपाध्यसन्तानाच्च नास्ति जीवसन्तानः — ततश्च कर्मव्यतिकरः फलव्यतिकरो वा न भविष्यति ॥ ४९ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 शङ्कोत्तरत्वेन सूत्रं व्याचष्टे -  
 स्याताम् इत्यादिना ।  
@@ -1696,7 +2128,7 @@ This is not so, we reply, because there is no extension of the acting and enjoyi
 'तद् गुण-सारत्वात्' इत्य् अत्र मोक्षस्यापि, बुद्ध्य्-उपहितस्यैव कर्तृत्वादि-स्थापनात् , तथा च बुद्धेः पर-देहासम्बन्धात् तद् उपहित-जीवस्य नास्ति पर-देह-सम्बन्ध इति बुद्धि-भेदेन भोक्तृ-भेदान्न कर्मादि-साङ्कर्यम् इति समाधानार्थः ॥४९॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **स्याताम् इति ।**  
 सूत्र-व्यावर्त्यं शङ्कामाह -  
@@ -1723,6 +2155,18 @@ This is not so, we reply, because there is no extension of the acting and enjoyi
 ततश् चेति ॥ ४९ ॥
 </details>
 
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+जीवेश्वरयोः धर्मव्यवस्थासिद्धावपि जीवभेदासम्भवात् जीवानां परस्परं धर्मा न व्यवस्थितास्स्युरिति शङ्कानिराकरणार्थमिदं सूत्रम् । जीवोपाधीनामज्ञानान्तःकरणादीनां भिन्नभिन्नतया जीवनानात्वमप्यौपाधिकं कल्पितमस्तीति जीवधर्माणार्माप न परस्परं साङ्कर्यमिति परिहाराभिप्रायः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+स्यातां तावदनुज्ञापरिहारावेकस्याप्यात्मनो देहविशेषयोगात्; यस्त्वयं कर्मफलसंबन्धः, स चैकात्म्याभ्युपगमे व्यतिकीर्येत, स्वाम्येकत्वादिति चेत्, नैतदेवम्, असंततेः; न हि कर्तुर्भोक्तुश्चात्मनः संततः सर्वैः शरीरैः संबन्धोऽस्ति; उपाधितन्त्रो हि जीव इत्युक्तम्; उपाध्यसंतानाच्च नास्ति जीवसंतानः—ततश्च कर्मव्यतिकरः फलव्यतिकरो वा न भविष्यति ॥
+
+शङ्कापूर्वकं सूत्रं व्याचष्टे—स्यातां तावदित्यादिना ॥ स्थूलदेहावच्छेदात् यद्यप्यनुज्ञापरिहारौ संभवतः, तथापि कर्मफलसंबन्धसाङ्कर्यं स्यादेव; एतद्देहविशिष्टस्य स्वर्गभोगायोगात्स्वरूपस्यैव तत्संबन्धो वक्तव्यः; तस्मात् स्वर्गीतरादिव्यवस्थानुपपत्त्या स्वरूपभेदो वक्तव्य इति शङ्काशयः । भवेदेवं स्वर्गादिसाङ्कर्यम्, यद्यनवच्छिन्नस्य फलसंबन्धो भवेत्; न त्वस्ति; स्थूलदेहसंबन्धव्यभिचारेऽप्यविद्यातज्जान्तःकरणसम्बन्धस्यासंसारविमोक्षात् व्यभिचाराभावात्तदवच्छिन्नस्यैव स्वर्गादिभोगोपपत्तेः न स्वरूपभेदाक्षेपकत्वमिति सिद्धान्ताशयः ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 ऒरे आत्मावुक्कुम् कुऱिप्पिट्ट तेहत्तिऩ् सेर्क्कैयाल् अऩुक्ञैयुम् परिहारमुम् इरुक्कलाम्। आऩाल् कर्म पलऩुडैय सम्बन्दम् ऎदुवो अदु, ऒरे आत्मावॆऩ्ऱु ऒप्पुक्कॊण्डाल् स्वामि ऒरुवऩे यॆऩ्ऱु एऱ्पडुवदाल्, कलन्दुविडुम् ऎऩ्ऱाल्, इदु अप्पडियल्ल। “तुडर्बु इल्लाददिऩाल्" कर्त्तावागवुम्, पोक्तावागवुम् इरुक्किऱ आत्मावुक्कु ऎल्ला सरीरङ् गळुडऩ् तुडर्च्चियाऩ सम्बन्दम् इल्लै। उबादिक्कु उळ्बट्टवऩ् अल्लवा जीवऩ् ऎऩ्ऱु सॊल्लप् पट्टदु। उबादिक्कु तुडर्बु इल्लाददिऩाल् जीवऩुक्कु तुडर्बु इल्लै। आगैयिऩाल् कर्मा विषयमाऩ कलप्पो पलऩ् विषयमाऩ कलप्पो एऱ्पडादु।
@@ -1741,15 +2185,37 @@ This is not so, we reply, because there is no extension of the acting and enjoyi
 50. And (the individual soul is) an appearance (reflection) only.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And (the individual soul is) only a reflection (of the Supreme Lord).
+
+आभासः A reflection एव only च and.
+
+According to Vedânta the individual soul is but a reflection, an image, of the Supreme Lord in Its Upâdhi (adjunct), the Antahkarana (inner organ). So the reflections of the Lord in different Antahkaranas are different, even as the reflections of the sun in different sheets of water are different. Therefore just as the trembling of a particular reflection of the sun does not cause the other reflections to tremble so also the experiencing of happiness and misery by a particular Jiva or individualized soul is not shared by other souls. Hence there can be no confusion of the results of action.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आभास एव च ॥ ५० ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+आभास एवैष जीवः परस्यात्मनः सूर्यप्रतिबिम्बवत् । ततश्च यथैकस्मिन् प्रतिबिम्बे कम्पमाने प्रतिबिम्बान्तरं न कम्पते तथैकस्मिन् जीवे कर्मफलसम्बन्धिनि न जीवान्तरस्य तत्सम्बन्ध इति सङ्करः सुपरिहरः । स्वाभाविकात्मनानात्ववादे तु कर्मफलसङ्करो दुर्वार इति दिक् ।
+ननु नानात्मवादेऽदृष्टनियमात् कर्मफलनियम इति चेत् तत्राह—
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 आद्ये सूत्रे जीवस्यांशत्वम् अवच्छेद-बुद्धयोक्तमधुना ‘रूपं रूपम्' इत्यादि-श्रुति-सिद्धं प्रतिबिम्ब-पक्षम् उपन्यस्यति -  
 आभास इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् आभास एव च ॥
+
+यदाद्ये सूत्रे जीवस्यांशत्वात् सूत्रितं[त्वमासूत्रितं] तदवच्छेदाभिप्रायेण इत्युक्तवाधुना "आभास एव च" इत्येवकारं प्रयुञ्जानः "रूपंरूपं प्रतिरूपो बभूव" इत्यादिश्रुतिसिद्धं प्रतिबिम्बपक्षं स्वरहस्यं सूत्रयामास भगवान् सूत्रकारः । तद्व्याख्याति - आभास एवेत्यादिना ॥ स एव अनौपाधिकः; साक्षात् अव्यवधानेन; जीव उपाधिव्यवधानस्यानुभवात् ; नापि तद्वस्त्वन्तरम् "तत्सृष्ट्वा । तदेवानुप्राविशत्" इत्यादिश्रुतिस्मृतिशतेभ्य इत्यर्थः । स्वर्गीतरादिव्यवस्था अस्मिन्पक्षे सुतरां घटत इत्याह - अतश्च यथेति ॥ अज्ञानाद्वन्धे ज्ञानान्मोक्षो भवतीत्येतदपि घटत इत्याह - आभासस्य चेति ॥ यथा दर्पणे मुखप्रतिबिम्बं दर्पणाधीनत्वात् प्रतिबिम्बभावः खोप[स्वभावस्योप]चारतो दर्पणकृतमुच्यते, तत्र यथा दर्पणकृतमेवाल्पत्वमलीममत्वादि भाति, तथा चित्प्रतिबिम्बे जीवेऽपि यत्किञ्चिदब्रह्मस्वरूपं भाति, तत्सर्वमविद्याकृतमेवेति बन्ध[प्रतिबन्ध]सिद्धिः । यथा च प्रतिबिम्बं बिम्बमेवेति वाक्येनोपाधितत्तत्स्वभाव्यावर्तनेन मुखस्वरूपैक्यमेव लक्ष्यते, तथा "तत्त्वमसि" इत्यप्यविद्यातत्तत्स्वभाव्यपोहेन सबाह्याभ्यन्तरदिग्देशकालावच्छिन्नंचैतन्यं ज्योतिस्वरूपैक्यमेव लक्षयति इति न कोऽप्यत्रावकरः । अत्र भास्करः "आभासा एव च" इति सूत्रं पठित्वा अद्वैतवादा आभासा एव चेति व्याख्याय प्रतिबिम्बपक्षं दूषयांबभूव "प्रतिबिम्बस्यावस्तुत्वाभ्युपगमात्" इति । तत्रासौ स्वपररहस्यानभिज्ञ इति शोच्य एव । तथा हि—स्वपक्षे १. त्म्. तर्हि
 </details>
 </details>
 
@@ -1772,18 +2238,25 @@ This is not so, we reply, because there is no extension of the acting and enjoyi
 And that individual soul is to be considered a mere appearance of the highest Self, like the reflection of the sun in the water; it is neither directly that (i.e. the highest Self), nor a different thing. Hence just as, when one reflected image of the sun trembles, another reflected image does not on that account tremble also; so, when one soul is connected with actions and results of actions, another soul is not on that account connected likewise. There is therefore no confusion of actions and results. And as that 'appearance' is the effect of Nescience, it follows that the saṁsāra which is based on it (the appearance) is also the effect of Nescience, so that from the removal of the latter there results the cognition of the soul being in reality nothing but Brahman.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+And it is to be understood that this individual soul is a reflection of the supreme Self like the semblance of the sun in water. Not that the soul is the Self Itself, nor is it something else. From this also it follows that just as when any one of the reflections of the sun moves, the others do not, similarly when any one individual soul becomes associated with the result of its work, no other soul is associated with it. Thus the works and the results of works do not certainly get intermixed. And since a false appearance is a creation of ignorance, it is but logical that the transmigratory state centring round that appearance must also be a creation of ignorance; and hence the instruction is logically proper that the identity of the soul with Brahman, which is the supreme reality, is attained by eradicating that appearance. On the contrary, this intermixture (of works and results) arises in the case of those only who believe in many souls, each one of which is omnipresent.
+
+How?
+</details>
+
 <details><summary>मूलम्</summary>
 
 आभास एव च एष जीवः परस्यात्मनो जलसूर्यकादिवत्प्रतिपत्तव्यः, न स एव साक्षात् , नापि वस्त्वन्तरम्। अतश्च यथा नैकस्मिञ्जलसूर्यके कम्पमाने जलसूर्यकान्तरं कम्पते, एवं नैकस्मिञ्जीवे कर्मफलसम्बन्धिनि जीवान्तरस्य तत्सम्बन्धः। एवमप्यव्यतिकर एव कर्मफलयोः। आभासस्य च अविद्याकृतत्वात्तदाश्रयस्य संसारस्याविद्याकृतत्वोपपत्तिरिति, तद्व्युदासेन च पारमार्थिकस्य ब्रह्मात्मभावस्योपदेशोपपत्तिः ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 येषां तु साङ्ख्यानां वैशेषिकाणां वा सुख-दुःख-व्यवस्थां पारमार्थिकीमिच्छतां बहव आत्मानः सर्वगतास्तेषामेवैष व्यतिकरः प्राप्नोति ।  
 तत्र प्रश्न-पूर्वकं साङ्ख्यान् प्रति व्यतिक्रमं तावद् आह
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **आभास एव चेति ।**  
 अंशेत्याद्यसूत्रे जीवस्यांशत्वं घटाकाशस्येवोपाध्यवच्छेद-बुद्ध्योक्तम् , सम्प्रति एवकारेणावच्छेद-पक्षारुचिं सूचयन् 'रूपं रूपं प्रतिरूपो बभूव' इत्यादि-श्रुति-सिद्धम्प्रतिबिम्ब-पक्षम् उपन्यस्यति भगवान् सूत्र-कारः -  
@@ -1800,7 +2273,7 @@ And that individual soul is to be considered a mere appearance of the highest Se
 अतो नास्ति दर्पणे मुखम् इति संसर्ग-मात्र-बाधान् मदीयं मुखमेवेदमित्यबाधित-मुखा-भेदानुभवात् संसृष्टत्वेनैव कल्पितत्वं प्रवेश-वाक्यैश् चाविकृत-ब्रह्मण एव प्रतिबिम्ब-भावाख्य-प्रवेशोक्तेर्न स्वरूप-कल्पना, पराक्रान्तं चात्र दर्पणटीकायामाचार्यैर् इत्य् उपरम्यते ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **आभास एवेति ।**  
 तद् व्याख्याति -  
@@ -1819,6 +2292,12 @@ And that individual soul is to be considered a mere appearance of the highest Se
 **अभासस्येति ।**  
 अस्मिन् पक्षे बन्धो ऽज्ञानाज् ज्ञानान् मुक्तिरित्येतद् अपि सिध्यतीत्याह -  
 अभासस्येति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+‘अंशो नानाव्यपदेशा’दिति सूत्रोक्तं जीवस्य परमेश्वरांशत्वं ‘प्रकाशादिव’दिति सूत्रेणौपाधिकावच्छेदनिबन्धनमिति प्रतिपादितम्। अनेन तु सूत्रेण बिम्बप्रतिबिम्बभावनिबन्धनमिति प्रतिपाद्यते । ननु, चाक्षुषोपाधावेव चाक्षुषस्य प्रतिबिम्बो दृष्टः । अत्र त्वन्तःकरणं वाऽज्ञानं वोपाधिरचाक्षुष एव । तत्र कथमचाक्षुषस्य ब्रह्मणो जीवरूपेण प्रतिबिम्बस्स्यादिति चेन्न । अप्रयोजकं नियममुपेत्य ‘यथा ह्ययं ज्योतिरात्मा विवस्वा’निति श्रुतिस्वारस्यप्राप्तस्य प्रतिबिम्बभावस्य निराकरणानुपपत्तेः । अपि च चाक्षुषस्यैव प्रतिबिम्ब इति नोपपद्यते । अचाक्षुषस्यापि शब्दस्य प्रतिबिम्बदर्शनात्। न च तादृशस्थले शब्दान्तरोत्पत्तिरेव, न तु शब्दप्रतिबिम्ब इति वाच्यम् । गोपुरादिशब्दप्रतिफलनप्रदेशे वर्णपदादियुक्तशब्दजनकस्य कण्ठादिप्रदेशस्याभावेन वर्णत्मकशब्दजननासम्भवात् । न च कण्ठादिप्रदेशे उत्पन्नस्य ध्वनेः वीचीतरङ्गन्यायेन प्रतिफलनप्रदेशं प्राप्तस्य तत्र वर्णाभिव्यञ्जकता भविष्यतीति वाच्यम् । तथासत्याद्यध्वनिप्रदेशावच्छेदेनैव वर्णप्रतिध्वनिसाक्षात्कारापत्तेः । वीचीतरङ्गन्यायेन हि जनिताः शब्दाः आद्यप्रदेशावच्छेदेनैव प्रतीयन्ते । अतश्च गोपुराद्यवच्छेदेन प्रतीयमानस्य मूलशब्दत्वासम्भवात् तदवच्छेदेन प्रतीतिसिद्धये प्रतिबिम्बतेवाश्रयणीया । न च तथासति समुद्रादिगतशब्दानां जलादिशब्दत्वेनाकाशशब्दत्वासम्भवात् प्रतिध्वनेरपि प्रतिबिम्बतयारोपितत्वाङ्गीकारे आकाशासाधारणः शब्दः सिद्धान्ते दुर्लभ एव स्यादिति वाच्यम् । वीचीतरङ्गन्यायेन मध्योत्पन्नानामेव शब्दानामाकाशशब्दत्वसम्भवात् अधिष्ठानातिरेकेणोपाध्यन्तर्गततया प्रतीयमान आरोप्यविशेष एव प्रतिबिम्ब इत्युच्यते । भवति च प्रतिशब्दस्तादृशः वर्णात्मकस्य शब्दस्यावच्छेदकतया कण्ठतालूआदिकमेवाश्रय इति गोपुरादिष्ववच्छेदकतासम्बन्धेन तस्यारोप एवोपेयः । आद्यशब्दादधिष्ठानात् भेदेन च स प्रतीयत इति भवति प्रतिबिम्बः । ततश्चाक्षुषस्यैव प्रतिबिम्ब इत्यपि न नियमः । ततश्चाचाक्षुषस्यात्मनः प्रतिबिम्बत्वे नानुपपत्तिः । ननु, चैतन्यं स्वरूपत एकमेव जीवेश्वरात्मनौपाधिको भेद इति तदवलम्बना धर्मव्यवस्थेति क्लेशः किमर्थमाश्रीयते । वस्तुगत्यैव जीवनानात्वमीश्वरभेदश्चास्तीति ये मन्यन्ते, तेषामपि क्लेश एवेति दर्शयति—येषां त्विति । जीवाणुत्वमुपेत्य भेदवादिनां सर्वाङ्गीणसुखाद्यनुपपत्तिरुक्तैव । साङ्ख्याः काणादाश्च जीवविभुत्वमुपेत्यैव जीवभेदः परमार्थ इति वर्णयन्ति । तेषां मते दोष इदानीमुच्यते—तत्र साङ्ख्यं प्रति सुखदुःखात्मकप्रधानपरिणामस्य सर्वजीवसाधारण्यं स्यात् । विभूनां जीवानां सुखदुःखपरिणामप्रदेशे सन्निधानाविशेषादित्यापादिते प्रधानस्य प्रवृत्तिः पुरुषार्था । स च पुरुषार्थो भोगमोक्षरूपः । ततश्च यं प्रति असमाप्तो भोगः, तं प्रति सुखाद्यात्मना परिणमते । यस्य तु समाप्तो भोगः, तं प्रति न तथा परिणमत इति सर्वजीवसन्निध्यविशेषेऽपि प्रवृत्तिवैचित्र्याद्व्यवस्था भविष्यतीति स एव शङ्कते—स्यादेतदिति । पुरुषकैवल्यार्थत्वादिति भोगार्थत्वादित्यस्याप्युपलक्षणम् । नैतत्सारमिति । अयं भावः—प्रधानादिप्रवृत्तिवैचित्र्यं हि सुखदुःखादिरूपमेव , नान्यत्किञ्चिदुपपद्यते । तच्च सर्वेषामात्मनां सन्निहितमिति स्वप्रकाशेष्वपि चात्मसु कस्यचिद्भासते, कस्यचिन्नैति कथं निर्मूला व्यवस्था आश्रयितुं शक्येति । काणादानां मते आत्ममनस्संयोगः सुखादावसमवायिकारणम् । प्रत्येकं च मनसां सर्वैरात्मभिः संयोगो विभुत्वादवर्जनीय एवेति तज्जनितं सुखादिकं सर्वात्मसमवेतमेव भवेदिति न व्यवस्था स्यादित्याह—काणादानामपीति ।
+ननु, मनस्संयोगस्य सर्वसाधारणत्वेऽपि यददृष्टारब्धः मनस्संयोगः, तस्यैव सुखजनको भविष्यति, नान्यस्येति शङ्कापरिहारार्थतयोत्तरसूत्रमवतारयति—स्यादेतददृष्टनिमित्त इति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -1856,26 +2335,49 @@ According to the followers of Kaṇāda there exist many all-pervading Selfs, bu
 [^fn_44]: 69:1 Cognition, pleasure, pain, desire, aversion, endeavour, merit, demerit, and bhāvanā.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+"The souls are many and omnipresent, and by nature they are consciousness, devoid of qualities, and unexcelled. For serving their purposes they have in common one primordial Nature (Pradhāna). And the experiences (of happiness and sorrow) as well as liberation accrue to these souls from that Nature"—This is what the Sāṁkhyas say.
+
+(The Vaiśeṣikas maintain that) although the souls are many and omnipresent, still they are intrinsically unconscious, and are mere substances like pots, walls, etc. The minds which serve them are atomic and unconscious. That being so, from a contact of the substance called soul and the substance called mind, emerge nine distinct qualities of the soul, viz desire and the rest,footnote{Intelligence, happiness, sorrow, desire, dislike, effort, merit, demerit, and impression.} and they inhere individually in the soul without getting intermixed. This is the transmigratory state. The absolute cessation of the emergence of those nine qualities of the soul is liberation. This is the view of the followers of Kaṇāda (i.e. Vaiśeṣikas).
+
+Of these two views, as regards that of the Sāṁkhyas, since all the souls are consciousness by nature and the proximity of Pradhāna is common to them all, when any one of them becomes associated with happiness or sorrow, all the others become equally so.
+</details>
+
 <details><summary>मूलम्</summary>
 
 येषां तु बहव आत्मानः, ते च सर्वे सर्वगताः, तेषामेवैष व्यतिकरः प्राप्नोति। कथम् ? बहवो विभवश्चात्मानश्चैतन्यमात्रस्वरूपा निर्गुणा निरतिशयाश्च। तदर्थं साधारणं प्रधानम्। तन्निमित्तैषां भोगापवर्गसिद्धिरिति साङ्ख्याः। सति बहुत्वे विभुत्वे च घटकुड्यादिसमाना द्रव्यमात्रस्वरूपाः स्वतोऽचेतना आत्मानः, तदुपकरणानि च अणूनि मनांस्यचेतनानि, तत्र आत्मद्रव्याणां मनोद्रव्याणां च संयोगात् नव इच्छादयो वैशेषिका आत्मगुणा उत्पद्यन्ते, ते च अव्यतिकरेण प्रत्येकमात्मसु समवयन्ति, स संसारः। तेषां नवानामात्मगुणानामत्यन्तानुत्पादो मोक्ष इति काणादाः ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यादृशस्तादृशो गुण-सम्बन्धः सर्वान् पुरुषान् प्रत्य्-अविशिष्ट इति तत्-कृते सुख-दुःखे सर्वान् प्रत्यविशिष्टे ।  
 न च कर्म-निबन्धना व्यवस्था, कर्मणः प्राकृतत्वेन प्रकृतेश् च साधारणत्वेनाव्यवस्था-तादवस्थ्यात् ।  
 चोदयति
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**यादृश इति ।**  
+आत्ममनः संयोगस्य सर्वात्मसाधारण्यमङ्गीकृत्य स्वस्वामिसंबन्ध आत्मविशेषेणासाधारण इत्युक्तम् ।  
+इदानीमात्ममनःसंयोगोऽप्यासाधारण इत्याह –  
+न चेति ।  
+आत्मना सह मनसो यः संयोगस्तस्यैकत्वेऽपि मनसः प्रतिसंयोगिनामात्मनां भेदेन भेदादाश्रयभेदेन हि संयोगो भिद्यते , घटेन सह पटकुड्यसंयोगवदित्यर्थः ।  
+यद्यदृष्टाद्यनियमेन न वैशेषिकमतं दूष्यं , कथं तर्हि दूषयत आह –  
+तस्मादिति ।  
+अदृष्टहेतुकमनःसंयोगो यदैकस्यात्मनस्तदैव सर्वेषामात्मनां तेन मनसा संयोगः स्यात् ; तेषां व्यापकत्वात् , ततश्च प्रत्यात्मं संयोगभेदेऽपि हेत्वविशेषाददृष्टनिष्पत्तिस्तुल्या स्यात् , तत्कृताश्च स्वस्वामिभावाः सर्वात्मना स्युरिति कुतस्तत्कृताभिसंध्यादिव्यवस्थासिद्धिरिति केचित्कारेण सूचितम्॥५०॥५१॥५२॥५३॥  
+इति सप्तदशमंशाधिकरणम्॥  
+इति श्रीपरमहंसपरिव्राजकाचार्यानुभवानन्दपूज्यपादशिष्यभगवदमलानन्दविरचिते वेदान्तकल्पतरौ द्वितीयाध्यासस्य तृतीयः पादः॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 एवं स्व-मते स्वरूपैक्येऽप्युपहित-जीवभेदादसाङ्कर्यम् उक्तम् , सम्प्रति सूत्रे चकार-सूचितं परेषां साङ्कर्यं वक्तुम् उपक्रमते -  
 येषम् इत्यादिना ।  
 बुद्धि-सुख-दुःखेच्छा-द्वेष-प्रयत्न-धर्माधर्म-भावना नवात्म-विशेष-गुणाः, सन्निधानादीत्यादि-पदादौदासीन्यमुक्तम् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **येषां त्विति ।**  
 स्वरूपैक्ये ऽपि नास्ति दुःखादि-सङ्कर इत्य् उक्त्वा चकार-सूचितं वक्तुम् उपक्रमते -  
@@ -1919,6 +2421,11 @@ According to the followers of Kaṇāda there exist many all-pervading Selfs, bu
 स्वापादि-व्यावृत्त्य्-अर्थम् अत्यन्त-पदम् ।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+तावत् तस्यान्यथाख्यातिवादित्वाद्देशान्तरे सैदेव मुखं दर्पणसंसृष्टं भाति । तत्र संसर्गाभासो विभ्रमः ; मुखावभासस्तु अविभ्रम एव ; अस्माकमपि नेदं मुखमिति स्वरूपबाधाभावात् , नात्र मुखं किन्तु मदीयमेवेति देशसंसर्गमात्रबाधया स्वरूपैक्यप्रत्यभिज्ञानात् एकस्मिन्नेकैदेशस्थे च मुखे भेदो भिन्नदेशस्थता चानिर्वाच्या भातीति कुतः प्रतिबिम्बस्योपाधिस्थतया भासमानस्वरूपस्यावस्तुत्वं पराचक्रमिरे चात्राचार्याः दर्पणटीकायामित्युपरम्यते । एवं तावत्स्वरूपैक्ये नास्ति दुःखादिसङ्कर इत्युपपाद्य, परेषामेव सङ्करो दुर्वारः, अतः तत्स्वरूपभेदकल्पना निष्प्रमाणिका निष्प्रयोजनेति[ना चेति] चकारसूचितमुपपादयितुमुपक्रमते—येषां बहव इत्यादिना ॥ सांख्यस्याभिप्रायमाशङ्कते—स्यादेतदिति ॥ यद्यपि पुंसां सर्वेषां सन्निधानं निर्विशेषत्वं चाविशिष्टम्, तथापि प्रधानमेव तेषां मोक्षार्थत्वेन प्रवर्तते; अतः कञ्चित्कालं नर्तकीव स्वात्मानं
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 आत्माक्कळ् पल ऎऩ्ऱु ऎवर्गळुक्कु इरुक्किऱदो, अवर्गळ् ऎल्लारुम् ऎङ्गेयुमुळ्ळवर्गळ् ऎऩ्ऱुमिरुक् किऱदो, अवर्गळुक्कुत्ताऩ् इन्द कलप्पु एऱ्पडुम् ऎप्पडि? वियाबगर्गळाय् सैदऩ्यत्तै मात्तिरम् स्वरूबमायुळ्ळवर्गळाय् कुणमऱ्ऱवर्गळाय् वित्तियास मऱ्ऱवर्गळाय् उळ्ळ जीवर्गळ् पल, अवर्गळुक्कुप् पॊदुवायिरुप्पदु पिरदाऩम् अदै निमित्तमागक् कॊण्डु इवर्गळुक्कु पोगमो मोक्षमो सित्तिक्किऱदु, ऎऩ्ऱु साङ्गियर् सॊल्लुगिऱार्गळ्।
@@ -1958,12 +2465,19 @@ This argumentation, we reply, is not sound. For we have no right to assume a dif
 [^fn_46]: 69:3 And therefore proceeds in a special definite direction capable of effecting in the end the emancipation of some particular Self.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Sāṁkhya: It may be like this: Since Nature acts for the liberation of the souls, some individual differentiation (or adjustment) will be made (by her), for else the activity of Nature will amount merely to a display of her own glory, and in that case there will be no liberation.
+
+Vedāntin: This is vain talk, for it is not possible to understand any such individual adjustment required (on utilitarian grounds) for the fulfilment of (individual) desired ends. The adjustment has, therefore, to be explained on the basis of some valid reason.footnote{Inert Nature cannot study the desires of the souls; and the liberation that is still in the womb of futurity and is itself inert cannot give rise to any individual adjustment. Hence this adjustment is accepted by you not from the point of view of any valid reason, but from that of utility for serving an unproved hypothesis.} In the absence of any reason, however, the desired liberation of the soul may very well remain unaccomplished, while the intermixture becomes inevitable owing to the absence of any valid ground for individual adjustment.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्र साङ्ख्यानां तावच्चैतन्यस्वरूपत्वात्सर्वात्मनां सन्निधानाद्यविशेषाच्च एकस्य सुखदुःखसम्बन्धे सर्वेषां सुखदुःखसम्बन्धः प्राप्नोति। स्यादेतत् — प्रधानप्रवृत्तेः पुरुषकैवल्यार्थत्वाद्व्यवस्था भविष्यति। अन्यथा हि स्वविभूतिख्यापनार्था प्रधानप्रवृत्तिः स्यात्। तथा च अनिर्मोक्षः प्रसज्येतेति — नैतत्सारम् — न हि अभिलषितसिद्धिनिबन्धना व्यवस्था शक्या विज्ञातुम्। उपपत्त्या तु कयाचिद्व्यवस्थोच्येत। असत्यां पुनरुपपत्तौ कामं मा भूदभिलषितं पुरुषकैवल्यम्। प्राप्नोति तु व्यवस्थाहेत्वभावाद्व्यतिकरः ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 **स्याद् एतद् इति ।**  
 अयमर्थःन प्रधानं स्व-विभूती-ख्यापनाय प्रवर्तते, किन्तु पुरुषार्थम् ।  
@@ -1986,7 +2500,7 @@ This argumentation, we reply, is not sound. For we have no right to assume a dif
 साङ्ख्य-मत-दूषण-पराण्य् एवेति तु रोचयन्ते केचित् तद् आस्तां तावत् ॥ ५० ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **स्याद् एतद् इति ।**  
 साङ्ख्यः स्वाभिप्रायं शङ्कते -  
@@ -1999,7 +2513,7 @@ This argumentation, we reply, is not sound. For we have no right to assume a dif
 यो हि नियामक-भावेनोद्देश्य-विघातमापादयति तं प्रति तस्यैवापादनम् इष्टम् इति भावः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तत्रेति ।**  
 पक्ष-द्वयम् अनूद्य साङ्ख्य-पक्षे व्यवस्थानुपपत्तिम् आह -  
@@ -2031,6 +2545,11 @@ This argumentation, we reply, is not sound. For we have no right to assume a dif
 असत्याम् इति ।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् प्रदर्श्य स्वयमेवोपरमति । तत्र सविकारप्रधानदर्शनमेव पुंसां बन्धः, तदुपरामे च मोक्ष उपचर्यते; अतो व्यवस्थोपपत्तिः॥ अन्यथेति ॥ यदि प्रतिनियता प्रधानप्रवृत्तिर्नाङ्गीक्रियते तदा प्रधानं स्वस्य विभूतिख्यापनाय प्रवर्तेत १५ इति पुंसां मोक्षो न स्यादित्यर्थः । प्रधानप्रवृत्तेः मोक्षार्थत्वेऽपि युगपत्सर्वेषां मोक्षः कस्मान्न भवेत् ? कस्यचिन्मोक्षः कस्यचिद्वन्धः इति व्यवस्थायां त्वया प्रमाणं वाच्यम् ; तच्च नास्तीत्याह—नैतत्सारमिति ॥ यदुक्तं प्रधानस्य स्वविभूतिख्यापनपरिहाराय नियता प्रवृत्तिरिति तत्राह—न हीति ॥ ननु नास्त्यत्रोपपत्तिः, किन्त्वनादिरेवायं प्रतिनियम इत्याशङ्कयाह—असत्यां पुन- २० रिति ॥ अनियम एवानादिः कस्मान्न भवतीति भावः । इदानीं कणादसमये अव्यवस्थामाह—काणादानामपीति ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 अङ्गे साङ्गियर्गळुक्कु, सैदऩ्यस्वरूब मायिरुप्पदाल् ऎल्ला आत्माक्कळुक्कुमे मुऩ्ऩिरुप्पदु मुदलियदिल् वित्तियासमिल्लाददिऩाल्, ऒरुवऩुक्कु सुग तुक्क सम्बन्दम् एऱ्पडुम् पोदु ऎल्लोरुक्कुमे सुग तुक्क सम्बन्दम् ऎऩ्ऱु एऱ्पडुगिऱदु। इदु इरुक्कलाम् पिरदाऩत्तिऩुडैय पिरविरुत्ति पुरुषऩुडैय मुक्तियै पिरयोजऩमायुडैयदाल्, वियवस्तै इरुक्कलाम्; अप्पडियिल्लैयाऩालो, पिरदाऩत्तिऩ् पिरविरुत्ति तऩ्ऩुडैय पॆरुमैयै वॆळिप्पडुत्तुवदऱ्काग ऎऩ्ऱु आगिविडुम्; अप्पडि याऩाल्, मोक्षमिल्लैयॆऩ्ऱु एऱ्पट्टुविडुम्, ऎऩ्ऱु। इदु सारमिल्लै। विरुम्बप्पडुवदु सित्तिप्पदै वैत्तु वियवस्तैयै अऱिय मुडियादु; एदेऩुम् उबबत्तियिऩाल्दाऩ् वियवस्तै सॊल्लप्पड वेण्डुम्; उबबत्ति इल्लैयॆऩ्ऱालो, विरुम्बप् पट्ट पुरुषऩुडैय मोक्षम् एऱ्पडामल् पोगुम् वियवस्तैक्कु कारणमिल्लाददिऩाल् कलप्पे एऱ्पडुगिऱदु।
@@ -2054,24 +2573,34 @@ Against the Kāṇādas we urge that if, on their theory, the internal organ is 
 [^fn_47]: 70:1 The '&c.' implies substantiality and so on.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Even from the point of view of the followers of Kaṇāda, whenever the mind becomes connected with any one of the souls, it will have connection with the other souls also without obstacle, for (the causes for that connection, viz) proximity, etc. are equally in evidence, (the souls being omnipresent). From this indistinguishability of cause, the result also will be indistinguishable, and so from the contact of one soul with happiness and sorrow all the other souls will be open to these.
+</details>
+
 <details><summary>मूलम्</summary>
 
 काणादानामपि — यदा एकेनात्मना मनः संयुज्यते, तदा आत्मान्तरैरपि नान्तरीयकः संयोगः स्यात् , सन्निधानाद्यविशेषात्। ततश्च हेत्वविशेषात्फलाविशेष इत्येकस्यात्मनः सुखदुःखयोगे सर्वात्मनामपि समानं सुखदुःखित्वं प्रसज्येत ॥ ५० ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 तार्किक-मते ऽपि भोगादिसाङ्कर्यमित्याह -  
 काणादानाम् इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 वैशेषिक-समये ऽपि व्यवस्थाऽसिद्धिम् आह -  
 काणादानाम् इति ।  
 संनिधानादीत्यादि-शब्दे न द्रव्यत्वादि गृहीतम् ।  
 हेतुर् मनः-संयोगः ।  
 फलं सुखादि ॥ ५० ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+अदृष्टं हि कृत्यादिजन्यम् । तज्जनकस्यात्ममनस्संयोगस्य सर्वसाधारणतया । एकेन पुण्ये पापे च क्रियमाणे सर्वैरपि कृतमेव भवतीति नादृष्टमपि व्यवस्थापयितुं शक्यमित्याह - काणादानामपीति ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2093,12 +2622,17 @@ Against the Kāṇādas we urge that if, on their theory, the internal organ is 
 But may not the limitation (of actions and their results) be caused by the unseen principle (adr̥shṭa)? By no means, the following Sūtra replies.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The opponents may argue that the individual adjustment will follow from the unseen potential results of work. But the aphorist says, no—
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्यादेतत् — अदृष्टनिमित्तो नियमो भविष्यतीति। नेत्याह —
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **स्याद् एतद् इति ।**  
 हेतुर् मनः-संयोगः, फलं सुखादि, यद् आत्मादृष्ट-कृतो यो मनः-संयोगः स तदात्मन एव सुखादि-हेतुर् इति व्यवस्थां शङ्कते -  
@@ -2114,7 +2648,7 @@ But may not the limitation (of actions and their results) be caused by the unsee
 स्याद् एतद् इत्य् आदिना ॥५१॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **स्याद् एतद् इति ।**  
 यद् अदृष्ट-कृतो मनः-संयोगस् तस्यैव तत्-कृतं सुखादीति व्यवस्थां शङ्कते -  
@@ -2123,6 +2657,11 @@ But may not the limitation (of actions and their results) be caused by the unsee
 **नेत्याहेति ।**  
 सूत्रेणोत्तरम् आह -  
 नेत्याहेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+यददृष्टनिबन्धनमनःकर्मजः संयोगः, तस्यैव तन्निमित्तं सुखं दुःखं वा भवति, नान्यस्य सन्निधाने सत्यपीति शङ्कते-स्यादेतदिति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2143,9 +2682,31 @@ But may not the limitation (of actions and their results) be caused by the unsee
 51. On account of the unseen principle being non-limitative.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+There being no fixity about the unseen principle (there would result that confusion for those who believe in many souls, each all-pervading).
+
+अदृष्ट-अनियमात् There being no fixity about the unseen principle.
+
+The Sânkhyas, the Vaiseshikas and the Naiyâyikas accept a plurality of souls, each of which is all-pervading. Under such circumstances there cannot but result a confusion of the fruits of action, for each soul is present everywhere, in close proximity to whatever causes those results in the shape of happiness or misery. Nor can this confusion be avoided by introducing the Adrishta or unseen principle, which is religious merit and demerit acquired by the souls. According to the Sânkhyas it inheres not in the soul, but in the Pradhâna, which is common to all souls, and as such there is nothing to fix that a particular Adrishta operates in a particular soul. According to the other two schools the unseen principle is created by the conjunction of the soul with the mind; and since every soul is all-pervading and therefore equally connected with all minds, here also there is nothing to fix that a particular Adrishta belongs to a particular soul. Hence that confusion of results is inevitable.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अदृष्टानियमात् ॥ ५१ ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+साङ्ख्यमते प्रधानसमवेतमदृष्टम् । तस्य सर्वात्मसाधारण्यात् स दोषस्तदवस्थः । न्यायमतेऽप्यदृष्टहेतुमनस्संयोगस्य सर्वात्माविशेषादिदमस्यादृष्टमिदमस्य नेत्येवंरूपस्यादृष्टनियमस्याभावात् फलानियम इत्यर्थः ।
+नन्वहमिदं फलं प्राप्नुयादित्यभिसन्ध्यादयः प्रत्यात्मनियताः सन्तः स्वप्र— योज्याद्दृष्टनियमहेतवो भविष्यन्तीत्यत आह-
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् अदृष्टानियमात् ॥
+
+भवेदेवं यद्यदृष्टमसाधारणं स्यात्, न तु तदस्तीत्याह — अदृष्टानियमादिति ॥
 </details>
 </details>
 
@@ -2168,12 +2729,17 @@ Now, according to the Sāṅkhyas, that principle inheres not in the Self, but a
 And according to the Kāṇādas also the unseen principle is due to the non-particular conjunction of the Selfs with the internal organs, and as thus there is no limitative reason for any particular adr̥shṭa belonging to any particular soul, the doctrine is open to the same objection.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The unseen potential results of works, consisting in merit and demerit, are earned (individually) through mind, speech, and body, even though the souls continue to be many, all-pervasive like space, and equally contiguous to every body, in and out. Now then, from the Sāṁkhya standpoint, there is nothing to regulate the experiencing of happiness and sorrow by each soul individually, since the unseen potential results do not inhere in the soul (the soul being attributeless), but they abide in Nature, which again is common to all. The same fault arises in the case of the followers of Kaṇāda as well, since the unseen potential results are brought about by contacts between the souls and mind which (contacts) are common to all, just as much as in the earlier case, so that there is no reason to maintain any such rule that a particular result will belong to a particular soul.
+</details>
+
 <details><summary>मूलम्</summary>
 
 बहुष्वात्मस्वाकाशवत्सर्वगतेषु प्रतिशरीरं बाह्याभ्यन्तराविशेषेण सन्निहितेषु मनोवाक्कायैर्धर्माधर्मलक्षणमदृष्टमुपार्ज्यते। साङ्ख्यानां तावत् तदनात्मसमवायि प्रधानवर्ति। प्रधानसाधारण्यान्न प्रत्यात्मं सुखदुःखोपभोगस्य नियामकमुपपद्यते। काणादानामपि पूर्ववत्साधारणेनात्ममनःसंयोगेन निर्वर्तितस्यादृष्टस्यापि अस्यैवात्मन इदमदृष्टमिति नियमे हेत्वभावादेष एव दोषः ॥ ५१ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **बहुष्विति ।**  
 अनियमं व्याख्यातुं पक्ष-द्वय-साधारणं तज्-जन्मप्रकारम् आह -  
@@ -2214,18 +2780,25 @@ Well, but there are at work in every particular Self resolutions, &c., such as, 
 This objection is negatived in the following Sūtra.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The (Vaiśeṣika) opponent may argue thus: Such resolves etc. as, "I shall get this result", "I shall avoid this", "I shall make such effort", "I shall act thus", and so on, which spring in each soul individually will regulate the mastery of the souls over their (respective) unseen results.
+
+But the aphorist says, no—
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्यादेतत् — अहमिदं फलं प्राप्नवानि, इदं परिहराणि, इत्थं प्रयतै, इत्थं करवाणि — इत्येवंविधा अभिसन्ध्यादयः प्रत्यात्मं प्रवर्तमाना अदृष्टस्यात्मनां च स्वस्वामिभावं नियंस्यन्तीति; नेत्याह —
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 अनियम उक्त-दोषः ।  
 आत्मान्तर-प्रदेशस्य परदेहे अन्तर्भावाद् व्यवस्थेति शङ्कार्थः ॥५२॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **स्याद् एतद् इति ।**  
 अदृष्ट-हेत्व्-असाधारण्येन तस्यापि तथात्वं शङ्कते -  
@@ -2254,17 +2827,43 @@ This objection is negatived in the following Sūtra.
 52. And this is also the case in resolutions, &c.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And even as regards resolve etc. (it would be) like this.
+
+अभिसंध्यादिषु In resolve etc. अपि even च and एवम् like this.
+
+If it be maintained that the resolve etc. one makes to achieve something or to avoid something will allocate the Adrishta to particular souls, even then there will be this confusion. For resolve etc. are also formed by the conjunction of the soul and the mind. Hence the same argument applies here also.
+
+Sutras 51-53 refute the doctrine of the Sânkhyas and other schools about the plurality of souls each of which is all-pervading. It leads to absurdities.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अभिसन्ध्यादिष्वपि चैवम् ॥ ५२ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अभिसन्ध्यादिष्वपि साधारणमनःसंयोगसाध्येष्वदृष्टनियमहेतुत्वाभाव इत्युक्तदोषस्तदवस्थः ।
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 तद् विभजते -  
 अभिसन्धीति ।  
 अदृष्टं दृष्टान्तयितुमपिशब्दः ।  
 उक्तो दोषो ऽदृष्टस्य सुखादेश् चानियमः ॥ ५२ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+अदृष्टन्यायस्याभिसन्ध्यादिषु कर्मोपयोगिज्ञानचिकीर्षादिष्वतिदेशार्थमिदं सूत्रम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+अभिसन्ध्यादिष्वपि चैवम् ॥
 </details>
 </details>
 
@@ -2281,9 +2880,19 @@ This objection is negatived in the following Sūtra.
 The objection pointed out before applies also to resolutions, &c., for they also are made through the non-particular conjunction of the internal organ and the Self, in proximity to all Selfs. Hence they also cannot furnish a reason for limitation.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Since resolves etc. are also made in the proximity of all the (omnipresent) souls through a contact between a soul and the mind (which contact becomes) common to all, therefore these resolves etc. cannot be logically accepted as regulating the allocation (of pleasure and pain). And hence the defect pointed out will certainly arise.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अभिसन्ध्यादीनामपि साधारणेनैवात्ममनःसंयोगेन सर्वात्मसन्निधौ क्रियमाणानां नियमहेतुत्वानुपपत्तेरुक्तदोषानुषङ्ग एव ॥ ५२ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+अदृष्टहेतुंसाधारण्येनादृष्टस्य साधारण्यमाशङ्क्य दूषयति — स्यादेतदहमित्यादिना ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2304,20 +2913,40 @@ The objection pointed out before applies also to resolutions, &c., for they also
 53. (Should it be said that distinction of pleasure, pain, &c., results) from (difference of) place; we say no, on account of the (Self's) being within (all things).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+If it be said (that the distinction of pleasure and pain etc. results) from (the difference of) place, (we say) not so, on account of the self being in all bodies.
+
+प्रदेशात् From (difference of) place इति चेत् if it be said न not so अन्तर्भावात् on account of the self being in all bodies.
+
+The Naiyâyikas and others try to get over the difficulty shown in the previous Sutra thus: Though each soul is all-pervading, yet if we take its connection with the mind to take place in that part of it which is limited by its body, then such a confusion is not likely. Even this cannot stand; since every soul is all-pervading and therefore permeates all bodies, and there is nothing to fix that a particular body belongs to a particular soul. Again there cannot be more than one all-pervading entity; if there were, they would limit each other and consequently cease to be all-pervading or infinite. Hence there is only one Self and not many. The plurality of selves in Vedânta is only a product of ignorance and not a reality.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रदेशादिति चेन्नान्तर्भावात् ॥ ५३ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+नन्वात्मनां विभुत्वेऽपि स्वशरीरावच्छिन्न एवात्मप्रदेशे मनःसंयोग इत्यभिसन्ध्यादिनियम इति चेन्न सर्वात्मनां सर्वशरीरेष्वन्तर्भावादस्यात्मन इदं शरीरमिति नियमाभावात् प्रदेशकल्पना न सम्भवतीत्युक्तसङ्करस्तदवस्थ एव । अस्मत्पक्षे जीवभेदस्याविद्यकत्वेन न सङ्करः । तथा चाविद्यानिमित्तजीवभावव्युदासेन ब्रह्मभावमेव जीवस्य प्रतिपादयतत्त्वमस्यादिश्रुतिजातस्याविद्यकभेदानुवादश्रुतिजातेन न विरोध इति सिद्धम् । तदेवं भूतभोक्तृविषयश्रुतीनां मिथो विरोधव्याधेन प्रामाण्याद् ब्रह्मणि समन्वयः सिद्ध इत्यतिशोभनम् ।
+इत्थं पूर्वपादे भूतभोक्तृश्रुतिविरोधं विधूयाधुना भौतिकेन्द्रियादिश्रुतिविरोधं परिहर्तुं पादान्तरमवतारयन् पूर्वाधिकरणे कर्तृस्वरूपावधारणेन बुद्धिस्थानां तदुपकरणानामिन्द्रियाणामुत्पत्तिं साधयतीति बुद्धिस्थसङ्गत्येदमाह-
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 इति श्री-वाचस्पति-मिश्र-विरचिते भगवत्-पाद-शारीरक-भाष्य-विभागे भामत्यां द्वितीयाध्यायस्य तृतीयः पादः ॥ ३ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 प्रकारान्तरेणासाधारण्यम् आशङ्क्य दूषयति -  
 प्रदेशाद् इति चेद् इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् प्रदेशादिति चेन्नान्तर्भावात् ॥ प्रकारान्तरेणासाधारण्यमाशङ्क्य दूषयति—अथोच्येत विभुत्वेऽपीत्यादिना ॥ ननु यस्यात्मनः शरीरं तस्यैव तत्र वृत्तिलाभः, नान्येषामित्याशङ्क्याह—शरीरमपीति ॥ प्रदेशपक्षे दोषान्तरमाह—प्रदेशविशेषाभ्युपगमे चेति ॥ पूर्वं बहूनां सर्वगतत्वमभ्युपगम्य व्यवस्थोक्ता ; अधुना सापि नास्तीत्याह—सर्वगतत्वानुपपत्तिश्चेति ॥ रूपरसादीनां बहूनामेक एव घटो
 </details>
 </details>
 
@@ -2343,12 +2972,21 @@ Here it might be objected that, although all Selfs are all-pervading, yet their 
 This also, we reply, is not possible 'on account of the being within.' For, as being equally infinite, all Selfs are within all bodies. Thus the Vaiśeshikas have no right whatever to assume any part of the Self to be limited by the body. And if they do assume such a part of the Self which in reality is without any parts, that part because merely assumptive will be incapable of limiting a real effect. Moreover, it is impossible to limit the body which originates in proximity to all (omnipresent) Selfs to one particular Self to the exclusion of all others.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: It may now be argued that though the individual soul is omnipresent, still its contact with the mind, residing in the body, will happen in a particular part of that soul that is circumscribed by that body, and thus the allocation of resolves etc., unseen potential results of works, and happiness and sorrow will be encompassed in relation to that part.
+
+Vedāntin: Even that is not valid.
+
+Why?
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथोच्येत — विभुत्वेऽप्यात्मनः शरीरप्रतिष्ठेन मनसा संयोगः शरीरावच्छिन्न एव आत्मप्रदेशे भविष्यति; अतः प्रदेशकृता व्यवस्था अभिसन्ध्यादीनामदृष्टस्य सुखदुःखयोश्च भविष्यतीति। तदपि नोपपद्यते। कस्मात् ? अन्तर्भावात्। विभुत्वाविशेषाद्धि सर्व एवात्मानः सर्वशरीरेष्वन्तर्भवन्ति। तत्र न वैशेषिकैः शरीरावच्छिन्नोऽप्यात्मनः प्रदेशः कल्पयितुं शक्यः। कल्प्यमानोऽप्ययं निष्प्रदेशस्यात्मनः प्रदेशः काल्पनिकत्वादेव न पारमार्थिकं कार्यं नियन्तुं शक्नोति। शरीरमपि सर्वात्मसन्निधावुत्पद्यमानम् — अस्यैव आत्मनः, नेतरेषाम् — इति न नियन्तुं शक्यम् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **तत्र न वैशेषिकैर् इति ।**  
 किं मनसा संयुक्तात्मैवात्मनः प्रदेशः ।  
@@ -2368,7 +3006,7 @@ This also, we reply, is not possible 'on account of the being within.' For, as b
 शरीरमपीति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अथेति ।**  
 चोद्यं विवृणोति -  
@@ -2391,6 +3029,11 @@ This also, we reply, is not possible 'on account of the being within.' For, as b
 यस्यात्मनः शरीरं तस्यैव तत्र वृत्तिलाभो नान्येषामित्याशङ्क्याह -  
 शरीरम् इति ।  
 न च पूर्वाद् ऋष्ट-वशाद् देह-नियमस् तस्यापि नियमश् च देह-सम्बन्धादित्यनादित्वाद् अदोषो ऽन्धपरम्परापाताद् आगमानुरोधे चात्मैक्य-प्रसङ्गाद् इति भावः ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+शरीरप्रतिष्ठेन मनसेति । मनसोऽणुत्वेन शरीरात् बहिर्मनोयोगो नास्तीति भावः । शरीरावच्छिन्नोऽपीति । एतस्यैवात्मनः प्रदेश एतस्मिञ्छरीरे प्रविष्टः, नान्यस्येति व्यवस्था तार्किकैरुपगन्तुमशक्येत्यर्थः । नन्वेकस्मिन् शरीरे सर्वेषामात्मनां प्रविष्टत्वेऽपि शरीरावच्छेदेन जायमानाः आत्मधर्माः शरीरस्वामिन एव भवन्ति, नान्यस्येत्याशङ्कयाह - शरीरमपीति । नन्वेकस्मिन् शरीरे बहूनामात्मनां प्रविष्टत्वेऽपि तच्छरीरस्वामित्वेन प्रसिद्धस्यात्मनः प्रदेश एव तत्रत्यसुखादिसमवायितायोग्यः, नान्यात्मप्रदेश इति शङ्कायां देवदत्तशरीरस्थितिप्रदेशे यज्ञदत्तशरीरप्राप्तौ तस्यापि तत्र सुखादिदर्शनात् तत्रत्यो यज्ञदत्तात्मप्रदेशो न सुखाद्ययोग्य इत्याह- प्रदेशविशेषाभ्युपगमेऽपीति । ननु, तत्प्रदेशावच्छेदेन तस्यादृष्टं नास्तीत्याशङ्कयाह - समानप्रदेशस्यापीति । उक्तमर्थं विवृणोतितथा हीति । यदि च यत्प्रदेशावच्छेदेनादृष्टं, तदवच्छेदेनैव सुखादिकमित्यभ्युपगम्यते, तदा दोषमाह - स्वर्गादीति । सुखादीनां व्यवस्थितत्वं लोकसिद्धम्। तत्र व्यवस्थाप्रयोजकं किंचित् सर्वैर्वादिभिर्वक्तव्यम् । तत्र साङ्ख्येनैव वक्तुं शक्यं-बुद्धिपरिणामः सुखम्। सुखव्यक्तिविशेषे च बुद्धिविशेषस्यैवोपादानत्वम् । ततश्च यस्यां बुद्धौ यस्य जीवस्य प्रतिबिम्बः, तद्बुद्धिपरिणामभूतं सुखादि तस्यैव भोग्यम् । न च सर्वात्मसन्निधौ विद्यमानायामेकस्यैवात्मनः प्रतिबिम्ब इति नियन्तुमशक्यमिति वाच्यम् । एकस्या बुद्धेरेकात्मप्रतिबिम्बग्राहित्वमिति नियमकल्पनोपपत्तेः । अतो न साङ्ख्यमते अव्यवस्था । नैयायिकमते तत्तत्सुखव्यक्तिविशेषे आत्मविशेषस्यैवोपादानत्वमित्युपगमान्न सर्वेषां सुखानां सर्वात्मसमवायिता प्रसज्यते । तत्तत्समवेतं च सुखं तस्य तस्य भोग्यम् । अतो न भोगसाङ्कर्यम् । सिद्धान्तेऽपि ह्येवमेव वक्तव्यम् । अन्तःकरणोपहितो जीव इति पक्षे तस्य परिच्छिन्नत्वसम्भवेऽपि अज्ञानोपाधिको जीव इति पक्षे अज्ञानानां व्यापकंतया तदुपाहिकानां जीवानां व्यापकत्वावश्यम्भावादित्याशङ्कयाह—तस्मादात्मैकत्वपक्ष इति । अयं भावः—यदि लोकसिद्धव्यवस्थोपपादनाय इत्थं व्यवस्थाश्रीयते, तथासति श्रुतिसिद्धाद्वैतसमर्थनाय चैतन्यभेदोऽपारमार्थिको मायोपाधिक इत्युपेत्यास्मदुक्तैव व्यवस्थाश्रयणीया । अन्यथा श्रुतिविरोधरूपस्य दोषस्य प्रसङ्गादिति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -2420,18 +3063,23 @@ This also, we reply, is not possible 'on account of the being within.' For, as b
 Moreover, on the doctrine of limitation due to difference of place, it would follow that sometimes two Selfs enjoying the same pleasure or pain might effect their fruition by one and the same body, since it may happen that the unseen principle of two Selfs occupies the same place. For we may observe, e.g. that after Devadatta's body has moved away from a certain spot in which Devadatta had enjoyed a certain amount of pleasure or pain, and the body of Yajñadatta has moved into that very same place, Yajñadatta enjoys an equal amount of pleasure or pain; a thing which (on the theory discussed) could not happen if the unseen principles of the two men did not occupy the same place. From the doctrine that the unseen principles occupy fixed places it would, moreover, follow that no enjoyment of the heavenly world, &c. can take place; for the adr̥shṭa is effected in definite places such as e.g. the body of a Brāhmaṇa, and the enjoyment of the heavenly world is bound to a definite different place.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+"Because of getting included (everywhere)". Since all the individual souls are equally omnipresent, they become included in all the bodies. That being the case, it is impossible for the Vaiśeṣikas to imagine any part of a soul that becomes separated by a body. And even if this be imagined, that part of the partless soul will not be able to regulate (the allocation of) actual effects, this separation having existence merely in imagination. And the body, coming into being as it does in the vicinity of all the souls, cannot be assigned to any particular soul rather than to all the others. Even if a difference of parts (in souls) be accepted, still (such parts cannot determine the allocation of experience; for) two souls, having in store for them the same happiness and sorrow may at times have those experiences through a single body, since it is possible for the two souls to have an unseen (potential) result bound up with the same locality. Thus when Devadatta's body moves away from a locality where Devadatta had experienced happiness and sorrow, and then Yajñadatta's body moves into the same place, he is seen to have the same kind of happiness and sorrow as the former; that would not be the case unless Devadatta and Yajñadatta had an unseen potential result (in store for them) bound up with the same locality. And the possibility of not enjoying heaven etc. also arises from the standpoint of one who talks of parts in the soul; for (there must be a unity of the agent and enjoyer; but according to your theory) the unseen potential results of works may be earned in the Brāhmaṇa bodies etc., whereas the heavenly enjoyment etc. have to occur in a different locality.footnote{Any part of the soul, determined by the body, as also the contact between mind and soul, is common to all souls, they being omnipresent. So any particular body can determine the parts for all the souls, and any mind can be in contact with all the souls. Thus experiences cannot be kept distinct. Even an unseen potential result does not mend matters, for the part of the soul where this result arises does not move about; and if this fixity be conceded, then it has to be admitted that other souls can have the same experiences at that very locality, for that is what we see in ordinary life. Moreover, that particular part being motionless, the result acquired in a Brāhmaṇa body cannot move to heaven for fruition.} Moreover if the souls be many, they cannot be all-pervasive, since there is no such illustration to prove this. Cite for me then those (illustrative) things that are many at the same time that they occupy the same place.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रदेशविशेषाभ्युपगमेऽपि च द्वयोरात्मनोः समानसुखदुःखभाजोः कदाचिदेकेनैव तावच्छरीरेणोपभोगसिद्धिः स्यात् , समानप्रदेशस्यापि द्वयोरात्मनोरदृष्टस्य सम्भवात्। तथा हि — देवदत्तो यस्मिन्प्रदेशे सुखदुःखमन्वभूत् , तस्मात्प्रदेशादपक्रान्ते तच्छरीरे, यज्ञदत्तशरीरे च तं प्रदेशमनुप्राप्ते, तस्यापि इतरेण समानः सुखदुःखानुभवो दृश्यते। स न स्यात् , यदि देवदत्तयज्ञदत्तयोः समानप्रदेशमदृष्टं न स्यात् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 प्रदेश-पक्षे दोषान्तरम् आह -  
 प्रदेशेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **प्रदेशेति ।**  
 किञ्च प्रदेश-भेदं विनापि सुखादि-व्यवस्थाया दृष्टत्वान्न तस्य व्यवस्थापकतेत्याह -  
@@ -2472,12 +3120,19 @@ You will perhaps bring forward colour and so on [^fn_50]. But we refuse to accep
 [^fn_50]: 72:3 Many attributes such as colour, smell, touch, &c. reside in one place as belonging to one material object.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Take for instance colour, (taste, smell), etc. (existing in the same flower).
+
+Vedāntin: No, for they too are non-different so far as they are identical with the substance to which they belong; and in themselves they have distinct characteristics. But the many souls have no distinctive characteristics.footnote{Colour is nothing but its own material, viz the element "light"; smell is nothing but "earth", taste is nothing but "water"; and so on. Apart from these substances, there is no such thing as a flower. Besides, colour, taste, etc. differ among themselves, but not so the souls, which have the same characteristics. Thus the illustration falls through.}
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वर्गाद्यनुपभोगप्रसङ्गश्च प्रदेशवादिनः स्यात् , ब्राह्मणादिशरीरप्रदेशेष्वदृष्टनिष्पत्तेः प्रदेशान्तरवर्तित्वाच्च स्वर्गाद्युपभोगस्य। सर्वगतत्वानुपपत्तिश्च बहूनामात्मनाम् , दृष्टान्ताभावात्। वद तावत् त्वम् — के बहवः समानप्रदेशाश्चेति। रूपादय इति चेत् , न; तेषामपि धर्म्यंशेनाभेदात् , लक्षणभेदाच्च — न तु बहूनामात्मनां लक्षणभेदोऽस्ति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **सर्व-गतत्वानुपपत्तिश् चेति ।**  
 यस्मिन्नात्म-प्रदेशे ऽदृष्टोत्पत्तिः स किं चलः स्थितो वा ।  
@@ -2503,7 +3158,7 @@ You will perhaps bring forward colour and so on [^fn_50]. But we refuse to accep
 किञ्चात्मनां बहुत्वम् अप्य् असिद्धम् , आत्मत्व-रूप-लक्षणस्याभेदात् , तथा च देवदत्तात्मा यज्ञ-दत्तात्मनो न भिन्नः आत्मत्वात् , यज्ञ-दत्तात्मवत् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **स्वर्गादीति ।**  
 किञ्च प्रदेश-भेदे ऽपि कर्तृत्व-भोक्तृत्वयोर् ऐकाधिकरण्यान्न तस्य व्यवस्थापकतेत्याह -  
@@ -2535,6 +3190,11 @@ You will perhaps bring forward colour and so on [^fn_50]. But we refuse to accep
 ततश् चायुक्तं बहुत्वम् इत्यर्थः ।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+देशो दृष्टः, परस्परपराहतिश्च नास्ति, निरवयवत्वादित्याह—रूपादय इति ॥ नायमपि दृष्टान्तोऽस्माकं संमतः, तैजसांशस्य रूपवत्त्वात् ; आप्यांशस्य रसवत्त्वात् ; पार्थिवांशस्य गन्धवत्त्वात् ; इत्येवं तत्तद्गुणस्य स्वस्य धर्म्यंशेन तादात्म्यात्तद्व्यतिरिक्तस्य घटस्याभावादिति भावः । किं च बहुत्ववादिना लक्षणभेदात् बहुत्वं वाच्यम्, तदपि नास्तीत्यर्थः । काणादसमयं शङ्कते— अन्त्यविशेषा [शेषवशा] दिति ॥ नित्येष्वेव द्रव्येष्वेव वर्तन्त एव ये विशेषाः तेऽन्त्या विशेषाः नित्यानुमेयाः, तद्वशाद्व्यावृत्तिसिद्धिरित्यर्थः । अन्त्यविशेषाणां व्यावृत्तिबुद्धिहेतुत्वं निर्भिन्ने चेत्तदा स्वरूपादपि व्यावृत्तिबुद्धिप्रसङ्गान्नैकं किंचित्स्यात् ; अतो भेदे सिद्धेऽन्त्यविशेषसिद्धिः, तत्सिद्धौ च भेदसिद्धिरीतीतरेतराश्रयान्नैकमपि सिध्यतीत्याह—न भेदकल्पनाया इति ॥ यच्च बहूनां विभूनामेकदेशत्वं दृष्टमाकाशादीनामिति वदन्ति तदप्यस्माकमसिद्धमित्याह— आकाशादीनामपीति ॥ एवं परपक्षं निराकृत्य स्वपक्षमुपसंहरति— तस्मादिति ॥ यो हि बहून्कल्पयति कल्पयत्यसावेकमिति न्यायादेकस्तावदात्मा सर्वसंमतः ; तस्मिंश्चाकाशकल्पे परोपाधिकसकलव्यवहारसिद्धौ न तात्त्विकभेदकल्पनायां किंचित्प्रमाणं प्रयोजनं चास्तीति भावः । आत्मा द्रव्यत्व-
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 मेलुम्, पिरदेसत्तै सॊल्गिऱवरुक्कु, स्वर्क्कम् मुदलिय अऩुबवमिल्लैयॆऩ्ऱुम् एऱ्पडुम्। पिराह्मणऩ् मुदलाऩ सरीरप्पिरदेसङ्गळिल् अदिरुष्टम् उण्डावदालुम् स्वर्क्कम् मुदलिय अऩुबवम् वेऱु पिरदेसङ्गळिल् इरुप्पदालुम्।
@@ -2564,12 +3224,19 @@ Should you adduce as parallel instances the all-pervadingness of ether, &c. (the
 All which establishes the conclusion that the only doctrine not open to any objections is the doctrine of the unity of the Self.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: The difference is possible owing to the presence of an ultimate viśeṣa (inherent differentia) in the souls.
+
+Vedāntin: No, since the supposition of difference in the souls (resulting from the inherent differentia) and the inference of such differentia (on the strength of the differences among the souls) would lead to a logical seesaw. Moreover, even the omnipresence of space etc. is unacceptable to the believers in Brahman, since these are understood by them to be products. Hence the conclusion is that all defects can be obviated only by those who believe in the unity of the Self.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्त्यविशेषवशाद्भेदोपपत्तिरिति चेत् , न; भेदकल्पनाया अन्त्यविशेषकल्पनायाश्च इतरेतराश्रयत्वात्। आकाशादीनामपि विभुत्वं ब्रह्मवादिनोऽसिद्धम् , कार्यत्वाभ्युपगमात्। तस्मादात्मैकत्वपक्ष एव सर्वदोषाभाव इति सिद्धम् ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अन्त्य-विशेषेति ।**  
 अत्र वैशेषिकः शङ्कते -  
@@ -2592,7 +3259,7 @@ All which establishes the conclusion that the only doctrine not open to any obje
 इति श्रीमत्-परमहंस-परिव्राजकाचार्य-श्री-गो-विन्दानन्द-भगवत्-पाद-कृतौ शारीरक-मीमांसाव्याख्यायां भाष्य-रत्न-प्रभायां द्वितीयाध्यायस्य तृतीयः पादः ॥३॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अन्त्य् एत्यादिना ।**  
 द्वितीयं शङ्कित्वा दूषयति -  
@@ -2614,6 +3281,11 @@ All which establishes the conclusion that the only doctrine not open to any obje
 **इति सिद्धम् इति ॥ ५३ ॥**  
 तद् एवं भूत-भोक्तृ-विषय-श्रुति-विरोध-व्यसेधेन समन्वयः सिद्धो ब्रह्मणीति पादार्थमुपसंहरति -  
 इति सिद्धम् इति ॥ ५३ ॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+व्यतिरिक्तापरजात्याधारः, अश्रावणविशेषगुणाधिकरणत्वात्, घटवदित्यत्र [अत्र जातिः पक्षः, व्यक्तिर्वा ?] जातेः पक्षीकरणेऽपसिद्धान्तः; द्वितीये सन्दिग्धविशेष्यः पक्षाभासः जात्याधारत्वे सन्दिग्धे व्यक्तित्वसन्देहात्; लोकसिद्धस्य पक्षीकरणे देहादेरेवात्मत्वप्रसिद्धेः सिद्धसाधनम्; ईश्वरस्याप्यपरजात्याधार- ५. त्वसाधनेन प्रतिकूलतर्कपराहतत्वादनुकूलतर्कविरहाच्चाप्रयोजकतान्यतरा - सिद्धिएश्च । जीवः शरीरत्वात् [जीवशरीरस्य] स्वसङ्ख्यासङ्ख्येयात्मत्वसाधने सिद्धसाधनम्; एकत्वस्यापि स्वकीयत्वात्, सकलविशेषणे साध्यवैकल्यम् । अपरोक्षज्ञानं वर्तमानपरोक्षज्ञानाश्रयाद्भिन्नाश्रयम्, परतन्त्रत्वे सत्यपरोक्षत्वात्, रूपवत् इत्यपि सिद्धसाधनम्, औपाधिक [कभेदा] ङ्गीकारादिति ॥ १०
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

@@ -15,12 +15,26 @@ title = "३४ विकल्पाधिकरणम्"
 59. There is (restriction to) option (between the vidyās), on account of their having non-differing results.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+अविशिष्ट-फलत्वात् because of the indistinguishability (i.e. sameness) of result.
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+There is option (with respect to the several Vidyâs), because the result (of all the Vidyâs) is the same.
+
+विकल्पः Option अविशिष्ट-फलत्वात् on account of (all Vidyâs) having the same result.
+
+As the result of all the Vidyâs is the realization of Brahman, it is enough if one takes up any one of them according to his liking and sticks to it till he reaches the goal. And once Brahman is realized through one of these Vidyâs, resorting to another is useless. Besides, to practise more than one meditation at a time would only distract one's mind and thereby retard one's progress. Therefore one must restrict oneself to one particular Vidyâ.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विकल्पोऽविशिष्टफलत्वात् ॥ ५९ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 अहङ्ग्रहेष्व् अनियमो विकल्पनियमो ऽथवा ॥  
 नियामकस्याभावेन याथाकाम्यं प्रतीयताम् ॥ ७१ ॥  
@@ -29,12 +43,80 @@ title = "३४ विकल्पाधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(चतुस्त्रिंशे, अहङ्ग्रहविद्यायां विकल्पनियमाधिकरणे सूत्रम् - )  
+चतुस्त्रिंशाधिकरणमारचयति -  
+अहङ्ग्रहेष्वनियमो विकल्पनियमोऽथवा ॥  
+नियामकस्याभावेन याथाकाम्यं प्रतीयताम् ॥ ७१ ॥  
+ईशसाक्षात्कृतेस्त्वेकविद्ययैव प्रसिद्धितः ॥  
+अन्यानर्थक्यविक्षेपौ विकल्पस्य नियामकौ ॥ ७२ ॥  
+द्विविधान्युपासनानि - अहङ्ग्रहाणि, प्रतीकानि चेति । आत्मनः सगुणत्वोपासनेष्वहङ्ग्रहस्य चतुर्थाध्याये वक्ष्यमाणत्वात्तान्यहङ्ग्रहाणि । अनात्मवस्तुनि देवतादृष्ट्या संस्कृत्योपास्यमानानि प्रतीकानि । तत्र – अहङ्ग्रहेषु शाण्डिल्यविद्याद्युपासनेषु, एकं द्वे वहूनि चोपासनानि याथाकाम्येनानुष्ठेयानि, विकल्पस्य नियामकाभावात् । न हि 'शाण्डिल्योपासनं दहरोपासनमन्यद्वा, एकमेवानुष्ठेयं नेतरत्' इति विकल्पनियमे किञ्चित्कारणमस्ति । तस्मात् - याथाकाम्यम् ॥  
+इति प्राप्ते, ब्रूमः - अन्यानर्थक्यं तावदेकं नियामकम् । तथा हि - ईश्वरसाक्षात्कार उपासनस्य प्रयोजनम् । तच्चैकेनैवोपासनेन सिध्यति, तत्रान्योपासनवैयर्थ्यम् । किञ्च – उपासनेषु न प्रमाणजन्यः साक्षात्कारः । किं तर्हि निरन्तरभावनया ध्येयतादात्म्याभिमानः । स चाभिमान एकमुपासनमनुष्ठाय तत्परित्यज्यान्यत्र प्रवर्तमानस्य पुरुषस्य चित्तविक्षेपात्कथं नाम दृढीभवेत् । तस्मात् - आनर्थक्यविक्षोपयोर्नियामकत्वाद्विकल्पो नियम्यते ॥
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+विद्याभेदचिन्तानन्तरमहंग्रहप्रतीकाङ्गावबद्धोपास्तीनामनुष्ठानप्रकारोऽधिकरणत्रयेण निरूप्यते । अहंग्रहोपास्तीनां विकल्पेन समुच्चयेन वानुष्ठानम् इत्यनियमः, उत विकल्पेनैवेति नियमः—इति संशयः; समानफलयोः काम्यदर्शपूर्णमासज्योतिष्टोमयोर्याथाकाम्यवत् एकब्रह्मलोकप्राप्तिफलानामुपास्तीनां याथाकाम्यसंभवात्, एकफलानां व्रीहियवादीनां विकल्पनियमदर्शनाच्च । समुच्चयनियमस्तूपान्तीनां नाशङ्कनीयः, पृथगधिकारत्वात्; यस्त्वग्निहोत्रदर्शपूर्णमासादीनां समुच्चयनियमः, स नित्यत्वकृतः; उपासनास्तु काम्या इति । पूर्वत्र शब्दान्तरादिप्रमाणादुपास्तीनां भेद उक्तः, तद्वदिह विकल्पसमुच्चयनियमप्रमाणाभावाद्याथाकाम्यम् ॥
+समुच्चये विकल्पे वा मानाभावादुपास्तिषु । यथाकामं प्रयोगः स्यात्फलभूम्ने समुच्चयः ॥
+सत्यप्येकफलत्वे, कदाचिदुपास्तीनां समुच्चयः फलभूमार्थिनः उपपद्यते । एवं प्राप्ते, अभिधीयते—
+लभ्येत विद्याफलमत्र साक्षात्कृतेः कृतिः सा च न भिन्नरूपा ।
+‘यस्य स्यादद्धा न विचिकित्सास्ति’ इति, ‘देवो भूत्वा देवानप्येति’ इति चोपासनाफलविशेषाणां प्राप्तिः उपास्यसाक्षात्कारसाध्या अवगम्यते ; साक्षात्कारे च न विशेषः, एकेन चोपास्येश्वरादौ साक्षात्कृते उपासनान्तरमनर्थकम् । न च फलभूमा प्रयोजनम्; नानोपासनकरणे सति कलहेन चित्तैकाग्र्यव्याघातादुपास्यसाक्षात्कारणानुत्पत्तौ कस्यापि फलस्यालाभे तद्भूम्नो दूरनिरासात्; तस्माद्विकल्प एवेति ॥
+
+‘मनो ब्रह्मेत्युपासीत’ इत्यादीनि प्रतीकोपासनानि नियमेन विकल्प्येरन्, यथाकामं वानुष्ठीयेरन्निति संशयः ; अहंग्रहोपास्तिषु विकल्पनियमदर्शनात्, नानाफलेषु दर्शपूर्णमासज्योतिष्टोमादिषु याथाकाम्यदर्शनाच्च । पूर्वत्राहंग्रहोपास्तीनामुपास्यसाक्षात्कारपर्यन्तत्वाद्विकल्पनियम इत्युक्तम्, तद्वत्प्रतीकोपास्तीनामपि तत्पर्यन्तत्वाद्विकल्पः ॥
+न चोपास्यसाक्षात्कारपर्यन्तत्वमुपाधिः; साधनव्यापक-
+इति । तस्मादत्र ‘देवो भूत्वा’ इति साक्षात्काराभिधानमविद्धम् । तथा च प्रतीकेषु साक्षात्कारवत्त्वे प्रमाणाभावेन साक्षात्कारानपेक्षत्वमिति न विशेषणासिद्धिः; साधनव्याप्त्यभावात् पूर्वपक्षानुमाने उपाधेरप्यनिवारणम् ॥
+
+‘ओमित्येतदक्षरमुद्गीथमुपासीत’ इत्यादीन्यङ्गाश्रितोपासनानि किं नियमेन समुच्चेयानि, याथाकाम्येन वानुष्ठेयानीति संशयः, पर्णमय्यादिष्वङ्गाश्रितेषु समुच्चयनियमदर्शनात्, गोदोहनादिषु याथाकाम्यदर्शनाच्च । पूर्वत्र प्रतीकोपास्तीनां भिन्नफलत्वात् याथाकाम्यमुक्तम्; तद्युक्तं भिन्नफलेष्वङ्गाश्रितोपासनेषु समुच्चयनियमेन फलभेदस्यानैकान्तिकत्वादित्याशङ्कयात्रापि याथाकाम्यप्रतिपादनात्सङ्गतिः । ‘तन्निर्धारणानियमः’ इत्यत्र पृथक्फलत्वादङ्गोपास्तीनां समुच्चयो भग्नः, इह तु फलभेदेऽपि समुच्चय आशङ्क्यते ॥ उपास्तीनां स्वतन्त्रत्वे बहिर्भावः क्रतोर्भवेत् । समुच्चयाद्विना न स्यान्नियमेनाङ्गसंगमः ॥ यद्यपि क्रतुफलात्पृथक्फलमुपास्तीनामस्ति, तथापि न स्वतन्त्रा भवितुमर्हन्ति; तथा सति ऋत्वनाश्रिततया ऋतुप्रयोगाद्बहिरप्यमूषां प्रयोगप्रसङ्गात् । तस्मादङ्गग्राहिणा प्रयोगवचनेनाङ्गनियता उपासना अपि प्रयुज्यन्ते; अप्रयोगे ता-
+इति श्रीमत्परमहंसपरिव्राजकाचार्य श्रीमदनुभवानन्दपूज्यपादशिष्यभगवदमलानन्दविरचिते शास्त्रदर्पणे तृतीयाध्यायस्य तृतीयः पादः ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे यथेच्छमनुष्ठानमित्यनियमः, सिद्धान्ते विकल्पेनानुष्ठानमिति नियम इति फलभेदः । याः सगुणब्रह्मविद्या वेद्यसाक्षात्कारेण फलहेतवः, किं तासां विकल्पसमुच्चयाभ्यामनुष्ठानमुत विकल्प एवेति संशये नियामकाभावात् स्वेच्छयैवेति पूर्वः पक्षः । सिद्धान्तस्तु विकल्प एवासां विद्यानां युक्तः । कुतः, अविशिष्टफलत्वाद् वेद्यसाक्षात्काराख्याभिन्नफलत्वादित्यर्थः ।
+३५ काम्याधिकरणम् पूर्वमहङ्ग्रहोपास्तीनां विकल्पेनैवानुष्ठेयत्वमभाणि । तद्वदुपास्तित्वाविशेषात् प्रतीकोपास्तीनामपि विकल्पेनैवानुष्ठेयत्वं स्यादिति दृष्टान्तसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+उक्तविद्या नाना पृथक्प्रयोगा एव । ऽपूर्णांमप्रवर्तिनीं श्रियं लभेत ऽ [ छा० ३ ।
+( ३३ )
+उपासनानां भेदे मानमुक्तं विकल्पसमुच्चय नियमयोस्तु न मानमतः फलभूमाथं कदाचित्समुच्चयोऽपि स्यादिति प्रत्याह-
+
+विकल्पनियम एव ऽ यस्य स्यादद्धा न विचिकित्साऽस्ति ऽ [ छा० ३ ।
+( ३४ ) अहंग्रहोपासनासु विकल्पनियम उक्तस्तद्वत्प्रतीकोपासनास्वपि स्यादुपासनात्वेन तथाऽनुमानसंभवादिति प्रत्याह-
+
+‘मनो ब्रह्म’ [छा० ३ ।
+( ३५ ) प्रतीकोपास्तीनां भिन्नफलत्वाद्यथाकाम्यमुक्तं तत्र कर्माङ्गोद्गीथाद्याश्रितोपास्तीनां समुच्चयनियमेन भिन्नफलत्वस्य याथाकाम्यव्यभिचारित्वात्तासु समुच्चयनियमेङ्गाश्रितत्वनियमो न स्यात्तस्मादङ्गाश्रितत्वनियमायाङ्गग्राहिणा प्रयोगवचनेन तासामपि समुच्चितानां ग्रहणमिति शङ्कते-
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अग्निहोत्र-दर्श-पूर्णमासादिषु पृथग् अधिकाराणाम् अपि समुच्चयो दृष्टो नियमवांस्तेषां नित्यत्वाद् उपासनास् तु काम्यतया न नित्यास्तस्मान् नासां समुच्चय-नियमः । तेन समान-फलानां दर्श-पूर्णमासज्योतिष्टोमादीनाम् इव न नियमवान् विकल्पः फल-भूमार्थिनः समुच्चयस्यापि सम्भवाद् इति पूर्वः पक्षः । उपासनानाममूषाम् उपास्य-साक्षात्-करण-साध्यत्वात् फल-भेदस्यैकेनोपासनेनोपास्य-साक्षात्-करणे तत एव फल-प्रतिलाभे तु कृतम् उपासनान्तरेण । न च साक्षात्-करणस्यातिशय-सम्भवस्योपाय-सहस्रैर् अपि तादवस्थ्यात् तन्-मात्र-साध्यत्वाच् च फलावाप्तेः । उपासनान्तराभ्यासे च चित्तैकाग्रता-व्याघातेन कस्य चिद्-उपासना-निष्पत्तेर् इह विकल्प एव नियमवान् इति राद्धान्तः ॥ ५९ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+विकल्पोऽविशिष्टफलत्वात् ॥५९॥ विद्याभेदादिचिन्तानन्तरम् अहंग्रहपतीकाङ्गावबद्धोपास्तीनामनुष्ठानप्रकारोऽधिकरणत्रयेण निरूप्यते ।  
+अहंग्रहोपास्तीनां यथाकाममनुष्ठानमिति पूर्वपक्षयिष्यन् समुच्चयनियमेन किमिति न पूर्वपक्षः क्रियते ? भिन्नाधिकाराणामपि दर्शादीनां समुच्चयनियमदर्शनादित्याशङ्कते तावत् –
+
+**अग्निहोत्रेति ।**  
+पृथगधिकारणामपि समुच्चयो नियमवान् दृष्टः , यथाऽग्निहोत्रदर्शादेरित्यर्थः ।  
+परिहरति –  
+तेषां नित्यत्वादित्यादिना ।  
+यस्याद्धा साक्षात्स्यादुपास्यं न च विचिकित्सा संशयोऽस्ति प्राप्नुयाम् अहं फलं न वेति । तस्य ब्रह्मप्राप्तिर्भवेदित्यर्थः । साक्षात्कारेण अहंग्रहोपास्यदेवो भूत्वा देवानप्येति प्राप्नोति ॥५९॥  
+इति चतुस्त्रिंशं विकल्पाधिकरणम् ॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+विकल्पोऽविशिष्टफलत्वात् ॥५९॥  
+**अहंग्रहोपास्यदेवो भूत्वेति ।**  
+त्वं वा अहमस्मि भगवो देवते अहं वै त्वमसीत्यभेदध्यानदार्ढ्येन तज्जन्यसाक्षात्कारोऽप्युपास्यदेवोऽहमस्मीति जायते । तं लब्ध्वैवोपास्यदेवतासायुज्यं प्राप्नोतीत्यर्थः ॥५९॥  
+इति चतुस्त्रिंशं विकल्पाधिकरणम् ॥
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 विद्या-भेदम् उक्त्वा तद् अनुष्ठान-भेदं वदन्नादावहङ्ग्रहोपास्तीनाम् अनुष्ठान-प्रकारम् आह -  
 विकल्प इति ।
@@ -75,12 +157,23 @@ True; but the reason for the obligatory cumulation of those sacrifices lies ther
 Nor can it be a rule that there must be option between them, because a person entitled to one vidyā cannot be excluded from another vidyā.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: It having been established that the meditations differ, now it is being considered whether the aspirant has the option to undertake them collectively or alternatively just as he pleases, or it is compulsory to choose only one of these alternatives.
+
+Opponent: Among these alternatives, there is no reason in evidence that can decide in favour of a compulsory combination, since the difference of meditations is an established fact.
+
+Objection: But such rites as Agnihotra, Darśa-Pūrṇamāsa, etc., are seen to be combined regularly, even though they are divergent.
+
+Opponent: That creates no difficulty, since in respect of those rites there is a scriptural prescription about their regular combination; but in respect of these meditations no such scriptural text about regular combination exists. Hence there can be no compulsion about combination. Nor can there be any compulsion about accepting only one from among them; for if a man is qualified for one meditation he is not debarred thereby from another. As a last alternative the meditations can be adopted indiscriminately.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्थिते विद्याभेदे विचार्यते — किमासामिच्छया समुच्चयो विकल्पो वा स्यात् , अथवा विकल्प एव नियमेनेति। तत्र स्थितत्वात् तावद्विद्याभेदस्य न समुच्चयनियमे किञ्चित्कारणमस्ति। ननु भिन्नानामप्यग्निहोत्रदर्शपूर्णमासादीनां समुच्चयनियमो दृश्यते — नैष दोषः। नित्यताश्रुतिर्हि तत्र कारणम्। नैवं विद्यानां काचिन्नित्यताश्रुतिरस्ति। तस्मान्न समुच्चयनियमः। नापि विकल्पनियमः, विद्यान्तराधिकृतस्य विद्यान्तराप्रतिषेधात् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **स्थित इति ।**  
 विद्यानां स्वरूपम् उक्त्वानुष्ठान-प्रकारो ऽत्र निरूप्यत इत्य् उपजीव्यत्व-संगतिम् आह -  
@@ -97,7 +190,7 @@ Nor can it be a rule that there must be option between them, because a person en
 एक-पुरोडाश-फलत्वाद् यथा व्रीहियवयोर् विकल्पस् तथा विकल्प-नियम एवासां विद्यानां न्याय्यः, तुल्य-फलत्वात् । न च फल-भूयस्त्वार्थिनः काम्य-कर्म-समुच्चयो ऽपि दृष्ट इति वाच्यम्, ईश्वर-साक्षात्-कारात् परं फल-भेदे ऽप्य् आसाम् अहङ्ग्रहोपास्तीनां साक्षात्-कारात्मक-फलस्य तुल्यत्वात्, तस्य चैकयाकृतत्वे अन्यस्याः कृत्याभावाच् चित्त-विक्षेपकतया तद् विघातकत्वाच् चेति सिद्धान्त-भाष्यार्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **स्थित इति ।**  
 अहङ्ग्रहोपासनान्यधिकृत्य यथा-काम्य-विकल्पयोर् विद्यानानात्व-साम्याद् अधिकरण-सङ्गति-गर्भं संशयम् आह -  
@@ -119,6 +212,15 @@ Nor can it be a rule that there must be option between them, because a person en
 **नापीति ।**  
 अग्निहोत्रादिषु समुच्चयस्तत्रेत्युक्तः । तर्हि किम् इति विकल्प-नियमो नाश्रीयते, तत्राह -  
 नापीति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+स्थिते विद्याभेदे विचार्यते—किमासामिच्छया समुच्चयो विकल्पो वा स्यात्, अथवा विकल्प एव नियमेनेति । तत्र स्थितत्वात् तावद्विद्याभेदस्य न समुच्चयनियमे किंचित्कारणमस्ति । ननु भिन्नानामप्यग्निहोत्रदर्शपूर्णमासादीनां समुच्चयनियमो दृश्यते—नैष दोषः; नित्यताश्रुतिर्हि तत्र कारणम्; नैवं विद्यानां काचिन्नित्यताश्रुतिरस्ति; तस्मान्न समुच्चयनियमः । नापि विकल्पनियमः । विद्यान्तराधिकृतस्य विद्यान्तरा-
+
+एवं तावदुपासनानां स्वरूपमवधार्यानुष्ठानप्रकारं निरूपयितुमुपक्रमत इत्याह—स्थित इति ॥ उपासनान्यपि त्रिधा भिद्यन्ते—कानिचिदहंग्रहोपासनानि, कानिचिदङ्गावबद्धान्यप्यनहंग्रहोपासनानि, कानिचिदङ्गावाबद्धानीति । तन्नेह तावदहंग्रहोपासनेषु संशयः । स च याथाकाम्यविकल्पयोः विद्यानानात्वस्य साधारणत्वात् भवतीत्यर्थः । याथाकाम्येनानुष्ठानमिति पूर्वपक्षमाह—तत्र स्थितत्वादित्यादिना ॥ भिन्नफलत्वात्समुच्चयनियमो नास्तीत्यस्य व्यभिचारं शङ्कते — ननु भिन्नानामपीति ॥ " यावज्जीवं दर्शपूर्णमासाभ्यां यजेत" "यावज्जीवं [यावज्जीवमग्निहोत्रं] जुहुयात्" इत्यादिश्रुतिबलात् तत्र समुच्चयाङ्गीकारः । उपासनानां तु नित्यत्वे न श्रुतिरस्तीत्याह-नैष दोष इति ॥ ननु समुच्चयो न घटते चेत् तर्हि विकल्पोऽस्त्वित्याशङ्कयाह—नापीति ॥ यथा व्रीहिभिरेव पुरोडाशे निष्पन्ने न यवानां समुच्चयोऽङ्गीक्रियते, कृतकरत्वप्रसङ्गात्, तथात्राप्यविशिष्टं ब्रह्मावाप्तिलक्षणं फलमस्ति तदेकेनैवोपासनेन कृतं चेत्
+
+प्रकटार्थविवरणम् किं समुच्चयेनेत्याह-नन्वविशिष्टफलत्वादिति ॥ कर्मभूयस्त्वात्फलभूयस्त्वमिति न्यायेनैकफलत्वेऽपि न कल्पनियमो भविष्यतीत्याह - नैष दोष इति ॥ सिद्धान्तसूत्रं योजयति - विकल्प एवासामिति ॥ साक्षात्कारस्य अनतिशयत्वात् द्वयोः । साक्षात्कारणपर्यन्तः संस्कारोपचयासंभवात् चित्तविक्षेपाच्च विकल्प एवेत्यर्थः । नन्वन्त्यकाले चेत् साक्षात्कारणमनेकोपासने न घटते, मा घटिष्ठ, किं तेनेत्याशङ्कयाह - साक्षात्कारणसाध्यं चेति ॥ यस्य पुंसः स्यादद्धा साक्षात्कारः, न विचिकित्सा संशयोऽस्ति, तस्यैवैष ब्रह्मलोक इत्यर्थः । देवो भूत्वा जीवन्नेव देवभावमनुभूय पतितेऽपि देहे देवान् प्राप्नोतीत्यर्थः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -167,12 +269,19 @@ But--an objection is raised--we must rather conclude that option between them is
 This does not affect our conclusion; for we see that it is allowed to proceed as one likes also with regard to certain sacrificial acts which are the means of obtaining the heavenly world, and thus have all of them the same result. It therefore remains a settled conclusion that in the case of vidyās one may proceed as one likes.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: Since these meditations have the same result, they should logically be considered alternatives to be chosen from. Thus it is noticed that the meditations contained in, "identified with the mind and having Prāṇa as the body" (Ch. III. xiv. 2), "Bliss is Brahman, Space is Brahman" (Ch. IV. x. 5), "having unfailing desire, and irresistible resolve" (Ch. VIII. i. 5), and other texts, have the same result consisting in the realization of God.
+
+Opponent: That creates no difficulty, since it is seen in the case of rites leading to heaven that though they bear similar results, yet are undertaken according to the option (of the aspirants).
+</details>
+
 <details><summary>मूलम्</summary>
 
 पारिशेष्यात् याथाकाम्यमापद्यते। ननु अविशिष्टफलत्वादासां विकल्पो न्याय्यः। तथा हि — ‘मनोमयः प्राणशरीरः’ (छा. उ. ३। १४। २) ‘कं ब्रह्म खं ब्रह्म’ (छा. उ. ४। १०। ५) ‘सत्यकामः सत्यसङ्कल्पः’ (छा. उ. ८। १। ५) इत्येवमाद्याः तुल्यवत् ईश्वरप्राप्तिफला लक्ष्यन्ते — नैष दोषः। समानफलेष्वपि स्वर्गादिसाधनेषु कर्मसु याथाकाम्यदर्शनात्। तस्मात् याथाकाम्यप्राप्तौ,
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **पारिशेष्याद् इति ।**  
 समुच्चय-विकल्पयोर् नियमायोगादिच्छयान्य् अतरो ऽङ्गीकर्तव्य इत्याह -  
@@ -224,19 +333,28 @@ This does not affect our conclusion; for we see that it is allowed to proceed as
 To this we reply as follows. There must be option between the vidyās, not cumulation, because they have the same fruit. For the fruit of all of them is the intuition of the object meditated upon, and when this object, e.g. the Lord, has once been intuited through one meditation a second meditation would be purposeless. It would, moreover, be impossible even to effect an intuition through the cumulation of several meditations, since that would cause distraction of attention. And that the fruit of a vidyā is to be effected through intuition various scriptural passages declare; cp. Cḥ. Up. III, 14, 4, 'He who has this faith and no doubt;' Br̥. Up. IV, i, 3, 'Having become a god he goes to the gods,' and others. Also Smr̥ti-passages such as Bha. Gītā VIII, 6, and others.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: Thus the conclusion being that the meditations are to be undertaken indiscriminately (but not collectively or only one out of many), it is being said: Any one of the meditations is individually as good as the others; and no combination is needed.
+
+Why?
+
+Since the result is the same. For the result of these meditations consisting in the direct perception of the object of meditation, is the same and when the perception of the object of meditation, be it God or any other entity, occurs as result of a single meditation, the other meditations become useless. Moreover, the theory of combination will lead to an impossibility of direct perception, since such a combination will lead to distraction of the mind. And the result, viz illumination that is achievable through direct perception, is shown in such Upaniṣadic texts as, "An aspirant who has such a vision (that he is Brahman), and has no doubt, attains Brahman" (Ch. III. xiv. 4), "becoming God (in this life) he attains Godhood (even after death)" (Bṛ. IV. i. 2) etc., as also by Smṛtis in such texts as, "continuously engaged in His thoughts" (Gītā, VIII. 6), and so on.footnote{The aphorism deals with ahaṁ-graha-upāsanā, meditation based on self-identity with divinity. The opponent can argue that these meditations yield results through adṛṣṭa just like rites; and hence direct perception is uncalled for. But the texts quoted show that ahaṁ-graha-upāsanā leads to direct perception.} So an aspirant should choose one of the meditations, bearing the same result; and he should continue in it wholeheartedly till he attains the result through the direct perception of the object of meditation.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उच्यते — विकल्प एव आसां भवितुमर्हति, न समुच्चयः। कस्मात् ? अविशिष्टफलत्वात्। अविशिष्टं हि आसां फलमुपास्यविषयसाक्षात्करणम्। एकेन च उपासनेन साक्षात्कृते उपास्ये विषये ईश्वरादौ, द्वितीय मनर्थकम्। अपि च असम्भव एव साक्षात्करणस्य समुच्चयपक्षे, चित्तविक्षेपहेतुत्वात्। साक्षात्करणसाध्यं च विद्याफलं दर्शयन्ति श्रुतयः — ‘यस्य स्यादद्धा न विचिकित्सास्ति’ (छा. उ. ३। १४। ४) इति, ‘देवो भूत्वा देवानप्येति’ (बृ. उ. ४। १। २) इति च एवमाद्याः। स्मृतयश्च — ‘सदा तद्भावभावितः’ (भ. गी. ८। ६) इत्येवमाद्याः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 मास्तु साक्षात्कार इत्य् अत आह -  
 साक्षात्-करण-साध्यं चेति ।  
 यस्य पुंसः, अद्धा ईश्वरोऽहमिति साक्षात्कारः स्याद् विचिकित्सा च नास्ति अहम् ईश्वरो न वेति तस्यैवेश्वर-प्राप्तिर् इत्यर्थः । जीवन्नेव भावनया देवत्वं साक्षात्-कृत्य देह-पातोत्तर-कालं देवान् प्राप्नोतीति श्रुत्य्-अन्तरार्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **कस्माद् इत्यादिना ।**  
 उक्ते ऽर्थे प्रश्न-पूर्वकं हेतुम् आदाय व्याचष्टे -  
@@ -249,6 +367,12 @@ To this we reply as follows. There must be option between the vidyās, not cumul
 **अपि चेति ।**  
 अभीष्ट-फल-घातित्वाच् च समुच्चयो ऽत्र नास्तीत्याह -  
 अपि चेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+एवं विद्याभेदं प्रसाध्य तासां क्वचिद्विकल्पः, क्वचित् यथाकाम्यमित्यनुष्ठानप्रकारं निरूपयितुमधिकरणत्रयम् । तत्रोपास्यसाक्षात्कारद्वारफलास्वहंग्रहोपासनासु विकल्पोऽस्मिन्नधिकरणे व्यवस्थाप्यते । तस्माद्याथाकाम्यमाप्ताविति । यथा दर्शपूर्णमासज्योतिष्टोमादीनां तुल्यफलानामपि फलभूमाथं समुच्चयोऽधिकारिविशेषे, एवमहंग्रहोपासनास्वपीति पूर्वपक्षाभिप्रायः । नन्वेकेनोपासनेनेश्वरे सा क्षात्कृतेऽपि नोपासनान्तरं व्यर्थम् । साक्षात्कारद्वारकत्तदुपासनाफलं त उपासनोन्तरजनितफलस्यान्यत्वेन तत्कामिनस्तदुपासनाजनितसाक्षात्कारसिद्धये तत्र प्रवृ त्युपपत्तेरित्याशङ्कयाह - अपि चेति । उपासनाजनितसाक्षात्कारो हि उपास्यदेवोऽहमिति दृढाभिमान एव । सच निरन्तरं समानविषयकप्रत्ययादेव भवतीति नोपासनान्तरावकाशस्सम्भवतीति भावः । यस्य स्याद्दृढा अत्यन्ताभिमानः स एवाहमिति , न विचिकित्सा स एवाहमन्यो वेति, स एव यथोक्तं फलं प्राप्नोतीत्यर्थः। अविशिष्टफलानाम् उपास्यसाक्षात्कारद्वारकफलत्वेन तुल्यफलानाम् ।
+इति विकल्पाधिकरणम् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -280,13 +404,13 @@ One therefore has to select one of those vidyās the fruit of which is the same,
 तस्मात् अविशिष्टफलानां विद्यानामन्यतमामादाय तत्परः स्यात् , यावदुपास्यविषयसाक्षात्करणेन तत्फलप्राप्तिरिति ॥ ५९ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 अहङ्ग्रहाणाम् अनुष्ठान-प्रकारमुपसंहरति -  
 तस्माद् इति ॥५९॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **साक्षाद् इति ।**  
 उपास्तेर् अदृष्ट-द्वारा यागादिवत्फलोपायत्वोपपत्तेर् उपास्य-साक्षात्-कारापेक्षैव नास्तीत्य् आशङ्क्याहङ्ग्रहोपास्तीनां साक्षात्-कार-साध्य-फलं तथा श्रुतेर् इत्य् आह -  

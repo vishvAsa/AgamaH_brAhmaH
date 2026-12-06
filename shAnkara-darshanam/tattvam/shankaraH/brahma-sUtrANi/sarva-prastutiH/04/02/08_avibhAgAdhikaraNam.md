@@ -15,12 +15,21 @@ title = "०८ अविभागाधिकरणम्"
 16. (There is absolute) non-division (from Brahman, of the parts merged in it); according to scriptural declaration.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(Absolute) non-distinction (with Brahman of the parts merged takes place) according to the statement (of the scriptures).
+
+अविभागः Non-distinction वचनात् on account of the statement (of the scriptures).
+
+“Their names and forms are destroyed, and people speak of the Purusha only. Then he becomes devoid of digits and immortal” (Pr. 6. 5). The digits get absolutely merged in the Supreme Brahman. The merging in the case of the knower of Brahman is absolute, whereas in the case of an ordinary person it is not so; they exist in a fine potential state, the cause of future rebirth. But in the case of the knower of Brahman, Knowledge having destroyed ignorance, all these digits which are but its effects, get merged absolutely, without any chance of cropping up again.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अविभागो वचनात् ॥ १६ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 तल्लयः शक्ति-शेषेण निःशेषेणाथवाऽऽत्मनि ॥  
 शक्ति-शेषेण युक्तो ऽसाव् अज्ञानिष्व् एतद्-ईक्षणात् ॥ १५ ॥  
@@ -29,14 +38,57 @@ title = "०८ अविभागाधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(अष्टमे तत्त्वविद्वागादिलयस्य निःशेषत्वाधिकरणे सूत्रम् - )  
+अष्टमाधिकरणमारचयति -  
+तल्लयः शक्तिशेषेण निःशेषेणाथवाऽऽत्मनि ॥  
+शक्तिशेषेण युक्तोऽसावज्ञानिष्वेतदीक्षणात् ॥ १५ ॥  
+नामरूपविभेदोक्तेर्निःशेषेणैव तल्लयः ॥  
+अज्ञे जन्मान्तरार्थं तु शक्तिशेषत्वमिष्यते ॥ १६ ॥  
+पूर्वाधिकरण उक्तो लयो न निःशेषः, किन्तु सावशेषो भवितुमर्हति, वागादिलयत्वात् , अज्ञानिवागादिलयवत् ॥  
+इति प्राप्ते, ब्रूमः - "भिद्येते तासां नामरूपे" इत्यत्र जीवस्य याः षोडशकलाः संसारहेतवः, तासां कलानां नामरूपविभेदः श्रूयते । कलाश्च वाक्योपक्रमेऽनुक्रान्ताः - "स प्राणमसृजत, प्राणाच्छ्रद्धां खं वायुर्ज्योतिरापः पृथिवीन्द्रियं मनोऽन्नम् , अन्नाद्वीर्यं तपो मन्त्राः कर्म लोकाः, लोकेषु च नाम च" इति । यदि प्राणादीनां नामान्तानां नामरूपे शक्त्यवशेषेण लीयेते, तदा नामरूपविभेदश्रुतिरुपरुध्यते, शक्त्यात्मान नामरूपयोः सूक्ष्मयोरवस्थानात् अज्ञानिनस्तु जन्मान्तरसिद्धये शक्त्यवशेषत्वमिष्यते । तस्मात् - तत्त्वविदो वागादीनां निःशेषेण परमात्मनि लयः ॥
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+स एव कलाप्रलयः शक्तिशेषः, अनवशेषो वेति, ‘भिद्येते चासां नामरूपे’ इति शक्तिशेषविवक्षाविवक्षाभ्यां संशये, समानविषयत्वात्संगतिः ॥
+कलालयत्वसामान्याच्छक्ययोर्नामरूपयोः । भेदश्रुतेश्च विदुषः शक्तिशेषः कलालयः ॥
+उच्यते—
+ज्ञानेन बाधितेऽज्ञाने तत्कार्यं नावशिष्यते । लक्ष्येते नामरूपाभ्यां तच्छक्ति च पुनः श्रुतेः ॥
+ज्ञानेन मायाशक्तेर्निवृत्तत्वात्कलाप्रलयमुक्त्वा पुनः ‘भिद्येते चासां नामरूपे’ इति नामरूपभेदकथनस्य तच्छक्तिलयपरत्वाच्च निःशेषो विदुषः कलालय इति ॥
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+अविभागो निःशेषः स लयोऽप्रतिबद्धविद्यामाहात्म्यानुगृहीतात्कलाप्रलयोक्त्यनन्तरात् ऽभिद्येते चाऽऽसां नामरूपेऽ [ प्र० ६।५] इति वचनात् । तस्य च नामरूपनाशोक्तिद्वारा पूर्वोक्तकलाप्रलये निरवशेषत्वतात्पर्यकत्वात् ।
+(८) निर्गुणविषयामपवादचिन्तां समाप्य सगुणविषयं सृत्त्युपक्रमं प्रागुपन्यस्तं विवेचयति-
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 निमित्तापाये नैमित्तिकस्यात्यन्तिकापायः ।  
 अविद्या-निमित्तश् च विभागो नाविद्यायां विद्यया समूल-घातमपहतायां सावशेषो भवितुम् अर्हति ।  
 तथापि प्रविलय-सामान्यात् सावशेष-ताशङ्काम् अतिमन् दाम् अपनेतुम् इदं सूत्रम् ॥ १६ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+अविभागो वचनात् ॥१६॥  
+**अतिमन्दामपनेतुमिति ।**  
+श्रुतिविरोधेनेत्यर्थः॥१६॥  
+इत्यष्टममविभागाधिकरणम्॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+अविभागो वचनात् ॥१६॥  
+**श्रुतिविरोधेनेति।**  
+सति श्रुतिविरोधे लयत्वे हेतुना सावशेषत्वानुमानं नोत्तिष्ठति। न च अस्तं गच्छन्तीति श्रुतिवाक्यमपि सावशेषलयपरं स्यादिति वाच्यम्। भिद्येते इत्यादिवाक्यशेषेणाशक्त्यवशेषशङ्कानिरासादिति भावः ॥१६॥  
+इत्यष्टममविभागाधिकरणम् ॥
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 पृथिव्यादि-द्वारा ब्रह्मण्य् उक्तस्य विद्वत्-कलाविलयस्य निरवशेषत्वम् आह -  
 अविभाग इति ।
@@ -67,12 +119,23 @@ title = "०८ अविभागाधिकरणम्"
 When the parts of him who knows are merged in Brahman, is there a remainder (which is not so merged), as in the case of other men; or is there no such remainder? As the merging of him also who knows falls under the general heading of merging, it might be assumed that of him also there remains a potential body, and the Sūtrakāra therefore teaches expressly that the elements, &c., of him who knows enter into the relation of (absolute) non-division from Brahman.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: Does the merger of the constituents of the body of the man of realization occur wholly as in the case of others, or is some part left out?
+
+Opponent: Since that is a resorption like any other resorption, their potentiality must remain intact.
+
+Vedāntin: To this the aphorist says,
+
+It is a total unification to be sure.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स पुनर्विदुषः कलाप्रलयः किम् इतरेषामिव सावशेषो भवति, आहोस्विन्निरवशेष इति। तत्र प्रलयसामान्यात् शक्त्यवशेषताप्रसक्तौ ब्रवीति —
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 उक्तलयम् उपजीव्य लयस्य द्वेधा-दर्शनात् संशयम् आह -  
 स पुनर् इति ।  
@@ -82,7 +145,7 @@ When the parts of him who knows are merged in Brahman, is there a remainder (whi
 विमतः कलालयः सावशेषः, कला-लयत्वात् सुषुप्तिवद् इति पूर्वपक्षः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **स पुनर् इति ।**  
 प्रकृतम् एव विद्वत् कला-विलयम् अधिकृत्य लयस्योभयथा-दृष्ट्या संशयम् आह -  
@@ -140,19 +203,26 @@ On what ground?
 Because scripture declares this. For after having taught the dissolution of the parts, the text continues, 'Their name and form are broken, and people speak of the person only; and he becomes without parts and immortal' (Pr. Up. VI, 5). And when parts that are due to nescience are dissolved through knowledge it is not possible that a remainder should be left. The parts therefore enter into absolute non-division from Brahman.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Why so?
+
+"On the authority of the scriptural declaration". Thus it is that after relating the merger of the constituents, the Upaniṣad says, "When their names and forms are destroyed and they are simply called Puruṣa. Such a man of realization is without the constituents and is immortal" (Pr. VI. 5). Besides, the constituents that spring from ignorance can have no remnant after their resorption through knowledge. Accordingly, they must become absolutely unified (with Brahman).
+</details>
+
 <details><summary>मूलम्</summary>
 
 अविभागापत्तिरेवेति। कुतः ? वचनात्। तथा हि कलाप्रलयमुक्त्वा वक्ति — ‘भिद्येते तासां नामरूपे पुरुष इत्येवं प्रोच्यते स एषोऽकलोऽमृतो भवति’ (प्र. उ. ६। ५) इति। अविद्यानिमित्तानां च कलानां न विद्यानिमित्ते प्रलये सावशेषत्वोपपत्तिः। तस्मादविभाग एवेति ॥ १६ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 विमतो निरवशेषः, विद्या-कृतत्वाद्रज्ज्वा विद्यया सर्पलयवदिति युक्त्य्-उपेत-श्रुत्या सिद्धान्तयति -  
 ब्रवीतीति ।  
 नाम-रूपे शक्त्य्-आत्मके अपि भिद्येते इत्य् अर्थः ॥१६॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **ब्रवीतीति ।**  
 श्रुति-युक्ति-विरुद्धम् अनुमानम् इति सिद्धान्तयति -  
@@ -170,6 +240,17 @@ Because scripture declares this. For after having taught the dissolution of the 
 **तस्माद् इति ॥ १६ ॥**  
 अनुमान-निरास-फलम् उपसंहरति -  
 तस्माद् इति ॥ १६ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+यत्तावदुक्तं-तत्त्वज्ञानेनाविद्याया निरस्ततया पुरुषपर्यन्तः कलाप्रविलय इति, तन्न सम्भवति । एकस्य तत्त्वज्ञाने सति अविद्यायाः प्रविलीनत्वेन तन्मूलककृत्स्नप्रपञ्चविलये सति सर्वेषामेव युगपदेवांसंसारिता भवेत् । अतस्सावशेष एव कलाप्रविलय इत्यभिप्रायेण पूर्वपक्षयति-तत्र प्रविलयसामान्यादिति । पुरुषं प्राप्यास्तं गच्छन्तीत्युक्तौ सावशेषताशङ्कायां ऽभिद्येते चासां नामरूपे पुरुष इत्येवं प्रोच्यते । स एषोऽकलोऽमृतो भवतीऽति पुरुषमात्रपरिशेषता प्रतिपाद्यते । अतो वचनबलात् न सावशेषलय उपगन्तव्यः । न च निरवशेषलये संसारिशून्यतापत्तिः । अज्ञाननानात्वस्वीकारेण तदीय तत्त्वज्ञानेन तदीयाज्ञाननिवृत्त्या तन्मूलकस्य प्रपञ्चैकदेशस्यापगमेऽप्यवशिष्टप्रपञ्चसत्त्वेऽनुपपत्त्यभावादिति सिद्धान्तयतिअविभागएवेतीति ।
+वश्यम्भावात् विद्याशेषभूतहृदयनाडीध्यानाहितसंस्कारवशेन च मूर्द्धन्यनाडीद्वारगोचरहृदयाग्रप्रद्योते सतीश्वरातुगृहीतस्य हृदयपुण्डरीकान्तर्गत्या नाभिचक्रलग्यां मूर्द्धन्यनाडीं प्रविश्य मूर्द्धो निर्गमने न काचिदनुपपत्तिरिति । पूर्वपक्षे मार्गध्यानकालेन ब्रह्मनाडीचिन्तनं, सिद्धान्ते तु तच्चिन्तनमिति फलभेदः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+अविभागो वचनात् ॥ लयस्योभयथात्वदर्शनात् पूर्वोक्त एव लये संशयमाह—स पुनरिति ॥ विमतः कलाविलयः सावशेषः, कलाविलयत्वात्, उत्क्रान्तौ कलाविलयवदित्यनुमानात् शक्तिशेषे लये प्राप्ते, सिद्धान्तमाह—अविभागापत्तिरिति ॥ ब्रह्मभावमोक्षसाधकशास्त्रान्यथानुपपत्त्यनुगृहीतया “भिद्येते तासां नामरूपे” इत्यस्तङ्गतानामपि सूक्ष्मनामरूपाभावपरया श्रुत्या अनुमानस्य बाधात् स्वरूपशेषो लय इति भावः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

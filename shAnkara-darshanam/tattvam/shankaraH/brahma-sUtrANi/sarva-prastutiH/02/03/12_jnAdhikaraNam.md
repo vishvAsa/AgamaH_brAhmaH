@@ -15,12 +15,53 @@ title = "१२ ज्ञाधिकरणम्"
 18. For this very reason (the individual soul is) intelligent.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: Schools of thought are not agreed as to whether the soul is naturally insentient but becomes endowed with an adventitious sentience as is believed by the followers of Kaṇāda, or it is eternally conscious by nature as the Sāṁkhyas believe; therefore a doubt arises. What is the conclusion to be arrived at then?
+
+Opponent: The conclusion is that the consciousness of the soul is adventitious, arising from the conjunction of the soul and the mind, like redness etc. resulting from the contact of fire and a pot etc. For if the consciousness be eternal, it should be in evidence even in the cases of those who are asleep, have fainted, or are possessed by supernatural beings. But when questioned (afterwards), they say, "We were not conscious of anything"; and they are seen to have consciousness when brought back to normalcy. Thus since the soul is possessed of impermanent (intermittent) consciousness, its consciousness is adventitious.
+
+Vedāntin: This being the position, it is being refuted: "This soul is a cognizer", it is endowed with eternal consciousness, exactly for the reason already adduced, viz that it has no origin, but that it is only the supreme Brahman Itself, which while remaining immutable, appears to exist as an individual soul owing to association with limiting adjuncts. That the supreme Brahman is eternal consciousness by Its very nature is mentioned in such Vedic texts as, "Knowledge, Bliss, Brahman" (Bṛ. III. ix. 28.7), "Brahman is Truth, Knowledge, Infinite" (Tai. II. i. 1), "Without interior or exterior, entire, and pure Intelligence alone" (Bṛ. IV. v. 13), etc. Now if the individual soul is but the supreme Brahman Itself, then it can be understood that like fire possessing heat and light, the soul is also possessed of eternal consciousness by its very nature. Besides, in the course of the topic dealing with the soul identified with the intellect occur such texts as the following: “Himself awake, watches those (organs of speech etc.) that are asleep” (Bṛ. IV. iii. 11), “In this (dream) state, the man himself becomes his own light (i.e. self-effulgent)” (Bṛ. IV. iii. 9, 14), “for the knower’s function of knowing can never be lost” (Bṛ. IV. iii. 30), and so on. And from the fact that there is a continuity of knowledge through the medium of all the sense-organs, such as, “I know this, I know this”, it can be concluded on the authority of the text, “And he who knows, ‘I smell this’, is the Self” (Ch. VIII. xii. 4), that the individual soul has that nature (of eternal consciousness).footnote{The sense-organs change, but consciousness continues invariably. This cannot be so unless there is a soul which is eternally conscious.}
+
+Opponent: If the soul be eternal consciousness by its very nature, then the senses of smell etc. become superfluous.
+
+Vedāntin: No, for the senses are meant for perceiving the particular objects of smell etc. And this is shown by saying, “The sense of smell is meant for perceiving smell” (Ch. VIII. xii. 4) etc. As for the objection that the people in sleep etc. have no awareness, that is answered by the Upaniṣad itself when it says with regard to the sleeping man, “That (the soul) does not see in that state is because, although seeing then, it does not see; for the vision of the witness can never be lost, because it is immortal. But (then) no second thing exists there separate from it which it can see” (Bṛ. IV. iii. 23), etc. This is what is meant: This appearance of absence of awareness is owing to the absence of objects of knowledge, but not owing to the absence of consciousness. It is like the non-manifestation of light, spread over space, owing to the absence of things on which it can be reflected, but not owing to its own absence. And the arguments of the Vaiśeṣikas and others are falsified because of their opposition to Vedic texts. Hence we confirm that the soul is eternal consciousness by its very nature.
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+For this very reason (viz. that it is not created), (the individual soul is) intelligence (itself).
+
+ज्ञः Intelligence अत एव for this very reason.
+
+The Vaiseshikas say that the individual soul is not intelligent by nature, for it is not found to be so in the state of deep sleep (Sushupti) or of swoon. It is only when the soul comes to the conscious plane and unites with the mind that it becomes intelligent. This Sutra refutes such a possibility, for it is the intelligent Brahman Itself that, being limited by the Upâdhis (limiting adjuncts), the body etc., manifests as the individual soul. Therefore intelligence is its very nature, and is never altogether destroyed, not even in the state of deep sleep or swoon. "That it does not see in that state is because although seeing then, it does not see; for the vision of the witness can never be lost, because it is immortal. But there is not that second thing separate from it which it can see" (Brih. 4. 3. 23). Therefore it is not true that its intelligence is lost, for it is impossible. It does not in reality lose its power of seeing; it does not see only because there is no object to see. Were intelligence actually non-existent then, who would be there to say that it did not exist? How could it be known? Moreover, he who says that he did not know anything in deep sleep, must have been existent at that time. Otherwise how could he remember the condition of that state? Hence the intelligence of the Self is never lost under any condition.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ज्ञोऽत एव ॥ १८ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
+
+(द्वादशे जीवस्य चिद्रूपत्वाधिकरणे सूत्रम् - )  
+द्वादशाधिकरणमारचयति -  
+अचिद्रूपोऽथ चिद्रूपो जीवोऽचिद्रूप इष्यते ॥  
+चिदभावात्सुषुप्त्यादौ जाग्रच्चिन्मनसा कृता ॥ २४ ॥  
+ब्रह्मत्वादेव चिद्रूपश्चित्सुषुप्तौ न लुप्यते ॥  
+द्वैतादृष्टिद्वैतलोपान्नहि द्रष्टुरिति श्रुतेः ॥ २५ ॥  
+तार्किका मन्यन्ते - सुषुप्तिमूर्छासमाधिषु चैतन्यभावादचिद्रूपो जीवः । जागरणे चाऽऽत्ममनःसंयोगाच्चैतन्याख्यो गुणो जायते - इति ।  
+तदसत् । चिद्रूपस्य ब्रह्मण एव जीवरूपेण प्रवेशश्रवणात् । न च – चैतन्यं सुषुप्त्यादौ लुप्यते, सुषुप्त्यादिसाक्षित्वेनावस्थानात् । अन्यथा सुषुप्तादिपरामर्शायोगात् । कथं तर्हि - - सुषुप्त्यादौ द्वैताप्रतीतिः - इति चेत् । 'द्वैतलोपात्' इति ब्रूमः । तथाच श्रुतिः - "यद्वै तन्न पश्यति पश्यन्वै तन्न पश्यति, न हि द्रष्टुर्दृष्टेर्विपरिलोपो विद्यतेऽविनाशित्वात् , न तु तद्वितीयमस्ति ततोऽन्यद्विभक्तं यत्पश्येत्" इति । अस्यायमर्थः - 'तत्र सुषुप्तौ जीवः किमपि न पश्यति', इति यल्लौकिकैरुच्यते, तदसत् । पश्यन्नेव जीवस्तदानीं न पश्यति, इति भ्रान्त्या केवलं व्यपदिश्यते । कथं तद्दर्शनम् - इत्यत्र हेतुरुच्यते - द्रष्टुरात्मनः स्वरूपभूताया दृष्टेर्लोपो नहि विद्यते विनाशरहितस्वभावत्वात् । अन्यथा लोपवादिनोऽपि निःसाक्षिकस्य लोपस्य वक्तुमशक्यत्वात् । कथं तर्हि लौकिकानां 'न पश्यति' इति भ्रमः - इत्यत्र हेतुरुच्यते - ब्रह्मचैतन्यादन्यत्क्रियाकारकफलरूपेण विभक्तं जगदाख्यं यद्द्वितीयं वस्तु, तन्नास्ति तस्य स्वकारणे लीनत्वात् । अतो जागरणवद्द्रष्टृदृश्यदर्शनव्यवहाराणामभावात् 'न पश्यति' इति लौकिकानां भ्रमः - इति । तस्मात् - चिद्रूपो जीवः ॥
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+‘असुप्तः सुप्तानभिचाकशीति’ ‘अत्रायं पुरुषः स्वयंज्योतिर्भवति’ इत्यादिजीवस्वप्रकाशत्ववादिनीनाम्, ‘पश्यंश्चक्षुः शृण्वञ्श्रोत्रम्ऽ इत्याद्यागन्तुकजीवचैतन्यवादितीनां च श्रुतीनां विरोधः । पूर्वत्र जीवस्य ब्रह्मैक्यात् न जीवो जायत इत्युक्तम्, तत्रैक्यमेवासिद्धम्, आगन्तुकज्ञानस्य जीवस्य नित्यज्ञानेन ईश्वरेणैक्यायोगादित्याक्षेपिकी संगतिः । तत्रैकदेशी श्रुतीनामविरोधमाह-
+कर्मणा हि जानात्यर्थो व्याप्तः, अतस्तदभावे सुषुप्त्यादौ न भवेत्, भवति च आत्मा; तथा च न ज्ञानमात्मस्वरूपम्; तदनुवृत्तौ व्याववृत्तत्वात्, दुःखवत् । इन्द्रियान्वयव्यतिरेकानुविधायित्वाच्च तज्जन्यं ज्ञानं न जीवस्वभावः; इतरथा इन्द्रियादिवैयर्थ्यापातात् । जीवचैतन्यस्य नित्यत्ववादिन्यः श्रुतयः तच्छक्तिनित्यत्वपराः । अस्ति हि ज्ञानोत्पादनशक्तिर्नित्या जीवानाम्, अन्यथा इन्द्रियादिसंनिकर्षेऽपि व्योम्नीव तेषु ज्ञानं न स्यात्; तस्माज्जडा जीवा इति प्राप्ते, अभिधीयते-
+आत्मा स्वयंप्रकाशः, शश्वत्संदेहरहितत्वात्, यन्नैवं तन्नैवं घट इव; न च असिद्धो हेतुः; न हि कश्चिदात्मनि संदिग्धे स्यामहम्, न वा- इति । न चैतत् परप्रकाशत्वे घटते; घटादिष्वदर्शनात् । न चात्राप्रसिद्धविशेषणत्वम्; अयं घटः एतदन्यज्ञेयत्वानाधिकरणभासमानान्धः, प्रमेयत्वात्, पटवदिति किंचिन्निष्ठे स्वप्रकाशत्वे सिद्धे, तस्यात्मन्यनुमानेन साधयितुं शक्यत्वात् ; सकर्मकत्वम् इन्द्रियजन्यत्वं च बुद्धिवृत्तीनां ज्ञानानां भवति नात्मचैतन्यस्येति ॥
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 कर्मणा हि जानात्यर्थो व्याप्तस् तद् अभावे न भवति धूम इव धूम-ध्वजाभावे, सुषुप्त्याद्य्-अवस्थासु च ज्ञेयस्याभावात् तद् व्याप्यस्य ज्ञानस्याभावः ।  
 तथाच नात्मस्वभावश् चैतन्यं तद् अनुवृत्ताव् अपि चैतन्यस्य व्यावृत्तेः ।  
@@ -38,7 +79,32 @@ title = "१२ ज्ञाधिकरणम्"
 गन्धादि-विषय-वृत्त्य्-उपजने चेन्द्रियाणामर्थवत्तेति सर्वम् अवदातम् ॥ १८ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+ज्ञोऽत एव॥१८॥ आत्मैवास्य ज्योतिरित्यादिश्रुतीनां पश्यंश्चक्षुः शृण्वन् श्रोत्रमित्यादिश्रुतिभिर्जीवस्यागन्तुकज्ञानत्ववादिनीभिर्विरोधः परिह्रियते । प्रागुक्तजीवानुत्पत्तिहेतुम् उपादाय स्वप्रकाशत्वसाधनात् संगतिः सूत्रभाष्ययोरेव स्पष्टा । अनुत्पत्तौ हि स्वप्रकाशं ब्रह्मैवोपहितं जीव इति तत्र स्वप्रकाशता । न चैवं गतार्थत्वम् ; अनुत्पन्नस्यापि जीवस्यानित्यज्ञानत्वश्रुतिवशाद् ब्रह्मान्यत्वशङ्कोपपत्तेर्ब्रह्मैक्ययोग्यत्वाय जीवस्येह स्वप्रकाशत्वं समर्थ्यते । उत्तरेण स्वाभाविकाणुत्वनिरासेन वस्तुतो महत्परिमाणं चैतन्यादीषद्बहिष्ठं साधयिष्यते । ततोऽधिकरणत्रयेण ततोऽपि बहिष्ठं कर्तृत्वं बुद्धिकर्तृत्वव्यावर्तनेनाऽऽत्मनाध्यस्तमुपपादयिष्यते । एवं ज्ञानयोग्यत्वस्य जीवस्य ब्रह्मणैक्यम् अश (ब्र.अ.२.पा.३.सू.४३) इत्यत्र वक्ष्यते । इत्यापादसमाप्ति संगतयः । अनित्यज्ञानत्वे युक्तिमप्याह –
+
+**कर्मणा हीत्यादिना ।**  
+यदि जीवानां स्वभाविकी ज्ञानशक्तिर्न स्यात् , तर्हि इन्द्रियादिसन्निकर्षेऽपि न जानीरन्नाकाशवन्न चैवमित्याह –  
+न तु व्योम्न इवेति ।  
+ननु जीवस्वरूपेऽस्ति विशेषः , शक्तावपि तुल्यमिति चेद् , न ; कार्यनियमाय शक्तेः पितृत्वादिवदसादारण्यकल्पनादित्यर्थः । व्यतिरेकव्याप्तिपूर्वकमात्मस्वप्रकाशत्वेऽनुमानमाह –  
+यदागन्तुकज्ञानमित्यादिना ।  
+व्याख्याता एते ग्रन्था बौद्धाधिकरणे ।  
+यदुक्तमसति कर्मणि न चैतन्यमिति तत्राह –
+
+**तस्माद् वृत्तय इति ।**  
+अत एव पश्यंश्चक्षुरित्यादिषु श्रुतयो दत्तविषयाः॥१८॥  
+इति द्वादशं ज्ञाधिकरणम्॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+ज्ञो ऽत एव ॥ १८ ॥  
+**एवं ज्ञानयोग्यत्वस्येति ।**  
+ब्रह्माभेदविरोधिष्वनित्यत्वास्वप्रकाशत्वाणुत्वस्वाभाविककर्तृत्वेषु निरस्तेषु ज्ञाततदभेदयोग्यताकस्येत्यर्थः । यद्यपि कर्ता शास्त्रार्थवत्त्वा (ब्र. अ. २ पा. ३ सू. ३३) दित्यधिकरणेनोपपादनीयं जीवगतं कर्तृत्वमध्यस्तमित्येतदेवाभेदयोग्यता-ज्ञानोपयोगि न तु परात्तु तच्छ्रुते (ब्र. अ. २ पा. ३ सू. ४१) रित्यधिकरणे व्युत्पादयिष्यमाणं जीवेश्वरयोः प्रवर्त्यप्रवर्तकत्वमपि । तत्तु भेदसापेक्षं सदभेदयोग्यताविरोधित्वशङ्कास्कन्दितं काल्पनिकभेदेन कथंचिदुपपादनीयं तथापि तद्विषयश्रुतिकलहोऽपि क्वचिद्वारणीय इति प्रसङ्गादत्रैव पादे तद्वारणं कृतम् । अतो मूलाधिकरणसङ्गत्यैव प्रासङ्गिकाधिकरणमप्यत्र सङ्गतमिति भावः ॥१८॥  
+इति द्वादशं ज्ञाधिकरणम् ॥
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 आत्मनो नित्यत्वम् उक्त्वा तद् अनुत्पत्ति-हेतोः स्व-प्रकाशत्वम् आह -  
 ज्ञ इति ।  
@@ -63,6 +129,12 @@ title = "१२ ज्ञाधिकरणम्"
 चिदभावात्सुषुप्त्यादौ जाग्रच्चिन्मनसा कृता ॥ २३ ॥  
 ब्रह्मत्वादेव चिद्रूपश्चित्सुषुप्तौ न लुप्यते ॥  
 द्वैतादृष्टिद्वैतलोपान्नहि द्रष्टुरिति श्रुतेः ॥ २४ ॥
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+अतो ज्ञानस्य स्वप्रकाशस्योत्पत्त्यसंभवादेव जीवो ज्ञो नित्यस्वप्रकाश एव । वृत्तिज्ञानविषयकस्य ज्ञानस्य ज्ञानान्तरविषयत्वेऽनवस्थापत्तेः स्वप्रकाशत्वकल्पनात्तस्य चोत्पत्त्यादिकल्पने गौरवात् । ततश्च पश्यन्नित्यादेरागन्तुकचाक्षुषादिवृत्तिपरत्वेऽप्यसुप्त इत्यादेर्नित्यस्वप्रकाश चैतन्यपरत्वात्तस्य जीवरूपस्येशाभिन्नत्वमुपपन्नमेवेति भावः ।
+[ १२ ]
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -108,7 +180,7 @@ The pūrvapakshin maintains that the intelligence of the Self is adventitious, a
 स किं काणभुजानामिवागन्तुकचैतन्यः, स्वतोऽचेतनः, आहोस्वित्साङ्ख्यानामिव नित्यचैतन्यस्वरूप एव, इति वादिविप्रतिपत्तेः संशयः। किं तावत्प्राप्तम् ? आगन्तुकमात्मनश्चैतन्यमात्ममनःसंयोगजम् , अग्निघटसंयोगजरोहितादिगुणवदिति प्राप्तम्। नित्यचैतन्यत्वे हि सुप्तमूर्छितग्रहाविष्टानामपि चैतन्यं स्यात्। ते पृष्टाः सन्तः ‘न किञ्चिद्वयमचेतयामहि’ इति जल्पन्ति; स्वस्थाश्च चेतयमाना दृश्यन्ते। अतः कादाचित्कचैतन्यत्वादागन्तुकचैतन्य आत्मेति ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **ते पृष्टा इति ।**  
 'आत्मैवास्य ज्योतिः' इत्याद्यात्मस्व-प्रकाशत्व-श्रुतीनां 'पश्यंश्चक्षुः शृण्व्-अञ्च्छ्रोत्रम्' इत्य् अनित्य-ज्ञानवत्त्व-श्रुतिभिर् विरोधो ऽत्र निरस्यते ।  
@@ -126,7 +198,7 @@ The pūrvapakshin maintains that the intelligence of the Self is adventitious, a
 यथाश्रुते भाष्ये हेतोः साध्याविशेष इति मन्तव्यम् ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **स इति ।**  
 विषय-संशय तत्-कारणानि दर्शयति -  
@@ -175,6 +247,11 @@ The pūrvapakshin maintains that the intelligence of the Self is adventitious, a
 भाष्ये हेतु-साध्य-निरुक्त्या साध्याविशिष्टत्वं निरसनीयम् ।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् ज्ञोऽत एव ॥ एवं तावन्महावाक्यार्थान्वयित्वंपदार्थसमर्पकावान्तरसमन्वयस्योत्प - त्त्यादिश्रुतिविरोधो नास्तीत्युपपाद्य इदानीं जडत्वग्राहकप्रमाणविरोधोऽपि नास्तीत्युपपादयितुं विचारमारभते—स किं काणभुजा मिवेति॥ पूर्वपक्षमाहकिं तावदिति ॥ आत्मा न प्रकाशस्वभावः, तदर्थमुपादीयमानसाधनत्वात्, यो यदर्थमुपादीयमानसाधनः, नासौ तत्स्वभावः, यथा छेदार्थमुपादीयमानसाधनो न छिदिस्वभाव इति प्रयोगः । विपक्षे बाधकमाह—नित्यचैतन्यत्वे हीति ॥ सिद्धान्तसूत्रं योजयति—ज्ञो नित्यचैतन्य इत्यादिना ॥ न केवलं नित्यचैतन्यब्रह्मस्वभावत्वात् जीवस्य नित्यचैतन्यत्वम्, स्वप्रकाशश्रवणादपीत्याह-
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 (जीवऩै सिलर् सित्रूबऩागवुम् सिलर् असित्रूब ऩागवुम् कूऱुवदाल् ऎदु न्यायम् ऎऩ्बदैत् तीर्माऩिप् पदऱ्काग विसारम् सॆय्गिऱार्। सुषुप्ति, मूर्च्चै मुदलाऩ निलैगळिल् अऱिवु इल्लाददालुम् जागरावस् तैयिल् मऩदिऩ् सम्बन्दत्ताल् ञाऩम् एऱ्पडुवदालुम् आत्माविल् ऎप्पॊऴुदुम् ञाऩम् इरुप्पदिल्लै। सिल समयम् वन्दुबोय्विडुगिऱदु ऎऩ्ऱु पूर्वबक्षम्।
@@ -220,14 +297,14 @@ To this reply that the soul is of eternal intelligence, for that very reason tha
 एवं प्राप्ते, अभिधीयते — ज्ञः नित्यचैतन्योऽयमात्मा — अत एव — यस्मादेव नोत्पद्यते, परमेव ब्रह्म अविकृतमुपाधिसम्पर्काज्जीवभावेनावतिष्ठते। परस्य हि ब्रह्मणश्चैतन्यस्वरूपत्वमाम्नातम् — ‘विज्ञानमानन्दं ब्रह्म’ (बृ. उ. ३। ९। २८) ‘सत्यं ज्ञानमनन्तं ब्रह्म’ (तै. उ. २। १। १) ‘अनन्तरोऽबाह्यः कृत्स्नः प्रज्ञानघन एव’ (बृ. उ. ४। ५। १३) इत्यादिषु श्रुतिषु। तदेव चेत्परं ब्रह्म जीवः, तस्माज्जीवस्यापि नित्यचैतन्यस्वरूपत्वमग्न्यौष्ण्यप्रकाशवदिति गम्यते ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 अतो जीवस्य स्व-प्रकाशत्व-श्रुतिर् बाध्येति प्राप्ते सिद्धान्तयति -  
 एवम् इति ।  
 चेच्छब्दो निश्चयार्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **एवम् इति ।**  
 आत्मनः स्व-प्रकाशत्व-श्रुतीनाम् अनित्य-धीत्व-श्रुतीनां च विरोधे समन्वयासिद्धिर् इति पक्षमनूद्य सिद्धान्तयति -  
@@ -306,7 +383,7 @@ From the soul's essential nature being intelligence it does not follow that the 
 विज्ञानमयप्रक्रियायां च श्रुतयो भवन्ति — ‘असुप्तः सुप्तानभिचाकशीति’ (बृ. उ. ४। ३। ११) ‘अत्रायं पुरुषः स्वयंज्योतिर्भवति’ (बृ. उ. ४। ३। ९) इति, ‘न हि विज्ञातुर्विज्ञातेर्विपरिलोपो विद्यते’ (बृ. उ. ४। ३। ३०) इत्येवंरूपाः । ‘अथ यो वेदेदं जिघ्राणीति स आत्मा’ (छा. उ. ८। १२। ४) इति च — सर्वैः करणद्वारैः ‘इदं वेद, इदं वेद’ इति विज्ञानेनानुसन्धानात् तद्रूपत्वसिद्धिः। नित्यचैतन्यस्वरूपत्वे घ्राणाद्यानर्थक्यमिति चेत् , न, गन्धादिविषयविशेषपरिच्छेदार्थत्वात्। तथा हि दर्शयति — ‘गन्धाय घ्राणम्’ इत्यादि ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **विज्ञानमयेति ।**  
 न केवलं स्व-प्रकाश-ब्रह्माभेदाज् जीवस्य स्व-प्रकाशता किन्तु श्रुतितो ऽपीत्याह -  
@@ -327,7 +404,7 @@ From the soul's essential nature being intelligence it does not follow that the 
 गन्धाय तद् गोचरान्तः-करण-वृत्तये इत्य् अर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **विज्ञानेति ।**  
 न केवलं नित्य-चैतन्य-ब्रह्मत्वाज् जीवस्य नित्य-चैतन्यत्वं किन्तु स्व-प्रकाशत्व-श्रवणाद् अपीत्याह -  
@@ -357,6 +434,17 @@ From the soul's essential nature being intelligence it does not follow that the 
 **तथाहीति ।**  
 गन्धादि-विषय-विशेषस्य परिच्छेदस् तद् अवच्छिन्नश् चित्-प्रकाशस् तद् व्यञ्जक-जड-प्रकाशान्तःकरण-परिणामोदयार्थत्वाद् घ्राणादीनां नानर्थक्यमित्यत्र श्रौतं लिङ्गम् आह -  
 तथाहीति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+वादिविप्रतिपत्तेरिति । श्रुतिविप्रतिपत्तेरप्युपलक्षणम् । ऽविज्ञानात्मा पुरुषःऽ ऽविज्ञानात्मा सह देवैश्च सर्वैः प्राणा भूतानि सम्प्रतिष्ठन्ति यत्रेऽति च साक्षादेव ज्ञानरूपताम्नायते । ज्ञानस्वरूपब्रह्माभेदश्रुतेश्च ज्ञानरूपतावगम्यते । ऽएष हि द्रष्टा श्रो-
+सुप्तान्यागादीन्मनोमात्रतया स्थितान् अभिचाकशीति स्वाभाविकेन प्रकाशेन व्यवहारयोग्यतां नयति । अत्र स्वप्ने स्वाप्नरथादिव्यवहारोपयुक्तं ज्योतिः स्वयमेव भवतीति । न हि विज्ञातुरिति । ननु, नेयं श्रुतिरात्मनो नित्यज्ञानस्वरूपतां साधयति, अपि तु तद्धर्मभूतानां दृष्ट्यादीनामेव नित्यत्वं प्रतिपादयति । तथा च ऽयो वेदेदं जिघ्राणीऽत्यादिवाक्यं गन्धादिगोचरज्ञानाश्रयतयैवात्मानमुपलक्षयति , न तु ज्ञानस्वरूपतयेति कथमिदं ज्ञानस्वरूपतायां प्रमाणमुपन्यस्यत इति चेत् , उच्यते- ऽन हि द्रष्टुऽरित्यादिवाक्यं दृष्ट्यादीनां नित्यत्वं प्रतिपादयद्यथाश्रुतार्थं ग्रहीतुमशक्यम् । दृष्ट्यादीनां लोके ऽदर्शनाय चक्षुरिऽत्यादिश्रुतिषु च जन्यतया प्रसिद्धेः । न च दृष्ट्यादीनां जन्यत्वेऽपि ऽन हि विज्ञातुर्विज्ञातेर्विपरिलोपो विद्यतऽ इति वाक्यप्रतिपाद्यं विज्ञानं नित्यमस्त्विति वाच्यम् । विज्ञानशब्दस्यापि ऽआत्मनो वा अरे दर्शनेन श्रवणेन मत्या विज्ञानेनेदं सर्वं विदितऽमित्यादौ वृत्तिविशेषे प्रयोगेणेहापि दृष्ट्यादिवृत्तिप्रायपाठेन विज्ञानवृत्तिपरत्वावश्यम्भावात् । अपि चेह द्रष्टुरिति षष्ठी न धर्मधर्मिभावसम्बन्धपरा । तथासति द्रष्टुरित्यादिनिर्देशवैयर्थ्यापत्तेः । दृष्ट्यादयो हि द्रष्टुरेव धर्मा अव्यभिचरिता इति व्याववर्त्याभावात् । न ह्यद्रष्ट्रादिधर्मभूताः केचन दृष्ट्यादयो वर्तन्ते । यद्व्यावर्तनार्थं द्रष्टुरित्यादिविशेषणं सार्थकं भवेत् । एवम् ऽअथ यो वेदेदं जिघ्राणीऽत्याद्या अपि यथा ऽयतो वा इमानि भूतानि जायन्तेऽ इत्यादि ब्रह्मणस्तटस्थलक्षणं, तद्वज्जीवस्य तटस्थलक्षणमिति वक्तव्यम् । तत्र यदि ज्ञानाश्रयमात्रतया बाह्येभ्यो व्यावृत्ततया आत्मा लिलक्षयिषितस्स्यात्, तदा ऽयो वेद, स आत्मेऽत्येतावदेव पर्याप्तम् । इदं जिघ्राणीत्यादिविशेषणमनर्थकमेव स्यात् । तस्मान्न हि द्रष्टुरित्यादेरेवमर्थो वक्तव्यः । द्रष्टुरित्यादौ तादात्म्यसम्बन्धे षष्ठी । घटस्य स्वरूपमित्यादिवत् । तथा च द्रष्टुः स्वरूपभूता या दृष्टिरित्याद्यर्थो लभ्यते । एवंहिसति द्रष्टुरित्यादिविशेषणं सार्थकं भवति । चक्षुरादिजन्यान्तःकरणपरिणामभूतदृष्टिव्यावर्तकत्वात् । दृष्ट्यादिशब्दाश्चात्मस्वरूपभूतेऽपि तत्तद्वृत्त्युपधानेन प्रयोक्तुं शक्यन्त एव । तथा च श्रुतिः-ऽसंज्ञानमाज्ञानं विज्ञानं प्रज्ञानं मेधा दृष्टिर्धृतिर्मतिर्मनीषा जूप्तिस्स्मृतिः सङ्कल्पः क्रतुरसुः कामो वश इति सर्वाण्येवैतानि प्रज्ञानस्य नामधेयानि भवन्ति प्रज्ञानं ब्रह्मेऽति । अतो दृष्ट्यादिवृत्त्युपलक्षितस्यात्मस्वरूपभूतज्ञानस्यैव नित्यताप्रतिपादकं ऽन हि दृष्टुरिऽत्यादिवाक्यजातम् । एवंसत्येव पूर्वसन्दर्भोपेक्षितार्थसमर्पकतापि सिध्यति । ऽहृद्यन्तर्ज्योतिः पुरुषः अत्रायं पुरुषस्स्वयंज्योतिर्भवतिऽत्यात्मनो बाह्याभ्यन्तरवस्तुव्यवहारोपयुक्तज्योतिस्स्वरूपत्वेनाव्यभिचरितप्रकाशत्वे उपक्षिप्ते असङ्गस्वभावतया प्रतिपादिते च धर्मभूतज्ञानमादायाव्यभिचरितप्रकाश-
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+विज्ञानमयप्रक्रियायां चेति ॥ स्वयमस्रुप्तः प्रकाशमान एव सुप्तान् करणादीन् अभिपश्यतीत्यर्थः । किञ्च-विज्ञानेन लक्ष्यमाणत्वादपि न केवलं नित्यचैतन्य आत्मेत्याह-अथ यो वेदेदमिति ॥ अत्र प्रयोगः-आत्मा स्वप्रकाशः, स्वसत्तायां प्रकाशाव्यतिरेकशून्यत्वात्, सवितृवदिति । प्रतिकूलतर्क शङ्कतेनित्यचैतन्यस्वरूपत्व इति ॥ गन्धादिविषयस्य परिच्छेदो नाम गन्धादिविषयावच्छिन्नश्चित्प्रकाशः तद्व्यञ्जकजडप्रकाशान्तःकरणपरिणामोदयार्थत्वात् घ्राणादीनां नानर्थक्यमित्यर्थः । अत एव पूर्ववादिनो हेतुरसिद्धः । यच्च तेन बाधकमुक्तं तत् दूषयति-यच्चित्यदिना ॥ अन्तःकरणवृत्तियुक्ता रूपाद्यः चैतन्यस्य विषया भवन्ति । तदभावादचेतयमानं[मानता न] तु चैतन्याभावात्,
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -396,7 +484,7 @@ The reasoning of the Vaiśeshikas and others is, as contradicting scripture, mer
 यत्तु सुप्तादयो न चेतयन्त इति, तस्य श्रुत्यैव परिहारोऽभिहितः , सुषुप्तं प्रकृत्य — ‘यद्वै तन्न पश्यति पश्यन्वै तन्न पश्यति; न हि द्रष्टुर्दृष्टेर्विपरिलोपो विद्यतेऽविनाशित्वात्; न तु तद्द्वितीयमस्ति ततोऽन्यद्विभक्तं यत्पश्येत्’ (बृ. उ. ४। ३। २३) इत्यादिना। एतदुक्तं भवति — विषयाभावादियमचेतयमानता, न चैतन्याभावादिति — यथा वियदाश्रयस्य प्रकाशस्य प्रकाश्याभावादनभिव्यक्तिः, न स्वरूपाभावात् — तद्वत्। वैशेषिकादितर्कश्च श्रुतिविरोध आभासीभवति। तस्मान्नित्यचैतन्यस्वरूप एव आत्मेति निश्चिनुमः ॥ १८ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **यत्त्विति ।**  
 सुप्ताद्य्-अवस्थास्वात्म-सत्त्वे ऽपि चैतन्याभावान्नात्मा चिद्रूप इत्य् उक्तं दूषयति -  
@@ -419,7 +507,7 @@ The reasoning of the Vaiśeshikas and others is, as contradicting scripture, mer
 किञ्च ज्ञानत्वस्यैक-वृत्तित्वे लाघवादात्मैव ज्ञानं वृत्तेश् च मनः-परिणामत्व-श्रुत्या 'कामः सङ्कल्पः' इत्य् आद्यया जडत्वान्नास्माकं ज्ञान-द्वैविध्य-गौरवमित्य् अनवद्यम् आत्मनः स्व-प्रकाशत्वम् इति सिद्धम् ॥१८॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यत्त्विति ।**  
 स्व-सत्तायां तद् अव्यभिचारित्वाद् इति हेतोरसिद्धिं परिहर्तुं परोक्तं तद् व्यभिचारित्व-हेतुमनुवदति -  

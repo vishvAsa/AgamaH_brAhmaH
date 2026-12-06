@@ -15,12 +15,21 @@ title = "०४ आतिवाहिकाधिकरणम्"
 4. (They are) conductors, this being indicated.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(These are) deities conducting the soul (on the path of the gods), on account of indicatory marks to that effect.
+
+आतिवाहिकाः (These are) deities conducting the soul तत्-लिङ्गात् on account of indicatory marks of that.
+
+In the texts cited in the previous Sutras, flame, bright half of the month, year, etc. are the deities identified with these, which receive the departed soul and conduct it on its way to Brahmaloka. That deities are meant here, and not marks or places of enjoyment, is indicated by the text of the Chhândogya, which ends thus : "From the moon to the lightning. Then a being who is not a man leads them to Brahman" (Chh. 4. 15. 5; 5. 10. 1). This text shows that unlike the previous guides who were more or less human, this particular guide is not human in nature.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आतिवाहिकास्तल्लिङ्गात् ॥ ४ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 मार्ग-चिह्नं भोग-भूर्वा नेतारो वा ऽर्चिरादयः ॥  
 आद्यौ स्यातां मार्गचिह्नसा-रूप्याल् लोक-शब्दतः ॥ ७ ॥  
@@ -29,7 +38,33 @@ title = "०४ आतिवाहिकाधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(चतुर्थे, अर्चिरादीनामातिवाहिकत्वाधिकरणे सूत्राणि - )  
+चतुर्थाधिकरणमारचयति -  
+मार्गचिह्नं भोगभूर्वा नेतारो वाऽर्चिरादयः ॥  
+आद्यौ स्यातां मार्गचिह्नसारूप्याल्लोकशब्दतः ॥ ७ ॥  
+अन्ते गमयतीत्युक्तेर्नेतारस्तेषु चेदृशः ॥  
+निर्देशोऽस्त्यत्र लोकाख्या तन्निवासिजनान्प्रति ॥ ८ ॥  
+य एतेऽर्चिरादयः श्रुताः, ते मार्गचिह्नानि भवितुमर्हन्ति, लौकिकमार्गचिन्हसारूण्येण निर्दिश्यमानत्वात् । लोका हि मार्गज्ञानायैवं निर्दिशन्ति - ग्रामान्निर्गत्य नदीं व्रज, ततः पर्वतम् , ततो घोषम् , इति । तद्वदत्रापि - "अर्चिषोऽहः, अह्न आपूर्यमाणपक्षम्" इति निर्दिश्यते । तस्मात् - मार्गचिह्नानि । यद्वा - ब्रह्मलोकं जिगमिषोर्विश्रामस्थान – भोगभूमयोऽर्चिरादयः । कुतः - वायुलोकम् , वरुणलोकम् , इति प्रयुक्तस्य लोकशब्दस्य भोगभूमौ प्रसिद्धत्वात् ॥  
+इति प्राप्ते, ब्रूमः - "तत्पुरुषोऽमानवः, स एतान्ब्रह्म गमयति" इत्यन्ते श्रूयमाणस्यामानवस्य विद्युत्पुरुषस्य नेतृत्वावगमात् , । तत्साहचर्येणार्चिरादयोऽप्यातिवाहिकदेवता इत्यवगम्यते । यत्तु - निर्देशसाम्यमुक्तम् , तदातिवाहिकदेवतास्वपि समानम् , 'गच्छ त्वमितो बलवर्माणम् , ततो जयगुप्तम् , ततो देवदत्तम्' , इत्यादिनिर्देशदर्शनात् । लोकशब्दस्तूपासकानां तत्र भोगाभावेऽप्यातिवाहिकदेवानां योगमपेक्ष्योपपद्यते । तस्मात् - आतिवाहिका अर्चिरादयः ॥
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+तेष्वेवार्चिरादिषु संशयः— किमेतानि मार्गचिह्नानि, उत भोगभूमयः, किं वातिनेतारो गन्तृणामिति ; स च ऽअर्चिषोहरह आपूर्यमाणपक्षम्ऽ इत्याद्युपदेशस्य गच्छ इतस्त्वममुं गिरिं ततो नदीमित्यादिमार्गोपदेशसरूपत्वात् , ऽअग्निलोकम्ऽ इत्यादिलोकशब्दात् , अन्तिमे पर्वणि ऽतत्पुरुषोऽमानवःऽ इति पुरुषस्यामानवत्वविशेषणेन सर्वेषां पुरुषत्वसिद्धवत्काराच्च । तडिद्वरुणसंबन्धवदिह सादृश्यसंबन्धान्मार्गचिह्नोपदेशत्वमिति संगतिः ॥
+भर्ता जीवः । न चामानवस्य पुरुषस्य विद्युदादिषु वोढृत्वदर्शनादर्चिरादीनामपि वोढृत्वं पुरुषत्वं वा उन्नेयम्; क्वचिच्छ्रुतस्यान्यत्र संचारेऽतिप्रसङ्गात् । विद्युदादेर्वोढृत्वे च विद्युल्लोकादमानवस्य वोढृत्वाभावप्रसङ्गात् । तस्मान्नातिवाहिका इति प्राप्ते, उच्यते—
+अयभर्थः— चेतनस्य स्वप्रयत्नशून्यस्य नियतोर्ध्वदेशगमनं चेतनान्तराधीनमिति न्यायः अमानवत्वविशेषणलिङ्गेनोपोद्वलितः अर्चिरादीनां वोढृत्वं गमयतीति सामान्यवति शब्दे विशेषापेक्षिणि स्फुटं यद्विशेषपदं तेन तत्सामान्यं नियम्यते । ‘तेऽर्चिराद्यभिसंभवन्ति’ इति संबन्धसामान्यवचनः शब्दः ‘स एनान्ब्रह्म गमयति’ इति वाक्यशेषाद्गम्यगमयितृत्वसंबन्धविशेषे नियम्यत इति ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे उपदेशस्य लोकश्रुतेर्वा मुख्यत्वं, सिद्धान्ते न्यायवल्लिङ्गस्य मुख्यत्वमिति फलभेदः । किं तेऽर्चिरादयो मार्गचिह्नभूता उत गन्तॄणां भोगभूमय उताहो आतिवाहिका इति विशये अर्चिरादयो वृक्षनद्यादिवन्मार्गचिह्नभूताः, अथ वा ऽअग्निलोकं वायुलोकमिऽत्यादिलोकशब्दश्रुतेर्भोगभूमय इति पूर्वः पक्षः । सिद्धान्तस्तु तेऽर्चिरादय आतिवाहिकाः कार्यब्रह्मगन्तॄणां गमयितारः । कुतः, तल्लिङ्गात्
+ऽअमानवः स एनान् ब्रह्म गमयतिऽ (छा. ४-१५-५) इत्यमानवपुरुषस्य विद्युल्लोकं माझानुपासकान् प्रति गमयितृत्वश्रवणादित्यर्थः । यत्तूपदेशस्वारस्याच्चिह्नभूता इति, तन्न, तेषामर्चिरादीनामातिवाहिकत्वे विरोधाभावात् । यत्तु लोकशब्दश्रुतेर्भोगभूमय इति, तन्न, निलीनेन्द्रियाणामुपासकानां भोगायोगात् । अतोऽमानवादर्वाचीनार्चिरादिमानवा आतिवाहिका इति भावः ।
+ननु लिङ्गमात्रं न तेषां नेतृत्वगमकं न्यायाभावादित्यत आह—
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 मार्गचिह्नस-रूपत्वाच्चिह्नान्येवार्चिरादयः ।  
 भर्तृ-भोग-भुवो वा स्युर् लोकत्वान् नातिवाहिकाः ॥ अर्चिरादि-शब्दा हि ज्वलनादाव् अचेतनेषु निरूढ-वृत्तयो लोके ।  
@@ -54,14 +89,62 @@ title = "०४ आतिवाहिकाधिकरणम्"
 इमम् एवार्थम् अमानव-पुरुषातिवाहन-लक्षणं लिङ्गम् उपोद्वलयतीत्य् उक्तम् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+आतिवाहिकस्तल्लिङ्गात्॥४॥ अर्चिरादीनां क्रमं निरूप्य स्वरूपमिह चिन्त्यते । संबन्धात्तडित उपरि वरुण इत्युक्तमिहापि सादृश्यसंबन्धादर्चिरादीनां मार्गपर्वत्वमिति पूर्वपक्षमाह –
+
+**मार्गेति ।**  
+न चैषां त्वावधिकानामिति ।  
+अवधिषु देशसीमासु स्थित्वा मार्गवाहका आवधिकाः ।  
+श्लोकगतभर्तृशब्दार्थमाह –  
+जीवात्मन इति ।  
+नन्वर्चिष इत्यादिपञ्चमीभिरर्चिरादीनां भोक्तृगमनहेतुत्वप्रतीतेश्चेतनत्वमिति, तत्राह –  
+अपि चेत्यादिना श्लोकेन ।हेतावित्यधिकारे ‘‘विभाषा गुणे ऽस्त्रिया’’मिति विहिता हेतुपञ्चमी नागुणाद्दृश्यते, किंतु गुणादेव, तत्रोदाहरणमाह –  
+जाड्यादिति ।  
+यद्यर्चिरादयो वोढारः प्रापकास्तर्हि विद्युदादयोऽपि प्रापकाः स्युस्तत्र विद्युत्स्थानादारभ्याऽमानवो वोढा न श्रूयतेऽन्यत एव वहनसिद्धेरित्याह –  
+अपि चेति ।  
+चेतनस्य स्वप्रयत्नहीनस्योर्ध्वदेशगमनं चेतनान्तराधीनमिति सिद्धान्तयति –  
+संपिण्डकरणानामिति ।  
+संकुचितकरणानामित्यर्थः ।  
+तत्र हेतुः –  
+सूक्ष्मदेहवतामिति ।  
+भूतसूक्ष्मात्मकसूक्ष्मदेहमात्रवतां स्थूलदेहरहितानामित्यर्थः ।  
+न चाग्न्याद्या इत्यादिश्लोकभागं व्याचष्टे –  
+तद्यदीति ।  
+कारस्करो वृक्षविशेषः । मेरुमभितो भूमिरिलावृतम् । सति श्रुतानां चैतन्यसंभव इति । धर्ममात्रकल्पनालाघवमुक्तम् ।  
+न्यायसिद्धेऽर्थे द्योतकं लिङ्गमाह –  
+इममेवेति ।  
+ननु वैशेषिकैरमूर्तवृत्तिवृत्त्यपरजात्याधारे गुणत्वं परिभाष्येते, न चार्चिरादयस्तथेति कथं तच्छब्देषु हेतुपञ्चमी? तत्राह –  
+न च वैशेषिकेति ।  
+गन्तॄन् प्रधानात् पत्यर्चिरादेः सहायत्वादस्ति गुणभूतत्वं लोकसिद्धमित्यर्थः॥४॥५॥  
+सामान्यवचन इत्यादिश्लोकं व्याचष्टे –  
+यथेत्यादिना ।  
+ननु यदि विद्युत्स्थानादारभ्यामानवो नेता, तर्हि वरुणादीनामनेतृत्वं वैषम्यं वाच्यम्, उभयनेतृत्वे वैयर्थ्यादत आह –  
+वरुणादयस्त्विति ।  
+अमानवः प्रधानो नेता, वरुणादयस्तु नयनेऽपि सहकारिण इत्येवं वैषम्यम्, न वोढृत्वे वैषम्यमित्यर्थः॥६॥  
+इति चतुर्थमातिवाहिकाधिकरणम्॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+आतिवाहिकस्तल्लिङ्गात् ॥४॥  
+**अवधिष्विति।**  
+पूर्वपूर्वसीमावधिषु स्थित्वा स्वसीमामतिक्रम्य सीमान्तरं ये प्रापयन्ति ते आवधिका आतिवाहिकाश्च।  
+अमूर्तेति।  
+अमूर्ताः परिच्छिन्नपरिमाणरहिता आत्माकाशादयः तद्वृत्तयो बुद्धिशब्दादयः तद्वृत्तिरवान्तरजातिर्गुणत्वं तदाधारेषु रूपादिषु गुणशब्दः पारिभाषिक इत्यर्थः। अमूर्तवृत्तिविशेषणाभावे द्रव्यत्वकर्मत्वरूपावान्तरजातिमतोर्द्रव्यकर्मणोरतिव्याप्तिः। अवान्तरविशेषणाभावेऽमूर्तवृत्तिसत्ताजातिमतोस्तयोरेवातिव्याप्तिः। अत उभयमुपात्तम् ।  
+न च वैशेषिकेति।  
+नन्वयमनुक्तोपालम्भः। न हि शाब्दिका वैशेषिकपरिभाषितं गुणं विभाषा गुणेऽस्त्रियां वोतो गुणवचनादित्यादिसूत्रेषु गुणशब्दार्थं वदन्ति किन्तु जाड्यमौढ्य-पाटवमार्दवादिकं द्रव्योपसर्जनमित्याशङ्क्यार्चिरादेरपि तदविशिष्टमित्यागन्तॄन् प्रधानान् प्रतीति। ननु द्रव्योपसर्जनमात्रं शाब्दिकानां न गुणत्वं तस्य भोक्तृपसर्जनत्वेऽपि गुणग्रहणस्य धनेन कुलमित्यादीनां प्रत्युदाहृतत्वात् किन्तु द्रव्यधर्मविशेषरूपं द्रव्योपसर्जनम्। अतोऽर्चिरादिषु न हेतुपञ्चम्युपपद्यते। अर्चिरादीनां नेतव्यजीवधर्म-त्वाभावात् किन्तु पितृयाणे धूमादीनामप्युक्तन्यायेनातिवाहिकत्वं वाच्यम्। संपिण्डितकरणग्रामाणां स्वतो गमनासंभवात्। तत्र रात्रिशब्दे हेतुपञ्चमीति कथमपि वक्तुं न शक्यते। अस्त्रियामिति पर्युदासादिति चेद्यद्येवं व्यत्ययो बहुलमिति छान्दसेन विभक्तिव्यत्ययेन तृतीयार्थे पञ्चम्यस्तु ॥४॥५॥६॥  
+इति चतुर्थमातिवाहिकाधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 एवम् अर्चिरादीनां क्रमं निरूप्य स्वरूपं निरूपयति -  
 आति-वाहिकास् तल्-लिङ्गात् ।  
 चिह्न-निर्देश-साम्याल् लोक-शब्दान् नेतृत्व-लिङ्गाच् च संशयः । आद्य-पक्ष-द्वयं पूर्वपक्षः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 अर्चिरादीनां क्रमं निरूप्य स्वरूपं निरूपयति -  
 आतिवाहिका इति ।
@@ -97,12 +180,17 @@ With regard to those beginning with light a doubt arises whether they are marks 
 The first possible view of the question is that light and so on are marks of the road, because the instruction has that character. For as in ordinary life a man wishing to go to a village or a town is told, 'Go from here to that hill, from there to a fig-tree, from that to a river, from that to a village; after that you will reach the town;' so here the text also says, 'from light to day, from day to the waxing half of the month,' &c.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: With regard to flame etc. the doubt arises as to whether these are marks on the path, or places of experience, or the conductors of the souls moving forward.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तेष्वेव अर्चिरादिषु संशयः — किमेतानि मार्गचिह्नानि, उत भोगभूमयः, अथवा नेतारो गन्तॄणामिति। तत्र मार्गलक्षणभूता अर्चिरादय इति तावत्प्राप्तम् , तत्स्वरूपत्वादुपदेशस्य। यथा हि लोके कश्चिद्ग्रामं नगरं वा प्रतिष्ठासमानोऽनुशिष्यते — गच्छ इतस्त्वममुं गिरिं ततो न्यग्रोधं ततो नदीं ततो ग्रामं नगरं वा प्राप्स्यसीति — एवमिहापि ‘अर्चिषोऽहरह्न आपूर्यमाणपक्षम्’ इत्याद्याह ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **एवम् इत्यादिना ।**  
 अर्चिरादयो विद्युदन्ताश् चेतना नेतारश् चामानव-पुरूषेण नेत्रा सह पठितत्वाद् इति सिद्धान्तयति -  
@@ -128,7 +216,7 @@ The first possible view of the question is that light and so on are marks of the
 अर्चिषोऽहरिति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तेष्वेवेति ।**  
 विषयोक्ति-पूर्वकम् उक्ति-साम्याल् लोक-शब्दाद् अतिनेतृत्व-लिङ्गाच् च संशयम् आह -  
@@ -195,6 +283,11 @@ The first possible view of the question is that light and so on are marks of the
 यदीति ॥ ४ ॥
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+तेष्वेवार्चिरादिषु संशयः-किमेतानि मार्गचिह्नानि, उत भोगभूमयः, अथवा नेतारो गन्तॄणामिति । तत्र मार्गलक्षणभूता अर्चिरादय इति तावत्प्राप्तम्, तत्स्वरूपत्वादुपदेशस्य; यथा हि लोके कश्चिद्ग्रामं नगरं वा प्रतिष्ठासमानोऽनुशिष्यते-गच्छ इतस्त्वममुं गिरि ततो न्यग्रोधं ततो नदीं ततो ग्रामं ततो नगरं वा प्राप्स्यसीति-एवमिहापि "अर्चिषोऽहरह आपूर्यमाणपक्षम्" इत्याद्याह । अथ वा भोगभूमय इति प्राप्तम्; तथा हि लोकशब्देन अग्न्यादीननुबध्नाति- "अग्निलोकमागच्छति" इत्यादि; लोकशब्दश्च प्राणिनां भोगायनेषु भाष्यते"मनुष्यलोकः पितृलोको देवलोकः" इति च; तथा च ब्राह्मणम्"अहोरात्रेषु ते लोकेषु सज्जन्ते" इत्यादि । तस्मान्नातिवाहिका अर्चिरादयः । अचेतनत्वाद्प्येतेषामातिवाहिकत्वानुपपत्तिः; चेतना हि लोके राजनियुक्ताः पुरुषा दुर्गेषु मार्गेष्वातिवाह्यान् अतिवाहयन्तीति । एवं प्राप्ते ब्रूमः-आतिवाहिका एवैते भवितुमर्हन्ति; कुतः ? तल्लिङ्गात्; तथा हि-"चन्द्रमसो विद्युतं तत्पुरुषोऽमानवः स एतान्ब्रह्म गमयति" इति सिद्धवद्गमयितृत्वं दर्शयति; तद्वचनं तद्विषयमेवोपक्षीण-
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 (पिरह्मलोग मार्क्कत्तिल् कूऱप्पडुम् अर्सिस् मुदलियवै वऴियैक्काट्टुम् अडैयाळङ्गळा, पोग पूमिगळा, उबासगऩैयऴैत्तुच् चॆल्लुम् तेवदैगळा ऎऩ्ऱु सन्देहम्।
@@ -239,9 +332,19 @@ The first possible view of the question is that light and so on are marks of the
 Or else light and so on may be viewed as places of enjoyment. For the text connects Agni and so on with the word 'world'; 'He comes to the world of Agni,' &c. Now the term 'world' is used to denote places of enjoyment of living beings, as when we say, 'The world of men; the world of the Fathers; the world of the gods.' A Brāhmaṇa passage also says, 'They remain attached to the worlds which consist of day and night' (Sat. Brā. X, 2, 6, 8). Therefore light and the rest are not conductors. Moreover, they cannot be conductors because they are without intelligence. For in ordinary life intelligent men only are appointed by the king to conduct travellers over difficult roads.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: As to that, the conclusion to be arrived at is that the flame etc. are merely descriptive marks on the path, for by its very nature the instruction is concerned with such landmarks. As it occurs in common experience that when a man wants to go to a village or a town, he is instructed thus: "You should go to such a hill, then to a banian tree, then to a river, and then you will reach the village or town", so also it is said here, "From flame to the day-time, from the day-time to the bright fortnight", and so on. Or it may well be that these are places of experience. It is thus that fire etc. are associated with the word "world", as for instance in, "he comes to the world of Fire" (Kau. I. 3). In common parlance, the word "world" is used with regard to places where the creatures experience (the results of virtues and vices), as for instance, "the world of men, the world of manes, the world of gods" (Bṛ. I. v. 16), and so on. Even so is the Brāhmaṇa text, "They get attached to the worlds of days and nights"footnote{The men of rites and meditations get their results in the worlds figuratively called days, nights, etc.} (Ś. B. X. ii. 6.8). Hence the flame etc. are not the conducting deities. Besides, these cannot reasonably conduct the souls as they are insentient; for in common experience it is the intelligent men, employed by a king, that escort others who have to be guided along inaccessible roads. Vedāntin: To this we say,
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथवा भोगभूमय इति प्राप्तम्। तथाहि लोकशब्देन अग्न्यादीननुबध्नाति — ‘अग्निलोकमागच्छति’ (कौ. उ. १। ३) इत्यादि। लोकशब्दश्च प्राणिनां भोगायतनेषु भाष्यते — ‘मनुष्यलोकः पितृलोको देवलोकः’ (बृ. उ. १। ५। १६) इति च। तथा च ब्राह्मणम् — ‘अहोरात्रेषु ते लोकेषु सज्जन्ते’ इत्यादि। तस्मान्नातिवाहिका अर्चिरादयः। अचेतनत्वादप्येतेषामातिवाहिकत्वानुपपत्तिः। चेतना हि लोके राजनियुक्ताः पुरुषा दुर्गेषु मार्गेष्वतिवाह्यान् अतिवाहयन्तीति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+अर्चिरादीनां क्रमन्निरूपणानन्तरं तेषां स्वरूपमस्मिन्नधिकरणे चिन्त्यत इति सङ्गतिः। लौकिकमार्गचिह्नोपदेशतुल्यत्वात् अर्चिषोऽहरित्याद्युपदेशस्य अर्चिषोऽहरि त्यादीनामपि मार्गचिह्नत्वमित्येकः पक्षः। अग्निलोकमागच्छतीति अर्चिषो लोकत्वेन कौषीतकिशाखायामनुवादादहरादीनामपि लोकत्वमवगम्यते । लोकपदं भोगभूमिवाचकत्या प्रसिद्धमिति भोगभूमय एवार्त्तिरादय इत्यपरः पक्षः । तदिदं पूर्वपक्षद्वयं प्रतिपादयति-तत्र मार्गलक्षणभूता अर्चिरादय इत्यादिना। तेऽर्चिरादिलोकं गता अहोरात्रं लोकेषु भोगाय सज्जन्ते आसक्ता भवन्ति । मार्गेषु सीमाविशेषेषु स्थिताः राजनियुक्ताः पुरुषाः गन्तॄन् स्वसीम्नः सीमान्तरं ये प्रापयन्ति, ते आतिवाहिका इत्युच्यन्ते । इदं चातिवाहिकत्वं चेतनानामर्चिरादीनां न सम्भवतीत्याह—अचेतनत्वादपीति । प्राप्तमानवत्वनिषेधपरत्वाद्विशेषणस्येति ऽतत्पुरुषोऽमानवस्स एनान् ब्रह्म गमयतीतिऽ वाक्येन विद्युल्लोकपर्यन्तं स्वत एवोपासकानां गमनम्, अनन्तरं स्वातिवाहिकप्रयुक्तमित्यर्थो विवक्षितो भवेत्, तदा पुरुष एनान् ब्रह्म गमयतीत्येव वदेत् । तावतैवोत्कार्थसिद्धेः, नत्वमानव इति विशेषणं वदेत, तद्दर्शनेन तु पूर्वत्रापि पुरुषा गमयितारस्सन्ति । परं तु ते मानवाः, विद्युल्लोकानन्तरं त्वं मानव इति विशेषं द्योतयति । ननु, ऽतत्पुरुषोऽमानवस्स एनान् ब्रह्म गमयतीऽति वाक्यानुसारेण पूर्वेषां गमयितृत्वं नास्तीति येनोच्यते, तं प्रतीदं वक्तुं शक्यम् । अस्य वाक्यस्य पूर्वत्र मानवत्वद्योतकतया गमयितृत्वाभावद्योतकत्वाभावात् । यस्तु प्रमाणाभावादेव पूर्वेषां गमयितृत्वं नास्तीति वदति, तं प्रति नेदं लिङ्गमुपन्यासाहम् । न चेदमेव पूर्वेषां गमयितृत्वे प्रमाणमिति वाच्यम् । अस्य वाक्यस्य विद्युल्लोकानन्तरममानवपुरुषगमयितृत्वविधिपरतया अर्चिरादीनां गमयितृत्वानोधकत्वादित्यभिप्रायेण शङ्कते—ननु लिङ्गमात्रमिति ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -279,9 +382,24 @@ To all this we reply as follows. They must be conductors, because the text indic
 [^fn_228]: 388:1 Why should it be specially stated that this 'conducting person' is amānava? Only, because it is a settled matter that the previously mentioned beings are also 'conducting persons,' and at the same time 'mānava.' The last clause therefore does not only directly teach that a person conducts the souls to Brahman, but at the same time 'indicates' that the beings mentioned before in connexion with the road are also 'personal conductors.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+These must reasonably be conducting deities. Why? "Owing to indicatory mark to that effect". Thus the text, "From the moon he reaches the deity of lightning. A superhuman (lit. "not belonging to Manu's creation") comes, and he escorts them from there to the world of Brahman" (Ch. IV. xv. 5), reveals this escorting to be an established fact. Opponent: That sentence cannot go beyond what it actually states. Vedāntin: Not so, since the attribute (viz superhuman) is meant simply to deny the assumption that this being is human (lit. belongs to Manu's creation) which might arise from an already established fact. The adjective "superhuman" placed before "being" for the sake of ruling out human guides becomes justified if sentient beings are already known as guides in the flame etc. and these are also understood to be within Manu's creation. Opponent: A mere indicative mark cannot decide thus in the absence of any logic behind it. Vedāntin: That defect does not arise,
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं प्राप्ते, ब्रूमः — आतिवाहिका एवैते भवितुमर्हन्ति। कुतः ? तल्लिङ्गात्। तथा हि — ‘चन्द्रमसो विद्युतं तत्पुरुषोऽमानवः स एनान्ब्रह्म गमयति’ (छा. उ. ४। १५। ५) इति सिद्धवद्गमयितृत्वं दर्शयति। तद्वचनं तद्विषयमेवोपक्षीणमिति चेत् , न, प्राप्तमानवत्वनिवृत्तिपरत्वाद्विशेषणस्य। यद्यर्चिरादिषु पुरुषा गमयितारः प्राप्ताः ते च मानवाः, ततो युक्तं तन्निवृत्त्यर्थं पुरुषविशेषणम् — अमानव इति ॥ ४ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+गन्तृणामार्चिरादिपदममुख्यार्थानां चोभयेषां व्यामोहात् प्रज्ञाराहित्यात् लोके मूर्च्छितादीनामन्यप्रयुक्तगमनदर्शनेन उपासकानामपि प्रज्ञारहितानाम् अन्यैरेव गमनस्यापेक्षिततया असति बाधके अर्चिरादिपदानां तन्मुख्यार्थाभिमानिदेवतालक्षकतया आतिवाहिकपुरुषसिद्धिरित्यभिप्रायेण सूत्रं व्याचष्टे—ये तावदिति । ऽतत्पुरुषोऽमानवऽ इति वाक्यं तु यथा न प्रकृतार्थविरोधि, तथा पूर्वसूत्र एव निरूपितम् । अनवस्थितत्वादपीति । मार्गचिह्नानि देशतः पूर्वोत्तरभावेन समकालंव्यवस्थितानि । अर्चिरादिमुख्यार्थस्तु न तथेति भावः । अर्चिषा हेतुनेति । यद्यपि ऽविभाषा गुणेऽस्त्रियामिऽति सूत्रेण गुणवाचकाद्धेतुपञ्चमी विहिता । द्रव्याश्रितश्च गुणो जाड्यादिः। अर्चिरादिस्तु न तथा, तथापि बाहुलकात् पञ्चमी हेतौ । इदं छान्दसप्रक्रियया भविष्यति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+एवं तावदर्चिराद्यनेकविशेषणविशिष्टं देवयानं पन्थानं निरूप्य, इदानीं अर्चिरादिस्वरूपं निरूपयितुमुपक्रमते-तेष्वेवेति ॥ चिह्ननिर्देशसाम्याल्लोकशब्दात् पुरुषविषयस्यापि निर्देशस्य दर्शनाच्च संशयः । आद्यं पक्षद्वयं पूर्वपक्षमाह-तत्रेत्यादिना ॥ वैद्युतादुपचर्यमाणपुरुषेण नयनलिङ्गादमानवाश्चोन्नेतारोऽर्चिरादय इति सिद्धान्तमाह-आतिवाहिका एवैत इति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -314,7 +432,7 @@ To this objection the next Sūtra replies.
 ननु तल्लिङ्गमात्रमगमकम् , न्यायाभावात्; नैष दोषः —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 लिङ्गस्यानुग्राहक-न्यायाभावे गमकत्वासिद्धिर् इति शङ्कते -  
@@ -323,6 +441,11 @@ To this objection the next Sūtra replies.
 **नेति ।**  
 न्यायोक्ति-परं सूत्रम् अवतारयति -  
 नेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+ननु तल्लिङ्गमात्रमगमकम्, न्यायाभावात्; नैष दोषः-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -343,9 +466,43 @@ To this objection the next Sūtra replies.
 5. (There are personal conductors) because that is established on the ground of both (i.e. road and travellers) being bewildered (i.e. unconscious).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(That deities are meant in those texts) is established, because both (i.e. the traveller and the path) are benumbed (i.e. unconscious).
+
+उभय-व्यामोहात् From the benumbed state of both तत्-सिद्धेः that is established.
+
+The departed souls, because their organs etc. are withdrawn into the mind, are incapable of guiding themselves. And the flame etc. being without intelligence cannot guide the souls. Hence it is proved that intelligent deities identified with the flame etc. guide the souls to Brahmaloka. Moreover, as the organs of the departed souls are withdrawn into the mind, they cannot enjoy, and so flame and the rest cannot be worlds where they enjoy.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उभयव्यामोहात्तत्सिद्धेः ॥ ५ ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+यद्यर्चिरादयोऽचेतनास्तर्हि मार्गतद्वन्त्रोरुभयोरपि व्यामोहादज्ञत्वादूर्ध्वगतिर्न स्यात् । अतः स्वयं प्रयत्नशून्यश्चेतनान्तरेण नेय इति लौकिकन्यायानुगृहीताल्लिङ्गात् तत्सिद्धेर्नेतृत्वसिद्धेरित्यर्थः ।
+ननु विद्युल्लोकादमानवस्यैव नेतृत्वश्रवणात् कथं वरुणादीनां नेतृत्वमित्यत आह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+ऽतेऽर्चिषम्ऽ [छा०५।
+१०।१] इत्यादिश्रुतावर्चिरादिशब्दिता अर्चिराद्यभिमानिन्य उत्क्रान्तस्य पुरुषस्याऽऽतिवाहिका उत्तरोत्तरस्थानप्रापिका देवताः । ऽ चन्द्रमसो विद्युतं तत्पुरुषोऽमानवः स एतान्ब्रह्म गमयतिऽ [ छा० ४।
+१५।५ ] इत्यस्मिन्नुक्तश्रुतिशेषे विद्युल्लोकाद्वाहकपुरुषस्यामानवत्वविशेषणस्यार्चिरादिस्थानाद्वाहकस्य मानवत्वसूचकत्या तल्लिङ्गत्वाद्व्यक्यशेषोक्तवाहकचेतनत्वदर्शनेन पूर्वत्र सामान्यवाक्येऽपि तथा कल्पनाच्च ।
+६ ] इत्यादिना गतिं विनैव तदाप्त्युक्तेः । तदाप्तेरेकरसत्वेनोपासनातारतम्याधीनतारतम्यानुपपत्तेः । जीवे ब्रह्मणो विकारत्वमवयवत्वं वा प्रकल्प्य गतिकल्पने ऽनिष्कलं निष्क्रियम्ऽ [ श्वे० ६। १९ ] इत्यादिश्रुतिविरोधाद्विकारिण्यवयविनि च नित्याप्त्यावश्यकत्वान्मोक्षे स्वरूपनाशप्रसङ्गात् ऽनात्र काचन भिदाऽस्तिऽ [ नृसिंह० ता० ८ ] इत्याद्यत्यन्ताभेदबोधकश्रुतिजातविरोधाच्च । तत्त्वसाक्षात्कारं विना प्रथमत एव कैवल्यानुपपत्तेश्च ।
+
+अर्चिरादिपदार्था न निश्चेतना उभयोरुत्क्रान्तजीवस्य स्थूलदेहशून्यस्यार्चिरादिस्थानस्य चाचेतनस्य व्यामोहादप्रयत्नत्वात्तस्याभिमानिदेवतात्वस्य सिद्धेः । चेतनमन्तरेणाप्रयत्नस्य गमनासंभवादहःशुकृपक्षोत्तरायणानां कालान्तरप्रेतं प्रति मार्गघटकत्वानुपपत्तेश्चेति भावः।
+नन्वेवं वरुणादीनामप्यातिवाहिकदेवतात्वे विद्युल्लोकादमानवपुरुषेण नयनं श्रौतं विरुद्धं तत्राऽऽह-
+३ ] इत्यनेन भूलोकात्तृतीयलोकस्य भोगाधिकरणत्वोक्तेः। ऽप्रजापतेः सभां वेश्म प्रपद्येऽ [ छा० ८ ।
+३] इत्यादिना पञ्चाग्निविद्यायां ऽशुद्धः पूतः पुण्यलोको भवतिऽ [ छा० ५ ।
+३ ] इत्यादिनाऽपि निर्देशदर्शनात्कठवल्लीषु परविद्याप्रकरणेऽपि गतिनिर्देशदर्शनाच्च ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् लिङ्गस्यानुग्राहको न्यायो वक्तव्य इत्याह - नन्विति ॥ चेतनस्य स्वप्रयत्नशून्यस्य ऊर्ध्वगमनं चेतनान्तराधीनमिति लौकिकन्यायेनार्चिराद्यभिमानिदेवताभिरेव भवितव्यमित्याह-नैष दोष इत्यादिना ॥ उभयव्यामोहात्तत्सिद्धेः ॥ उभयोर्मार्गतद्गन्त्रोर्व्यामोहादनभिज्ञत्वात्तत्सिद्धेर्गमयितृत्वसिद्धेरिति योजना। चिह्नत्वपक्षे दोषान्तरमाह - अनवस्थितत्वादपीति ॥ अहःशुक्लपक्षोत्तरायणानां कालान्तरेषु मार्गचिह्नत्वं न संभाव्यते, तदानीमभावादेवेत्यर्थः । तत्तत्कालप्रतीक्ष्यपेक्षया अह्रादीनां चिह्नत्वं भविष्यतीति न वक्तव्यमित्याह - न चेति ॥ नन्वह्रादीनां अनवस्थितत्वे तत्तद्देवताया अनवस्थितत्वदोषः
 </details>
 </details>
 
@@ -369,7 +526,7 @@ As, owing to their separation from a body, the organs of those who go on the roa
 ये तावदर्चिरादिमार्गगाः ते देहवियोगात् सम्पिण्डितकरणग्रामा इति अस्वतन्त्राः, अर्चिरादीनामप्यचेतनत्वादस्वातन्त्र्यम् — इत्यतः अर्चिराद्यभिमानिनश्चेतना देवताविशेषा अतियात्रायां नियुक्ता इति गम्यते। लोकेऽपि हि मत्तमूर्छितादयः सम्पिण्डितकरणाः परप्रयुक्तवर्त्मानो भवन्ति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **ये तावद् इति ।**  
 चेतनस्य यत्न-हीनस्योर्ध्व-गतिश् चेतनान्तराधीनेति लौकिक-न्यायेन यत्न-हीनानां गन्तॄणां गमयितारो ऽर्चिरादयश् चेतनाः स्युर् इति सूत्र-योजनया ब्रूते -  
@@ -463,7 +620,7 @@ Again light and the rest cannot be taken for marks of the road because they are 
 अनवस्थितत्वादप्यर्चिरादीनां न मार्गलक्षणत्वोपपत्तिः। न हि रात्रौ प्रेतस्य अहःस्वरूपाभिसम्भव उपपद्यते। न च प्रतिपालनमस्तीत्युक्तं पुरस्तात्। ध्रुवत्वात्तु देवतात्मनां नायं दोषो भवति। अर्चिरादिशब्दता च एषाम् अर्चिराद्यभिमानादुपपद्यते। ‘अर्चिषोऽहः’ (छा. उ. ४। १५। ५) इत्यादिनिर्देशस्तु आतिवाहिकत्वेऽपि न विरुध्यते — अर्चिषा हेतुना अहरभिसम्भवति, अह्ना हेतुना आपूर्यमाणपक्षमिति। तथा च लोके प्रसिद्धेष्वप्यातिवाहिकेषु एवंजातीयक उपदेशो दृश्यते — गच्छ त्वम् इतो बलवर्माणं ततो जयसिंहं ततः कृष्णगुप्तमिति ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 अवस्थितं हि मार्ग-चिह्नं भवत्य् अव्यभिचारान् नानवस्थितं व्यभिचाराद् इति ।  
 अर्चिष इति च हेतौ पञ्चमी नापादाने ।  
@@ -513,18 +670,28 @@ And as the organs of the wandering souls are wrapped up together there is no pos
 The conclusion therefore is that he who has reached the world of Agni is led on by Agni, and he who has reached the world ruled by Vāyu, by Vāyu.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Now those who would pass along the path through flame etc. have their senses and organs bunched up owing to their separation from the bodies, and so they are devoid of independent action. The flame etc. also are not independent, they being insentient. So it can be understood that some deities who are sentient and identify themselves with (and preside over) the flame etc. are engaged in the work of escorting. In common experience too, when people become intoxicated or unconscious and have their senses befuddled, they are led through their paths by others. Besides, the flame etc. being uncertain, cannot be the indicative marks or features of the path; for one dying at night cannot reasonably have an accession of daylight, and it was stated earlier that there can be no waiting for the day. But such a defect does not arise when these have permanence in their identity with the deities. That the deities are mentioned by the words flame etc. can be justified on the ground that they identify themselves with these. And such statements as, "from flame to the day-time" (Ch. IV. xv. 5, V. x. 1,) do not create any difficulty even if the escorting deities are meant, the meaning in that case being, "Through the instrumentality of the deity of flame they reach the deity of the day-time, through the instrumentality of the deity of the day-time they reach the deity of the bright fortnight". In common parlance also people impart instruction about the guides on the way thus: "From here you go to Balavarman, then to Jayasiṁha, thence to Kṛṣṇagupta". Moreover, the statement in the beginning is, "They reach the flame", which merely tells us of coming in contact, but not of any special form of it. At the end, however, comes the statement, "he escorts them to Brahman" (Ch. IV. xv. 6), where a special form of contact as between an escort and the escorted is stated. From this it can be ascertained that the same kind of contact exists in the beginning as well. But owing to the very fact that all the senses then become bunched up, no experience is possible there. As for the word "world" (lit. place of experience), that can well be used even with regard to the beings who simply pass through without getting any experience, inasmuch as these worlds supply (real) experiences to their own residents. Hence a man who reaches the world presided over by the deity of fire is guided along by the god of fire, and the man who reaches the world presided over by the god of air is guided forward by the god of air. This is how the passage is to be construed.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च उपक्रमे‘तेऽर्चिरभिसम्भवन्ति’ (बृ. उ. ६। २। १५) इति सम्बन्धमात्रमुक्तम् , न सम्बन्धविशेषः कश्चित्। उपसंहारे तु ‘स एनान्ब्रह्म गमयति’ (छा. उ. ४। १५। ५) इति सम्बन्धविशेषः अतिवाह्यातिवाहकत्वलक्षण उक्तः। तेन स एवोपक्रमेऽपीति निर्धार्यते। सम्पिण्डितकरणत्वादेव च गन्तॄणां न तत्र भोगसम्भवः। लोकशब्दस्तु अनुपभुञ्जानेष्वपि गन्तृषु गमयितुं शक्यते, अन्येषां तल्लोकवासिनां भोगभूमित्वात्। अतः अग्निस्वामिकं लोकं प्राप्तः अग्निना अतिवाह्यते, वायुस्वामिकं प्राप्तो वायुना — इति योजयितव्यम् ॥ ५ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 चिह्नत्वनेतृत्व-संशयाच् च वाक्य-शेषान् निर्णय इत्याह -  
 अपि चेति ।
 
 यद् उक्तं लोक-शब्दाद् भोग्यत्वम् इति तन्नेत्याह -  
 सम्पिण्डितेति । ॥५॥
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+स्यादित्याशङ्कयाह-ध्रुवत्वाच्चेति ॥ तर्हि देवतास्वर्चिरादिशब्दप्रयोगः कथमित्याकाङ्क्षायां लक्षणयेत्याह-अर्चिरादिशब्दता चेति ॥ यदुक्तं चिह्ननिर्देशसाम्यात् चिह्नत्वमिति, तत्राह-अर्चिषोऽहरित्यादीति ॥ पूर्वं चिह्ननिर्देशसारूप्यमङ्गीकृत्य प्रकारान्तरेणापि अर्थवत्त्वमुक्तम् । इदानीं तदपि नास्ति, “तेऽर्चिरभिसंभवन्ति” इति संबन्धमात्रप्रमितेरित्याह — संपिण्डितेति ॥ यच्चोक्तं लोकशब्दाद्भोगभूमित्वमिति, तत्राह-लोकशब्दस्त्विति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -560,12 +727,17 @@ But how, if we adopt the view of conductorship, can this apply to Varuṇa and t
 To this doubt the next Sūtra replies.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: On the supposition that the conducting deities are meant, how would that view be valid in the cases of Varuṇa and others? For Varuṇa and others are placed after lightning, and from lightning up till Brahman is reached, a super-human being is mentioned in the Upaniṣad as acting as the escort.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कथं पुनरातिवाहिकत्वपक्षे वरुणादिषु तत्सम्भवः ? विद्युतो ह्यधि वरुणादय उपक्षिप्ताः, विद्युतस्त्वनन्तरम् आ ब्रह्मप्राप्तेः अमानवस्यैव पुरुषस्य गमयितृत्वं श्रुतम् — इत्यत उत्तरं पठति —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **कथम् इति ।**  
 सूत्रान्तरम् अवतारयितुं शङ्कते -  
@@ -578,6 +750,13 @@ To this doubt the next Sūtra replies.
 **अत इति ।**  
 आतिवाहिकत्वम् अपि नियतं नेत्य्-उक्ते प्रत्याह -  
 अत इति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+विद्युल्लोकानन्तरममानवपुरुषस्य प्राधान्येन गमयितृत्वम् । विद्युदाद्यभिमानिनां तु तदुपसर्जनतयेति समुच्चयेऽपि वैद्युतेनैवेत्येवकारः विद्युदाद्यभिमानिनां प्राधान्यमात्रनिवृत्तिपर इति द्रष्टव्यम् ।
+इति आतिवाहिकाधिकरणम् ।
+इति श्रीमच्छारीरकभाष्यव्याख्यायां ब्रह्मविद्याभरणाख्यायां चतुर्थाध्यायस्य तृतीयः पादः ॥ ॐ
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -598,22 +777,57 @@ To this doubt the next Sūtra replies.
 6. From thence (the souls are led) by him only who belongs to the lightning; the sacred text stating that.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: Hence the aphorist gives the answer:
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+From thence (the souls are guided) by the very same (superhuman) person who comes to lightning, that being known from the Sruti.
+
+वैद्युतेन By (the superhuman) guide connected with lightning एव alone ततः from thence तत्-श्रुतेः that being known from the Sruti.
+
+After they have reached the deity identified with lightning, they are led by that very superhuman person who takes charge of them from the deity of lightning to Brahmaloka through the worlds of Varuna, Indra, and Prajâpati. This is known from Chh. 4. 15. 5, 5. 10. 1 and Brih. 6. 2. 15. Varuna and others do not actually guide the soul like the earlier guides, since the superhuman person guides them all through after lightning up to Brahmaloka. They only favour the souls either by not obstructing or helping them in some way.
+
+Therefore it is established that by flame etc. deities are meant.
+</details>
+
 <details><summary>मूलम्</summary>
 
 वैद्युतेनैव ततस्तच्छ्रुतेः ॥ ६ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अमानवः पुरुषो विद्युल्लोक आगतो वैद्युतः । तेनैव ततो विद्युत्प्राप्तेरूर्ध्वं नीयमाना उपासकाः कार्यब्रह्म प्राप्नुवन्ति, ऽअमानव एत्य ब्रह्मलोकान् गमयतिऽ (बृ-६-२-१५) इत्यमानवस्यैव गमयितृत्वश्रवणात् । वरुणादीनां त्वमानवोपसर्जनत्वेन नेतृत्वं न प्राधान्येन । अतोऽर्चिरादयो नेतार इति सिद्धम् ।
+इत्थं गन्तव्यप्राप्तिहेतुं मार्गं निरूप्य फलभूतं गन्तव्यं निरूपयतीति फलफलिभावसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+ततो विद्युतोऽमानवपुरुषेण नीयत एव तद्बोधक श्रुतेः । वरुणादीनां तु तत्प्रतिबन्धाकरणादिद्वाराऽऽतिवाहिकदेवतात्वमित्युभयाविरोधः। तस्मादेतादृशो मार्गो विदुषां चिन्त्यो गतिहेतुश्चेति सिद्धम् ।
+मार्गं निरूप्य तेन प्राप्तव्यं निरूपयति-
+६ ] इत्यादावनावृत्तिर्वर्तमानामृतत्वाप्तिश्च विरुध्येत कार्यब्रह्मप्राप्तावावृत्तेर्वर्तमानामृतत्वाभावस्य चाऽऽवश्यकत्वात् । न चेममितीहेतिपदस्वारस्यात्कल्पान्तर आवृत्तिर्लभ्यत इति वाच्यम् । इदमो᳙ वर्तमानकल्पजातीयार्थकत्वेन कल्पान्तरेष्वप्यनावृत्तिलब्धेः । अन्यथा पुरोवर्तिनोऽस्थिरत्वेन तदर्थकत्व एतत्कल्पेऽप्यनावृत्त्यलाभापत्तेरत आह—
+६ ] इतिवत् । न च कार्ये प्रतिपत्त्यभिसंधिरित्यन्यथानुपपत्तेरुक्तत्वाच्च ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 विद्युल्-लोकम् आगतो ऽमानवः पुरुषो वैद्युतस्तेनैव न तु वरुणादिना स्वयमुह्यते ।  
 तच्-छ्रुतेस् तस्यैव स्वयं वोढृत्व-श्रुतेः ।  
 वरुणादयस्तु तत्-साहायके वर्तमाना वोढारो भवन्तीति च वैषम्यं न वोढृत्वे इति सर्वम् अवदातम् ॥ ६ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 वरुणादिषु वचनाद् अपवादम् अङ्गीकृत्य विभजते -  
 तत इति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् १५. वैद्युतेनैव ततस्तच्छ्रुतेः ॥ सूत्रान्तरमवतारयति - कथं पुनरिति ॥ कार्यं बादरिरस्य गत्युपपत्तेः ॥ एवं तावद्गतिं निरूप्येदानीं गन्तव्यं निरूपयति — स एनानिति ॥ सिद्धान्तेनैव तावदुपक्रमते-तत्र कार्यमेवेति ॥ गत्वा प्राप्तिः संयोगलक्षणा
 </details>
 </details>
 
@@ -640,12 +854,17 @@ From thence, i.e. after they have come to the lightning they go to the world of 
 Therefore it is well said that light and so on are the gods who act as conductors.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+It is to be understood that "from there", after arriving at lightning, they go to the world of Brahman, being led through the worlds of Varuṇa and others, under the guidance of a superhuman being who exists (even) beyond lightning; for that very being is mentioned as the guide in the Upaniṣadic text, "A superhuman being comes and escorts them from there to the world of Brahman" (Ch. IV. xv. 5). As for Varuṇa and others, it is to be understood that they somehow contribute to the task of that superhuman being by either not creating any obstruction or helping positively. Accordingly, it is well said that flame etc. stand for the escorting deities.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततो विद्युदभिसम्भवनादूर्ध्वं विद्युदनन्तरवर्तिनैवामानवेन पुरुषेण वरुणलोकादिष्वतिवाह्यमाना ब्रह्मलोकं गच्छन्तीत्यवगन्तव्यम् , ‘तान्वैद्युतात्पुरुषोऽमानवः स एत्य ब्रह्मलोकं गमयति’ इति तस्यैव गमयितृत्वश्रुतेः। वरुणादयस्तु तस्यैव अप्रतिबन्धकरणेन साहाय्यानुष्ठानेन वा केनचित् अनुग्राहका इत्यवगन्तव्यम्। तस्मात्साधूक्तम् — आतिवाहिका देवतात्मानोऽर्चिरादय इति ॥ ६ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **वरुणादयस्त्व् इति ।**  
 किं तर्हि तैर् इत्याशङ्क्याह -  

@@ -15,12 +15,21 @@ title = "०९ तदधिगमाधिकरणम्"
 13. On the attainment of this (viz. Brahman) (there take place) the non-clinging and the destruction of later and earlier sins; this being declared (by scripture).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+When that (Brahman) is realized (there result) the non-clinging and destruction of the subsequent and previous sins respectively, because it is (so) declared (by the scriptures).
+
+तत्-अधिगमे When that is realized उत्तर-पूर्व-अघयोः of the subsequent and previous sins अश्लेष-विनाशौ non-clinging and destruction तत्-व्यपदेशात् because it is declared (by the scriptures).
+
+The state of Jīvanmukti is described here. The opponent holds that Liberation is attained, in spite of Knowledge, only after one has experienced the results of one's sins committed before illumination. For the Smṛitis say, "Karma is not destroyed before it has given its results." The law of Karma is inexorable. This Sūtra says that when a person attains Knowledge, all his past sins are destroyed and future sins do not cling to him. For by realizing Brahman he experiences that he never was, nor is, nor will be an agent, and such a person cannot be affected by the result of sins. The scriptures also declare that. "Just as cotton growing on reeds is burnt when thrown into fire, even so are burnt the sins of one who knowing this offers Agnihotra" (Chh. 5. 24. 3); "The fetters of the heart are broken, all doubts are solved, and all works are destroyed when He who is high and low is seen" (Mu. 2. 2. 8); "As water does not wet the lotus leaf, even so no sins cling to him who knows it" (Chh. 4. 14. 3). What the Smṛitis say about the inexorability of the law of Karma is true only of ordinary people, and does not hold good in the case of the knowers of Brahman. And in this way alone can Liberation result—by snapping the chain of work. Otherwise Liberation can never take place.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तदधिगम उत्तरपूर्वाघयोरश्लेषविनाशौ तद्व्यपदेशात् ॥ १३ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 ज्ञानिनः पापलेपो ऽस्ति नास्ति वा ऽनुपभोगतः ॥  
 अनाश इति शास्त्रेषु घोषाल्लेपो ऽस्य विद्यते ॥ १७ ॥  
@@ -29,18 +38,103 @@ title = "०९ तदधिगमाधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(नवमे ज्ञानिनः पापलेपनिराकरणाधिकरणे सूत्रम् - )  
+नवमाधिकरणमारचयति -  
+ज्ञानिनः पापलेपोऽस्ति नास्ति वाऽनुपभोगतः ॥  
+अनाश इति शास्त्रेषु घोषाल्लेपोऽस्य विद्यते ॥ १७ ॥  
+अकर्त्रात्मधिया वस्तुमहिम्नैव न लिप्यते ॥  
+अश्लेषानाशावप्युक्तावज्ञे घोषस्तु सार्थकः ॥ १८ ॥  
+"नाभुक्तं क्षीयते कर्म कल्पकोटिशतैरपि" ।  
+इति पापाविनाशस्य सर्वशास्त्रप्रसिद्धत्वाद्ब्रह्मज्ञानिनोऽप्यस्ति पापलेपः ॥  
+इति प्राप्ते, ब्रूमः - तत्र तावन्निर्गुणब्रह्मात्मतत्त्वविदः पापलेपशङ्काऽपि नोदेति 'नाकार्षम् , न करोमि' न करिष्यामि, इति कालत्रयेऽप्यकर्तृब्रह्मस्वरूपत्वेन निश्चितत्वात् । न ह्यकर्तुर्लेपं मन्दा अपि शङ्कन्ते । नापि सगुणब्रह्मविदो लेपोऽस्ति, अश्लेषविनाशयोः श्रुतत्वात् । ब्रह्मसाक्षात्कारादूर्ध्वं देहेन्द्रियव्यवहारवशात्सम्भावितस्य़ पापस्याश्लेषः श्रूयते । तद्यथा - "यथा पुष्करपलाश आपो न श्लिष्यन्ते, एवमेवंविदि पापं कर्म न श्लिष्यते" इति । साक्षात्कारात्पूर्वं त्विह जन्मनि जन्मान्तरेषु च सञ्चितस्य पापसङ्घातस्य विनाशः श्रूयते - "तद्यथेषीकातूलमग्नौ प्राोतं प्रदूयेत, एवं हास्य सर्वे पाप्मानः प्रदूयन्ते" इति । "नाभुक्तम्" - इत्यादि शास्त्रं तु सगुणनिर्गुणब्रह्मज्ञानरहितविषयम् । तस्मात् - नास्ति ज्ञानिनः पापलेपः ।
+</details>
+
+<details><summary>चित्सुखः - अधिकरणमञ्जरी (यान्त्रिक-पाठः)</summary>
+
+प्रारब्धं क्षीयते नास्मान्न नित्यं तद्धि धीफलम्
+अङ्गकर्मापि विद्याप्त्यै भोगात्प्रारब्धसंक्षयः
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+इह पूर्वोक्ताप्रायणानुष्ठानस्य ब्रह्मध्यानेऽपवादसिद्धयर्थं सगुणविद्यया तत्फलविरोधिकर्मणां समानन्यायतया निवृत्तिसिद्ध्यर्थं च ब्रह्मविदो निवृत्तसकलदुरिततया कृतकृत्यता प्रतिपाद्यते । ब्रह्मसाक्षात्कारः सर्वपापाश्लेषविनाशको न वेति श्रुतिद्वयविरोधशङ्कया संदेहः ॥
+श्रुत्यर्थानुपपत्तिभ्यो ज्ञानस्याघविनाशिता । न प्रसिध्यति तद्वाधान्निषेधेन बलीयसा ॥
+ज्ञानस्याघविनाशकता श्रुतत्वाद्वा स्यात्, तद्गताज्ञानतत्कार्यनिवर्तनसामर्थ्याद्वा, तस्य श्रुतमोक्षसाधनत्वान्यथानुपपत्त्या वा । नाद्यः ; प्रायश्चित्तस्येव ज्ञानस्य दोषसंयोगेनाश्रुतत्वात् ; ‘पापं कर्म न श्लिष्यते’ ‘पाप्मनः प्रहूयन्ते’ इति चार्थवादस्य पापगतानिटसाधनत्वबोधिवलवन्निषेधविधिविरुद्धस्याप्रमाणत्वात् । न द्वितीयः ; निषेधविरोधादेव कल्पनीयज्ञानसामर्थ्यस्याप्रारब्धविषय इवापापविषये व्यवस्थापनात् । नापि तृतीयः, योगसामर्थ्यलब्धबहुशरीरेष्वपर्यायमेवोपभोगेन क्षपितसकलदुरितस्य ज्ञानं मोक्षसाधनमित्यपि निषेधविरोधादेव कल्पनीयत्वात् । अतो ज्ञानस्याप्यघविनाशित्वे प्रमाणाभावादेव तदभाव इति प्राप्ते, उच्यते— शक्तिमत्त्वं सतोऽघस्य नाशं तस्यैव चान्यतः । प्रमिण्वतां प्रमाणानां क विरोधः क बाधनम् ॥
+सति हि विरोधे बलवता दुर्बलं बाध्यते ; श्रुत्यर्थानुपपत्तयस्तु सति ज्ञाने दुरितस्यैव समूलनाशं प्रमिण्वन्त्यः सति दुरिते तस्य फलसामर्थ्यमात्रबोधिना निषेधेन विषयभेदाद्विरुद्धा इति सिद्धं तैर्ज्ञानस्याघविनाशित्वमिति ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे ब्रह्मविदोऽपि साञ्चितपापफलभोगानन्तरं मुक्तिः, सिद्धान्ते विद्योत्पत्त्यनन्तरमेव पापनाशाज्जीवन्मुक्तिरिति फलभेदः । अत्र ब्रह्मविद उत्तरपूर्वाघाश्लेषविनाशौ भवत उत नेति सन्देहे ऽनाउक्तं क्षीयते कर्मऽ इति स्मृतेर्नेति पूर्वः पक्षः । सिद्धान्तस्तु तदधिगमे ब्रह्मसाक्षात्कारे सति उत्तरपूर्वाघयोः ज्ञानादूर्ध्वं देहेन्द्रियादिवशात् सम्भावितं पापमुत्तराघं, ज्ञानात् पूर्वमिह जन्मनि जन्मान्तरे वा सञ्चितं पापं पूर्वाघं, तयोरश्लेषविनाशौ भवत एव । कुतः, तद्व्यपदेशात् ऽयथा पुष्करपलाश आपो न श्लिष्यन्ते एवमेवंविदि पापं कर्म न श्लिष्यतेऽ (छा४-१४-३) इति । ऽतद्यथेषीकातूलमग्नौ प्रोतं प्रदूयेतैवं हास्य सर्वे पाप्मानः प्रदूयन्तेऽ (छा. ५-२४-३) इति श्रुतिभ्यां तयोरुत्तरपूर्वाघाश्लेषविनाशयोर्ब्रह्मविदि व्यपदेशात् । एवं ऽक्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे परावरेऽ (मु. २-२-८) इत्यादिश्रुत्या निर्गुणब्रह्मविद्यास्वप्युत्तरपूर्वाघाश्लेषविनाशयोर्व्यपदेशादित्यर्थः । स्मृतिस्त्वज्ञविषयेति भावः ।
+पूर्वं ब्रह्मविदः पापस्याश्लेषविनाशावुक्तौ, न तथा पुण्यस्यापि तौ भवतः, तस्य श्रौतत्वेन श्रौतब्रह्मज्ञानेनाविरोधादिति प्रत्युदाहरणसङ्गत्येदमाह—
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 गत-स्तृतीय-शेषः साधन-गोचरो विचारः । इदानीम् एतद् अध्याय-गत-फल-विषया चिन्ता प्रतन्यते । तत्र तावत् प्रथमम् इदं विचार्यते किं ब्रह्माधिगमे ब्रह्म-ज्ञाने सति ब्रह्म-ज्ञान-फलान् मोक्षाद् विपरीत-फलं दुरितं बन्धन-फलं क्षीयते न क्षीयत इति संशयः । किं तावत् प्राप्तं, शास्त्रेण हि फलाय यद् विहितं प्रतिषिद्धं चानर्थ-परिहारायाश्वमेधादि ब्रह्म-हत्यादि चापूर्वावान्तर-व्यापारं किं तद् अपूर्वम् उपरते ऽपि कर्मण्यत्र सुख-दुःखोपभोगात् प्राङ्गाविरन्तुम् अर्हति । स हि तस्य विनाश-हेतुस्तद्-अभावे कथं विनश्येद् इति । तस्याकस्मिकत्व-प्रसङ्गात् शास्त्र-व्याकोपाच् चेति । अदत्त-फलं चेत् कर्मापूर्वं विनश्यति कर्मण एव फल-प्रसव-सामर्थ्य-बोधक-शास्त्रम् अप्रमाणं भवेत् । न च प्रायश्चित्तम् इव ब्रह्म-ज्ञानम् अदत्त–फलान्य् अपि कर्मापूर्वाणि क्षिणोतीति साम्प्रतम् । प्रायश्चित्तानाम् अपि तदप्रक्षय-हेतुत्वात् तद् विधानस्य चैनस्विनराधिकारि-प्राप्तिमात्रेणोपपत्तावुपात्त-दुरित-निबर्हण-फलाक्षेपकत्वायोगात् । अत एव स्मरन्ति नाभुक्तं क्षीयते कर्मेति । यदि पुनर्-अपेक्षितोपायतात्मा प्रायश्चित्त-विधिर् न नियोज्य-विशेष-प्रतिलम्भ-मात्रेण निर्वृणोतीत्यपेक्षिताकाङ्क्षायां दोष-संयोगेन श्रवणात् तन्-निबर्हण-फलः कल्पेत । तथापि ब्रह्म-ज्ञानस्य तत्-संयोगेनाश्रवणान्नदुरित-निबर्हण-सामर्थ्ये प्रमाणम् अस्ति मोक्षवत् । तस्यापि स्वर्गादि-फलवद्-देश-काल-निमित्तापेक्षयोपपत्तेः । शास्त्र-प्रामाण्यात्सम्भविष्यत्य–साववस्था यस्याम् उपभोगेन समस्त-कर्म-क्षये ब्रह्म-ज्ञानं मोक्षं प्रसोष्यति । योगार्ध्द्यैव वा दिवि भुव्यन्तरिक्षे बहूनि शरीरेन्द्रियाणि निर्माय फलान्य् उपभुज्यर्द्धेन योग-सामर्थ्येन योगी कर्माणि क्षपयित्वा मोक्षी सम्पत्स्यते । स्थिते चैतस्मिन्नर्थे न्याय-बलाद् यथा पुष्कर-पलाश इत्यादि-व्यपदेशो ब्रह्म-विद्या-स्तुति-मात्र-परतया व्याख्येय इति प्राप्त उच्यते - व्याख्यायेतैवं व्यपदेशो यदि कर्म-विधि-विरोधः स्यान्न त्वयम् अस्ति । शास्त्रं हि फलोत्पादन-सामर्थ्य-मात्रं कर्मणामवगमयति न तु कुतश्चिद् आगन्तुकान् निमित्ततः प्रायश्चित्तादेस् तदप्रतिबन्धम् अपि । तस्य तत्रौदासीन्यात् । यदि शास्त्र-बोधित-फल-प्रसव-सामर्थ्यमप्रतिबद्धमागन्तुकेन केनचित् कर्मणा ततस् तत्-फलं प्रसूत एवेति न शास्त्र-व्याघातः । नाभुक्तं कर्म क्षीयत इति च स्मरणम् अप्रतिबद्ध-सामर्थ्य-कर्माभिप्रायम् । दोष-क्षयोद्धेशेन चापर-विद्यानाम् अस्ति प्रायश्चित्तवद्-विधानम् ऐश्वर्य-फलानाम् अप्य् उभय-संयोगा-विशेषात् । यत्रापि निर्गुणायां पर-विद्यायां दोषोद्धेशो नास्ति तत्रापि तत्-स्वभावालोचनाद् एव तत्-प्रक्षय-प्रसव-सामर्थ्यम् अवसीयते । नहि तत्त्वम् असिवाक्यार्थ-परिभावना-भुवा प्रसङ्ख्यानेन निर्मृष्ट-निखिल-कर्तृ-भोक्तृत्वादि-विभ्रमो जीवः फलोपभोगेन युज्यते । नहि रज्ज्वां भुजङ्ग-समारोपनिबन्धना भयकम्पादयः सति रज्जु-तत्त्व-साक्षात्कारे प्रभवन्ति, किन्तु संस्कार-शेषात् किञ्चित् कालम् अनुवृत्ता अपि निवर्तन्त एव । अमुमेवार्थमनुवदन्तो यथा पुष्कर-पलाश इत्य्-आदयो व्यपदेशाः समवेतार्थाः सन्तो न स्तुति-मात्रतया कथञ्चिद् व्याख्यानम् अर्हन्ति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+तदधिगम उत्तरपूर्वाघयोरश्लेषविनाशौ तद्व्यपदेशात्॥१३॥ विपरीतफलत्वमेव दर्शयति –  
+**बन्धनफलमिति ।**  
+शास्त्रेणाश्वमेधादि फलाय सुखाय विहितम्, ब्रह्महत्यादि चानर्थकात्मकनरकपातपरिहाराय शास्त्रेण प्रतिषिद्धम् । प्रतिषेधे कृते हि न प्रवर्तेरन्निति मत्वेत्यर्थः । अश्वमेधादि दृष्टान्तार्थमिहोदाहृतम्, इतरस्यापीत्यनन्तरार्थं च । अत्र लोके कर्मण्युपरतेऽपि तदपूर्वं तस्य कर्मणोऽपूर्वं सुखदुःखोपभोगात् प्रागविरन्तुमनिवर्तितुं नार्हत्यपि तु निवर्तितुमेवार्हतीति यत्सिद्धान्तिनोच्यते, तत्किं न किमपीति योजना ।  
+अत्र हेतुमाह –  
+स हीति ।  
+ननु स्वर्गकामस्य यागविधिसामर्थ्याद्यथा यागस्य स्वर्गसाधनत्वमेवमनर्थफलपापवतः प्रायश्चित्तविधिवशात् प्रायश्चित्तस्य पापनिवृत्त्यर्थता किं न स्यादत आह –  
+तद्विधानस्य चेति ।  
+एनस्वी पापी नरस्तस्मिन्नधिकारिणि प्राप्ते तद्विधीयते, यथा गृहदाहवति प्राप्ते क्षामवतीष्टिः, अधिकारिव्यावृत्तिपरं विशेषणं न फलपरमित्यर्थः ।  
+युक्तं गृहदाहादेर्निष्पन्नत्वेन निष्पादयितुमशक्यत्वादधिकारिव्यावृत्त्यर्थत्वम्, पापनिवृत्तेस्तु कर्तुं शक्यत्वादिष्टसाधनत्वबोधी प्रायश्चित्तविधिस्तन्निवृत्तिफल इत्याशङ्क्य तदभ्युपगमेन प्रकृते वैषम्यमाह –  
+यदि पुनरित्यादिना ।  
+मोक्षवदिति वैधर्म्यदृष्टान्तः । यथा मोक्षसंयोगेन श्रवणात् तद्धेतुत्वं ब्रह्मज्ञानस्य, नैवं दुरितक्षयहेतुत्वं तत्संयोगेनाश्रवणादित्यर्थः ।  
+ननु दुरितक्षयाभावे कथं मोक्षसिद्धिरत आह –  
+तस्यापीति ।  
+अथ देशाद्यपेक्षत्वे मोक्षस्यानित्यत्वं स्यात्तर्हि प्रकारान्तरेण कर्मनिवृत्तिमाह –  
+शास्त्रेति ।  
+एकेन शरीरेण बहुकालव्यापिना क्रमेणोपभोगेन सर्वकर्मक्षये ज्ञानान्मोक्ष इत्यर्थः ।  
+अथैकेन शरीरेणाविषमकर्मफलभोगो नानुपपन्नस्तर्हि कल्पान्तरमाह –  
+योगर्द्ध्यैव वेति ।  
+ऋद्धेन समृद्धेन ।  
+यद्यपि ब्रह्मविद्या पापक्षयोद्देशेन न विहिता; तथापि विद्यापापक्षययोरेकपुरुषसंबन्धनिर्देशान्यथानुपपत्त्या साध्यसाधनत्वमवगम्यताम् इत्याशङ्क्यार्थवादलिङ्गस्य निषेधसामर्थ्यावगतेन पापगतानिष्टफलपर्यन्तत्वेन प्रबलेन बाधमाह –  
+स्थिते चैतस्मिन्निति ।  
+यथा न्यायबलात्स्थित इति संबन्धः । न प्रबलमित्येव दुर्बलं बाधते, किं तु सति विरोधे, न चेह स इति सिद्धान्तयति –  
+व्याख्यायेतेतीति ।  
+ननु सगुणविद्यानामैश्वर्यफलानां कथं पापनिवर्तकत्वमत आह –  
+उभयेति ।  
+वाक्यद्वयेन ‘‘तद्यथेषीकातूलं’’ ‘‘सर्वेष्वात्मस्वन्नमत्ती’’त्यादिभिर्वाक्यैर्विद्याया उभयसंयोगस्याविशेषादुभयार्थत्वमित्यर्थः ।  
+प्रबलदुर्बलप्रमाणाभ्यामेकस्योभयार्थत्वावगमेनैकेन नैकस्य बाधः स्यात्तन्निवृत्त्यर्थमुक्तम् –  
+अविशेषादिति ।  
+पापं ज्ञाननिवर्त्यमध्यस्तत्वाद्रज्जुसर्पवदित्याह –  
+तत्स्वभावालोचनादिति ।  
+न्यायसिद्धेऽर्थे लिङ्गदर्शनमाह –  
+अमुमेवेति ।  
+उक्तविद्यासामर्थ्यवक्ष्यमाणमोक्षशास्त्रान्यथानुपपत्तिभ्यामुपबृंहिताज्ञानदुरितनिवृत्त्योरेकपुरुषसंबन्धनिर्देशान्यथानुपपत्तिः सत्यपि विरोधे निषेधान्यथानुपपत्तेर्बलीयसीति भावः ।  
+नैकविधेति ।  
+अनेकविधेत्यर्थः । आहुरिति भाष्यकारा इति शेषः । असक्तोऽनासक्तः । अत एव कर्मान्तराण्यसंचिन्वानः, सङ्गे हि पापाद्युदेति नान्यथेत्यर्थः ।  
+तिष्ठन्तु कल्पशतानि क्रमभोग्यफलानि, सप्तजन्मादिभोग्यफलानां कथं मुमुक्षुदेहेन शतायुषा भोग इत्याह –  
+दीर्घकालेति॥१३॥  
+इति नवमं तदधिगमाधिकरणम्॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+तदधिगम उत्तरपूर्वाघयोरश्लेषविनाशौ तद्व्यपदेशात् ॥१३॥  
+**अथैकेन शरीरेणेति।**  
+उष्ट्रमतङ्गजादिभोग्यकण्टककाष्ठादिभोगप्रापककर्मफलोपभोगा एकेन शरीरेण नोपपद्यन्त इत्यर्थः।  
+अर्थवादलिङ्गस्येति।  
+उपासना यस्मिन् दिने प्रारब्धा ततः प्रभृत्युत्तराघाश्लेषः तस्मिन्नेव दिने प्राचीनसकलाघनाशश्च कथमित्यर्थवादमात्रे भारं संनिवेश्याभ्युपगन्तव्यम् इत्यप्यर्थवादग्रहणेन सूचितम्। किन्तु सति विरोधे न चेह स इति निर्गुण इव सगुणेऽपि साक्षात्कारोदये सत्यश्लेषविनाशाविति नातिप्रसङ्ग इति भावः। सगुणनिर्गुणविद्यासाधारण्येनाश्लेषविनाशौ विरोधाभावेन समर्थितौ। अभ्युपगम्यापि प्रमाणान्तरविरोधं विरुद्धं प्रमाणान्तरमेवाश्लेषविनाशप्रमाणेन बाध्यमित्येतन्निर्गुण-विद्यामात्रविषयं पापं ज्ञाननिवृत्यर्थमित्यादिना बलीयसीत्यन्तेन दर्शितम् ॥१३॥  
+इति नवमं तदधिगमाधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 यथोपासकानां यावज्-जीवं कर्तव्यम् अस्ति न तथात्म-विदाम् इति कर्म-क्षय-लक्षणां जीवन्-मुक्तिम् आह -  
 तद् अधिगम इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तद् अधिगम इति ।**  
 यथोपास्तावन्त-काले कर्तव्यम् अस्ति न तथा ब्रह्म-विद्यायां कर्तव्यं किचिदप्यस्ति तद् उत्पत्तिमात्रेणाशेष-पाप-क्षयाद् इत्याह -  
@@ -78,19 +172,26 @@ The supplement to the third adhyāya is finished herewith, and an inquiry now be
 The doubt here presents itself whether, on the attainment of Brahman, sins the results of which are opposed in nature to such attainment are extinguished or not.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The topics left over from the Third Chapter are ended. Now arises some consideration regarding the result of the knowledge of Brahman.
+
+The doubt crops up as to whether after the acquisition of the knowledge of Brahman, its opposite result, viz sin, is removed or not. What would be the conclusion?
+</details>
+
 <details><summary>मूलम्</summary>
 
 गतस्तृतीयशेषः। अथेदानीं ब्रह्मविद्याफलं प्रति चिन्ता प्रतायते। ब्रह्माधिगमे सति तद्विपरीतफलं दुरितं क्षीयते, न क्षीयते वेति संशयः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ज्ञान-साधनेषु फलाधिक्यार्थं फलाध्याये ऽपि साधन-विचारः कृतः, सम्प्रति फलाध्याय-स्था फलचिन्ता क्रियत इत्याह -  
 गत इति ।  
 कर्मणां फलान्तत्व-शास्त्राज् ज्ञान-नाश्यत्व-शास्त्राच् च संशयः, पूर्व-पक्षे ज्ञानिनो ऽपि सञ्चित-पाप-भोगानन्तरं मुक्तिः, सिद्धान्ते तु ज्ञान-समकालं पापनाशाज्जीवन्मुक्तिर् इति फलम् । न हिंस्याद् इत्यादि-निषेध-श्रुत्या दुरितादृष्टस्य दुःखदायिनी शक्तिर् अधिगता । 'नाभुक्तं क्षीयते कर्म' इति च स्मरन्ति । अतः फलान्तम् एव पापं न मध्ये नश्यतीति पूर्व-पक्षः । ननु तर्हि तन्नाशार्थं प्रायश्चित्त-विधिर् न स्याद् इति चेत् । न । यथा आहिताग्नेर् गृहदाहे निमित्ते सति 'अग्नये क्षामवते पुरोडाशमष्टाकपालं निर्वपेत्' इति इष्टि-विधिस् तद्वद्-दोषे निमित्त-मात्रे सति प्रायश्चित्त-विधेर् दोषनाशार्थत्वासिद्धेः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **ब्रह्मेति ।**  
 दुरितम् अधिकृत्य तस्य फलावसानत्व-प्रतीतेर्ज्ञानात् क्षयप्रतीतेश् च संशयम् आह -  
@@ -101,6 +202,11 @@ The doubt here presents itself whether, on the attainment of Brahman, sins the r
 सिद्धान्ते स्वोत्पत्तिनान्तरीयकत्वेन तस्यास्तद्धेतुत्वमित्य् उपेत्य प्रश्न-पूर्वकं पूर्व-पक्षयति -  
 किं तावद् इति ।  
 फल-नाश्यत्वाद् अदृष्टस्य फल-दानं विना नाशो नास्तीत्यर्थः ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+गतस्तृतीयशेष इति । ऽआवृत्तिरसकृदुपदेशाऽदित्यारभ्या ऽप्रायणात्तत्रापि हि दृष्टऽमित्यन्तैरधिकरणैः परमात्मप्रत्ययः सविशेषगोचर एकाग्रचित्तेनाप्रायणमावर्तनीयः, निर्विशेषगोचरस्त्वतातत्त्वसाक्षात्कारमिति निरूपितोऽर्थस्साधनतया तृतीयान्तर्गतियोग्योऽपि ऽप्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियऽ इति परमात्मनः प्रियतया तद्विषयकप्रत्ययस्य इष्टत्वेन फलान्तर्गतिरपि विद्यत इति द्योतयितुं फलाध्याये सम्बद्ध इति भावः । इह सविशेषनिर्विशेषविद्ययोः फलभूतः पापक्षयः सहैव विचार्यते । सविशेषविद्यायां चास्य प्रथमभाव इति तमेव प्रथमं निरूपयति-प्रायश्चित्तानां नैमित्तिकत्वोपपत्तेरिति । पापिना प्रायश्चित्तं का र्यमित्येवंविधेषु वाक्येषु पापं अधिकारिविशेषणं निवर्तनीयत्वाभिप्रायेण नोपादीयते । येन तन्निवृत्तिः प्रायश्चित्तफलं भवेत् । ऽनाभुक्तं क्षीयते कर्मऽ इति भोगं विना कर्मक्षयासम्भवात् । अपि तु यथा ऽयस्याहिताग्नेः गृहान् दहन्त्यग्नये क्षामवते पुरोडाशमष्टाकपालं निर्वपेऽदिति ग्रहदाहो निमित्ततयाधिकारिविशेषणम् , एवं पापमित्यर्थः । ननु , विधेयस्य प्रायश्चित्तस्य फलापेक्षायामधिकारिविशेषणतयोपात्तस्य पापस्य निवृत्तिरेव योग्यतया फलं कल्प्यते । अतः प्रायश्चित्तवाक्येषु पापोपादानं स्वनिवृत्तिफलद्योतनार्थमेव । उपस्थितपापनिवृत्तिं फलं परित्यज्य प्रायश्चित्ता नां फलान्तरकल्पने प्रमाणाभावात् । ग्रहदाहेष्ट्यादौ उपात्तस्य गृहदाहस्य फलाका ङ्क्षापूरकत्वासामर्थ्याद्गत्या तत्र तस्य निमित्ततैव परिकल्प्यते । एवं ऽनाभुक्तमिऽति वाक्ये अकृतप्रायश्चित्तं कर्मेति विवक्षणीयम् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -148,19 +254,28 @@ Let us moreover admit that expiatory ceremonies, because enjoined on account of 
 [^fn_217]: 353:1 Scripture enjoins the ishṭi in question merely on the occasion of the house being burned, not as annulling the mischief done.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Since work is done for some result, it cannot be obliterated without producing its result; for from the Vedas it is gathered that action has the innate power of ensuring its result. If the work should be destroyed even before its fruit is experienced, the Vedas will lose their validity. In the Smṛti also we have, "For the results of work are not destroyed".
+
+Objection: In that case the prescription of expiation becomes useless.
+
+Opponent: That is no defect, because acts of expiation are to be classed with occasional ritesfootnote{So an expiation does not absolve a man of his sins.} like the sacrifice occasioned by one's house being burnt. Moreover, as the acts of expiation are prescribed as a consequence of the commission of some guilt, that may as well conduce to the removal of that guilt. But the knowledge of Brahman is not prescribed in that way.
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं तावत्प्राप्तम् ? फलार्थत्वात्कर्मणः फलमदत्त्वा न सम्भाव्यते क्षयः। फलदायिनी हि अस्य शक्तिः श्रुत्या समधिगता। यदि तत् अन्तरेणैव फलोपभोगमपवृज्येत, श्रुतिः कदर्थिता स्यात्। स्मरन्ति च — ‘न हि कर्म क्षीयते’ (गौ. ध. सू. ३। १। ५) इति। नन्वेवं सति प्रायश्चित्तोपदेशोऽनर्थकः प्राप्नोति — नैष दोषः, प्रायश्चित्तानां नैमित्तिकत्वोपपत्तेः गृहदाहेष्ट्यादिवत्। अपि च प्रायश्चित्तानां दोषसंयोगेन विधानाद्भवेदपि दोषक्षपणार्थता। न त्वेवं ब्रह्मविद्यायां विधानमस्ति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ननु विषम उपन्यासः, युक्तं गृहदाहस्य सिद्धत्वाद् अयोग्यत्वाच्चाफलतया निमित्त-मात्रत्वं दोषवान् प्रायश्चित्तं कुर्यादित्यत्र तु मलिनः स्नायाद् इतिवद् दोष-पदस्य निवृत्ति-द्वारा फल-परत्व-सम्भवात् 'तरति ब्रह्महत्यां योऽश्वमेधेन यजते' इति प्रायश्चित्तात् पाप-निवृत्ति-श्रुतेश् चायुक्तं प्रायश्चित्तस्य नैमित्तिकत्वमित्यत आह -  
 अपि चेति ।  
 ज्ञानस्य दोषनाशार्थतया विधानं नास्ति 'क्षीयन्ते चास्य कर्माणि' इत्यादेर्ज्ञानस्तावक-मात्रत्वादित्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **फलेति ।**  
 फलार्थत्वं कथम् अस्य सिद्धं, तत्राह -  
@@ -188,6 +303,13 @@ Let us moreover admit that expiatory ceremonies, because enjoined on account of 
 **अपि चेति ।**  
 गृहदाहेष्ट्यादिवदित्यत्रादि-पदेन भिन्ने जुहोति स्कन्ने जुहोतीत्यादि-नैमित्तिक-ग्रहणं युक्तम् । गृहदाहादेर् निष्पन्नत्वेन निष्पादयितुमशक्यत्वाद् अधिकारि-व्यावृत्त्य्-अर्थत्वं दुरित-निवृत्तेस् तु कर्तुं योग्यत्वाद् इष्ट-साधनत्वबोधी प्रायश्चित्त-विधिस् तत्-फलः स्याद् इत्याशङ्क्य प्रायश्चित्तानां दोष-निवृत्ति-फलत्वम् उपेत्य प्रकृते वैषम्यम् आह -  
 अपि चेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+गतस्तृतीयशेषः । अथेदानों ब्रह्मविद्याफलं प्रति चिन्ता प्रतायते । ब्रह्माधिगमे सति तद्विपरीतफलं दुरितं क्षीयते, न क्षीयत इति संशयः । किं तावत्प्राप्तम् ? फलार्थत्वात्कर्मणः फलमदत्त्वा न संभाव्यते क्षयः; फलदायिनी ह्यस्य शक्तिः श्रुत्या समधिगता; यदि तदन्तरेणैव फलोपभोगमपवृज्येत, श्रुतिः कदर्थिता स्यात् । स्मरन्ति च "न हि कर्म क्षीयते " इति । नन्वेवं सति प्रायश्चित्तोपदेशोऽनर्थकः प्राप्नोति— नैष दोषः, प्रायश्चित्तानां नैमित्तिकत्वोपपत्तेर्गृहदाहेष्ट्यादिवत् ! अपि
+
+साधनानुष्ठाने यत्नाधिक्यविधानाय फलाध्यायेऽपि साधनसंबन्धं विचार्य अध्यायगतफलचिन्तैवेदानीं प्रतन्यत इत्याह-गत इति ॥ कर्मणां फलावसानत्वप्रतीतेः ज्ञानात्क्षयप्रतीतेश्च संशयमुक्त्वा पूर्वपक्षमाह - किं तावदिति ॥ "कलञ्जं न भक्षयेत्" इत्यादिप्रतिषेधविध्यन्यथानुपपत्त्या दुरितस्यानिष्टफलपर्यन्तत्वेऽवगते नार्थवादाद्दुरितक्षयः प्रमातुं शक्यते, फलमदत्वापि विलये निषेधशास्त्रमप्रमाणं स्यादित्यर्थः । भोगेनैव क्षयनियमे "ब्रह्महा द्वादशवार्षिकं कुर्यात्" इत्यादि शास्त्रस्य वैयर्थं स्यादित्याह-नन्वेवं सतीति ॥ "पुरोडाशमष्टाकपालं निर्वपेद्यस्याहिताग्नेः सतोऽग्निर्गृहान् दहेत्" "यस्य हिरण्यं नश्येदाग्नेयादीन्निर्वपेत्" इत्यादिवन्नैमित्तिकविधायकत्वेनार्थवत्वसंभवान्न शास्त्रस्यानर्थक्यमित्याह-नैष दोष इति ॥ ननु यथा गृहदाहं निमित्तीकृत्येष्टिर्विधीयते, तत्र च फलान्तरमेव कल्प्यते, न तथा प्रायश्चित्तविधानम्, दोषनिर्हरणाय चोदितत्वात् "तरति ब्रह्महत्यां योऽश्वमेधेन यजते" इति, तत्राह-अपि च
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -220,12 +342,19 @@ This follows by no means; but in the same way as the results of works, release w
 For these reasons the obtainment of Brahman does not imply the cessation of (the consequences of) misdeeds.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: Unless it is admitted that the results of past actions are washed away for the knower of Brahman, he will have to experience the results of those actions as a matter of course, so that there will be no liberation.
+
+Opponent: The answer is in the negative, for just like the results of actions, liberation comes out of an adequate combination of place, time, and causation. Hence a man is not absolved of his sins by acquiring the knowledge of Brahman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नन्वनभ्युपगम्यमाने ब्रह्मविदः कर्मक्षये तत्फलस्यावश्यभोक्तव्यत्वादनिर्मोक्षः स्यात् — नेत्युच्यते; देशकालनिमित्तापेक्षो मोक्षः कर्मफलवत् भविष्यति। तस्मान्न ब्रह्माधिगमे दुरितनिवृत्तिरित्येवं प्राप्ते ब्रूमः —
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **नेत्युच्यत इति ।**  
 कर्म-भोगानन्तरं देश-कालान्तरे मोक्षो भविष्यति शास्त्र-प्रामाण्याद् इत्याह -  
@@ -237,7 +366,7 @@ For these reasons the obtainment of Brahman does not imply the cessation of (the
 पाप-क्रियातोऽपूर्वानुत्पत्तिर् अश्लेषः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 मोक्ष-शास्त्र-प्रामाण्यानुपपत्त्या विद्यया दुरित-निवृत्तिर् एष्टव्येति शङ्कते -  
@@ -250,6 +379,16 @@ For these reasons the obtainment of Brahman does not imply the cessation of (the
 **तस्मान्नेति ।**  
 ब्रह्म-ज्ञानस्य प्रायश्चित्तेभ्यो वैषम्ये दुरितानिवर्तकत्वेऽपि मोक्ष-शास्त्राविरोधे च फलितम् आह -  
 तस्मान्नेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+एवं विद्याया अपि कर्मविरोधित्वस्य शास्त्रेण प्रतिपादनात् विद्यारहितपुरुषगतमित्यपि कर्मविशेषणं नाभुक्तमिति वाक्ये विवक्षणीयमेवेत्याशङ्कयाह-अपि चेति । ऽनैवं ब्रह्मविद्यायां विधानमस्तीऽ ति निर्विशेषविद्याभिप्रायम् ततश्च निर्विशेषविद्याया दोषसंयोगेन विधानाभावात् न तन्निवृत्तिः प्रायश्चित्तवत्फलत्वेन वक्तुं शक्या । सविशेषविद्यायां तु यद्यपि विधानमस्ति, तथापि दोषनिर्घातार्थत्वमर्थवादैरवगन्तव्यम् । न च ब्रह्मप्राप्तिफलेन निराकाङ्क्षायां तस्यामर्थवादिकं फलं ऽनाभुक्तमिऽति वचनविरुद्धं कल्पयितुं युक्तमिति भावः । देशकालनिमित्तापेक्ष इति । यथा सत्स्वप्यन्येषु भोक्तव्येषु कर्मसु कस्यचित् कर्मणः वृत्त्युद्भवात् तत्फलं कालविशेषे प्राप्यते , एवं ब्रह्मविद्या यदोद्भूता भविष्यति, तदा तस्या अपि फलप्रदातृत्वं भविष्यतीति पूर्वपक्षिणोऽभिप्रायः । अयमपरः निर्विशेषविद्याविषय इति यावत् । सगुणासु तावद्विद्यास्विति । न च विहितायामपि तस्यां निराकाङ्क्षत्वात् आर्थवादिकफलकल्पनानुपपत्तिरिति वाच्यम् । सविशेषविद्यासु ब्रह्मप्राप्तिरप्यर्थवादतयैव कल्प्या। तथा च फलाकाङ्क्षायां यद्यदर्थवादेभ्यः फलत्वयोग्यमुपस्थितं, तस्य सर्वस्य फलत्वं कल्प्यत इति कर्मक्षयोऽपि तत्र फलं भविष्यतीति भावः । यद्यपि विधानं नास्तीति अविधेयस्यापि ज्ञानस्य यथावाक्यशेषानुसारेण मोक्षः फ लत्वेनावगम्यते , एवं कर्मक्षयोऽपि फलत्वेनावगन्तुं शक्यत एवेति परिहारस्सम्भवत्येव । प्रकारान्तरेणाप्याह- तथापीति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् प्रायश्चित्तानामिति ॥ ब्रह्मविद्यायाः पापक्षयाय विधानाभावान्नाघविघातहेतुर्विद्येत्युक्तम् । तत्र मोक्षशास्त्रप्रामाण्यान्यथानुपपत्त्या विद्यायाः अघविघातकत्वं शङ्कते-नन्विति ॥ भोगेन सकलपापक्षये सति कदाचिन्मोक्षो भविष्यतीति अन्यथानुप[न्यथोप]पत्तिमाह - नेत्युच्यत इति ॥ "तद्व्यपदेशात्” इति हेतुं व्याचष्टे-तथा हीति ॥ तथा च लैङ्गे"ज्ञानिनः सर्वपापानि जीर्यन्ते नात्र संशयः । क्रीडन्नपि न लिप्येत पापैर्नानाविधैरपि ॥" शिवधर्मोत्तरे"तस्माद् ज्ञानासिना तूर्णमशेषं कर्मबन्धनम् । कामाकामकृतं जित्वा बुद्ध्वा स्वात्मनि तिष्ठति ॥ यथा वह्निर्महादीप्तः शुष्कमार्द्रं च निर्दहेत् । तथा शुभाशुभं कर्म ज्ञानाग्निर्निर्दहेत् क्षणात् ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -289,18 +428,27 @@ For these reasons the obtainment of Brahman does not imply the cessation of (the
 To this we make the following reply. On the obtainment of Brahman there take place the non-clinging (to the agent) of the posterior sins and the annihilation of anterior ones.--'On account of this being declared.' For in a chapter treating of the knowledge of Brahman scripture expressly declares that future sins which might be presumed to cling to the agent do not cling to him who knows: 'As water docs not cling to a lotus-leaf, so no evil deed clings to him who knows this' (Cḥ. Up. IV, 34, 3). Similarly scripture declares the destruction of previously accumulated evil deeds: 'As the fibres of the Ishīkā reed when thrown into the fire are burned, thus all his sins are burned' (Cḥ. Up. V, 24, 3). The extinction of works the following passage also declares, 'The fetter of the heart is broken, all doubts are solved, extinguished are all his works when He has been beheld who is high and low' (Mu. Up. II, 1, 8).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: To this we reply:
+
+When That, viz Brahman, becomes realized, then come the non-attachment of subsequent sins and the destruction of the earlier ones.
+
+Why? "Because it is so declared" (in the scriptures). Thus it is declared in the course of dealing with the knowledge of Brahman that a future sin that might be expected to arise in the usual way does not arise in the case of a man of knowledge: "As water does not stick to a lotus leaf, even so sin does not contaminate a man possessed of this knowledge" (Ch. IV. xiv. 3). So also the destruction of the past accumulated sins is declared in, "Just as the fluffy tip of a reed placed in fire burns away completely, similarly all his sins are burnt away" (V. xxiv. 3). Here occurs another declaration about the destruction of the results of work: "When the Self which is both high and low is realized, the knot of the heart gets untied, all doubts become solved, and all one's actions become dissipated" (Mu. II. ii. 8).
+</details>
+
 <details><summary>मूलम्</summary>
 
 तदधिगमे ब्रह्माधिगमे सति उत्तरपूर्वयोरघयोरश्लेषविनाशौ भवतः — उत्तरस्य अश्लेषः, पूर्वस्य विनाशः। कस्मात् ? तद्व्यपदेशात्। तथा हि ब्रह्मविद्याप्रक्रियायां सम्भाव्यमानसम्बन्धस्य आगामिनो दुरितस्यानभिसम्बन्धं विदुषो व्यपदिशति — ‘यथा पुष्करपलाश आपो न श्लिष्यन्त एवमेवंविदि पापं कर्म न श्लिष्यते’ (छा. उ. ४। १४। ३) इति। तथा विनाशमपि पूर्वोपचितस्य दुरितस्य व्यपदिशति — ‘तद्यथेषीकातूलमग्नौ प्रोतं प्रदूयेतैवँ हास्य सर्वे पाप्मानः प्रदूयन्ते’ (छा. उ. ५। २४। ३) इति। अयमपरः कर्मक्षयव्यपदेशो भवति — ‘भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः। क्षीयन्ते चास्य कर्माणि तस्मिन्दृष्टे परावरे’ (मु. उ. २। २। ९) इति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 सगुण-ब्रह्म-विद्यायां व्यपदेशम् उक्त्वा निर्गुणायां तम् आह -  
 अयम् अपर इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **एवम् इति ।**  
 न ब्रह्म-विद्या दुरित-निबर्हण-हेतुर् इति प्राप्तम् अनूद्य सिद्धान्त-सूत्रम् अवतार्य प्रतिज्ञां व्याकरोति -  
@@ -358,19 +506,24 @@ To this we make the following reply. On the obtainment of Brahman there take pla
 Nor is there any force in the averment that the assumption of works being extinguished without their fruits having been enjoyed would render scripture futile. For we by no means deny the fruit-producing power of works; this power actually exists; but we maintain that it is counteracted by other causes such as knowledge. Scripture is concerned only with the existence of this power in general, not with its obstruction and non-obstruction. Thus also the Smr̥ti passage, 'For work is not extinguished,' expresses the general rule; for as fruition of the result is the purpose of work, work is not extinguished without such fruition. But it is assumed that evil deeds are extinguished through expiatory ceremonies and the like, on account of scriptural and Smr̥ti passages such as 'All sins transcends he, the murder of a Brāhmaṇa transcends he who offers the aśvamedha-sacrifice and who knows it thus' (Tai. Saṁh. V, 3, 12, 1).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+It was argued that on the assumption that the results of works get destroyed even before being experienced, the purport of the scripture will be distorted. But that creates no difficulty; for we do not mean to deny the power of works to produce their results. That remains just as it is. But we assert that this power is arrested by other factors like knowledge etc. The scripture is committed to the existence of the power of work, but not to the existence or non-existence of opposing factors. Besides, the Smṛti texts, "For the results of work are not destroyed", is only a general rule; for the potential result of work does not get destroyed except through experience, inasmuch as it is meant for that. As a matter of fact it is desired that sin should be dissipated by expiation etc. as it is stated in such Vedic and Smṛti texts as, "He gets over all sins", "A performer of the Aśvamedha sacrifice, as also a man possessed of this knowledge, gets over the sin of killing a Brāhmaṇa" (Tai. A. V. iii. 12.1).
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदुक्तम् — अनुपभुक्तफलस्य कर्मणः क्षयकल्पनायां शास्त्रं कदर्थितं स्यादिति, नैष दोषः। न हि वयं कर्मणः फलदायिनीं शक्तिमवजानीमहे। विद्यत एव सा। सा तु विद्यादिना कारणान्तरेण प्रतिबध्यत इति वदामः। शक्तिसद्भावमात्रे च शास्त्रं व्याप्रियते, न प्रतिबन्धाप्रतिबन्धयोरपि। ‘न हि कर्म क्षीयते’ (गौ. ध. सू. ३। १। ५) इत्येतदपि स्मरणमौत्सर्गिकम् — न हि भोगादृते कर्म क्षीयते तदर्थत्वादिति। इष्यत एव तु प्रायश्चित्तादिना तस्य क्षयः — ‘सर्वं पाप्मानं तरति, तरति ब्रह्महत्याम् , योऽश्वमेधेन यजते, य उ चैनमेवं वेद’ इत्यादि श्रुतिस्मृतिभ्यः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 परोक्तं दूषयति -  
 यद् उक्तम् इत्यादिना ।  
 विधि-निषेध-शास्त्रं 'नाभुक्तं क्षीयते' इत्यादि, स्मृतिश् च कर्मणः फल-शक्तौ प्रमाणम् अतः शक्तस्यापि कुतश्चिन्नाशाङ्गीकारेण शास्त्र-विरोध इत्य् अर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यद् उक्तम् इति ।**  
 कर्माश्लेषस्यापि तत्-क्षय-वचनम् उपलक्षणम् । एवं सिद्धान्तम् उपपाद्य परोक्तमनुवदति -  
@@ -400,6 +553,11 @@ Nor is there any force in the averment that the assumption of works being exting
 अपवादस् तर्हि केनोत्सर्गस्य स्याद् इति, तत्राह -  
 इष्यत इति ।  
 आदि-शब्देन पूर्वत्र प्रावश्चित्तवद् अत्र विद्योच्यते । ‘ज्ञानिनः सर्वपापानि शीर्यन्ते नात्र संशयः । क्रीडन्नपि न लिप्येत पापैर् नाना-विधैर् अपि’ इत्य्-आद्याः स्मृतयः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् यद्वन्मन्त्रबलोपेतः क्रीडन् सर्पेण दश्यते । क्रीडन्नपि न लिप्येत तद्वदिन्द्रियपन्नगैः ॥ २० मन्त्रौषधिबलैर्यद्वज्जीर्यते भक्षितं विषम् । तद्वत्सर्वाणि पापानि जीर्यन्ते ज्ञानिनः क्षणात् ॥" इति ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -434,18 +592,23 @@ Against the objection that knowledge is not actually enjoined with reference to 
 [^fn_218]: 355:1 I.e. there is no reason to assume that those passages mention the acquisition of lordly power and the cessation of sin merely for the purpose of glorifying the injunction, and not for the purpose of stating the result of our compliance with the injunction.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+And it was said that the expiatory rites are to be classed with the occasional rites (occasioned by certain circumstances; and hence that they cannot wash away the sins). But that is wrong. Since the expiatory rites are prescribed in connection with certain commissions, they may well have the destruction of the resulting sins as their effect; and hence it is improper to infer some unseen potency for them (as in the case of occasional rites). Again, it was argued that unlike expiatory rites, knowledge is not enjoined for dissipating sins. With regards to this we say: In the case of meditations on the qualified Brahman, such injunctions are surely in evidence. And in the complementary portion of these it is stated that the meditator gets superhuman powers and cessation of sin as his reward. Since there is nothing to show that these two results are not intended to be indicated, it can be ascertained that those meditations lead to the acquisition of divine powers after the eradication of sins. But as regards contemplation on the absolute Brahman, though there be no such prescription, still it can be concluded that the burning away of the results of past karma is the effect of the realization that the Self is free from all actions.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यत्तूक्तम् — नैमित्तिकानि प्रायश्चित्तानि भविष्यन्तीति, तदसत् , दोषसंयोगेन चोद्यमानानामेषां दोषनिर्घातफलसम्भवे फलान्तरकल्पनानुपपत्तेः। यत्पुनरेतदुक्तम् — न प्रायश्चित्तवत् दोषक्षयोद्देशेन विद्याविधानमस्तीति, अत्र ब्रूमः — सगुणासु तावद्विद्यासु विद्यत एव विधानम् , तासु च वाक्यशेषे ऐश्वर्यप्राप्तिः पापनिवृत्तिश्च विद्यावत उच्यते, तयोश्चाविवक्षाकारणं नास्ति — इत्यतः पाप्मप्रहाणपूर्वकैश्वर्यप्राप्तिः तासां फलमिति निश्चीयते। निर्गुणायां तु विद्यायां यद्यपि विधानं नास्ति, तथापि अकर्त्रात्मत्वबोधात्कर्मप्रदाहसिद्धिः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 तत्त्व-ज्ञानम् आत्मन्यशेष-दुरित-नाशकं तन्-मूलाध्यास-बाधकत्वात् स्वप्न-दुरित–मूल-कर्तृत्वाध्यास-बाधक-जाग्रद्बोधवद् इत्याह -  
 तथाप्यकर्त्रात्म-बोधाद् इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यत्त्विति ।**  
 प्रायश्-चित्तानां न पाप-क्षय-हेतुत्वं गृहदाहेष्ट्यादिवन् नैमित्तिकत्वेन फलान्तर-योगाद् इत्युक्तमनुवदति -  
@@ -486,6 +649,13 @@ Against the objection that knowledge is not actually enjoined with reference to 
 विमतमात्मन्यशेष-दुरित-निवर्तकं दुरित-कर्तृत्वादि-बाधकत्वात् स्वप्न-दुरित-कर्तृत्वादि-बाधकतया तत्-कालीन-दुरित–बाधक-जाग्रद्बोधवदिति भावः ।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वोक्तं क्रमेण पराकरोति-यदुक्तमित्यादिना ॥ ब्रह्मात्मज्ञानमात्मन्यशेषदुरितनिवर्तकम्, तस्मिन् दुरितकर्तृत्वदिबाधकत्वात्, स्वप्नगतसुरापान- २५ कर्तृत्वबाधकत्वेन तन्निमित्तदुरितबाधकजाग्रद्बोधवदित्याह-तथाप्यकर्त्रात्मबोधात् कर्मप्रदाहेति ॥ सकलमपि व्यापारं कार्यकारणसंघाताश्रयं पश्यन्नपि
+
+अविक्रियब्रह्मात्मदर्शी न कर्तृत्वं तत्र स्वस्य मन्यते । अत एव च परकर्तृकेण पापेन न लिप्यत इत्याह-अश्लेष इति [षेति] चेति॥ कर्मविनाशं विद्वदनुभवानुसारेण विवृणोति—अतिक्रान्तेष्विति ॥ किं च मोक्षशास्त्रप्रामाण्यानुपपत्त्यनुगृहीततयार्थवादप्रतिपन्नविद्यादुरितक्षयैकपुरुषसम्बन्धान्यथानुपपत्त्या सामान्य - प्रवृत्तां प्रतिषेधविध्यनुपपत्तिमपबाध्य ब्रह्मविद्विशेषविषये विद्यया पापक्षयो वक्तव्य इत्याह--एवमेव च मोक्ष उपपद्यत इति ॥ इतरस्याप्येवमसंश्लेषः पाते तु ॥ वृत्तानुवादपूर्वकमधिकरणतात्पर्यमाह — पूर्वस्मिन्निति ॥ यदि पुण्यमपि ज्ञानान्नश्यति, कथं तर्हि पाप्मानः प्रधूयन्त इति पापग्रहणमित्याशङ्कयाह-
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 निमित्तत्तै ऒट्टि पिरायच्चित्तङ्गळ् एऱ्पट्टिरुक् किऩ्ऱऩवॆऩ्ऱु सॊऩ्ऩदु सरियल्ल। तोषङ्गळै यॊट्टि सॊल्लप्पट्टिरुक्कुम् इवैगळुक्कु तोषङ्गळै पोक्कडिक्कुम् पलऩ् सम्बविक्कुम् पोदु वेऱु पलऩै कल्बिप्पदु युक्तमागादु।
@@ -518,19 +688,24 @@ Against the objection that knowledge is not actually enjoined with reference to 
 (With relation to these vidyās about Brahman as devoid of qualities) the term 'non-clinging' shows that, as far as future works are concerned, he who knows Brahman does not enter at all into the state of agency. And as to works past, although he has entered as it were into that state owing to wrong knowledge, yet those works also are dissolved when, through the power of know ledge, wrong cognition comes to an end; this is conveyed by the term 'destruction.' 'That Brahman whose nature it is to be at all times neither agent nor enjoyer. and which is thus opposed in being to the (soul's) previously established state of agency and enjoyment, that Brahman am I; hence I neither was an agent nor an enjoyer at any previous time, nor am I such at the present time, nor shall I be such at any future time;' this is the cognition of the man who knows Brahman. And in this way only final release is possible; for otherwise, i.e. if the chain of works which have been running on from eternity could not be cut short, release could never take place.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+By the term non-attachment the aphorist implies that the knower of Brahman has no idea of agentship whatsoever with regard to the actions occurring in future. Although the man of knowledge appeared to have some ownership of the past works on account of false ignorance, still owing to the cessation of false ignorance through the power of knowledge, those works also are washed away. This fact is stated by the term destruction. The knower of Brahman has this realization: "As opposed to the entity known before as possessed of agentship and experiencership by its very nature, I am Brahman which is by nature devoid of agentship and experiencership in all the three periods of time. Even earlier I was never an agent and experiencer, nor am I so at present, nor shall I be so in future." From such a point of view alone can liberation be justified. For on a contrary supposition—if the results of works flowing down from eternity continue unhampered in their course—there can be no liberation. Besides, liberation, unlike the results of work, cannot be produced by a concurrence of place, time, and causation, since that would make it impermanent. It is also unreasonable that the result of knowledge (which is really immediate) should be mediate (as the opponents' theory implies). Hence the conclusion is that sin becomes dissipated when Brahman is known.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अश्लेष इति च आगामिषु कर्मसु कर्तृत्वमेव न प्रतिपद्यते ब्रह्मविदिति दर्शयति। अतिक्रान्तेषु तु यद्यपि मिथ्याज्ञानात्कर्तृत्वं प्रतिपेद इव, तथापि विद्यासामर्थ्यान्मिथ्याज्ञाननिवृत्तेः तान्यपि प्रविलीयन्त इत्याह — विनाश इति। पूर्वसिद्धकर्तृत्वभोक्तृत्वविपरीतं हि त्रिष्वपि कालेष्वकर्तृत्वाभोक्तृत्वस्वरूपं ब्रह्माहमस्मि, नेतः पूर्वमपि कर्ता भोक्ता वा अहमासम् , नेदानीम् , नापि भविष्यत्काले — इति ब्रह्मविदवगच्छति। एवमेव च मोक्ष उपपद्यते। अन्यथा हि अनादिकालप्रवृत्तानां कर्मणां क्षयाभावे मोक्षाभावः स्यात् ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 ननूक्तं सम्भविष्यति सावस्था जीवात्मनो यस्यां पर्यायेणोपभोगाद् वा योगर्द्धेः प्रभावतो युगपन्नैक-विध-काय-निर्माणेनापर्यायेणोपभोगाद् वा जन्तुः कर्माणि क्षपयित्वा मोक्षी सम्पत्स्यत इत्य् अत आह –  
 एवम् एव च मोक्ष उपपद्यत इति ।  
 अनादि-काल-प्रवृत्ता हि कर्माशया अनियत-काल-विपाकाः क्रम-वता तावद् भोगेन क्षेतुम् अशक्याः । भुञ्जानः खल्व् अयम् अपरानपि सञ्चिनोति कर्माशयान् इति । नाप्य् अपर्यायमुपभोगेनासक्तः कर्मान्तराण्य-सञ्चिन्वानः क्षेष्यतीति साम्प्रतम् । कल्पशतानि क्रम-काल-भोग्यानां सम्प्रति भोक्तुम् असामर्थ्यात् । दीर्घ-काल-फलानि च कर्माणि कथम् एक-पदे क्षेष्यन्ति । तस्मान्नान्यथा मोक्ष-सम्भवः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **अश्लेष इति चेति ।**  
 श्रुतार्थम् एव युक्त्या द्रढयति -  
@@ -547,7 +722,7 @@ Against the objection that knowledge is not actually enjoined with reference to 
 ज्ञानात् कर्म-क्षये सत्य् एवेत्यर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अश्लेष इति चेति ।**  
 सर्वत्रापि दुरित-निवर्तकस्य तुल्यत्वाद्दाहाश्लेष-विभागोक्तिर-युक्तेत्याशङ्क्याश्लेषोक्तेर्गतिम् आह -  
@@ -574,6 +749,11 @@ Against the objection that knowledge is not actually enjoined with reference to 
 **नचेति ।**  
 सत्स्वपि कर्मान्तरेषु मोक्ष-हेतु-कर्म-वशान् मोक्षम् अनुभूय कर्मान्तर-फलानि पश्चाद्भोक्ष्यन्त इत्य् आशङ्क्याह -  
 नचेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+ब्रह्मज्ञानेन मूलभूतायामविद्यायां निवर्त्तितायां तन्मूलानां कृत्स्नानामपि सांसारिकधर्म्माणां निवृत्तेः कर्म्मापि नष्टं भवतीति भावः । अश्लेष इति चेति । ननु , निर्विशेषविद्यायां यदात्मतत्त्वसाक्षात्कारः सम्पन्नः, तदा जीवत्यपि विदुषि साक्षात्कारप्राचीनानां कर्मणां नाशः तदनन्तरभाविनामश्लेषो वक्तव्यः । तन्नोपपद्यते । न हि कृतब्रह्मसाक्षात्कारस्य सर्वतो विरक्तस्य पापे प्रवृत्तिरसम्भवति। येन कृतेऽपि तस्मिन्विदुषि तस्य फलजननसामर्थ्यानुत्पत्तिरूपोऽश्लेषो भवेत् । सविशेषविदस्तु फलारम्भकशरीरपातावसर इति अन्त्य प्रयाणसमये प्राचीनानां पापानां नाशः, तदनन्तरभाविनामश्लेषो वक्तव्यः । न च प्रयाणानन्तरं तस्य पापप्रसक्तिरस्ति, येन तदश्लेषः फलं भवेदिति चेत्, उच्यतेनिर्विशेषविदस्तत्तत् जीवद्दशायां न बुद्धिपूर्वं पापे प्रवृत्तिरसम्भवति । प्रबलप्रारब्धानुसारेण प्रमादादपि तत्प्रवृत्तिरसम्भवति । ऽइन्द्राग्नी मित्रावरुणौ सोमो धाता बृहस्पतिः तेनोमुञ्चन्त्वेनसो यदन्यकृतमारिम प्राप्ताऽ इति मन्त्रानुसारेण पुत्रादिपापस्यापि तस्मिन् प्रसक्तिरस्ति । तस्य सर्वस्याप्यश्लेषो ऽन लिप्यते कर्मणा पापकेनेऽति श्रुतेर्विषयो भविष्यति । सविशेषविदि तु प्रयातेऽन्यकृतपापसंश्लेषः, तदभावः ऽतद्यथा पुष्करपलाशऽ इति वाक्यस्य विषयो भविष्यतीति न काचिदनुपपत्तिः । यद्यपि पापक्षयोऽर्थवादेभ्योऽवगम्यते, तथापि तस्य ब्रह्मप्राप्तिरूपप्रधानफलापेक्षत्वात् तद्विवक्षावश्यं वक्तव्येत्याह-एवमेव चेति । कर्मफलस्यैहिकत्वनियमाभावात् प्रतिबन्धकाभावे सति देशकालानुसारेण तत् भवतीति वक्तुं युक्तम् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -603,20 +783,20 @@ It therefore is an established conclusion that on attaining Brahman there result
 न च देशकालनिमित्तापेक्षो मोक्षः कर्मफलवत् भवितुमर्हति; अनित्यत्वप्रसङ्गात् , परोक्षत्वानुपपत्तेश्च ज्ञानफलस्य। तस्मात् ब्रह्माधिगमे दुरितक्षय इति स्थितम् ॥ १३ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 ननु सत्स्वपि कर्माशयान्तरेषु सुख-दुःख-फलेषु मोक्ष-फलात् कर्मणः समुदाचरतो ब्रह्म-भावम् अनुभूयाथ लब्ध-विपाकानां कर्मान्तराणां फलानि भोक्ष्यन्त इत्यत आह –  
 न च देश-काल-निमित्तापेक्ष इति ।  
 नहि कार्यः सन्मोक्षो मोक्षो भवितुम् अर्हति ब्रह्म-भावो हि सः । न च ब्रह्म क्रियते नित्यत्वादित्यर्थः । परोक्षत्वानुपत्तेश् च ज्ञान-फलस्य । ज्ञान-फलं खलु मोक्षो ऽभ्युपेयते । ज्ञानस्य चानन्तर-भाविनी ज्ञेयाभिव्यक्तिः फलं, सैवाविद्योच्छेदमादधती ब्रह्मस्वभाव–स्वरूपावस्थान-लक्षणाय मोक्षाय कल्पते । एवं हि दृष्टार्थता ज्ञानस्य स्यात् । अपूर्वाधान-परम्परया ज्ञानस्य मोक्ष-फले कल्प्यमाने ज्ञानस्य परोक्ष-फलत्वमदृष्टार्थत्वं भवेत् । न च दृष्टे सम्भवत्यदृष्ट-कल्पना युक्तेत्यर्थः । तस्माद् ब्रह्माधिगमे ब्रह्म-ज्ञाने सत्यद्वैत-सिद्धौ दुरित-क्षय इति सिद्धम् ॥ १३ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 मोक्षस्य कर्म-फल-साम्यमुक्तं निरस्यति -  
 न चेति ॥१३॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **परोक्षेति ।**  
 दृष्ट-फलत्वाच् च विद्याया न तत् फलस्य कालान्तरापेक्षा येनोत्पन्न-विद्यो ऽपि कर्म-फलान्य् अनुभूय पश्चान् मुच्येतेत्याह -  
@@ -625,6 +805,11 @@ It therefore is an established conclusion that on attaining Brahman there result
 **तस्माद् इति ॥ १३ ॥**  
 श्रुति-स्मृति-न्यायसिद्धमुपसंहरति -  
 तस्माद् इति ॥ १३ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+विद्याफलं तु ब्रह्मापरोक्ष्यसमानकालं पुनरावृत्तिरहितमिति वक्तव्यम् । तत्प्रतिबन्धकीभूतपापनिवृत्तिं विना नोपपद्यत इत्यभिप्रेत्याह-अनित्यत्वप्रसङ्गादिति ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

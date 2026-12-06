@@ -15,12 +15,66 @@ title = "१६ परायत्ताधिकरणम्"
 41. But from the highest (Lord there result saṁsāra and moksha), because scripture teaches that.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: It has been said that the agentship of the individual soul occurs owing to the limiting adjuncts during the state of ignorance. Now it has to be considered whether that agentship occurs with or without any dependence on God.
+
+Opponent: Under the circumstances, the conclusion arrived at is that the soul does not depend on God for its agentship.
+
+Why?
+
+Because there is no need to depend. For this soul, impelled by likes, dislikes, etc. and endowed with all the other paraphernalia of action, can by itself have experiences of agentship. What has God to do for it? And it is not a recognized fact in the world
+
+and so on. The fuel is an agent so far as its own action is concerned, but as regards cooking, it is an instrument. that in such works as agriculture one has need of God, in the sense that one has of bullocks etc. Besides, a God, who creates creatures and endows them with an agentship that is essentially painful, will be open to the charge of cruelty as well as partiality owing to ordaining an agentship that leads to unequal results.
+
+Objection: Was it not said that "No partiality and cruelty (can be charged against God) because of His taking other factors into consideration" (B. S. II. i. 34)?
+
+Opponent: What was said would have been true if God could possibly depend on other things; and that dependence would be possible for God if the creatures could possess merit and demerit. These again would have been possible if the individual souls had agentship. Now, if that agentship be dependent on God, then on what will God have His dependence? (If again God ordains without dependence on results of action), then on that supposition the individual will get unmerited fruits. Hence the individual has his agentship independently and naturally.
+
+Vedāntin: This contingency is ruled out by the aphorist by the word "but", and his own position is stated in "the agentship (etc.)". During the state of ignorance, when the individual soul is blinded by the darkness of ignorance and cannot understand itself to be different from the assemblage of body and organs, it derives its transmigratory state, consisting in its becoming an agent and experiencer, from the behest of the supreme Self who presides over all activities and resides in all beings, and who is the witness (of all), imparts intelligence (to all), and is the supreme Lord. Liberation, too, results from realization that is vouchsafed by Him out of His grace.
+
+Why?
+
+That is what is stated in the Vedic texts. Although the individual being is impelled by such defects as attachment and is endowed with the accessories of activity, and although in ordinary experience, such activities as agriculture are not recognized as caused by God, still it is ascertained from the Vedic texts that God is the directing (i.e. ultimate efficient) cause behind all activities. To this effect occurs the text: "It is He who makes him do good works whom He would raise above these worlds, and it is He who makes them do evil works whom He would drag down" (Kau. III. 8), as also "He who dwells in the sound and controls the soul from within" (Ś. B. XIV. vi. 7.30, Bṛ. III. vii. 3-23), and other texts of this kind.
+
+Opponent: If God has the (ultimate) power of directing in this way, He will have partiality and cruelty and the individual beings will reap unmerited results.
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+परात् From the Supreme Lord तु but तत् that (agency) श्रुतेः so declares the Sruti.
+
+But (even) that (agency of the soul) is from the Supreme Lord; so declares the Sruti.
+
+The agency of the soul is also due to the Supreme Lord. The soul does good and bad deeds, being so directed by the Lord. "He makes those whom He will raise do good deeds" (Kau. 3. 8). It is through His grace that the soul attains to Knowledge and becomes free.
+</details>
+
 <details><summary>मूलम्</summary>
 
 परात्तु तच्छ्रुतेः ॥ ४१ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
+
+(षोडश ईश्वरस्य जीवप्रवर्तकत्वाधिकरणे सूत्रे - )  
+षोडशाधिकरणमारचयति -  
+प्रवर्तकोऽस्य रागादिरीशो वा, रागतः कृषौ ॥  
+दृष्टा प्रवृत्तिर्वैषम्यमीशस्य प्रेरणे भवेत् ॥ ३२ ॥  
+सस्येषु वृष्टिवज्जीवेष्वीशस्याविषमत्वतः ॥  
+रागोऽन्तर्याम्यधीनोऽत ईश्वरोऽस्य प्रवर्तकः ॥ ३३ ॥  
+लोके कृषीवलादीनां रागद्वेषावेव प्रवर्तकौ दृष्टौ । तदनुसाराद्धर्माधर्मकर्तृजीवस्यापि तावेव प्रवर्तकावभ्युपेयौ । ईश्वरस्य प्रवर्तकत्वे कांश्चिज्जीवान्धर्मे प्रवर्तयति, कांश्चिदधर्मे, इति वैषम्यं दुर्वारम् । तस्मात् - नेश्वरः प्रवर्तकः ॥  
+इति प्राप्ते, ब्रूमः - न तावदीश्वरस्य वैषम्यदोषप्रसङ्गः । वृष्टिवत्साधारणनिमित्तत्वात् । यथा वृष्टेः सस्याभिवृद्धिहेतुत्वेऽपि व्रीहियवादिवैषम्ये बीजानामेव निमित्तत्वम् , तथेश्वरस्य 'यथायथं जीवाः प्रवर्तन्ताम्' इत्यनुज्ञया साधारणप्रवर्तकत्वात् । असाधारणप्रवर्तकत्वेऽपि न वैषम्यम् , पूर्वकृतकर्मणां वासनानां च वैषम्यहेतुत्वात् । - कर्मणां फलहेतुत्वमेव, न कर्मान्तरहेतुत्वम् - इति चेत् । सत्यम् । सुखदुःखरूपस्य स्वफलस्य प्रदानाय जीवं व्यापारयत्सु कर्मस्वर्थात्कर्मान्तरमपि निष्पद्यत इति दुर्वारं तद्धेतुत्वम् । वासनानां तु साक्षादेव कर्महेतुत्वम् । तथाचेश्वरस्य कुतो वैषम्यप्रसङ्गः । यत्तु - रागस्य प्रवर्तकत्वनिदर्शनमुदाहृतम् । तत्तथाऽस्तु । न तावतेश्वरस्य प्रवर्तकत्वहानिः, सर्वान्तर्यामिणेश्वरेण रागस्यापि नियम्यमानत्वात् । तस्मात् - ईश्वरो जीवस्य प्रवर्तकः ॥
+</details>
+
+<details><summary>चित्सुखः - अधिकरणमञ्जरी (यान्त्रिक-पाठः)</summary>
+
+अनणुत्वं स्वतश्चास्य कर्तृत्वं च श्रुतेर्वशात्
+अस्य चोपाध्यधीनत्वमीश्वरायत्तता तथा
+
+ज्ञेयांशत्वं वियत्पादे न्यायाः षट्पदोत्यमी
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यद् एतज्जीवानामौपाधिकं कर्तृत्वं तत्-प्रवर्तना-लक्षणेषु रागादिषु सत्सु नेश्वरमपरं प्रवर्तकं कल्पयितुम् अर्हति, अतिप्रसङ्गात् ।  
 नचेश्वरो द्वेष-पक्ष-पात-रहितो जीवान् साध्व्-असाधुनि कर्मणि प्रवर्तयितुम् अर्हति, येन धर्माधर्मापेक्षया जगद्-वैचित्र्यम् आपद्येत ।  
@@ -49,7 +103,34 @@ title = "१६ परायत्ताधिकरणम्"
 तदनेनाभिसन्धिनोक्तम्
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+परात्तु तच्छ्रुतेः॥४१॥ एष ह्येवेत्यादिश्रुतीनां विधिश्रुत्यादिभिर्विरोधसंदेहे संगतिगर्भं पूर्वपक्षमाह –  
+**यदेतदित्यादिना ।**  
+ईश्वरस्य प्रवर्तकत्वयोग्यतामङ्गीकृत्य प्रवर्तकान्तरस्य सिद्धत्वाद्वैयर्थ्यमुक्तं , तत्र प्रवर्तकत्वमेवेश्वरस्यायुक्तम् , विषमं सृजतो रागादिमत्त्वप्रसङ्गात् ।  
+ननु कर्मापेक्षत्वाददोष इति , तत्राह –
+
+**न चेश्वर इति ।**  
+ननु नेश्वरो धर्मादितन्त्रः प्रवर्तयति , किंतु करुणयेति तत्राह –  
+स हि स्वतन्त्र इति ।  
+अत्यन्तपराधीनं प्रति न विधिरित्यत्र दृष्टान्तमाह –  
+न हि बलवदिति ।  
+श्वभ्रंगर्तम् ।  
+विधौ प्रतिषेधे चेश्वर एव नियोज्य इति भ्रमं व्यावर्तयति –
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+परात्तु तच्छ्रुतेः ॥ ४१ ॥ न चेश्वर इत्यादिटीकाग्रन्थेन रागादिरहितस्येश्वरस्य साध्वसाधुकर्मसु प्रवर्तकत्वमेवानुपपन्नमित्युक्त्यनन्तरसमुत्थितशङ्कान्तरनिराकरणार्थं येन धर्माधर्मापेक्षयेत्यादिवाक्यं मध्ये शङ्कान्तरं विना तदनन्वयादिति मत्वा शङ्कान्तरनिराकरणार्थत्वेन योजयति-
+
+**तत्र प्रवर्तकत्वमेव तस्यायुक्तमित्यादिना ।**  
+अनेन न चेश्वरः सन् कर्मपरतन्त्र इति युक्तं येन तस्य प्रवर्तनीयधर्माधर्मापेक्षया साध्वसाधुकर्मप्रवर्तयितृत्वववैचित्र्यमुपपद्येतेत्यस्मिनर्थे तद्वाक्यं योजितम् ।  
+विधिप्रतिषेधयोरिति ।  
+ईश्वर एव विधिप्रतिषेधयोर्नियुज्येतेति भाष्यस्येश्वर एव विधिनिषेधशास्त्रनियोज्यः स्याद् न तु जीवो न स्वर्गकामनादिमान् मनुष्य इत्यर्थः प्रतिभाति न तु सोर्थो युक्तः न हीश्वरस्य कर्माऽनपेक्षस्य जीवप्रवृत्तिनिवृत्तिकारयितृत्वे तथा दोष आपद्यते किंत्वीश्वरस्य स्वतन्त्रत्वे स एव विधिनिषेधस्थानाभिषिक्तः स्यादित्येव दोष आपद्यतेऽतस्तथार्थस्फूर्तये भाष्ये स्थान इति पदमध्याहरतीत्यर्थः ॥४१॥४२॥  
+इति षोडशं परायत्ताधिकरणम् ॥
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 औपाधिकम् अपि पूर्वोक्तं कर्तृत्वम् ईश्वरायत्तमित्याह -  
 परात्त्विति ।
@@ -66,12 +147,27 @@ title = "१६ परायत्ताधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+Otherwise (i.e. if the intellect or mind be not accepted) there would result either perpetual perception or perpetual non-perception, or else the limitation of the power of either of the two (viz. the soul or the senses).
+
+नित्योपलब्धि-अनुपलब्धि-प्रसङ्ग: There would result perpetual perception or non-perception अन्यतरनियम: limitation of the power of either of the two वा or else अन्यथा otherwise.
+
+What is the necessity of accepting an internal organ (Antahkarana), of which the intellect is only a mode? The Sutra says that if it be not accepted, the senses being always in contact with their objects, there would always result perception of everything, for all the requisites, viz. the soul, the senses, and the objects, are present. If, however, this be denied, then it would mean that knowledge can never result, and nothing would ever be cognized. So the opponent will have to accept the limitation of the power either of the soul or of the senses. Such a thing is not possible in the Âtman, which is changeless. Nor can it be said that the power of the senses, which is not impeded either in the previous moment or in the subsequent moment, is so limited in the middle. Hence we have to accept an internal organ (Antahkarana), through whose connection and disconnection perception and non-perception take place. The Sruti also refers to a common experience of ours, "I was absent-minded, I did not hear it" (Brih. 1. 5. 3). Hence there exists an internal organ, of which the intellect is a mode, and it is the connection with this that causes the Âtman to appear as the individualized soul, as explained in Sutra 29.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रवर्तकोऽस्य रागादिरीशो वा, रागतः कृषौ ॥  
 दृष्टा प्रवृत्तिर्वैषम्यमीशस्य प्रेरणे भवेत् ॥ ३१ ॥  
 सस्येषु वृष्टिवज्जीवेष्वीशस्याविषमत्वतः ॥  
 रागोऽन्तर्याम्यधीनोऽत ईश्वरोऽस्य प्रवर्तकः ॥ ३२ ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र च ऽएष ह्येव साधु कर्म कारयतिऽ (कौ. ३-८) इत्यादिश्रुतेर्विध्यादिशास्त्रेण विरोधोऽस्ति न वेति सन्देहे रागद्वेषादिवशात् स्वत एवात्मनः कर्तृत्वसम्भवात् तत्प्रतिपादकविध्यादिशास्त्रेण विरोधोऽस्तीति पूर्वः पक्षः । सिद्धान्तस्तु सौत्रतुशब्दः पूर्वपक्षव्यावृत्त्यर्थः । न स्वतो जीवस्य कर्तृत्वादिसिद्धिः किन्तु परात् परस्मादीश्वरात् कर्माध्यक्षादविद्यातिमिरान्धस्य कर्तृत्वादिसंसारसिद्धिः, तदनुग्रहे तु विज्ञानेन मोक्षसिद्धिर्भविष्यति । कुतः, तच्छ्रुतेः ऽएष ह्येव साधु कर्म कारयतीऽत्यादिकायाः श्रुतेस्तस्येश्वरस्य हेतुकर्तृत्वमवसीयत इत्यर्थः ।
+नन्वीश्वरस्य कारयितृत्वे वैषम्यनैर्घृण्ये स्यातामित्यत आह—
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -122,7 +218,7 @@ The pūrvapakshin maintains that the soul as far as it is an agent does not depe
 यदिदमविद्यावस्थायामुपाधिनिबन्धनं कर्तृत्वं जीवस्याभिहितम् , तत्किमनपेक्ष्येश्वरं भवति, आहोस्विदीश्वरापेक्षमिति भवति विचारणा। तत्र प्राप्तं तावत् — नेश्वरमपेक्षते जीवः कर्तृत्व इति। कस्मात् ? अपेक्षाप्रयोजनाभावात्। अयं हि जीवः स्वयमेव रागद्वेषादिदोषप्रयुक्तः कारकान्तरसामग्रीसम्पन्नः कर्तृत्वमनुभवितुं शक्नोति। तस्य किमीश्वरः करिष्यति। न च लोके प्रसिद्धिरस्ति — कृष्यादिकासु क्रियास्वनडुदादिवत् ईश्वरोऽपेक्षितव्य इति। क्लेशात्मकेन च कर्तृत्वेन जन्तून्संसृजत ईश्वरस्य नैर्घृण्यं प्रसज्येत। विषमफलं च एषां कर्तृत्वं विदधतो वैषम्यम् ।
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 तस्माद् विधि-निषेध-शास्त्रा-विरोधाल् लोकस्य स्थूल-दर्शित्वात्
 
@@ -138,7 +234,7 @@ The pūrvapakshin maintains that the soul as far as it is an agent does not depe
 न केवलम् आनर्थक्यं विपरीतं चापद्येत इत्याह
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **यद् इदम् इति ।**  
 यथा स्फटिके लौहित्याध्यासे लोहित-द्रव्यं करणं तेनायं स्फटिको लोहित इत्य् अनुभवात् , तथा कामादि-परिणामि-बुद्धिरात्मनि कर्तृत्वाद्यध्यासे करणमित्य् उक्तम् ।  
@@ -156,7 +252,7 @@ The pūrvapakshin maintains that the soul as far as it is an agent does not depe
 क्लेशात्मकेन चेति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **यद् इति ।**  
 विषयम् अनूद्य जीवस्य करणादि-पौष्कल्याद् ईश्वरस्य कारयितृत्व-श्रुतेश् च संशयम् आह -  
@@ -194,6 +290,22 @@ The pūrvapakshin maintains that the soul as far as it is an agent does not depe
 किञ्चेश्वरो द्वेष-पक्ष-पात-रहितः साध्वसाधुनोर्न कर्मणोर्जीवान् प्रवर्तयेत् , तस्य स्व-तन्त्रस्य कारुणिकत्वात् कर्मणि साधुन्य् एव प्रवर्तकत्वात् ।  
 अतो विचित्रसर्गासिद्धिर् इत्य् आह -  
 क्लेशेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वाधिकरणेन सङ्गतिं दर्शयितुं वृत्तं कीर्तयति-यदिदमविद्यावस्थायामिति । ननु, ब्रह्माभेदोपयोगिजीवशोधनपेटिकायां जीवस्य ब्रह्माधीनकर्तृत्वनिरूपणं न सङ्गतमिति चेत्, सत्यं, तथापि कर्तृत्वस्याध्यासिकत्वे निरूपिते तदसङ्गात् ऽज्योतिष्टोमेन स्वर्गकामो यजेतेऽ त्यादिशास्त्रानन्यप्रतिपादकानां ऽय आत्मानमन्तरो यमयतीऽति परमात्मवायत्तत्वप्रतिपादकानां च वचनानां विरोधेनाप्रामाण्यशङ्कायाः प्राप्तायाः परिहार इहैव क्रियत इति प्रासङ्गिकी-पेटिकासङ्गतिः । तत्रैकदेशी मन्यते-ज्योतिष्टोमादिकर्तृत्वं हि ज्योतिष्टोमाद्यनुकूलकृतिचिकीर्षादिशालित्वादि । तथासत्येवेष्टसाधनताबोधकविधिसार्थक्यम् । न चैतदीश्वरस्य प्रेरकत्व उपपद्यते । न हि वाय्वादिः प्रेरयन् पुरुषेच्छादिकमपेक्षते । तथा च ऽज्योतिष्टोमेन स्वर्गकामो यजेतेऽ त्यादिवहुशास्त्रानुसारेणान्तर्यामित्वप्रतिपादकानां क्वाचितानां पदानां प्रसंसापरत्वमेव युक्तम् । तदिदमुक्तं - तदेव चेत् कर्तृत्वमीश्वरापेक्षं स्यात्, किंविषयमीश्वरस्य सापेक्षत्वमुच्येतेति । सापेक्षत्वे जीवकर्तृत्वस्यैव लोपेन धर्माधर्मानिष्पत्तेरिति भावः । अकृताभ्यागमश्चैवमिति । धर्माधर्मयोरनिष्पत्तावित्यर्थः । लोके हि द्विविधः प्रेरको दृष्टः । वाय्वादिकमिच्छामनुपसृत्यैव प्रेरयति । आचार्यादिस्तु इष्टसाधनतां बोधयन्निच्छामुपसृत्यैव प्रेरयति । ततश्च प्रत्यक्षेण जीव इच्छादिपूर्विकायाः प्रवृत्तेरुपलब्धेः ज्योतिष्टोमादिशास्त्राच्च ईश्वरस्य प्रेरकतेच्छोपहारणैव कल्प्यत इति शास्त्रद्वयमुख्यतोपपत्तौ नान्तर्यामिशास्त्रं प्रशंसामात्रार्थं कल्पनीयमित्यभिप्रेत्य सिद्धान्तयति-एतां प्राप्तिं तुशब्देनेति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+उक्तमनूद्य संशयमाह- यदिदमिति ॥ जीवस्य करणादिपौष्कल्यादीश्वरस्य कारयितृत्वश्रवणाच्च संशयो द्रष्टव्यः । कर्ममीमांसकानां पूर्वपक्षमाहतत्र प्राप्तमिति ॥ पूर्वत्रोपाध्यन्वयव्यतिरेकाभ्यामौपाधिकं कर्तृत्वं जीव-
+
+प्रकटार्थविवरणम् स्येत्युक्तम् ; तथात्रापि कारकान्तरसङ्कृतस्यैवान्वयव्यतिरेकाभ्यां कर्तृत्वमित्यर्थः । किं च यदि कारकान्तरसमवधानेऽपि ईश्वराभावापराधेन अकर्तृत्वं दृष्टं स्यात्, तदेश्वरस्यापि निमित्तत्वं केवलव्यतिरेकाभावात् कल्प्येत, न तु तदस्तीत्याह—न च लोक इति ॥ इतश्च नेश्वरस्य निमित्तत्वमित्याह— क्लेशात्मकेन चेति ॥ पूर्वं परिहृतमिदं चोद्यमित्याह—नन्विति ॥ जीवस्य धर्माधर्मत्वं तत्सापेक्षत्वं चेश्वरस्य सिद्धवत्कृत्य जगत्सर्गे वैषम्यनैर्घृण्ये न स्त इति पूर्वमुक्तम् ; इह तु तदेवासिद्धमित्युच्यते, परस्पराश्रयप्रसङ्गादित्याह— सत्यमुक्तमिति ॥ किंचेश्वरश्चेद्वलात् प्रवर्तयति, तदा साधुकारिणोऽप्यसाधुप्राप्तिः कदाचित् स्यादित्याह--अकृताभ्यागमश्चेति ॥ पूर्वपक्षमुपसंहृत्य सिद्धान्तमवतारयति—तस्मादित्यादिना ॥ यथा केवलव्यतिरेकाभावेऽपि सुखस्य धर्मकार्यत्वं शास्त्रप्रामाण्यादेव तथेश्वरस्यापि निमित्तत्वं दृष्टकारणकुशलेव केवलव्यतिरेकस्य प्रामाण्यादिति सिद्धान्त्याशयः ॥
+
+प्रकटार्थविवरणम्
+
+उक्तचोद्यनिरासाय सूत्रान्तरमवतारयति — नन्वेवमिति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -239,12 +351,17 @@ True, that has been shown, but only on the condition of the dependence on the Lo
 Hence the soul's activity is independent.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+This internal organ, constituting a conditioning factor for the Self is variously spoken of in different places as the manas (faculty of thinking—Bṛ. I. v. 3), buddhi (faculty of knowing—Ka. II. iii. 10), vijñāna (cognition or egoism—Tai. II. v. 1), citta (feeling or memory—Mu. III. i. 9, Pr. IV. 8). Occasionally it is called variously in accordance with its moods—it being called the mind when it functions as the doubter, (thinker), etc., the intellect when it makes specific ascertainment, and so on. And it must of necessity be admitted that an internal organ of this kind does exist, for unless that organ is admitted, there will be the contingency of either constant perception or non-perception. For when the accessories of perception, viz the soul, organs, and objects of perception, are in contiguity, perception should occur always. Or even if in the presence together of all the factors of perception no result is produced, then there will be the possibility of constant non-perception. But this does not tally with experience. Or else it will have to be admitted that the power of either of the factors (involved in perception)—viz the soul or the sense-organ—stands debarred from itself. But it is not possible for the power of the soul to be debarred from the soul, since the soul is changeless. Nor can the power of any sense-organ be debarred from the organ, for an organ that has its power intact in the earlier and succeeding moments, cannot have it denied suddenly (in the middle). Accordingly the mind must be the entity, through the alertness of which perception occurs, and through the want of alertness of which it does not occur. In support of this is the Vedic text, “I was absent-minded, I did not see it; I was absent-minded, I did not hear it” (Bṛ. I. v. 3), and “It is through the mind that one sees and hears” (ibid.). The Upaniṣadic text also shows that desire etc. are its modes, “Desire, resolve, doubt, faith, want of faith, steadiness, unsteadiness, shame, intelligence, and fear—all these are but the mind” (ibid.). Hence the aphorism stands justified that “The soul comes to have such appellations because of the dominance of the attributes of that intellect” (II. iii. 29).
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु ‘वैषम्यनैर्घृण्ये न सापेक्षत्वात्’ (ब्र. सू. २। १। ३४) इत्युक्तम् — सत्यमुक्तम् , सति तु ईश्वरस्य सापेक्षत्वसम्भवे; सापेक्षत्वं च ईश्वरस्य सम्भवति सतोर्जन्तूनां धर्माधर्मयोः। तयोश्च सद्भावः सति जीवस्य कर्तृत्वे। तदेव चेत्कर्तृत्वमीश्वरापेक्षं स्यात् , किंविषयमीश्वरस्य सापेक्षत्वमुच्यते। अकृताभ्यागमश्चैवं जीवस्य प्रसज्येत। तस्मात्स्वत एवास्य कर्तृत्वमि
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **नन्व् इति ।**  
 दत्तोत्तरम् इदं चोद्यम् इति शङ्कते -  
@@ -261,7 +378,7 @@ Hence the soul's activity is independent.
 तस्माद् विध्यादि-शास्त्रार्थवत्त्वाय राग-द्वेषायत्तं स्वत एव जीवस्य कर्तृत्वं वाच्यम् , तथा च कारयितृत्व-श्रुति-विरोधः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 उक्तोत्तरत्वाद् अनवकाशं चोद्यम् इति शङ्कते -  
@@ -282,6 +399,12 @@ Hence the soul's activity is independent.
 जीवस्येश्वरापेक्षाभावे फलितम् आह -  
 तस्माद् इति ।  
 स्वतश्चेदस्य कर्तृत्वं विध्यादि-श्रुति-सिद्धं तदा ‘एष ह्येव’ इत्यादि-श्रुति-विरोधे समन्वया-सिद्धिरित्युपसंहर्तुम् इति-शब्दः ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+ननु, यदीश्वरस्य जीवगतधर्माधर्मापेक्षत्वात् न वैषम्यनैर्घृण्यादिप्रसक्तिः, तथासति सर्गादौ धर्माधर्मयोरसम्भवात् कथमीश्वरस्य प्रेरकता । अत आह-अपि चेति ।
+इति परायत्ताधिकरणम् ।
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -315,7 +438,7 @@ Why so?--'Because scripture teaches that.'
 — एतां प्राप्तिं तुशब्देन व्यावर्त्य प्रतिजानीते — परादिति। अविद्यावस्थायां कार्यकरणसङ्घाताविवेकदर्शिनो जीवस्याविद्यातिमिरान्धस्य सतः परस्मादात्मनः कर्माध्यक्षात्सर्वभूताधिवासात्साक्षिणश्चेतयितुरीश्वरात्तदनुज्ञया कर्तृत्वभोक्तृत्वलक्षणस्य संसारस्य सिद्धिः। तदनुग्रहहेतुकेनैव च विज्ञानेन मोक्षसिद्धिर्भवितुमर्हति। कुतः ? तच्छ्रुतेः ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ईश्वरस्ताविका वा सा श्रुतिर् इति प्राप्ते सिद्धान्तयति -  
 एताम् इति ।  
@@ -326,7 +449,7 @@ Why so?--'Because scripture teaches that.'
 इत्यादि-शास्त्र-प्रामाण्याद् एव धर्मस्य हेतुत्व-सिद्धिः, एवम् ईश्वरस्यापि शास्त्र-बलात् कारयितृत्व-सिद्धिर् इति भावः ॥४१॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **एताम् इति ।**  
 सिद्धान्तयति -  
@@ -415,13 +538,21 @@ For although the soul has its own imperfections, such as passion and so on, for 
 यद्यपि दोषप्रयुक्तः सामग्रीसम्पन्नश्च जीवः, यद्यपि च लोके कृष्यादिषु कर्मसु नेश्वरकारणत्वं प्रसिद्धम् , तथापि सर्वास्वेव प्रवृत्तिष्वीश्वरो हेतुकर्तेति श्रुतेरवसीयते। तथा हि श्रुतिर्भवति — ‘एष ह्येव साधु कर्म कारयति तं यमेभ्यो लोकेभ्य उन्निनीषते। एष ह्येवासाधु कर्म कारयति तं यमधो निनीषते’ (कौ. उ. ३। ७) इति, ‘य आत्मनि तिष्ठन्नात्मानमन्तरो यमयति’ इति च एवंजातीयका ॥ ४१ ॥
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 पूर्वोक्तश् च दोषः कृतनाशाकृताभ्यागमः प्रसज्येत ।  
 अतिरोहितार्थम् अन्यत् ॥ ४१ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+**स्थान इति ।**  
+पूर्वोक्तदोषप्रसङ्गश्चेति भाष्यं पूर्वपक्षावसरोक्तदोषपरत्वेन व्याचष्टे –  
+कृतनाशेति॥४१॥४२॥  
+इति षोडशं परायत्ताधिकरणम्॥
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 तामेव श्रुतिम् आह -  
 तथाहीति ॥ ४१ ॥
@@ -454,7 +585,7 @@ This objection the following Sūtra refutes.
 ननु एवमीश्वरस्य कारयितृत्वे सति वैषम्यनैर्घृण्ये स्याताम् , अकृताभ्यागमश्च जीवस्येति। नेत्युच्यते —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 चोद्यान्तरमनुद्रवति -  
@@ -483,9 +614,46 @@ This objection the following Sūtra refutes.
 42. But with a view to the efforts made (by the soul) (the Lord makes it act), on account of the (otherwise resulting) purportlessness of the injunctions and prohibitions, &c.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The (Vedāntin's) answer is given in the negative:
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+But (the Lord's making the soul act) depends on works done (by it); (thus only would) injunctions and prohibitions etc. be relevant.
+
+कृतप्रयत्न-अपेक्षः Depends on works done तु but विहित-प्रतिषिद्ध-अवैयर्थ्यादिभ्यः on account of the relevancy of injunctions and prohibitions etc.
+
+This Sutra refutes a possible doubt that since the Lord makes some persons do good and others evil, He must be cruel and whimsical. It says, that the Lord always directs the soul according to its good or bad deeds in previous births. And Samsâra being without beginning, there will always be previous births, with actions done in them, for the guidance of the Lord. So He cannot be accused of being cruel and whimsical. It is thus alone that the scriptural injunctions and prohibitions can have any meaning; for otherwise the Jîva will gain nothing by observing these injunctions.
+
+This does not however mar the independence of the Lord, though it may be said that since He depends on the acts of the soul, He is not free to do what He likes; for a king who presents or punishes His subjects according to their acts does not cease to be a sovereign thereby.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कृतप्रयत्नापेक्षस्तु विहितप्रतिषिद्धावैयर्थ्यादिभ्यः ॥ ४२ ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+तुरुक्तशङ्कानिरासार्थः । जीवेन कृतो यः प्रयत्नो धर्माधर्मलक्षणस्तदपेक्ष एवेश्वरोऽन्यस्मिन्नपि जन्मनि धर्मादिकं कारयति तदपेक्षश्च सुखादि फलं प्रयच्छतीति न वैषम्यनैर्घृण्ये प्रसज्येते । अनादित्वात् संसारस्य पूर्वजन्मकृतधर्माद्यपेक्षा युक्तैव । ननु कस्मात् तदपेक्षत्वमत आह विहितप्रतिषिद्धावैयर्थ्यादिभ्यः । ईश्वरस्य कर्मापेक्षत्वे ऽज्योतिष्टोमेन यजेतऽ ऽब्राह्मणो न हन्तव्यऽ इति द्वयोर्विहितप्रतिषिद्धयोरवेयर्थ्यं भवति अन्यथा विधिनिषेधशास्त्रमनर्थकमेव स्यान् । एवं चेश्वराधीनकर्तृत्वप्रतिपादकविध्यादिशास्त्रेण ऽएष ह्येव साधु कर्मेऽत्यादिशास्त्रस्य न विरोध इति सिद्धम् ।
+इत्थं नित्यत्वं स्वप्रकाशत्वं व्यापित्वमकर्तृत्वं चात्मनोऽभिधाय तदनन्तर तस्य ब्रह्माभेदयोग्यस्य ब्रह्मैक्यं साधयतीति हेतुहेतुमद्भावसङ्गत्येदमाह—
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+प्रत्यक्षगम्य एव कारणत्वेऽन्वयव्यतिरेकापेक्षणाद्विधिवाक्यार्थप्रतिसंधानादिकमपेक्ष्यैवेशस्य प्रवर्तकत्वाद्यङ्गीकारात् । श्रुतिबलादेव पराद्दीशादेव जीवस्य कर्तृत्वमित्यर्थः ।
+
+विधिप्रतिषेधयोलौकिकपुरुषकारस्य चावैयर्थ्यानुरोधेन वैदिकलोकि-
+काञ्जीवप्रयत्नानपेक्ष्यैव कारयितृत्वमीशस्य । ततश्च न वैषम्यादीत्यर्थः ।
+( १६ )
+जीवब्रह्मणोः ऽ य आत्मनि तिष्ठन्नात्मानमन्तरो यमयति ऽ इत्यादौ भेदः । ऽ ब्रह्म दाशा ब्रह्म दासा ब्रह्मेमे कितवाः ऽ ऽ तत्त्वमसि ऽ [ छा० ६ ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+कृतप्रयत्नापेक्षस्तु विहितप्रतिषिद्धावैयर्थ्यादिभ्यः ॥
 </details>
 </details>
 
@@ -511,12 +679,17 @@ The word 'but' removes the objections started.
 The Lord makes the soul act, having regard to the efforts made by it, whether meritorious or non--meritorious. Hence there is no room for the objections raised. Having regard to the inequality of the virtuous and vicious actions of the souls, the Lord, acting as a mere occasional cause, allots to them corresponding unequal results. An analogous case is furnished by rain. As rain constitutes the common occasional cause for shrubs, bushes, corn, and so on, which belong to different species and spring each from its particular seed--for the inequality of their sap, flowers, fruits, and leaves results neither when rain is absent nor when the special seeds are absent--; so we also must assume that the Lord arranges favourable or unfavourable circumstances for the souls with a view to their former efforts.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The word "however" is used for refuting the objections raised. In causing the individual to act, God takes into account the efforts—characterized either as virtuous or vicious—which the individual makes. Hence the defects, pointed out, do not arise. God acts merely as a general instrumental cause, dividing the resulting fruits of works unequally in accordance with the inequality of merit and demerit acquired by the individual beings, even as rain does. It is seen in the world that rain becomes the common instrumental cause of long and short creepers etc. or of rice and barley etc. which grow in accordance with their own seeds, and yet unless there be rainfall, they can have no differences in sap, flower, fruit, leaves, etc., nor can they have these in the absence of their own seeds; so also it stands to reason that God ordains good and bad for the individual beings in accordance with the efforts made by the beings themselves.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तुशब्दश्चोदितदोषव्यावर्तनार्थः। कृतो यः प्रयत्नो जीवस्य धर्माधर्मलक्षणः, तदपेक्ष एवैनमीश्वरः कारयति। ततश्चैते चोदिता दोषा न प्रसज्यन्ते — जीवकृतधर्माधर्मवैषम्यापेक्ष एव तत्तत्फलानि विषमं विभजते पर्जन्यवत् ईश्वरो निमित्तत्वमात्रेण — यथा लोके नानाविधानां गुच्छगुल्मादीनां व्रीहियवादीनां च असाधारणेभ्यः स्वस्वबीजेभ्यो जायमानानां साधारणं निमित्तं भवति पर्जन्यः — न हि असति पर्जन्ये रसपुष्पफलपलाशादिवैषम्यं तेषां जायते, नाप्यसत्सु स्वस्वबीजेषु — एवं जीवकृतप्रयत्नापेक्ष ईश्वरः तेषां शुभाशुभं विदध्यादिति श्लिष्यते ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **पर्जन्यवदिति ।**  
 धर्माधर्माभ्याम् एव फल-वैषम्य-सिद्धेर् अलमीश्वरेणेत्याशङ्क्य बीजैर् एवाङ्कुर-वैषम्य-सिद्धेः पर्जन्य-वैयर्थ्यं स्यात् ।  
@@ -529,7 +702,7 @@ The Lord makes the soul act, having regard to the efforts made by it, whether me
 अतिदीर्घ-वल्ली-ग्रन्थयो गुच्छाः पुष्पस्तबका वा, गुल्मास् तु ह्रस्ववल्ल्य इति भेदः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तुशब्द इति ।**  
 तद् अक्षराणि व्याकरोति -  
@@ -572,6 +745,11 @@ The Lord makes the soul act, having regard to the efforts made by it, whether me
 न हि गुर्वधीनो माणवको नाध्ययनस्य कर्तेति भावः ।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+गुच्छगुल्मादीनां स्तबकग्रन्थ्यादीनाम् । गुच्छा ह्रस्ववल्लीरूपाः; गुल्मा अपि दीर्घवल्ल्यः; पलाशदि पत्रादि; स्वेच्छया यदि जीवेन कृतः कश्चित्प्रयत्नः
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 “आऩाल्” ऎऩ्ऱ सप्तम् सॊऩ्ऩ तोषत्तै विलक्कुवदै पिरयोजऩमायुळ्ळदु। (तर्मादर्म) रूबमाऩ ऎन्द पिरयत्तिऩम् जीवऩाल् सॆय्यप्पट्टदो, अदै अबेक्षिक्किऱवरागत्ताऩ् ईसुवरऩ् इवऩै सॆय्युम्बडिच् चॆय्गिऱार्। आगैयाल् सॊल्लप्पट्ट इन्द तोषङ्गळ् एऱ्पडादु। जीवऩाल् सॆय्यप्पट्ट तर्मा तर्मङ्गळिलुळ्ळ वित्तियासत्तै अबेक्षिक्किऱवरागवे इरुन्दु कॊण्डु ईसुवरऩ् अदऩदऩ् पलऩ्गळै वित्तियासत्तुडऩ् पिरित्तुक् कॊडुप्पार्, मऴैबोल निमित्तमाग मात्तिरम् इरुन्दु कॊण्डु। ऎप्पडि उलगत्तिल् पॊदुवायिल्लाद (तऩित्तऩियाऩ) अन्दन्द विदैगळिलिरुन्दु उण्डागिऱ पलविदमाऩ सॆडि, कॊडि, पुदर् मुदलियवैगळुक्कुम् नॆल् यवम् मुदलियवैग ळुक्कुम् मऴै पॊदुवायुळ्ळ निमित्तमाग इरुक्किऱदो अप्पडि, अवैगळिलुळ्ळ रसम्, पुष्पम्, पऴम्, इलै मुदलियदु सम्बन्दमाऩ वेऱ्ऱुमै मऴैयिल्लै याऩाल् एऱ्पडुगिऱदिल्लै; अन्दन्द विदैगळ् इल्लै याऩालुम् एऱ्पडुगिऱदिल्लै अल्लवा? इव्विदमे जीवऩ् सॆय्युम् पिरयत्तिऩत्तै अबेक्षिक्किऱ वरायिरुन्दुगॊण्डु अवर्गळुक्कु नल्लदु, कॆट्टदै एऱ्पडुत्तलाम् ऎऩ्बदु पॊरुत्तमागिऱदु।
@@ -595,12 +773,19 @@ But if the activity of the soul is dependent on something else, this having rega
 By no means, we reply: for although the activity of the soul is not independent, yet the soul does act. The Lord indeed causes it to act, but it acts itself. Moreover, the Lord in causing it to act now has regard to its former efforts, and he caused it to act in a former existence, having regard to its efforts previous to that existence; a regressus against which, considering the eternity of the saṁsāra, no objections can be raised.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: If the agentship itself of the individual be dependent on God, then God can have no dependence on the effort made by the individual.
+
+Vedāntin: That creates no difficulty. Although the individual's agentship is dependent on God, still it is the individual who really acts. God directs him just as he himself would proceed with his work. Moreover, God directs him now in accordance with what he did previously, and He directed him earlier in accordance with what he had done still earlier. Thus since the state of transmigratory existence is without beginning, all this is above cavil.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु कृतप्रयत्नापेक्षत्वमेव जीवस्य परायत्ते कर्तृत्वे नोपपद्यते — नैष दोषः; परायत्तेऽपि हि कर्तृत्वे, करोत्येव जीवः, कुर्वन्तं हि तमीश्वरः कारयति। अपि च पूर्वप्रयत्नमपेक्ष्य इदानीं कारयति, पूर्वतरं च प्रयत्नमपेक्ष्य पूर्वमकारयदिति — अनादित्वात्संसारस्येति — अनवद्यम् ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **नैष दोष इति ।**  
 किम् ईश्वरस्य कारयितृत्वे जीवस्य कर्तृत्वं न स्याद् इत्य् आपाद्यते उत चक्रकापत्तिर् वा ।  
@@ -614,7 +799,7 @@ By no means, we reply: for although the activity of the soul is not independent,
 अनवद्यं जीवस्य कर्तृत्वम् ईश्वरस्य कारयितृत्वं चेति शेषः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **कुर्वन्तं हीति ।**  
 द्वितीयं दूषयति -  
@@ -625,6 +810,11 @@ By no means, we reply: for although the activity of the soul is not independent,
 चक्रकापत्तिं निरस्याति -  
 अपि चेति ।  
 अनवद्यं जीवस्य कर्तृत्वं तत्-कृत-धर्मा-धर्मापेक्षया च कारयितृत्वमीश्वरस्येति शेषः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् स्यात्तदा तदपेक्ष ईश्वर विषमं कर्तृत्वं प्रयच्छतीति वक्तुं शक्येत; तदेव नास्तीत्याह - ननु कृतप्रयत्नत्वमेवेति ॥ जीवेन कृतः प्रयत्न एव नास्तीति न शक्यते वक्तुम्, तस्यैव प्रधानकर्तृत्वात्; न ह्याचार्याधीनो माणवक इत्येतावता नाध्ययनस्य कर्तेत्याह-नैष दोष इति ॥ यच्चोक्तमितरेतराश्रयत्वं तदपि नास्तीत्याह-अपि च पूर्वमिति ॥ उत्तरं सूत्रभागमवतारयति -कथं पुनरित्यादिना ॥ अन्यथेति ॥ ईश्वरस्य अनपेक्षत्वे सति तद्विध्‍यादिकर्मनर्थं स्यात् । न हि बलवदनिलसलिलौघनुद्यमान इव पुरुषे बलादीश्वरेण प्रवर्त्यमाने विध्यादेरर्थवत्त्वसंभावनेति भावः । आनर्थक्यमेव स्फुटयति-ईश्वर एव विधिप्रतिषेधयोः स्थाने नियुज्येत; यद्विधिप्रतिषेधाभ्यां कर्तव्यं तदीश्वर एव कुर्यादित्यर्थः । आदिशब्दाद्दोषान्तरमाह - तथा विहितकारिण-
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -668,12 +858,19 @@ All these latter difficulties the Sūtrakāra comprises in his '&c.'
 [^fn_41]: 61:1 I.e. the objectionable assumption that men have to undergo consequences not resulting from their own former actions.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: How again is it known that God depends on the efforts made?
+
+The (Vedāntin's) answer is contained in, "so that the injunctions and prohibitions may not become meaningless and other defects may not arise". For thus alone such injunctions and prohibitions as, "One desirous of heaven shall perform a sacrifice", "A Brāhmaṇa is not to be killed", will not be stultified; else (if God does not depend on the acts done, then) these will become meaningless, and God Himself will be installed (as an absolute dictator) in the place of injunction and prohibition, since the individual will be absolutely under God (and not under the scriptures). Similarly (God being without any standard), He will strike with evil one who acts according to scripture, and bestow gifts on one who acts against it. In that case the authority of the Vedas will be set aside. Moreover, if God be absolutely autocratic, even ordinary personal efforts will become useless, and so also space, time, and causation will be meaningless. Furthermore, there will be the defect stated earlier (of getting unmerited results, etc). These and such other drawbacks are indicated by the term "other defects".
+</details>
+
 <details><summary>मूलम्</summary>
 
 कथं पुनरवगम्यते — कृतप्रयत्नापेक्ष ईश्वर इति ? विहितप्रतिषिद्धावैयर्थ्यादिभ्यः इत्याह। एवं हि ‘स्वर्गकामो यजेत’ ‘ब्राह्मणो न हन्तव्यः’ इत्येवंजातीयकस्य विहितस्य प्रतिषिद्धस्य च अवैयर्थ्यं भवति। अन्यथा तदनर्थकं स्यात्। ईश्वर एव विधिप्रतिषेधयोर्नियुज्येत, अत्यन्तपरतन्त्रत्वाज्जीवस्य। तथा विहितकारिणमप्यनर्थेन संसृजेत् , प्रतिषिद्धकारिणमप्यर्थेन। ततश्च प्रामाण्यं वेदस्यास्तमियात्। ईश्वरस्य च अत्यन्तानपेक्षत्वे लौकिकस्यापि पुरुषकारस्य वैयर्थ्यम् , तथा देशकालनिमित्तानाम्। पूर्वोक्तदोषप्रसङ्गश्च — इत्येवंजातीयकं दोषजातमादिग्रहणेन दर्शयति ॥ ४२ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **कथम् इत्यादिना ।**  
 ईश्वरस्य सापेक्षत्वे विध्यादि-शास्त्र-प्रामाण्यान्यथानुपपत्तिं प्रमाणयति -  
@@ -694,7 +891,7 @@ All these latter difficulties the Sūtrakāra comprises in his '&c.'
 तस्मात् कर्मसापेक्षेश्वरस्य कारयितृत्वात् 'एष ह्येव' इत्यादि-श्रुतेर् विध्य्-आदि-श्रुत्य्-अविरोध इति सिद्धम् ॥४२॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **कथम् इति ।**  
 तस्य सापेक्षत्वे मानं पृच्छति -  

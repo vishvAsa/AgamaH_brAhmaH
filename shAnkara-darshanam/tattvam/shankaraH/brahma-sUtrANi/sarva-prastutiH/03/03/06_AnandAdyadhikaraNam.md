@@ -15,12 +15,21 @@ title = "०६ आनन्दाद्यधिकरणम्"
 11. Bliss and other (qualities) as belonging to the subject of the qualities (have to be attributed to Brahman everywhere).
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+Bliss and other attributes (which depict the true nature) of the subject (i.e. Brahman) (have to be combined from all places in the meditation on Brahman).
+
+आनन्दादयः Bliss and other attributes प्रधानस्य of the subject (i. e. Brahman).
+
+Brahman is described as Bliss, Knowledge, all-pervading, the self of all, true, etc. in different texts of different Sâkhâs. All the attributes are not mentioned in all places. Now the question is whether they have to be combined in the meditation on Brahman or not. This Sutra says that they have to be combined, since the object of meditation (Brahman) is one and the same in all Sâkhâs, and therefore the Vidyâ is one.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आनन्दादयः प्रधानस्य ॥ ११ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 नाऽऽहार्या उत वाऽऽहार्या आनन्दाद्या अनाहृतिः ॥  
 वामनी-सत्यकामादेर् इवैतेषां व्यवस्थितेः ॥ ११ ॥  
@@ -29,12 +38,63 @@ title = "०६ आनन्दाद्यधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(षष्ठे, आनन्दादीनामुपसंहाराधिकरणे सूत्राणि - )  
+षष्ठाधिकरणमारचयति -  
+नाऽऽहार्या उत वाऽऽहार्या आनन्दाद्या अनाहृतिः ॥  
+वामनीसत्यकामादेरिवैतेषां व्यवस्थितेः ॥ ११ ॥  
+विधीयमानधर्माणां व्यवस्था स्याद्यथाविधि ॥  
+प्रतिपत्तिफलानां तु सर्वशाखासु संहृतिः ॥ १२ ॥  
+"आनन्दो ब्रह्म" "सत्यं ज्ञानमनन्तं ब्रह्म" इत्यानन्दसत्यत्वादयस्तैत्तिरीयके परब्रह्मविद्यायां पठ्यन्ते । ते "प्रज्ञानं ब्रह्म" इत्याद्यैतरेयकादिप्रोक्तासु परब्रह्मविद्यासु नोपसंहर्तव्याः । वामनीत्वादिवद्व्यवस्थोपपत्तेः । "एष उ एव वामनीः, एष उ एव भामनीः" इति कामनेतृत्वभासकत्वादयो गुणा उपकोसलविद्यायामाम्नाताः । "सत्यकामः सत्यसङ्कल्पः" इति सत्यकामादयो गुणा दहरविद्यायां समाम्नाताः । तत्र यथा परस्परं गुणानुपसंहारः, एवमानन्दादीनां व्यवस्थाऽस्तु ॥  
+इति प्राप्ते, ब्रूमः - विषमो दृष्टान्तः । वामनीत्वादिना ध्येयत्वेन विधीयमानत्वाद्यथाविधि व्यवस्था युक्ता । आनन्दादयस्तु प्रतिपत्तिफला इति न विधीयन्ते । अतो व्यवस्थापकविध्यभावात्प्रतिपत्तिफलस्य सर्वत्र समानत्वाच्चाऽऽनन्दादय उपसंहर्तव्याः ॥
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+तैत्तरीयके ऽसत्यं ज्ञानमनन्तम्ऽ ऽआनन्दो ब्रह्मऽ ऽआत्मन आकाशः संभूतःऽ इति च सत्यज्ञानानन्तानन्दात्मत्वानि ब्रह्मधर्मा आम्नाताः ; अन्यत्र कचित्कश्चित् ; तत्राश्रुतस्थले ते किं नोपसंहर्तव्याः, उतोपसंहर्तव्या इति संशयः ; ब्रह्मणो निर्विशेषत्वेन धर्मान्तरानपेक्षणात्, सर्वत्र ब्रह्मविद्यैक्याच्च । प्राणस्य स विशेषत्वाद्युक्तः शाखान्तरीयवसिष्ठत्वाद्युपसंहारः, ब्रह्मणस्तु निर्विशेषत्वात्स्वशाखागतधर्मैरेव प्रमितिसिद्धौ न शाखान्तरगतानन्दाद्युपसंहारः । किंच,
+अत्रोत्तरम् — न तावदेकरूपे ब्रह्मण्यनेकपदवैयर्थ्यम्, यतः —
+सत्यज्ञानानन्दपदार्था इतरेतरविशेषणविशेष्यभूता ब्रह्मणि अनृतजडदुःखरूपत्वादिभ्रान्तीर्व्यावर्तयन्तः, सत्त्वादिपरापरसामान्याधारभूतामेकामानन्दव्यक्तिं लक्षयन्ति, सत् द्रव्यं कुम्भ इति पदानीव कुम्भव्यक्तिम् । अनन्तपदं तु लक्षणत्वेन स्वीकृतसामान्यव्यक्तिभेदमपि वस्तुतो निषेधति; आत्मपदं तु एवंभूतस्य ब्रह्मणः पराक्त्वं निषेधति । एवंभूतब्रह्मसिद्धिश्च नैकस्मात्पदात्, एकभ्रमनिवृत्तावपि इतरभ्रमानिवृन्तेः; लक्षणया हि अखण्डब्रह्मसिद्धिः । न चैकपद्प्रयोगे लक्षणा; विरोधस्फूर्त्यभावात् । प्रयोक्तव्ये च पदान्तरे यावन्त्यो भ्रान्तयः संभाव्यन्ते, तन्निरसनार्थं पदबृन्दं प्रयोक्तव्यम्, तच्च सर्वत्रोपसंहर्त्तव्यमिति । यच्चानन्दाद्युपसंहारे संयद्वामत्वादेः सर्वत्र प्रसङ्ग इति । अत्रोच्यते—
+संयद्वामत्वादयो हि उपासनार्थं विधेयाः; विधिप्रयुक्तापूर्वस्य च नियतपरिमाणत्वात् अपूर्वसाधनधर्माणां यथाविधि व्यवस्था स्यात् । सत्यज्ञानादयस्तु वस्तुतत्त्वप्रतिपत्त्यर्था लक्ष्यमाणव्यक्तात्मना ब्रह्मस्वभावभूताश्चेति यत्र यत्र तत्त्वप्रतिपत्तिस्तत्र तत्र नेतव्या इति ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे आनन्दादिगुणानुपसंहाराद्वाक्यार्थनिर्धारणं, सिद्धान्ते तन्निर्धारणमिति फलभेदः । अत्र निर्गुणब्रह्मपरासु श्रुतिषु आनन्दस्वरूपत्वादयो धर्माः कचित् कचिच्छ्रूयन्ते । ते किं सर्वत्रोपसंहर्तव्या उत नेति सन्देहे नोपसंहर्तव्या इति पूर्वः पक्षः । सिद्धान्तस्तु प्रधानस्य ब्रह्मण आनन्दाद्य आनन्दस्वरूपत्वादयो धर्माः सर्वत्रोपसंहर्तव्याः, कस्मात्, सर्वभेदादेव, सर्वशाखासु वेद्यस्य ब्रह्मण एकत्वेन विद्यायां एकत्वादित्यर्थः ।
+ननु यदि ब्रह्मण एकत्वादानन्दाद्युपसंहारः, तर्हि प्रियशिरस्त्वादिधर्मोपसंहारोऽपि स्यादित्याशङ्कचाह--
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+आनन्दादयो गुणा उपसंहर्तव्याः । एवमुपसंहारं विनाऽनानन्दत्वादिभ्रमानिवृत्तेरानन्दादिरूपतच्चंपदार्थै क्यरूपमहावाक्यार्थबोधानुपपत्तिः। ब्रह्मण्येऽनानन्दत्वजडत्वादिवुद्धावपुरुषार्थत्वधीस्तत्प्राप्तौ स्यात् । ब्रह्मणि मिथ्यात्वबुद्धौ च तज्ज्ञाने मिथ्याविषयकत्वरूपाप्रामाण्यबुद्ध्या तस्याज्ञाननिवर्तकता न स्यात् । अतोऽनानन्दत्वजडत्वमिथ्यात्वभ्रमानिवृत्तयेऽनानन्दादिव्यावृत्त्युपलक्षितब्रह्मलक्षणया तात्पर्यविषयीभूतशुद्धब्रह्मबोध आनन्दज्ञानसत्यपदैर्जन्यते । तादृशस्य च बोधस्यानानन्दत्वादिभ्रमनिवर्तकत्वमानुभविकं यथा प्रकृष्टप्रकाशश्चन्द्र इत्यादिस्थलीयशुद्धचन्द्रादिव्यक्तिबोधस्याप्रकृष्टप्रकाशत्वादिभ्रमनिवर्तकत्वम् । तस्मात्प्रधानस्य महावाक्यार्थबोधस्योक्तरीत्योपकारका इत्यन्यत्राप्यानन्दत्वादयो गुणा उपसंहर्तव्या एव । न च प्रकृष्टप्रकाशश्चन्द्र इत्यादौ सत्यं ज्ञानमित्यादिप्रकृत च कथं स्वरूपमात्रगोचरं निर्विकल्पं शब्दजन्यवाक्यार्थबोधस्य सविकल्पकत्वनियमादिति वाच्यम् । कश्चन्द्र इति चन्द्रस्वरूपमात्रजिज्ञासानुसारेण महावाक्यार्थान्वयिशुद्धस्वरूपस्यैवाऽऽकाङ्क्षितत्वेन च तादृशबोधस्यैव तात्पर्यविषयत्वात् ऽएकधैवानुद्रष्टव्यम् ऽ [ बृ० ४ ।
+१ ] इत्यादित्यपुरुषं प्रकृत्याधिकारावसाने कैवल्यश्रुतिः ऽतस्य तावदेव चिरं यावन्न विमोक्ष्येऽथ संपत्स्येऽ [छा० ६ ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 गुणवद् उपासना-विधानस्य वास्तव-गुण-व्याख्यानाद् विवेकार्थम् इदम् अधिकरणम् । यथैकस्य ब्रह्मणः । संयद्-वामत्वादयः सत्य-कामादयश् च गुणा न सङ्कीर्येरन् । एवम् आनन्द-विज्ञानत्वादयो विभुत्व-नित्यत्वादिभिर् गुणैः प्रदेशान्तरोक्तैर्न सङ्कीर्येरन् । तत्-सङ्करे वा संयद्-वामत्वादयो ऽपि सत्य-कामादिभिः सङ्कीर्ये रन् । नहि ब्रह्मणो धर्मिणः सत्त्वे कश्चिद् विशेष इति पूर्वः पक्षः । राद्धान्तस् तु वास्तव-विधेययोर् वस्तु-धर्मतया चानुष्ठेयतया चाव्यवस्था-व्यवस्थे व्यवतिष्ठेते । वस्तुधर्मो हि यावद् वस्तु व्यवतिष्ठते । नासाव् एकत्रोक्तो ऽन्यत्रानुक्तो नास्तीति शक्यं वक्तुम् । विधेयस् तु पुरुष-प्रयत्न-तन्त्रः पुरुष-प्रयत्नश् च यत्र यावद्-गुण-विशिष्टे ब्रह्मणि चोदितः स तावत्येवावतिष्ठते नाविहितम् अपि गुणं गोचरी-कर्तुम् अर्हति । तस्य विधि-तन्त्रत्वाद् विधेश् च व्यवस्थानात् । तस्माद् आनन्द-विज्ञानादयो ब्रह्म-तत्त्वात्मतयोक्ता यत्र यत्र ब्रह्म श्रूयते तत्र तत्रानुक्ता अपि लभ्यन्ते । संयद्-वामादयश् चोपासना-प्रयत्न-विधि-विषया यथा-विध्य्-अवतिष्ठन्ते न तु यथावस्त्व् इति सिद्धम् । प्रिय-शिरस्त्वादीनां तूपास्यत्वम् आरोप्य न्यायो दर्शितः । तस्य ( ? )तु संयद्वामादिर् उक्तः । मोदन-मात्रं मोदः । प्रमोदः प्रकृष्टो मोदस्ताविमौ परस्परापेक्षावुपचयापचयौ ॥ ११ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+आनन्दादयः प्रधानस्य ॥११॥ प्राणस्य सविशेषत्वाद्युक्तः शाखान्तरीयवसिष्ठत्वाद्युपसंहारः , ब्रह्मणस्तु निर्विशेषत्वात् स्वशाखागतधर्मैरेव प्रमितिसिद्धेर्नानन्दाद्युपसंहार इति प्रत्यवस्थानात्सङ्गतिः । ननु वेद्यब्रह्मैक्याद् गुणोपसंहार उत्सर्गप्राप्तः ।  
+न चात्रापवादकमेवंशब्दवत् किंचिदुपलभ्यते तत्किमर्थमधिकरणमारभ्यते ? अत आह –
+
+**गुणविधानस्येति ।**  
+यद्यानन्दादयो ब्रह्मैक्यात्सर्वशाखासूपसंह्रियेरन् , तर्हि संयद्वामत्वादयः किमिति नोपसंहृता इति प्रतिबन्द्याशङ्कायां संयद्वामत्वादय उपासनार्थं विधेया विधिप्रयुक्तापूर्वस्य चानिर्ज्ञातपरिमाणत्वादपूर्वप्रयुक्तधर्माणां यथाविधि व्यवस्था , सत्यज्ञानादयस्तु वस्तुतत्त्वप्रमित्यर्था इति यत्र यत्र वस्तुतत्त्वप्रतिपत्तिस्तत्र तत्र नेतव्या इति विशेषप्रदर्शनेन प्रतिबन्दीं परिहर्तुमयमारम्भ इत्यर्थः । शिष्टं स्पष्टार्थम् । यत्तु - निर्विशेषे पदान्तरवैयर्थ्यादनुपसंहारः – इति , तत्रोच्यते ; सत्यज्ञानानन्दानन्तात्मत्वपदार्था इतरेतरं विशेषणविशेष्यभूता विरुद्धानृतजडदुःखपरिच्छेदानात्मताभ्रान्तीर्व्यावर्तयन्तः सत्तादिपरापरसामान्याधारभूतामेकामानन्दव्यक्तिं लक्षयन्ति सद् द्रव्यं कुम्भ इति पदानीव कुम्भव्यक्तिम् । एतादृशब्रह्मसिद्धिश्च नैकस्मात्पदात्तन्मात्रप्रयोगे विरोधाभावाल्लक्षणाया अनुत्थानात्प्रयोक्तव्ये च पदान्तरे यावन्त्यो भ्रान्तयः संभाव्यन्ते , तन्निरसनसमर्थपदवृन्दं प्रयोक्तव्यमिति समारोपितभ्रमनिरसनसमर्थं पदार्थवृन्दं सर्वत्रोपसंहर्तव्यमिति ॥११॥१२॥१३॥  
+इति षष्ठमानन्दाद्यधिकरणम् ॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+आनन्दादयः प्रधानस्य॥११॥ संयद्वामत्वादय इत्यादेर्यथाविधि व्यवस्थेत्यन्तस्यायमर्थः । अक्षिपुरुषोपासनार्थमुपास्यगुणत्वादयो संयद्वामत्वादयो दध्यादिवद्विधेयाः । अतः कालान्तरभाविफलोद्देश्यकगुणविशिष्टब्रह्मोपासनाविधिप्रयुक्तं फलापूर्वमभ्युपगन्तव्यम् , तत्प्रयुक्ताश्चेतिकर्तव्यतारूपा धर्माः । कर्तव्यत्वेनोपदिष्टस्य कथं कर्तव्यमित्याकाङ्क्षायामित्थं कर्तव्यमित्युपदिश्यमानस्तत्तत्प्रकारविशेषः खल्वितिकर्तव्यता , सात्वपूर्वप्रयुक्तेति पूर्वतन्त्रे सप्तमाद्ये व्युत्पादितम् । तदित्थं – यद्यपि यागेनाऽपूर्वं कृत्वा स्वर्गं भावयेदिति विधिना यागकर्तव्यताऽप्यवगम्यते ; तथापि तत्र न प्रकाराकाङ्क्षाऽस्ति , किंचिदुद्दिश्य द्रव्यत्यागरूपस्य लौकिकस्य तस्य निर्ज्ञातप्रकारत्वात् । न ह्योदनं पचेत्युक्ते कथमिति प्रकारविशेषाकाङ्क्षा जायते , जायते तु घृतपूरं पचेत्युक्ते । तथेहापूर्वकर्तव्यताया अनिर्ज्ञातप्रकारत्वात्तत्र कथमाकाङ्क्षायां तदितिकर्तव्यतारूपतयोपदिश्यमाना धर्मास्तत्प्रयुक्ता इति तदपूर्वमियतो धर्मानपेक्षत इति लोकतस्तत्परिमाणानवगमाद्यत्र यावतामन्वयस्तावद्भिस्तद्भवतीति विध्यनुसारेणावगन्तव्यत्वात् यथाविधि व्यवस्थेति। एवं चानिर्ज्ञातपरिमाणत्वादित्यस्यानिर्ज्ञातपरिमाणधर्मसाध्यत्वादित्यर्थः ; अपूर्वबहुत्वाभावेन यथाश्रुतानन्वयात् । अथवा – अवान्तरापूर्वाभिप्रायं सर्वमिदं वाक्यं योजनीयम् । बहुगुणविशिष्टब्रह्मोपासने हि पाठक्रमेण गुणचिन्तनेषु बहुषु जायमानेषु प्रयाजाद्यपूर्ववद्बहून्यवान्तरापूर्वाणि भवन्ति तत्प्रयुक्ताश्च भवन्ति उपास्यफलाः । अङ्गापूर्वाणामपि तदङ्गगुणप्रयोजकत्वात्तेषामियत्तारूपं परिमाणमनिर्ज्ञातं विध्यधीनं निर्ज्ञातमिति यथाविधि व्यवस्था ।
+
+**यावन्त्यो भ्रान्तय इति ।**  
+निर्गुणप्रकरणेषु गुणवैशिष्ट्याम्नानस्य प्रधानभूतनिर्गुणप्रमित्यर्थत्वसिद्ध्यर्थं गुणवैशिष्ट्यांशं त्यक्तुं ज्ञानत्वानन्दत्वादीनामन्यतमगुणवैशिष्ट्यश्रवणेऽपि विरोधस्फूर्तये प्रकरणान्तराम्नातगुणोपसंहारे कर्तव्ये विनिगमनाविरहान्नानाप्रकरणाम्नानात् सर्वगुणोपसंहारः कार्यः । न चैवं सगुणप्रकरणाम्नातसंयद्वामत्वादिगुणानामपि निर्गुणप्रकरणे उपसंहारप्रसक्तिः ; सच्चिदानन्दत्वानामुपसंहारस्यानृतजडदुःखात्मत्वपरिच्छिन्नत्वानात्मत्वभ्रान्तिनिवारणेनेव संयद्वामत्वादीनामुपसंहारस्य किंचिद्भ्रान्तिनिवर्तनेन सच्चिदानन्दापरिच्छिन्नप्रत्यगात्मभूतब्रह्मस्वरूपप्रमित्युपयोगित्वाभावादिति भावः ॥११॥१२॥१३॥  
+इति षष्ठमानन्दाद्यधिकरणम् ॥
+</details>
+
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 प्राणस्य सविशेषत्वाद् युक्त-शाखान्तरीयवसिष्ठत्वाद्य्-उपसंहारो ब्रह्मणो निर्विशेषत्वात् तद् धर्मैः स्व-शाखा-गतैर् एव प्रमिति-सिद्धेर् नानन्दाद्य्-उपसंहारः स्याद् इत्याशङ्क्याह -  
 आनन्दादय इति ।
@@ -61,19 +121,24 @@ title = "०६ आनन्दाद्यधिकरणम्"
 Those scriptural texts which aim at intimating the characteristics of Brahman separately ascribe to it various qualities, such as having bliss for its nature, being one mass of knowledge, being omnipresent, being the Self of all and so on. Now the doubt here presents itself whether in each place where Brahman is spoken of we have to understand only those qualities which actually are mentioned there, or whether we have to combine all qualities of Brahman mentioned anywhere.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: In the texts presenting the real nature of Brahman a few only of such characteristics of Brahman as of being naturally bliss itself, impartite consciousness, omnipresent, Self of all, and so on, are met with here and there. With regard to them the doubt arises: Are only those attributes of Brahman such as bliss etc. to be accepted in a particular place just as they are specifically mentioned there, or are all the attributes to be accepted everywhere?
+</details>
+
 <details><summary>मूलम्</summary>
 
 ब्रह्मस्वरूपप्रतिपादनपरासु श्रुतिषु आनन्दरूपत्वं विज्ञानघनत्वं सर्वगतत्वं सर्वात्मत्वमित्येवंजातीयका ब्रह्मणो धर्माः क्वचित् केचित् श्रूयन्ते। तेषु संशयः — किमानन्दादयो ब्रह्मधर्माः यत्र यावन्तः श्रूयन्ते तावन्त एव तत्र प्रतिपत्तव्याः, किं वा सर्वे सर्वत्रेति ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ब्रह्मणो ज्ञेयस्यैक्यान् निर्विशेषत्वाच् च संशयम् आह -  
 तेषु संशय इति ।  
 पूर्व-पक्षे सत्यादि-पदानुपसंहाराद् वाक्यार्थानवधारणं, सिद्धान्ते त्ववधारणम् इति फलम् । प्राणस्य सविशेषत्वाद् युक्तः शाखान्तरीयवसिष्ठत्वाद्य्-उपसंहारः, ब्रह्मणस् तु निर्विशेषत्वात्स्व-शाखा-गत-पदैर् एव प्रम् इति-सिद्धेर् व्यर्थः पदान्तरोपसंहार इति प्रत्य्-उदाहरणेन पूर्व-पक्षः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **ब्रह्मेति ।**  
 विषयं दर्शयति -  
@@ -82,6 +147,13 @@ Those scriptural texts which aim at intimating the characteristics of Brahman se
 **तेष्विति ।**  
 ब्रह्मैक्य-निर्विशेषत्वाभ्यां संशयम् आह -  
 तेष्विति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् ष्ट्वादयः श्रुता एवेत्यर्थः । उक्तमर्थं दृष्टान्तेन द्रढयति—न हीति ॥ अधिकरणसिद्धान्तमुपसंहरति — तस्मादिति ॥ आनन्दादयः प्रधानस्य ॥ विषयं दर्शयति — ब्रह्मस्वरूपेति ॥ ब्रह्मैकत्वनिर्विशेषत्वाभ्यां संशयमाह—तेषु संशय इति ॥ सविशेषे प्राणादौ गुणोपसंहारो युज्यते; निर्विशेषं तु ब्रह्म; तदेकस्मादपि पदात्प्रतिपन्नं चेत्तर्हि प्रतिपन्नमेवेति तत्र पदान्तरोपसंहारो व्यर्थ इत्यभिप्रेत्याह —तत्र यथाश्रुतीति ॥ सिद्धान्तमाह — आनन्दादय इति ॥ यद्यपि निर्विशेषं सर्वशाखास्वाख्यायते ब्रह्म, तथाप्य-
+
+प्रकटार्थविवरणम् नृतजडपरिच्छेदानात्मत्वादिव्यावृत्तिमन्तरेण सर्वविरोधिविनिर्मुक्तब्रह्मस्वरूपप्रतिपत्त्ययोगात् सकलानिष्टव्यवच्छेदेन ब्रह्मस्वरूपोपलक्षकाः आनन्दत्वादिसामान्यरूपाः पदार्थाः ब्रह्मण्यध्यस्तत्वेन तद्धर्माः सर्वत्रोपसंहर्तव्याः इति अपुनरुक्तपदोपसंहारसिद्धिरिति भावः ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -113,19 +185,32 @@ The pūrvapakshin maintains that only the attributes actually stated are to be u
 But this view the Sūtrakāra discards by declaring that delight and all the other qualities which belong to the subject, i.e. Brahman, are all of them to be understood in each place. The reason for this conclusion is the one given in Sūtra 10. In all the passages treating of Brahman the subject to which the qualities belong is one, non-different; hence, as explained at length under the preceding Sūtra, the qualities attributed to Brahman in any one place have to be combined wherever Brahman is spoken of.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Under such circumstances, the obvious conclusion is that the attributes are to be accepted just as they appear separately under the different contexts.
+
+Vedāntin: To this the reply is:
+
+All such characteristics of Brahman as bliss etc. are to be understood as belonging to It everywhere (in all the contexts).
+
+Why?
+
+Precisely because of non-difference in all the places; for that very principal entity, Brahman, is equally the substantive everywhere. Hence the attributes of Brahman exist (collectively) everywhere, in accordance with the illustration of the valour of Devadatta shown under the previous topic.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्र यथाश्रुतिविभागं धर्मप्रतिपत्तौ प्राप्तायाम् , इदमुच्यते — आनन्दादयः प्रधानस्य ब्रह्मणो धर्माः सर्वे सर्वत्र प्रतिपत्तव्याः। कस्मात् ? सर्वाभेदादेव — सर्वत्र हि तदेव एकं प्रधानं विशेष्यं ब्रह्म न भिद्यते। तस्मात् सार्वत्रिकत्वं ब्रह्मधर्माणाम् — तेनैव पूर्वाधिकरणोदितेन देवदत्तशौर्यादिनिदर्शनेन ॥ ११ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 सिद्धान्तम् आह -  
 इदम् इति ।  
 आनन्दत्व-सत्यत्व-ज्ञानत्वादि-सामान्यानि ब्रह्मणि कल्पिता धर्मास्तेषां सर्व-शाखा-सूप-संहारो नाम तद् वाचकानन्दादि-पदानाम् एक-वाक्यतयोच्चारणम् आनन्दः सत्यं ज्ञानम् अनन्तं ब्रह्म शुद्धमद्वयमात्मेति । तानि च समानाधिकरणानि पदानि विरुद्ध-धर्म-त्यागेन सर्वाधिष्ठान-भूतामेकामखण्डव्यक्तिं लक्षयन्ति । न चैकेनैव पदेन लक्ष्य-सिद्धेः पदान्तरं व्यर्थम् इति वाच्यं, एकस्मिन् पदे विरोधाभावेन लक्षणानवतारात् । यद्यपि पद-द्वये ऽपि लक्षणावतरति तथाप्यानन्दो ब्रह्मेत्युक्ते दुःखत्वाल्पत्वभ्रन्ति-निरासेऽप्यसत्त्व-जडत्वादि-भ्रमो भवेदतस् तन्-निरासार्थं सत्य-ज्ञानादि-पदानि प्रयोक्तव्यानि । न च भ्रमस्यानवधित्वाद् वाक्यम् अपर्यवसितं स्याद् इति वाच्यम् । सच्चिद्-आनन्दात्मकं सर्व-धर्म-शून्यमद्वयमविकल्पं ब्रह्माहम् इति विशेष-दर्शने सर्व-भ्रम-निरासात् । तच् च विशेष-दर्शनं यावद्भिः पदैर् भवति तावन्ति पदान्य् उपसंहर्तव्यानीति भावः ॥११॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तत्रेति ।**  
 वेद्य-ब्रह्मैक्याद् एवं-शब्दवद् अपवादकादृष्टेश् चौत्सर्गिको गुणोपसंहारः स्याद् इत्याशङ्क्य ब्रह्मैक्याद् आनन्दादीनां सर्वत्रोपसंहारे संयद्वामत्वादयो ऽपि किम् इति नोपसंह्रियेरन्न् इत्य् अभिप्रेत्य पूर्वपक्षयति -  
@@ -184,12 +269,17 @@ But in that case also such qualities as having joy for its head. &c., would have
 To this objection the next Sūtra replies.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: In that case all such characteristics as "having joy as the head" will also get mixed up everywhere. Thus in the Taittirīya Upaniṣad, after introducing the self constituted by bliss, it is said, "of him joy is verily the head, enjoyment is the right side, hilarity is the left side, bliss is the Self (i.e. trunk), Brahman is the tail that stabilizes" (II. v. 1).
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु एवं सति प्रियशिरस्त्वादयोऽपि धर्माः सर्वे सर्वत्र सङ्कीर्येरन्। तथा हि तैत्तिरीयके आनन्दमयमात्मानं प्रक्रम्य आम्नायते — ‘तस्य प्रियमेव शिरः। मोदो दक्षिणः पक्षः। प्रमोद उत्तरः पक्षः। आनन्द आत्मा। ब्रह्म पुच्छं प्रतिष्ठा’ (तै. उ. २। ५। १) इति। अत उत्तरं पठति —
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **नन्व् इति ।**  
 आनन्दमयस्य ब्रह्मणः सर्वत्राभेदात् तद् धर्मत्वेनानन्दादिवत्प्रिय-शिरस्त्वादयो ऽपि तत्र तत्र प्रसज्येरन्नो चेद् आनन्दादयो ऽपि सार्वत्रिका न स्युर् इति शङ्कते -  
@@ -223,16 +313,54 @@ To this objection the next Sūtra replies.
 12. (Such qualities as) joy being its head and so on have no force (for other passages); for increase and decrease belong to plurality (only).
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: Hence comes the answer:
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+(Qualities like) joy being Its head etc. are not to be taken everywhere, (being subject to increase and decrease and) increase and decrease (are possible only) if there is difference (and not in Brahman in which there is non-difference).
+
+प्रियशिरस्त्वादि (Qualities like) joy being Its head etc. अप्राप्तिः are not to be taken everywhere उपचयापचयौ increase and decrease हि because भेदे (are possible) in difference.
+
+Attributes like joy being Its head etc. mentioned in the Taittiriya Upanishad are not to be taken and combined in other places where the Upâsanâ of Brahman is enjoined, because the terms 'joy', 'satisfaction', 'great satisfaction', 'bliss', etc. indicate qualities which have increase and decrease relatively to each other and to other experiencers (Jivas), and therefore can exist only where there is difference. But Brahman being absolutely without any difference, these attributes cannot constitute Its nature, and as such they are to be confined to the texts prescribing them and not taken in other places.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रियशिरस्त्वाद्यप्राप्तिरुपचयापचयौ हि भेदे ॥ १२ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+प्रियशिरस्त्वादिधर्माणां न सर्वत्र प्राप्तिः । हि यस्मात् प्रियमोदप्रमोदानन्दानां परस्परापेक्षयोपचयापचयौ वृद्धिक्षयावनुभूयेते । तौ च धर्मिभेदे सत्येव स्वाभाविकौ भवतः ब्रह्मणस्तु निर्भेदत्वात् । एतेन संयद्वामत्वादयो ब्रह्मधर्मा व्याख्याताः, तेषामप्युपास्यगुणत्वाविशेषात् ।
+ज्ञानोपयोगित्वादानन्दादीनां संयद्वामत्वादिधर्मेभ्यो वैषम्यमाह--
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+प्रियशिरस्त्वं ब्रह्मप्रतिपत्त्युपायत्वेन कोशधर्मतयैवोक्तं न तु ब्रह्मधर्मतया । आदीति संयद्वामत्वादीत्यर्थः । तेषां त्वप्राप्तिरनुपसंहारः । हि यस्माद्भेदघटितायोपासनाय संयद्वामत्वादिरूपावुपचयापचयावुक्तौ न तु निर्गुणविद्यायां तेषामानन्दत्वादेरिव दर्शितप्रयोजनमस्तीति भावः ।
+१ ] इत्यादि । ऽ तस्य ह वा एतस्याऽऽत्मनो वैश्वानरस्य मूर्धैव सुतेजाश्चक्षुर्विश्वरूपः प्राणः पृथग्वर्त्माऽऽत्मा संदेहो बहुलो बस्तिरेव रयिः पृथिव्येव पादौ ऽ [ छा० ५ ।
+९ ] ऽ एतमितः प्रेत्याभिसंभविताऽस्मि ऽ [ छा० ३।
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ब्रह्मैक्याच्चेदानन्दत्वादि-धर्माणां सर्वत्र प्राप्तिस् तर्हि सगुण-ब्रह्म-विद्यागत-धर्म-प्राप्तिर् अपि स्याद् इति शङ्कानिरासार्थं सूत्रं व्याचष्टे -  
 प्रियेति ।  
 पुत्र-दर्शन-सुखं प्रियं तद् वार्तादिना मोदस् तस्य विद्याद्यतिशये प्रमोद इत्य्-एवं तारतम्यवन्तो धर्मास्त्व-द्वये ज्ञेये न प्राप्नुवन्ति तेषामब्रह्मस्वरूपाणां ब्रह्म-ज्ञानानुपयोगाद् इति भावः ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+शङ्कापूर्वकं सूत्रान्तरमवतारयति—नन्वेवं सतीत्यादिना ॥ प्रियशिरस्त्वाद्यप्राप्तिरुपचयापचयौ हि भेदे ॥ किं च एतेषां ब्रह्मधर्मत्वाभावादेव नास्ति ब्रह्मवाक्ये प्राप्तिरित्याह— न चैते प्रियशिरस्त्वादय इति ॥ किमर्थं तर्हीदं सूत्रमित्याशङ्कयाह - ब्रह्म-
+
+भाष्यम्
+
+प्रकटार्थविवरणम्
+
+धर्मांस्त्वेतानिति ॥ प्रियशिरस्त्वादिग्रहणं संयद्वामत्वादीनामुपलक्षणार्थम् ; तेषां नास्ति सर्वत्र प्राप्तिरिति न्यायो योजनीय इत्यर्थः । ननु सर्वत्रोपास्यस्य धर्मिण एकत्वात् भवत्येव तद्धर्मप्राप्तिरिति नायं न्यायोऽवतरतीत्याश- २० ङ्कयाह-तेषु हि सत्यपीति ॥ उपचयापचयौ हि भेद इत्येतद्योजयतिउपचितापचितगुणत्वं हीति ॥
 </details>
 </details>
 
@@ -261,13 +389,13 @@ Moreover, we have already demonstrated under I, 1, 12, that having joy for one's
 प्रियशिरस्त्वादीनां धर्माणां तैत्तिरीयके आम्नातानां नास्ति अन्यत्र प्राप्तिः, यत्कारणम् — प्रियं मोदः प्रमोद आनन्द इत्येते — परस्परापेक्षया भोक्त्रन्तरापेक्षया च उपचितापचितरूपा उपलभ्यन्ते। उपचयापचयौ च सति भेदे सम्भवतः। निर्भेदं तु ब्रह्म ‘एकमेवाद्वितीयम्’ (छा. उ. ६। २। १) इत्यादिश्रुतिभ्यः। न च एते प्रियशिरस्त्वादयो ब्रह्मधर्माः। कोशधर्मास्तु एते इत्युपदिष्टमस्माभिः ‘आनन्दमयोऽभ्यासात्’ (ब्र. सू. १। १। १२) इत्यत्र ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 तेषां ब्रह्म धर्मत्वं चासिद्धमित्याह -  
 न चैत इति ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **प्रियेति ।**  
 तत्र प्रतिज्ञां विभजते -  
@@ -294,6 +422,11 @@ Moreover, we have already demonstrated under I, 1, 12, that having joy for one's
 **कोशेति ।**  
 आनन्दमयस्य ब्रह्मत्वे कथं तद् धर्माणाम् एषामब्रह्म-धर्मतेत्याशङ्क्यानन्दमयाधिकरणे वृत्तं स्मारयति -  
 कोशेति ।
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+यदि निर्विशेषोपासनायां शाखान्तराम्नातगुणोपसंहारः प्रधानस्य ब्रह्मण एकत्वादुपेयेत, तथासति दहरशाण्डिल्यानन्दमयादिविद्यास्वपि प्रधानस्य ब्रह्मण एकत्वात् परस्परमुपसंहारस्स्यादिति शङ्कानिवर्तनार्थं सूत्रं- प्रियशिरस्त्वादीति । आदिपदेन सत्यकामत्वमनोमयत्वादिग्रह्णम् । अयमत्र परिहाराभिप्रायः- सविशेषवाक्येषूपासनाविधिपर्यालोचनया तानितान्युपासनानि भिद्यन्ते । तत्र च यस्यामुपासनायां शास्त्रबलाद्यावन्तो गुणा विधीयन्ते, तावद्भिरेव तस्या उपकारसिद्धेरन्यत्राम्नातगुणोपसंहारो न प्रधानैक्यमात्रेण सम्पादयितुं शक्यते । विद्यान्तराम्नातगुणोपसंहारे तत्तदुपासनाविधिप्राप्तक्रमादिविरोधापत्तेश्चेति । परस्परापेक्षयेति । इष्टवस्तुदर्शनजं सुखं प्रियं, तत्प्राप्तिजन्यं मोदः, तदुपभोगजं प्रमोदः, सर्वानुयायी आनन्द इति परस्परापेक्षयोत्कर्षापकर्षौ । एवं मनोमयत्वसत्यसङ्कल्पत्वादीनामप्यौपाधिकधर्मत्वात्तारतम्यादिकं द्रष्टव्यम् । सति भेद इति । भिद्यत इति भेदः सप्रपञ्चत्वं, ब्रह्मण उपास्यतया सप्रपञ्चत्वे विवक्षित इत्यर्थः । परमार्थतो निर्विशेषे ब्रह्मणि सत्यसङ्कल्पत्वादीनामौपाधिकधर्माणामुपासनाविवक्षयैवाम्नानाद्यथोपासनं व्यवस्थेति भावः । उपास्यानां ब्रह्मधर्माणां यथाविधि व्यवस्थेति प्रतिपादनार्थं प्रवृत्तेऽस्मिन् सूत्रे प्रियशिरस्त्वादिग्रहणं नोपपद्यते इत्याह- न चैत इति । ननु, भवत्वानन्दमयाधिकरणोक्तरीत्या प्रियशिरस्त्वादीनां कोशधर्मत्वं, तथापि नानुपपत्तिः । न ह्यत्र ब्रह्मधर्माणांमेव साङ्कर्यशङ्कापरिहारो विवक्षितः, अपि तु निर्विशेषविद्यागतानामानन्दादिधर्माणां यथा सर्वासु शाखासु प्राप्तिः, एवं सत्यसङ्कल्पत्वादीनामपि अव्यवस्थया प्राप्तिरिति शङ्का । इयं च शङ्का प्रियशिरस्त्वादीनामपि भवति । ब्रह्मप्रतिपत्त्युपयोगितया कोशानां सर्वत्रोपसंहारस्यापेक्षितत्वात् । तद्धर्माणां प्रियशिरस्त्वादीनामपि तद्द्वारा प्राप्तिरस्त्विति, तत्राह— अपि चेति । पञ्चकोशाम्नानं निर्विशेषप्रकरणे न निर्विशेषवस्तुध्यानाङ्गतया कोशोपासनाविधानार्थम् । अपि तु तत्त्वंपदार्थयोरैक्यस्य बोधनीयतया कर्तृत्वाद्यनर्थसंपृक्तस्य त्वंपदार्थस्य कथं तद्विनिर्मुक्ततत्पदार्थैक्यमिति शङ्कायां कोशोपाधिक एव त्वंपदार्थस्यानर्थसम्बन्धः, परमार्थतस्तु चैतन्यमात्रस्वरूप एव त्वमर्थ इति प्रतिपादनार्थम् । तदाह— चित्तावतारति । न चैतच्छङ्कानिवृत्त्यर्थमेवान्यत्र कोशोपसंहारोऽस्त्विति वाच्यम् । तत्रतत्र त्वंपदार्थशोधनार्थमवस्थाद्युपन्यासादेर्विद्यमानत्वात्तावतापि ध्यानायोपसंहारशङ्कानुन्मेषाच्च । यस्यां शाखायाञ्च निर्विशेषप्रकरणे विशिष्य त्वंपदार्थशोधनोपायो नाम्नातः, तत्र शाखान्तरोक्तत्वंपदार्थशोधोऽप्युपसंहर्तव्य इति प्रियशिरस्त्वादिकं कोशधर्मत्वेन प्राप्नोतीति तदप्राप्तिरिति सिद्धान्तोऽपि न सङ्गच्छते । अत आनन्दमयवाक्ये सविशेषब्रह्मोपासनं विवक्षितमिति कृत्वाचिन्तयैव प्रियशिरस्त्वादिग्रहणम् । कृत्वाचिन्तायाः प्रयोजनमाहस च न्याय इति । संयद्वामत्वादिष्विति । एते च सूत्रे आदिपदेन संगृहीताः॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
@@ -332,7 +465,7 @@ That the Ācārya refers to them, in the Sūtra, as attributes of Brahman (while
 अपि च परस्मिन् ब्रह्मणि चित्तावतारोपायमात्रत्वेन एते परिकल्प्यन्ते, न द्रष्टव्यत्वेन। एवमपि सुतरामन्यत्राप्राप्तिः प्रियशिरस्त्वादीनाम्। ब्रह्मधर्मांस्तु एतान्कृत्वा न्यायमात्रमिदम् आचार्येण प्रदर्शितम् — प्रियशिरस्त्वाद्यप्राप्तिरिति। स च न्यायः अन्येषु निश्चितेषु ब्रह्मधर्मेषु उपासनायोपदिश्यमानेषु नेतव्यः — संयद्वामत्वादिषु सत्यकामत्वादिषु च ।
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **एवम् अपीति ।**  
 ब्रह्मणि चित्तावतारोपायत्वे ऽपि तेषां प्राप्तिः स्याद् इत्य् आशङ्क्याह -  
@@ -349,7 +482,7 @@ That the Ācārya refers to them, in the Sūtra, as attributes of Brahman (while
 ज्ञेये बाह्य-धर्माणाम् अनुपयोगाद् अप्राप्तिर् इति न्यायात् संयद्-वामत्वादीनामप्राप्तिर् इति सूत्रं व्याख्येयमित्य् अर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **अपि चेति ।**  
 इतश् च प्रिय-शिरस्त्वादीनां ब्रह्म-वाक्ये न प्राप्तिर् इत्याह -  
@@ -399,19 +532,24 @@ That the Ācārya refers to them, in the Sūtra, as attributes of Brahman (while
 For those passages may all indeed have to do with the one Brahman as the object of meditation, but as owing to the different nature of the opening sentences the meditations are different ones, the attributes mentioned in any one are not valid for the others. The case is analogous to that of two wives ministering to one king, one with a fly-flap, the other with an umbrella; there also the object of their ministrations is one, but the acts of ministration themselves are distinct and have each their own particular attributes. So in the case under discussion also. Qualities in which lower and higher degrees can be distinguished belong to the qualified Brahman only in which plurality is admitted, not to the highest Brahman raised above all qualification. Such attributes therefore as having true desires and the like which are mentioned in some particular place only have no validity for other meditations on Brahman.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The attributes of "having joy as the head" and so on, mentioned in the Taittirīya Upaniṣad, are not to be added elsewhere, since joy, enjoyment, hilarity, and bliss are perceived to be of different degrees of intensity or feebleness in relation to one another and in respect of the (different) enjoyers. Intensity or feebleness co-exist only with difference, whereas Brahman is without any difference, as is known from such texts as, "one only without a second" (Ch. VI. ii. 1). And it was taught by us under the aphorism, "He who is full of Bliss is Brahman on account of repetition" (I. i. 12), that these attributes of "having joy as head" etc. do not belong to Brahman, but to the blissful sheath. Moreover, these are imagined as means for concentrating the mind on the supreme Brahman, but they are not meant for realization (as actual characteristics). While this is their purpose, this is all the more reason why the attributes of "having joy as the head" and so on are not to be added everywhere. But admitting for the sake of argument that these are attributes of Brahman, the teacher (Vyāsa) has only shown the reason why the attributes of "having joy as head" and so on, are not to be added elsewhere. This reasoning is to be applied to other attributes also that undoubtedly belong to Brahman, and are enjoined for meditation, such for instance as, saṁyadvāma (resort of all blessings—Ch. IV. xv. 2) and satyakāma (having inevitable desire—Ch. III. xiv. 2). Even though the Brahman to be meditated on is the same in all of them, yet the meditations differ according to the different contexts, and as such the attributes found in one are not to be transferred to another. Just as the two wives of a king may adore him in two ways—one with a chowrie (fly-whisk) and the other with an umbrella, and the behaviour of the king may differ there according to the mode of adoration, although the person adored is the same, so also is the case here. The possession of intensive or feeble attributes is possible in the case of the qualified Brahman alone, with regard to whom dualistic ideas persist, but not so in the case of the unqualified supreme Brahman. Hence the attributes of "having inevitable desires" etc. which are heard of in particular contexts are not to be added everywhere. This is the idea.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तेषु हि सत्यपि उपास्यस्य ब्रह्मण एकत्वे, प्रक्रमभेदादुपासनाभेदे सति, न अन्योन्यधर्माणाम् अन्योन्यत्र प्राप्तिः। यथा च द्वे नार्यौ एकं नृपतिमुपासाते — छत्रेण अन्या चामरेण अन्या — तत्रोपास्यैकत्वेऽपि उपासनभेदो धर्मव्यवस्था च भवति — एवमिहापीति। उपचितापचितगुणत्वं हि सति भेदव्यवहारे सगुणे ब्रह्मण्युपपद्यते, न निर्गुणे परस्मिन्ब्रह्मणि। अतो न सत्यकामत्वादीनां धर्माणां क्वचिच्छ्रुतानां सर्वत्र प्राप्तिरित्यर्थः ॥ १२ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 ज्ञानानुपयोगे ऽपि ध्याने तेषां धर्माणाम् उपयोगाद् उपास्य ब्रह्मैक्यात् प्राप्तिर् अन्योन्य-विद्यासु स्याद् इत्याशङ्क्याह -  
 तेषु हीति ।  
 ध्यान-विधि-पर-तन्त्राणां धर्माणां यथाविधि व्यवस्थेत्यर्थः ॥१२॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तेष्विति ।**  
 तत्रापि ब्रह्मैक्यात् किम् इत्य् अन्योन्यत्रोपसंहारो न स्याद् इत्याशङ्क्याह -  
@@ -455,19 +593,40 @@ For those passages may all indeed have to do with the one Brahman as the object 
 13. But other (attributes are valid for all passages relative to Brahman), the purport being the same.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+But all the other attributes like bliss, which are spoken of for propounding the real nature of Brahman, are to be understood everywhere, since they have an identity of purport, that is to say, the Brahman, which possesses these attributes and which they seek to establish, is the same. Hence there is a difference (between the two groups of attributes), inasmuch as these (latter) are meant simply for the attainment of knowledge (and not for meditation).
+</details>
+
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+But other attributes (like Bliss etc. are to be combined) on account of identity of purport.
+
+इतरे Other attributes तु but अर्थसामान्यात् on account of identity of purport.
+
+Attributes like Bliss, Knowledge, all-pervading, etc., which describe the nature of Brahman are to be combined, for their purport is the one and indivisible, unconditioned Brahman. These attributes are mentioned with a view to the knowledge of Brahman and not for Upâsanâ.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इतरे त्वर्थसामान्यात् ॥ १३ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+उपास्यधर्मापेक्षया इतरे त्वानन्दादयो धर्मा ज्ञानैकफलाः सर्वत्रोपसंहियन्ते । कुतः, अर्थसामान्यात्, अर्थस्य प्रतिपाद्यस्य ब्रह्मणः सामान्यादेकत्वादित्यर्थः । एवं चान्तरेणोपसंहारं यथावद् ब्रह्मस्वरूपविषयकमहावाक्यार्थज्ञानसाध्याया अविद्यानिवृत्तेरसम्भवात् सर्वत्रानन्दादय उपसंहर्तव्या इति सिद्धम् ।
+पूर्वत्र ब्रह्मस्वरूपाणामानन्दादीनामुपसंहार्याणां ब्रह्मज्ञानोपायत्वमभिहितम् ।
+अधुना त्वब्रह्मस्वरूपस्यानुपसंहार्यस्यार्थादिपरत्वरूपंधर्मस्य ब्रह्मज्ञानोपायत्वमभिधीयत इत्येकफलत्वसङ्गत्येदमाह—
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 संयद्-वामत्वादि-धर्मेभ्य आनन्दादीनां वैषम्यं ज्ञानोपयोगित्वादित्याह -  
 इतरे त्विति ।  
 सत्य-ज्ञानानन्दात्म-ब्रह्म-शब्दाः पञ्च सर्वत्रोपसंहर्तव्या इति सिद्धम् ॥१३॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **इतरेत्विति ।**  
 विधिपर-तन्त्रेभ्यः सत्य-कामत्वादिभ्यो वस्तु-धर्माणाम् आनन्दादीनां ब्रह्मतत्त्वमित्य् उपयोगितया यत्र यत्र ज्ञेयं ब्रह्मोच्यते तत्र तत्र प्राप्तिर् इति विशेषम् आह -  
@@ -476,6 +635,11 @@ For those passages may all indeed have to do with the one Brahman as the object 
 **इतरे त्वित्यादिना ।**  
 सूत्रितं विशेषं विशदयति -  
 इतरे त्वित्यादिना ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+इतरे त्वर्थसामान्यात् ॥
 </details>
 </details>
 
@@ -497,11 +661,22 @@ Other attributes, however, such as bliss and so on which scripture sets forth fo
 इतरे तु आनन्दादयो धर्मा ब्रह्मस्वरूपप्रतिपादनायैव उच्यमानाः, अर्थसामान्यात् प्रतिपाद्यस्य ब्रह्मणो धर्मिण एकत्वात् , सर्वे सर्वत्र प्रतीयेरन्निति वैषम्यम् —प्रतिपत्तिमात्रप्रयोजना हि ते इति ॥ १३ ॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 ब्रह्मस्वरूप-सिद्ध्य्-अर्थमुच्यमानत्वमेवानन्दादीनां वैषम्यार्थं कथयति -  
 प्रतिपत्तीति ।  
 सत्यत्व-ज्ञानत्वानन्दत्वात्मत्व-पूर्णत्व-लक्षणाः पञ्च पदार्था ज्ञानाधिकारे सर्वत्रोपसंहर्तव्या इति वक्तुम् इति-शब्दः ॥ १३ ॥
+</details>
+
+<details><summary>अद्वैतानन्दः - ब्रह्मविद्याभरणम् (यान्त्रिक-पाठः)</summary>
+
+ननु, यदि यस्यामुपासनायां ये धर्मा आम्नाताः, ततोऽन्येषां नोपसंहारः । तथासति निर्विशेषप्रकरणानाम्नातानां सर्वज्ञत्वादीनामपि सविशेषवाक्ये उपसंहारो न स्यादित्याशङ्कानिवृत्त्यर्थं सूत्रम् । अयमत्र परिहाराभिप्रायः—सर्वज्ञत्वादीनामाम्नानस्य निर्विशेषप्रकरणेऽप्येतदेव प्रयोजनं, यत् प्रधानादिव्यावृत्तासाधारणस्वरूपेण ब्रह्मावगमः । इदं च प्रयोजनं सविशेषविद्यास्वपि तुल्यम् । तत्राप्युपास्यब्रह्मस्वरूपस्य धर्मिणः प्रधानादिव्यावृत्ततया अवगन्तव्यत्वात् । परं तु तत्र सर्वज्ञत्वादीनामनृतत्वं नावगन्तव्यमिति निषेधमुखप्रवृत्तनिर्विशेषवाक्योपसंहारो नास्ति ।
+इति आनन्दाद्यधिकरणम् ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+संयद्वामत्वादिगुणेभ्य आनन्दादिपदार्थानां वैषम्यमाह-इतरे त्विति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>

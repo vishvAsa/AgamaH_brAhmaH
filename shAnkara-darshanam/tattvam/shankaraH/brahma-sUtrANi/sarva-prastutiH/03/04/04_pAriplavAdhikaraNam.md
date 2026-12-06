@@ -15,12 +15,23 @@ title = "०४ पारिप्लवाधिकरणम्"
 23. (The stories told in the Upanishads) are for the purpose of the pāriplava; we deny this on account of (certain stories only) being specified.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+If it be said (that the stories that occur in the Upanishads are) for the purpose of Pâriplavas, (we say) not so, because (certain stories alone) are specified (by the Sruti for this purpose).
+
+पारिप्लवार्थाः For the purpose of Pâriplavas इति चेत् if it be said न not so विशेषितत्वात् on account of (certain stories alone) being specified.
+
+In the Aswamedha sacrifice, which lasts for one year, the sacrificer and his family are expected to hear at intervals the recital of certain stories. These are known as Pâriplavas, and form part of the ritualistic acts. The question is whether Upanishadic stories also serve this purpose, in which case they become part of the rites, and this means that the whole of Jnânakânda becomes subservient to Karmakânda. The stories referred to are those relating to Yâjnavalkya and Maitreyi, Pratardana and so on, which we find in the Brihadâranyaka, Kaushitaki and other Upanishads.
+
+This Sutra denies that they serve the purpose of Pâriplavas, for the scripture specifies the stories that are meant for this purpose. Any and every story cannot serve this purpose. Upanishadic stories are not mentioned in this category.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पारिप्लवार्था इति चेन्न विशेषितत्वात् ॥ २३ ॥
 </details>
 
-<details><summary>वैयासिक-न्याय-माला</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला</summary>
 
 पारिप्लवार्थमाख्यानं किंवा विद्यास्तुतिस्तुतेः ॥  
 ज्यायोऽनुष्ठानशेषत्वं तेन पारिप्लवार्थता ॥ ९ ॥  
@@ -29,12 +40,81 @@ title = "०४ पारिप्लवाधिकरणम्"
 --वैयासिकन्यायमाला
 </details>
 
-<details><summary>भामती</summary>
+<details><summary>भारती-तीर्थः - वैयासिक-न्याय-माला (विस्तरः)</summary>
+
+(चतुर्थे, आख्यानस्य विद्यास्तुत्यर्थताधिकरणे सूत्रे - )  
+चतुर्थाधिकरणमारचयति -  
+पारिप्लवार्थमाख्यानं किंवा विद्यास्तुतिस्तुतेः ॥  
+ज्यायोऽनुष्ठानशेषत्वं तेन पारिप्लवार्थता ॥ ९ ॥  
+मनुर्वैवस्वतो राजेत्येवं तत्र विशेषणात् ॥  
+अत्र विद्यैकवाक्यत्वभावाद्विद्यास्तुतिर्भवेत् ॥ १० ॥  
+"अथ ह याज्ञवल्क्यस्य द्वे भार्ये बभूवतुः" - "जनको ह वैदेह आसाञ्चक्रे" इत्यादिकमुपनिषदि श्रूयमाणमाख्यानं पारिप्लवार्यं भवितुमर्हति । अश्वमेधयागे रात्रिषु राजानं सकुटुम्बमुपवेश्य तस्याग्रे वैदिकान्युपाख्यानान्यध्वर्युणा वक्तव्यानि । तदिदं पारिप्लवाख्यं कर्म "पारिप्लवमाचक्षीत" इति वाक्येन विहितम् । तदर्थत्वे सत्यौपनिषदाख्यानान्यनुष्ठानायोपयुज्येरन् । ज्यायोऽनुष्ठानं विद्यास्तुतेः । तस्मात्पारिप्लवार्थम् ॥  
+इति प्राप्ते, ब्रूमः - प्रथमेऽहनि - 'मनुर्वैवस्वतो राजा', द्वितीयेऽहनि - 'यमो वैवस्वतो राजा', इत्याद्याख्यानानां पारिप्लवार्थानां विशेषितत्वादौपनिषदानामाख्यानानां तच्छेषत्वं न सम्भवति । संनिहितविद्यास्तावकत्वे तु विद्यावाक्यैरेकवाक्यता लक्ष्यते । तस्मात् - विद्यास्तावकमाख्यानम् ॥
+</details>
+
+<details><summary>अमलानन्दः - शास्त्रदर्पणम् (यान्त्रिक-पाठः)</summary>
+
+ऽअथ ह याज्ञवल्क्यस्य द्वे भार्ये बभूवतुःऽ इत्याद्याख्यानानि विद्यासंनिधौ श्रुतानि किमाश्वमेधिकपारिप्लवप्रयोगार्थानि, उत विद्यार्थानीति संशयः; ऽसर्वाण्याख्यानानि पारिप्लवेऽ इति सर्वशब्दात्, ऽपारिप्लवमाचक्षीतऽ इति पुनर्विधानाच्च । परिप्लुत्यानियमेन बुद्धिस्थकथनं पारिप्लवः । पूर्वत्रोद्गीथादिस्तुत्यर्थत्वादुपास्यविषयसमर्पकत्वं रसतइतेम्त्वादेर्ज्याय इत्युक्तम्, तर्ह्याख्यानानामपि विद्यास्तुत्यर्थत्वात्साक्षात्पारिप्लवप्रयोगशेषत्वं ज्यायः अनुष्ठानपर्यवसानसंभवात् !।
+यद्यप्यौपनिषदाख्यानानि विद्यासंनिधौ श्रुतानि, तथापि ‘सर्वाण्याख्यानानि पारिप्लवे’ इति सर्वशब्दश्रुत्या निःशेषार्थया दुर्बलस्य संनिधेर्बाधितत्वात्पारिप्लवार्थान्येवाख्यानानि । न च ‘यस्याश्विने शस्यमाने सूर्यो नाभ्युदियादपि सर्वदाशतयीरनुब्रूयात्’ इति दाशतयीनां विनियोगेऽपि प्रातिस्विकविनियोगैस्तत्र तत्र कर्माणि यथा विनियोगो न विरुध्यते, तथेहापि सत्यपि पारिप्लवे विनियोगे संनिधानाद्विद्याङ्गत्वमपि भविष्यतीति वाच्यम् ; दाशतयीनां ‘दाशतयी:’ इति समुदायविनियोगस्य, प्रातिस्विकानाम् ‘ऐन्द्र्या गार्हपत्यम्’ इत्यादिविनियोगानां च श्रौतत्वेन तुल्यबलत्वात् । क्वचिच्च समानबलतया सकृत्प्रवृत्तस्य प्रातिस्विकविनियोगस्यावगुण्ठनाभावाल्लिङ्गादिभिरपि मन्त्रविनियोगं सहते सर्वशब्दः । इह तु संनिधानाच्छ्रुतेर्बलीयस्त्वात्पारिप्लवार्थत्वमिति प्राप्ते, अभिधीयते—
+‘सर्वाण्याख्यानानि पारिप्लवे शंसति’ इत्यभिधाय पुनः ‘पारिप्लवमाचक्षीत’ इति विधाय, ततः ‘मनुर्वैवस्वतो राजा बभूव’ इत्यादि पठ्यते ; तत्र पुनर्विधानं वाक्यशेषगताख्याननियमार्थम्; इतरथा वैयर्थ्यात् । अतः सर्वशब्दोऽपि तत्रैव संकोच्यः । वाक्यशेषगताख्यानानामपि मध्ये एकव्याद्यभिधायोपरमस्य व्यावर्तकतया च तस्यार्थवत्ता । पुनर्विधिश्श्रुत्या चावच्छेदिकया सर्वशब्दश्रुतौ भग्नदर्पायां निर्भयः संनिधिः विद्यास्वेवोपनिषदाख्यानानि विनियुञ्जीत ; प्रतिपत्तिसौकर्य च प्रयोजनम् ॥
+</details>
+
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+अत्र पूर्वपक्षे औपनिषदाख्यायिकानां पारिप्लवप्रयोगशेषत्वात् तदेकवाक्यतोपपन्नशब्दबोध्यविद्यायाः प्राधान्याभावेन पुरुषार्थहेतुत्वासिद्धिः, सिद्धान्ते तासां विद्यास्तुत्यर्थत्वाद्विद्यैकवाक्यतया तस्याः प्राधान्येन पुरुषार्थहेतुत्वसिद्धिरिति फलभेदः । तत्र तत्र ऽअथ ह याज्ञवल्क्यस्य द्वे भार्ये बभूवतुःऽ (बृ. ४-५-१) इत्याद्याख्यायिकाः श्रूयन्ते । ताः किं पारिप्लवार्था उत सन्निहितविद्यास्तुत्यर्था इति संशये पारिप्लवार्थाः, अश्वमेधे पुत्रादिपरिवृताय राज्ञे यन्नानाविधकथाकथनं तत्
+पारिप्लवशब्देनोच्यते, तदर्था एवाख्यायिका इति चेदिति पूर्वः पक्षः । सिद्धान्तस्तु न पारिप्लवार्थाः । कुतः, विशेषितत्वात् । ऽपारिप्लवमाचक्षीतेऽत्युपक्रम्य ऽमनुर्वैवस्वतो राजेऽत्यादिवाक्यशेषे कासाञ्चिदेवाख्यायिकानां पारिप्लवशेषत्वेन विशेषितत्वादित्यर्थः ।
+ननु तर्हि किमर्था इमा आख्यायिका इत्याशङ्क्य सन्निधिबलाद्विद्यार्था इत्याह-
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+ऽ अथ ह याज्ञवल्क्यस्य द्वे भार्ये ऽ [ बृ० ४ ।
+</details>
+
+<details><summary>वाचस्पति-मिश्रः - भामती</summary>
 
 यद्यपि उपनिषदाख्यानानि विद्यासंनिधौ श्रुतानि तथापि “सर्वाण्य्-आख्यानानि पारिप्लवे” इति सर्व-श्रुत्या निःशेषार्थतया दुर्बलस्य संनिधेर् बाधितत्वात् पारि-प्लवार्थान्येवाख्यानानि । न च सर्वा दाशतयीर् अनुब्रूयाद् इति विनियोगे ऽपि दाशतयीनां प्रातिस्विक-विनियोगात् तत्र तत्र कर्मणि यथा विनियोगो न विरुध्यते तथेहापि सत्य् अपि पारिप्लवे विनियेगे संनिधानाद् विद्याङ्गत्वम् अपि भविष्यतीति वाच्यम् । दाशतयीषु प्रातिस्विकानां विनियोगानां समुदाय-विनियोगस्य च तुल्य-बलत्वाद् इह तु संनिधानात् श्रुतेर् बलीयस्त्वात् । तस्मात् पारि-प्लवार्थान्येवाख्यानानीति प्राप्त उच्यते - नैषामाख्यानानां पारिप्लवे विनियोगः । किन्तु पारि-प्लवमाचक्षीतेत्युपक्रम्य यान्याम्नातानि मनुर्वैवस्वतो राजेत्यादीनि तेषामेव तत्र विनियोगः, तान्येव हि पारिप्लवेन विशेषितानि । इतरथा पारिप्लवे सर्वाण्याख्यानानित्येतावतैव गतत्वात् पारि-प्लवमाचक्षीतेत्य्-अनर्थकं स्यात् । आख्यान-विशेषणत्वे त्वर्थवत् । तस्माद् विशेषाणानुरोधात् सर्व-शब्दस् तद् अपेक्षो न त्वशेष-वचनः । यथा सर्वे ब्राह्मणा भोजयितव्या इत्य्-अत्र निमन्त्रितापेक्षः सर्व-शब्दः । तथा चोपनिषदाख्यानानां विद्या-संनिधिरप्रतिद्वन्दीं विद्यैक-वाक्यतां सोऽरोदीदित्यादीनाम् इव विद्येक-वाक्यत्वं गमयतीति सिद्धम् । प्रतिपत्तिसौकर्याच्चेत्य् उपाख्यानेन हि बाला अप्य् अवधीयन्ते यथा तन्त्रोपाख्यायिकयेति ॥ २३ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>अमलानन्दः - वेदान्तकल्पतरुः</summary>
+
+पारिप्लवार्था इति चेन्न विशेषितत्वात् ॥२३॥ पूर्वत्रोद्गीथादिस्तुत्यर्थत्वादुपास्यविषयसमर्पकत्वं रसतमत्वादेर्ज्याय इत्युक्तम्, तर्ह्याख्यानानामपि विद्यास्तुत्यर्थत्वात् सकाशात्परिप्लवप्रयोगशेषत्वं ज्यायोऽनुष्ठानपर्यवसानसंभवादिति संगतिः ।  
+ननु ‘‘यस्याश्विने शस्यमाने सूर्यो नाभ्युदियादपि सर्वा दाशतयीरनुब्रूयादि’’ति सर्वासामृचामाश्विनग्रहशंसने सर्वश्रुत्या विनियुक्तानामपि प्रातिस्विकार्थेषु विनियोगादाख्यानानां पारिप्लवे विद्यायां च विनियोगः किं न स्यादत आह –
+
+**न च सर्वा इति ।**  
+ऐन्ध्रा गार्हपत्यमिति प्रातिस्विकविनियोगानां सर्वा दाशतयीरिति समुदायविनियोगस्य च श्रौतत्वेन तुल्यत्वात् प्रातिस्विकविनियोगं सहते सर्वशब्दः, क्वचित्समानस्य सकृत्प्रवृत्तस्य प्रातिस्विकविनियोगस्यावकुण्ठनाभावाल्लिङ्गादिभिर्मन्त्रविनियोगाविघातकत्वमित्यर्थः ।  
+अश्वमेधे हि प्रथमेऽहनि मनुर्वैवस्वतो राजेत्याह द्वितीयेऽहनि यमो वैवस्वतो राजेत्याह तृतीयेऽहनि वरुण आदित्य इत्याद्याख्यानविशेषो वाक्यशेषे विनियुज्यते, तद्बलादुपक्रमस्य संकोचमाह –  
+नैषामिति ।  
+ननूपक्रमे ‘‘सर्वं शंसती’’त्यभिधाय पुनः ‘‘पारिप्लवमाचक्षीते’’ति उपसंहारगतेर्विशेषः सर्वशब्दानुसारेण उपलक्षणार्थत्वेन व्याख्यायातामत आह –  
+इतरथेति ।  
+प्रथमं ‘‘सर्वाण्याख्यानानि पारिप्लवे शंसन्ती’’त्यभिधाय पुनः ‘‘पारिप्लवमाचक्षीतेति’’ विधाय ततो मनुर्वैवस्वत इत्यादि पठ्यते, तत्र पुनर्विधानं वाक्यशेषगताख्याननियमार्थमितरथा वैयर्थ्यात्सर्वशब्दोऽपि वाक्यशेषगताख्यानानामपि मध्य एकद्व्याद्यभिधायोपरमं व्यावर्तयितुमिति तस्यार्थवत्ता ।  
+अत्र पुनर्विधिश्रुत्याऽवच्छेदिकया सर्वश्रुतौ भग्नदर्पायां निर्भयः सन्निधिर्विद्यास्वेवौपनिषदाख्यानानि विनियुञ्जीतेत्याह –  
+तथा चेति ।  
+अनेन द्वितीयं सूत्रं योजितम् । सोऽरोदीदित्यादीनां विध्येकवाक्यतां यथा विधिसन्निधिरवगमयेदेवमाख्यानानां विद्यासन्निधिर्विद्यैकवाक्यतां गमयतीति योजना । अवधीयन्त इति कर्मकर्तरि । तन्रोपाख्यायिका कथापरो ग्रन्थः ॥२३॥२४॥  
+इति चतुर्थं पारिप्लवाधिकरणम् ॥
+</details>
+
+<details><summary>अप्पय्य-दीक्षितः - कल्पतरुपरिमलः</summary>
+
+पारिप्लवार्था इति चेन्न विशेषितत्वात् ॥२३॥  
+**स्तुत्यर्थत्वात्सकाशादिति ।**  
+स्तुत्यर्थत्वापेक्षयेत्यर्थः ।  
+आश्विनग्रहशंसने इति ।  
+आश्विनस्तोत्रशंसन इत्यर्थः । "ग्रहं वा गृहीत्वा चमसं वोन्नीय स्तोत्रमुपाकुर्यादि"ति ग्रहग्रहणस्तोत्रोपाकरणयोः पौर्वापर्यसम्बन्धश्रवणाद् ग्रहशब्देन स्तोत्रं लक्षितम् ।  
+ननु यस्य मन्त्रस्य श्रौतो विनियोगस्तद्विनियोगं सर्वश्रुतिः सहतां , यस्य लिङ्गादिभिर्विनियोगस्तं नियोगं कथं सहेतेत्याशङ्क्याह –  
+क्वचित्समानस्येति ।  
+क्वचिद्विनियोगे समानस्य तद्विनियोजकप्रमाणेन तुल्यबलस्यात एव विनियोगान्तरं सोढवतः सर्वशब्दस्य लिङ्गादिभिर्दुर्बलैरन्यत्रापि यो विनियोगस्तद्विघातकत्वं नास्ति , तत्र हेतु: –  
+सकृत्प्रवृत्तस्यावकुण्ठनाभावादिति ।  
+एकत्र त्यक्तनियमस्य सर्वशब्दस्यान्यत्रापि नित्यमत्यागविरोधिनियन्त्रणासंभवादित्यर्थः । ननु एवं सति ज्योतिष्टोमे स्तोत्रविनियुक्तानामृचां मध्ये कस्याश्चिदाग्नेय्या आग्नीध्नोपस्थाने श्रौतविनियोगेन स्तोत्रविनियोगनियमनभङ्गो जात इति स्तोत्रविनियुक्तानां सर्वासामपि ऋचां लिङ्गात् तत्र तत्र विनियोगः प्रसज्येत ? श्रौतविनियोगेन नैराकाङ्क्ष्यान्न तासां लैङ्गिको विनियोगः , आकाङ्क्षामूलत्वाल्लिङ्गेन विनियोगकल्पनाया इति चेत् , तर्हि दाशतयीनामपि श्रौतविनियोगनिराकाङ्क्षाणां नास्ति लैङ्गिको विनियोग इति लिङ्गादिभिर्मन्त्रविनियोगोक्तिरियं निरालम्बनेति – चेत् , उच्यते ; यासां श्रौतविनियोगेन निराकाङ्क्षाणामपि दाशतयीनामवश्यंभावी लैङ्गिको विनियोगस्तद्विषयमिदमाचार्यवचनं , यथा यत्रैकविंशतिमनुब्रूयात् प्रतिष्ठाकामस्येत्यादौ सामिधेनीविवृद्धिः श्रुता , तत्र प्रवोवाजीयाद्यभ्यासेन संख्यापूरणं न भवति , किंतु ऋगन्तरागमेनेत्यभ्यासेन संख्यापूरणं सामिधेनीष्वभ्यासप्रकृतित्वा (जै. अ. १० पा. ५ सू. २७) दिति दाशमिकाधिकरणे स्थितम् । तत्र गम्यमानानामृचाम् अभिप्रकाशनलिङ्गदेवाऽऽगमात्तदागमाभावे सामिधेनीपरिच्छेदकैकविंशतिसंख्यानुपपत्तेः आगमे चाग्निप्रकाशनलिङ्गस्यैव शरणीकरणीयत्वात् । न च – जपपारायणादिविनियुक्तानामपि विधिवाक्यानां यथा विधायकत्वं तथा परिप्लवविनियुक्तनामप्युपाख्यानानां स्तावकत्वं स्यादिति – वाच्यम् ; अग्निहोत्रादिविधौ प्रवृत्तिविशेषोऽस्तीति जपपारायणादिविधिवद्विधायकत्वाभ्युपगमेऽपि स्तुतौ प्रवृत्तिविशेषालाभेन शंसनविनियोगनिराकाङ्क्षाणां सन्निधिमात्रेण स्तुत्यर्थत्वकल्पनायोगादिति भावः ।  
+उपलक्षणार्थत्वेन व्याख्यायतामिति ।  
+विशेषप्रवृत्तोपक्रमानुसारेणौपसंहारिकविशेषश्रवणस्य यथा कथंचिद् व्याख्यानमेकस्तोमे वा क्रतुसंयोगा (जै. अ. ५ पा. ३ सू. ४३) दिति पाञ्चमिकाधिकरणे स्थितम् ।  
+तत्र हि "एष वाव प्रथमो यज्ञो यज्ञानां यद् ज्योतिष्टोमो य एतेनानिष्ट्वाऽथान्येन यजते गर्तपात्यमेव तत् कुरुते" इत्यत्रान्यशब्दस्य “यो हि तृवृदन्यं यत्र क्रतुमापाद्यते स तं दीपयति यः पञ्चदशः स तं यः सप्तदशः स तं य एकविंशः स तमि”ति वाक्यशेषगततृवृदादिस्तोमकक्रतुसंकीर्तनानुसारेण तावन्मात्रे संकुचितवृत्तित्वं पूर्वपक्षीकृत्य राद्धान्तितम् –  
+अविशेषप्रवृत्तोपक्रमगतचोदनानुसारेण वाक्यशेषे विशेषाम्नानं तृवृदादिस्तोमप्रशंसार्थत्वेन कथंचिन्नेतव्यमिति ।  
+तथेहापि स्यादिति शङ्कार्थः । अवच्छेदकविधिपुनःश्रुत्यवैयर्थ्यायोपक्रमगतस्यापि सर्वशब्दस्यात्र सङ्कोच इति परिहारो मूल एव स्पष्टः । किंच अनन्तशाखाम्नातासङ्कुचितसर्वाख्यानशंसनासंभवात् सर्वशब्दस्य स्वत एव किञ्चिदवच्छेदेन सङ्कोचाकाङ्क्षायां तत्सङ्कोचकवाक्यशेषानुसरणमुपपद्यत इत्यपि द्रष्टव्यम् । कथापरो ग्रन्थः पञ्चतन्त्रादिः ॥२३॥२४॥  
+इति चतुर्थं पारिप्लवाधिकरणम् ॥
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 **किमिति ।**  
 अश्वमेधे पुत्रादि-परिवृताय राज्ञे पारि-प्लवमाचक्षीतेति नाना-विधाख्यान-कथनात्मकः पारिप्लव-प्रयोगो विहितः । तथा च वेदान्त-स्थकथानामाख्यानत्व-सामान्याद् विद्या-संनिधानाच् च संशयम् आह -  
@@ -47,7 +127,7 @@ title = "०४ पारिप्लवाधिकरणम्"
 यथा देवस्य त्वा सवितुरित्यादि-मन्त्रे कस्यचित् पदस्य प्रयोग-समवेतार्थतया शेषस्य प्रयोगाङ्गत्वं तथा वेदान्त-स्थ-कथानां प्रयोग-शेषत्वम् । तद् एक-वाक्यतया सर्व-वेदान्तानां कर्म-शेषत्वान्न विद्या-प्राधान्यमित्य् अर्थः ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **पारिप्लवेति ।**  
 उद्गीथादि-श्रुतेर् उपास्ति-विषयार्पकत्वं ज्यायो रसतमत्वादेर् इत्युक्तम् । अधुनाख्यानानाम् अपि विद्यास्तुतेः सकाशात् पारि-प्लवशेषत्वं ज्यायो ऽनुष्ठानावसान-योगादित्य-शङ्क्य परिहरति -  
@@ -93,6 +173,11 @@ title = "०४ पारिप्लवाधिकरणम्"
 तस्माद् इति ॥ २३ ॥
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकटार्थविवरणम् वणाश्चेति प्रकारान्तरमाह —प्रतिप्रकरणमिति ॥ कामागानस्येति आम्नानेन कामसंपादकस्य समर्थ इति ॥ पारिप्लवार्थी इति चेन्न विशेषितत्वात् ॥ अपरमपि वाक्यं विधिशून्यं प्रसङ्गान्निर्णेत्रुं पठति—अथ हेति ॥ अश्वमेधे पारिप्लवप्रयोगो नामाख्यानकथनं विहितम् "पुत्रामात्यपरिवृताय राज्ञेऽध्वर्युः पारिप्लवमाचक्षीत" इत्यादिना; तदर्थान्याख्यानान्येतानि किं वा विद्याशेषभूतानीति संशयः, आख्यानत्वसाम्यात् विद्यासन्निधानाच्चेत्यर्थः । पूर्वाधिकरणन्यायेनापूर्वत्वाद्विध्यर्थत्वोपपत्तेः पारिप्लवार्था इति पूर्वः पक्षः । ननु सन्निधानाद्विद्यार्थत्वं युक्तमित्याशङ्कयाह —आख्यानसामान्यादिति ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 कदै सॊल्वदु पारिप्लवदिऱ्कागवा? अल्लदु वित्तैयिऩ् स्तुदिया? स्तुदियै विड अऩुष्टाऩत्तिऱ्कु सेषमायिरुप्पदु सिलाक्कियम्। आगैयाल् पारिप्लवत्तिऱ् कागत् ताऩ्।
@@ -124,6 +209,11 @@ title = "०४ पारिप्लवाधिकरणम्"
 'Yājñavalkya had two wives, Maitreyī and Kātyāyani' (Br̥. Up. IV, 5, 1); 'Pratardana, forsooth, the son of Divodāsa came to the beloved abode of Indra' (Kau. Up. III, 1); 'There lived once upon a time Jānaśruti Pautrāyaṇa, who was a pious giver, giving much and keeping open house' (Cḥ. Up. IV, 1, 1); with regard to these and similar stories met with in the Vedānta portions of scripture there arises a doubt whether they are meant to subserve the performance of the pāriplava [fn_195], or to introduce the vidyās standing in proximity to them.
 
 [fn_195]: 305:1 I.e. have to be recited at stated intervals during the year occupied by the aśvamedha sacrifice.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Doubt: There occur some stories in the Upaniṣads as recounted in such texts as the following: "Now Yājñavalkya had two wives Maitreyī and Kātyāyanī" (Bṛ. IV. v. 1), "Pratardana, son of Divodāsa, went to the beloved place of Indra" (Kau. III. 1), "Jānaśruti, the great grandson of Janaśruti, used to distribute gifts with reverence; he gave plentifully; he (had food) cooked for many people" (Ch. IV. i. 1). With regard to these the doubt arises: Are these stories meant for use as a ritualistic act called Pāriplava, or are they for the easy comprehension of the knowledge imparted along with them?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -186,12 +276,19 @@ The pūrvapakshin maintains that those scriptural stories subserve the pāriplav
 And from this it follows that the Vedānta-texts do not chiefly aim at knowledge, because like mantras they stand in a complementary relation to sacrificial performances.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: These Upaniṣadic stories are meant for Pāriplava, for they are on a par with other stories, and stories are prescribed for use in Pāriplava. From this it would follow that the Upaniṣads do not have knowledge as their main purport, they being meant for application in rites just as much as the mantras.
+
+Vedāntin: Not so.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततश्च विद्याप्रधानत्वं वेदान्तानां न स्यात् , मन्त्रवत् प्रयोगशेषत्वादिति चेत् —
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 कथानां गुरु-शिष्य-समाचार-प्रदर्शनेन बुद्धि-सौकर्य-द्वारा संनिहित-विद्या-शेषत्वं सामर्ध्य-लिङ्गाद् अतो विद्या-प्राधान्यम् इति फलं मत्वा सिद्धान्तयति -  
 तन्नेत्यादिना ।  
@@ -231,6 +328,13 @@ This conclusion we deny 'on account of the specification.' Under the heading 'he
 तन्न। कस्मात् ? विशेषितत्वात् — ‘पारिप्लवमाचक्षीत’ इति हि प्रकृत्य, ‘मनुर्वैवस्वतो राजा’ इत्येवमादीनि कानिचिदेव आख्यानानि तत्र विशेष्यन्ते।
 </details>
 
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+भाष्यम्
+
+प्रकटार्थविवरणम् सन्निधिः श्रुत्या बाध्यत इत्यर्थः। पूर्वपक्षफलमाह—ततश्चेति ॥ प्रथमेऽहनि मनुर्वैवस्वतः, द्वितीयेऽहनि यमो वैवस्वतः, तृतीयेऽहनि वरुण आदित्यः, इत्यादिविशेषसङ्कीर्तनवैफल्यपरिहाराय सामान्यश्रुतेः सङ्कोचः कर्तव्य इति २० सिद्धान्ताशयः ॥
+</details>
+
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
 
 सित्तान्दम्: ऎऩ्ऱाल् अदुसरियल्ल। एऩ्? “कुऱिप्पि टप्पट्टिरुप्पदाल्" "पारिप्पिलवत्तैच् चॊल्वदुम्” ऎऩ्ऱु आरम्बित्तु "वैवस्वदमऩुराजा” ऎऩ्बदु मुदलाऩ सिल कदैगळ् ताऩ् अङ्गे कुऱिप्पिडप्पट्टिरुक् किऩ्ऱऩ।
@@ -248,6 +352,11 @@ This conclusion we deny 'on account of the specification.' Under the heading 'he
 <details><summary>Thibaut</summary>
 
 If, now, for the reason that all tales as such are alike, all tales were admitted for the pāriplava, the mentioned specification would be devoid of meaning.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Why? Because certain stories are specified for that (ritualistic) purpose. Thus it is that the topic is raised with the sentence, "The priests shall relate the stories"; and then only a certain number of stories, counting from the one beginning with, "Manu, a descendant of Vivasvān" etc. are specified. Were it the case that all the stories are to be used, just because they are stories, this specification would have been useless. Hence these Upaniṣadic stories are not meant for Pāriplava.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -298,19 +407,41 @@ We therefore conclude that those scriptural stories are not meant to be told at 
 24. This follows also from the connexion (of the stories with the vidyās) in one coherent whole.
 </details>
 
+<details><summary>Vireswarananda (यान्त्रिक-पाठः)</summary>
+
+And so (they are meant to illustrate the nearest Vidyâs), being connected as one whole.
+
+तथा So च and एकवाक्यत:उपबन्धात् being connected as one whole.
+
+The stories not serving the purpose of Pâriplavas they are intended to introduce the Vidyâs. The story form is meant to catch the imagination of the student, who will thereby be more attentive to the Vidyâ described.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा चैकवाक्यतोपबन्धात् ॥ २४ ॥
 </details>
 
-<details><summary>रत्नप्रभा</summary>
+<details><summary>सदाशिवेन्द्र-सरस्वती - ब्रह्मसूत्रवृत्तिः (यान्त्रिक-पाठः)</summary>
+
+तथा चोक्तयुक्त्या पारिप्लवार्थत्वाभावे सति सन्निधिबलाद्विद्यास्तुत्यर्थत्वमाख्यायिकानां युक्तम् । कुतः, एकवाक्यतोपबन्धात् । सन्निहिततत्तद्विद्यैकवाक्यत्वदर्शनादित्यर्थः ।
+५ अग्नीन्धनाधिकरणम्
+पूर्वं यद्वदाख्यायिकानां विद्याशेषत्वेनापेक्षा, तद्वद्यज्ञादिकर्मणामपि फले विद्याशेषत्वेनापेक्षास्त्विति दृष्टान्तसङ्गत्येदमाह-
+</details>
+
+<details><summary>ब्रह्मानन्द-सरस्वती - वेदान्तसूत्रमुक्तावली (यान्त्रिक-पाठः)</summary>
+
+तथा च सति विद्यावाक्येनैकवाक्यतोपबन्धाद्विद्यास्तुतिपरत्वमेव वेदान्ताख्यानानाम् ।
+(४)
+</details>
+
+<details><summary>गोविन्दानन्दः - रत्नप्रभा</summary>
 
 क्व तर्हि कथानांविनियोग इत्य् आशङ्क्य संनिधानाद् विद्यास्वित्याह -  
 तथा चेति ।  
 प्ररोचनं प्रीति-जननं स प्रजापतिर्वपाम् उद-खिदथोमायोद्धृत-वानित्यस्य प्राजापत्यमजं तूपरमालभेतेति विधि-शेषत्वे एवम् अन्येषां तत् तद् विधि-शेषत्वं द्रष्टव्यम् ॥२४॥
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तथाचेति ।**  
 तर्हि कुत आख्यानान्युपयुक्तानीत्याशङ्क्य विशेषणश्रुत्या सर्वश्रुतौ भग्नायां निर्बाधः संनिधिर्विद्यास्वेवोपनिषदाख्यानानि नियुञ्जीतेत्याह -  
@@ -319,6 +450,11 @@ We therefore conclude that those scriptural stories are not meant to be told at 
 **असतीति ।**  
 सूत्रार्थं विवृणोति -  
 असतीति ।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+तथा चैकवाक्यतोपबन्धात् ॥
 </details>
 </details>
 
@@ -366,7 +502,7 @@ for they serve to render the latter more acceptable and facilitate their compreh
 तथा हि तत्र तत्र सन्निहिताभिर्विद्याभिरेकवाक्यता दृश्यते प्ररोचनोपयोगात् प्रतिपत्तिसौकर्योपयोगाच्च ।
 </details>
 
-<details><summary>न्यायनिर्णयः</summary>
+<details><summary>आनन्दगिरिः - न्यायनिर्णयः</summary>
 
 **तथाहीति ।**  
 एकवाक्यतोपसम्बन्धं विभजते -  
@@ -419,6 +555,11 @@ for they serve to render the latter more acceptable and facilitate their compreh
 In the Maitreyī-brāhmaṇa we see that the story forms a whole with the vidyā beginning, 'The Self indeed is to be seen,' &c.; in the account of Pratardana with the vidyā, 'I am prāṇa, the conscious Self;' in the legend of Jānaśruti with the vidyā, 'Air indeed is the end of all.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Moreover, if the stories are not meant for use in Pāriplava, it is but natural that they should be meant for illuminating the proximate knowledge (meditation), for they are joined to them by way of unity of idea. Thus it is that in the respective contexts they are noticed to be connected with the proximate meditations through unity of ideas, by virtue of the interest they create in the meditations (or knowledge) and the ease of comprehension that they supply. For instance, in the Maitreyī Brāhmaṇa (of the Bṛhadāraṇyaka Upaniṣad) the story of Yājñavalkya, Maitreyī, and Kātyāyanī is seen to have a unity of idea with the knowledge contained in the text, "The Self, my dear Maitreyī, is to be realized" etc. (Bṛ. IV. v. 6); in the story of Pratardana also, the unity of idea with the knowledge imparted in, "I am Prāṇa, the Self that is consciousness" etc. (Kau. III. 2), is obvious; and the story starting with, "The great grandson of Janaśruti", is connected with the knowledge imparted in the text, "Air indeed is the place of merger" etc. (Ch. IV. iii. 1). Just as the stories occurring in the ritualistic portion of the Vedas, for instance, "He plucked out his own marrow (or omentum)" etc., are meant for emphasizing the proximate injunctions, so also is the case here. Hence they are not meant for Pāriplava.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मैत्रेयीब्राह्मणे तावत् — ‘आत्मा वा अरे द्रष्टव्यः’ (बृ. उ. ४। ५। ६) इत्याद्यया विद्यया एकवाक्यता दृश्यते; प्रातर्दनेऽपि ‘प्राणोऽस्मि प्रज्ञात्मा’ इत्याद्यया। ‘जानश्रुतिः’ इत्यत्रापि ‘वायुर्वाव संवर्गः’ (छा. उ. ४। ३। १) इत्याद्यया।
@@ -450,6 +591,11 @@ The case of all these stories is analogous to that of stories met with in script
 <details><summary>मूलम्</summary>
 
 यथा ‘स आत्मनो वपामुदखिदत्’ इत्येवमादीनां कर्मश्रुतिगतानामाख्यानानां सन्निहितविधिस्तुत्यर्थता, तद्वत्।
+</details>
+
+<details><summary>अनुभूतिस्वरूपाचार्यः - प्रकटार्थविवरणम् (यान्त्रिक-पाठः)</summary>
+
+किं विशेषत्वं [किंशिष्टत्वं] तर्हि आख्यानानामित्याशङ्कयाह—तथा चेति ॥ प्ररोचनमनुरागजननम् । उदखिदत् उद्धृतवान् होमायेति ॥
 </details>
 
 <details><summary>ज्ञानानन्द-भारती - द्राविडी</summary>
