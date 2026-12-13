@@ -409,7 +409,7 @@ Here now some materialists (lokāyatika), who see the Self in the body only, are
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-(Opponent:) With regard to this, there are some materialists who identify the soul with the body itself, and think that there is no soul distinct from the body. Under this belief they consider it possible that although sentience is not seen to belong to the external things like earth etc. taken either individually or collectively, yet it may belong to the elements transformed into bodies, and they say that sentience is but consciousness arising from them like the power of intoxication (existing imperceptibly in betels etc.), and that a man is nothing but the body dowered with sentience. They also assert that apart from the body, there is no soul able to attain either heaven or liberation, and that the body itself is both sentience and soul. They adduce this reason: "its existence being dependent on the existence of the body". Anything whose existence depends on the existence of another, and which ceases to be when that other thing is not there, is ascertained to be an attribute of the latter, as for instance, heat and light are attributes of fire. As regards such attributes as the activities of the vital force, sentience, memory, etc., which are held to belong to the soul according to the believers in the soul, they too are perceived within the body and not outside; and hence so long as any substance other than the body cannot be proved, they must be the attributes of the body itself. Hence the soul is not distinct from the body.
+(Opponent:) With regard to this, there are some materialists who identify the soul with the body itself, and think that there is no soul distinct from the body. Under this belief they consider it possible that although sentience is not seen to belong to the external things like earth etc. taken either individually or collectively, yet it may belong to the elements transformed into bodies, and they say that sentience is but consciousness arising from them like the power of intoxication (existing imperceptibly in betels etc.), and that a man is nothing but the body dowered with sentience. They also assert that apart from the body, there is no soul able to attain either heaven or liberation, and that the body itself is both sentience and soul. They adduce this reason: "its existence being dependent on the existence of the body". Anything whose existence depends on the existence of another, and which ceases to be when that other thing is not there, is ascertained to be an attribute of the latter, as for instance, heat and light are attributes of fire.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -596,6 +596,11 @@ Here now some materialists (lokāyatika), who see the Self in the body only, are
 <details><summary>Thibaut</summary>
 
 And as life, movement, consciousness, remembrance and so on--which by the upholders of an independent Self are considered qualities of that Self--are observed only within bodies and not outside bodies, and as an abode of those qualities, different from the body, cannot be proved, it follows that they must be qualities of the body only. The Self therefore is not different from the body.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+As regards such attributes as the activities of the vital force, sentience, memory, etc., which are held to belong to the soul according to the believers in the soul, they too are perceived within the body and not outside; and hence so long as any substance other than the body cannot be proved, they must be the attributes of the body itself. Hence the soul is not distinct from the body.
 </details>
 
 <details><summary>मूलम्</summary>

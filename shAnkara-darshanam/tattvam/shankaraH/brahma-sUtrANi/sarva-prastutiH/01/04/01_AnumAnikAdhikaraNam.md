@@ -402,11 +402,7 @@ In the preceding part of this work--as whose topic there has been set forth an e
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-After broaching the subject of the deliberation on Brahman, the definition of Brahman was given: "That is Brahman from which the birth etc., of this are derived" (B. S. I. i. 2). Then the doubt was raised that this definition applies equally to Pradhāna (primordial Nature), and it was dismissed by saying, "Because of the attribution of seeing, the one (viz Pradhāna) which is not taught in the Upaniṣads is not the cause of the universe" (I. i. 5), the reason being that it is not mentioned in the Upaniṣads. It was also shown in the earlier portion of this book that the sameness of the knowledge imparted by the Upaniṣads is in favour of the belief in Brahman as the cause (I. i. 10), but not in favour of the theory that Pradhāna is the cause. Now are being raised some doubts not considered hitherto.
-
-Opponent: The assertion made that Pradhāna is not mentioned in the Upaniṣads is groundless; for in some sections are heard words calculated to suggest Pradhāna. So it comes to this that when the great seers Kapila and others adopted the causality of Pradhāna, they did so on the authority of the Vedas themselves. Accordingly, as long as those words are not proved to convey some other meaning, so long the theory that Brahman is the cause will remain under doubt, even though it has been proved earlier.
-
-Vedāntin: Hence the succeeding topic starts with a view to showing that they mean something else:
+After broaching the subject of the deliberation on Brahman, the definition of Brahman was given: "That is Brahman from which the birth etc., of this are derived" (B. S. I. i. 2). Then the doubt was raised that this definition applies equally to Pradhāna (primordial Nature), and it was dismissed by saying, "Because of the attribution of seeing, the one (viz Pradhāna) which is not taught in the Upaniṣads is not the cause of the universe" (I. i. 5), the reason being that it is not mentioned in the Upaniṣads. It was also shown in the earlier portion of this book that the sameness of the knowledge imparted by the Upaniṣads is in favour of the belief in Brahman as the cause (I. i. 10), but not in favour of the theory that Pradhāna is the cause.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -483,6 +479,15 @@ Here, however, the Sānkhya again raises an objection which he considers not to 
 It has not, he says, been satisfactorily proved that there is no scriptural authority for the pradhāna; for some śākhās contain expressions which seem to convey the idea of the pradhāna. From this it follows that Kapila and other supreme r̥shis maintain the doctrine of the pradhāna being the general cause only because it is based on the Veda.
 
 As long therefore as it has not been proved that those passages to which the Sānkhyas refer have a different meaning (i.e. do not allude to the pradhāna), all our previous argumentation as to the omniscient Brahman being the cause of the world must be considered as unsettled. We therefore now begin a new chapter which aims at proving that those passages actually have a different meaning.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Now are being raised some doubts not considered hitherto.
+
+Opponent: The assertion made that Pradhāna is not mentioned in the Upaniṣads is groundless; for in some sections are heard words calculated to suggest Pradhāna. So it comes to this that when the great seers Kapila and others adopted the causality of Pradhāna, they did so on the authority of the Vedas themselves. Accordingly, as long as those words are not proved to convey some other meaning, so long the theory that Brahman is the cause will remain under doubt, even though it has been proved earlier.
+
+Vedāntin: Hence the succeeding topic starts with a view to showing that they mean something else:
 </details>
 
 <details><summary>मूलम्</summary>
@@ -726,7 +731,7 @@ Your reasoning, we reply, is not valid. The passage from the Kāṭḥaka quoted
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Vedāntin: This is not so. This sentence of the Kaṭha Upaniṣad is not meant for proving the existence of the avyakta and mahat of the Sāṁkhyas. For we do not come here across the very same Pradhāna, as it is taught in the Sāṁkhya Smṛtis as an independent cause constituted by its three (component) attributes. The only identical thing we come across is the mere word avyakta, which from its derivative sense of that which is not manifest can be applied equally to any other subtle and inscrutable thing. And this word does not conventionally mean any particular thing. As for such a conventional usage among the followers of the theory of Pradhāna, that is only a technical term for them, and as such, it cannot be adduced as a reason for ascertaining the meaning of a Vedic text. The identity of a thing cannot be established merely from the similarity of the order of treatment, unless the nature of the thing itself is recognized as identical; for unless one is a fool, one will not conclude by seeing a cow in a stable that it must be a horse. From a consideration of the context also, the Pradhāna, fancied by others, does not emerge as the meaning, "for the word is cognized as occurring in a simile illustrating the body". The body in fact, occurring in the simile of the chariot, is understood here by the word avyakta.
+Vedāntin: This is not so. This sentence of the Kaṭha Upaniṣad is not meant for proving the existence of the avyakta and mahat of the Sāṁkhyas. For we do not come here across the very same Pradhāna, as it is taught in the Sāṁkhya Smṛtis as an independent cause constituted by its three (component) attributes. The only identical thing we come across is the mere word avyakta, which from its derivative sense of that which is not manifest can be applied equally to any other subtle and inscrutable thing. And this word does not conventionally mean any particular thing. As for such a conventional usage among the followers of the theory of Pradhāna, that is only a technical term for them, and as such, it cannot be adduced as a reason for ascertaining the meaning of a Vedic text.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -841,6 +846,11 @@ Vedāntin: This is not so. This sentence of the Kaṭha Upaniṣad is not meant 
 <details><summary>Thibaut</summary>
 
 Nor does mere equality of position prove equality of being, unless the latter be recognised independently. None but a fool would think a cow to be a horse because he sees it tied in the usual place of a horse. We, moreover, conclude, on the strength of the general subject-matter, that the passage does not refer to the pradhāna the fiction of the Sānkhyas, 'on account of there being referred to that which is contained in the simile of the body.' This means that the body which is mentioned in the simile of the chariot is here referred to as the Undeveloped. We infer this from the general subject-matter of the passage and from the circumstance of nothing else remaining.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The identity of a thing cannot be established merely from the similarity of the order of treatment, unless the nature of the thing itself is recognized as identical; for unless one is a fool, one will not conclude by seeing a cow in a stable that it must be a horse. From a consideration of the context also, the Pradhāna, fancied by others, does not emerge as the meaning, "for the word is cognized as occurring in a simile illustrating the body". The body in fact, occurring in the simile of the chariot, is understood here by the word avyakta.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4104,7 +4114,7 @@ All this argumentation is not valid, we reply, since we maintain the unity of th
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Vedāntin: No, for it is admitted that the individual soul and the intelligent Self are one. Had the individual soul been different from the intelligent Self, then the question could have been different owing to a difference of subject-matter. But the difference is non-existent according to other Upaniṣadic texts, as for instance, "That thou art" (Ch. VI. viii. 7). And here also the answer to the question, "… different from virtue" etc., is "The intelligent Self is never born, nor does It die" (Ka. I. ii. 18), which, through a denial of birth and death, reveals the identity of the embodied soul and the supreme Lord; and this is the fact that is sought to be established. A denial is appropriate when a certain possibility is under discussion. And that possibility is the birth and death that can occur to the embodied soul owing to its association with the body, but not to the supreme Lord. Similarly the text, "Having realized that great and all-pervading Self, with the help of which a man perceives the objects in both the sleeping and waking states, a wise man does not grieve" (Ka. II. i. 4), shows that one becomes freed from sorrow by contemplating on the greatness and pervasiveness of that very individual soul which witnesses the states of sleep and wakefulness; and there it refuses to show that the individual soul is different from the conscious Self. For it is the conclusion of the Upaniṣads that sorrow ends after the realization of the conscious Self.
+Vedāntin: No, for it is admitted that the individual soul and the intelligent Self are one. Had the individual soul been different from the intelligent Self, then the question could have been different owing to a difference of subject-matter. But the difference is non-existent according to other Upaniṣadic texts, as for instance, "That thou art" (Ch. VI. viii. 7). And here also the answer to the question, "… different from virtue" etc., is "The intelligent Self is never born, nor does It die" (Ka. I. ii. 18), which, through a denial of birth and death, reveals the identity of the embodied soul and the supreme Lord; and this is the fact that is sought to be established. A denial is appropriate when a certain possibility is under discussion. And that possibility is the birth and death that can occur to the embodied soul owing to its association with the body, but not to the supreme Lord.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4177,6 +4187,11 @@ There is, moreover, another passage conveying the same meaning, viz. II, 4, 4, '
 There is another passage also warning men not to look on the individual Self and the highest Self as different entities, viz. II, 4, 10, 'What is here the same is there; and what is there the same is here. He who sees any difference here goes from death to death.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Similarly the text, "Having realized that great and all-pervading Self, with the help of which a man perceives the objects in both the sleeping and waking states, a wise man does not grieve" (Ka. II. i. 4), shows that one becomes freed from sorrow by contemplating on the greatness and pervasiveness of that very individual soul which witnesses the states of sleep and wakefulness; and there it refuses to show that the individual soul is different from the conscious Self. For it is the conclusion of the Upaniṣads that sorrow ends after the realization of the conscious Self. Similarly, a little later it is said, "What indeed is here is there; what is there is here likewise. He who sees as though there is difference here goes from death to death" (Ka. II. i. 10), which repudiates the idea of difference between the individual soul and the conscious Self.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा — ‘स्वप्नान्तं जागरितान्तं चोभौ येनानुपश्यति। महान्तं विभुमात्मानं मत्वा धीरो न शोचति’ (क. उ. २। १। ४) इति स्वप्नजागरितदृशो जीवस्यैव महत्त्वविभुत्वविशेषणस्य मननेन शोकविच्छेदं दर्शयन्न प्राज्ञादन्यो जीव इति दर्शयति। प्राज्ञविज्ञानाद्धि शोकविच्छेद इति वेदान्तसिद्धान्तः। तथाग्रे — ‘यदेवेह तदमुत्र यदमुत्र तदन्विह। मृत्योः स मृत्युमाप्नोति य इह नानेव पश्यति’ (क. उ. २। ४। १०) इति जीवप्राज्ञभेददृष्टिमपवदति ।
@@ -4241,7 +4256,7 @@ The following circumstance, too, is worthy of consideration. When Naciketas has 
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Similarly, a little later it is said, "What indeed is here is there; what is there is here likewise. He who sees as though there is difference here goes from death to death" (Ka. II. i. 10), which repudiates the idea of difference between the individual soul and the conscious Self. Similarly, after the question regarding the existence or non-existence of the individual soul, Death goes on tempting Naciketas by offering various desirable things, as stated in the verses commencing with, "O Naciketas, ask for some other boon" (Ka. I. i. 21). But when Naciketas remains unmoved even under the temptation, Death shows to him the division between worldly prosperity and liberation as also the division between enlightenment and unenlightenment. After that he praises Naciketas by saying, "I consider Naciketas to be an aspirant for knowledge, since the covetable things, multifarious though they are, did not tempt you" (Ka. I. ii. 4). Then praising his question also, Death says, "The intelligent man gives up happiness and sorrow by developing concentration of mind on the Self and thereby meditating on the old Deity who is inscrutable, lodged inaccessibly, located in the intellect, and seated in the midst of (the body and senses which are a source of) misery" (Ka. I. ii. 12). From this also it becomes obvious that what is sought to be spoken of here is the non-difference of the individual soul and the conscious Self.
+Similarly, after the question regarding the existence or non-existence of the individual soul, Death goes on tempting Naciketas by offering various desirable things, as stated in the verses commencing with, "O Naciketas, ask for some other boon" (Ka. I. i. 21). But when Naciketas remains unmoved even under the temptation, Death shows to him the division between worldly prosperity and liberation as also the division between enlightenment and unenlightenment. After that he praises Naciketas by saying, "I consider Naciketas to be an aspirant for knowledge, since the covetable things, multifarious though they are, did not tempt you" (Ka. I. ii. 4). Then praising his question also, Death says, "The intelligent man gives up happiness and sorrow by developing concentration of mind on the Self and thereby meditating on the old Deity who is inscrutable, lodged inaccessibly, located in the intellect, and seated in the midst of (the body and senses which are a source of) misery" (Ka. I. ii. 12). From this also it becomes obvious that what is sought to be spoken of here is the non-difference of the individual soul and the conscious Self.
 </details>
 
 <details><summary>मूलम्</summary>

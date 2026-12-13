@@ -459,7 +459,7 @@ Although the creation of this world appears to us a weighty and difficult undert
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Vedāntin: The objection is rebutted by the word "but". As in the world it is seen that though a king or some councillor of the king who has got all his desires fulfilled, may still, without any aim in view, indulge in activities in the forms of sports and pastimes, as a sort of diversion, or as inhalation, exhalation, etc. proceed spontaneously without depending on any external motive, so also God can have activities of the nature of mere pastime out of His spontaneity without any extraneous motive. For any motive imputed to God can have neither the support of reason nor of the Vedas. Nor can one's nature be called into question. Although the creation of this sphere of the universe appears to us to be a stupendous task, yet to God it is a mere pastime, because His power is infinite. Even though people may fancy that sport also has some subtle motive behind it, still no motive can be thought of here, since the Vedas declare that He has all desires fulfilled. Again, there can be neither inactivity, nor any mad activity, since there are the Vedic texts about creation and omniscience. And yet the Vedic statement of creation does not relate to any reality, for it must not be forgotten that such a text is valid within the range of activities concerned with name and form called up by ignorance, and it is meant for propounding the fact that everything has Brahman as its Self.
+Vedāntin: The objection is rebutted by the word "but". As in the world it is seen that though a king or some councillor of the king who has got all his desires fulfilled, may still, without any aim in view, indulge in activities in the forms of sports and pastimes, as a sort of diversion, or as inhalation, exhalation, etc. proceed spontaneously without depending on any external motive, so also God can have activities of the nature of mere pastime out of His spontaneity without any extraneous motive. For any motive imputed to God can have neither the support of reason nor of the Vedas. Nor can one's nature be called into question. Although the creation of this sphere of the universe appears to us to be a stupendous task, yet to God it is a mere pastime, because His power is infinite.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -569,6 +569,11 @@ Vedāntin: The objection is rebutted by the word "but". As in the world it is se
 And if in ordinary life we might possibly, by close scrutiny, detect some subtle motive, even for sportful action, we cannot do so with regard to the actions of the Lord, all whose wishes are fulfilled, as Scripture says.
 
 Nor can it be said that he either does not act or acts like a senseless person; for Scripture affirms the fact of the creation on the one hand, and the Lord's omniscience on the other hand. And, finally, we must remember that the scriptural doctrine of creation does not refer to the highest reality; it refers to the apparent world only, which is characterised by name and form, the figments of Nescience, and it, moreover, aims at intimating that Brahman is the Self of everything.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Even though people may fancy that sport also has some subtle motive behind it, still no motive can be thought of here, since the Vedas declare that He has all desires fulfilled. Again, there can be neither inactivity, nor any mad activity, since there are the Vedic texts about creation and omniscience. And yet the Vedic statement of creation does not relate to any reality, for it must not be forgotten that such a text is valid within the range of activities concerned with name and form called up by ignorance, and it is meant for propounding the fact that everything has Brahman as its Self.
 </details>
 
 <details><summary>मूलम्</summary>

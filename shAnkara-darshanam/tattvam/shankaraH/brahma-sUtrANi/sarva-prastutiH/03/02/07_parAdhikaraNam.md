@@ -425,7 +425,7 @@ The same conclusion is finally confirmed by those texts which proclaim differenc
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-The mention of difference also leads to the same idea. Thus in the text, "Now then the golden (effulgent) infinite Being that is seen in the sun" (Ch. I. vi. 6), the Lord residing in the sun is mentioned; and then the Lord residing in the eye is mentioned separately in, "And the infinite Being that is seen in the eye" (Ch. I. vii. 5). Then the forms etc. of the Being in the sun are ascribed to the Being in the eye as well: "Of this latter one the form is the same as of the former; He has the same knuckles as the former, and the same name as His" (ibid.). The text also refers to the limited Godhood of both of them: of the former it is spoken in, "And He rules over the worlds that are above the sun, and the things dear to the gods" (Ch. I. vi. 8); of the latter it is shown in, "And He rules over the worlds that are below (the earth) and the things dear to men" (Ch. I. vii. 6). This is like saying, “This is the domain of the king of Magadha, and this of the king of Videha”. Vedāntin: The conclusion having been drawn from these references to embankment etc. that there is some entity superior to Brahman, it is being explained.
+The mention of difference also leads to the same idea. Thus in the text, "Now then the golden (effulgent) infinite Being that is seen in the sun" (Ch. I. vi. 6), the Lord residing in the sun is mentioned; and then the Lord residing in the eye is mentioned separately in, "And the infinite Being that is seen in the eye" (Ch. I. vii. 5). Then the forms etc. of the Being in the sun are ascribed to the Being in the eye as well: "Of this latter one the form is the same as of the former; He has the same knuckles as the former, and the same name as His" (ibid.).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -480,6 +480,11 @@ The mention of difference also leads to the same idea. Thus in the text, "Now th
 and moreover declares that the lordly power of both is limited, 'He obtains through the one the worlds beyond that and the wishes of the devas' &c.; which is very much as if one should say, 'This is the reign of the king of Magadha and that the reign of the king of Videha.'
 
 From all this it follows that there exists something different from Brahman.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The text also refers to the limited Godhood of both of them: of the former it is spoken in, "And He rules over the worlds that are above the sun, and the things dear to the gods" (Ch. I. vi. 8); of the latter it is shown in, "And He rules over the worlds that are below (the earth) and the things dear to men" (Ch. I. vii. 6). This is like saying, “This is the domain of the king of Magadha, and this of the king of Videha”. Vedāntin: The conclusion having been drawn from these references to embankment etc. that there is some entity superior to Brahman, it is being explained.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -878,11 +883,7 @@ Through its modifications (effects), we reply, Brahman is assumed to be subject 
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-As for the argument that something superior exists on account of the mention of magnitude, our answer is this: Even the reference to measure is not meant for conveying the idea of some entity other than Brahman.
-
-What is it meant for then?
-
-It is meant for intellectual grasp, that is to say, for the sake of meditation. How can a man ever have any steady idea that Brahman is possessed of four feet, eight hoofs, and sixteen parts? Hence it is (for the sake of meditation) that some magnitudes are merely fancied about Brahman with the help of changeful things. Not that all men can fix their minds steadily on Brahman, changeless and infinite as It is, for men's intellects may be sharp, mediocre, or dull. It is like the imagination of the four feet, as it is in the case of mind and space, which are mentioned as the two symbols of Brahman on the corporeal and divine planes. As speech (nose, eye, ear), etc. are fancied as the four feet in the case of mind, and fire, (air, sun, and direction), etc. as the four feet in the case of space, so also is the case here. Or pādavat means like quarters. As in the case of (the coin called) kārṣāpaṇa, it is fancied to be divided into four quarters in order to facilitate transaction through it, inasmuch as all cannot use a whole kārṣāpaṇa in all kinds of dealing everywhere, the volumes of sale and purchase being variable, similarly in the infinite Brahman (magnitude is imagined for the sake of meditation).
+As for the argument that something superior exists on account of the mention of magnitude, our answer is this: Even the reference to measure is not meant for conveying the idea of some entity other than Brahman. What is it meant for then? It is meant for intellectual grasp, that is to say, for the sake of meditation. How can a man ever have any steady idea that Brahman is possessed of four feet, eight hoofs, and sixteen parts? Hence it is (for the sake of meditation) that some magnitudes are merely fancied about Brahman with the help of changeful things. Not that all men can fix their minds steadily on Brahman, changeless and infinite as It is, for men's intellects may be sharp, mediocre, or dull. It is like the imagination of the four feet, as it is in the case of mind and space, which are mentioned as the two symbols of Brahman on the corporeal and divine planes. As speech (nose, eye, ear), etc. are fancied as the four feet in the case of mind, and fire, (air, sun, and direction), etc.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -947,6 +948,11 @@ It is meant for intellectual grasp, that is to say, for the sake of meditation. 
 'In the manner of the four feet,' i.e. in the same way as (Cḥ. Up. III, 18), for the purpose of pious meditation, speech and three other feet are ascribed to mind viewed as the personal manifestation of Brahman, and fire and three other feet to the ether viewed as the cosmic manifestation of Brahman.
 
 Or else the phrase, 'in the manner of the four quarters,' may be explained as follows. In the same way as to facilitate commerce, a kārshāpaṇa is assumed to be divided into four parts--for there being no fixed rule as to the value of bargains, people cannot always carry on their transactions with whole kārshāpaṇas only--, (so, in order to facilitate pious meditation on the part of less intelligent people, four feet, &c., are ascribed to Brahman).
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+as the four feet in the case of space, so also is the case here. Or pādavat means like quarters. As in the case of (the coin called) kārṣāpaṇa, it is fancied to be divided into four quarters in order to facilitate transaction through it, inasmuch as all cannot use a whole kārṣāpaṇa in all kinds of dealing everywhere, the volumes of sale and purchase being variable, similarly in the infinite Brahman (magnitude is imagined for the sake of meditation).
 </details>
 
 <details><summary>मूलम्</summary>

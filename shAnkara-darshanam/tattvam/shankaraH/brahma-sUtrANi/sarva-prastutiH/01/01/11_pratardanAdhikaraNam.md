@@ -4195,6 +4195,11 @@ That the Self which is active in speaking and the like is Brahman appears from a
 The remark that the statement about the difference of prāṇa and prajñā (contained in the passage, 'Together they dwell in this body, together they depart') does not agree with that interpretation according to which prāṇa is Brahman, is without force; for the mind and the vital air which are the respective abodes of the two powers of cognition and action, and constitute the limiting conditions of the internal Self may be spoken of as different.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Another objection was that the perception of difference between Prāṇa and the Self identified with Consciousness, as stated in, "for they both reside in this body together and they leave the body together" (Kau. III. 4), cannot be maintained by one who sticks to Brahman. That is not a valid objection. For it is possible to indicate a difference between the intellect and Prāṇa, as constituting the two limiting adjuncts of the indwelling Self and forming the bases of the power of knowing and acting.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यत्पुनरेतदुक्तम् — ‘सह ह्येतावस्मिञ्शरीरे वसतः सहोत्क्रामतः’ इति प्राणप्रज्ञात्मनोर्भेददर्शनं ब्रह्मवादे नोपपद्यत इति, नैष दोषः; ज्ञानक्रियाशक्तिद्वयाश्रययोर्बुद्धिप्राणयोः प्रत्यगात्मोपाधिभूतयोर्भेदनिर्देशोपपत्तेः।
@@ -4228,7 +4233,7 @@ The internal Self, on the other hand, which is limited by those two adjuncts, is
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Another objection was that the perception of difference between Prāṇa and the Self identified with Consciousness, as stated in, "for they both reside in this body together and they leave the body together" (Kau. III. 4), cannot be maintained by one who sticks to Brahman. That is not a valid objection. For it is possible to indicate a difference between the intellect and Prāṇa, as constituting the two limiting adjuncts of the indwelling Self and forming the bases of the power of knowing and acting. But the indwelling Self, that is conditioned by the two, has no difference in Itself. Hence the identification stated in "Prāṇa is one with Consciousness" involves no contradiction.
+But the indwelling Self, that is conditioned by the two, has no difference in Itself. Hence the identification stated in "Prāṇa is one with Consciousness" involves no contradiction.
 </details>
 
 <details><summary>मूलम्</summary>

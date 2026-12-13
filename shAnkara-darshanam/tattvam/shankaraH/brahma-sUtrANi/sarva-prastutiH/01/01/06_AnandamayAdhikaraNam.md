@@ -721,6 +721,11 @@ The different modes of devotion lead to different results, some to exaltation, s
 those modes are distinct on account of the distinction of the different qualities and limiting conditions [fn_106].
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+8), "That which is different from the Absolute is finite; that which is different from the Qualified is the Absolute". That being the case, it is in the state of ignorance that Brahman can come within the range of empirical dealings, comprising the object of (worshipful or notional) meditation, the meditator, and so on. Of such meditations, some are conducive to the attainment of higher states and some to liberation by stages, and some to the greater efficacy of actions.footnote{For instance, worship of symbols, meditation on Brahman as confined in the heart, meditation on Udgītha respectively.} These differ in accordance with the qualities or conditioning factors involved.footnote{Quality—e.g. Brahman as possessed of true resolve, etc. Conditioning factors—e.g. Brahman as existing in the heart.}
+</details>
+
 <details><summary>Thibaut - Note</summary>
 
 [fn_106]: 62:3 Qualities, i.e. the attributes under which the Self is meditated on; limiting conditions, i.e. the localities--such as the heart and the like--which in pious meditation are ascribed to the Self.
@@ -774,7 +779,7 @@ And although the one highest Self only, i.e. the Lord distinguished by those dif
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-8), "That which is different from the Absolute is finite; that which is different from the Qualified is the Absolute". That being the case, it is in the state of ignorance that Brahman can come within the range of empirical dealings, comprising the object of (worshipful or notional) meditation, the meditator, and so on. Of such meditations, some are conducive to the attainment of higher states and some to liberation by stages, and some to the greater efficacy of actions.footnote{For instance, worship of symbols, meditation on Brahman as confined in the heart, meditation on Udgītha respectively.} These differ in accordance with the qualities or conditioning factors involved.footnote{Quality—e.g. Brahman as possessed of true resolve, etc. Conditioning factors—e.g. Brahman as existing in the heart.} Although the one God, the supreme Self, is to be meditated on as possessed of those qualities, still the results differ in accordance with the quality meditated on, as is stated in the Vedic texts: "One becomes just what one meditates Him to be", "After departure from this world, a man becomes what he had willed to be (i.e. meditated on)" (Ch. III. xiv. 1). This is also borne out by the Smṛti, "Remembering whatever object, at the end, he leaves the body, that alone is reached by him, O son of Kuntī" (Gītā, VIII. 6).
+Although the one God, the supreme Self, is to be meditated on as possessed of those qualities, still the results differ in accordance with the quality meditated on, as is stated in the Vedic texts: "One becomes just what one meditates Him to be", "After departure from this world, a man becomes what he had willed to be (i.e. meditated on)" (Ch. III. xiv. 1).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -818,6 +823,11 @@ And although the one highest Self only, i.e. the Lord distinguished by those dif
 <details><summary>Thibaut</summary>
 
 Smr̥ti also makes an analogous statement, 'Remembering whatever form of being he leaves this body in the end,
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+This is also borne out by the Smṛti, "Remembering whatever object, at the end, he leaves the body, that alone is reached by him, O son of Kuntī" (Gītā, VIII. 6).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2160,7 +2170,7 @@ The Śāstra, wishing to convey information about the primary Self, adapts itsel
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-As for the criticism that the Blissful One is also a secondary self because of His occurrence in the chain of secondary selfs, counting from the one constituted by food, that creates no difficulty, the Blissful One being the innermost of all. Being desirous of instructing about the primary Self, the scripture follows the line of understanding of common people. Thus it (first) adopts as the Self the body constituted by food and known as the Self to the extremely dull people. And then the scripture lets the successive ones, which are really non-Selves, to be grasped as the selfs of the earlier ones, being successively inner than and similar to the earlier ones, like the images formed by pouring molten copper etc. into moulds. By following such a process for easy comprehension, the scripture teaches about the Blissful One, who is the Self in the real sense. This is the more logical interpretation. As in the case of showing the star called Arundhatī (B. S. I. i. 8), the real Arundhatī happens to be the one mentioned last after the indication of many stars which are assumed to be Arundhatī, similarly here also the Blissful One must be the primary Self, He being the inmost of all.
+As for the criticism that the Blissful One is also a secondary self because of His occurrence in the chain of secondary selfs, counting from the one constituted by food, that creates no difficulty, the Blissful One being the innermost of all. Being desirous of instructing about the primary Self, the scripture follows the line of understanding of common people. Thus it (first) adopts as the Self the body constituted by food and known as the Self to the extremely dull people. And then the scripture lets the successive ones, which are really non-Selves, to be grasped as the selfs of the earlier ones, being successively inner than and similar to the earlier ones, like the images formed by pouring molten copper etc. into moulds. By following such a process for easy comprehension, the scripture teaches about the Blissful One, who is the Self in the real sense. This is the more logical interpretation. As in the case of showing the star called Arundhatī (B. S.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2229,6 +2239,11 @@ As for the criticism that the Blissful One is also a secondary self because of H
 <details><summary>Thibaut</summary>
 
 Just as when a man, desirous of pointing out the star Arundhatī to another man, at first points to several stars which are not Arundhatī as being Arundhatī, while only the star pointed out in the end is the real Arundhatī; so here also the Self consisting of bliss is the real Self on account of its being the innermost (i.e. the last).
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+I. i. 8), the real Arundhatī happens to be the one mentioned last after the indication of many stars which are assumed to be Arundhatī, similarly here also the Blissful One must be the primary Self, He being the inmost of all.
 </details>
 
 <details><summary>मूलम्</summary>

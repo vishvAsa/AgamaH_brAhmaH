@@ -2755,6 +2755,11 @@ This argumentation we meet by asking our opponent of what nature that so-called 
 [^fn_114]: 163:1 i.e. does the injunction bidding us to annihilate the phenomenal world look on it as real or as fictitious, due to Nescience only?
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: Here our question is: What is meant by this sublation of the universe of manifestations? Is the world to be annihilated like the destruction of the solidity of ghee by contact with fire; or is it that the world of name and form, created in Brahman by nescience like many moons created in the moon by the eye-disease called timira, has to be destroyed through knowledge?
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा स्वर्गकामस्य यागोऽनुष्ठातव्य उपदिश्यते, एवमपवर्गकामस्य प्रपञ्चप्रविलयः; यथा च तमसि व्यवस्थितं घटादितत्त्वमवबुभुत्समानेन तत्प्रत्यनीकभूतं तमः प्रविलाप्यते, एवं ब्रह्मतत्त्वमवबुभुत्समानेन तत्प्रत्यनीकभूतः प्रपञ्चः प्रविलापयितव्यः — ब्रह्मस्वभावो हि प्रपञ्चः, न प्रपञ्चस्वभावं ब्रह्म; तेन नामरूपप्रपञ्चप्रविलापनेन ब्रह्मतत्त्वावबोधो भवति — इति। अत्र वयं पृच्छामः — कोऽयं प्रपञ्चप्रविलयो नाम ? किमग्निप्रतापसम्पर्कात् घृतकाठिन्यप्रविलय इव प्रपञ्चप्रविलयः कर्तव्यः, आहोस्विदेकस्मिंश्चन्द्रे तिमिरकृतानेकचन्द्रप्रपञ्चवत् अविद्याकृतो ब्रह्मणि नामरूपप्रपञ्चो विद्यया प्रविलापयितव्यः — इति ।
@@ -2828,7 +2833,7 @@ If the former, the Vedic injunctions bid us to do something impossible; for no m
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Vedāntin: Here our question is: What is meant by this sublation of the universe of manifestations? Is the world to be annihilated like the destruction of the solidity of ghee by contact with fire; or is it that the world of name and form, created in Brahman by nescience like many moons created in the moon by the eye-disease called timira, has to be destroyed through knowledge? Now if it be said that this existing universe of manifestations, consisting of the body etc. on the corporeal plane and externally of the earth etc., is to be annihilated, that is a task impossible for any man, and hence the instruction about its extirpation is meaningless. Moreover, (even supposing that such a thing is possible, then) the universe, including the earth etc., having been annihilated by the first man who got liberation, the present universe should have been devoid of the earth etc.
+Now if it be said that this existing universe of manifestations, consisting of the body etc. on the corporeal plane and externally of the earth etc., is to be annihilated, that is a task impossible for any man, and hence the instruction about its extirpation is meaningless. Moreover, (even supposing that such a thing is possible, then) the universe, including the earth etc., having been annihilated by the first man who got liberation, the present universe should have been devoid of the earth etc.
 </details>
 
 <details><summary>मूलम्</summary>

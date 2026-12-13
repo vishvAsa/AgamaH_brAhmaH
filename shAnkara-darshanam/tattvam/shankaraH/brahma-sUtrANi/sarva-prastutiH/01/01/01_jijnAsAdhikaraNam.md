@@ -7092,6 +7092,11 @@ Opponent: Not useless, because it is sought to imply thereby that a deliberation
 Hence if Brahman, the most eminent of all objects of knowledge, is mentioned, this implies already all those objects of enquiry which the enquiry into Brahman presupposes, and those objects need therefore not be mentioned, especially in the Sūtra. 
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vedāntin: Not so, because when the chief factor is taken in hand, the subsidiaries present themselves by implication.footnote{Arthāpatti, a means of valid knowledge, as for instance, “Plump Devadatta does not eat in the day-time”, where by implication we know that he eats at night.} Since Brahman is the object most desired to be comprehended through knowledge,footnote{An object is “that which is the most desired (in a sentence) by the subject of the verb”.} It must be the chief factor. When that chief factor is taken up as the object of deliberation, all other factors, without an inquiry into which the deliberation on Brahman remains unaccomplished, become implied pari passu; and hence they need not be mentioned separately as the import of this aphorism.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्मिन्प्रधाने जिज्ञासाकर्मणि परिगृहीते, यैर्जिज्ञासितैर्विना ब्रह्म जिज्ञासितं न भवति, तान्यर्थाक्षिप्तान्येवेति न पृथक्सूत्रयितव्यानि।
@@ -7124,7 +7129,7 @@ Analogously the sentence 'there the king is going' implicitly means that the kin
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Vedāntin: Not so, because when the chief factor is taken in hand, the subsidiaries present themselves by implication.footnote{Arthāpatti, a means of valid knowledge, as for instance, “Plump Devadatta does not eat in the day-time”, where by implication we know that he eats at night.} Since Brahman is the object most desired to be comprehended through knowledge,footnote{An object is “that which is the most desired (in a sentence) by the subject of the verb”.} It must be the chief factor. When that chief factor is taken up as the object of deliberation, all other factors, without an inquiry into which the deliberation on Brahman remains unaccomplished, become implied pari passu; and hence they need not be mentioned separately as the import of this aphorism. This is just like saying, "There goes the king", where from that very statement it follows that the king is going with his retinue. And this has to be accepted in order that it may accord with the Vedic texts. The Vedic text starting with, "That from which these beings take birth, (that by which they are sustained after birth, and that towards which they proceed and into which they get merged)", directly reveals Brahman as an object (of deliberation) by saying, "Wish to know that, that is Brahman" (Tai. III. i). And that Upaniṣadic text will be in line with the aphorism if the sixth case-ending is interpreted in the accusative sense. Accordingly, the sixth case-ending is used in the accusative sense.
+This is just like saying, "There goes the king", where from that very statement it follows that the king is going with his retinue. And this has to be accepted in order that it may accord with the Vedic texts. The Vedic text starting with, "That from which these beings take birth, (that by which they are sustained after birth, and that towards which they proceed and into which they get merged)", directly reveals Brahman as an object (of deliberation) by saying, "Wish to know that, that is Brahman" (Tai. III. i). And that Upaniṣadic text will be in line with the aphorism if the sixth case-ending is interpreted in the accusative sense. Accordingly, the sixth case-ending is used in the accusative sense.
 </details>
 
 <details><summary>मूलम्</summary>

@@ -396,7 +396,7 @@ Moreover, of this Brahman, which is the cause of the entire world, certain quali
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Introduction: In the first section, it was stated under the aphorism, "That from which are derived the birth etc. of this", that Brahman is the cause of the birth of the whole universe starting with space (B. S. I. i. 2). Thereby it was stated ipso facto that Brahman, as the cause of the universe, is possessed of such characteristics as omnipresence, eternality, omniscience, omnipotence, identity with all, and so on. And it was shown with the help of reason, that certain words, familiarly meaning other things, are used in the Upaniṣads in the sense of Brahman; it was thereby ascertained that though the meanings of certain sentences, bearing clear indications of Brahman, were under doubt, yet they meant Brahman. With regard to some other sentences, having indistinct indication of Brahman, the doubt again arises as to whether they establish the supreme Brahman or some other entity. The second and third sections are started for ascertaining this:
+Introduction: In the first section, it was stated under the aphorism, "That from which are derived the birth etc. of this", that Brahman is the cause of the birth of the whole universe starting with space (B. S. I. i. 2). Thereby it was stated ipso facto that Brahman, as the cause of the universe, is possessed of such characteristics as omnipresence, eternality, omniscience, omnipotence, identity with all, and so on.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -433,6 +433,11 @@ Further, by producing reasons showing that some words which are generally used i
 
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+And it was shown with the help of reason, that certain words, familiarly meaning other things, are used in the Upaniṣads in the sense of Brahman; it was thereby ascertained that though the meanings of certain sentences, bearing clear indications of Brahman, were under doubt, yet they meant Brahman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अर्थान्तरप्रसिद्धानां च केषाञ्चिच्छब्दानां ब्रह्मविषयत्वहेतुप्रतिपादनेन कानिचिद्वाक्यानि स्पष्टब्रह्मलिङ्गानि सन्दिह्यमानानि ब्रह्मपरतया निर्णीतानि।
@@ -463,6 +468,11 @@ Further, by producing reasons showing that some words which are generally used i
 
 Now certain other passages present themselves which because containing only obscure indications of Brahman give rise to the doubt whether they refer to the highest Self or to something else.
 
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+With regard to some other sentences, having indistinct indication of Brahman, the doubt again arises as to whether they establish the supreme Brahman or some other entity. The second and third sections are started for ascertaining this:
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3414,7 +3424,7 @@ But what, it may be asked, is that so-called embodied Self different from the hi
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Here the opponent puts in: What is this entity, called the embodied soul different from the supreme Self, which is denied by the aphorism, “The individual soul is not certainly referred to, because the qualities do not fit in with it” (I. ii. 3) etc.? As a matter of fact, the Vedic texts, as for instance, “There is no other witness but Him” (Bṛ. III. vii. 23), deny any Self other than the supreme Self. So also do the Smṛti texts, as for instance, “Me do thou also know, O descendant of Bharata, to be the knower of the kṣetra (i.e. body) in all the kṣetras” (Gītā, XIII. 2).
+Here the opponent puts in: What is this entity, called the embodied soul different from the supreme Self, which is denied by the aphorism, “The individual soul is not certainly referred to, because the qualities do not fit in with it” (I. ii. 3) etc.? As a matter of fact, the Vedic texts, as for instance, “There is no other witness but Him” (Bṛ. III. vii. 23), deny any Self other than the supreme Self.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3445,6 +3455,11 @@ Here the opponent puts in: What is this entity, called the embodied soul differe
 
 and Bha. Gītā XIII, 2, 'And know me also, O Bhārata, to be the kshetrajña in all kshetras.'
 
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+So also do the Smṛti texts, as for instance, “Me do thou also know, O descendant of Bharata, to be the knower of the kṣetra (i.e. body) in all the kṣetras” (Gītā, XIII. 2).
 </details>
 
 <details><summary>मूलम्</summary>

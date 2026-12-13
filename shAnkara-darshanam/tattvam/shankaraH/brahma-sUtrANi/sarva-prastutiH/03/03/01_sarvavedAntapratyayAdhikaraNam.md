@@ -1253,6 +1253,13 @@ In spite of the preceding argumentation we cannot admit that the different cogni
 Now it is impossible to admit that the cognition of those who admit that particular qualification (i.e. the sixth fire) and of those who do not should be one and the same. Nor may we attempt to evade the difficulty by saying that the sixth fire may be tacitly included in the vidyā of the Cḥandogas; for that would contradict the number 'five' expressly stated by them.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Apprehending another possible objection, the aphorist refutes that as well:
+
+Opponent: It may well be that the sameness of the vijñānas in all the Upaniṣads cannot be logically upheld on account of the differences in details. Thus it is seen that when dealing with the meditation on the five fires, the followers of the Vājasaneya branch mention a sixth fire thus, "This fire becomes his fire" etc.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्यादेतत् — सर्ववेदान्तप्रत्ययत्वं विज्ञानानां गुणभेदात् नोपपद्यते। तथा हि — वाजसनेयिनः पञ्चाग्निविद्यां प्रस्तुत्य षष्ठमपरमग्निमामनन्ति — ‘तस्याग्निरेवाग्निर्भवति’ (बृ. उ. ६। २। १४) इत्यादिना। छन्दोगास्तु तं न आमनन्ति, पञ्चसंख्ययैव च ते उपसंहरन्ति — ‘अथ ह य एतानेवं पंचाग्नीन्वेद’ (छा. उ. ५। १०। १०) इति। येषां च स गुणोऽस्ति, येषां च नास्ति, कथमुभयेषामेका विद्योपपद्येत ? न च अत्र गुणोपसंहारः शक्यते प्रत्येतुम् , पञ्चसंख्याविरोधात् ।
@@ -1333,9 +1340,7 @@ Now a difference of procedure in the point of addition and omission effects a di
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Apprehending another possible objection, the aphorist refutes that as well:
-
-Opponent: It may well be that the sameness of the vijñānas in all the Upaniṣads cannot be logically upheld on account of the differences in details. Thus it is seen that when dealing with the meditation on the five fires, the followers of the Vājasaneya branch mention a sixth fire thus, "This fire becomes his fire" etc. (Bṛ. VI. ii. 14). The Chandogas do not mention it, but they conclude with the number five: "Now then, he who knows (i.e. meditates on) these five fires thus" (Ch. V. x. 10). And how can the meditations be the same for both those who have that additional factor and those who have not? It is not possible to understand that there should be a combination of the details (found in both the places for the same thing), since the number five becomes irreconcilable. Similarly in the parable of Prāṇa, the Chandogas read of four other prāṇas, viz speech, eye, ear, and mind, over and above the Prāṇa that is the greatest, whereas the Vājasaneyins read of a fifth as well in, “The seed is Prajāti (having the power of generation). He who knows it to be such becomes enriched with children and animals” (Bṛ. VI. i. 6). Moreover, the entity to be meditated on differs according as something is added to or dropped outfootnote{Avāpa—adding something from another injunction, and udvāpa—rejecting something enjoined somewhere.}; and from the difference of the entity meditated on, the meditation itself differs, just as much as the sacrifices differ according to the difference in their deities and accessories.
+(Bṛ. VI. ii. 14). The Chandogas do not mention it, but they conclude with the number five: "Now then, he who knows (i.e. meditates on) these five fires thus" (Ch. V. x. 10). And how can the meditations be the same for both those who have that additional factor and those who have not? It is not possible to understand that there should be a combination of the details (found in both the places for the same thing), since the number five becomes irreconcilable. Similarly in the parable of Prāṇa, the Chandogas read of four other prāṇas, viz speech, eye, ear, and mind, over and above the Prāṇa that is the greatest, whereas the Vājasaneyins read of a fifth as well in, “The seed is Prajāti (having the power of generation). He who knows it to be such becomes enriched with children and animals” (Bṛ. VI. i. 6). Moreover, the entity to be meditated on differs according as something is added to or dropped outfootnote{Avāpa—adding something from another injunction, and udvāpa—rejecting something enjoined somewhere.}; and from the difference of the entity meditated on, the meditation itself differs, just as much as the sacrifices differ according to the difference in their deities and accessories.
 </details>
 
 <details><summary>मूलम्</summary>

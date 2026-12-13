@@ -340,7 +340,7 @@ From the soul's essential nature being intelligence it does not follow that the 
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Opponent: If the soul be eternal consciousness by its very nature, then the senses of smell etc. become superfluous.
+Opponent: If the soul be eternal consciousness by its very nature, then the senses of smell etc. become superfluous. Vedāntin: No, for the senses are meant for perceiving the particular objects of smell etc. And this is shown by saying, “The sense of smell is meant for perceiving smell” (Ch. VIII. xii. 4) etc.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -428,7 +428,7 @@ The reasoning of the Vaiśeshikas and others is, as contradicting scripture, mer
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Vedāntin: No, for the senses are meant for perceiving the particular objects of smell etc. And this is shown by saying, “The sense of smell is meant for perceiving smell” (Ch. VIII. xii. 4) etc. As for the objection that the people in sleep etc. have no awareness, that is answered by the Upaniṣad itself when it says with regard to the sleeping man, “That (the soul) does not see in that state is because, although seeing then, it does not see; for the vision of the witness can never be lost, because it is immortal. But (then) no second thing exists there separate from it which it can see” (Bṛ. IV. iii. 23), etc. This is what is meant: This appearance of absence of awareness is owing to the absence of objects of knowledge, but not owing to the absence of consciousness. It is like the non-manifestation of light, spread over space, owing to the absence of things on which it can be reflected, but not owing to its own absence. And the arguments of the Vaiśeṣikas and others are falsified because of their opposition to Vedic texts. Hence we confirm that the soul is eternal consciousness by its very nature.
+As for the objection that the people in sleep etc. have no awareness, that is answered by the Upaniṣad itself when it says with regard to the sleeping man, “That (the soul) does not see in that state is because, although seeing then, it does not see; for the vision of the witness can never be lost, because it is immortal. But (then) no second thing exists there separate from it which it can see” (Bṛ. IV. iii. 23), etc. This is what is meant: This appearance of absence of awareness is owing to the absence of objects of knowledge, but not owing to the absence of consciousness. It is like the non-manifestation of light, spread over space, owing to the absence of things on which it can be reflected, but not owing to its own absence. And the arguments of the Vaiśeṣikas and others are falsified because of their opposition to Vedic texts. Hence we confirm that the soul is eternal consciousness by its very nature.
 </details>
 
 <details><summary>मूलम्</summary>

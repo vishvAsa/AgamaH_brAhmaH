@@ -386,9 +386,7 @@ Even the supposition that Brahman, after having created ether and air, assumed t
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Opponent: Does not the other text, "That created fire" (Ch. VI. ii. 3), also convey the idea of the origin of fire from Brahman?
-
-Vedāntin: No, for it does not involve any contradiction even if that text should imply the birth (ultimately from Brahman) in an order of succession. If it is conceived that after creating space and air (successively), Brahman, who had assumed the form of air, (next) produced fire, even then it will involve no contradiction to have Brahman as its (ultimate) origin. This is just like saying, "Her (i.e. cow's) hot milk, her curd, her cheese" etc. And in the text, "He formed Himself into the world by Himself" (Tai. II. vii. 1), the Upaniṣad shows how Brahman exists in Its own modifications as their Self. Moreover, we come across this Smṛti text from the Lord (Śrī Kṛṣṇa), starting with, "Intelligence, knowledge, non-delusion" (Gītā, X. 4), and ending with, "The diverse characteristics of the creatures originate from Me alone" (Gītā, X. 5). For although it is known that intelligence etc. are born directly from their respective causes, still all these multitude of entities are derived either directly or indirectly (immediately or mediately) from God. Thus are also explained the Vedic texts that do not mention any order of creation, for they can be interpreted logically as speaking of the origin from Brahman alone in every way (be it mediately or immediately); but the texts mentioning an order cannot be interpreted in any other way (without the help of an order of creation). The declaration (of all things being known from the knowledge of one) also has reference only to the derivation of all from Existence, and not to any direct origination. Thus, there is no contradiction.
+Opponent: Does not the other text, "That created fire" (Ch. VI. ii. 3), also convey the idea of the origin of fire from Brahman? Vedāntin: No, for it does not involve any contradiction even if that text should imply the birth (ultimately from Brahman) in an order of succession. If it is conceived that after creating space and air (successively), Brahman, who had assumed the form of air, (next) produced fire, even then it will involve no contradiction to have Brahman as its (ultimate) origin. This is just like saying, "Her (i.e. cow's) hot milk, her curd, her cheese" etc. And in the text, "He formed Himself into the world by Himself" (Tai. II. vii. 1), the Upaniṣad shows how Brahman exists in Its own modifications as their Self. Moreover, we come across this Smṛti text from the Lord (Śrī Kṛṣṇa), starting with, "Intelligence, knowledge, non-delusion" (Gītā, X. 4), and ending with, "The diverse characteristics of the creatures originate from Me alone" (Gītā, X. 5). For although it is known that intelligence etc. are born directly from their respective causes, still all these multitude of entities are derived either directly or indirectly (immediately or mediately) from God.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -494,6 +492,11 @@ Thereby those scriptural passages are accounted for which speak of the creation 
 Thus there remains no difficulty.
 
 [^fn_19]: 22:1 I.e. it appears from the preceding discussion that those passages have to be explained in such a way as to agree with those other passages which state the order of the created beings.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Thus are also explained the Vedic texts that do not mention any order of creation, for they can be interpreted logically as speaking of the origin from Brahman alone in every way (be it mediately or immediately); but the texts mentioning an order cannot be interpreted in any other way (without the help of an order of creation). The declaration (of all things being known from the knowledge of one) also has reference only to the derivation of all from Existence, and not to any direct origination. Thus, there is no contradiction.
 </details>
 
 <details><summary>मूलम्</summary>

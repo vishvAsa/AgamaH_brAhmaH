@@ -596,6 +596,11 @@ Why?
 The common use of language, he says, teaches us that the two words 'light' and 'darkness' denote mutually opposite things, darkness being the term for whatever interferes with the function of the sense of sight, as, for instance, the gloom of the night, while sunshine and whatever else favours the action of the eye is called light. 
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Because of familiar use. It is well known that the two words light and darkness refer to opposite things. Nocturnal gloom etc., hindering the functioning of the eye, are known as darkness; and the solar rays etc. that help vision are called light.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः ? प्रसिद्धेः। तमो ज्योतिरिति हीमौ शब्दौ परस्परप्रतिद्वन्द्विविषयौ प्रसिद्धौ। चक्षुर्वृत्तेर्निरोधकं शार्वरादिकं तम उच्यते। तस्या एवानुग्राहकमादित्यादिकं ज्योतिः। 
@@ -667,7 +672,7 @@ The word 'shines' also, which the text exhibits, is known ordinarily to refer to
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Because of familiar use. It is well known that the two words light and darkness refer to opposite things. Nocturnal gloom etc., hindering the functioning of the eye, are known as darkness; and the solar rays etc. that help vision are called light. Similarly the word "shines" in the text is in vogue with regard to the sun etc. Brahman, devoid of colour etc., cannot answer to the text "shines" in the primary sense. And an additional argument is the reference in the text to heaven as a limit. For Brahman, the source of all that moves and does not move, and the Self of all (i.e. the all-pervasive entity), cannot have heaven as a limit, whereas any light that is a product (of Brahman) can have heaven as its limit. And the text in the brāhmaṇa (explanatory) portion in the Upaniṣad says, "the light above this heaven".
+Similarly the word "shines" in the text is in vogue with regard to the sun etc. Brahman, devoid of colour etc., cannot answer to the text "shines" in the primary sense.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -706,6 +711,11 @@ Because of familiar use. It is well known that the two words light and darkness 
 <details><summary>Thibaut</summary>
 
 Further, the word jyotis must here denote light because it is said to be bounded by the sky ('that light which shines above this heaven'). For while it is impossible to consider the sky as being the boundary of Brahman, which is the Self of all and the source of all things movable or immovable, the sky may be looked upon as forming the boundary of light, which is a mere product and as such limited; accordingly the text says, 'the light beyond heaven.'
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+And an additional argument is the reference in the text to heaven as a limit. For Brahman, the source of all that moves and does not move, and the Self of all (i.e. the all-pervasive entity), cannot have heaven as a limit, whereas any light that is a product (of Brahman) can have heaven as its limit. And the text in the brāhmaṇa (explanatory) portion in the Upaniṣad says, "the light above this heaven".
 </details>
 
 <details><summary>मूलम्</summary>

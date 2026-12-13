@@ -696,6 +696,11 @@ The universal rulership implied in the statement that, dwelling within, it rules
 attribute of the highest Self, since omnipotence depends on (the omnipotent ruler) being the cause of all created things.
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+"Because Its characteristics are spoken of—the characteristics of the supreme Self Itself are found mentioned here. It is the characteristic rulership of the supreme Self that becomes obvious from the fact of ruling all created things by entering into the earth and other things differentiated into the divine, (worldly, Vedic), and so on; for It can reasonably have omnipotence by virtue of Its being the source of all creation.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पृथिव्यादि तावदधिदैवादिभेदभिन्नं समस्तं विकारजातमन्तस्तिष्ठन्यमयतीति परमात्मनो यमयितृत्वं धर्म उपपद्यते। सर्वविकारकारणत्वे सति सर्वशक्त्युपपत्तेः।
@@ -723,7 +728,7 @@ The qualities of Selfhood and immortality also, which are mentioned in the passa
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-"Because Its characteristics are spoken of—the characteristics of the supreme Self Itself are found mentioned here. It is the characteristic rulership of the supreme Self that becomes obvious from the fact of ruling all created things by entering into the earth and other things differentiated into the divine, (worldly, Vedic), and so on; for It can reasonably have omnipotence by virtue of Its being the source of all creation. And the Selfhood and immortality mentioned in, "this is the internal Ruler, your own immortal Self" (Bṛ. III. vii. 3), are justifiable in the case of the supreme Self understood in the primary sense. By referring to the internal Ruler as being unknown to the deity of the earth in the text, "whom the earth does not know" (ibid.), it is shown that the internal Ruler is different from the divine being. For the deity of the earth can know himself as "I am the earth". Similarly, the use of the words, "unseen", "unheard" (Bṛ. III. vii. 23), fits in with the supreme Self, It being devoid of form etc. The objection is not valid that the supreme Self cannot possibly have any rulership owing to Its lack of body and organs. For It can very well come to own bodies and organs owing to the presence of these in those whom It controls. On this view we do not land into an infinite regress by having to assume a separate ruler for that ruler of that individual being; for there is no difference (between the two). Infinite regress is possible only if there be a difference.footnote{The question of rulership arises from the point of view of empirical difference. In reality Brahman is not different from the individual, and}
+And the Selfhood and immortality mentioned in, "this is the internal Ruler, your own immortal Self" (Bṛ. III. vii. 3), are justifiable in the case of the supreme Self understood in the primary sense. By referring to the internal Ruler as being unknown to the deity of the earth in the text, "whom the earth does not know" (ibid.), it is shown that the internal Ruler is different from the divine being. For the deity of the earth can know himself as "I am the earth". Similarly, the use of the words, "unseen", "unheard" (Bṛ. III. vii. 23), fits in with the supreme Self, It being devoid of form etc. The objection is not valid that the supreme Self cannot possibly have any rulership owing to Its lack of body and organs. For It can very well come to own bodies and organs owing to the presence of these in those whom It controls. On this view we do not land into an infinite regress by having to assume a separate ruler for that ruler of that individual being; for there is no difference (between the two). Infinite regress is possible only if there be a difference.footnote{The question of rulership arises from the point of view of empirical difference. In reality Brahman is not different from the individual, and}
 </details>
 
 <details><summary>मूलम्</summary>

@@ -1332,7 +1332,7 @@ Concerning the second passage we remark that, if the matter constituting the gen
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Some people think that this aphorism alludes to the texts, "Prāṇa of Prāṇa" (Vital force of vital force) (Bṛ. IV. iv. 18), and "O amiable one, the mind is tethered to Prāṇa (Ch. VI. viii. 2). That too is unjustifiable, since there is no reasonable scope for doubt (in these two texts) in the face of the difference in words and the force of the context. Just as in the use, "The father of the father", it is clear that the grandfather who is indicated by the nominative case is different from the one indicated by the sixth case (with of); so also in "the Vital force of the vital force" it becomes apparent from the difference in words, that some Vital force, different from the familiar one, is referred to; for the very same thing cannot be indicated to be different from itself by saying: "He is his". Moreover, it is to be understood (from the context) that if something is referred to by a different word in its own context, it must be itself alone that is thus spoken of. For instance, when under the topic of the Jyotiṣṭoma sacrifice it is stated: "In every spring one should perform the Jyotis sacrifice", the word Jyotis must mean Jyotiṣṭoma. Similarly in a context in which the supreme Brahman comes under discussion, it is stated: "O amiable one, the mind is tethered to Prāṇa". This being the case, how can this Prāṇa mean a mere modification of air? Accordingly, since there is no scope for doubt, the above passages are not to be alluded to (in this connection). But the doubt does arise about the Prāṇa which is the deity of Prastāva; and the relevant doubt and its solution have been shown above.
+Some people think that this aphorism alludes to the texts, "Prāṇa of Prāṇa" (Vital force of vital force) (Bṛ. IV. iv. 18), and "O amiable one, the mind is tethered to Prāṇa (Ch. VI. viii. 2). That too is unjustifiable, since there is no reasonable scope for doubt (in these two texts) in the face of the difference in words and the force of the context. Just as in the use, "The father of the father", it is clear that the grandfather who is indicated by the nominative case is different from the one indicated by the sixth case (with of); so also in "the Vital force of the vital force" it becomes apparent from the difference in words, that some Vital force, different from the familiar one, is referred to; for the very same thing cannot be indicated to be different from itself by saying: "He is his". Moreover, it is to be understood (from the context) that if something is referred to by a different word in its own context, it must be itself alone that is thus spoken of. For instance, when under the topic of the Jyotiṣṭoma sacrifice it is stated: "In every spring one should perform the Jyotis sacrifice", the word Jyotis must mean Jyotiṣṭoma. Similarly in a context in which the supreme Brahman comes under discussion, it is stated: "O amiable one, the mind is tethered to Prāṇa". This being the case, how can this Prāṇa mean a mere modification of air?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1388,6 +1388,11 @@ Some people think that this aphorism alludes to the texts, "Prāṇa of Prāṇa
 <details><summary>Thibaut</summary>
 
 The two passages thus do not offer any matter for discussion, and hence do not furnish appropriate instances for the Sūtra. We have shown, on the other hand, that the passage about the prāṇa, which is the deity of the prastāva, allows room for doubt, pūrvapaksha and final decision.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Accordingly, since there is no scope for doubt, the above passages are not to be alluded to (in this connection). But the doubt does arise about the Prāṇa which is the deity of Prastāva; and the relevant doubt and its solution have been shown above.
 </details>
 
 <details><summary>मूलम्</summary>

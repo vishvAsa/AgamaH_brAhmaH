@@ -1057,7 +1057,7 @@ Against the pūrvapakshin's view we further remark that good and evil deeds cann
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Vedāntin: After propounding the opponent’s view thus, the answer has to be given: It is but proper that this word vidhūnana should mean rejection, since it has as its complementary the word acceptance. For unless the good and evil accruing to somebody be discarded by him, they cannot be received by another. Although it is not possible for the good and evil of one to be received by another in the proper sense, still in accordance with the fact that it has been declared so by the Upaniṣad, it can be ascertained that rejection itself is denoted by vidhūnana. And even though this reception is heard of only in some particular context, in the proximity of vidhūnana (shaking off), it becomes a determining factor everywhere in the matter of ascertaining the meaning by supplying a lacuna in all those places, even as it is by the Vedic passages in the cases of the kuśas, metres, praise, and recitation. Moreover, it is not possible to shake virtue and vice like the tip of a flag, since they are not material substances. Again (in the case of) the horse, when it discards the dust by shaking its hair, it also "shakes off" its old hair; and the brāhmaṇa text is, "Shaking off sin like a horse shaking off its hair" (Ch. VIII. xiii. 1). Since a verbal root can have many meanings, there is no contradiction with grammar. The portion taduktam has been already explained.
+Vedāntin: After propounding the opponent’s view thus, the answer has to be given: It is but proper that this word vidhūnana should mean rejection, since it has as its complementary the word acceptance. For unless the good and evil accruing to somebody be discarded by him, they cannot be received by another. Although it is not possible for the good and evil of one to be received by another in the proper sense, still in accordance with the fact that it has been declared so by the Upaniṣad, it can be ascertained that rejection itself is denoted by vidhūnana. And even though this reception is heard of only in some particular context, in the proximity of vidhūnana (shaking off), it becomes a determining factor everywhere in the matter of ascertaining the meaning by supplying a lacuna in all those places, even as it is by the Vedic passages in the cases of the kuśas, metres, praise, and recitation. Moreover, it is not possible to shake virtue and vice like the tip of a flag, since they are not material substances. Again (in the case of) the horse, when it discards the dust by shaking its hair, it also "shakes off" its old hair; and the brāhmaṇa text is, "Shaking off sin like a horse shaking off its hair" (Ch. VIII. xiii.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1104,6 +1104,11 @@ Vedāntin: After propounding the opponent’s view thus, the answer has to be gi
 <details><summary>Thibaut</summary>
 
 Nor do we when assigning different meanings to one and the same root enter thereby into conflict with Smr̥ti (grammar). The clause 'this has been stated' we have already explained.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+1). Since a verbal root can have many meanings, there is no contradiction with grammar. The portion taduktam has been already explained.
 </details>
 
 <details><summary>मूलम्</summary>

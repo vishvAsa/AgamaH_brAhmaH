@@ -2711,7 +2711,7 @@ Moreover what the text says about the laying hold does not refer to him who is a
 
 And it was said (B. S. III. iv. 5) that the text, "He is followed by knowledge, work, (and past experience)" (Bṛ. IV. iv. 2), which speaks of the pursuit (of the soul by knowledge etc.), is an indication of the subservience of knowledge. That is being refuted:
 
-A division is to be noted here to the effect that knowledge follows one, and work another. This is like the distribution of a hundred (things). For instance, when somebody says, "Pay a hundred to these two", the hundred is given by dividing it into two moieties, fifty being given to one and fifty to another. Similar is the case here. Moreover, this text about "being followed by" is not spoken of with regard to one who would have liberation, since the conclusion is made with reference to a transmigrating soul in the sentence, "Thus does the man (transmigrate) who has desires" (Bṛ. IV. iv. 6), and since the man hankering for liberation is treated separately in, "But then, as for the man who does not desire" (ibid.). Now, the knowledge that is considered in that text (about "being followed by knowledge and action"—Bṛ. IV. iv. 2), relates to the transmigrating soul and comprises knowledges of both kinds—enjoined and prohibited; for no reason for distinction exists. The action again is considered irrespective of whether it be prescribed or prohibited, the text having taken them (knowledge and action) up just as they obtain elsewhere. From this point of view (that they relate to the transmigrating soul), the text about "being followed" can be justified even without resorting to a division.
+A division is to be noted here to the effect that knowledge follows one, and work another. This is like the distribution of a hundred (things). For instance, when somebody says, "Pay a hundred to these two", the hundred is given by dividing it into two moieties, fifty being given to one and fifty to another. Similar is the case here. Moreover, this text about "being followed by" is not spoken of with regard to one who would have liberation, since the conclusion is made with reference to a transmigrating soul in the sentence, "Thus does the man (transmigrate) who has desires" (Bṛ. IV. iv. 6), and since the man hankering for liberation is treated separately in, "But then, as for the man who does not desire" (ibid.). Now, the knowledge that is considered in that text (about "being followed by knowledge and action"—Bṛ. IV. iv.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2755,6 +2755,11 @@ The clause about the laying hold thus comprises all knowledge which falls within
 [fn_189]: 293:1 Pratishiddhā ca nagnastrīdarśanādirūpā. Ān. Gi.
 
 Pratishiddhā ca yathāsaccḥāstrādhigamanalakshaṇā (not 'yathā saccḥāstra' as in the Bibhoth. Indica edition). Bhāmatī.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+2), relates to the transmigrating soul and comprises knowledges of both kinds—enjoined and prohibited; for no reason for distinction exists. The action again is considered irrespective of whether it be prescribed or prohibited, the text having taken them (knowledge and action) up just as they obtain elsewhere. From this point of view (that they relate to the transmigrating soul), the text about "being followed" can be justified even without resorting to a division.
 </details>
 
 <details><summary>मूलम्</summary>

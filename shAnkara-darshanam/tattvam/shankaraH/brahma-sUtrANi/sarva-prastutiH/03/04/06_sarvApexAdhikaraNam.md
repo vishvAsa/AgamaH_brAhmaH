@@ -851,6 +851,11 @@ Not so, we reply. The introductory word 'therefore' which expresses praise of th
 [fn_196]: 308:1 For if there were no injunction, the praise would be without meaning. The 'therefore' connects the passage with the preceding clause, 'he is not sullied by any evil deed.' The sense then is, 'Because he who knows the Self as described before is not sullied by any evil deed, therefore let him, after having become calm, &c., see the Self, and so on.'
 </details>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Opponent: Even here there is no injunction but a statement in the present tense implying that one sees by being endowed with self-control etc. We (Vedāntins) answer that it is not so, since the idea of injunction becomes clear from the use of the term "therefore" which alludes to the praise of the subject-matter under discussion, and since the Mādhyandinas use a clear injunction in their reading "should see" (in place of "see").
+</details>
+
 <details><summary>मूलम्</summary>
 
 नेति ब्रूमः, ‘तस्मात्’ इति प्रकृतप्रशंसापरिग्रहाद्विधित्वप्रतीतेः।
@@ -885,7 +890,7 @@ Moreover the text of the Mādhyandinas directly reads 'let him see' (not 'he see
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Opponent: Even here there is no injunction but a statement in the present tense implying that one sees by being endowed with self-control etc. We (Vedāntins) answer that it is not so, since the idea of injunction becomes clear from the use of the term "therefore" which alludes to the praise of the subject-matter under discussion, and since the Mādhyandinas use a clear injunction in their reading "should see" (in place of "see"). Hence even though there be no need of sacrifices etc., self-control etc. are needed. As a matter of fact, however, sacrifices etc. are also needed on the strength of the Upaniṣadic text itself that mentions them.
+Hence even though there be no need of sacrifices etc., self-control etc. are needed. As a matter of fact, however, sacrifices etc. are also needed on the strength of the Upaniṣadic text itself that mentions them.
 </details>
 
 <details><summary>मूलम्</summary>

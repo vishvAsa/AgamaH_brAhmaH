@@ -320,7 +320,7 @@ Scripture says, 'The higher knowledge is this by which the Indestructible is app
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-Doubt: We read in the Upaniṣad: "Then there is the higher knowledge by which is realized that Immutable" (Mu. I. i. 5), and "(By the higher knowledge) the wise realize everywhere that which cannot be perceived and grasped; which is without source, features, eyes, and ears; which has neither hands nor feet; which is eternal, multiformed, all-pervasive, extremely subtle, and undiminishing; and which is the source of all" (Mu. I. i. 6). With regard to this, the doubt arises: Is it Pradhāna, or the embodied soul, or God that is spoken of as the material cause of all things and as endowed with the qualities of not being perceived etc.?
+Doubt: We read in the Upaniṣad: "Then there is the higher knowledge by which is realized that Immutable" (Mu. I. i. 5), and "(By the higher knowledge) the wise realize everywhere that which cannot be perceived and grasped; which is without source, features, eyes, and ears; which has neither hands nor feet; which is eternal, multiformed, all-pervasive, extremely subtle, and undiminishing; and which is the source of all" (Mu. I. i. 6).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -392,6 +392,11 @@ Doubt: We read in the Upaniṣad: "Then there is the higher knowledge by which i
 <details><summary>Thibaut</summary>
 
 Here the doubt arises whether the source of all beings which is spoken of as characterised by invisibility, &c. be the prādhana, or the embodied soul, or the highest Lord.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+With regard to this, the doubt arises: Is it Pradhāna, or the embodied soul, or God that is spoken of as the material cause of all things and as endowed with the qualities of not being perceived etc.?
 </details>
 
 <details><summary>मूलम्</summary>

@@ -333,7 +333,7 @@ The teacher Jaimini is of opinion that the released person possesses a body and 
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-The teacher Jaimini thinks that like the mind, the body and sense-organs also exist for the liberated man, since in the text, "He remains one, he becomes threefold, fivefold" etc. (Ch. VII. xxvi. 2) the Upaniṣad mentions that he has the option of changing his state variously. And diversification without a difference of bodies is not easy to accomplish. Although this diversification is read of in the Upaniṣad as a matter of option in the context of the knowledge of the absolute, Infinite (Brahman), still it is presented there (in that context) for the sake of eulogizing the knowledge of the Infinite, just because this divine power does accrue as a matter of fact in the context of the knowledge of the qualified Brahman; and hence this result does actually emerge in connection with the meditation on the qualified Brahman.
+The teacher Jaimini thinks that like the mind, the body and sense-organs also exist for the liberated man, since in the text, "He remains one, he becomes threefold, fivefold" etc. (Ch. VII. xxvi. 2) the Upaniṣad mentions that he has the option of changing his state variously. And diversification without a difference of bodies is not easy to accomplish.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -369,6 +369,11 @@ The teacher Jaimini thinks that like the mind, the body and sense-organs also ex
 The capability of optionally multiplying one's self is, indeed, mentioned in the knowledge of plenitude (bhūman) which refers to Brahman as devoid of qualities, but this lordly power which is valid only for the qualified state is there mentioned only in order to glorify the knowledge of the (unqualified) plenitude; and it therefore presents itself as constituting the fruit of qualified knowledge [^fn_233].
 
 [^fn_233]: 412:1 Manifoldness of the Self is mentioned in a vidyā referring to the highest Brahman; but its introduction there is not due to the wish of teaching something about that state, but merely of, rhetorically, glorifying it. We, therefore, are entitled to view that passage as teaching something about him who possesses the lower knowledge.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Although this diversification is read of in the Upaniṣad as a matter of option in the context of the knowledge of the absolute, Infinite (Brahman), still it is presented there (in that context) for the sake of eulogizing the knowledge of the Infinite, just because this divine power does accrue as a matter of fact in the context of the knowledge of the qualified Brahman; and hence this result does actually emerge in connection with the meditation on the qualified Brahman.
 </details>
 
 <details><summary>मूलम्</summary>

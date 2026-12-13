@@ -996,7 +996,7 @@ That again the nāḍīs and the pericardium have to be combined as places of de
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
-19) are well known to be terms denoting Brahman. In these Upaniṣadic texts three places only are mentioned as the places of sleep—the nerves, the purītat, and Brahman. Among these the nerves, as also the purītat, are mere entrances, Brahman alone, without a second, being the unchanging place of sleep. Moreover, the nerves as well as the purītat become merely the encasements for the individual soul by virtue of being its limiting adjuncts, for in them exist its organs. Without the association with the limiting adjuncts, the soul cannot have any natural encasement, since it is ever established in its own glory owing to its identity with Brahman. As for its having Brahman as its locus (or abode) during sleep, that too is not stated by way of making a distinction as between a container and the thing contained.
+19) are well known to be terms denoting Brahman. In these Upaniṣadic texts three places only are mentioned as the places of sleep—the nerves, the purītat, and Brahman. Among these the nerves, as also the purītat, are mere entrances, Brahman alone, without a second, being the unchanging place of sleep.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1070,6 +1070,11 @@ That again the nāḍīs and the pericardium have to be combined as places of de
 Moreover (to explain further the difference of the manner in which the soul, in deep sleep, enters into the nāḍīs, the pericardium and Brahman respectively), the nāḍīs and the pericardium are (in deep sleep) merely the abode of the limiting adjuncts of the soul; in them the soul's organs abide [^fn_108]. For apart from its connexion with the limiting adjuncts it is impossible for the soul in itself to abide anywhere, because being non-different from Brahman it rests in its own glory. And if we say that, in deep sleep, it abides in Brahman we do not mean thereby that there is a difference between the abode and that which abides, but that there is absolute identity of the two. For the text says, 'With that which is he becomes united, he is gone to his Self;' which means that the sleeping person has entered into his true nature.
 
 [^fn_108]: 145:1 Ān. Gi. explains karaṇāni by karmāṇi: nāḍīshu purītati ca jīvasyopādhyantarbhūtani karaṇāni karmāṇi tishṭḥantīty upādhyā-dhāratvam, jīvasya tv ādhāro brahmaiva.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Moreover, the nerves as well as the purītat become merely the encasements for the individual soul by virtue of being its limiting adjuncts, for in them exist its organs. Without the association with the limiting adjuncts, the soul cannot have any natural encasement, since it is ever established in its own glory owing to its identity with Brahman. As for its having Brahman as its locus (or abode) during sleep, that too is not stated by way of making a distinction as between a container and the thing contained.
 </details>
 
 <details><summary>मूलम्</summary>
