@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/mahAdevan_preceptors-of-advaita.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and preceptor chapter headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and preceptor chapter headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 DR FERNAND BRUNNER
 Professor, Neuchatel University, Bern University, (Switzerland)

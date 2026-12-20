@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/sUtra-bhAShya.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 यावत् परमार्थ- ज्ञानोत्पत्तिर्भवित्री तावत् निसर्गतः अविचारस्वभावत एव अनुवृतिरस्तीति अनादिरनन्तश्चायम्, केवलमात्मानात्मस्वरूपविवेका भावमात्र निबन्धनो ह्ययम् । स च विवेकाभावो निसर्गत एव समस्तजन्तूनां भवति, नान्यत् कारणान्तर- मपेक्षते । लोकेऽपि खलु शुक्तिकारजतादिबुद्धीनामकस्मादेव प्रतिभासो भवति नापि तेषां सम्यग्ज्ञानकाले वस्तुत एव नाशरूपोऽन्तोऽस्ति । विकल्पमात्रा हि ते यावद्वस्तु निश्चयमनुवर्तमाना अनाद्यनन्तकाले समुत्पद्य- मानानां सम्यग्बुद्धीनामपेक्षया ' ममेयं मिथ्याबुद्धिर्जाता, इदानीं विनष्टा', इति चावधारणा भवति । इह पुनः आत्मव्यतिरिक्तस्य कालदेशाद्यनात्मनः व्यवहारदृष्ट्या अनादेरनन्तस्यापि मिथ्यात्वनिश्चयः सार्वत्रिका नुभवत एव । तदाह - 'सर्वलोकप्रत्यक्ष:' इति । लौकिक मिथ्याबुद्धिसम्यग् बुद्ध्यादीनामपि सान्तत्वं सादित्वं च व्यवहारत एव । वस्तुतस्तेषामपि नित्यमिध्यात्वमेवेति अन्यदेतत् । तदेवम् अविचारलक्षणनिसर्गजत्वादेव अध्यासस्य कालापेक्षयापि सादित्वं सान्तत्वं वा नास्तीति सुष्ठुक्तमनादिरनन्त इति च - इति बोव्यम् ॥
 ;

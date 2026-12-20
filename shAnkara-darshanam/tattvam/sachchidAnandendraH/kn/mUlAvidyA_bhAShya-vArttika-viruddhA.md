@@ -3,11 +3,15 @@ title = "mUlAvidyA — bhAShya vArttika viruddhA"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/mUlAvidyA_bhAShya-vArttika-viruddhA.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Kannada+Sanskrit proofread and chapter/section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Kannada+Sanskrit proofread and chapter/section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ಮೂಲಾವಿದ್ಯಾ - ಭಾಷ್ಯವಾರ್ತಿಕವಿರುದ್ಧಾ
 ಬಕ :

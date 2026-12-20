@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/sAvitrI.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 Swamiji traveled with a limited entourage to Chikkamagalur for 10 days starting February 5th 1958. He gave discourses and lectures related to spiritual knowledge in several places there. Lawyer Sri Krishna Swamy Rao and other devotees hosted him with love and respect and offered their services to Swamiji. They also gave donations and contributions according to their might.
 Vedanta Vicara Goshti:

@@ -3,11 +3,15 @@ title = "adhyAtma sAdhanagaLu"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/adhyAtma-sAdhanagaLu.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Kannada+Sanskrit proofread and chapter/section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Kannada+Sanskrit proofread and chapter/section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ಅಧ್ಯಾತ್ಮಸಾಧನಗಳು
 (ಸಾಧನೆಯಿಂದ ಸಿದ್ದಾಂತವನ್ನು ಪಡೆಯುವ ಬಗೆ)

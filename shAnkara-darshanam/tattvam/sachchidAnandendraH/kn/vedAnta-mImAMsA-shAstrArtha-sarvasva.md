@@ -3,11 +3,15 @@ title = "vedAnta mImAMsA shAstrArtha sarvasva"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/vedAnta-mImAMsA-shAstrArtha-sarvasva.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Kannada+Sanskrit proofread and chapter/section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Kannada+Sanskrit proofread and chapter/section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ವೇದಾನ ಮಾಮಾಂಸಾ ಶಾಸ್ತ್ರಾರ್ಥ ಸರ್ವಸ್ವ
 ಗ್ರಂಥಕರ್ತರು : ಶ್ರೀ ಶ್ರೀ ಸಚ್ಚಿದಾನಂದೇಂದ್ರ ಸರಸ್ವತೀಸ್ವಾಮಿಗಳವರು

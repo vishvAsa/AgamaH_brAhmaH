@@ -5,7 +5,10 @@ unicode_script = "kannada"
 
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/apk-upanyAsa-mAle-2016.pdf` (Adhyatma Prakasha Karyalaya April 2016 lecture schedule flyer; Google Drive OCR + deterministic cleanup.)
 
-> **TODO: Pending details** — paid-LLM proofreading pending (Kannada/English/Sanskrit proofread and OCR cleanup).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (Kannada/English/Sanskrit proofread and OCR cleanup).
+</details>
 
 ## ಅಧ್ಯಾತ್ಮಪ್ರಕಾಶ ಕಾರ್ಯಾಲಯದ ಉಪನ್ಯಾಸ ಮಾಲೆ (2016)
 

@@ -3,11 +3,15 @@ title = "brahma sUtra bhAShya — svatantra puTagaLu — 1 2"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/brahma-sUtra-bhAShya_svatantra-puTagaLu_1-2.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Kannada+Sanskrit proofread and chapter/section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Kannada+Sanskrit proofread and chapter/section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ಶ್ರೀಮಚ್ಛಂಕರಾಚಾರ್ಯ ವಿರಚಿತ
 ಬ್ರಹ್ಮಸೂತ್ರಭಾಷ್ಯ

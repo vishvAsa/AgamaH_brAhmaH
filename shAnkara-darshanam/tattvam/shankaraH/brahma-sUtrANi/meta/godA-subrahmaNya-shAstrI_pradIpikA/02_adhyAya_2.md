@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/godA-subrahmaNya-shAstrI_brahma-sUtra-bhAShya-pradIpikA.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit proofread and adhikaraṇa headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit proofread and adhikaraṇa headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 अथ द्वितीयाध्यायः
 स्मृत्यनवकाशदोषप्रसङ्ग इति चेन्नन्यस्मृत्यनवकाशदोषप्रसङ्गात् २-१-१

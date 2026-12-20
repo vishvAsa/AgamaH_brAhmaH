@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/prakAshAnandaH_vedAnta-siddhAnta-sUkti-manjarI.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit proofread and pariccheda headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit proofread and pariccheda headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ॥ श्रीगणेशाय नमः ॥
 - वेदान्त-सिद्धान्त-सूक्ति-मञ्जरी

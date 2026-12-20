@@ -5,7 +5,10 @@ unicode_script = "latin"
 
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/gangolli_swami-satchidanandendra-saraswati.pdf` (embedded text + deterministic cleanup).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (English+Sanskrit proofread and chapter headings).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (English+Sanskrit proofread and chapter headings).
+</details>
 
 ## Swami Satchidanandendra Saraswati (D.B. Gangolli)
 

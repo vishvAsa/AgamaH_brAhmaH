@@ -5,7 +5,10 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/rAmasubba-shAstrI/Nyaya Bhaskar Khandan and Madhva Chandrika Khandan by Ram Subrahmanya Shastri 1919 - Vidya Vilas Press.pdf` (रामसुब्रह्मण्यशास्त्री, विद्याविलासप्रेस, वाराणसी, 1919; Google Drive OCR + deterministic cleanup).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (Sanskrit proofread, section headings, and OCR cleanup).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (Sanskrit proofread, section headings, and OCR cleanup).
+</details>
 
 ## मध्वचन्द्रिकाखण्डनम्
 

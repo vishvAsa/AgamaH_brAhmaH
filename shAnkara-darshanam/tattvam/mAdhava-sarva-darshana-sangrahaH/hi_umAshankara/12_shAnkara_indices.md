@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/misc_darshanam/sarva-darshana-sangrahaH/hi-2.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit+Hindi proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit+Hindi proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 सर्वेदशन संग्रहे-
 अभाव से कार्यं ( जन्म, मरणादि ) का अभाव होता है। इस सिद्ध बात के लिए न तो नियोग (विधि, अपूर्वं वस्तु का बोधक ) संभव है न अनुयोग ( प्रश्न ) ही । [ जो बात सभी जानते हैं उसके लिए विधि नहीं दी जाती। कैवल्य पाने के बाद जन्म नहीं होता--यह बात भी वैसी ही है, कहने की आवश्यकता नहीं । प्रश्न भी अज्ञात वस्तु के लिए ही किया जाता है। प्रस्तुत वस्तु को जानने के लिए प्रश्न करना भी व्यर्थ है । ]

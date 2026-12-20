@@ -5,7 +5,10 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/hi/vedAnta-praveshikA.pdf` (भिक्षु सच्चिदानन्देन्द्र सरस्वती, हिन्दी अनु. भिक्षु सुरेश्वरानन्द सरस्वती, *वेदान्त-प्रवेशिका*; Google Drive OCR + deterministic cleanup.)
 
-> **TODO: Pending details** — paid-LLM proofreading pending (proofread, section headings, and OCR cleanup).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (proofread, section headings, and OCR cleanup).
+</details>
 
 ## वेदान्त-प्रवेशिका (हिन्दी)
 

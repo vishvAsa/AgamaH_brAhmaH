@@ -5,7 +5,10 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/aNNayyaH_vyAsa-tAtparya-nirNayaH.pdf` (श्रीमदय्यण्णदीक्षितविरचितः *व्यासतात्पर्यनिर्णयः*, श्रीरङ्गम् श्रीवाणीविलासमुद्रायन्त्रालयः, 1910; Google Drive OCR + deterministic cleanup).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (Sanskrit proofread, section headings, and OCR cleanup).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (Sanskrit proofread, section headings, and OCR cleanup).
+</details>
 
 ## व्यासतात्पर्यनिर्णयः
 

@@ -5,7 +5,10 @@ unicode_script = "latin"
 
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/gangolli_sri-satchidanandendra-swamiji.pdf` (D.B. Gangolli, *Śrī Satchidānandendra Saraswati Swāmīji: An Advent of Adi Sankaracharya in Our Own Times* (Adhyatma Prakasha Karyalaya, 1997); Google Drive OCR + deterministic cleanup.)
 
-> **TODO: Pending details** — paid-LLM proofreading pending (proofread, section headings, and OCR cleanup).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (proofread, section headings, and OCR cleanup).
+</details>
 
 ## Śrī Satchidānandendra Saraswati Swāmīji (D.B. Gangolli)
 

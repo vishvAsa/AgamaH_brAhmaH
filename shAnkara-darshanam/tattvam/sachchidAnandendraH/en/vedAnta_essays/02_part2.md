@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/vedAnta-essays.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 SBh. 1-3-19, p. 112.
 (२) यावद्धि अविद्या न निवर्तते, तावद् धर्मादिगोचरत्वं जीवस्य जीवत्वं च न निवर्तते । तन्निवृत्तौ तु प्राज्ञ एव तत्त्वमसीति श्रुत्या प्रत्याय्यते । न चाविद्यावत्वे तदपगमे च वस्तुनः कश्चिद् विशेषोऽस्ति ॥ सू. भा. १-४-६. पा. १५४

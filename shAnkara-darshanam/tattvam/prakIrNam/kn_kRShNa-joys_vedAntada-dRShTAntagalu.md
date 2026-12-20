@@ -3,11 +3,15 @@ title = "ವೇದಾಂತದ ದೃಷ್ಟಾಂತಗಳು (ಕೃಷ್�
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/kRShNa-joys_vedAntada-dRShTAntagalu.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Kannada+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Kannada+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 1985 1000 ಪ್ರತಿಗಳು
 —

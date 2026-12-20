@@ -5,7 +5,10 @@ unicode_script = "latin"
 
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/teaching-unique-of-shankara.pdf` (Swami Satchidanandendra Saraswati, *The Unique Teaching of Shankara (A Discussion on His Adhyāsa Bhāṣya)*; Google Drive OCR + deterministic cleanup.)
 
-> **TODO: Pending details** — paid-LLM proofreading pending (proofread, section headings, and OCR cleanup).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (proofread, section headings, and OCR cleanup).
+</details>
 
 ## The Unique Teaching of Śaṅkara
 

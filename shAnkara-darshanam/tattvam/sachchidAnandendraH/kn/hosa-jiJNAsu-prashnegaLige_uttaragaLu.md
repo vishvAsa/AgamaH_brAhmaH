@@ -3,11 +3,15 @@ title = "hosa jiJNAsu prashnegaLige — uttaragaLu"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/hosa-jiJNAsu-prashnegaLige_uttaragaLu.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Kannada+Sanskrit proofread and chapter/section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Kannada+Sanskrit proofread and chapter/section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ಹೊಸ ಜಿಜ್ಞಾಸುಗಳ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಗಳು ಮತ್ತು ಮನಸ್ಸಿಗೆ ಉಪದೇಶ
 (ಅಧ್ಯಾತ್ಮಪ್ರಕಾಶ ಪತ್ರಿಕೆಯಲ್ಲಿ ಶ್ರೀಶ್ರೀಗಳು ಬರೆದು ಪ್ರಕಟಿಸಿದ್ದ 66 ಲೇಖನಗಳ ಸಂಗ್ರಹ)

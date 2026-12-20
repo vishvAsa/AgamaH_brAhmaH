@@ -5,7 +5,10 @@ unicode_script = "latin"
 
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/gangolli_advaita-pancharatnam.pdf` (embedded text + deterministic cleanup).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (English+Sanskrit proofread and chapter headings).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (English+Sanskrit proofread and chapter headings).
+</details>
 
 ## Advaita Pañcharatnam (D.B. Gangolli)
 

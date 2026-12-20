@@ -5,7 +5,10 @@ unicode_script = "kannada"
 
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/hi/apk-price-list.pdf` (Adhyatma Prakasha Karyalaya annotated book catalog & price list (Kannada/English/Sanskrit, 2017); Google Drive OCR + deterministic cleanup.)
 
-> **TODO: Pending details** — paid-LLM proofreading pending (Kannada/English/Sanskrit proofread and OCR cleanup).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (Kannada/English/Sanskrit proofread and OCR cleanup).
+</details>
 
 ## ಅಧ್ಯಾತ್ಮಪ್ರಕಾಶಕಾರ್ಯಾಲಯದ ಪ್ರಕಟಿತ ಗ್ರಂಥಗಳ ಪಟ್ಟಿ (2017)
 

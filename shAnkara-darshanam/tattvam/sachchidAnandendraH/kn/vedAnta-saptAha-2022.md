@@ -5,7 +5,10 @@ unicode_script = "kannada"
 
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/vedAnta-saptAha-2022.pdf` (Adhyatma Prakasha Karyalaya 2022 Vedānta Saptāha invitation & programme; Google Drive OCR + deterministic cleanup.)
 
-> **TODO: Pending details** — paid-LLM proofreading pending (Kannada/English/Sanskrit proofread and OCR cleanup).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (Kannada/English/Sanskrit proofread and OCR cleanup).
+</details>
 
 ## ವೇದಾಂತ ಸಪ್ತಾಹ ಆಹ್ವಾನ ಪತ್ರಿಕೆ (2022)
 

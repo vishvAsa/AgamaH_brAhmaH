@@ -3,11 +3,15 @@ title = "baudhAyana sandhyA mantra — nitya gaurI pUjA krama"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/baudhAyana-sandhyA-mantra_nitya-gaurI-pUjA-krama.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Kannada+Sanskrit proofread and chapter/section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Kannada+Sanskrit proofread and chapter/section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ಸಂಧ್ಯಾ ಮಂತ್ರ
 ಅರ್ಥ ಮತ್ತು ತಾತ್ಪರ್ಯ ಸಮೇತ ಯಜುತ್ವದ (ಬೋಧಾಯನ ಶಾಖೆ) ಮತ್ತು ನಿತ್ಯ ಗೌರಿ ಪೂಜಾಕ್ರಮ

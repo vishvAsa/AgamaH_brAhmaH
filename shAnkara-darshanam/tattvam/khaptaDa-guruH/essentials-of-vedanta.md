@@ -5,7 +5,10 @@ unicode_script = "latin"
 
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/khaptad/essentials-of-vedanta.pdf` (Khaptad Baba (Paramhansa Yogi Sachhidananda Saraswati), *Essentials of Vedanta*; Google Drive OCR + deterministic cleanup.)
 
-> **TODO: Pending details** — paid-LLM proofreading pending (proofread, section headings, and OCR cleanup).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (proofread, section headings, and OCR cleanup).
+</details>
 
 ## Essentials of Vedanta (Khaptad Baba)
 

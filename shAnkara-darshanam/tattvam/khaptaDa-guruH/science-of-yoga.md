@@ -5,7 +5,10 @@ unicode_script = "latin"
 
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/khaptad/science-of-thought.pdf` (Khaptad Baba (Paramhansa Yogi Sachhidananda Saraswati), *The Science of Yoga* (`science-of-thought.pdf`); Google Drive OCR + deterministic cleanup.)
 
-> **TODO: Pending details** — paid-LLM proofreading pending (proofread, section headings, and OCR cleanup).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (proofread, section headings, and OCR cleanup).
+</details>
 
 ## The Science of Yoga (Khaptad Baba)
 

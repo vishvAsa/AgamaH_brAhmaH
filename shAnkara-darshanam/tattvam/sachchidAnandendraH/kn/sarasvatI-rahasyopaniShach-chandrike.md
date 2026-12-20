@@ -3,11 +3,15 @@ title = "sarasvatI rahasyopaniShach chandrike"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/sarasvatI-rahasyopaniShach-chandrike.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Kannada+Sanskrit proofread and chapter/section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Kannada+Sanskrit proofread and chapter/section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ಸರಸ್ವತೀ ರಹಸ್ಕೋಪನಿಷಚ್ಚಂದ್ರಿಕೆ
 ಅಧ್ಯಾತ್ಮಪ್ರಕಾಶಕಾರ್ಯಾಲಯ

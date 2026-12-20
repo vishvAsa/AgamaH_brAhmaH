@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/basic-tenets.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 'यथा सोम्य एकेन मृत्पिण्डेन सर्वं मृण्मयं विज्ञातं स्यात् वाचारम्भणं fachrì 149zi qfache l' - meaning - ‘Just as, if a lump of clay is realized or cognized to be really clay alone, then all the products like a pot, a pitcher, a lid etc. that are made out of clay can be determined to be clay alone, the other phenomena or concepts like the pot, the pitcher, the lid etc. are mere transactions caused by speech alone, but clay itself is the reality or entity; similarly here too it should be understood. Brahman Itself which is of the essence of Sat (Pure Existence) is the really real Entity; Prithivi (earth), Ap (water), Tejas (fire) - these primordial elements being Its (i.e. Brahman's) effects is merely a statement (i.e. speech).' Those people who are indiscriminative are always reckoning or perceiving only the forms of effects like the pot, the pitcher, the lid etc. But to those discriminative Jñanis (Realized souls) - just as all effects such as the pot, the pitcher etc. are truly clay and clay alone - the prime cause of Brahman alone becomes discerned and determined to be the Absolute Reality. For them as the axiomatic truth goes - 'ज्योतींषि fasfanifa fasydaifa fawfiruza fawy:' (meaning, 'Bril- liant bodies like the sun, the moon and the stars are the all-pervading Lord Vishņu; the various worlds are Vishņu and the forests and the mountains etc. are Vishnu') - all
 -

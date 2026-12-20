@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/essential_shankara_gangolli.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 100. Abhaava appears to be quite different and queer compared to Bhaava, is it not? In it special characteristics are also seen! Even so, if it were to be obstinately contended that Abhaava is Avastu (unsubstantial or non-material) and in it there do not exist any special characteristics whatsoever, then one can well establish by showing any particular kind of absence of reasonable grounds or inconclusive reasoning (Anupapatti) that none of the objects which are actually perceived by the senses does exist at all, is it nol? Such a doubt pesters some people.
 --

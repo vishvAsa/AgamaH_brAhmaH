@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/muralIdhara-pANDEyaH_shankara-vedAnta-koshaH.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit+Hindi proofread and entry formatting.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit+Hindi proofread and entry formatting.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 शाङ्गवेदान्तकोशः
 कुलपतेः डॉ. मण्डनमिश्रस्य प्रस्तावनया समलङ्कृतः

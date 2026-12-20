@@ -5,7 +5,10 @@ unicode_script = "latin"
 
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/kulkarni_brahmajna-kavi.pdf` (Brahmajña Kavi Devarao Kulkarni, *Avasthātraya Viveka* (Adhyatma Prakasha Karyalaya); Google Drive OCR + deterministic cleanup.)
 
-> **TODO: Pending details** — paid-LLM proofreading pending (proofread, section headings, and OCR cleanup).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (proofread, section headings, and OCR cleanup).
+</details>
 
 ## Avasthātraya Viveka (Devarao Kulkarni)
 

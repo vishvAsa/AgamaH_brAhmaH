@@ -3,11 +3,15 @@ title = "svAtma nirUpaNa — manIShA panchaka — nirvANa ShaTka — brahmAnuchi
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/svAtma-nirUpaNa_manIShA-panchaka_nirvANa-ShaTka_brahmAnuchintana_sadAchArAnusandhAna_shasha-shloki.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Kannada+Sanskrit proofread and chapter/section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Kannada+Sanskrit proofread and chapter/section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ಏಷಯಾನುಕ್ರಮಣಿಕೆ
 ಶ್ರೀಶಂಕರಾಚಾರ್ಯರವರ ಗ್ರಂಥಗಳು

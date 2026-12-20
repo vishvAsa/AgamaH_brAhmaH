@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/shuddha-shankara-prakriyA-bhAskara.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 34. It is evident that the method of the five sheaths (Panc'a- Kōs'a-Prakriya) too, is a variety of the Adhyāropa-apavāda method. For there the S'ruti enumerates the five 'selves' invented by Avidya beginning with the body thus: 'Different from this self made up of food, there is another self, the Pranamaya', 'another self made up of the mind'. 'another self made up of the intellect', 'another self made up of bliss', and in each case it enjoins the meditation of the body etc. taken in its cosmic aspect (Samashti). And at the end it teaches the innermost Brahman itself as the tail
 84

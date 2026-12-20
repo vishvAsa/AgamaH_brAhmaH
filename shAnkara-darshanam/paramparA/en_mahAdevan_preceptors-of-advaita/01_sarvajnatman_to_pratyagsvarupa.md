@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/mahAdevan_preceptors-of-advaita.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and preceptor chapter headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and preceptor chapter headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 Sarvajñātman's most important contribution is his view re- garding the locus and content of avidyä. He holds that the pure consciousness is the locus and content of avidya as against Vacas- pati who maintains that the individual soul is the locus of avidya, while Brahman is its content. The latter view is refuted by Sarvajñātman on the ground that the notion of individual soul derives its existence from avidya and as such it is posterior to avidya. The latter cannot abide in a substratum which is decidedly subsequent to it. Sarvajñātman further contends that the pure consciousness is the locus and content of avidya neither in its absolute form, nor in its blissful form, but in the form of inner self (pratyakchaitanya). This he proves on the basis of the ex- perience 'I do not know myself'. It is Sarvajñātman who explains the apparently contradictory statements of Sri Sankara regarding the presence of avidya in Brahman in deep sleep. To any serious student of Advaita, the contradiction in the statements of Sri Sankara, viz., avidya does not exist in the state of deep sleep and avidya exists in Brahman in that state remained unsolved. And,
 1. Samikshepaśäriraka, I, 319.
