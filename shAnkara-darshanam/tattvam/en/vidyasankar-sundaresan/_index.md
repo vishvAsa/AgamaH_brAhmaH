@@ -1,3 +1,0 @@
-+++
-title = "Vidyasankar Sundaresan"
-+++
