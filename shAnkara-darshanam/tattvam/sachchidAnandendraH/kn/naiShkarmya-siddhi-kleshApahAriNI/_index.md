@@ -1,5 +1,6 @@
 +++
 title = "+naiShkarmya siddhi kleshApahAriNI"
+unicode_script = "devanagari"
 +++
 
 <details><summary>TODO: Pending</summary>

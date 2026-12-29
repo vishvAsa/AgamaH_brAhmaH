@@ -1,5 +1,6 @@
 +++
 title = "+sarva vedAnta siddhAnta sAra sangraha"
+unicode_script = "devanagari"
 +++
 
 <details><summary>TODO: Pending</summary>

@@ -1,5 +1,6 @@
 +++
 title = "+viShNu sahasra nAma stotra manjarI"
+unicode_script = "devanagari"
 +++
 
 <details><summary>TODO: Pending</summary>

@@ -1,5 +1,6 @@
 +++
 title = "+shankara darshana — brahmajna vachanagaLu"
+unicode_script = "devanagari"
 +++
 
 <details><summary>TODO: Pending</summary>

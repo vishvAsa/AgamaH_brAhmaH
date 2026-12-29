@@ -1,5 +1,6 @@
 +++
 title = "+guru charitAmRta"
+unicode_script = "devanagari"
 +++
 
 <details><summary>TODO: Pending</summary>

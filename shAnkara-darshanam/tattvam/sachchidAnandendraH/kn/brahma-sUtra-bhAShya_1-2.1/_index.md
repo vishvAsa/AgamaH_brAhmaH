@@ -1,5 +1,6 @@
 +++
 title = "+brahma sUtra bhAShya — 1 2.1"
+unicode_script = "devanagari"
 +++
 
 <details><summary>TODO: Pending</summary>

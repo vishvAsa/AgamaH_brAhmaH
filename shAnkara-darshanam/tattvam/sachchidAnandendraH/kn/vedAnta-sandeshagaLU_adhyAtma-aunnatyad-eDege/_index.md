@@ -1,5 +1,6 @@
 +++
 title = "+vedAnta sandeshagaLU — adhyAtma aunnatyad eDege"
+unicode_script = "devanagari"
 +++
 
 <details><summary>TODO: Pending</summary>

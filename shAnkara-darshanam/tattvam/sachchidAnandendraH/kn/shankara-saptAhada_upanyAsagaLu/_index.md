@@ -1,5 +1,6 @@
 +++
 title = "+shankara saptAhada — upanyAsagaLu"
+unicode_script = "devanagari"
 +++
 
 <details><summary>TODO: Pending</summary>

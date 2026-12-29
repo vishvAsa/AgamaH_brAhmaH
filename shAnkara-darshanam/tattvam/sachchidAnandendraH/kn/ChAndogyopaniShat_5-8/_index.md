@@ -1,5 +1,6 @@
 +++
 title = "+ChAndogyopaniShat — 5 8"
+unicode_script = "devanagari"
 +++
 
 <details><summary>TODO: Pending</summary>

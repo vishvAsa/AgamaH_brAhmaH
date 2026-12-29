@@ -1,5 +1,6 @@
 +++
 title = "+Kn"
+unicode_script = "devanagari"
 +++
 
 <details><summary>TODO: Pending</summary>
@@ -11,6 +12,8 @@ Paid-LLM proofreading pending for:
 - `Atma-pratibhodha.md` — paid/human Kannada+Sanskrit proofread pending; see file top.
 - `Atma-vidyA-vilAsa_sadAshivendra-stutiH.md` — paid/human Kannada+Sanskrit proofread pending; see file top.
 - `Atmabodha.md` — paid/human Kannada+Sanskrit proofread pending; see file top.
+- `abhinava-shankara.md` — paid/human Kannada+Sanskrit proofread pending; see file top.
+- `shAnkara-vedAntada_mArgadarshi.md` — paid/human Kannada+Sanskrit proofread pending; see file top.
 - `AtmajnAna-laharI.md` — paid/human Kannada+Sanskrit proofread pending; see file top.
 - `ChAndogyopaniShat_1-4/ (3 parts)` — paid/human Kannada+Sanskrit proofread pending; see file top.
 - `ChAndogyopaniShat_5-8/ (3 parts)` — paid/human Kannada+Sanskrit proofread pending; see file top.

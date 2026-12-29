@@ -1,5 +1,6 @@
 +++
 title = "+paramArtha chintAmaNi — 2"
+unicode_script = "devanagari"
 +++
 
 <details><summary>TODO: Pending</summary>

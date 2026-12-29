@@ -1,5 +1,6 @@
 +++
 title = "+shuddha shankara prakriyA bhAskara"
+unicode_script = "devanagari"
 +++
 
 <details><summary>TODO: Pending</summary>

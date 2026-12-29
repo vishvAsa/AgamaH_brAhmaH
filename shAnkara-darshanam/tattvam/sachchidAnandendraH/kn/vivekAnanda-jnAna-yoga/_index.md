@@ -1,5 +1,6 @@
 +++
 title = "+vivekAnanda jnAna yoga"
+unicode_script = "devanagari"
 +++
 
 <details><summary>TODO: Pending</summary>

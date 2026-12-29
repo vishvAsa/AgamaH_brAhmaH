@@ -1,5 +1,6 @@
 +++
 title = "+avasthA traya chandrike"
+unicode_script = "devanagari"
 +++
 
 <details><summary>TODO: Pending</summary>
