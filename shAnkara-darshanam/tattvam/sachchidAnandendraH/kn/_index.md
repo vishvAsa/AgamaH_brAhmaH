@@ -12,7 +12,8 @@ Paid-LLM proofreading pending for:
 - `Atma-pratibhodha.md` — paid/human Kannada+Sanskrit proofread pending; see file top.
 - `Atma-vidyA-vilAsa_sadAshivendra-stutiH.md` — paid/human Kannada+Sanskrit proofread pending; see file top.
 - `Atmabodha.md` — paid/human Kannada+Sanskrit proofread pending; see file top.
-- `abhinava-shankara.md` — paid/human Kannada+Sanskrit proofread pending; see file top.
+- `abhinava-shankara.md` — paid/human Kannada+Sanskrit proofread and chapter/section headings pending; see file top.
+- `apk-prakaTita-granthagaLa-sUchI_2026.md` — paid/human Kannada+Sanskrit proofread and catalog table formatting pending; see file top.
 - `shAnkara-vedAntada_mArgadarshi.md` — paid/human Kannada+Sanskrit proofread pending; see file top.
 - `AtmajnAna-laharI.md` — paid/human Kannada+Sanskrit proofread pending; see file top.
 - `ChAndogyopaniShat_1-4/ (3 parts)` — paid/human Kannada+Sanskrit proofread pending; see file top.

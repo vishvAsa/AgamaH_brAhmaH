@@ -7,6 +7,8 @@ title = "+English"
 Paid-LLM proofreading pending for:
 
 - `adhyAtma-yoga.md` — paid/human English+Sanskrit proofread pending; see file top.
+- `kulkarni_articles-on-vedanta.md` — paid/human English+Sanskrit proofread pending; see file top.
+- `kulkarni_prospectus-genuine-vedanta.md` — paid/human English+Sanskrit proofread pending; see file top.
 - `advaita-siddhAnta.md` — paid/human English+Sanskrit proofread pending; see file top.
 - `articles.md` — paid/human English+Sanskrit proofread pending; see file top.
 - `avasthA-traya.md` — paid/human English+Sanskrit proofread pending; see file top.
