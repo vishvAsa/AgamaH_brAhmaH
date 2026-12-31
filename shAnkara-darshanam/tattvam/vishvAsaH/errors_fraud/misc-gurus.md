@@ -71,11 +71,17 @@ A vijayanagaran copper plate establishes the location of the kAnchI shankara maT
 ### Kanchi periyava
 Kanchi MahasvamI claimed crazy stuff such as "all religions are the same", "ramses and rama are related", "aztec is probably a corrpution of Astika" etc.. ([1](http://www.kamakoti.org/kamakoti/articles/Jagadguru%20Divya%20Chareitram%20Hindu%20Culture%20from%20Egypt%20to%20Java%20English.html)).
 
-But, a mitigating factor: "the AchArya was not a svayaM-devatA-vAdin & upheld the deva-dharma sincerely despite certain serious idiosyncratic misapprehensions".
+But, a mitigating factor: "the AchArya ... upheld the deva-dharma sincerely despite certain serious idiosyncratic misapprehensions".
 
 ## करपात्री
 > १९८० में भी करपात्री स्वामी जी का मत था पृथ्वी घूमती नहीं है। भौतिकी और विज्ञान से अपरिचित होते हुए भी वे आर्यभट, केप्लर, न्यूटन और आधुनिक वैज्ञानिकों सहित सभी भूभ्रमणवादियों को ‘भ्रान्त’ कहते थे, यद्यपि इस विषय में वे स्वयं भ्रान्त थे।
 > - Nityanand Mishra [YT](https://www.youtube.com/watch?v=Y273JCDZ9HY)
+
+
+## nishchalAnanda
+> A 1.25-crore bee army: “मेरे पास तो सवा करोड़ मधुमक्खियों की सेना है। उसको अरेस्ट कौन करेगा? उसको कितनी धारा लगेगी?” He adds that he does not even need to order them; they roam and attack where needed. Pressed on whether the young will believe this, he says the bees themselves will explain, that they are really tattva in bee form, and that they recently stung an official. https://youtubetotranscript.com/transcript?v=G6k8IQ_sYpk
+
+A childhood snake army: In his birthplace, he says, he had an army of snakes. A neighbouring aunt who mockingly criticised him while bathing was promptly bitten by a snake that appeared, and sent word begging to be saved. 
 
 ## bellamkonDa-rAma-rAya
 An initiate (not a convert, as claimed) into shAnkarAdvaita named bellamkoNDa rAmarAya (supposedly a "kavIndra", haygrIvopAsaka etc..).
@@ -84,3 +90,18 @@ An initiate (not a convert, as claimed) into shAnkarAdvaita named bellamkoNDa rA
 Criticism of rāmarāya for going against śaṅkarabhāṣya and brahmasūtra and for misrepresenting bhedābheda as viśiṣṭādvaita (6.30 and 19.50) -  
 [TW](https://youtu.be/Yuk_MzYj6YQ?t=452) इति कस्यचन शाङ्कर-विदुष एव भाषणम्। 
 
+
+
+## nigrahAchArya bhAgavatAnanda
+mlechCha-rAj obsession Source: [TW](https://www.bing.com/search?q=mlechCharAj%20obsession%20of%20nigrahacharya)
+
+Online curse on the basis of hari-hara equality, droha to shankarAchArya - https://youtu.be/r6wSggrCUho?t=158  
+Something to decide coolly on the basis of evidence becomes a 
+
+Mitigating factors - some proper criticism of contemporaries.
+
+## chakkilam venkaTesh
+Accounts supposedly identical -
+https://x.com/dyugangaa/status/2137898400855323032
+
+God has multiple personality disorder - hari = hara = ... .
