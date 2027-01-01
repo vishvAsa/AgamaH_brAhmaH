@@ -1,0 +1,30 @@
++++
+title = "Is Brahma-Jijnasa about enquiry into truth — or about devotional meditation? 7 crystal-clear points"
++++
+
+Source: [YouTube (@advtvdnt)](https://www.youtube.com/watch?v=MK6i9MWnlIg)
+Playlists: Bramha Sutras, Ramanuja 100 series
+
+## Transcript
+
+[[0:00]] The first sutra of Brahma sutra is at auto Brahma jijnasa. And the word I want to focus on is at her. This word is not casual. It is not ornamental. It is there for a purpose. It signals something extremely important. At her means thereafter. Thereafter after something significant has been completed or gained. The question is what is that? Thereafter what? The answer is after gaining what the karma kanda portion of the Veda has to give. That is chitta shuddhi in the form of Brahma jijnasa. So at her is a powerful marker of the vibhaga of the Veda.
+
+[[0:45]] The Veda has a real and a meaningful division. This is the first major point to understand. The Veda is not a single undifferentiated text whose only purpose is karma. The Veda has a clear division. The Veda purva bhaga and Veda uttara bhaga. The purva bhaga of the Veda is karma kanda which is in the form of vidhi nishedha. And the other part of the Veda which is analyzed by Brahma sutra actually is the Veda anta bhaga.
+
+[[1:14]] The uttara bhaga of Veda also called as upanishads which is not in the form of any vidhi nishedha but which is merely a revealer of Brahman. This division is not superimposition. This is what exactly the word at her indicates. This division is understood directly from the shruti itself. [[1:42]] This shruti is crucial. It does not say karma itself gives moksha. Rather it says through karma may you become desirous of knowing Brahman. So karma doesn't directly produce liberation. It produces chitta shuddhi which is also called as vairagyam, viveka, jijnasa.
+
+[[2:03]] And thereafter at auto Brahma jijnasa. In Mahabharata Ved Vyasa ji says Knowledge arises in a person when the obstruction of papa is exhausted by karma. Again the same point. Karma doesn't directly produce moksha. It removes impurity also called as durita. [[2:27]] And when that is taken care of knowledge becomes possible. This is exactly the role of karma kanda in relation to the Vedanta. In Bhagavad Gita Bhagwan Krishna says yogina karma kurvanti sangam tyaktva atma shuddhaye. Yogis perform karma for atma shuddhi. This is decisive. Karma is for chitta shuddhi.
+
+[[2:54]] Gita also makes the vibhaga very clear by saying traigunya vishaya vedaha nistraigunyo bhavarjuna. So by all this we have understood the highest result of karma, the karma kanda portion of the Vedas. And that is the adhikaritvam, the chitta shuddhi. So when the Brahma sutra says at her it means having gained that chitta shuddhi which is born of doing karma and upasana now begin the inquiry into Brahman. So clearly this is not an injunction to do upasana of Brahman which Ramanuja suggests. Therefore the first sutra establishes the seven crucial points below. Veda is not just talking about karma. There's a clear cut division. Veda purva bhaga which talks
+
+[[3:40]] about karma and upasana. Veda anta bhaga which talks about Brahman. Secondly, when there are two different subject matters they are for two different types of people. So the Veda purva bhaga is for an arthi, kami, dharmi whereas the Veda anta bhaga is for a sanyasi. Vairagi. Thirdly, even though there is a clear cut division both are equally Veda. So Vedanta is not outside Veda. It is the uttara bhaga of Veda itself. Therefore Brahma sutras are doing uttara mimamsa. And the fourth point is the upanishads are equally apaurusheya as the karma kanda which is equally pramana not as a vidhi but as a revealer. This is an extremely important
+
+[[4:26]] point because karma kanda of the Veda is vidhi nishedhatmaka having various do's and don'ts but Vedanta is not for that. This leads us to the next point. The meaning of the word upanishad. It means revealer, revealer of Brahman thereby destroying ignorance of Brahman. Thereby removing samsara for good. So the upanishad is a revealer not an enjoinder. What is the subject matter of upanishad? That's the next point. The subject matter of upanishads is Brahman alone.
+
+[[4:58]] Not any ritual, not any upasana. So that Brahman is not an outcome of any karma, not an outcome of any visualization. It is very much present here and now but still it's not understood by us, not recognized by us. What is stopping us from recognizing that is agyanam that is removed by upanishads. This is exactly where Ramanuja goes wrong. He becomes uncomfortable with accepting that Vedanta is an independent revealer and it is revealing Brahman and that Brahman is to be understood alone. And here no upasana is prescribed. Because if this is accepted then Veda clearly has the karma portion and the jnana portion. And the jnana portion cannot be reducible to
+
+[[5:41]] any vidhi. So what does he do? He effectively converts Brahma jnana into Brahma upasana. In other words he doesn't allow Brahma jnanam to stand as immediate liberating knowledge by shruti. Instead he puts it as Brahma upasana. Visualization of Brahman. Because he is trapped. Trapped in the assumption that Veda must primarily operate as a vidhi. This is his confusion, whole of his sampradaya's confusion. That confusion which stems from not understanding the vibhaga of the Veda. If the vibhaga of Veda is properly understood then there's no problem at all. Jnanam reveals Brahman.
+
+[[6:19]] Brahman is understood. Understanding removes ignorance and thereby one is free here and now. But no, this destroys the entire siddhanta of vishishtadvaita. So the anxiety of Ramanuja becomes evident through his commentary where he's trying to twist Brahma jnanam into Brahma upasana. Therefore the first sutra of Brahma sutra itself is devastating for Vaikuntha based theistic schools of Vedanta.
+
+[[6:45]] Because the first sutra clearly shows the sequence, the adhikaritvam. There's a transition. And the vishaya which is being revealed is Brahman. Therefore thereafter a desire to know Brahman and not a desire to do Brahma upasana. Namaste.

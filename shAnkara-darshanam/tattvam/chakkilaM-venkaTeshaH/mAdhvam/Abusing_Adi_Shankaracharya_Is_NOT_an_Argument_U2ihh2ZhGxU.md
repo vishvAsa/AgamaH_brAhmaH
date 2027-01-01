@@ -1,0 +1,76 @@
++++
+title = "Abusing Adi Shankaracharya Is NOT an Argument — Here’s Why! Madhva Double Standards Exposed ."
++++
+
+Source: [YouTube (@advtvdnt)](https://www.youtube.com/watch?v=U2ihh2ZhGxU)
+Playlists: Madhva Refutation
+
+## Transcript
+
+[[0:00]] Anyone who says anything like this about Jagatguru Adi Shankaracharya is bluntly a fool. If a person in 2026 is saying something like that, quoting a fool. Now, it makes Vishwanandini, aka Nagendra, a bigger fool. Namaste. Today, I want to address a Madhva fanatic called Nagendra, who goes by the name Vishwanandini on YouTube. [[0:26]] Now, he's a Kannada-speaking person who has been making horrible claims about Jagatguru Adi Shankaracharya for some time.
+
+[[0:35]] Now, I have been countering this person on my posts, and I have challenged this person, and I have given this person a 10-point challenge. Where the main point was to show me one word, Vaikuntha, in this entire book, Bhagavad Gita. In this entire Bhagavad Gita, 18 chapters, 700 verses, one word, Vaikuntha. Just show me that. Now, it took him 10 days to make a video and another few days to make another video, but failed to show Vaikuntha.
+
+[[1:11]] And moreover, continues continues his abuse on Jagatguru Adi Shankaracharya and the Advaita Sampradaya. My audience is primarily English-speaking, and I teach in English, and I make videos in English. But this video is still relevant for English-speaking audience and audience from the West, too. [[1:34]] To know how illogical Vaishnavism is, how fanatic Madhvas are.
+
+[[1:42]] This is going to become very clear. And here, another point which will become very clear is how uneducated, uncouth, their level of reasoning, their language can be. So, let's proceed. Vishwanandini has been making these claims that Jagadguru Adi Shankaracharya ji is a rakshasa. Maniman. [[2:11]] Now, this is this is saying is he saying because he saw Jagadguru Adi Shankaracharya turn into a demon and do demon demonic things like obstruct people from doing Nitya Karma, Agnihotra and Nitya Karma.
+
+[[2:25]] Or telling people not to study Upanishads and resort to some occult practice. No, so there's no first-hand evidence here. So, this is this he's saying based on uh based on a person called Anandatirtha. So, that's what he quotes in today's video that Anandatirtha, who is one of one of a prime person in his cult. So, Madhva cult's one of the prime members, Anandatirtha. So, Anandatirtha says Shankaracharya ji is Maniman, is a rakshasa.
+
+[[2:56]] And they go on to quote bogus stories, which are which are not there in Shastra, to say that Maniman takes avatara and comes back as an acharya, etc. So, so this is not a first-hand first-hand information which Nagendra has to confirm that Shankaracharya is a Maniman. Now, this is said by someone who one of his cult one one of a prominent members of his cult cult of cult, which is Vaishnavism.
+
+[[3:24]] So, Vaishnavism cult's prominent member is Anandatirtha. So, he has said this. Now, anyone who says anything like this about Jagadguru Adi Shankaracharya ji is blatantly a fool. They can hold can hold authoritative positions, they can belong to a greater cadre, and they can be unquestionable, they can be avatars, or whatever, but outside outside when you look at Sanatana Dharma a whole spectrum. So, Shankaracharya anyone says Shankaracharya that anyone says something like this about Shankaracharya is clearly a fool.
+
+[[4:03]] There's no doubt doubt about it. Now, if a person if a person in 2026 is saying something like that quoting a fool. Now, it makes Vishwanandini aka Nagendra a bigger fool. So, the premise is Shankaracharya is money mind. That's a premise. So, this premise So, with this premise Now, Vishwanandini if you observe if you analyze what he has said in today's video, he says that while examining Adi Jagatguru Adi Shankaracharya's own works while examining Shankara's own works, I am going to prove that Shankaracharya is having demonic qualities.
+
+[[4:48]] So, this what he has said. So, this is a first logical flaw which which educated people, the Western audience, matured societies are very familiar with which is called confirmation bias. Now, confirmation bias is First, you have done an anumana. [[5:10]] You have concluded that Suppose for example, the person who I just met is angry with me. And then I will search for reasons.
+
+[[5:22]] Because he spoke in this way, because because he didn't look at me and smile, because he was in a hurry to leave, or whatever reason. Now, this may look like a very common behavior we have, but this behavior is subjective. This behavior is subjective. Subjective means there is individual attribution. [[5:46]] You have imagined the things about the person.
+
+[[5:49]] Whereas a person really might not be angry at all. The person might be worried about something else. Maybe his health, maybe his family's well-being, maybe some other situation. But you have done anumana and you have proved a point. This may look logical, but that only reveals that only reveals the problem, the individual problem, the problem the individual has. So, and that is confirmation bias.
+
+[[6:17]] And let's get to the next problem. The next problem is when you analyze something historical. Like let's say we are analyzing the date, the date of this Nagendra's great great grandfather. Now, when he was born, the date of birth of Nagendra's great great grandfather. [[6:41]] Now, we can only arrive at certain estimates. So, we can just estimate. We can say maybe approximately in July he might have been born or some month, but you know, why just July? In some month this person might have been born.
+
+[[6:57]] But with a definiteness if I prove without any written evidence, without any hard evidence, with a definiteness if I say that certainly this person, the great great grandfather of Nagendra, was born in a certain day, on the certain time, and and this [clears throat] was the lagna at that time, without any hard evidence, then that makes this whole thing dogmatic. So, the second problem, the second logical flaw here is dogmatism.
+
+[[7:32]] So, this meaningless affirmation, this baseless affirmation, baselessly affirming something which without any proper evidence. We see that even archaeologists who conduct research, intense research, dedicate their lives even towards the end of their lives when they have researched on one topic and they have and and they have they have spent time excavating, they also come to they also cannot come to affirmations conclusions conclusions. They also cannot come to conclusions and say say definitely that this is what it is.
+
+[[8:17]] They say this might have been like this. That's That's the highest point where they can go. But you see the the the ignorance of Madhva folks. And it is indeed sad to see that this kind of demonic sampradayas they glorify being called ignorant. [[8:42]] And being called ignorant is actually take is actually something like a curse word, something to to take offense to.
+
+[[8:50]] Some people get offended in the West thinking people are even even here are thinking people if you call them ignorant, it's something to get offended about. It's not a jewel you wear on your head on your crown. It's not something you feel great about. That that ignorance might have held your cult sustained. Might have fueled fueled this kind of a hatred towards the Vedic dharma.
+
+[[9:18]] Because of which one deity becomes supreme and everyone else becomes subservient. One deity's loka becomes supreme. That deity's loka which is never mentioned in Vedanta shastra becomes the goal of Vedanta shastra suddenly. So this this is whole this this again this comes to the next problem, which is called delulu, the delusion. [[9:42]] So this delusional being delusional also is a typical psychological issue.
+
+[[9:49]] So being delusional is living in our own dream world, concluding whatever we want and then declaring it as right. So here what is a delulu? Delulu of Nagendra or this Madhva Sampradaya? The people like Anandatirtha, even Madhva. Is that Shankaracharya Jagadguru Adi Shankaracharya in his entire Bhashya on Prasthanatraya in and his and his Sampradaya and the Sampradaya of of Jagadguru Adi Shankaracharya, the entire Advaita Sampradaya never ever taught whatever Nagendra is claiming Shankaracharya to teach. Now Nagendra claims Shankaracharya had taught horrible things.
+
+[[10:39]] Like Vashikarana. And I don't want to utter certain things about Acharya, which he has said. Now that is nowhere Shankaracharya has taught this, nowhere Advaita Sampradaya people follow this, even Nagendra knows this very well. But he has convinced himself. He has convinced himself because of his life being painful, because of painful upbringing, we don't know what. But he has convinced himself that no, Shankaracharya taught horrible things, Shankaracharya taught Vashikarana, Shankaracharya Sampradaya follow this whole thing.
+
+[[11:18]] So this is called delusional, this being delusional. And this kind of traits can be easily seen in Madhva commentaries, in Vaishnavism commentaries on Vedanta Shastra, because Vaikuntha is not not there in Vedanta, but that is a goal of Vaishnavism, which is which would this jiva has to go has to travel after death and then and then gain moksha. So, this is that this is also one of the delusional triad of this Vaishnavism.
+
+[[11:49]] Now, let's move on to the next triad. Prapanchasara Tantra. There's a work Prapanchasara Tantra, which allegedly has some kind of Vashikarana material, which Nagendra is saying. Now, Prapanchasara Tantra and Saundarya Lahari. Now, there are two kind of versions within the Advaita Sampradaya. These two versions are one says it is attributed to Shankaracharya, one says this is not a work of Shankaracharya.
+
+[[12:18]] Now, let's understand what is the meaning of attribution. Attribution is this work is there. We know that there is Shankaracharya, so this work might have been written by Shankara. That's attributing. So, this is this is attribution. Like how the sun the sun doesn't move, but this movement of sun is attributed because of what? [[12:44]] Because of the movement of the earth.
+
+[[12:46]] So, this is attribution. So, attribution means that it cannot be affirmatively like conclusively like in definite way be proved that this is a work of Shankaracharya. You cannot prove that is that itself is a meaning of attribution. So, clearly Nagendra doesn't know the meaning of the word attribute attribution. [[13:10]] And then he thinks attribution means it is a swarupa. It is it it is a very nature of it, but the attribution means that's not its nature. So, attribution means it's not Shankara's definitive work.
+
+[[13:23]] So, what he says is Shankaracharya G Shankaracharya G has written Prapanchasara. Now the question we say how do you know that? Did Shankaracharya G come in your dreams and tell you that I have written Prapanchasara or did your great great great great great grandfather wrote an inscription near the house and died that the Shankaracharya G I was his I was his schoolmate or classmate. I have witnessed this person write Prapanchasara and teach Prapanchasara.
+
+[[13:50]] Is that what you can say? Then how how are you proving that Shankaracharya G has written this Prapanchasara? Now this there's a very great argument. Just now just today I have heard this. Now this great argument is that Shankaracharya G has written Prapanchasara because he said so.
+
+[[14:08]] [laughter]
+
+[[14:09]] So so Shankaracharya G has written Prapanchasara because he said he has he has written Prapanchasara. Now this is called this is a biggest this is another big illogical blunder which is called Anavastha Prasanga. Now Anavastha Prasanga is infinite regression. Now you say Shankaracharya G has written Prapanchasara because he said he has written Prapanchasara. Now he said he has written Prapanchasara therefore Prapanchasara is written by him. Now you see this goes in infinite loop. And then both are something which cannot be proved. Now Shankaracharya G has written Prapanchasara cannot be proved by cannot be proved by Nagendra not by Anandatirtha not by Jayatirtha not by
+
+[[14:51]] Madhva. No one can prove that Shankaracharya G has written Prapanchasara. Now when you cannot prove Shankaracharya G has written Prapanchasara there is no hard evidence there is no hard evidence to support this and still you hold on to the premise you hold on to the Pratigya then that is being delusional. [[15:13]] Which which is a defect I as I pointed out. Now to answer this in the language in the language in the language Nagendra understands are his cheerleading followers who who who who clap who clap and cheerlead for every idiotic statement of his.
+
+[[15:34]] So So in their language to answer them Pratyaksha is a pramana. So Pratyaksha is a pramana. Being delusional is not a pramana. Now if you operate at the level of delusional, then you're not fit for be you're not fit to transact in a society. [[15:59]] Because delusion is held as a pramana and people operate there are different places for them. There are different people to treat such a thing. There are certain procedures for them.
+
+[[16:10]] But Pratyaksha Pratyaksha is what I see, what I hear, what I know with evidence we talk. That is being That is being objective. That's That's what is the meaning of vyavahara. Vyavahara doesn't work with blind beliefs. So when it comes to blind beliefs, I want I want listeners to know that this whole Vaishnava sampradayas, all of them, now specifically the Madhva sampradaya, all of them are deep-rooted in blind beliefs.
+
+[[16:42]] And this kind of very being very well entrenched in blind beliefs makes them a big delusional. I'm not talking about everyone. There are very fine gentlemen I know. There are very fine families I know who do their bhakti, who even who even have very good views, who don't go and abuse Adi Shankaracharya like this kind like this abusive person Vishnudini.
+
+[[17:05]] But I'm talking about select people who who tend to pick up this problem at some point in their life. So what is required, what will help is coming back to reality, having our feet on the ground. Seeing that what is Shankaracharya's Shankaracharya's pithas, what are these organizations which are which are which belong to Shankara Sampradaya, what are they really teaching? Are they teaching this kind of Vashikarana? What are they teaching? This These people have to verify. So today, I would like to wrap this video wrap up this video here itself.
+
+[[17:42]] Today, I made my point very clear. The point pointed out four defects, four clear defects of Madhvas, those specific Madhvas who are raising voice against Jagadguru Adi Shankaracharya not to refute Jagadguru Adi Shankaracharya, not to refute Advaita, but to abuse. So this These are the defects. The defects are confirmation bias, dogmatism, Delulu, and then infinite regress.
+
+[[18:12]] So their arguments really don't hold water. And people think that just making noise, being loud wins the wins the debate, then then I think they need to grow up. That's not how That's not how it is done. Namaste.
