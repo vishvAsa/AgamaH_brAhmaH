@@ -1,0 +1,36 @@
++++
+title = "The Collapse of Rāmānuja’s Argument"
++++
+
+Source: [YouTube (@advtvdnt)](https://www.youtube.com/watch?v=EL6Pb5xwWTw)
+Playlists: GITA CHAPTER 2, Ramanuja 100 series
+
+## Transcript
+
+[[0:00]] Namaste. Welcome back to the 21st episode of a 100p part Rammana reputation series. From 14th episode onwards, we have taken up one of the most dangerous sectarian intellectually dishonest pieces of commentary. Ramarja's treatment on Bhagavat Gita 212. We have gone line by line exposed every stretch, every manipulation, every anti-Srati smiti twist. All motivated not by Bhagavan Krishna, not by Bhagat Gita, not by Upanish but by commitment to the five-fold structure of Pancharatra and fixation to an afterlife abote called Wikunta as moka. Today we reach his final concluding paragraph on 212 where after his all failed arguments he tries one last desperate objection
+
+[[0:48]] against Adida. And today we show clearly and decisively why this final paragraph is the self-destruction of Visha's entire anti-Awita stance. Ram says
+
+[[1:15]] if the guru has really attained the knowledge of non-duality and thereby the ignorance is removed then teaching the student is purposeless. This is what Ramana said in the first line. If that is your logic then why is Bhagan Krishna even teaching Arjuna? According to Ramarjak, Bhagan Krishna should not be teaching at all because he is servy. He is ever free and he has no ignorance to destroy. Yet Bhagavan Krishna teaches 700 verses 18 chapters gives up again and again and he says even after hearing again and again people like Ramanja failed to understand. If Rammanja is right, then the entire teaching of Bhagat Gita becomes purposeless. Maybe actually
+
+[[2:01]] that's what Ramanja really wants. As we see that there is no real purpose of Vanta chastra for an afterlife heaven committed pancharatric sect. Remember the first sutra of Brahma Sutra Vuvy Gi says Brahma Vedanta shastra is not for someone who is committed to afterlife promises prefixated ideas about God without proper shastric evidence but the Vedanta shastra is for someone who wants to understand Brahman through shastra as shastra alone here is prammanada and swat of prammanum doesn't require support of any sectarian guide book to fill up gaps and to be made complete.
+
+[[2:42]] This is what happens when someone attacks without even properly understanding the scriptures. What Brahmanana means and how the shastra pmanana alone reveals this subject matter Brahman. Knowledge of Brahman destroys the misunderstandings of Brahman and not the perception per se. So a guani a stapya continues to live and even teach and this enlightened person guani is pointed out in many places all throughout Bhagat Gita gatita etc. Ramarja doesn't understand this or ignores it because it sabotages his argument. Thus line one of Ramar collapses by his own logic and worse it invalidates the entire Bhagat Gita. In the second and the third line of this
+
+[[3:29]] paragraph, Ramara says,
+
+[[3:49]] He says if guru and the knowledge are kalpita and then shisha and his knowledge is kalpita then how can that remove ignorance. This is the biggest blunder in Ramana's commentary. He thinks kalpita is imaginary like hallucination. But the upanishas themselves use the word to denote apparent reality and not non-existence. Let us go through one by one. Briari says the word reveals that is kalpita.
+
+[[4:24]] Chandogi says that Vikara is pointing out it is kalpa. In Bhagat Gita 259 Bhagan Krishna says in 269 Bhagan Krishna says to which the knower of absolute is awake. Ignorant is asleep to that fact. [[4:53]] In 272 Bhagan Krishna says Asia Brahi and also uses another word brahirana all pointing out having understood Brahman as absolute the dwita is resolved that's pointing out kalpita in 629 Bhagan Krishna says in 77 Bhagan Krishna says in 217 17 and 8:22 Bhagavan Krishna says all revealing atma as Brahman which is absolute nondual and the duality being apparent kalpa remember for understanding the reality tutwam here the only and only source means of
+
+[[5:44]] knowledge is shastra and specifically vdanta shastra so we are not here to teach shastra how it is supposed to talk but understand in keeping with what shastra is saying. This is what is actually called prammanabhi which is missing in ramana. Kalpita points out it is empirically real but not absolute and to use example of the shruty itself like pots and clay and also like sunrise and sunset which are empirically seen but when you zoom out a bit and then all directions cease to exist where the sun really doesn't rise doesn't set even then all the life forms depend on this itself the whole sarcadian rhythm is based on the sun dwita is exactly like
+
+[[6:31]] that. Rammanja behaves like a stubborn fixated kid and fails to understand the true teaching of the Vand Shastra. Finally Rammanja says Ramar himself trumpets his victory saying is unound and refuted. This is the most ironic statement in Ramman's bhasha because in every episode from 14 to today's 21 he never quotes Bhagat Gita to argue against adwita. He never quotes upanish in their original sense.
+
+[[7:04]] He never establishes his own theology from shruti and his whole approach is to fit the pancharatra five-fold structure into the vdanta shastra and tailor a new theology and system called vishtadwra and prove his supremacy over jagat gguru adishankarachari and we have even shown how he has misqued the shruti vakyas and smiti vakyas to prove plurality where contextually they really reveal adita this is the reason why his commentary is not supported by by the Bhagat Gita itself which is an actually surprise to see because commentary on any work is to explain the work better but not to destroy the very teaching of it. The only pana he follows is a sectarian
+
+[[7:48]] theology cherrypicking verses from here and there which don't sabotage his argument. And now after pages of misinterpretation he says enough of these unound doctrines. Yes enough indeed enough of these aidika distortions. Enough of Pancharatram masquerading as Vanta. From 14th episode to the present 21st episode, we have dismantled Ramar's misuse of atma exposed his refusal to accept 2125 216 217 which talks about nondual consciousness appearing as many exposed his constant avoidance of the upanishes wakyas which are the actual pmana for tatwam. shown how every one of his argument collapses if once the Bhagat Gita itself is allowed to speak and
+
+[[8:40]] today in the 21st episode we have demonstrated Ramar's final paragraph is not a reputation it's a surrender the moment he declares that teaching becomes purposeless after enlightenment he has defeated Krishna teaching Arjuna all ghani teaching their disciples entire guruisha parumpra of the sanatan Dharma and ultimately himself because he too teaches only and only because of fixation with the idea that Barab Brahma is Diety Vishnu who is sitting in Vikunta and going there alone is moka.
+
+[[9:18]] This concluding paragraph is the final demonstration of what happens when sectarian fixation overtakes the shruti and smorti. And not just that the sectarian heads try to twist the vdanta shastra protect their own panchatra and why could boom that's

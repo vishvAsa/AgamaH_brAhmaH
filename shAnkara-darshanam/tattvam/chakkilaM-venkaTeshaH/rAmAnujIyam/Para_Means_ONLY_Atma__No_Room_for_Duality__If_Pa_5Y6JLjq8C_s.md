@@ -1,0 +1,24 @@
++++
+title = "“Para” Means ONLY Ātma! | No Room for Duality | If Para Is Separate, Ignorance Remains |"
++++
+
+Source: [YouTube (@advtvdnt)](https://www.youtube.com/watch?v=5Y6JLjq8C_s)
+Playlists: GITA CHAPTER 5, Ramanuja 100 series
+
+## Transcript
+
+[[0:00]] Welcome back to Ramar reputation series. Today's episode is 50 out of 100. I'm going to do a thorough analysis of chapter 5 of Bhag Gita through which what will be revealed is the true teaching of the Gita and how Ramarja misses the premise. The name of the chapter is Karas Yoga and as we saw the upaya means for becoming a jitendria, a vishutma, a mature person is karma yoga.
+
+[[0:27]] Performance of karma with a certain attitude with yoga is what fighten says. So performance of action with an attitude of offering to Brahma with an attitude of offering to ishwara will lead us to the goal which is maturity. So in 51 Bhagan Krishna continues to say so yogi performs karma with one's body with one's mind. For what purpose? The answer is and the word used in the seventh verse was vishutma. So that which is often translated as purification of mind or pure person really points out maturity nirvam freedom from moakalam and bhagan Krishna continues to say in 512 that one who has gained this chitty atmas is a yupta and this person attains
+
+[[1:26]] ntikim shantim attains moka by gaining tukanam whereas someone who's still under the moa still under the impression that by doing something by going somewhere where my samsara will go. So for that person the word used is and this person remains bound. So theme of the fifth chapter is understanding there is only Bhagwan. [[1:51]] This is calledasa. The main verse which fits the theme of this chapter is the next verse 513 where Bhagan Krishna says the one who has given up all kmas with the knowledge of tatum. Remember in 58 Bhagan Krishna said to mana. So here the word manasa means with the knowledge which is there in the mind one has given
+
+[[2:18]] up all kmas as per 418 kmani of pash that there's only brahman. So when there is only Brahman so the whole duality which is which we are dealing with is sublated taking myself and within which the doer the enjoyer also is sublated and that is what the understanding is which is presented here of a guani in verse 58 59 and also here in 513 doesn't make anyone do anything because nothing stands real apart from other than Brahman. So through this what is clear is knowing twa is what leads to freedom and is there any delay that I know that one knows tatwa and freedom happens later that possibility is rejected by bhagawan in the sixth verse
+
+[[3:07]] itself by using the word nacha which means instantly. So knowledge instantly releases from samsara without any delay. By voiced commentators can be brushed off by saying description of atma, knowledge of atma and then knowledge of brahman, knowledge of vishnu is different. But surprisingly in the next verses 514 and 515, Bhagawan Krishna uses the word prabhu and vhu for atma which is a clear mahavaki. pointing out there is no jvatma or paramatma that there's only one atma which is appearing as a whole duality and this duality is mere swabha bhagan whereas swarupa is atma which remains untouched therefore there is no for atma there's no for atma
+
+[[3:59]] that atma who is a lord of everything who has become everything who is a lord of everything therefore prahu who is in the form of everything therefore rihu now The question is why is it that we don't see this? Why is it that we conclude God to be sitting somewhere in some other world? Why is it that we conclude God as a human form? Why is it that we conclude we are different and distinct from that lord? And why is it that commentators like Ramar concluded the same? For this the answer is given in the 15th verse itself.
+
+[[4:36]] Many times everyone includes even learned people that's why the fourth chapter said and that is because of agyanam. So because of Agyanam atma, Vishnu, Brahma, Jabat are priti are all understood different, different different and distinct. And this aganam, this confusion, this mistake is not going to go away by any means to an end which is within that experience which is caused by that mistake which includes a sight of a favorite diety are going to loca of that very diet. But this aganum is going to go only and only by ganam and nothing else has the scope to remove this agyanum. This is made clear in the next verse 5:16 through which what is revealed is that
+
+[[5:27]] there is only one which is and that is atma atman and in 517 Bhagan Krishna says those who gain this knowledge These people who understand who have gained knowledge gain moka don't return back to samsara. Further in 518 and 519 that ghanam which is talked about is also called as samadar sharam. So more about this we'll be seeing in the next episode which would be the continuation of the fifth chapter. Namaste.

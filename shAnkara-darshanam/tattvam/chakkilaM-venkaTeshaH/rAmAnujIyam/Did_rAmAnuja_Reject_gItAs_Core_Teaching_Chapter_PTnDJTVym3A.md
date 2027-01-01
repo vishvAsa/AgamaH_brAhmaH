@@ -1,0 +1,30 @@
++++
+title = "Did Rāmānuja Reject Gītā’s Core Teaching? Chapter 4 Evidence Explained"
++++
+
+Source: [YouTube (@advtvdnt)](https://www.youtube.com/watch?v=PTnDJTVym3A)
+Playlists: GITA CHAPTER 4, Ramanuja 100 series
+
+## Transcript
+
+[[0:00]] Even if required or not required, Ram Aarja makes it a point to put down the pursuit of knowledge because he needs to establish knowledge is not the means for moka because moka is going to wikunta and seeing Vishnu. Knowledge as the means for moka has to be negated. I know it sounds illogical but this is what is actually written. Maybe because of the belief that his work will not be scrutinized, never be questioned. Anyone who does be labeled atheist, Buddhist, threatened with papabayam and anyone who questions can be silenced. But that's not going to work. Now fourth chapter 21st verse is talking about who has given up all possessions
+
+[[0:55]] who is free from all duties. When this person does anything to take care of one's body won't attract any papa. So in vitarma four vinas are talked about along with them four ashramas are talked about and among them the last asha is syas which is resorted to by ashu and shastra says the greatest tapus is for aasi there are no more duties left other than pursuit of knowledge and the vika dharma is twofold that is karma and ghanam. These two are the subject matter of Veda in total. The rest of the ashramas are for karma and the sashama is exclusively for gham. This is what Bhagan Krishna says under verse 33 and this nishta was talked about by
+
+[[1:57]] Bhagwan pura in the beginning of creation in the form of Vedas. What was handed down is this teaching this twofold teaching for two different types of people. So Bhagat Gita Shastra being a Veda based text also talks about this twofold teaching karma and yam. But when it comes to the teaching of karma instead of talking about any particular rituals talks about mainly the attitude with which karma is supposed to be done.
+
+[[2:31]] So now the question comes are these two karma and ghanam equally the means for motion? For this Bhagavan Krishna answers karma and with the proper attitude helps a person mature helps a person in preparation for ghanam. So one leads to other. There are no two parallel paths and ghanam knowledge is the means for liberation. And in Bhagat Gita we see Bhagan Krishna giving this knowledge of Brahman to Arjuna and occasionally also talks about the preparation required for that knowledge through karma yoga. While presenting karm yoga while explaining what karm yoga ishwara is to be understood and verse 1846 makes that very clear.
+
+[[3:23]] So at this point sha bhava I am connected with that lord I am ever part of that lord is a very essential understanding and there's no contradiction here but ramana's confusion is seen only when there's a mixup between this and the actual teaching the revelation of ishwara sharupa as the very atma in versushar so So this ghana yoga is the knowledge of oneness with Brahman. The very pursuit of this knowledge and in fourth chapter 24th verse presented as ghana yagna understanding which there is no more karma there is no more duality left.
+
+[[4:11]] This non-dual understanding is also called as the question comes why this actually has to be taught for which Bhagan Krishna answers the nature of karma is where universally everyone makes a mistake and that mistake actually causes suffering sons and that karma is revealed as a karma. [[4:45]] This is the theme of the fourth chapter Ghana karma yoga. So all throughout the 18 chapters, this is what the teaching is going to be from various standpoints.
+
+[[4:59]] So let's come back to verse 421. Under 421, Ramana comments One need not resort to ghana yoga yoga is enough. He continues to say the same thing in 422 where he says Ganesh Tambi even if required or not required. Ram Aaruja makes it a point to put down the pursuit of knowledge to put down the very knowledge because he needs to establish knowledge is not the means for moka because moka is going to wikunta and seeing Vishnu as per his theology.
+
+[[5:38]] So knowledge as the means for moka has to be negated. On the contrary we find Bhagat Gita actually teaching that moka 423 Krishna clearly uses the word mktasa which points out an enlightened person a liberated person Raman says one who is free from his belongings but actually an enlightened person is addressed here under 424 also he says for knowledge of self you don't require knowledge I know it Sounds illogical but this is what is actually written for twisting the meaning of shastra. Ramar who is used to using this reasoning that it is illogical doesn't fit our framework so we will twist the meaning forgets his own illogical statements
+
+[[6:27]] maybe because of the belief that his work will not be scrutinized never be questioned because during his lifetime he made sure anyone who does will be labeled atheist Buddhist threatened with papabayam and also because of the belief that they have the numbers and anyone who questions can be silenced but that's not going to work. Now under 424 saying is a very big blunder Ramana does which is equivalent to saying water is not required to quench thirst. Food is not required to take care of hunger again because as per him knowledge cannot be the means for moka because that moka is a loca far away. This very ghana yoga ghanam of param brahma which is the
+
+[[7:18]] actual teaching of gita is put down by raja repeatedly verse 433 makes it very clear yagna the pursuit of knowledge is this very understanding of nonduality is the most exalted than any other rituals mayad yagnyad as an escape route from this raaraja creates divisions and says says karm yoga is of many types and this knowledge which is called ganagna is included in karm yoga but remember Bhagavan Krishna said low casement karma yogam so yoga is not included karm yoga karm yoga is not talked about for aasiam yoga and that ghanam is about nonduality so raja Our strategy stands exposed which is create unnecessary divisions and complicate and by that ruin the
+
+[[8:20]] teaching.

@@ -1,0 +1,24 @@
++++
+title = "Ramanuja’s Misuse of Śvetāśvatara Upaniṣad on Plurality and Moksha"
++++
+
+Source: [YouTube (@advtvdnt)](https://www.youtube.com/watch?v=cizh0uMIMk8)
+Playlists: GITA CHAPTER 2, Ramanuja 100 series
+
+## Transcript
+
+[[0:00]] Namaste. Welcome to 15th episode of our 100 part Ramanja reputation series. We shall continue looking at Rammanja's Gita Bhasha on verse 212 which we also saw in the previous video. Today we dwell deeply on the foundations of the very argument and we will see how the claims of pluralism collapses when the scriptures are read in their authentic contextual depth. What Raman says in the commentary of 212 is Here
+
+[[0:45]] he quotes the 613 and uses it to establish plurality says the references the plurality among jvas and the distinction between jas and paramatma. This is a natural distinction and he explains the shruty his way to prove plurality. Let's understand this verse of shri firstity here is talking about that nita that which is in the form of everything in fact the essence of everything. Raman has wantedly ignored the second part of the verse which talks about that dwa the bhagan who is nityanam chaitetanam who is aaha and then the next line proceeds to say having understood having understood that paramatma here understanding paramatma is pointed out
+
+[[1:45]] as the means to cross over samsara much one is liberated from samsara this negates the doctrine of Ramarja which talks about that Bhagawat prai is only after death in the loca of Vishnu and not something which is gained by knowledge. Ramarja's manipulation is seen clearly by not quoting the second half of this verse and selectively quoting the first line to prove plurality whereas this verse actually negates that. It's a logical fallacy which Ramana makes not understanding the very context of this verse in the suedup. So to understand context we have to see what has gone by and what is going to come after the verse. So let's see what has gone by. In 611 the says
+
+[[2:40]] this verse is willingly not quoted by Ramana as this verse demolishes Raman's theology singinghaledly and later the struti proceeds to use two key words which reveal Adita directly and that is now here these two words are something which Ramarja and Sri Navas don't hesitate to even ridicule but these are not Rajankar's words these are the words directly from the Vedas so this was 611 now let's look at 612 here in the second says which is directly pointing out the result of that is talked about and that is this is what real suka is real is liberation is in recognizing oneness with ishwara here and now. So this jan mti and the jivewarik ghanam the
+
+[[3:48]] knowledge of oneness both which are rejected by ramana is the explicit mention of 612 and anyway we saw the 613. So clearly this verse cannot mean plurality as Ramana uses this saying. So this statement by Ramar that even shi is talking about plurality and the Bhagavan being distinct from everything and jas being many the whole thing stands negative in the light of the context of 613. Therefore proving the quote of 613 Shahatraishad by Rammanja in proving plurality in onwards 212 of Bhagat Gita is totally inappropriate and even manipulative by nature because it is going against direct context and the flow of the itself and let's continue
+
+[[4:36]] see what is said in the coming verses after 6:13 the verse 615 says If you observe here says vita having understood even if the sashnamas come to counter this saying that no no no the previous verse was talking about that shashwata sukha which also talked about in the sitha is not talking about moka it's talking about some happiness gained in the mind of a practitioner but that sasha Suka Bhagat Gita is talking about atyantika suka here. Sri is talking about shashwat suka and then this is not just some suka but this is indeed moka which is gained while alive and that is only by knowledge. The next verse makes it clear having understood one crosses over one
+
+[[5:30]] gains moka one is liberated. The routine argument is there can be many paths to this enlightenment and liberation where makes it clear there is no other path to gain immortality and moka. So all the bacti propaganda collapses in the recognition of what shi actually saying. Ramaras selectively cites 613 of Sri Ashwitraish but ignores 611 612 615 because he doesn't want people to find out what really the upanishad is saying because he wants to trap people in the theology of plurality and committed to sell the promise after death. Shuty affirms non-uality and the unity between atma and Brahman by using kalahha nirvana and also makes the result of this knowledge
+
+[[6:17]] very clear shashwatukhaimi as a real goal and not any post-death plural usage of 613 is only to represent everything and saying the essence of everything is that paramatma the true teaching is understanding that om tats Set.

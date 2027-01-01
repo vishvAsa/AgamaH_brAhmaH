@@ -1,0 +1,22 @@
++++
+title = "Ramanuja Dodges ‘Vijanatah’ in Bhagavad Gita 2.46: The Fatal Flaw in Sri Vaisnava Mukti Doctrine"
++++
+
+Source: [YouTube (@advtvdnt)](https://www.youtube.com/watch?v=VI8LNIlbTgo)
+Playlists: GITA CHAPTER 2, Ramanuja 100 series
+
+## Transcript
+
+[[0:00]] Namaste. Welcome to 12th part of our 100 Ramana referration series. Today we unravel a subtle yet critical misinterpretation of Ramarja in his Gita Bhasha focusing on Bhagat Gita 246. How one crucial word of the verse which is Vijayatah the knower of Brahman is neglected by Ramanja. Prepare to witness how Sri Vayishnava doctrine's fixation on afterlife rebration stands refuted by Bhan Krishna's own words. Let's begin by looking at the verse.
+
+[[0:39]] Here Bhagan Krishna gives an example. What use has a small water body got when one is seeing water everywhere. In the same way when one appreciates Brahman as everything which includes oneself. Then what use has this person got of any karma of any actions or pursuits? Notice with the analogy here who is compared is the knower of Brahman. Brahmanas vijanatasia doesn't require to do anything anymore in order to be fulfilled. The emphasis is on the word vijatah the person who knows Brahman and not one who goes to wikunta one who sees the diety vishna or not someone who's promised vikunta. Now here is a turning point. Vijanadham means the knower. One who has understood
+
+[[1:24]] that Brahman as their own self here and now which was actually revealed in the previous section of the same chapter from 211 to 230 pointing out Brahman. So one who has understood atma to be Brahman that is a person addressed by this verse 246. When this recognition takes place in a person vijat of purisha kmas are resolved then no pursuit stands real no karma stands real in the recognition of absolute and this is a direct meaning of Bhagan Krishna and which is also going to come later in the wake of knowledge all karmmas are destroyed and this indeed is in keeping with the vision ofish which declare All kmas are gone when one recognizes
+
+[[2:27]] Brahma. But what does Rammanuja do here? He quietly shifts the discourse. Rammana's bhasha is committed to the doctrine of pancharatra where they say one gains liberation only after death in wikunta by seeing vishnu and reaching wikunta. For Rammanuja, liberation is a postmortem promise and not a living reality. He ignores, dodges and downplays the word vijah. Let's be clear in 246 Bhagat Gita Bhagan Krishna doesn't say Mahavishna one who goes to one who sees the diety called Vishnu but instead Bhagan Krishna says but one who knows Brahman it explicitly says one who knows this is not a mere oversight but a fundamental philosophical dodge by Rammanja because
+
+[[3:18]] the implication of Vijayanataha is devastating for The Sri Vishnavama doctrine. If knowledge of Brahman is a direct means for liberation as Bhagan Krishna insists then all rituals, sacrifices, all other pursuits which includes posted journeys to any locas even to Wika even upon seeing a diet called Vishnu. They all are secondary and even irrelevant to the liberated knower. Now are bound to this. Dualistic vision of afterlife attainment and sterological exclusivity must ignore what this verse actually says. That is knowledge alone is a means for liberation and not karma which actually is in line with what the Veda says.
+
+[[4:03]] By focusing on vikunt and the dion of ramanuja effectively rules out the living liberation. In fact, spirituality is pursuit of liberation here and now. And that very spirituality is negated by the sectarians. Now, let's refer to Ramar's commentary here on this verse. [[4:31]] Whatever is a direct means for moka that has to be picked up by someone who wants moka not anything else. But if you see clearly when Bhagan Krishna says Brahman vijata that moka sadhana as knowledge has already been revealed. But see what is omitted. Does Rammana ever confirm jvan mti liberation while alive which actually is taught by Bhagan Krishna?
+
+[[4:53]] Bhagan Krishna says knowledge alone liberates immediately. Vijayata the knower of Brahman and not the seeker of wikunta not the performer of rituals not the one chasing after death promises the knower of limitless brehan attains limitless here and now raharas gita bhasha bound by institutional doctrine dodges the direct meaning the example of water and a small water body in 246 exposes the poverty of afterlife liberation only approach and reasserts the luminous score of vhanta no brahan and be free.

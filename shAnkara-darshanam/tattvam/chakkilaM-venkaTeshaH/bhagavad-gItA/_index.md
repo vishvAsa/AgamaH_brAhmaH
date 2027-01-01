@@ -2,4 +2,4 @@
 title = "+भगवद्गीता"
 +++
 
-1 transcripts.
+34 transcripts.

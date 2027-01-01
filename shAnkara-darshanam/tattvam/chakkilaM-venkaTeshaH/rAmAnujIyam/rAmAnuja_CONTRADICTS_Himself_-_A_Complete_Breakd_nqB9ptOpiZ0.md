@@ -1,0 +1,26 @@
++++
+title = "Rāmānuja CONTRADICTS Himself — A Complete Breakdown”"
++++
+
+Source: [YouTube (@advtvdnt)](https://www.youtube.com/watch?v=nqB9ptOpiZ0)
+Playlists: GITA CHAPTER 2, Ramanuja 100 series
+
+## Transcript
+
+[[0:00]] Namaste. Welcome back to our Ramana reputation series episode 23 of 100. Today we throw light on Ramana's commentary on 214 215 and show how it is invalid as it not only contradicts Bhagat Gita but also contradicts Raman's commentary which is going to come later on 239. Today we expose Rammanja's hypocrisy, his confusion and his violation of Bhagat Gita's teaching sequence. Let's begin. Bhagan Krishna begins opadesha of atmagyanam in 211 by saying asho chan and vasho chast you grieve for those who don't need to be grieved and from here onwards up to 230 is the whole teaching of reality of oneself and the reality of this whole perception thereby establishing why
+
+[[0:49]] Arjuna need not grieve so from 211 to 2:30 the topic is only atmaaganam revealing how atma is satyam is nity A in other words atma is Brahman. Remember there is no mention of wa sodma karma duties and action leads to moka. The Gita here is teaching vanta not karmakand but ramana unable to grasp this teaching inserts in 215 and then he says this is raman's commentary in 215 where he says doing karma appropriate to your varna asha with courage is the means for amatwa immortality. He inserts this into the section of atma taught by Bhagawan Krishna. And under the verse 214, Rama strangely says and then he says in 213 he said atma is having the masha
+
+[[2:01]] of karma. And now in 214 commentary again he says atma is bound by karma and therefore the duties to destroy all kmas which is diametrically opposite to what Bhagan Krishna is actually teaching. how atma is free from kmas and in 215 he inserts that performing duties alone is the means for immortality this is not commentary this is fabrication let's understand this contextually in 231 Bhagavan Krishna says nikamarasi even from the standpoint of sadharma do not grief Bhagavan Krishna is saying even if you consider sadharma Even then don't grieve means swadharma is a lower standpoint and the topic which has gone by from 211 to 230 is atma
+
+[[2:52]] the primary teaching. So when 231 says even if you consider sodma you need not grieve that means here what was gone by is not talking about duties at all. Thus in 213 214 215 Ramanja forces duties to be performed to gain immortality moka which now directly stands reputed by verse 231 and in 232 Bhagan Krishna continues to say fighting this righteous war opens the gates of swa heaven in 231 and 232 the result point out for performing duties is swa heaven and in 237 Bhagan Krishna says hatra If you get killed in this war, you gain heaven swa and not moka. This annhalates Ramar's reading. Ramar's most hypocritical claim.
+
+[[3:53]] The only path to immortality is by doing duties. In Bhagat Gita 13th chapter 13 verse Bhagat Krishna makes it clear Gita actually says knowledge alone gives immortality not by karma. This directly exposes the falsehood of Ramman's bhasha on 214 and 215. Here is a hypocrisy. [[4:17]] Let's look at how Ramarja contradicts himself. In theati basha the connection commentary to verse 239 says he says from 211 to 2:30 what was talked about in all these verses was atam and from here karm yoga is going to be talked about exactly that's what the context of bhagita actually is raharja knows this very well 211 to 230 30 is not about duties, not about karm yoga.
+
+[[4:52]] It is a revelation of atma to be brahman. Karm yoga only starts from 239. Yet Ramarja inserts the duties in 214 and 215 to serve his theology and to escape from the revelation of atma as Brahman. This is the definition of hypocrisy. You accepted 211 to 230 is atma is a section talking about atma's true nature. And in 239 you said from here what is going to be talked about is karma yoga. But yet you preach duties within 214 and 215 as the only means for immortality. Why? Because your entire system collapses. Let's see what actually was said by Krishna in 214 and 215.
+
+[[5:48]] experiences come and go. They are the anita is going to be revealed as mity in verse 216. Whereas atma neverchanging and timeless that's what Bhagan Krishna says in 215. This is how this recognition of reality of atma as and duality asy by this alone one gains immortality. [[6:25]] But wait what did actually say? Only one who is doing duties one attains immortality. This is how Rammanja twists the verses of Gita. By inserting ideas as he wishes and by contradicting his own statements made earlier, he completely makes a mess in his Gita Bhashi. Let's do a quick recap. Today we exposed the core hypocrisy. How Ramar inserts karma into the section of atmi
+
+[[7:00]] bhasha to 239. He claims duties give moka in the section of atm. But Bhagwan repeatedly says only by knowledge of oneself to be Brahman one gains immortality ash. He claims 214 and 215 teaches one to do karma but 231 232 237 make it very clear that duties are talked about from a lower standpoint. The primary teaching of Bhagat Gita atmakana is from 211 and 230 and the result of performing duties is directly swa.
+
+[[7:35]] They are not the topic which are talked about in the section 211 to 230. Hence this entire reading of Ramar is invalid.

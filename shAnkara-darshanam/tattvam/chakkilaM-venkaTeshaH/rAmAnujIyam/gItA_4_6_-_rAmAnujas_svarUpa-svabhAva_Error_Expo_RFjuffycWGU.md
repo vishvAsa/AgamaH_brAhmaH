@@ -1,0 +1,20 @@
++++
+title = "Gītā 4.6 - Rāmānuja’s Svarūpa–Svabhāva Error Exposed. Refuted By Vedānta Acharya Venkatesh Chakkilam"
++++
+
+Source: [YouTube (@advtvdnt)](https://www.youtube.com/watch?v=RFjuffycWGU)
+Playlists: GITA CHAPTER 4, Ramanuja 100 series
+
+## Transcript
+
+[[0:00]] In the fourth chapter sixth verse of Bhagat Gita, Bhagwan reveals his true nature as Ajaha unborn. Abiatma as changeless not in time not in space. This revelation negates the misconceptions of Rammanuja that is Bhagwan has to be a human life form and has to be located in his realm called Wikunta. But nowhere in the Vedas and the Gita we find a human life form is presented as absolute and a loca after death is presented as bokshi. In the second line of this verse the word procriti is used. The word prcarriti means maya which is the upati of bhagan through which bhagan manifests as everything and that pracriti is described in the seventh chapter fourth
+
+[[0:45]] verse of gita itself where an eight-fold description of bcriti is given. Five out of this eight four proci represent the punch mahabhutas mano buddhyankara represents the remaining three in 7142 this procriti is revealed as maya which is ga which is in the form of various and these are talked about in 712 as satwa rajas tamas when we talk about saguna ishwhara that saguna ishwhara means ishwara with procriti and this verse 46 makes it very clear that ishwhara is not within So therefore in 713 Bhagwan says mom I am beyond the three-fold which are satwas interpretation of this verse becomes very critical for commentators as it reveals the level of understanding
+
+[[1:35]] the level of clarity of the commentators. So under this verse let's look what Ramaraja says. Ramar's commentary here clearly reveals his confusion with respect to two things. One is swarupa and the other is subhava. When the word swarupa is used, it's talking about the true nature. And subhava is talking about its apparent nature. In fact, this understanding of sorupa and subhava becomes very critical when when the same kind of verses come up in the seventh chapter. In seventh chapter fourth verse and fifth verse where clearly a two-fold procriti is talked about and the first one is swabhava and the second procriti which is paramriti which is actually surupa
+
+[[2:20]] jaam parami which is a direct mahavakya revealing the oneness of ja and so with respect to subhava and sorupa how ramanada's ignorance is seen clearly under verse 46 in the same way under 74 and 75 also become the main verses where Rammanja's ignorance and confusion can be seen. So let's look into the confusion of Rammanja with respect to Surupa and Subha. He says of Bhagavan is being endowed with all great virtues, great qualities is the nature of Bhagavan and he quotes number of Vavakyas which even slightly don't point out his conclusion of Bhagavan. So Ramata imposes a humanlike form the puranic description of a diet Vishnu into the Vedas in Bhagat Gita
+
+[[3:18]] verse 46 and by doing so too fails terribly as none of the vakyas support his conclusion and with respect to subhava he continues to sayhabi by not giving up myashava the avatara takes place word When Bhagat Gita uses generally it is talking about the threeas satwaras which is maya and not the anantala presentation of a dietishna and that gona is said to be swabha by gita verse 74 and here 46 clearly reveals that swarupa of bhagan is free from kunas 13th chapter explicitly mentions the word nirunam nunamtra And even in 712 aamatu similarly here in 46 reveals his true nature to be nuna natara ajah aatma sambhavami atmaaya. So with this it's clear that nuna is the
+
+[[4:26]] swupa suna is the subhava. In fifth chapter 14th verse Bhagavan says it is this swabhawa under which all action is and that subhava is Maya. Therefore this doesn't really touch the which is so the whole teaching of Bhagat Gita in one way is to understand Supa and Subhava which Ramarja terribly fails in understanding and dares to comment on shastra wrongly. This is episode 47 of Ramar repetition. Namaste.

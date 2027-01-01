@@ -1,0 +1,17 @@
++++
+title = "ISKCON’s Joker? Keshavanand Exposed Like Never Before !"
++++
+
+Source: [YouTube (@advtvdnt)](https://www.youtube.com/watch?v=Tnh_nEtUpfo)
+
+## Transcript
+
+[[0:01]] Not at the beginning of the comment they proved that the genre of Bhagatita is devotita is not devotion as we see that Bhagan Krishna is not asking Arjuna to sit and do Har Krishna or to establish his scan Krishna is asking Arjuna to fight and which Arjuna is unable to and what is required for Arjuna to fight is the removal of grief and that is what Bhagan Krishna is doing by imparting the knowledge of oneself. So here Bhagat Gita is not going to give you devotion but Bhagwat Gita gives you the knowledge like any other book gives any book gives rise to knowledge. The book of science is for the knowledge of science. The book of maths is for the knowledge of
+
+[[0:47]] maths. The book of cooking is for is to gain the knowledge how to cook. So any book is for knowledge. No book is for devotion. And if you talk such illogical things then you only look stupid. Especially Sraa if you read Yamachara Gat Sraha by Yamunachara is not an authority in establishing what the Gita is trying to say to understand what the Gita is trying to say. The only authority is Bhagat Gita itself and how the Bhagavat Gita is beginning and how it ends. Bhagat Gita ends where Bhagan Krishna says mash jaha don't grieve Arjuna. By this we understand that the entire Bhagat Gita is trying to remove the person's grief. Not just Bhagat Gita
+
+[[1:33]] but the theme in Veda is the removal of grief. This we find even in Chandupad where Narada says atma sham is a grief and only the knower of oneself crosses over grief. So what is established is self-nowledge alone is the means to cross over Greek and I'm not establishing this by quoting some fancy acharas but this understood merely by bhagodita itself because somebody can say bhaga is for da you know Mahatma Gandhi was professing bhagas for nonviolence he was saying bh bh bh bh bh bh bh bh bh bhava is for for country service of country saints they were saying bhava is you know to do your work nicely how did they do there is something called a shling ba that there
+
+[[2:15]] are five markers five shling markers are not Five but sh means six in Sanskrit. Sh is six. The shed linga is the six pointers through which we understand what shastra is trying to say. The shingas are uphara abhasa apura palamada. Studying shastra properly from a guru is very important. Reading any number of commentaries especially the kind of trend we see in escon doesn't help. Even the so-called Iskan gurus are incapable of imparting the knowledge of shastra. They can only give endless basis theories. They go on talking just make believe. Whereas in shastra what is required is the ability to think. There is no place of belief when it comes to
+
+[[3:20]] something which is to be understood. Understanding and belief are two opposites like day and night. In understanding, you require a mind to think which organizations like Iskone want to be turned off characteristics in a book through which we can understand where the book is leading to what the author wants to convey. Then why are you quoting Yamanachara and Gatraha instead of quoting Bhagat Gita to understand the shedlingas which are saying they are five instead of six because you're blindly paring what praupada says and you don't have your own knowledge.

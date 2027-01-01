@@ -1,0 +1,33 @@
++++
+title = "इस्कॉन के FOOLISH बाते । 😱😱 #iskcon #exposed #sanatan #motivation #newsong"
++++
+
+Source: [YouTube (@advtvdnt)](https://www.youtube.com/watch?v=fcTtaGzqs7g)
+
+## Transcript
+
+[[0:00]] Shree is writing, we have to learn how to act only for Krishna and how to love only Krishna. Well, this makes it seem like God is in great need of your and our attention, without which God would just dry up. Now tell me, how will this make our life successful? So Prabhupada says it’s because we were in Vaikuntha before. We used to love God before. But millions and millions of years ago, we left Vaikuntha and came here.
+
+[[0:30]] Well, we have to learn to act only for Krishna. We have to learn to love only Krishna. Well, if we do this, will we get Vaikuntha right now? Let’s listen . So, we need to remind ourselves again. That love which is hidden. We have to remind ourselves again. We used to love before. Krishna also loves us. We also love Him. We have to learn to love again. We have to go back there.
+
+[[0:50]] This whole conference was. Based on superstition. There isn't a single sentence in our scriptures that supports their statements. Now tell me, why did we fall from Vaikuntha? Why did we come back here? Maybe we committed some sin. Now he is about to say that. Let’s see. [[1:13]] Prabhupada says that we belonged to Krishna in Vaikuntha and we fell from there. Why did we fall? Why did we fall ? We didn't fall because of Maya, because what do we always have? Free will. Even while staying with Krishna there, we can tell Krishna that we won't serve you, and we can fall from there. If you make the wrong choice, you will come here. Prabhupada says he
+
+[[1:32]] has answered both questions. Did God get angry with us because we forgot to love, and then kick us out? Why? We are stuck in this world. Did the thought just occur and we came here? So what will Krishna say? He is putting him in a madhouse. If we tell Krishna that we are... Well, if Krishna also starts punishing us like this, then whose refuge should we seek? Tell me, sir, the scriptures describe God as one who grants fearlessness to His devotees. There is no statement in any scripture where God has punished a devotee. It seems you want to make people God-fearing. You are instilling the fear of God in people's hearts. We came to God precisely to escape the fear of this
+
+[[2:20]] world. Now, coming here, we even have to bear the fear of God. Let's listen further. Whether we have come from Vaikuntha or not. What is Siddha Pranali? Jagadish Das is roaming around Vrindavan. The hippies were already crazy to begin with. Well, you are even addressing your disciples in the same way, calling them crazy hippies. This doesn't sound very good because those hippies did not come to Prabhupada. Prabhupada went to them.
+
+[[2:51]] He went to their country. So Prabhupada is writing, "Regarding your question about how and from where did conditioned souls fall down." Okay, so the talk here is about conditioned souls. The term used in the question itself is "conditioned souls," and by accepting this question as valid and answering it, Prabhupada is giving an answer, but there is no proof of these "conditioned souls" themselves. Let's see what happens next.
+
+[[3:18]] Tell me, how can we fall from Vaikuntha ? Our eternal relationship with Krishna , he told us, right? This is where people get stuck. In Vaikuntha, we were with the Lord Himself. Everything was pure. We had not come. So how did we fall from there? So Srila Prabhupada is writing here. Yes, the point in the question is correct. If you are talking about an eternal relationship with Krishna, then "eternal" means all the time, and " relationship" is a connection. So a relationship that is beyond being broken is what an eternal relationship is. And the question is, when there is an eternal relationship, why is this separation from Krishna happening? Why
+
+[[3:48]] is the soul descending from Vaikuntha? I have an eternal relationship with my hand. Let's listen further. The souls are endowed with minute independence as part of their nature. Minute independence may be realized rightly or wrongly. So there is always a chance of falling down by misuse of minute independence. Okay, so what is being said in English is that souls have minute independence.
+
+[[4:08]] Which the soul can also misuse. By which the soul can also commit sins. And if the soul commits sins. And forgets Krishna, then Krishna leaves the soul. To the earthly realm. The soul is being expelled from Goloka. This sounds a bit like Big Boss House, what you are saying. So it is becoming clear to us that as long as we are alive, we have to live in fear here as well. And even after living a life full of such fear, when we reach Vaikuntha, we have to live in fear there too. When will Krishna throw us out of Vaikuntha?
+
+[[4:47]] Now it feels like even God cannot understand us and judges or discards us based on what we do. Well, hearing this , it feels like a teacher makes a student the class leader if they listen to them. They are the ones given all the tasks. They get good marks too, and they are always hovering around the teacher. And the naughty kid sitting in the back is even expelled from school.
+
+[[5:14]] You seem to think that spirituality is a children’s game. You and Prabhupada are making it a joke by explaining it this way. It is because of such foolish interpretations that Sanatan Dharma is being defamed. You are not in front of uneducated people right now. You are in front of educated people. One should speak with some thought and consideration. We should present our points based on evidence. Your entire discussion is built solely on the foundation of belief. Where were we before birth and where will we go after death? We have no experiential knowledge of this. So we cannot talk about this based on experience. Or some divine vision through which we can see
+
+[[5:59]] what we were in our previous birth. If one starts saying things like that, then everyone can say anything. One will say I came from the Nag-loka. One will say I came from Vaikuntha. One will say I came from some other world. One will say I came from the future. Now, there is no proof to see who came from where. Nowadays even astrologers have started saying these things, that you were this or that in a past life.
+
+[[6:27]] When you talk without any basis like this, Sanatan Dharma becomes a subject of mockery. Sanatan Dharma is not built on belief. Sanatan Dharma is built on inquiry. Inquiry is the foundation of Sanatan Dharma. In Sanatan Dharma, those who inquire and ask questions are not addressed as fools. We see this very clearly wherever we look in dialogues, Upanishads, and scriptures.

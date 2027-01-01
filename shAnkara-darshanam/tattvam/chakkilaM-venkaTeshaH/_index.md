@@ -2,209 +2,11 @@
 title = "+चक्किलं वेङ्कटेशः"
 +++
 
-YouTube transcripts from Venkatesh Chakkilam (`@advtvdnt`), organized by subject.
-
-Archived transcripts: **60** / **253**.
+Archived transcripts: **253** / **253**.
 
 <details><summary>TODO: Pending</summary>
 
-YouTube timedtext IP rate limit interrupted fetching after 60 videos; remaining 193 video(s) pending transcript download:
-
-- `kOzmbuy5Mc4` ([YouTube](https://www.youtube.com/watch?v=kOzmbuy5Mc4)) — Gita 5.16 - The soul is the Supreme Brahman & salvation with knowledge | How did the meaning chan...
-- `RC4hylGWdro` ([YouTube](https://www.youtube.com/watch?v=RC4hylGWdro)) — Saying, "Everything is of the nature of smell," this verse of the Gita, 5.15, was turned towards ...
-- `dGay9Snr1Ys` ([YouTube](https://www.youtube.com/watch?v=dGay9Snr1Ys)) — “सर्वं वासनाकृतम् ”? Why Did Ramanuja change Bhagavad Gita 5.15- “Atma Is विभु…”
-- `aKe_j4iRcfk` ([YouTube](https://www.youtube.com/watch?v=aKe_j4iRcfk)) — Is “Brahman = Prakriti” | Why Context Matters | Error in Ramanuja’s Commentary on Gita 5.10 | 
-- `PU0eBmKgIdM` ([YouTube](https://www.youtube.com/watch?v=PU0eBmKgIdM)) — The Real Meaning of “Sarvabhutatmabhutatma” Explained — And Why Ramanuja’s Interpretation Fails
-- `IsYS-zCMlLI` ([YouTube](https://www.youtube.com/watch?v=IsYS-zCMlLI)) —  The Central Question: Does the Gita Teach Knowledge or Ritual as Liberation? | Ramanuja EXPOSED |
-- `Kr6kCujVX6s` ([YouTube](https://www.youtube.com/watch?v=Kr6kCujVX6s)) — “Brahma-Bhūta” DESTROYS Vaikuntha Theory | Dvaita & Vishishtadvaita Collapse |Gita 5th Chapter Truth
-- `5Y6JLjq8C_s` ([YouTube](https://www.youtube.com/watch?v=5Y6JLjq8C_s)) — “Para” Means ONLY Ātma! | No Room for Duality | If Para Is Separate, Ignorance Remains | 
-- `UfRWEtdlrjg` ([YouTube](https://www.youtube.com/watch?v=UfRWEtdlrjg)) — Chapter 5 Is About Liberation NOW – Not Later | The Mask Slips | RAMANUJA REFUTATION | 
-- `44Zue3KWFOs` ([YouTube](https://www.youtube.com/watch?v=44Zue3KWFOs)) — Ramanuja’s NARRATIVE Vs The ACTUAL Teaching | Misinterpretation Exposed | RAMANUJA REFUTATION | 
-- `c-2SnnWtCGk` ([YouTube](https://www.youtube.com/watch?v=c-2SnnWtCGk)) — This One Gita Verse Destroys a 1000-Year Assumption
-- `Ngbf5RB86fQ` ([YouTube](https://www.youtube.com/watch?v=Ngbf5RB86fQ)) — Why Other Sampradayas Don’t Get It 
-- `je0Eqcehfz0` ([YouTube](https://www.youtube.com/watch?v=je0Eqcehfz0)) — Hate campaign in the name of devotion?#iskcon @Chinnajeeyarswamiofficial 😱 #telugufacts #news #la...
-- `OzwzKreHNjQ` ([YouTube](https://www.youtube.com/watch?v=OzwzKreHNjQ)) — “Kama” Changes Meaning? 🚨 Ramanuja’s Commentary Contradiction Revealed!
-- `pMVp_jw5Ai4` ([YouTube](https://www.youtube.com/watch?v=pMVp_jw5Ai4)) — Smārtha Lineage Speaks - LIES of Chinna Jeeyar Destroyed with Pramāṇa .
-- `PTnDJTVym3A` ([YouTube](https://www.youtube.com/watch?v=PTnDJTVym3A)) — Did Rāmānuja Reject Gītā’s Core Teaching? Chapter 4 Evidence Explained
-- `2ixp9vrEl9w` ([YouTube](https://www.youtube.com/watch?v=2ixp9vrEl9w)) — Bhagavad Gītā Chapter 3 vs Rāmānuja: A Line-by-Line Examination
-- `Y8Cz317gNBY` ([YouTube](https://www.youtube.com/watch?v=Y8Cz317gNBY)) — So Rāmānuja Changed the Meaning - Turned “Knowing” into “Doing” — Gītā 4.16 
-- `NelOqUBbMVQ` ([YouTube](https://www.youtube.com/watch?v=NelOqUBbMVQ)) — | Truth Marches On | Episode 50: The Verse Sectarians Wish Didn’t Exist | Gītā 4.20
-- `Ig3_QFerFJk` ([YouTube](https://www.youtube.com/watch?v=Ig3_QFerFJk)) — By Gītā 4.19 & 4.20 - Pañcarātrika Ramanuja Refuted
-- `GnsOr8zgye4` ([YouTube](https://www.youtube.com/watch?v=GnsOr8zgye4)) — 700 Verses. ZERO Vaikuṇṭha Darśana | Rāmānuja Exposed | 
-- `RFjuffycWGU` ([YouTube](https://www.youtube.com/watch?v=RFjuffycWGU)) — Gītā 4.6 - Rāmānuja’s Svarūpa–Svabhāva Error Exposed. Refuted By Vedānta Acharya Venkatesh Chakkilam
-- `dyBcdJSyR7E` ([YouTube](https://www.youtube.com/watch?v=dyBcdJSyR7E)) — Bhagawad Gītā 4.10 - Ramanuja’s Shocking Dodge Exposed  | Ramanuja Khandan | 
-- `_ObT1qjfVu8` ([YouTube](https://www.youtube.com/watch?v=_ObT1qjfVu8)) — Krishna Says ‘Maya’ in Gita — So Who Invented ‘Mayavada’? Advaita Vindicated
-- `iC-uc5nxtCY` ([YouTube](https://www.youtube.com/watch?v=iC-uc5nxtCY)) — Truth Over Tradition | Śruti REJECTS Karma-Centric Vedānta | RAMANUJA REFUTED | 
-- `5shL_rq2KDA` ([YouTube](https://www.youtube.com/watch?v=5shL_rq2KDA)) — Why Gita Chapter 4 Is NOT Karma Yoga | 4.18 & 4.24 Explained
-- `sIL1MBLg0XE` ([YouTube](https://www.youtube.com/watch?v=sIL1MBLg0XE)) — Bhagwad Gita 3.42 -  “Kāma is Greatest”? Ramanuja’s Collapse EXPOSED 
-- `J3i_EvsONF8` ([YouTube](https://www.youtube.com/watch?v=J3i_EvsONF8)) — Krishna Never Said This
-- `nhZkIKb5eXc` ([YouTube](https://www.youtube.com/watch?v=nhZkIKb5eXc)) — Fake Meditation DESTROYS the Seeker 
-- `LYhpmqT_NBc` ([YouTube](https://www.youtube.com/watch?v=LYhpmqT_NBc)) — All Sampradayas Agree- then where is the confusion? 
-- `PfdEWfhcy9Q` ([YouTube](https://www.youtube.com/watch?v=PfdEWfhcy9Q)) — When Theology Defies Common Sense 
-- `zqlX2oxXaG8` ([YouTube](https://www.youtube.com/watch?v=zqlX2oxXaG8)) — In Gītā 3.16 
-- `6ZNogWTK7Tc` ([YouTube](https://www.youtube.com/watch?v=6ZNogWTK7Tc)) — Advaita prevails. 
-- `QeBhyOounmQ` ([YouTube](https://www.youtube.com/watch?v=QeBhyOounmQ)) — But, Disrespecting Bhagwad Gita is OKAY ?!
-- `DKzwI29SjQU` ([YouTube](https://www.youtube.com/watch?v=DKzwI29SjQU)) — Why Rāmānuja’s Gītā Chapter 3 Bhāṣya Is a Philosophical Joke
-- `HfjDtgyA7EY` ([YouTube](https://www.youtube.com/watch?v=HfjDtgyA7EY)) — Biggest BLUNDER of Ramanuja EXPOSED . 
-- `ndUCcqC4I0E` ([YouTube](https://www.youtube.com/watch?v=ndUCcqC4I0E)) — In the Sectarian Blame Game 
-- `I2jMoFILSNs` ([YouTube](https://www.youtube.com/watch?v=I2jMoFILSNs)) — Where Viśiṣṭādvaita fails 
-- `fK29Xdjf1Uo` ([YouTube](https://www.youtube.com/watch?v=fK29Xdjf1Uo)) — Arjuna Understood Correctly — Rāmānuja Didn’t
-- `WMicF67Fons` ([YouTube](https://www.youtube.com/watch?v=WMicF67Fons)) — The End of Spirituality 
-- `g47S2AyOB4o` ([YouTube](https://www.youtube.com/watch?v=g47S2AyOB4o)) — HINDUISM — Paganism or Pantheism?
-- `_W3q_T0X1h0` ([YouTube](https://www.youtube.com/watch?v=_W3q_T0X1h0)) — Purushārtha Confusion of Yāmunācārya & Rāmānuja
-- `4HGpMBsyfl0` ([YouTube](https://www.youtube.com/watch?v=4HGpMBsyfl0)) — Ramanuja’s Imaginary Roadmap EXPOSED — This Is Not Vedānta 
-- `P3gtYxgRBKU` ([YouTube](https://www.youtube.com/watch?v=P3gtYxgRBKU)) —  Why Rāmānuja’s Popularity Doesn’t Equal Scriptural Truth
-- `vQPDW-0WocI` ([YouTube](https://www.youtube.com/watch?v=vQPDW-0WocI)) — Gītā 2.26 Rejects Ramanuja’s Core Beliefs — With His Own Logic 
-- `nqB9ptOpiZ0` ([YouTube](https://www.youtube.com/watch?v=nqB9ptOpiZ0)) — Rāmānuja CONTRADICTS Himself — A Complete Breakdown”
-- `IGQ8TRoE6xQ` ([YouTube](https://www.youtube.com/watch?v=IGQ8TRoE6xQ)) — Rāmānuja’s Fatal Confusion
-- `EL6Pb5xwWTw` ([YouTube](https://www.youtube.com/watch?v=EL6Pb5xwWTw)) — The Collapse of Rāmānuja’s Argument
-- `vjAOwGRuzY4` ([YouTube](https://www.youtube.com/watch?v=vjAOwGRuzY4)) — The Turning Point: Rāmānuja’s Defense Wall Against Gītā 2.15–2.16 Revealed
-- `5LHxIjejzHE` ([YouTube](https://www.youtube.com/watch?v=5LHxIjejzHE)) — Ramanuja Mocked Pratibimba Vada — Vedanta Acharya DESTROYS His Logic in 8 Minutes!
-- `7REjUVEmQ0U` ([YouTube](https://www.youtube.com/watch?v=7REjUVEmQ0U)) — Why Rāmānuja Fails Miserably at Vedānta 
-- `WQlyT_3iiL8` ([YouTube](https://www.youtube.com/watch?v=WQlyT_3iiL8)) — What Ramanuja Got Wrong About Non-Dual Knowledge 
-- `LXHI-kjxcwA` ([YouTube](https://www.youtube.com/watch?v=LXHI-kjxcwA)) — Sruti Destroys Ramanuja’s Logic!
-- `cizh0uMIMk8` ([YouTube](https://www.youtube.com/watch?v=cizh0uMIMk8)) — Ramanuja’s Misuse of Śvetāśvatara Upaniṣad on Plurality and Moksha 
-- `khOWFJ5i_xM` ([YouTube](https://www.youtube.com/watch?v=khOWFJ5i_xM)) — The GREATEST Debate on Indian Philosophy: Why Ramanuja’s “Bheda” Fails
-- `K_Y49Zoaobs` ([YouTube](https://www.youtube.com/watch?v=K_Y49Zoaobs)) — Ramanuja’s Distortion of Enlightenment in the Gita
-- `VI8LNIlbTgo` ([YouTube](https://www.youtube.com/watch?v=VI8LNIlbTgo)) — Ramanuja Dodges ‘Vijanatah’ in Bhagavad Gita 2.46: The Fatal Flaw in Sri Vaisnava Mukti Doctrine
-- `l30dALL0ykQ` ([YouTube](https://www.youtube.com/watch?v=l30dALL0ykQ)) — Ramanuja’s Controversial “Lifting” From Jagadguru Adi Shankaracharya’s Commentary Revealed!
-- `SOrdKkXJBVY` ([YouTube](https://www.youtube.com/watch?v=SOrdKkXJBVY)) — Sectarian Exclusion & Gita 2.42-2.45 
-- `Bdxsf7p1O6E` ([YouTube](https://www.youtube.com/watch?v=Bdxsf7p1O6E)) — The Blunder of Ramanuja Exposed | Vishishtadvaita Refuted!
-- `0AolDh8xgDA` ([YouTube](https://www.youtube.com/watch?v=0AolDh8xgDA)) — Bhagavad Gita 2.22: Ramanuja EXPOSED! 
-- `SZGkj19mDp8` ([YouTube](https://www.youtube.com/watch?v=SZGkj19mDp8)) — Anupravesha Śruti DESTROYS Vaikuṇṭha Concept – Rāmānuja Refuted |
-- `zYtARP7NWV8` ([YouTube](https://www.youtube.com/watch?v=zYtARP7NWV8)) — Refuting Ramanuja on Gita 2.19 |
-- `0KkYY95x1N4` ([YouTube](https://www.youtube.com/watch?v=0KkYY95x1N4)) — Ramanuja’s Secret Twist EXPOSED
-- `IyTh4V2Alxc` ([YouTube](https://www.youtube.com/watch?v=IyTh4V2Alxc)) — 4 Vyuhas : Gītā 2.20 – Rāmānuja Refuted |
-- `QLTkFroOLeI` ([YouTube](https://www.youtube.com/watch?v=QLTkFroOLeI)) — Gītā 2.24 vs. Vaikuntha Myth | Rāmānuja Refuted
-- `rXxERXlDh7s` ([YouTube](https://www.youtube.com/watch?v=rXxERXlDh7s)) — Why Ramanuja is WRONG on Bhagavad Gita 2.24 – Revealed!
-- `0EQFHrenEpg` ([YouTube](https://www.youtube.com/watch?v=0EQFHrenEpg)) — Why Ramanuja is WRONG on Bhagavad Gita 2.17 – Revealed!
-- `gbJlF6u-Gi8` ([YouTube](https://www.youtube.com/watch?v=gbJlF6u-Gi8)) — Decoding India’s Mind :  A Never Heard Before Talk!
-- `_9buGjv8mtw` ([YouTube](https://www.youtube.com/watch?v=_9buGjv8mtw)) — The Real Sanātana Dharma - Revealed 
-- `W4jmYNBjq2Q` ([YouTube](https://www.youtube.com/watch?v=W4jmYNBjq2Q)) — Breaking the Myths .
-- `o2dZMyilu4I` ([YouTube](https://www.youtube.com/watch?v=o2dZMyilu4I)) — Madhva | Ramanuja | Srila Prabhupaad | 
-- `UwavQTKrOTs` ([YouTube](https://www.youtube.com/watch?v=UwavQTKrOTs)) — The Śrīraṅgam Lie – How Rāmānuja Rewrote History
-- `Eng2WtCGBnE` ([YouTube](https://www.youtube.com/watch?v=Eng2WtCGBnE)) — How 3 Gita Verses Expose the Lies of Vaishnavism – Forever | Gita 7.12, 13.32, 4.14 | 
-- `Q0uOeUOUKCk` ([YouTube](https://www.youtube.com/watch?v=Q0uOeUOUKCk)) — Bhagavad Gita 2.13 – Madhvacharya’s Shocking Distortion Exposed | The Denial of Nonduality | 
-- `HKUmCUX3psY` ([YouTube](https://www.youtube.com/watch?v=HKUmCUX3psY)) — Advaita vs Vishishtadvaita vs Dvaita – Who is Right? Shocking Truth from Bhagavad Gita! 
-- `RRE647EKwSI` ([YouTube](https://www.youtube.com/watch?v=RRE647EKwSI)) — నరసింహ స్వామిని చూసి భక్తులు భయపడకండి, అసురులు జాగ్రత్త  ‼️ 
-- `-lEaEOBQKuQ` ([YouTube](https://www.youtube.com/watch?v=-lEaEOBQKuQ)) — Evil forces breaking Sanatana Dharma😱 #telugufacts #news #latestnews .
-- `GXerFP6Tkh8` ([YouTube](https://www.youtube.com/watch?v=GXerFP6Tkh8)) — Madhva & Ramanuja’s Lies EXPOSED – The Truth About Advaita They Don’t Want You To Know!
-- `1kIqmvHkokM` ([YouTube](https://www.youtube.com/watch?v=1kIqmvHkokM)) — Did Krishna REALLY Say This? Gita 2.12 Misinterpreted by Prabhupada.
-- `qhVe8WZX6mQ` ([YouTube](https://www.youtube.com/watch?v=qhVe8WZX6mQ)) — 🚨 ISKCON’s Lies About Vishnu Being Avatar of Krishna – DESTROYED | With PROOFS Gita & Bhagavatam 🚨|
-- `B64gT1gkLXA` ([YouTube](https://www.youtube.com/watch?v=B64gT1gkLXA)) — 🔥ISKCON’s Goloka Myth SHATTERED by Vedanta Guru Venkatesh Chakkilam | Gita Proofs Expose the Truth |
-- `pAz82fqvRqw` ([YouTube](https://www.youtube.com/watch?v=pAz82fqvRqw)) — ISKCON Lied to You About the Gita – Proof from Gita 7th Chapter 5th Verse 🔥
-- `kMDX1NBUMyI` ([YouTube](https://www.youtube.com/watch?v=kMDX1NBUMyI)) — राक्षस राज GBU MAYAPUR का ।
-- `jRyqcdFJnh4` ([YouTube](https://www.youtube.com/watch?v=jRyqcdFJnh4)) — Train Your Brain Like a Monk: Focus in 7 Days 🧠
-- `v2eooM_aWSc` ([YouTube](https://www.youtube.com/watch?v=v2eooM_aWSc)) — Exposing Funny Concepts Of ISKCON .
-- `GxuiCjKrhEY` ([YouTube](https://www.youtube.com/watch?v=GxuiCjKrhEY)) — సత్యభామ @Govinda seva గుట్టు రట్టు 😱🔥.
-- `JfPx_00vLeM` ([YouTube](https://www.youtube.com/watch?v=JfPx_00vLeM)) — Is Acharya Prashant wrong about Vedanta? A major revelation!
-- `bhEc8Yayg04` ([YouTube](https://www.youtube.com/watch?v=bhEc8Yayg04)) — ISKCON = No common sense ! What They Don’t Want You to Know!
-- `diW68B3Ckp0` ([YouTube](https://www.youtube.com/watch?v=diW68B3Ckp0)) — 😱😱दूर रेहना इस्कॉन से 😱😱
-- `KT0RUQ57XfA` ([YouTube](https://www.youtube.com/watch?v=KT0RUQ57XfA)) — Stop being FOOLISH.
-- `Tnh_nEtUpfo` ([YouTube](https://www.youtube.com/watch?v=Tnh_nEtUpfo)) — ISKCON’s Joker? Keshavanand Exposed Like Never Before !
-- `xmGdMyPgkFs` ([YouTube](https://www.youtube.com/watch?v=xmGdMyPgkFs)) — कियों ​⁠@Hyper Quest  गलत है? द्वैत- वाद (MADHVACHARYA) का खुलासा !
-- `SAwJaL6pJyQ` ([YouTube](https://www.youtube.com/watch?v=SAwJaL6pJyQ)) — Acharya Prashant exposed 😱 #truth #sanatan #news #facts #hindu
-- `piGMu90lBLs` ([YouTube](https://www.youtube.com/watch?v=piGMu90lBLs)) — Why Acharya Prashant is wrong ?
-- `nBfXcoalLUE` ([YouTube](https://www.youtube.com/watch?v=nBfXcoalLUE)) — ISKCON Gita AS IT IS  is WRONG. कैसा भगवद् गीता का अर्थ को घुमाया गया है @Yoga of Love  #EXPOSED
-- `7VxFcoqRdBg` ([YouTube](https://www.youtube.com/watch?v=7VxFcoqRdBg)) — ISKCON का अंधविश्वास और अंधपरंपरा का खुलासा | #iskcon #exposed #iskonian #sanatanhindu #sanatan
-- `5Q2OX6ZEY3A` ([YouTube](https://www.youtube.com/watch?v=5Q2OX6ZEY3A)) — 5 reasons why ISKCON is stupid !
-- `fcTtaGzqs7g` ([YouTube](https://www.youtube.com/watch?v=fcTtaGzqs7g)) — इस्कॉन के FOOLISH बाते । 😱😱 #iskcon #exposed #sanatan #motivation #newsong
-- `996KYg5Mb_8` ([YouTube](https://www.youtube.com/watch?v=996KYg5Mb_8)) — What is Iskcon ? Dark Secrets of ISKCON Finally Exposed | The Truth They Don’t Want You To Know |
-- `wAFdRSWEGqY` ([YouTube](https://www.youtube.com/watch?v=wAFdRSWEGqY)) — ISKCON Be Ashamed
-- `Hcd78vFv8Tg` ([YouTube](https://www.youtube.com/watch?v=Hcd78vFv8Tg)) — What do the scriptures say?
-- `SRperfDw-1g` ([YouTube](https://www.youtube.com/watch?v=SRperfDw-1g)) — The Primary Characteristics of a Sadguru | Vedanta Acharya Venkatesh Chakkilam | #hindu #spiritua...
-- `JdyYBmOpjhE` ([YouTube](https://www.youtube.com/watch?v=JdyYBmOpjhE)) — This is not Bhakti #bhakti #awareness #hindu
-- `2xBSRHwvUI0` ([YouTube](https://www.youtube.com/watch?v=2xBSRHwvUI0)) — Moksha 🕉️ | Vedanta Acharya Venkatesh Chakkilam | #motivation #telugu
-- `ZC8AaMOSEr0` ([YouTube](https://www.youtube.com/watch?v=ZC8AaMOSEr0)) — Self-Knowledge with Kaanth Risa
-- `_8a1YEbYnQk` ([YouTube](https://www.youtube.com/watch?v=_8a1YEbYnQk)) — Did only Hindus practice family planning?
-- `wrzoJtorcnI` ([YouTube](https://www.youtube.com/watch?v=wrzoJtorcnI)) — Response to Sai Baba & Jeeyar Batch - Think before you speak about Shankaracharya!
-- `n68V6uTVESM` ([YouTube](https://www.youtube.com/watch?v=n68V6uTVESM)) — 🔥 Ramananda Maharshi crossed the line! Hindus will be silent no more.
-- `TkWmMZ30Myg` ([YouTube](https://www.youtube.com/watch?v=TkWmMZ30Myg)) — Don't mess with Sanatana Dharma! ⚠️
-- `-MFUPadBius` ([YouTube](https://www.youtube.com/watch?v=-MFUPadBius)) — SAI BABA CONTROVERSY 🚫 Watch this video before criticizing Sringeri! #saibaba #sanatandharma
-- `RnJoxefXXIM` ([YouTube](https://www.youtube.com/watch?v=RnJoxefXXIM)) — Sai Baba Issue | Attack On Sringeri - Attack On Sanatana Dharma ☠️🏴‍☠️ #venkateshchakkilam #lates...
-- `Yxb-h8Moh5E` ([YouTube](https://www.youtube.com/watch?v=Yxb-h8Moh5E)) — Those who believe in God will never suffer loss.
-- `_pUF-QMfYcA` ([YouTube](https://www.youtube.com/watch?v=_pUF-QMfYcA)) — The Advaita truth revealed through the incarnation of Narasimha
-- `s6uQWIlkIZQ` ([YouTube](https://www.youtube.com/watch?v=s6uQWIlkIZQ)) — Venu Swamy - What is this 🚨❌. #astrology #truth
-- `qpW26UV4VM0` ([YouTube](https://www.youtube.com/watch?v=qpW26UV4VM0)) — If the teachings of Shankaracharya are known… Vaishnava doctrines will not stand🔱
-- `2Wzr-lODzDw` ([YouTube](https://www.youtube.com/watch?v=2Wzr-lODzDw)) — The Gita and Upanishads say Advaita... and where did Vaikuntha come from?
-- `d9mHT0qCiIE` ([YouTube](https://www.youtube.com/watch?v=d9mHT0qCiIE)) — Separation is Spiritual Ignorance
-- `obh17jgO6PQ` ([YouTube](https://www.youtube.com/watch?v=obh17jgO6PQ)) — The Gita is for everyone – this is the truth.
-- `6aIZpKKT5A0` ([YouTube](https://www.youtube.com/watch?v=6aIZpKKT5A0)) — Until You Drop Validation Seeking, Advaita Won’t Begin
-- `f3NbO27GrvA` ([YouTube](https://www.youtube.com/watch?v=f3NbO27GrvA)) — No “Vaikuntha” in the Gita — Then How Is It the Goal?🔱
-- `txqJv1qAB-I` ([YouTube](https://www.youtube.com/watch?v=txqJv1qAB-I)) — ‘Everything is not illusion’ – ‘God is everything’!🔱
-- `h9sNwgSp3ck` ([YouTube](https://www.youtube.com/watch?v=h9sNwgSp3ck)) — Heaven Marketing vs Self-Knowledge – What Did the Upanishads Really Teach?
-- `SXDgOfvIe0s` ([YouTube](https://www.youtube.com/watch?v=SXDgOfvIe0s)) — The shameful deeds of @Govindaseva in the name of Vaishnavism. #sanatanadharma #fake #exposed #te...
-- `I87m1gSUBy8` ([YouTube](https://www.youtube.com/watch?v=I87m1gSUBy8)) — @Govindaseva “The rabbit I caught has three legs”#chinnajeeyar #viralreel #exposed #latestnews
-- `uqm2vkQohyc` ([YouTube](https://www.youtube.com/watch?v=uqm2vkQohyc)) — Where is the protection of Dharma? All of them are the real danger to Sanatan Dharma. #latestnews...
-- `CrXrfvLO8ZI` ([YouTube](https://www.youtube.com/watch?v=CrXrfvLO8ZI)) — Attacks regarding my Ramanuja Refutation Series . #bhagavadgita #vedanta #advaita #krishna
-- `m_NVKwhZLNQ` ([YouTube](https://www.youtube.com/watch?v=m_NVKwhZLNQ)) — Prabhupāda Praised Islam🧐 #iskcon #truth #latestnews
-- `kqE5XZ0dzHs` ([YouTube](https://www.youtube.com/watch?v=kqE5XZ0dzHs)) — ‘Rascal’ Srila Prabhupaada. #bhagavadgita #vedanta #news #iskcon
-- `7ywpreCCBdQ` ([YouTube](https://www.youtube.com/watch?v=7ywpreCCBdQ)) — Evil Srila Prabhupaad. #bhagavadgita
-- `Hh1zPITEKZY` ([YouTube](https://www.youtube.com/watch?v=Hh1zPITEKZY)) — BOGUS concept of Srila Prabhupaad - “DEMIGOD”
-- `ZGjxWV9sNYQ` ([YouTube](https://www.youtube.com/watch?v=ZGjxWV9sNYQ)) — 34/75 Bhagawad Gita Challenge
-- `ka6RPxTkSOY` ([YouTube](https://www.youtube.com/watch?v=ka6RPxTkSOY)) — 33/75 Bhagawad Gita Challenge
-- `f9mLeZ2nKHM` ([YouTube](https://www.youtube.com/watch?v=f9mLeZ2nKHM)) — The GOLOKA bluff
-- `wG3re4Afz48` ([YouTube](https://www.youtube.com/watch?v=wG3re4Afz48)) — 🚨 Bluff of Prabhupaad
-- `3XgU86cIg9Y` ([YouTube](https://www.youtube.com/watch?v=3XgU86cIg9Y)) — Knowledge or Theology? ⚡
-- `-bB3sUU14Ek` ([YouTube](https://www.youtube.com/watch?v=-bB3sUU14Ek)) — Krsna's One Fragment vs Pancharätra Theology 🧐
-- `QqTgmLhUEs4` ([YouTube](https://www.youtube.com/watch?v=QqTgmLhUEs4)) — Chinna Jeeyar EXPOSED 🔱 #latestnews #telugu Jews #telugushorts
-- `EqWwP-7Vr0s` ([YouTube](https://www.youtube.com/watch?v=EqWwP-7Vr0s)) — Balarāma in the Gītā? The Truth Exposed! 🔥
-- `08AwcobEl48` ([YouTube](https://www.youtube.com/watch?v=08AwcobEl48)) — AVATAR - the hidden message of Vedas
-- `ysRLz4B9adI` ([YouTube](https://www.youtube.com/watch?v=ysRLz4B9adI)) — Karma vs. Knowledge
-- `mIKvryBKifI` ([YouTube](https://www.youtube.com/watch?v=mIKvryBKifI)) — Na Tad Bhāsayate” – The Self-Evident Light of Brahman
-- `B0euCNbsQO8` ([YouTube](https://www.youtube.com/watch?v=B0euCNbsQO8)) — Helplessness to freedom
-- `Yg1IOKmWhes` ([YouTube](https://www.youtube.com/watch?v=Yg1IOKmWhes)) — Arjuna’s Freedom .
-- `RfoWM3ryor8` ([YouTube](https://www.youtube.com/watch?v=RfoWM3ryor8)) — Asammūḍhaḥ – one who has clear understanding.
-- `1bLrXAOxkAM` ([YouTube](https://www.youtube.com/watch?v=1bLrXAOxkAM)) — The true “padam” to be reached.
-- `mQgg-fvlZLo` ([YouTube](https://www.youtube.com/watch?v=mQgg-fvlZLo)) — 20/75 Arjuna rejects all external solutions.
-- `eaOz4c6y_YY` ([YouTube](https://www.youtube.com/watch?v=eaOz4c6y_YY)) — 19/75 Arjuna’s Formal Surrender .
-- `thYNxbcyQTY` ([YouTube](https://www.youtube.com/watch?v=thYNxbcyQTY)) — 🕉️Gita Gyaan Yagna , Day 18/75 Bhagawad Gita Challenge . #hindu #shorts #bhagavadgita
-- `MSG_zzXWqo4` ([YouTube](https://www.youtube.com/watch?v=MSG_zzXWqo4)) — Hidden Islamist @Dr VENKATESH Upanyasams EXPOSED | #bhagavadgita
-- `Idbx4wX2KNY` ([YouTube](https://www.youtube.com/watch?v=Idbx4wX2KNY)) — 🕉️Gita Gyaan Yagna , Day 17/75 Bhagawad Gita Challenge . #hindu #shorts #bhagavadgita
-- `mL9Xrz_p3CA` ([YouTube](https://www.youtube.com/watch?v=mL9Xrz_p3CA)) — 🕉️Gita Gyaan Yagna , Day 16/75 Bhagawad Gita Challenge . #hindu #shorts #bhagavadgita
-- `pVEVmCOrEVU` ([YouTube](https://www.youtube.com/watch?v=pVEVmCOrEVU)) — 🕉️Gita Gyaan Yagna , Day 15/75 Bhagawad Gita Challenge . #hindu #shorts #bhagavadgita
-- `01uxusQUWUM` ([YouTube](https://www.youtube.com/watch?v=01uxusQUWUM)) — 🕉️Gita Gyaan Yagna , Day 14/75 Bhagawad Gita Challenge . #hindu #shorts #bhagavadgita
-- `CurbHdhaAmM` ([YouTube](https://www.youtube.com/watch?v=CurbHdhaAmM)) — 🕉️Gita Gyaan Yagna , Day 13/75 Bhagawad Gita Challenge . #hindu #shorts #bhagavadgita
-- `LZtXQfh_X1k` ([YouTube](https://www.youtube.com/watch?v=LZtXQfh_X1k)) — 🕉️Gita Gyaan Yagna , Day 12/75 Bhagawad Gita Challenge . #hindu #shorts #bhagavadgita
-- `SwKlBCbXQlc` ([YouTube](https://www.youtube.com/watch?v=SwKlBCbXQlc)) — 🕉️Gita Gyaan Yagna , Day 11/75 Bhagawad Gita Challenge . #hindu #shorts #bhagavadgita
-- `wC9cX3KlL7k` ([YouTube](https://www.youtube.com/watch?v=wC9cX3KlL7k)) — 🕉️Gita Gyaan Yagna , Day 10/75 Bhagawad Gita Challenge . #hindu #shorts #bhagavadgita
-- `VdOSAWm68DA` ([YouTube](https://www.youtube.com/watch?v=VdOSAWm68DA)) — 🕉️Gita Gyaan Yagna, Day 09/75 Bhagawad Gita Challenge . #hindu #shorts #bhagavadgita
-- `Hg2CN1UaSgo` ([YouTube](https://www.youtube.com/watch?v=Hg2CN1UaSgo)) — 🕉️Gita Gyaan Yagna, Day 08/75 Bhagawad Gita Challenge . #hindu #shorts #bhagavadgita
-- `lrHbvyuGmj4` ([YouTube](https://www.youtube.com/watch?v=lrHbvyuGmj4)) — 🕉️Gita Gyaan Yagna, Day 07/75 Bhagawad Gita Challenge . #hindu #shorts #bhagavadgita
-- `gSH80ABrgLs` ([YouTube](https://www.youtube.com/watch?v=gSH80ABrgLs)) — 🕉️Gita Gyaan Yagna , Day 06/75 Bhagawad Gita Challenge . #hindu #shorts #bhagavadgita
-- `vQJmZeQSupU` ([YouTube](https://www.youtube.com/watch?v=vQJmZeQSupU)) — 🕉️Gita Gyaan Yagna , Day 05/75 Bhagawad Gita Challenge . #hindu #shorts #bhagavadgita
-- `NcYLrZwf8gw` ([YouTube](https://www.youtube.com/watch?v=NcYLrZwf8gw)) — 🕉️Gita Gyaan Yagna , Day 04/75 Bhagawad Gita Challenge . #hindu #shorts #bhagavadgita
-- `PDkPMoxUpSo` ([YouTube](https://www.youtube.com/watch?v=PDkPMoxUpSo)) — 🕉️Gita Gyaan Yagna , Day 03/75 Bhagawad Gita Challenge . #hindu #shorts #bhagavadgita
-- `oMzRL92_gq8` ([YouTube](https://www.youtube.com/watch?v=oMzRL92_gq8)) — 🕉️Gita Gyaan Yagna , Day 02/75 Bhagawad Gita Challenge . #hindu #shorts #bhagavadgita
-- `ElYJU95w9SY` ([YouTube](https://www.youtube.com/watch?v=ElYJU95w9SY)) — 🕉️Gita Gyaan Yagna , Day 01/75 Bhagawad Gita Challenge . #hindu #shorts #bhagavadgita
-- `CfgA44xZRns` ([YouTube](https://www.youtube.com/watch?v=CfgA44xZRns)) — MAHAVATAR NARASIMHA 😇🙏Full podcast link in description 👇
-- `_tbx34QGELo` ([YouTube](https://www.youtube.com/watch?v=_tbx34QGELo)) — 💣 ISKCON గుట్టు రట్టు! 💥  | వేద సత్యాన్ని వంకరగా చెప్పే ISKCON ఖండనం 💢| #shorts #latestnews
-- `jgH7XjrO8lM` ([YouTube](https://www.youtube.com/watch?v=jgH7XjrO8lM)) — 🔥ధర్మానికి ద్రోహం చేసిన స్వామి ఎవరు?🔥#latestnews
-- `ImTvezDvyl8` ([YouTube](https://www.youtube.com/watch?v=ImTvezDvyl8)) — What did Chinna Jeeyar actually do by ignoring the Vedas..?🤯 | The truth comes to light! #telugus...
-- `Tl1rFe5VCLg` ([YouTube](https://www.youtube.com/watch?v=Tl1rFe5VCLg)) — 🔥అద్వైతం సత్యం -భగవద్గీత 4.24 ప్రమాణం 🔥.
-- `XuOkIxGX6XA` ([YouTube](https://www.youtube.com/watch?v=XuOkIxGX6XA)) — ISKCON గౌడియ వైష్ణవ కుట్ర బయటపడింది.🔥😱 #telugufacts #news #latestnews
-- `jzKILY-n7UU` ([YouTube](https://www.youtube.com/watch?v=jzKILY-n7UU)) — 💥భగవద్గీతను ఎలా చదవాలి?💥#shorts #telugushorts
-- `3QnSvvcHsI4` ([YouTube](https://www.youtube.com/watch?v=3QnSvvcHsI4)) — 🕉 శంకరాచార్య పీఠాల గొప్పతనాన్ని మరిచిపోయారా?🔥 నవ మఠాల పేరుతో ధర్మం బిజినెస్ అయిపోయిందా? #shorts
-- `6fhbGfDCxFc` ([YouTube](https://www.youtube.com/watch?v=6fhbGfDCxFc)) — 🚨SAI BABA🚨 - 🕉️Why should we ponder the words of Shankaracharya?
-- `fi1i4yjF-z8` ([YouTube](https://www.youtube.com/watch?v=fi1i4yjF-z8)) — The false propaganda spread by ISKCON. 👉 #shorts #teluguspirituality #telugushorts
-- `mErJf65kbOw` ([YouTube](https://www.youtube.com/watch?v=mErJf65kbOw)) — 🚨How ISKCON is actually destroying Hinduism. What is the real agenda behind ISKCON?🚨
-- `77ORd43eBh4` ([YouTube](https://www.youtube.com/watch?v=77ORd43eBh4)) — 🌩️ భక్తి కాదు బిజినెస్!
-- `zXrXDHY1180` ([YouTube](https://www.youtube.com/watch?v=zXrXDHY1180)) — 💥భగవద్గీత గమ్యం ఏంటి? #shorts #sanatan #telugushorts
-- `gdMwnVCzAC8` ([YouTube](https://www.youtube.com/watch?v=gdMwnVCzAC8)) — 💥 The Goal of the Bhagavad Gita Is Not “Krishna Devotion”…
-- `aFzAc7zvIM4` ([YouTube](https://www.youtube.com/watch?v=aFzAc7zvIM4)) — ‘Everyone is Brainless ’ – Amogh Lila Exposed? 🤯 | Real Face of ISKCON?” #shorts
-- `nc1TBPn5mYA` ([YouTube](https://www.youtube.com/watch?v=nc1TBPn5mYA)) — 01.శాస్త్రం ప్రమాణం అంటే ఏంటి?
-- `ZD8IYxAB6f0` ([YouTube](https://www.youtube.com/watch?v=ZD8IYxAB6f0)) — @Govindaseva Satyabhama's true colors exposed. 🔥😱 #telugufacts #news #latestnews
-- `CxpYXbUePS8` ([YouTube](https://www.youtube.com/watch?v=CxpYXbUePS8)) — What happens if you wear a Karungali mala…….#sanatan #hindu
-- `xOc_XE0ypnU` ([YouTube](https://www.youtube.com/watch?v=xOc_XE0ypnU)) — నిజంగా వైష్ణవం మీద ప్రేమ ఉంటే ……. #iskcon #sanatan
-- `bky1X6xWN9Q` ([YouTube](https://www.youtube.com/watch?v=bky1X6xWN9Q)) — వేదాలు మూలప్రమాణం! #news #sanatan
-- `docVgfRZjdg` ([YouTube](https://www.youtube.com/watch?v=docVgfRZjdg)) — అద్వైతం సత్యం !  #peace #truth
-- `jbdS6v4GQkI` ([YouTube](https://www.youtube.com/watch?v=jbdS6v4GQkI)) — అసలు ISKCON వెనక ఇంత కుట్ర ఉందా ? 😱🔥 #iskcon #hindu #peace
-- `EZ_C_pZN2Vc` ([YouTube](https://www.youtube.com/watch?v=EZ_C_pZN2Vc)) — Truth of ISKCON ! #iskcon  #india #peace
-- `jsK-YrR-DHo` ([YouTube](https://www.youtube.com/watch?v=jsK-YrR-DHo)) — The Superstitions of ISKCON 😱. #iskcon #motivation #iskonian #love #sanatan #news #facts
-- `DdZ2hYU8s9U` ([YouTube](https://www.youtube.com/watch?v=DdZ2hYU8s9U)) — क्या Bhagawad Geeta मायावाद है ?
-- `rB6aTLHuA2A` ([YouTube](https://www.youtube.com/watch?v=rB6aTLHuA2A)) — Dandiya and ISKCON EXPOSED #iskcon
-
-Non-English / ASR-transliterated transcripts needing English pass (8):
+Non-English / ASR-transliterated transcripts needing English pass (47):
 
 - `vyaktayaH_sampradAyAH/Nigrahacharya_ke_AropoM_kA_shAstrIya_javAba_gb_LzZf290I.md` (`hi`)
 - `rAmAnujIyam/vaikuNTha_moxa__Heres_What_the_Vedanta_shAstra_A_2DdZUyXGvkU.md` (`hi`)
@@ -214,5 +16,44 @@ Non-English / ASR-transliterated transcripts needing English pass (8):
 - `rAmAnujIyam/With_this_single_mistake_the_entire_meaning_of_B_CA2DDUmPwvM.md` (`te`)
 - `rAmAnujIyam/Knowledge_means_knowing_-_not_worship__Ramanujas_UmlaH28I-ZE.md` (`te`)
 - `rAmAnujIyam/Veda_is_self-evident__But_in_this_matter_Ramanuj_uUJEy_cm2Qk.md` (`te`)
+- `rAmAnujIyam/Gita_5_16_-_The_soul_is_the_Supreme_Brahman_salv_kOzmbuy5Mc4.md` (`te`)
+- `rAmAnujIyam/Saying_Everything_is_of_the_nature_of_smell_this_RC4hylGWdro.md` (`te`)
+- `rAmAnujIyam/Hate_campaign_in_the_name_of_devotioniskcon_Chin_je0Eqcehfz0.md` (`te`)
+- `advaitam_sAmAnyam/The_Real_sanAtana_Dharma_-_Revealed__9buGjv8mtw.md` (`te`)
+- `advaitam_sAmAnyam/narasiMha_svAmini_chUsi_bhaktulu_bhayapaDakaMDi_RRE647EKwSI.md` (`te`)
+- `advaitam_sAmAnyam/Evil_forces_breaking_Sanatana_Dharma_telugufacts_-lEaEOBQKuQ.md` (`te`)
+- `rAmAnujIyam/satyabhAma_Govinda_seva_guTTu_raTTu_GxuiCjKrhEY.md` (`te`)
+- `gauDIyam/ISKCON_Gita_AS_IT_IS_is_WRONG__kaisA_bhagavad_gI_nBfXcoalLUE.md` (`hi`)
+- `gauDIyam/ISKCON_kA_aMdhavishvAsa_aura_aMdhaparaMparA_kA_k_7VxFcoqRdBg.md` (`hi`)
+- `advaitam_sAmAnyam/Dont_mess_with_Sanatana_Dharma_TkWmMZ30Myg.md` (`te`)
+- `advaitam_sAmAnyam/Those_who_believe_in_God_will_never_suffer_loss_Yxb-h8Moh5E.md` (`te`)
+- `mAdhvam/The_Advaita_truth_revealed_through_the_incarnati__pUF-QMfYcA.md` (`te`)
+- `vyaktayaH_sampradAyAH/Venu_Swamy_-_What_is_this__astrology_truth_s6uQWIlkIZQ.md` (`te`)
+- `advaitam_sAmAnyam/If_the_teachings_of_Shankaracharya_are_known_Vai_qpW26UV4VM0.md` (`te`)
+- `mAdhvam/The_Gita_and_Upanishads_say_Advaita__and_where_d_2Wzr-lODzDw.md` (`te`)
+- `bhagavad-gItA/The_Gita_is_for_everyone_-_this_is_the_truth_obh17jgO6PQ.md` (`te`)
+- `advaitam_sAmAnyam/Everything_is_not_illusion_-_God_is_everything_txqJv1qAB-I.md` (`te`)
+- `rAmAnujIyam/Govindaseva_The_rabbit_I_caught_has_three_legsch_I87m1gSUBy8.md` (`te`)
+- `advaitam_sAmAnyam/Where_is_the_protection_of_Dharma_All_of_them_ar_uqm2vkQohyc.md` (`te`)
+- `bhagavad-gItA/33__75_Bhagawad_Gita_Challenge_ka6RPxTkSOY.md` (`hi`)
+- `rAmAnujIyam/Chinna_Jeeyar_EXPOSED_latestnews_telugu_Jews_tel_QqTgmLhUEs4.md` (`te`)
+- `bhagavad-gItA/Gita_Gyaan_Yagna_Day_15__75_Bhagawad_Gita_Challe_pVEVmCOrEVU.md` (`hi`)
+- `bhagavad-gItA/Gita_Gyaan_Yagna_Day_06__75_Bhagawad_Gita_Challe_gSH80ABrgLs.md` (`hi`)
+- `advaitam_sAmAnyam/MAHAVATAR_NARASIMHA_Full_podcast_link_in_descrip_CfgA44xZRns.md` (`te`)
+- `gauDIyam/ISKCON_guTTu_raTTu__veda_satyAnni_vaMkaragA_chEp__tbx34QGELo.md` (`te`)
+- `advaitam_sAmAnyam/dharmAniki_drohaM_chesina_svAmi_Evarulatestnews_jgH7XjrO8lM.md` (`te`)
+- `bhagavad-gItA/advaitaM_satyaM_-bhagavadgIta_4_24_pramANaM_Tl1rFe5VCLg.md` (`te`)
+- `gauDIyam/ISKCON_gauDiya_vaiShNava_kuTra_bayaTapaDiMdi__te_XuOkIxGX6XA.md` (`te`)
+- `bhagavad-gItA/bhagavadgItanu_ElA_chadavAlishorts_telugushorts_jzKILY-n7UU.md` (`te`)
+- `advaitam_sAmAnyam/shaMkarAchArya_pIThAla_gOppatanAnni_marichipoyAr_3QnSvvcHsI4.md` (`te`)
+- `vyaktayaH_sampradAyAH/SAI_BABA_-_Why_should_we_ponder_the_words_of_Sha_6fhbGfDCxFc.md` (`te`)
+- `advaitam_sAmAnyam/bhakti_kAdu_bijinEs_77ORd43eBh4.md` (`te`)
+- `bhagavad-gItA/bhagavadgIta_gamyaM_eMTi_shorts_sanatan_telugush_zXrXDHY1180.md` (`te`)
+- `gauDIyam/Everyone_is_Brainless_-_Amogh_Lila_Exposed__Real_aFzAc7zvIM4.md` (`hi`)
+- `advaitam_sAmAnyam/01_shAstraM_pramANaM_aMTe_eMTi_nc1TBPn5mYA.md` (`te`)
+- `gauDIyam/nijaMgA_vaiShNavaM_mIda_prema_uMTe__iskcon_sanat_xOc_XE0ypnU.md` (`te`)
+- `advaitam_sAmAnyam/vedAlu_mUlapramANaM_news_sanatan_bky1X6xWN9Q.md` (`hi`)
+- `advaitam_sAmAnyam/advaitaM_satyaM_peace_truth_docVgfRZjdg.md` (`hi`)
+- `bhagavad-gItA/kyA_Bhagawad_Geeta_mAyAvAda_hai_DdZ2hYU8s9U.md` (`hi`)
 
 </details>

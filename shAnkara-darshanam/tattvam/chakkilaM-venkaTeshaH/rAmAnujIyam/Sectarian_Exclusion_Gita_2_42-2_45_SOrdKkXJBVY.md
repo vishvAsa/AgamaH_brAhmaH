@@ -1,0 +1,26 @@
++++
+title = "Sectarian Exclusion & Gita 2.42-2.45"
++++
+
+Source: [YouTube (@advtvdnt)](https://www.youtube.com/watch?v=SOrdKkXJBVY)
+Playlists: GITA CHAPTER 2, Ramanuja 100 series
+
+## Transcript
+
+[[0:00]] Namaste. Welcome to episode 10 out of 100 of our Ramaja reputation series. We reveal two fundamental points of Vishadwita doctrine. How Bhagwan is limited to a diety form and how Wika is excluded from the Gita verses which negate any post death realm as an ultimate goal moka. Ramanas's philosophy insists that Bhagavan the Almighty is a dietic Vishnu who sitting in Vika. Let's examine the subtle error. Vishnu is described as one of the devotas in our scriptures along with rdra, braha, indra. And then oponyish declared that Brahman alone is in the form of all devatas. Sub braha, savishnu, sarudraha not allowing any scope for a diety supremacy and revealing that any dvata
+
+[[0:50]] in its true essence is that param braha alo and not just dvata all that is here in a sense is that param brahma aloo. Brahma all that is here is Brahman and that Brahman you are ai the ultimate is not one diety located somewhere but that all pervading attributeless Brahman people think Jagat Guru Adishankari was someone who invented this concept of nir but but it is directly coming from the words of Vedas which declare and then Bhagan Krishna says All throughout the teaching is consistent and unamiguous. Limiting Bhagavan to a specific diety contradicts the Vedas which say all dietes including Vishnu are one with Brahman are manifestation of Brahman and not
+
+[[1:42]] exclusively absolute and top of all other devas dietes. Here I want you to be clear about two terminologies which I'll be using all throughout this video and that is Brahman which is Bhagawan and other is Dvtas. Now here this bhagan is equated to one dvata and then all other dvas are said to be subordinate to this according to this theology of vishadabada doctrine. This is what ramana proves through his whole commentary on prasanatra. Rammanja's doctrine veers away from the plain sense of the gita when they talk about a wikunta when they claim that wikunta is not like other swargasa locas in which the dvatas are there but a special transcendental world which is for
+
+[[2:23]] liberated bhtas. Let's break down this diversion.
+
+[[2:47]] And then in the next verse in essence all these verses are talking about any afterlife goal which Veda itself talks about are not ultimate moka. So the direct meaning of the verse is the unwise rejoice in in the words of Vedas which talk about afterlife realms and the various pleasures attained there. They speak flowery words but also makes it clear that one still remains in the cycle of birth and death. And those who hold on to this afterlife promises in any of the locas listed afterlife in any of the dva locas listed they are considered immature as per the verse.
+
+[[3:25]] And the next verse immediately says to understand this more clearly, Vedas are divided into two parts. One is the karmakandanda part and another is ganakandanda. Ganakanda otherwise called as vanta. Now karmakandanda is committed to karma and ganakandanda is committed to the knowledge of brehan which indeed is going to give rise to moka. The gita here negates all postdeath realms as not moka but indeed within the cycle of birth and death. And when we ask why is vayuta not included in this realm's locas the sectarians reply this applies only to the da locas and not the bhagawans loca which is the loca of vishnu but as established in the earlier
+
+[[4:06]] part of the video that vishnu also is one of the dietes and all dietes are in a sense that brahman which is bhagan. So there's no scriptural basis for giving wikunta a radically different onlogical status. As per the shastras, all locas attained after death are anity, time bound, temporary and are within samsara, governed by gonas and subject to return and moka is not a travel to a world but dissolution of individuality by understanding non-dual brahyarjuna.
+
+[[4:38]] Remember there's no foundation for this sectarian exclusion. Gita negates all locas as ultimate or moka. Shrudi rejects any one loca as Bhagan's loca and then Bhagat Gita says the one who is manifest in the form of all locas. Rammanuja's exception for wikunta built on the premise of a diety vishnu's exclusive supremacy is therefore doctrinally unsupportable dvdas none of whom are the absolute but in essence one with that absolute brahman then why is loc of diety called vishnu cannot be the final moka gita and upanish teach moka as identity with brahman not residence in a conditional world after death scriptural evidence collapses this doctrine
+
+[[5:30]] Brahma all that is here is Brahman alone. The ultimate Brahman is not in one of the dietes loc but is a matter of recognition as everything. The universality of Gita and the shruty stands clear. Bhagwan is Brahman and not a single diety. Wikunta as a post death goal is not moka. Only knowledge of identity with Brahman is moka. [[5:56]] Having understood which one gains immortality shant one gains the ultimate shanti by this knowledge of Brahman. sectarian constructs of a special loca for a chosen diety collapse when placed against the full force of the vantic scripture.
